@@ -9,6 +9,7 @@ import { Account } from "./pages/Account";
 import { Admin } from "./pages/Admin";
 import { Cards } from "./pages/Cards";
 import { ExamPage, Exams, Home } from "./pages/Exam";
+import { Paid } from "./pages/Paid";
 import { Practice } from "./pages/Practice";
 import { Progress } from "./pages/Progress";
 import { Saved } from "./pages/Saved";
@@ -48,6 +49,7 @@ export function App() {
               <Route path="progress" element={<Progress />} />
               <Route path="saved" element={<Saved />} />
               <Route path="account" element={<Account />} />
+              <Route path="paid" element={<Paid />} />
               <Route path="admin" element={<Admin />} />
               <Route path="*" element={<NotFound />} />
             </Route>

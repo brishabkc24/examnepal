@@ -335,13 +335,13 @@ def test_leaderboard_ranks_best_scores(client, admin):
 def test_admin_is_off_without_a_password(tmp_path, seed_dir):
     app = create_app(database=f"sqlite:///{(tmp_path / 'off.db').as_posix()}", admin_password="short", seed_dir=seed_dir)
     with TestClient(app) as client:
-        assert client.get("/api/admin/status").json() == {"enabled": False}
+        assert client.get("/api/admin/status").json() == {"enabled": False, "username": False}
         assert client.post("/api/admin/login", json={"password": "short"}).status_code == 404
         assert client.get("/api/admin/overview").status_code == 404
 
 
 def test_admin_sign_in_and_overview(client, admin, guest):
-    assert client.get("/api/admin/status").json() == {"enabled": True}
+    assert client.get("/api/admin/status").json() == {"enabled": True, "username": False}
     assert client.get("/api/admin/overview").status_code == 401
     assert client.get("/api/admin/overview", headers={"X-Admin-Token": "1.bad"}).status_code == 401
     assert client.post("/api/admin/login", json={"password": "not-the-password"}).status_code == 401

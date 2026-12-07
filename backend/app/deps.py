@@ -8,7 +8,7 @@ from collections.abc import Iterator
 from fastapi import Depends, HTTPException, Request
 from sqlalchemy.orm import Session
 
-from .accounts import admin_token_valid, session_key
+from .accounts import admin_token_valid, network_address, session_key
 from .models import AuthSession, User
 
 SEEN_EVERY_SECONDS = 60 * 60  # how often "last seen" is written, so reading does not cost a write each time
@@ -20,7 +20,20 @@ def get_db(request: Request) -> Iterator[Session]:
 
 
 def client_ip(request: Request) -> str:
-    return request.client.host if request.client else "unknown"
+    """The visitor's address, which the limits on guessing count by.
+
+    Behind a host's proxy the connection comes from the proxy, and the visitor's address
+    arrives in a header. X-Forwarded-For cannot be used for this: a visitor may send one
+    of their own and the proxy only adds to it. So the server is told (EXAMAPP_CLIENT_IP_HEADER)
+    which header the host itself writes, and trusts that one alone.
+    """
+    header = request.app.state.client_ip_header
+    if header:
+        address = network_address(request.headers.get(header))
+        if address:
+            return address
+    peer = request.client.host if request.client else ""
+    return network_address(peer) or peer or "unknown"
 
 
 def bearer_token(request: Request) -> str | None:

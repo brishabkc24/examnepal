@@ -1,7 +1,7 @@
 /**
- * The admin page: the numbers, the question bank, and two ways to add to it
- * (one question in a form, or many pasted in the format of the seed files).
- * It exists only when the server has an admin password set.
+ * The admin page: the numbers, the people asking for an account, the question bank, and
+ * two ways to add to it (one question in a form, or many pasted in the format of the
+ * seed files). It exists only when the server has an admin password set.
  */
 
 import { useEffect, useState } from "react";
@@ -11,13 +11,14 @@ import { Link, useSearchParams } from "react-router-dom";
 import { withoutFigures } from "../components/Rich";
 import { Empty, ErrorNote, Load } from "../components/States";
 import { admin, adminLogIn, adminLogOut, adminSignedIn, adminStatus, messageOf } from "../lib/api";
-import { LETTERS, plural } from "../lib/format";
+import { LETTERS, dayMonth, plural } from "../lib/format";
 import { useLoad, useTitle } from "../lib/hooks";
-import type { AdminOverview, AdminQuestion } from "../lib/types";
+import type { AccountRequest, AdminOverview, AdminQuestion } from "../lib/types";
 
 type TrackInfo = AdminOverview["tracks"][number];
 const VIEWS = [
   { key: "overview", label: "Overview" },
+  { key: "accounts", label: "Accounts" },
   { key: "questions", label: "Questions" },
   { key: "add", label: "Add one" },
   { key: "import", label: "Add many" },
@@ -33,7 +34,7 @@ export function Admin() {
         <h1>Admin</h1>
       </header>
       <Load from={status} rows={3}>
-        {({ enabled }) =>
+        {({ enabled, username }) =>
           !enabled ? (
             <Empty title="The admin page is switched off.">
               Set EXAMAPP_ADMIN_PASSWORD on the server to twelve characters or more, then restart it.
@@ -41,7 +42,7 @@ export function Admin() {
           ) : signedIn ? (
             <Desk onSignedOut={() => setSignedIn(false)} />
           ) : (
-            <SignIn onSignedIn={() => setSignedIn(true)} />
+            <SignIn withName={username} onSignedIn={() => setSignedIn(true)} />
           )
         }
       </Load>
@@ -49,7 +50,8 @@ export function Admin() {
   );
 }
 
-function SignIn({ onSignedIn }: { onSignedIn: () => void }) {
+function SignIn({ withName, onSignedIn }: { withName: boolean; onSignedIn: () => void }) {
+  const [username, setUsername] = useState("");
   const [password, setPassword] = useState("");
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string>();
@@ -58,7 +60,7 @@ function SignIn({ onSignedIn }: { onSignedIn: () => void }) {
     setBusy(true);
     setError(undefined);
     try {
-      await adminLogIn(password);
+      await adminLogIn(username, password);
       onSignedIn();
     } catch (problem) {
       setError(messageOf(problem));
@@ -67,6 +69,23 @@ function SignIn({ onSignedIn }: { onSignedIn: () => void }) {
   };
   return (
     <form className="form admin-card" onSubmit={(event) => void submit(event)} noValidate>
+      {withName && (
+        <div className="field">
+          <label htmlFor="admin-username">Admin username</label>
+          <input
+            className="input"
+            id="admin-username"
+            name="username"
+            type="text"
+            autoComplete="username"
+            autoCapitalize="none"
+            spellCheck={false}
+            required
+            value={username}
+            onChange={(event) => setUsername(event.target.value)}
+          />
+        </div>
+      )}
       <div className="field">
         <label htmlFor="admin-password">Admin password</label>
         <input
@@ -109,12 +128,15 @@ function Desk({ onSignedOut }: { onSignedOut: () => void }) {
         {VIEWS.map((item) => (
           <Link key={item.key} to={item.key === "overview" ? "?" : `?view=${item.key}`} aria-current={view === item.key ? "page" : undefined}>
             {item.label}
+            {item.key === "accounts" && overview.data && overview.data.approval.waiting > 0 && ` (${overview.data.approval.waiting})`}
           </Link>
         ))}
       </nav>
       <Load from={overview} rows={5}>
         {(data) =>
-          view === "questions" ? (
+          view === "accounts" ? (
+            <Accounts on={data.approval.on} onDecided={overview.reload} />
+          ) : view === "questions" ? (
             <Questions tracks={data.tracks} />
           ) : view === "add" ? (
             <QuestionForm tracks={data.tracks} />
@@ -143,9 +165,120 @@ function Desk({ onSignedOut }: { onSignedOut: () => void }) {
   );
 }
 
+type Requests = { waiting: AccountRequest[]; turned_down: AccountRequest[]; waiting_total: number };
+
+/** The people asking for an account. Approving makes the account; nothing else does. */
+function Accounts({ on, onDecided }: { on: boolean; onDecided: () => void }) {
+  const [round, setRound] = useState(0);
+  const list = useLoad(() => admin<Requests>("GET", "/requests"), [round]);
+  const [deciding, setDeciding] = useState<number>();
+  const [note, setNote] = useState<{ text: string; error: boolean }>();
+
+  const decide = async (asked: AccountRequest, verdict: "approve" | "reject") => {
+    setDeciding(asked.id);
+    setNote(undefined);
+    try {
+      await admin("POST", `/requests/${asked.id}/${verdict}`);
+      setNote({
+        text: verdict === "approve" ? `${asked.name} (${asked.email}) now has an account and can log in.` : `Turned down ${asked.name} (${asked.email}).`,
+        error: false,
+      });
+    } catch (problem) {
+      setNote({ text: messageOf(problem), error: true });
+    } finally {
+      setDeciding(undefined);
+      setRound((n) => n + 1);
+      onDecided(); // the count on the tab
+    }
+  };
+
+  const table = (rows: AccountRequest[], turnedDown: boolean) => (
+    <div className="table-wrap">
+      <table className="table">
+        <thead>
+          <tr>
+            <th>Name</th>
+            <th>Email</th>
+            <th>{turnedDown ? "Turned down" : "Asked"}</th>
+            <th>Decide</th>
+          </tr>
+        </thead>
+        <tbody>
+          {rows.map((asked) => (
+            <tr key={asked.id}>
+              <td className="table__main">{asked.name}</td>
+              <td className="request__email">{asked.email}</td>
+              <td>{dayMonth(turnedDown && asked.decided_at ? asked.decided_at : asked.asked_at)}</td>
+              <td>
+                <span className="inline">
+                  <button type="button" className="btn btn--small" disabled={deciding !== undefined} aria-busy={deciding === asked.id} onClick={() => void decide(asked, "approve")}>
+                    {turnedDown ? "Approve after all" : "Approve"}
+                  </button>
+                  {!turnedDown && (
+                    <button type="button" className="linkbtn" disabled={deciding !== undefined} onClick={() => void decide(asked, "reject")}>
+                      Turn down
+                    </button>
+                  )}
+                </span>
+              </td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+  );
+
+  return (
+    <>
+      {!on && (
+        <p className="pass request__note" role="status">
+          <span className="pass__title">Approval is switched off</span>
+          <span className="pass__text">New accounts open as soon as someone signs up. Remove EXAMAPP_APPROVE_ACCOUNTS=off on the server to check each one here first.</span>
+        </p>
+      )}
+      <p className={note?.error ? "help help--error request__said" : "help request__said"} role="status">
+        {note?.text ?? ""}
+      </p>
+      <Load from={list} rows={4}>
+        {(data) => (
+          <>
+            <section className="opens">
+              <h2>Waiting for you</h2>
+              {data.waiting.length ? (
+                <>
+                  {table(data.waiting, false)}
+                  {data.waiting_total > data.waiting.length && (
+                    <p className="ui muted">Showing the {data.waiting.length} who have waited longest, of {data.waiting_total}.</p>
+                  )}
+                </>
+              ) : (
+                <Empty title="Nobody is waiting.">{on ? "A new sign-up appears here for you to approve." : ""}</Empty>
+              )}
+            </section>
+            {data.turned_down.length > 0 && (
+              <section className="opens">
+                <h2>Turned down</h2>
+                {table(data.turned_down, true)}
+              </section>
+            )}
+          </>
+        )}
+      </Load>
+    </>
+  );
+}
+
 function Overview({ data }: { data: AdminOverview }) {
   return (
     <>
+      {data.approval.waiting > 0 && (
+        <p className="pass request__note" role="status">
+          <span className="pass__title">{plural(data.approval.waiting, "account")} waiting for your approval</span>
+          <span className="pass__text">
+            <Link to="?view=accounts">Open Accounts</Link> to approve or turn them down.
+          </span>
+        </p>
+      )}
       <dl className="stats stats--four">
         <div>
           <dt>People</dt>
@@ -164,6 +297,28 @@ function Overview({ data }: { data: AdminOverview }) {
           <dd>{data.answers}</dd>
         </div>
       </dl>
+      <section className="opens">
+        <h2>Mock test wallet</h2>
+        <dl className="stats stats--four">
+          <div>
+            <dt>Free tests used</dt>
+            <dd>{data.billing.free_used}</dd>
+          </div>
+          <div>
+            <dt>Paid tests used</dt>
+            <dd>{data.billing.paid_used}</dd>
+          </div>
+          <div>
+            <dt>Paid tests waiting</dt>
+            <dd>{data.billing.unused}</dd>
+          </div>
+          <div>
+            <dt>Rupees taken online</dt>
+            <dd>{data.billing.rupees}</dd>
+          </div>
+        </dl>
+        <GiveTests />
+      </section>
       {data.tracks.map((track) => (
         <section className="opens" key={track.slug}>
           <h2>{track.name}</h2>
@@ -209,6 +364,54 @@ function Overview({ data }: { data: AdminOverview }) {
         </section>
       ))}
     </>
+  );
+}
+
+/** For someone who paid by hand, or is owed a test: adds paid tests to their account. */
+function GiveTests() {
+  const [email, setEmail] = useState("");
+  const [tests, setTests] = useState("1");
+  const [busy, setBusy] = useState(false);
+  const [note, setNote] = useState<{ text: string; error: boolean }>();
+
+  const give = async (event: FormEvent) => {
+    event.preventDefault();
+    setBusy(true);
+    setNote(undefined);
+    try {
+      const done = await admin<{ name: string; email: string; given: number; allowance: { credits: number } }>("POST", "/grant", {
+        email,
+        tests: Number(tests),
+      });
+      setNote({ text: `Gave ${done.given} to ${done.name} (${done.email}). They now hold ${done.allowance.credits}.`, error: false });
+      setEmail("");
+    } catch (problem) {
+      setNote({ text: messageOf(problem), error: true });
+    } finally {
+      setBusy(false);
+    }
+  };
+
+  return (
+    <form className="form admin-card" onSubmit={(event) => void give(event)} noValidate>
+      <h3>Give tests to an account</h3>
+      <div className="field">
+        <label htmlFor="grant-email">Their email</label>
+        <input className="input" id="grant-email" type="email" inputMode="email" autoComplete="off" required value={email} onChange={(event) => setEmail(event.target.value)} />
+      </div>
+      <div className="field">
+        <label htmlFor="grant-tests">How many tests</label>
+        <input className="input" id="grant-tests" type="number" inputMode="numeric" min={1} max={1000} required value={tests} onChange={(event) => setTests(event.target.value)} />
+        <p className={note?.error ? "help help--error" : "help"} role="status">
+          {note?.text ?? ""}
+        </p>
+      </div>
+      <div>
+        <button type="submit" className="btn" disabled={busy || !email || !(Number(tests) >= 1)} aria-busy={busy}>
+          Give tests
+        </button>
+      </div>
+    </form>
   );
 }
 

@@ -9,7 +9,9 @@ import base64
 import hashlib
 import hmac
 import re
+import ipaddress
 import secrets
+import threading
 import time
 
 # scrypt from the standard library, so the server needs no extra packages.
@@ -71,32 +73,42 @@ def _b64(data: bytes) -> str:
     return base64.b64encode(data).decode("ascii")
 
 
+# One hash holds about 32 MB while it runs. A small server has room for only a few,
+# so a crowd of logins waits its turn instead of using up the memory.
+HASH_SLOTS = 3
+HASH_WAIT_SECONDS = 4.0
+_hashing = threading.BoundedSemaphore(HASH_SLOTS)
+
+
+class Busy(Exception):
+    """Too many passwords are being checked at this moment. The person should try again shortly."""
+
+
+def _scrypt(password: str, salt: bytes, n: int, r: int, p: int, length: int) -> bytes:
+    if not _hashing.acquire(timeout=HASH_WAIT_SECONDS):
+        raise Busy
+    try:
+        return hashlib.scrypt(password.encode(), salt=salt, n=n, r=r, p=p, maxmem=SCRYPT_MAXMEM, dklen=length)
+    finally:
+        _hashing.release()
+
+
 def hash_password(password: str) -> str:
     """A self-describing hash, so the cost can be raised later without a migration."""
     salt = secrets.token_bytes(16)
-    digest = hashlib.scrypt(
-        password.encode(), salt=salt, n=SCRYPT_N, r=SCRYPT_R, p=SCRYPT_P, maxmem=SCRYPT_MAXMEM, dklen=32
-    )
+    digest = _scrypt(password, salt, SCRYPT_N, SCRYPT_R, SCRYPT_P, 32)
     return f"scrypt${SCRYPT_N}${SCRYPT_R}${SCRYPT_P}${_b64(salt)}${_b64(digest)}"
 
 
 def check_password(password: str, stored: str | None) -> bool:
-    if not stored:
-        return False
+    if not stored or not isinstance(password, str) or len(password) > MAX_PASSWORD:
+        return False  # no real password is longer, so an over-long one is not worth hashing
     try:
         kind, n, r, p, salt, digest = stored.split("$")
         if kind != "scrypt":
             return False
         expected = base64.b64decode(digest)
-        actual = hashlib.scrypt(
-            password.encode(),
-            salt=base64.b64decode(salt),
-            n=int(n),
-            r=int(r),
-            p=int(p),
-            maxmem=SCRYPT_MAXMEM,
-            dklen=len(expected),
-        )
+        actual = _scrypt(password, base64.b64decode(salt), int(n), int(r), int(p), len(expected))
     except (ValueError, TypeError):
         return False
     return hmac.compare_digest(actual, expected)
@@ -137,6 +149,9 @@ class LoginBrake:
     def failed(self, email: str, now: float | None = None) -> None:
         now = time.time() if now is None else now
         self._failures.setdefault(email, []).append(now)
+        if len(self._failures) > 10_000:  # forget emails that have gone quiet, so the table cannot grow for ever
+            since = now - LOGIN_WINDOW_SECONDS
+            self._failures = {key: times for key, times in self._failures.items() if times and times[-1] > since}
 
     def succeeded(self, email: str) -> None:
         self._failures.pop(email, None)
@@ -174,6 +189,25 @@ def admin_token_valid(token: object, password: str, now: float | None = None) ->
     if expires <= (time.time() if now is None else now):
         return False
     return hmac.compare_digest(mark, _admin_mark(password, expires))
+
+
+def network_address(value: object) -> str:
+    """An internet address in the form the limits count by, or "" if the text is not an address.
+
+    One home or phone on IPv6 owns a whole /64 block and can change address within it at
+    will, so an IPv6 address is counted by its block.
+    """
+    if not isinstance(value, str):
+        return ""
+    try:
+        address = ipaddress.ip_address(value.strip())
+    except ValueError:
+        return ""
+    if address.version == 6:
+        if address.ipv4_mapped is not None:
+            return str(address.ipv4_mapped)
+        return str(ipaddress.ip_network((int(address) >> 64 << 64, 64)).network_address) + "/64"
+    return str(address)
 
 
 class Throttle:

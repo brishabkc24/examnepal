@@ -14,13 +14,19 @@ Android project's `strings.xml`. The Android app id is `app.exam.prep`.
 
 ## What works
 
-- **No sign-up wall.** A new visitor is a guest from the first tap and can sign up
-  later without losing anything. Logging in on a new phone brings the guest's work along.
+- **No sign-up wall.** A new visitor is a guest from the first tap and can look around
+  and practise at once. Signing up later loses nothing, and logging in on a new phone
+  brings the guest's work along.
 - **Practice.** Ten questions at a time by subject or topic. New questions come
   first, then the ones answered wrong. The answer and an explanation show at once.
 - **Mock tests.** A timed paper drawn fresh for each sitting, with the exam's own
   negative marking, an answer sheet, and mark-for-review. Answers save as you go;
   when the time is up the server marks whatever was saved.
+- **Two free tests, then a price.** A mock test needs an account. Each account sits two
+  tests free; after that a test costs Rs 10. Practice stays free for everyone. See
+  "Paid tests" below.
+- **The admin approves each account.** Signing up sends a request; the account opens
+  when the admin approves it on the admin page. See "Accounts and the admin" below.
 - **Results.** Score, rank among all sittings, a table by section, and every
   question with the right answer and why.
 - **Progress.** Day streak, the last fourteen days, each subject, every test sat.
@@ -30,8 +36,9 @@ Android project's `strings.xml`. The Android app id is `app.exam.prep`.
   did not know come first.
 - **Nepali and maths.** Questions in Devanagari, and formulas written as LaTeX
   between dollar signs and drawn by KaTeX.
-- **Admin page** at `/admin`: the numbers, the question bank, add one question
-  in a form or paste many as JSON.
+- **Admin page** at `/admin`, behind the admin's username and password: the numbers,
+  the people asking for an account, the question bank, add one question in a form
+  or paste many as JSON, and give tests to an account by hand.
 
 ## The question bank
 
@@ -114,6 +121,66 @@ name contains `-pooler`) for `DATABASE_URL`. `neon.ts` declares what the Neon
 project provides (Postgres only); with the Neon CLI, `neon deploy` applies it
 and writes the addresses to a local `.env.local`, which git ignores.
 
+## Accounts and the admin
+
+The admin page is at `/admin`. Three settings on the server govern it:
+
+| Setting | Default | Meaning |
+| --- | --- | --- |
+| `EXAMAPP_ADMIN_PASSWORD` | empty | twelve characters or more switches the admin page on |
+| `EXAMAPP_ADMIN_USER` | empty | the admin's username; when set, signing in needs it together with the password |
+| `EXAMAPP_APPROVE_ACCOUNTS` | on | `off` lets people sign up without approval |
+
+With approval on, signing up does not make an account. It files a request
+(table `account_requests`) and the person stays a guest: they can practise, but
+cannot log in or sit a mock test. The **Accounts** tab of the admin page lists
+the requests, longest wait first, each with Approve and Turn down. Approving
+makes the account. The device the request came from is then signed in the next
+time it looks (the waiting page looks every twenty seconds), with the progress
+made as a guest; on any other device the person logs in with the email and
+password they chose. Someone turned down is told so when they try to log in and
+may ask again; the admin can also approve a turned-down request after all.
+
+Accounts that existed before approval was switched on are not touched. There is
+no email, so nobody is told when they are approved: they find out by opening
+the app. Approval needs an admin page, so without `EXAMAPP_ADMIN_PASSWORD`
+accounts open at once.
+
+The rules are in `backend/app/approval.py`.
+
+## Paid tests
+
+The rules are in `backend/app/billing.py` and three settings:
+
+| Setting | Default | Meaning |
+| --- | --- | --- |
+| `EXAMAPP_FREE_TESTS` | 2 | mock tests each account sits free |
+| `EXAMAPP_TEST_PRICE` | 10 | rupees for each test after that; `0` opens mock tests to everyone, guests included |
+| `EXAMAPP_PAYMENTS` | empty | payment gateways switched on, comma separated |
+
+Each account has a wallet: the free tests it has used and the paid tests it holds.
+Starting a test uses one; carrying on with a test already open costs nothing, and
+a test that cannot start costs nothing. Every change is written to a history
+table (`wallet_entries`), and every purchase to `payments`.
+
+**No gateway is connected yet.** Until one is, a student who has used the free
+tests sees the price and "online payment opens soon", and the admin can add
+tests to an account from the admin page (for someone who paid by hand).
+
+**Adding a gateway** (eSewa, Khalti, ...) is one class in `billing.py` with two
+methods, `start` (where to send the person to pay) and `verify` (ask the
+gateway's own server whether the money arrived), registered in
+`providers_from_settings`. The checkout and confirm routes, the wallet and the
+app's pay button and return page (`/paid`) already work through that
+interface. `DemoProvider` is a working example that takes no money:
+`EXAMAPP_PAYMENTS=demo` on a laptop walks the whole purchase. Never set it on
+the host.
+
+Sign-up does not check that an email is real, so one person can ask for several
+accounts and sit two free tests on each. The admin's approval is the check on
+that for now: a second request from the same student can be turned down.
+Email verification is not built yet.
+
 ## The Android app
 
 The app is the built website packed with Capacitor; the project is in
@@ -134,6 +201,8 @@ backend/app
   server.py        builds the app: database, starter content, routes, website
   models.py        the tables (SQLite on a laptop, Postgres on a host)
   accounts.py      password hashing, session tokens, limits on guessing
+  approval.py      requests for an account, and the admin approving them
+  billing.py       who may start a mock test and what it costs
   catalog.py       exams, subjects, tests and the checks every question must pass
   routes_auth.py   guests, sign-up, login
   routes_study.py  exams, practice sets, cards, saved questions, progress

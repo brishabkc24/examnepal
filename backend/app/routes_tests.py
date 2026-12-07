@@ -10,13 +10,14 @@ from __future__ import annotations
 import random
 import time
 
-from fastapi import APIRouter, Depends, HTTPException
+from fastapi import APIRouter, Depends, HTTPException, Request
 from pydantic import BaseModel, Field
 from sqlalchemy import func, select
 from sqlalchemy.orm import Session
 
+from .billing import NeedsAccount, NeedsPayment, charge, check_may_start
 from .deps import current_user, get_db
-from .models import Attempt, Question, Response, Subject, Test, Track, User
+from .models import Attempt, Question, Response, Subject, Test, Track, User, WalletEntry
 from .routes_study import question_json, saved_ids, test_json
 
 router = APIRouter(prefix="/api")
@@ -214,7 +215,14 @@ def _apply_sheet(attempt: Attempt, sheet: SheetBody) -> None:
 
 
 @router.post("/tests/{slug}/start")
-def start(slug: str, user: User = Depends(current_user), db: Session = Depends(get_db)) -> dict:
+def start(slug: str, request: Request, user: User = Depends(current_user), db: Session = Depends(get_db)) -> dict:
+    """Starts a sitting, or carries on with the one already open.
+
+    A new sitting needs an account and uses one test from the wallet (see billing.py):
+    403 means "sign up first", 402 means "the free tests are used, buy one". Carrying on
+    with an open sitting costs nothing.
+    """
+    pricing = request.app.state.pricing
     test = db.scalar(select(Test).where(Test.slug == slug, Test.active))
     if test is None:
         raise HTTPException(status_code=404, detail="There is no such test.")
@@ -225,13 +233,27 @@ def start(slug: str, user: User = Depends(current_user), db: Session = Depends(g
     if open_attempt is not None and not _close_if_over(db, open_attempt, test, now):
         return running_json(db, open_attempt, test, now)  # one sitting at a time: carry on with it
     try:
+        check_may_start(user, pricing)
+    except NeedsAccount as error:
+        raise HTTPException(status_code=403, detail="Create a free account to sit this test.") from error
+    try:
         items = draw_paper(db, test)
     except Shortfall as error:
         raise HTTPException(status_code=409, detail="This test does not have enough questions yet.") from error
+    try:
+        paid_with = charge(db, user, pricing)  # after the paper is drawn, so a test that cannot start costs nothing
+    except NeedsPayment as error:
+        db.rollback()
+        raise HTTPException(
+            status_code=402, detail=f"Your free tests are used. Each test now costs Rs {pricing.price}."
+        ) from error
     attempt = Attempt(
         user_id=user.id, test_id=test.id, started_at=now, deadline_at=now + test.minutes * 60, items=items
     )
     db.add(attempt)
+    if paid_with:
+        db.flush()
+        db.add(WalletEntry(user_id=user.id, kind=paid_with, tests=-1, attempt_id=attempt.id, note=test.slug))
     db.commit()
     return running_json(db, attempt, test, now)
 

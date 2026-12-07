@@ -12,6 +12,7 @@ from fastapi.testclient import TestClient
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
 from app import accounts  # noqa: E402
+from app.billing import Pricing  # noqa: E402
 from app.server import create_app  # noqa: E402
 
 ADMIN_PASSWORD = "a-long-admin-password"
@@ -85,6 +86,14 @@ def fast_hashing(monkeypatch):
     monkeypatch.setattr(accounts, "SCRYPT_N", 2**4)
 
 
+@pytest.fixture(autouse=True)
+def open_sign_up(monkeypatch):
+    """Sign-up makes an account at once here, as the older tests expect. The tests of
+    approval (test_approval.py) switch it on for themselves."""
+    monkeypatch.setenv("EXAMAPP_APPROVE_ACCOUNTS", "off")
+    monkeypatch.delenv("EXAMAPP_ADMIN_USER", raising=False)
+
+
 @pytest.fixture
 def seed_dir(tmp_path: Path) -> Path:
     folder = tmp_path / "seed"
@@ -97,8 +106,12 @@ def seed_dir(tmp_path: Path) -> Path:
 
 @pytest.fixture
 def app(tmp_path: Path, seed_dir: Path):
+    # Mock tests are open here (price 0), so the tests of the tests themselves need no accounts.
     return create_app(
-        database=f"sqlite:///{(tmp_path / 'test.db').as_posix()}", admin_password=ADMIN_PASSWORD, seed_dir=seed_dir
+        database=f"sqlite:///{(tmp_path / 'test.db').as_posix()}",
+        admin_password=ADMIN_PASSWORD,
+        seed_dir=seed_dir,
+        pricing=Pricing(price=0),
     )
 
 

@@ -35,6 +35,24 @@ class AuthSession(Base):
     expires_at: Mapped[float] = mapped_column(Float)
 
 
+class AccountRequest(Base):
+    """Someone asking for an account, while new accounts need the admin's approval.
+    Nothing here can sign in: the account itself is made when the admin approves.
+    status: "pending", "approved" or "rejected"."""
+
+    __tablename__ = "account_requests"
+
+    id: Mapped[int] = mapped_column(primary_key=True)
+    email: Mapped[str] = mapped_column(String(200), unique=True)
+    name: Mapped[str] = mapped_column(String(60))
+    password_hash: Mapped[str] = mapped_column(String(300), default="")  # emptied once the request is decided for good
+    # The guest who asked, so the progress made on that device goes with the account.
+    guest_id: Mapped[int | None] = mapped_column(ForeignKey("users.id", ondelete="SET NULL"), index=True)
+    status: Mapped[str] = mapped_column(String(12), default="pending", index=True)
+    created_at: Mapped[float] = mapped_column(Float, default=time.time)
+    decided_at: Mapped[float | None] = mapped_column(Float)
+
+
 class Track(Base):
     """An exam people prepare for: IOE, CEE, Loksewa, interviews."""
 
@@ -140,4 +158,49 @@ class Bookmark(Base):
 
     user_id: Mapped[int] = mapped_column(ForeignKey("users.id", ondelete="CASCADE"), primary_key=True)
     question_id: Mapped[int] = mapped_column(ForeignKey("questions.id", ondelete="CASCADE"), primary_key=True)
+    created_at: Mapped[float] = mapped_column(Float, default=time.time)
+
+
+class Wallet(Base):
+    """How many mock tests a person may still sit: the free ones they have used,
+    and the paid ones they hold and have not used yet."""
+
+    __tablename__ = "wallets"
+
+    user_id: Mapped[int] = mapped_column(ForeignKey("users.id", ondelete="CASCADE"), primary_key=True)
+    free_used: Mapped[int] = mapped_column(Integer, default=0)
+    credits: Mapped[int] = mapped_column(Integer, default=0)
+
+
+class Payment(Base):
+    """One purchase of tests through a payment gateway. `reference` is the order number
+    this app makes up and hands to the gateway; `provider_ref` is the gateway's own."""
+
+    __tablename__ = "payments"
+
+    id: Mapped[int] = mapped_column(primary_key=True)
+    user_id: Mapped[int] = mapped_column(ForeignKey("users.id", ondelete="CASCADE"), index=True)
+    provider: Mapped[str] = mapped_column(String(30))
+    reference: Mapped[str] = mapped_column(String(80), unique=True)
+    provider_ref: Mapped[str | None] = mapped_column(String(200))
+    tests: Mapped[int] = mapped_column(Integer)
+    amount: Mapped[int] = mapped_column(Integer)  # whole rupees
+    status: Mapped[str] = mapped_column(String(12), default="pending")  # pending, paid, failed
+    created_at: Mapped[float] = mapped_column(Float, default=time.time)
+    paid_at: Mapped[float | None] = mapped_column(Float)
+
+
+class WalletEntry(Base):
+    """The wallet's history, one row per change, so every test and every rupee can be traced.
+    kind: "free" and "paid" are a test started (tests = -1); "bought" and "grant" add tests."""
+
+    __tablename__ = "wallet_entries"
+
+    id: Mapped[int] = mapped_column(primary_key=True)
+    user_id: Mapped[int] = mapped_column(ForeignKey("users.id", ondelete="CASCADE"), index=True)
+    kind: Mapped[str] = mapped_column(String(12))
+    tests: Mapped[int] = mapped_column(Integer)
+    attempt_id: Mapped[int | None] = mapped_column(ForeignKey("attempts.id", ondelete="SET NULL"))
+    payment_id: Mapped[int | None] = mapped_column(ForeignKey("payments.id", ondelete="SET NULL"))
+    note: Mapped[str] = mapped_column(String(200), default="")
     created_at: Mapped[float] = mapped_column(Float, default=time.time)

@@ -4,8 +4,16 @@ Settings come from the environment:
 
   DATABASE_URL            a Postgres address; without it a SQLite file in backend/data is used
   EXAMAPP_ADMIN_PASSWORD  twelve characters or more switches the admin page on
+  EXAMAPP_ADMIN_USER      the admin's username; when set, the admin page asks for it with the password
+  EXAMAPP_APPROVE_ACCOUNTS  "off" lets people sign up without the admin's approval; anything else, or
+                          nothing, means each new account waits for the admin (see approval.py)
   EXAMAPP_STATIC          the folder of the built website, when this server should serve it
   EXAMAPP_CORS_ORIGINS    extra web addresses allowed to call the API, comma separated
+  EXAMAPP_FREE_TESTS      how many mock tests an account gets free (2)
+  EXAMAPP_TEST_PRICE      rupees for each test after that (10); 0 opens mock tests to everyone, free
+  EXAMAPP_PAYMENTS        payment gateways switched on, comma separated (see billing.py); empty = none yet
+  EXAMAPP_CLIENT_IP_HEADER  the header in which the host's own proxy writes the visitor's address
+                          (CF-Connecting-IP on Render); empty when the server is reached directly
 """
 
 from __future__ import annotations
@@ -21,11 +29,14 @@ from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import JSONResponse
 from sqlalchemy import func, select
 
-from . import routes_admin, routes_auth, routes_study, routes_tests
-from .accounts import MIN_ADMIN_PASSWORD, LoginBrake, Throttle
+from . import routes_admin, routes_auth, routes_billing, routes_study, routes_tests
+from .accounts import MIN_ADMIN_PASSWORD, Busy, LoginBrake, Throttle, admin_token_valid
+from .billing import Pricing, providers_from_settings
 from .catalog import SEED_DIR, load_questions, sync_catalog
 from .db import open_database
+from .deps import client_ip
 from .models import Question
+from .shield import BodyLimit, SecurityHeaders
 from .site import serve_site
 
 log = logging.getLogger("examapp")
@@ -35,6 +46,21 @@ log = logging.getLogger("examapp")
 APP_ORIGINS = ["https://localhost", "http://localhost", "capacitor://localhost"]
 DEV_ORIGINS = ["http://127.0.0.1:5183", "http://localhost:5183", "http://127.0.0.1:4183", "http://localhost:4183"]
 
+# The largest honest request is a full answer sheet, a few kilobytes. Only the signed-in
+# admin's bulk import (up to 2,000 questions) needs real room.
+MAX_BODY = 256 * 1024
+MAX_ADMIN_BODY = 8 * 1024 * 1024
+
+OFF_WORDS = {"off", "no", "false", "0"}
+
+
+def _whole(text: str | None, default: int) -> int:
+    """A setting that should be a whole number of zero or more; anything else falls back to the default."""
+    try:
+        return max(0, int(text)) if text and text.strip() else default
+    except ValueError:
+        return default
+
 
 def create_app(
     *,
@@ -42,6 +68,10 @@ def create_app(
     admin_password: str | None = None,
     static: Path | None = None,
     seed_dir: Path | None = SEED_DIR,
+    client_ip_header: str | None = None,
+    pricing: Pricing | None = None,
+    admin_user: str | None = None,
+    approve_accounts: bool | None = None,
 ) -> FastAPI:
     database = database if database is not None else os.environ.get("DATABASE_URL")
     if admin_password is None:
@@ -49,8 +79,23 @@ def create_app(
     if admin_password and len(admin_password) < MIN_ADMIN_PASSWORD:
         log.warning("EXAMAPP_ADMIN_PASSWORD is shorter than %d characters: the admin page stays off", MIN_ADMIN_PASSWORD)
         admin_password = ""
+    if admin_user is None:
+        admin_user = os.environ.get("EXAMAPP_ADMIN_USER", "")
+    if approve_accounts is None:
+        approve_accounts = os.environ.get("EXAMAPP_APPROVE_ACCOUNTS", "").strip().lower() not in OFF_WORDS
+    if approve_accounts and not admin_password:
+        log.warning("there is no admin page to approve accounts on: new accounts open without approval")
+        approve_accounts = False
     if static is None and os.environ.get("EXAMAPP_STATIC"):
         static = Path(os.environ["EXAMAPP_STATIC"])
+    if client_ip_header is None:
+        client_ip_header = os.environ.get("EXAMAPP_CLIENT_IP_HEADER", "")
+    if pricing is None:
+        pricing = Pricing(
+            free_tests=_whole(os.environ.get("EXAMAPP_FREE_TESTS"), 2),
+            price=_whole(os.environ.get("EXAMAPP_TEST_PRICE"), 10),
+            providers=providers_from_settings(),
+        )
 
     engine, sessions = open_database(database)
     if seed_dir is not None:
@@ -69,14 +114,20 @@ def create_app(
     app = FastAPI(title="Exam app", lifespan=lifespan, docs_url=None, redoc_url=None, openapi_url=None)
     app.state.sessions = sessions
     app.state.admin_password = admin_password
+    app.state.admin_user = admin_user.strip().lower()
+    app.state.approval = approve_accounts
+    app.state.client_ip_header = client_ip_header.strip().lower()
+    app.state.pricing = pricing
     app.state.login_brake = LoginBrake()
     # Phone networks in Nepal put thousands of people behind one address, so these are loose:
     # they stop a script, not a classroom.
     app.state.guest_throttle = Throttle(limit=300, window=3600)
     app.state.signup_throttle = Throttle(limit=40, window=3600)
+    app.state.login_throttle = Throttle(limit=120, window=15 * 60)  # every try from one address, right or wrong
     app.state.admin_throttle = Throttle(limit=5, window=15 * 60)
 
     extra = [origin.strip() for origin in os.environ.get("EXAMAPP_CORS_ORIGINS", "").split(",") if origin.strip()]
+    app.state.origins = set(APP_ORIGINS + DEV_ORIGINS + extra)
     app.add_middleware(
         CORSMiddleware,
         allow_origins=APP_ORIGINS + DEV_ORIGINS + extra,
@@ -84,6 +135,23 @@ def create_app(
         allow_headers=["Authorization", "Content-Type", "X-Admin-Token"],
         max_age=86400,
     )
+    # Added last, so they meet a request first: the size cap, then (outermost) the security headers.
+    def signed_in_admin(scope: dict) -> bool:
+        if not admin_password or not scope["path"].startswith("/api/admin/"):
+            return False
+        token = dict(scope["headers"]).get(b"x-admin-token", b"").decode("latin1")
+        return admin_token_valid(token, admin_password)
+
+    app.add_middleware(BodyLimit, limit=MAX_BODY, roomy=signed_in_admin, roomy_limit=MAX_ADMIN_BODY)
+    app.add_middleware(SecurityHeaders)
+
+    @app.exception_handler(Busy)
+    async def busy(_request: Request, _error: Busy) -> JSONResponse:
+        return JSONResponse(
+            status_code=503,
+            content={"detail": "The server is busy just now. Try again in a moment."},
+            headers={"Retry-After": "5"},
+        )
 
     @app.exception_handler(RequestValidationError)
     async def not_understood(_request: Request, error: RequestValidationError) -> JSONResponse:
@@ -103,9 +171,16 @@ def create_app(
             body["build"] = commit[:7]
         return body
 
+    @app.get("/api/address")
+    def address(request: Request) -> dict:
+        """The address the limits count this visitor by. It lets a deploy be checked from outside:
+        it must be the visitor's own address, whatever headers the visitor sends."""
+        return {"address": client_ip(request)}
+
     app.include_router(routes_auth.router)
     app.include_router(routes_study.router)
     app.include_router(routes_tests.router)
+    app.include_router(routes_billing.router)
     app.include_router(routes_admin.router)
     app.include_router(routes_admin.guarded)
     serve_site(app, static)  # last: it answers every address the API has not claimed

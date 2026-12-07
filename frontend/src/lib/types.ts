@@ -104,6 +104,32 @@ export type Leaderboard = {
   you: { score: number; rank: number } | null;
 };
 
+/** A request for an account, where the admin approves new accounts: see backend/app/approval.py. */
+export type AccountRequest = {
+  id: number;
+  name: string;
+  email: string;
+  status: "pending" | "approved" | "rejected";
+  asked_at: number;
+  decided_at: number | null;
+};
+export type RequestState = { approval: boolean; request: AccountRequest | null };
+
+/** What a mock test costs this person: see backend/app/billing.py. */
+export type Billing = {
+  open: boolean; // mock tests are free for everyone, no account needed
+  account: boolean;
+  waiting: boolean; // a guest whose request for an account the admin has not decided yet
+  free_tests: number;
+  free_left: number;
+  credits: number; // paid tests not used yet
+  price: number;
+  currency: string;
+  can_start: boolean;
+  providers: { name: string; label: string }[];
+};
+export type Order = { reference: string; provider: string; amount: number; tests: number; pay: { url: string; fields?: Record<string, string> } };
+
 export type AdminQuestion = {
   id: number;
   subject: string;
@@ -121,6 +147,8 @@ export type AdminOverview = {
   people: { total: number; accounts: number; active_today: number; new_this_week: number };
   answers: number;
   tests_taken: number;
+  approval: { on: boolean; waiting: number };
+  billing: { free_used: number; paid_used: number; unused: number; granted: number; payments: number; rupees: number };
   tracks: {
     slug: string;
     name: string;

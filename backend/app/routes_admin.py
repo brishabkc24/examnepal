@@ -10,15 +10,18 @@ import hmac
 import time
 from typing import Literal
 
-from fastapi import APIRouter, Depends, HTTPException, Query, Request
+from fastapi import APIRouter, Depends, HTTPException, Path, Query, Request
 from pydantic import BaseModel, Field
 from sqlalchemy import func, select
+from sqlalchemy.exc import IntegrityError
 from sqlalchemy.orm import Session
 
-from .accounts import admin_token
+from .accounts import AccountError, admin_token, clean_email
+from .approval import RequestError, approve, reject, request_json, waiting_count
+from .billing import add_tests, allowance
 from .catalog import QuestionError, add_questions, clean_question, question_uid, subjects_of
 from .deps import client_ip, get_db, require_admin
-from .models import Attempt, Question, Response, Subject, Test, Track, User
+from .models import AccountRequest, Attempt, Payment, Question, Response, Subject, Test, Track, User, Wallet, WalletEntry
 from .routes_study import pool_sizes
 
 router = APIRouter(prefix="/api/admin")
@@ -27,15 +30,24 @@ guarded = APIRouter(prefix="/api/admin", dependencies=[Depends(require_admin)])
 DAY = 86400
 PAGE_SIZE = 25
 MAX_IMPORT = 2000
+MAX_LISTED = 200  # requests shown at once; the rest appear as these are decided
+MAX_ID = 2**31 - 1
 
 
 class LoginBody(BaseModel):
-    password: str
+    username: str = Field(default="", max_length=100)
+    password: str = Field(max_length=500)
 
 
 class QuestionBody(BaseModel):
     track: str
     question: dict
+
+
+class GrantBody(BaseModel):
+    email: str
+    tests: int = Field(ge=1, le=1000)
+    note: str = Field(default="", max_length=200)
 
 
 class ImportBody(BaseModel):
@@ -68,23 +80,29 @@ def admin_question_json(question: Question, subject_slug: str) -> dict:
 
 @router.get("/status")
 def status(request: Request) -> dict:
-    return {"enabled": bool(request.app.state.admin_password)}
+    state = request.app.state
+    return {"enabled": bool(state.admin_password), "username": bool(state.admin_password and state.admin_user)}
 
 
 @router.post("/login")
 def login(body: LoginBody, request: Request) -> dict:
     password = request.app.state.admin_password
+    username = request.app.state.admin_user
     if not password:
         raise HTTPException(status_code=404, detail="The admin page is switched off.")
     if not request.app.state.admin_throttle.allow(client_ip(request)):
         raise HTTPException(status_code=429, detail="Too many tries. Wait a quarter of an hour.")
-    if not hmac.compare_digest(body.password.encode(), password.encode()):
-        raise HTTPException(status_code=401, detail="That is not the admin password.")
+    # Both are always compared, so the time taken does not say which one was wrong.
+    right_password = hmac.compare_digest(body.password.encode(), password.encode())
+    right_name = not username or hmac.compare_digest(body.username.strip().lower().encode(), username.encode())
+    if not (right_password and right_name):
+        wrong = "Wrong admin username or password." if username else "That is not the admin password."
+        raise HTTPException(status_code=401, detail=wrong)
     return {"token": admin_token(password)}
 
 
 @guarded.get("/overview")
-def overview(db: Session = Depends(get_db)) -> dict:
+def overview(request: Request, db: Session = Depends(get_db)) -> dict:
     now = time.time()
     count = lambda query: db.scalar(query) or 0  # noqa: E731
     people = select(func.count()).select_from(User)
@@ -140,6 +158,15 @@ def overview(db: Session = Depends(get_db)) -> dict:
             "active_today": count(people.where(User.seen_at > now - DAY)),
             "new_this_week": count(people.where(User.created_at > now - 7 * DAY)),
         },
+        "billing": {
+            "free_used": count(select(func.coalesce(func.sum(Wallet.free_used), 0))),
+            "paid_used": count(select(func.count()).select_from(WalletEntry).where(WalletEntry.kind == "paid")),
+            "unused": count(select(func.coalesce(func.sum(Wallet.credits), 0))),
+            "granted": count(select(func.coalesce(func.sum(WalletEntry.tests), 0)).where(WalletEntry.kind == "grant")),
+            "payments": count(select(func.count()).select_from(Payment).where(Payment.status == "paid")),
+            "rupees": count(select(func.coalesce(func.sum(Payment.amount), 0)).where(Payment.status == "paid")),
+        },
+        "approval": {"on": request.app.state.approval, "waiting": waiting_count(db)},
         "answers": count(select(func.count()).select_from(Response)),
         "tests_taken": count(select(func.count()).select_from(Attempt).where(Attempt.submitted_at.is_not(None))),
         "tracks": tracks,
@@ -234,6 +261,70 @@ def restore_question(question_id: int, db: Session = Depends(get_db)) -> dict:
     question.active = True
     db.commit()
     return {"active": True}
+
+
+def _request(db: Session, request_id: int) -> AccountRequest:
+    asked = db.get(AccountRequest, request_id)
+    if asked is None:
+        raise HTTPException(status_code=404, detail="There is no such request.")
+    return asked
+
+
+@guarded.get("/requests")
+def account_requests(db: Session = Depends(get_db)) -> dict:
+    """The people asking for an account, longest wait first, and those turned down lately."""
+
+    def listed(status: str, order) -> list[dict]:
+        rows = db.scalars(select(AccountRequest).where(AccountRequest.status == status).order_by(order).limit(MAX_LISTED))
+        return [request_json(row) for row in rows]
+
+    return {
+        "waiting": listed("pending", AccountRequest.created_at),
+        "turned_down": listed("rejected", AccountRequest.decided_at.desc()),
+        "waiting_total": waiting_count(db),
+    }
+
+
+@guarded.post("/requests/{request_id}/approve")
+def approve_request(request_id: int = Path(ge=1, le=MAX_ID), db: Session = Depends(get_db)) -> dict:
+    """Makes the account the person asked for. From now on they can log in."""
+    asked = _request(db, request_id)
+    try:
+        user = approve(db, asked)
+        db.commit()
+    except RequestError as error:
+        db.rollback()
+        raise HTTPException(status_code=409, detail=str(error)) from error
+    except IntegrityError as error:  # the same request approved twice at the same moment
+        db.rollback()
+        raise HTTPException(status_code=409, detail="There is already an account with this email.") from error
+    return {"approved": True, "name": user.name, "email": user.email}
+
+
+@guarded.post("/requests/{request_id}/reject")
+def reject_request(request_id: int = Path(ge=1, le=MAX_ID), db: Session = Depends(get_db)) -> dict:
+    asked = _request(db, request_id)
+    try:
+        reject(db, asked)
+    except RequestError as error:
+        raise HTTPException(status_code=409, detail=str(error)) from error
+    db.commit()
+    return {"approved": False, "name": asked.name, "email": asked.email}
+
+
+@guarded.post("/grant")
+def grant_tests(body: GrantBody, request: Request, db: Session = Depends(get_db)) -> dict:
+    """Gives an account some tests, for someone who paid by hand or is owed a favour."""
+    try:
+        email = clean_email(body.email)
+    except AccountError as error:
+        raise HTTPException(status_code=400, detail=str(error)) from error
+    user = db.scalar(select(User).where(User.email == email))
+    if user is None:
+        raise HTTPException(status_code=404, detail="There is no account with this email.")
+    add_tests(db, user.id, body.tests, "grant", body.note or "given by the admin")
+    db.commit()
+    return {"name": user.name, "email": user.email, "given": body.tests, "allowance": allowance(db, user, request.app.state.pricing)}
 
 
 @guarded.post("/import")

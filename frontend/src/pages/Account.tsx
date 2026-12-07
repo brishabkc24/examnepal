@@ -3,19 +3,39 @@
  * someone signed in sees their details and a way out.
  */
 
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import type { FormEvent } from "react";
-import { Link, useSearchParams } from "react-router-dom";
+import { Link, useNavigate, useSearchParams } from "react-router-dom";
 
 import { Skeleton } from "../components/States";
-import { api, logIn, logOut, messageOf, signUp } from "../lib/api";
+import { api, get, logIn, logOut, messageOf, signUp } from "../lib/api";
 import { APP_NAME } from "../lib/brand";
-import { useCatalog, useInstallPrompt, useSession, useTitle } from "../lib/hooks";
-import type { User } from "../lib/types";
+import { plural } from "../lib/format";
+import { useCatalog, useInstallPrompt, useLoad, useSession, useTitle } from "../lib/hooks";
+import type { AccountRequest, Billing, RequestState, User } from "../lib/types";
+
+const CHECK_EVERY_MS = 20_000; // how often a waiting request is looked at again
+
+/** The page someone was sent here from (a mock test), to go back to once they are signed in. */
+function useNext(): string {
+  const [search] = useSearchParams();
+  const wanted = search.get("next") ?? "";
+  return wanted.startsWith("/") && !wanted.startsWith("//") ? wanted : "";
+}
 
 export function Account() {
   const { user } = useSession();
+  const next = useNext();
+  const navigate = useNavigate();
+  const cameAsGuest = useRef(false);
   useTitle("Account");
+
+  useEffect(() => {
+    if (!user) return;
+    if (user.guest) cameAsGuest.current = true;
+    else if (cameAsGuest.current && next) navigate(next, { replace: true }); // signed in, or approved while waiting here
+  }, [user, next, navigate]);
+
   if (!user) return <Skeleton rows={4} />;
   return user.guest ? <GuestAccount /> : <MemberAccount user={user} />;
 }
@@ -37,9 +57,18 @@ function InstallRow() {
 }
 
 function GuestAccount() {
-  const { setUser } = useSession();
+  const { setUser, refresh } = useSession();
   const [search] = useSearchParams();
   const mode = search.get("have") === "account" ? "login" : "signup";
+  const next = useNext();
+  const keepNext = next ? `next=${encodeURIComponent(next)}` : "";
+  const terms = useLoad(() => get<Billing>("/api/billing"), []).data;
+  // Where the admin approves new accounts, signing up files a request and this device waits.
+  const asking = useLoad(() => get<RequestState>("/api/me/request"), []);
+  const approval = asking.data?.approval ?? false;
+  const asked = asking.data?.request ?? null;
+  const [again, setAgain] = useState(false);
+  const waiting = asked?.status === "pending" && mode === "signup" && !again;
   const [name, setName] = useState("");
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
@@ -51,29 +80,73 @@ function GuestAccount() {
     setBusy(true);
     setError(undefined);
     try {
-      setUser(mode === "signup" ? await signUp(name, email, password) : await logIn(email, password));
+      if (mode === "login") {
+        setUser(await logIn(email, password));
+        return;
+      }
+      const made = await signUp(name, email, password);
+      if ("user" in made) {
+        setUser(made.user);
+        return;
+      }
+      setPassword("");
+      setAgain(false);
+      setBusy(false);
+      asking.reload(); // no account yet: show the request as waiting
     } catch (problem) {
       setError(messageOf(problem));
       setBusy(false);
     }
   };
 
+  const reloadRequest = asking.reload;
+  useEffect(() => {
+    if (!waiting) return;
+    // Looks again now and then, so the page changes by itself when the admin approves.
+    const timer = window.setInterval(() => {
+      refresh();
+      reloadRequest();
+    }, CHECK_EVERY_MS);
+    return () => window.clearInterval(timer);
+  }, [waiting, refresh, reloadRequest]);
+
   return (
     <>
       <header className="head">
         <h1>Account</h1>
         <p className="lead">
-          You are using {APP_NAME} as a guest on this device. An account keeps your progress when you change phone.
+          {terms && !terms.open
+            ? `An account lets you sit mock tests, and your first ${plural(terms.free_tests, "test")} ${terms.free_tests === 1 ? "is" : "are"} free. It also keeps your progress when you change phone.`
+            : `You are using ${APP_NAME} as a guest on this device. An account keeps your progress when you change phone.`}
+          {approval && " Each new account is approved by the admin before it opens."}
         </p>
       </header>
+      {waiting && asked ? (
+        <Waiting
+          asked={asked}
+          onCheck={() => {
+            refresh();
+            asking.reload();
+          }}
+          onChange={() => setAgain(true)}
+          loginLink={`?have=account${keepNext && `&${keepNext}`}`}
+        />
+      ) : (
+        <>
       <nav className="tabs" aria-label="Sign up or log in">
-        <Link to="?" replace aria-current={mode === "signup" ? "page" : undefined}>
+        <Link to={`?${keepNext}`} replace aria-current={mode === "signup" ? "page" : undefined}>
           Sign up
         </Link>
-        <Link to="?have=account" replace aria-current={mode === "login" ? "page" : undefined}>
+        <Link to={`?have=account${keepNext && `&${keepNext}`}`} replace aria-current={mode === "login" ? "page" : undefined}>
           Log in
         </Link>
       </nav>
+      {mode === "signup" && asked?.status === "rejected" && (
+        <p className="pass request__note" role="status">
+          <span className="pass__title">Your request was not approved</span>
+          <span className="pass__text">The request for {asked.email} was turned down. You can ask again below.</span>
+        </p>
+      )}
       <section className="account" aria-label={mode === "signup" ? "Sign up" : "Log in"}>
         <form key={mode} className="form account__form" onSubmit={(event) => void submit(event)} noValidate>
           {mode === "signup" && (
@@ -107,13 +180,46 @@ function GuestAccount() {
           </div>
           <div>
             <button type="submit" className="btn btn--block" disabled={busy} aria-busy={busy}>
-              {mode === "signup" ? "Create my account" : "Log in"}
+              {mode === "login" ? "Log in" : approval ? "Ask for my account" : "Create my account"}
             </button>
           </div>
         </form>
       </section>
+        </>
+      )}
       <InstallRow />
     </>
+  );
+}
+
+type WaitingProps = { asked: AccountRequest; onCheck: () => void; onChange: () => void; loginLink: string };
+
+/** Shown in place of the forms while a request for an account waits for the admin. */
+function Waiting({ asked, onCheck, onChange, loginLink }: WaitingProps) {
+  return (
+    <section className="account request" aria-label="Your request">
+      <div className="pass" role="status">
+        <span className="pass__title">Waiting for the admin's approval</span>
+        <span className="pass__text">
+          Your request for an account is in: {asked.name}, {asked.email}.
+        </span>
+      </div>
+      <p className="ui muted">
+        When it is approved, this device is signed in by itself. On any other device, log in with this email and the
+        password you chose. You can go on practising while you wait.
+      </p>
+      <div className="head__actions">
+        <button type="button" className="btn" onClick={onCheck}>
+          Check again
+        </button>
+        <button type="button" className="btn btn--quiet" onClick={onChange}>
+          Use another email
+        </button>
+      </div>
+      <p className="ui muted">
+        Already have an account? <Link to={loginLink} replace>Log in</Link>
+      </p>
+    </section>
   );
 }
 
@@ -124,6 +230,7 @@ function MemberAccount({ user }: { user: User }) {
   const [track, setTrack] = useState(user.track ?? "");
   const [busy, setBusy] = useState(false);
   const [note, setNote] = useState<{ text: string; error: boolean }>();
+  const terms = useLoad(() => get<Billing>("/api/billing"), []).data;
 
   const save = async (event: FormEvent) => {
     event.preventDefault();
@@ -185,6 +292,27 @@ function MemberAccount({ user }: { user: User }) {
           </div>
         </form>
       </section>
+      {terms && !terms.open && (
+        <section className="opens account__tests">
+          <h2>Mock tests</h2>
+          <dl className="wallet">
+            <div>
+              <dt>Free tests left</dt>
+              <dd>
+                {terms.free_left} of {terms.free_tests}
+              </dd>
+            </div>
+            <div>
+              <dt>Paid tests to use</dt>
+              <dd>{terms.credits}</dd>
+            </div>
+          </dl>
+          <p className="ui muted">
+            After the free tests, each mock test costs Rs {terms.price}. Practice is always free.
+            {terms.providers.length === 0 && " Online payment opens soon."}
+          </p>
+        </section>
+      )}
       <InstallRow />
       <section className="opens account__leave">
         <h2>Log out</h2>

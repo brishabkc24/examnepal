@@ -6,6 +6,7 @@ from __future__ import annotations
 import time
 
 from fastapi import APIRouter, Depends, HTTPException, Request
+from fastapi.responses import JSONResponse
 from pydantic import BaseModel
 from sqlalchemy import delete, select, update
 from sqlalchemy.exc import IntegrityError
@@ -22,8 +23,19 @@ from .accounts import (
     new_session_token,
     session_key,
 )
+from .approval import (
+    TURNED_DOWN,
+    WAITING,
+    RequestError,
+    check_may_ask,
+    file_request,
+    forget_requests,
+    request_for_email,
+    request_json,
+    request_of_guest,
+)
 from .deps import bearer_token, client_ip, current_user, get_db, optional_user
-from .models import Attempt, AuthSession, Bookmark, Response, Track, User
+from .models import AccountRequest, Attempt, AuthSession, Bookmark, Response, Track, User
 
 router = APIRouter(prefix="/api")
 
@@ -75,6 +87,8 @@ def merge_guest(db: Session, guest: User, into: User) -> None:
     if into.track is None:
         into.track = guest.track
     db.execute(delete(AuthSession).where(AuthSession.user_id == guest.id))
+    # A request this guest made stays, but no longer points at a person who is about to go.
+    db.execute(update(AccountRequest).where(AccountRequest.guest_id == guest.id).values(guest_id=None))
     db.flush()
     db.delete(guest)
 
@@ -97,7 +111,7 @@ def signup(
     request: Request,
     db: Session = Depends(get_db),
     me: User | None = Depends(optional_user),
-) -> dict:
+):
     try:
         name = clean_name(body.name)
         email = clean_email(body.email)
@@ -109,7 +123,23 @@ def signup(
     if db.scalar(select(User.id).where(User.email == email)) is not None:
         raise HTTPException(status_code=409, detail="There is already an account with this email. Log in instead.")
 
-    if me is not None and me.email is None:
+    asker = me if me is not None and me.email is None else None
+    if request.app.state.approval:
+        # No account yet: the admin approves it first. The person stays a guest until then.
+        try:
+            check_may_ask(db, email)
+            asked = file_request(db, name, email, hash_password(password), asker)
+        except RequestError as error:
+            db.rollback()
+            raise HTTPException(status_code=409, detail=str(error)) from error
+        except IntegrityError as error:  # two requests for one email at the same moment
+            db.rollback()
+            raise HTTPException(status_code=409, detail="A request for this email is already waiting for approval.") from error
+        db.commit()
+        return JSONResponse(status_code=202, content={"pending": True, "request": request_json(asked)})
+
+    forget_requests(db, email)
+    if asker is not None:
         user = me  # a guest signing up keeps their progress
         token = bearer_token(request)
     else:
@@ -146,11 +176,21 @@ def login(
     if wait:
         minutes = max(1, round(wait / 60))
         raise HTTPException(status_code=429, detail=f"Too many wrong passwords. Try again in {minutes} min.")
+    # The brake above is per email; this one is per address, so one password cannot be tried on many emails.
+    if not request.app.state.login_throttle.allow(client_ip(request)):
+        raise HTTPException(status_code=429, detail="Too many logins from this network. Try again in a while.")
     user = db.scalar(select(User).where(User.email == email))
-    if not check_password(body.password, user.password_hash if user else _NOBODY) or user is None:
+    asked = request_for_email(db, email) if user is None else None
+    if asked is not None and asked.status == "approved":
+        asked = None
+    stored = user.password_hash if user else asked.password_hash if asked else _NOBODY
+    if not check_password(body.password, stored) or (user is None and asked is None):
         brake.failed(email)
         raise HTTPException(status_code=401, detail="Wrong email or password.")
     brake.succeeded(email)
+    if user is None:
+        # The right password for an account the admin has not approved: say so, sign nobody in.
+        raise HTTPException(status_code=403, detail=WAITING if asked.status == "pending" else TURNED_DOWN)
     if me is not None and me.email is None and me.id != user.id:
         merge_guest(db, me, user)
     token = start_session(db, user)
@@ -170,6 +210,13 @@ def logout(request: Request, db: Session = Depends(get_db)) -> dict:
 @router.get("/me")
 def me(user: User = Depends(current_user)) -> dict:
     return {"user": user_json(user)}
+
+
+@router.get("/me/request")
+def my_request(request: Request, user: User = Depends(current_user), db: Session = Depends(get_db)) -> dict:
+    """Whether new accounts wait for approval, and the request made from this device, if any."""
+    asked = request_of_guest(db, user) if user.email is None else None
+    return {"approval": request.app.state.approval, "request": request_json(asked) if asked else None}
 
 
 @router.patch("/me")

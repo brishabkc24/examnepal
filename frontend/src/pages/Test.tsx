@@ -16,11 +16,11 @@ import { CountText, CountUp, ExamGlyph, GoIcon, confetti, examOfTest } from "../
 import { Explanation, QuestionBlock, SaveButton } from "../components/QuestionBlock";
 import { ResultHero } from "../components/ResultHero";
 import { Bar, Empty, ErrorNote, Load, Skeleton } from "../components/States";
-import { ApiError, api, get, messageOf, saveSheetOnLeave } from "../lib/api";
+import { ApiError, api, buyTests, get, messageOf, saveSheetOnLeave } from "../lib/api";
 import { clock, dayMonth, marks, negativeRule, plural } from "../lib/format";
 import { useCatalog, useLoad, useTitle } from "../lib/hooks";
 import { optionOrder } from "../lib/shuffle";
-import type { Attempt, AttemptRow, FinishedAttempt, Leaderboard, RunningAttempt, TestInfo } from "../lib/types";
+import type { Attempt, AttemptRow, Billing, FinishedAttempt, Leaderboard, RunningAttempt, TestInfo } from "../lib/types";
 
 const IN_ORDER = [0, 1, 2, 3];
 
@@ -51,6 +51,12 @@ function Intro({ test, trackSlug, trackName }: { test: TestInfo; trackSlug: stri
   const board = useLoad(() => get<Leaderboard>(`/api/tests/${test.slug}/leaderboard`), [test.slug]);
   const attempts = useLoad(() => get<{ attempts: AttemptRow[] }>("/api/attempts"), []);
   const running = attempts.data?.attempts.find((row) => row.state === "running" && row.slug === test.slug);
+  const billing = useLoad(() => get<Billing>("/api/billing"), []);
+  const terms = billing.data;
+  // A test already under way is carried on with whatever the wallet holds. Otherwise a guest
+  // is asked to sign up, and someone with no tests left is shown the price.
+  const gate = running || !terms || terms.open ? null : !terms.account ? "account" : !terms.can_start ? "pay" : null;
+  const here = `/test/${test.slug}`;
   useTitle(test.name);
 
   const start = async () => {
@@ -59,6 +65,19 @@ function Intro({ test, trackSlug, trackName }: { test: TestInfo; trackSlug: stri
     try {
       const attempt = await api<RunningAttempt>("POST", `/api/tests/${test.slug}/start`);
       navigate(`/attempt/${attempt.id}`);
+    } catch (problem) {
+      // 403: an account is needed. 402: the wallet is empty. The panel below says so, once reloaded.
+      if (problem instanceof ApiError && (problem.status === 402 || problem.status === 403)) billing.reload();
+      else setError(messageOf(problem));
+      setStarting(false);
+    }
+  };
+
+  const buy = async (provider: string) => {
+    setStarting(true);
+    setError(undefined);
+    try {
+      await buyTests(1, provider, here);
     } catch (problem) {
       setError(messageOf(problem));
       setStarting(false);
@@ -122,11 +141,64 @@ function Intro({ test, trackSlug, trackName }: { test: TestInfo; trackSlug: stri
             When the time is up the paper is marked as it stands.
           </li>
         </ul>
+        {gate === "account" && terms && (
+          <div className="pass" role="note">
+            <p className="pass__title">{terms.waiting ? "Your account is waiting for approval" : "Create a free account to sit this test"}</p>
+            <p className="pass__text">
+              {terms.waiting
+                ? "You can sit this test as soon as the admin approves your account. Practice is open meanwhile."
+                : `Your first ${plural(terms.free_tests, "mock test")} ${terms.free_tests === 1 ? "is" : "are"} free. Practice stays free, with or without an account.`}
+            </p>
+          </div>
+        )}
+        {gate === "pay" && terms && (
+          <div className="pass" role="note">
+            <p className="pass__title">
+              {terms.free_tests > 0 ? `You have used your ${plural(terms.free_tests, "free test")}` : "This test is paid"}
+            </p>
+            <p className="pass__text">
+              Each mock test now costs Rs {terms.price}. Practice is still free.
+              {terms.providers.length === 0 && " Online payment opens soon."}
+            </p>
+          </div>
+        )}
+        {!gate && terms && !terms.open && !running && (
+          <p className="pass pass--quiet" role="note">
+            {terms.free_left > 0
+              ? `Free test ${terms.free_tests - terms.free_left + 1} of ${terms.free_tests}. Starting uses it.`
+              : `You have ${plural(terms.credits, "paid test")}. Starting uses one.`}
+          </p>
+        )}
         <div className="paper__actions">
-          <button type="button" className="btn paper__start" onClick={() => void start()} disabled={starting} aria-busy={starting}>
-            {running ? `Carry on, ${clock(running.seconds_left)} left` : "Start the test"}
-            <GoIcon />
-          </button>
+          {gate === "account" ? (
+            <>
+              <Link className="btn paper__start" to={`/account?next=${encodeURIComponent(here)}`}>
+                {terms?.waiting ? "See my request" : "Create a free account"}
+                <GoIcon />
+              </Link>
+              <Link className="linkbtn" to={`/account?have=account&next=${encodeURIComponent(here)}`}>
+                I have an account
+              </Link>
+            </>
+          ) : gate === "pay" && terms ? (
+            terms.providers.length ? (
+              terms.providers.map((provider) => (
+                <button key={provider.name} type="button" className="btn paper__start" onClick={() => void buy(provider.name)} disabled={starting} aria-busy={starting}>
+                  Pay Rs {terms.price} with {provider.label}
+                  <GoIcon />
+                </button>
+              ))
+            ) : (
+              <button type="button" className="btn paper__start" disabled>
+                Pay Rs {terms.price}, opening soon
+              </button>
+            )
+          ) : (
+            <button type="button" className="btn paper__start" onClick={() => void start()} disabled={starting || (!running && !terms)} aria-busy={starting}>
+              {running ? `Carry on, ${clock(running.seconds_left)} left` : "Start the test"}
+              <GoIcon />
+            </button>
+          )}
           <Link className="linkbtn" to={`/exam/${trackSlug}`}>
             Back to {trackName}
           </Link>

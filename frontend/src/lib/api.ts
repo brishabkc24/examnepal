@@ -9,11 +9,12 @@
  * the pages live inside the app, so VITE_API_URL names the server.
  */
 
-import type { User } from "./types";
+import type { AccountRequest, Order, User } from "./types";
 
 const BASE = (import.meta.env.VITE_API_URL ?? "").replace(/\/$/, "");
 const TOKEN_KEY = "exam.token";
 const ADMIN_KEY = "exam.admin";
+const AFTER_PAYING_KEY = "exam.afterPaying";
 const OFFLINE = "No connection. Check your internet and try again.";
 
 export class ApiError extends Error {
@@ -102,11 +103,15 @@ export async function api<T>(method: string, path: string, body?: unknown): Prom
 export const get = <T,>(path: string) => api<T>("GET", path);
 
 type Signed = { token: string; user: User };
+type Asked = { pending: true; request: AccountRequest };
 
-export async function signUp(name: string, email: string, password: string): Promise<User> {
-  const signed = await api<Signed>("POST", "/api/auth/signup", { name, email, password });
-  setToken(signed.token);
-  return signed.user;
+/** Signs up. Where the admin approves new accounts there is no account yet, and the
+ * request that was filed comes back instead: the person stays a guest until it is approved. */
+export async function signUp(name: string, email: string, password: string): Promise<{ user: User } | { asked: AccountRequest }> {
+  const answer = await api<Signed | Asked>("POST", "/api/auth/signup", { name, email, password });
+  if ("pending" in answer) return { asked: answer.request };
+  setToken(answer.token);
+  return { user: answer.user };
 }
 
 export async function logIn(email: string, password: string): Promise<User> {
@@ -134,14 +139,47 @@ export function saveSheetOnLeave(attemptId: number, sheet: { answers: Record<str
   }).catch(() => undefined);
 }
 
+// ---------------------------------------------------------------- paying for tests
+
+/** Opens a payment for `tests` tests and sends the person to the gateway. `backTo` is the
+ * page to offer once the payment is confirmed. Does not return unless something fails. */
+export async function buyTests(tests: number, provider: string, backTo: string): Promise<void> {
+  const order = await api<Order>("POST", "/api/billing/checkout", { tests, provider });
+  keep(AFTER_PAYING_KEY, backTo, globalThis.sessionStorage);
+  if (order.pay.fields) {
+    // Some gateways want a form posted to them rather than a link followed.
+    const form = document.createElement("form");
+    form.method = "POST";
+    form.action = order.pay.url;
+    for (const [name, value] of Object.entries(order.pay.fields)) {
+      const input = document.createElement("input");
+      input.type = "hidden";
+      input.name = name;
+      input.value = value;
+      form.append(input);
+    }
+    document.body.append(form);
+    form.submit();
+  } else {
+    window.location.assign(order.pay.url);
+  }
+  await new Promise(() => undefined); // the page is leaving
+}
+
+/** The page to go back to after paying, if one was noted. Read once. */
+export function takeAfterPaying(): string | null {
+  const path = stored(AFTER_PAYING_KEY, globalThis.sessionStorage);
+  return path && path.startsWith("/") && !path.startsWith("//") ? path : null;
+}
+
 // ---------------------------------------------------------------- the admin page
 
 export function adminSignedIn(): boolean {
   return stored(ADMIN_KEY, globalThis.sessionStorage) !== null;
 }
 
-export async function adminLogIn(password: string): Promise<void> {
-  const made = await send<{ token: string }>("POST", "/api/admin/login", { password }, {});
+export async function adminLogIn(username: string, password: string): Promise<void> {
+  const made = await send<{ token: string }>("POST", "/api/admin/login", { username, password }, {});
   keep(ADMIN_KEY, made.token, globalThis.sessionStorage);
 }
 
@@ -159,7 +197,7 @@ export async function admin<T>(method: string, path: string, body?: unknown): Pr
   }
 }
 
-export const adminStatus = () => send<{ enabled: boolean }>("GET", "/api/admin/status", undefined, {});
+export const adminStatus = () => send<{ enabled: boolean; username: boolean }>("GET", "/api/admin/status", undefined, {});
 
 export function messageOf(error: unknown): string {
   return error instanceof Error ? error.message : "Something went wrong. Try again.";

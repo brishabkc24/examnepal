@@ -8,6 +8,7 @@ import { useEffect, useState } from "react";
 import type { FormEvent } from "react";
 import { Link, useSearchParams } from "react-router-dom";
 
+import { PasswordInput } from "../components/PasswordInput";
 import { withoutFigures } from "../components/Rich";
 import { Empty, ErrorNote, Load } from "../components/States";
 import { admin, adminLogIn, adminLogOut, adminSignedIn, adminStatus, messageOf } from "../lib/api";
@@ -88,11 +89,9 @@ function SignIn({ withName, onSignedIn }: { withName: boolean; onSignedIn: () =>
       )}
       <div className="field">
         <label htmlFor="admin-password">Admin password</label>
-        <input
-          className="input"
+        <PasswordInput
           id="admin-password"
           name="password"
-          type="password"
           autoComplete="current-password"
           required
           aria-describedby="admin-help"

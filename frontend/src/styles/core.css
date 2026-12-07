@@ -157,6 +157,20 @@ select.input {
 .input:disabled { opacity: 0.55; cursor: not-allowed; background-color: var(--color-paper-2); }
 @media (hover: hover) { .input:hover:not(:disabled):not(:focus) { border-color: color-mix(in oklab, var(--color-muted) 70%, white); } }
 @media (pointer: coarse) { .input { min-height: var(--control-touch); } }
+/* a password box and its eye */
+.reveal { position: relative; display: grid; min-width: 0; }
+.reveal .input { padding-right: var(--control); }
+.reveal .input::-ms-reveal, .reveal .input::-ms-clear { display: none; }
+.reveal__eye {
+  position: absolute; inset-block: 0; right: 0; display: grid; place-items: center;
+  width: var(--control); padding: 0; border: 0; border-radius: var(--radius-control);
+  background: none; color: var(--color-muted); cursor: pointer;
+  transition: color var(--dur-short) var(--ease-out);
+}
+.reveal__eye:focus-visible { outline: 3px solid var(--color-focus); outline-offset: -4px; }
+.reveal__eye[aria-pressed="true"] { color: var(--color-focus); }
+@media (hover: hover) { .reveal__eye:hover { color: var(--color-ink); } }
+@media (pointer: coarse) { .reveal .input { padding-right: var(--control-touch); } .reveal__eye { width: var(--control-touch); } }
 .help { min-height: 1lh; color: var(--color-muted); font: 500 var(--text-sm)/1.4 var(--font-body); }
 .help:empty { min-height: 0; }
 .help--error { color: var(--color-error); }

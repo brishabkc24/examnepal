@@ -74,6 +74,19 @@ export const FlagIcon = ({ filled = false }: { filled?: boolean }) => (
     <path d="M5 4h10l-2.5 3.5L15 11H5z" fill={filled ? "currentColor" : "none"} />
   </Icon>
 );
+export const EyeIcon = () => (
+  <Icon>
+    <path d="M2 10 6 5.5h8L18 10l-4 4.5H6z" />
+    <path d="M8.5 8.5h3v3h-3z" />
+  </Icon>
+);
+export const EyeOffIcon = () => (
+  <Icon>
+    <path d="M2 10 6 5.5h8L18 10l-4 4.5H6z" />
+    <path d="M8.5 8.5h3v3h-3z" />
+    <path d="M4 3 16 17" />
+  </Icon>
+);
 export const ClockIcon = () => (
   <Icon>
     <path d="M3 3h14v14H3z" />

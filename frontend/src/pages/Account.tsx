@@ -7,6 +7,7 @@ import { useEffect, useRef, useState } from "react";
 import type { FormEvent } from "react";
 import { Link, useNavigate, useSearchParams } from "react-router-dom";
 
+import { PasswordInput } from "../components/PasswordInput";
 import { Skeleton } from "../components/States";
 import { api, get, logIn, logOut, messageOf, signUp } from "../lib/api";
 import { APP_NAME } from "../lib/brand";
@@ -161,11 +162,9 @@ function GuestAccount() {
           </div>
           <div className="field">
             <label htmlFor="password">Password</label>
-            <input
-              className="input"
+            <PasswordInput
               id="password"
               name="password"
-              type="password"
               autoComplete={mode === "signup" ? "new-password" : "current-password"}
               minLength={8}
               required

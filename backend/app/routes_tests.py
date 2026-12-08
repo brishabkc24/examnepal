@@ -16,6 +16,7 @@ from sqlalchemy import func, select
 from sqlalchemy.orm import Session
 
 from .billing import NeedsAccount, NeedsPayment, charge, check_may_start
+from .board import board_json
 from .deps import current_user, get_db
 from .models import Attempt, Question, Response, Subject, Test, Track, User, WalletEntry
 from .routes_study import question_json, saved_ids, test_json
@@ -253,7 +254,8 @@ def start(slug: str, request: Request, user: User = Depends(current_user), db: S
     db.add(attempt)
     if paid_with:
         db.flush()
-        db.add(WalletEntry(user_id=user.id, kind=paid_with, tests=-1, attempt_id=attempt.id, note=test.slug))
+        used = 0 if paid_with == "pass" else -1  # a free pass leaves the wallet as it was
+        db.add(WalletEntry(user_id=user.id, kind=paid_with, tests=used, attempt_id=attempt.id, note=test.slug))
     db.commit()
     return running_json(db, attempt, test, now)
 
@@ -361,3 +363,12 @@ def leaderboard(slug: str, user: User = Depends(current_user), db: Session = Dep
             "rank": (db.scalar(select(func.count()).select_from(best).where(best.c.best > mine)) or 0) + 1,
         },
     }
+
+
+@router.get("/tracks/{slug}/board")
+def track_board(slug: str, user: User = Depends(current_user), db: Session = Depends(get_db)) -> dict:
+    """The exam's top scorers: of all time, of this week, and last week's winner (see board.py)."""
+    track = db.scalar(select(Track).where(Track.slug == slug))
+    if track is None:
+        raise HTTPException(status_code=404, detail="There is no such exam.")
+    return board_json(db, track.id, time.time(), user.id)

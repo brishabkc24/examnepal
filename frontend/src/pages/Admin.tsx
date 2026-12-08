@@ -12,9 +12,9 @@ import { PasswordInput } from "../components/PasswordInput";
 import { withoutFigures } from "../components/Rich";
 import { Empty, ErrorNote, Load } from "../components/States";
 import { admin, adminLogIn, adminLogOut, adminSignedIn, adminStatus, messageOf } from "../lib/api";
-import { LETTERS, dayMonth, plural } from "../lib/format";
+import { LETTERS, dayMonth, percent, plural } from "../lib/format";
 import { useLoad, useTitle } from "../lib/hooks";
-import type { AccountRequest, AdminOverview, AdminQuestion } from "../lib/types";
+import type { AccountRequest, AdminOverview, AdminQuestion, Winner } from "../lib/types";
 
 type TrackInfo = AdminOverview["tracks"][number];
 const VIEWS = [
@@ -166,11 +166,12 @@ function Desk({ onSignedOut }: { onSignedOut: () => void }) {
 
 type Requests = { waiting: AccountRequest[]; turned_down: AccountRequest[]; waiting_total: number };
 
-/** The people asking for an account. Approving makes the account; nothing else does. */
+/** The people asking for an account, and the switch that lets new accounts in without asking. */
 function Accounts({ on, onDecided }: { on: boolean; onDecided: () => void }) {
   const [round, setRound] = useState(0);
   const list = useLoad(() => admin<Requests>("GET", "/requests"), [round]);
   const [deciding, setDeciding] = useState<number>();
+  const [switching, setSwitching] = useState(false);
   const [note, setNote] = useState<{ text: string; error: boolean }>();
 
   const decide = async (asked: AccountRequest, verdict: "approve" | "reject") => {
@@ -188,6 +189,24 @@ function Accounts({ on, onDecided }: { on: boolean; onDecided: () => void }) {
       setDeciding(undefined);
       setRound((n) => n + 1);
       onDecided(); // the count on the tab
+    }
+  };
+
+  /** Auto-accept on is approval off, and the other way round. */
+  const setAuto = async (auto: boolean) => {
+    setSwitching(true);
+    setNote(undefined);
+    try {
+      await admin("POST", "/approval", { on: !auto });
+      setNote({
+        text: auto ? "New accounts are now accepted automatically." : "New accounts now wait for your approval.",
+        error: false,
+      });
+    } catch (problem) {
+      setNote({ text: messageOf(problem), error: true });
+    } finally {
+      setSwitching(false);
+      onDecided(); // reads the switch again from the server
     }
   };
 
@@ -229,12 +248,27 @@ function Accounts({ on, onDecided }: { on: boolean; onDecided: () => void }) {
 
   return (
     <>
-      {!on && (
-        <p className="pass request__note" role="status">
-          <span className="pass__title">Approval is switched off</span>
-          <span className="pass__text">New accounts open as soon as someone signs up. Remove EXAMAPP_APPROVE_ACCOUNTS=off on the server to check each one here first.</span>
-        </p>
-      )}
+      <div className="admin-card switchrow">
+        <div>
+          <h2 id="auto-accept">Accept new accounts automatically</h2>
+          <p>
+            {on
+              ? "Off: each sign-up waits below until you approve it."
+              : "On: anyone who signs up gets their account at once, without waiting for you."}
+          </p>
+        </div>
+        <button
+          type="button"
+          className="switch"
+          role="switch"
+          aria-checked={!on}
+          aria-labelledby="auto-accept"
+          disabled={switching}
+          onClick={() => void setAuto(on)}
+        >
+          <span className="switch__knob" />
+        </button>
+      </div>
       <p className={note?.error ? "help help--error request__said" : "help request__said"} role="status">
         {note?.text ?? ""}
       </p>
@@ -251,7 +285,7 @@ function Accounts({ on, onDecided }: { on: boolean; onDecided: () => void }) {
                   )}
                 </>
               ) : (
-                <Empty title="Nobody is waiting.">{on ? "A new sign-up appears here for you to approve." : ""}</Empty>
+                <Empty title="Nobody is waiting.">{on ? "A new sign-up appears here for you to approve." : "New accounts are accepted automatically."}</Empty>
               )}
             </section>
             {data.turned_down.length > 0 && (
@@ -267,7 +301,22 @@ function Accounts({ on, onDecided }: { on: boolean; onDecided: () => void }) {
   );
 }
 
+/** A leader in a table cell: who, how to reach them, and the paper that put them there. */
+function leader(who: Winner | null) {
+  if (!who) return <span className="muted">Nobody yet</span>;
+  return (
+    <>
+      {who.name}
+      <small className="winner__more request__email">{who.email}</small>
+      <small className="winner__more">
+        {percent(who.score, who.max)} in {who.test}
+      </small>
+    </>
+  );
+}
+
 function Overview({ data }: { data: AdminOverview }) {
+  const scored = data.tracks.filter((track) => track.scorers.tests.length > 0);
   return (
     <>
       {data.approval.waiting > 0 && (
@@ -318,6 +367,35 @@ function Overview({ data }: { data: AdminOverview }) {
         </dl>
         <GiveTests />
       </section>
+      {scored.length > 0 && (
+        <section className="opens">
+          <h2>Best scorers</h2>
+          <p>Only full mock tests count. The week’s best scorer in each exam is given free mock tests automatically when the week ends on Saturday night.</p>
+          <div className="table-wrap">
+            <table className="table">
+              <thead>
+                <tr>
+                  <th>Exam</th>
+                  <th>Leading this week</th>
+                  <th>Won last week</th>
+                </tr>
+              </thead>
+              <tbody>
+                {scored.map((track) => (
+                  <tr key={track.slug}>
+                    <td className="table__main">{track.name}</td>
+                    <td>{leader(track.scorers.this_week)}</td>
+                    <td>
+                      {leader(track.scorers.last_week)}
+                      {track.scorers.last_week && <small className="winner__more">Free pass until {dayMonth(track.scorers.pass_until - 1)}</small>}
+                    </td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        </section>
+      )}
       {data.tracks.map((track) => (
         <section className="opens" key={track.slug}>
           <h2>{track.name}</h2>

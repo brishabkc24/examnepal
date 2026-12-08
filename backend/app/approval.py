@@ -1,11 +1,16 @@
 """New accounts that wait for the admin.
 
-While approval is on (EXAMAPP_APPROVE_ACCOUNTS, on by default), signing up does not make
-an account: it files a request. The admin sees the requests on the admin page and
+While approval is on, signing up does not make an account: it files a request. The admin sees the requests on the admin page and
 approves or turns down each one. Approving is what makes the account; until then the
 person stays a guest and can practise, but cannot log in or sit a mock test.
 
 Accounts that existed before approval was switched on are not touched.
+
+Approval is on to begin with (EXAMAPP_APPROVE_ACCOUNTS=off starts it off). The admin can
+switch it from the admin page at any time: "accept new accounts automatically" is
+approval off. What the admin chose is kept in the database and wins over the setting
+from then on. Requests already waiting when approval is switched off stay on the
+admin's list, to be decided by hand.
 """
 
 from __future__ import annotations
@@ -15,12 +20,32 @@ import time
 from sqlalchemy import delete, func, select
 from sqlalchemy.orm import Session
 
-from .models import AccountRequest, User
+from .models import AccountRequest, Setting, User
 
 MAX_WAITING = 2000  # requests that may wait at once, so the admin's list cannot be flooded
 
 WAITING = "Your account is waiting for the admin's approval. Try again a little later."
 TURNED_DOWN = "Your request for an account was not approved. You can ask again from Sign up."
+
+
+SWITCH = "approve_accounts"  # the key of the admin's choice in the settings table
+
+
+def is_on(app, db: Session) -> bool:
+    """Do new accounts wait for the admin just now?"""
+    if not app.state.can_approve:
+        return False  # no admin page, so nobody could approve
+    chosen = db.get(Setting, SWITCH)
+    return app.state.approval if chosen is None else chosen.value == "on"
+
+
+def switch(db: Session, on: bool) -> None:
+    chosen = db.get(Setting, SWITCH)
+    if chosen is None:
+        chosen = Setting(key=SWITCH)
+        db.add(chosen)
+    chosen.value = "on" if on else "off"
+    db.flush()
 
 
 class RequestError(Exception):

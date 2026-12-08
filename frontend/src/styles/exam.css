@@ -167,3 +167,24 @@
 @media (prefers-reduced-motion: reduce) {
   .banner::after, .exam-band__orbit, .exam-band__bubble, .banner > .glyph--big { animation: none; }
 }
+
+/* ------------------------------------------------------------ top scorers */
+
+.pass.scorers__prize { position: relative; margin-top: var(--space-md); padding-left: calc(var(--space-md) + 44px + var(--space-sm)); background: color-mix(in oklab, var(--color-gold) 16%, white); box-shadow: inset 0 0 0 1.5px color-mix(in oklab, var(--color-gold) 55%, transparent); }
+.scorers__prize .pass__text { max-width: 60ch; }
+.scorers__cup { position: absolute; left: var(--space-md); top: var(--space-md); display: grid; place-items: center; width: 44px; height: 44px; border-radius: 14px; background: color-mix(in oklab, var(--color-gold) 45%, white); color: oklch(40% 0.1 75); animation: pop-in 600ms 200ms var(--ease-snap) both; }
+.scorers__cup .icon { width: 24px; height: 24px; }
+.seg { display: inline-flex; gap: var(--space-3xs); margin-top: var(--space-md); padding: var(--space-2xs); border-radius: var(--radius-pill); background: var(--color-paper-2); box-shadow: inset 0 1px 2px oklch(22% 0.06 285 / 0.06); }
+.seg > button { min-height: 40px; padding: 0 var(--space-md); border: 0; border-radius: var(--radius-pill); background: none; color: var(--color-muted); font-size: var(--text-sm); cursor: pointer; transition: color var(--dur-short) var(--ease-out), background-color var(--dur-short) var(--ease-out); }
+.seg > button[aria-pressed="true"] { background: var(--color-card); color: var(--color-ink); box-shadow: 0 1px 2px oklch(22% 0.06 285 / 0.08), 0 6px 16px -8px oklch(35% 0.12 285 / 0.3); }
+.seg > button:focus-visible { outline: 3px solid var(--color-focus); outline-offset: -3px; }
+@media (hover: hover) { .seg > button:hover:not([aria-pressed="true"]) { color: var(--color-ink); } }
+@media (pointer: coarse) { .seg > button { min-height: 44px; } }
+.scorers__board { margin-top: var(--space-sm); }
+.scorers__test { display: block; margin-top: 2px; color: var(--color-muted); font-weight: 500; font-variant-numeric: lining-nums tabular-nums; }
+.scorers__none { margin-top: var(--space-sm); padding: var(--space-lg) var(--space-md); border: 1.5px dashed var(--color-rule-2); border-radius: 16px; color: var(--color-muted); font-size: var(--text-sm); text-align: center; animation: fade var(--dur-short) var(--ease-out) both; }
+.scorers__last { margin-top: var(--space-sm); }
+.scorers__last strong { color: var(--color-ink); }
+@media (max-width: 30rem) {
+  .pass.scorers__prize { padding-left: var(--space-md); padding-top: calc(var(--space-md) + 44px + var(--space-xs)); }
+}

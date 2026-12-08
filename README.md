@@ -25,8 +25,13 @@ Android project's `strings.xml`. The Android app id is `app.exam.prep`.
 - **Two free tests, then a price.** A mock test needs an account. Each account sits two
   tests free; after that a test costs Rs 10. Practice stays free for everyone. See
   "Paid tests" below.
-- **The admin approves each account.** Signing up sends a request; the account opens
-  when the admin approves it on the admin page. See "Accounts and the admin" below.
+- **The admin approves each account, or lets them in automatically.** Signing up sends
+  a request; the account opens when the admin approves it on the admin page. A switch
+  on that page accepts new accounts automatically instead. See "Accounts and the
+  admin" below.
+- **Top scorers, and a prize.** Each exam's page shows the best scorers of its full
+  mock test, of this week and of all time. The week's best scorer sits mock tests free for the next two
+  weeks. See "Top scorers" below.
 - **Results.** Score, rank among all sittings, a table by section, and every
   question with the right answer and why.
 - **Progress.** Day streak, the last fourteen days, each subject, every test sat.
@@ -129,7 +134,13 @@ The admin page is at `/admin`. Three settings on the server govern it:
 | --- | --- | --- |
 | `EXAMAPP_ADMIN_PASSWORD` | empty | twelve characters or more switches the admin page on |
 | `EXAMAPP_ADMIN_USER` | empty | the admin's username; when set, signing in needs it together with the password |
-| `EXAMAPP_APPROVE_ACCOUNTS` | on | `off` lets people sign up without approval |
+| `EXAMAPP_APPROVE_ACCOUNTS` | on | where approval starts: `off` lets people sign up without it |
+
+**The switch.** The Accounts tab has a switch, "Accept new accounts automatically".
+On, anyone who signs up gets their account at once; off, each sign-up waits for the
+admin. The admin's choice is kept in the database (table `settings`), outlives a
+restart, and from then on wins over `EXAMAPP_APPROVE_ACCOUNTS`. Requests already
+waiting when the switch is turned on stay on the list for the admin to decide.
 
 With approval on, signing up does not make an account. It files a request
 (table `account_requests`) and the person stays a guest: they can practise, but
@@ -148,6 +159,27 @@ accounts open at once.
 
 The rules are in `backend/app/approval.py`.
 
+## Top scorers
+
+Each exam with a full mock test has a board on its page: **This week** and **All
+time**, five names each. Only full mock tests count: papers of 50 questions or
+more (`FULL_MOCK_QUESTIONS` in `board.py`). Mini mocks and quick tests are
+practice, and an exam without a full mock has no board. A person appears once, by
+their best paper, ranked by the share of the marks they got; between equal
+shares the bigger paper wins, then the earlier one. Only accounts are listed (guests are not), and
+only papers that scored above zero. Names are shown as typed at sign-up; emails
+never are.
+
+A week runs from Sunday to Saturday, Nepal time. **The week's best scorer in each
+exam wins a free pass**: for the two weeks that follow, mock tests cost them
+nothing and their wallet is left alone (`PRIZE_DAYS` in `board.py`). Nothing runs
+on a timer. The pass is given the first time anyone opens the board after the
+week has ended, once for each exam and week (table `free_passes`). The winner
+sees it on the board, on the test's page and on their account page; the admin's
+overview lists who is leading and who won, with their emails.
+
+The rules are in `backend/app/board.py`.
+
 ## Paid tests
 
 The rules are in `backend/app/billing.py` and three settings:
@@ -159,7 +191,8 @@ The rules are in `backend/app/billing.py` and three settings:
 | `EXAMAPP_PAYMENTS` | empty | payment gateways switched on, comma separated |
 
 Each account has a wallet: the free tests it has used and the paid tests it holds.
-Starting a test uses one; carrying on with a test already open costs nothing, and
+Starting a test uses one (nothing, while the person holds a free pass: see "Top
+scorers"); carrying on with a test already open costs nothing, and
 a test that cannot start costs nothing. Every change is written to a history
 table (`wallet_entries`), and every purchase to `payments`.
 
@@ -203,6 +236,7 @@ backend/app
   accounts.py      password hashing, session tokens, limits on guessing
   approval.py      requests for an account, and the admin approving them
   billing.py       who may start a mock test and what it costs
+  board.py         each exam's top scorers, and the free pass the week's best wins
   catalog.py       exams, subjects, tests and the checks every question must pass
   routes_auth.py   guests, sign-up, login
   routes_study.py  exams, practice sets, cards, saved questions, progress

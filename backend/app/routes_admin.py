@@ -17,8 +17,9 @@ from sqlalchemy.exc import IntegrityError
 from sqlalchemy.orm import Session
 
 from .accounts import AccountError, admin_token, clean_email
-from .approval import RequestError, approve, reject, request_json, waiting_count
+from .approval import RequestError, approve, is_on, reject, request_json, switch, waiting_count
 from .billing import add_tests, allowance
+from .board import winners_json
 from .catalog import QuestionError, add_questions, clean_question, question_uid, subjects_of
 from .deps import client_ip, get_db, require_admin
 from .models import AccountRequest, Attempt, Payment, Question, Response, Subject, Test, Track, User, Wallet, WalletEntry
@@ -149,6 +150,7 @@ def overview(request: Request, db: Session = Depends(get_db)) -> dict:
                     for subject in subjects
                 ],
                 "tests": tests,
+                "scorers": winners_json(db, track.id, now),
             }
         )
     return {
@@ -166,7 +168,7 @@ def overview(request: Request, db: Session = Depends(get_db)) -> dict:
             "payments": count(select(func.count()).select_from(Payment).where(Payment.status == "paid")),
             "rupees": count(select(func.coalesce(func.sum(Payment.amount), 0)).where(Payment.status == "paid")),
         },
-        "approval": {"on": request.app.state.approval, "waiting": waiting_count(db)},
+        "approval": {"on": is_on(request.app, db), "waiting": waiting_count(db)},
         "answers": count(select(func.count()).select_from(Response)),
         "tests_taken": count(select(func.count()).select_from(Attempt).where(Attempt.submitted_at.is_not(None))),
         "tracks": tracks,
@@ -310,6 +312,19 @@ def reject_request(request_id: int = Path(ge=1, le=MAX_ID), db: Session = Depend
         raise HTTPException(status_code=409, detail=str(error)) from error
     db.commit()
     return {"approved": False, "name": asked.name, "email": asked.email}
+
+
+class ApprovalBody(BaseModel):
+    on: bool
+
+
+@guarded.post("/approval")
+def set_approval(body: ApprovalBody, db: Session = Depends(get_db)) -> dict:
+    """The admin's switch: on, each new account waits for approval; off, new accounts are
+    accepted automatically. Requests already waiting are left for the admin to decide."""
+    switch(db, body.on)
+    db.commit()
+    return {"on": body.on, "waiting": waiting_count(db)}
 
 
 @guarded.post("/grant")

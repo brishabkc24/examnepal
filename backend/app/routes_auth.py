@@ -30,6 +30,7 @@ from .approval import (
     check_may_ask,
     file_request,
     forget_requests,
+    is_on,
     request_for_email,
     request_json,
     request_of_guest,
@@ -124,7 +125,7 @@ def signup(
         raise HTTPException(status_code=409, detail="There is already an account with this email. Log in instead.")
 
     asker = me if me is not None and me.email is None else None
-    if request.app.state.approval:
+    if is_on(request.app, db):
         # No account yet: the admin approves it first. The person stays a guest until then.
         try:
             check_may_ask(db, email)
@@ -216,7 +217,7 @@ def me(user: User = Depends(current_user)) -> dict:
 def my_request(request: Request, user: User = Depends(current_user), db: Session = Depends(get_db)) -> dict:
     """Whether new accounts wait for approval, and the request made from this device, if any."""
     asked = request_of_guest(db, user) if user.email is None else None
-    return {"approval": request.app.state.approval, "request": request_json(asked) if asked else None}
+    return {"approval": is_on(request.app, db), "request": request_json(asked) if asked else None}
 
 
 @router.patch("/me")

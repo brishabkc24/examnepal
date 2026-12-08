@@ -26,10 +26,10 @@ import time
 from dataclasses import dataclass, field
 from typing import Protocol
 
-from sqlalchemy import update
+from sqlalchemy import func, select, update
 from sqlalchemy.orm import Session
 
-from .models import Payment, User, Wallet, WalletEntry
+from .models import FreePass, Payment, User, Wallet, WalletEntry
 
 log = logging.getLogger("examapp")
 
@@ -129,9 +129,16 @@ def wallet_of(db: Session, user: User) -> Wallet:
     return wallet
 
 
+def pass_until(db: Session, user: User, now: float | None = None) -> float | None:
+    """When this person's free pass runs out, if they hold one now (see FreePass)."""
+    now = time.time() if now is None else now
+    return db.scalar(select(func.max(FreePass.until)).where(FreePass.user_id == user.id, FreePass.until > now))
+
+
 def allowance(db: Session, user: User, pricing: Pricing) -> dict:
     """What the app shows before a test: may this person start one, and on what terms."""
     account = user.email is not None
+    free_until = pass_until(db, user) if account else None
     wallet = db.get(Wallet, user.id) if account else None
     free_left = max(0, pricing.free_tests - (wallet.free_used if wallet else 0)) if account else 0
     credits = wallet.credits if wallet else 0
@@ -143,7 +150,8 @@ def allowance(db: Session, user: User, pricing: Pricing) -> dict:
         "credits": credits,
         "price": pricing.price,
         "currency": CURRENCY,
-        "can_start": pricing.open or (account and (free_left > 0 or credits > 0)),
+        "pass_until": free_until,
+        "can_start": pricing.open or (account and (free_until is not None or free_left > 0 or credits > 0)),
         "providers": [{"name": provider.name, "label": provider.label} for provider in pricing.providers.values()],
     }
 
@@ -156,6 +164,7 @@ def check_may_start(user: User, pricing: Pricing) -> None:
 def charge(db: Session, user: User, pricing: Pricing) -> str | None:
     """Takes one test from the wallet: a free one while they last, then a paid one.
     Returns "free" or "paid" (None when tests are open), or raises if there is none to take.
+    Someone holding a free pass is charged nothing and keeps their wallet: that returns "pass".
 
     Each step is one UPDATE that only succeeds while there is something left, so two
     taps at the same moment cannot both use the last test.
@@ -163,6 +172,8 @@ def charge(db: Session, user: User, pricing: Pricing) -> str | None:
     if pricing.open:
         return None
     check_may_start(user, pricing)
+    if pass_until(db, user) is not None:
+        return "pass"
     wallet_of(db, user)
     used_free = db.execute(
         update(Wallet)

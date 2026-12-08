@@ -6,7 +6,8 @@ Settings come from the environment:
   EXAMAPP_ADMIN_PASSWORD  twelve characters or more switches the admin page on
   EXAMAPP_ADMIN_USER      the admin's username; when set, the admin page asks for it with the password
   EXAMAPP_APPROVE_ACCOUNTS  "off" lets people sign up without the admin's approval; anything else, or
-                          nothing, means each new account waits for the admin (see approval.py)
+                          nothing, means each new account waits for the admin. This is only where it
+                          starts: the admin page has a switch, and once used it wins (see approval.py)
   EXAMAPP_STATIC          the folder of the built website, when this server should serve it
   EXAMAPP_CORS_ORIGINS    extra web addresses allowed to call the API, comma separated
   EXAMAPP_FREE_TESTS      how many mock tests an account gets free (2)
@@ -115,7 +116,8 @@ def create_app(
     app.state.sessions = sessions
     app.state.admin_password = admin_password
     app.state.admin_user = admin_user.strip().lower()
-    app.state.approval = approve_accounts
+    app.state.approval = approve_accounts  # where it starts; approval.is_on() gives what holds now
+    app.state.can_approve = bool(admin_password)
     app.state.client_ip_header = client_ip_header.strip().lower()
     app.state.pricing = pricing
     app.state.login_brake = LoginBrake()

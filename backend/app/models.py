@@ -192,7 +192,8 @@ class Payment(Base):
 
 class WalletEntry(Base):
     """The wallet's history, one row per change, so every test and every rupee can be traced.
-    kind: "free" and "paid" are a test started (tests = -1); "bought" and "grant" add tests."""
+    kind: "free" and "paid" are a test started (tests = -1); "pass" is one started on a free
+    pass (tests = 0); "bought" and "grant" add tests."""
 
     __tablename__ = "wallet_entries"
 
@@ -202,5 +203,32 @@ class WalletEntry(Base):
     tests: Mapped[int] = mapped_column(Integer)
     attempt_id: Mapped[int | None] = mapped_column(ForeignKey("attempts.id", ondelete="SET NULL"))
     payment_id: Mapped[int | None] = mapped_column(ForeignKey("payments.id", ondelete="SET NULL"))
+    note: Mapped[str] = mapped_column(String(200), default="")
+    created_at: Mapped[float] = mapped_column(Float, default=time.time)
+
+
+class Setting(Base):
+    """Something the admin switches from the admin page while the server runs, kept here so
+    it outlives a restart. So far: "approve_accounts" ("on" or "off")."""
+
+    __tablename__ = "settings"
+
+    key: Mapped[str] = mapped_column(String(40), primary_key=True)
+    value: Mapped[str] = mapped_column(String(200))
+
+
+class FreePass(Base):
+    """A stretch of time in which mock tests cost this person nothing. The best scorer of
+    each week in each exam is given one (see board.py); `track_id` and `week_start` say
+    which week it was won in, and there is one winner an exam a week."""
+
+    __tablename__ = "free_passes"
+    __table_args__ = (UniqueConstraint("track_id", "week_start"),)
+
+    id: Mapped[int] = mapped_column(primary_key=True)
+    user_id: Mapped[int] = mapped_column(ForeignKey("users.id", ondelete="CASCADE"), index=True)
+    track_id: Mapped[int | None] = mapped_column(ForeignKey("tracks.id", ondelete="SET NULL"))
+    week_start: Mapped[float | None] = mapped_column(Float)
+    until: Mapped[float] = mapped_column(Float)
     note: Mapped[str] = mapped_column(String(200), default="")
     created_at: Mapped[float] = mapped_column(Float, default=time.time)

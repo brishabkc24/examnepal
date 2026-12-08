@@ -104,6 +104,21 @@ export type Leaderboard = {
   you: { score: number; rank: number } | null;
 };
 
+/** One person's best sitting in an exam's full mock tests: see backend/app/board.py. */
+export type BoardRow = { rank: number; name: string; test: string; score: number; max: number; you: boolean };
+/** An exam's top scorers. The week's best scorer wins `prize_days` of free mock tests. */
+export type Board = {
+  week_started_at: number;
+  week_ends_at: number;
+  prize_days: number;
+  tests: string[]; // the full mock tests that count; an exam with none has no board
+  all_time: BoardRow[];
+  this_week: BoardRow[];
+  last_week: BoardRow | null;
+};
+/** A leader as the admin sees them, with the email. */
+export type Winner = { name: string; email: string; test: string; score: number; max: number };
+
 /** A request for an account, where the admin approves new accounts: see backend/app/approval.py. */
 export type AccountRequest = {
   id: number;
@@ -123,6 +138,7 @@ export type Billing = {
   free_tests: number;
   free_left: number;
   credits: number; // paid tests not used yet
+  pass_until: number | null; // a free pass (the week's best scorer wins one): tests cost nothing until then
   price: number;
   currency: string;
   can_start: boolean;
@@ -154,5 +170,6 @@ export type AdminOverview = {
     name: string;
     subjects: { slug: string; name: string; mcq: number; qa: number; hidden: number }[];
     tests: { slug: string; name: string; ready: boolean; short: { subject: string; have: number; need: number }[] }[];
+    scorers: { week_started_at: number; tests: string[]; this_week: Winner | null; last_week: Winner | null; pass_until: number };
   }[];
 };

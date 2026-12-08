@@ -365,6 +365,26 @@ a.row:focus-visible { outline: 3px solid var(--color-focus); outline-offset: 2px
 .admin-card > h2 { margin-bottom: var(--space-2xs); }
 .admin-card > p { color: var(--color-muted); font-size: var(--text-sm); line-height: 1.5; overflow-wrap: anywhere; }
 .form.admin-card { max-width: 28rem; }
+/* a setting with a switch: the words on the left, the switch on the right */
+.switchrow { display: flex; align-items: center; justify-content: space-between; gap: var(--space-lg); max-width: 44rem; }
+.switchrow h2 { font-size: var(--text-lg); }
+.switchrow p { margin-top: var(--space-2xs); color: var(--color-muted); font-size: var(--text-sm); line-height: 1.5; }
+.switch {
+  position: relative; flex: none; width: 56px; height: 32px; padding: 0; border: 0; border-radius: var(--radius-pill);
+  background: var(--color-rule-2); cursor: pointer;
+  transition: background-color var(--dur-short) var(--ease-out);
+}
+.switch::before { content: ""; position: absolute; inset: -6px; }
+.switch__knob {
+  position: absolute; top: 4px; left: 4px; width: 24px; height: 24px; border-radius: 50%;
+  background: white; box-shadow: 0 1px 3px oklch(22% 0.06 285 / 0.3);
+  transition: transform var(--dur-short) var(--ease-spring);
+}
+.switch[aria-checked="true"] { background: var(--color-success); }
+.switch[aria-checked="true"] .switch__knob { transform: translateX(24px); }
+.switch:focus-visible { outline: 3px solid var(--color-focus); outline-offset: 3px; }
+.switch:disabled { opacity: 0.6; cursor: progress; }
+.winner__more { display: block; color: var(--color-muted); font-weight: 500; }
 .admin-form { display: grid; gap: var(--space-md); max-width: 44rem; margin-top: var(--space-md); }
 .admin-form .pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-md); }
 .admin-form .head__actions { margin-top: 0; }

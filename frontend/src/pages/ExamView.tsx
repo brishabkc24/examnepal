@@ -1,8 +1,8 @@
 /**
  * One exam's own page, which is also the home screen once someone has said
  * which exam they are preparing for: a band in the exam's colours with how far
- * they have come, the day figures, then the subjects to practise, the
- * interview cards and the mock tests.
+ * they have come, the day figures, the top scorers, then the subjects to
+ * practise, the interview cards and the mock tests.
  */
 
 import type { CSSProperties, ReactNode } from "react";
@@ -11,6 +11,7 @@ import { Link } from "react-router-dom";
 import { ClockIcon, SheetIcon } from "../components/Icons";
 import { CountText, CountUp, ExamGlyph, Flame, GoIcon, Ring, Words } from "../components/Motion";
 import { Empty, Skeleton } from "../components/States";
+import { TopScorers } from "../components/TopScorers";
 import { get } from "../lib/api";
 import { clock, duration, percent } from "../lib/format";
 import { useLoad, useMakeMine, useSession, useTitle } from "../lib/hooks";
@@ -149,6 +150,8 @@ export function ExamView({ track, home = false }: { track: Track; home?: boolean
           </ul>
         </section>
       )}
+
+      {track.tests.length > 0 && <TopScorers track={track.slug} exam={track.name} />}
 
       {practice.length > 0 && (
         <section className="opens">

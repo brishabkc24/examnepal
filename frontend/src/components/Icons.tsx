@@ -93,3 +93,9 @@ export const ClockIcon = () => (
     <path d="M10 6v4.5h3.5" />
   </Icon>
 );
+export const TrophyIcon = () => (
+  <Icon>
+    <path d="M6 3h8v5l-4 4-4-4z" />
+    <path d="M6 5H3v2l3 2M14 5h3v2l-3 2M10 12v3M6.5 17h7" />
+  </Icon>
+);

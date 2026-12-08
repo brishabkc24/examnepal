@@ -11,7 +11,7 @@ import { PasswordInput } from "../components/PasswordInput";
 import { Skeleton } from "../components/States";
 import { api, get, logIn, logOut, messageOf, signUp } from "../lib/api";
 import { APP_NAME } from "../lib/brand";
-import { plural } from "../lib/format";
+import { dayMonth, plural } from "../lib/format";
 import { useCatalog, useInstallPrompt, useLoad, useSession, useTitle } from "../lib/hooks";
 import type { AccountRequest, Billing, RequestState, User } from "../lib/types";
 
@@ -306,6 +306,11 @@ function MemberAccount({ user }: { user: User }) {
               <dd>{terms.credits}</dd>
             </div>
           </dl>
+          {terms.pass_until && (
+            <p className="pass pass--quiet" role="note">
+              You hold a free pass until {dayMonth(terms.pass_until - 1)}: every mock test is free for you till then.
+            </p>
+          )}
           <p className="ui muted">
             After the free tests, each mock test costs Rs {terms.price}. Practice is always free.
             {terms.providers.length === 0 && " Online payment opens soon."}

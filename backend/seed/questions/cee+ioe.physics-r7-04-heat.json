@@ -1,0 +1,1442 @@
+[
+  {
+    "subject": "physics",
+    "topic": "Thermometry and Expansion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A cheap thermometer bought in Pokhara reads $4^\\circ$C in melting ice and $94^\\circ$C in steam over water boiling at $100^\\circ$C. Its scale is uniform. On a hot afternoon it reads $31^\\circ$C. The true temperature is",
+    "options": [
+      "$27^\\circ$C",
+      "$34.4^\\circ$C",
+      "$30^\\circ$C",
+      "$33^\\circ$C"
+    ],
+    "answer": 2,
+    "explanation": "The 90 divisions between the fixed points stand for 100 degrees, so $t = \\frac{31 - 4}{90} \\times 100 = 30^\\circ$C."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermometry and Expansion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student makes a new scale X on which ice melts at $-20^\\circ$X and water boils at $130^\\circ$X under normal pressure. A summer afternoon in Dhangadhi at $42^\\circ$C reads on this scale as",
+    "options": [
+      "$63^\\circ$X",
+      "$22^\\circ$X",
+      "$43^\\circ$X",
+      "$28^\\circ$X"
+    ],
+    "answer": 2,
+    "explanation": "150 X-degrees span 100 Celsius degrees, so $X = -20 + 1.5 \\times 42 = 43^\\circ$X."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermometry and Expansion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "On a sunny day the surface of a solar panel on a Biratnagar roof warms from $15^\\circ$C at dawn to $62^\\circ$C at noon. The rise in temperature on the Kelvin scale is",
+    "options": [
+      "320 K",
+      "335 K",
+      "47 K",
+      "84.6 K"
+    ],
+    "answer": 2,
+    "explanation": "A kelvin and a Celsius degree are the same size, so the rise is $62 - 15 = 47$ K."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermometry and Expansion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A constant-volume gas thermometer shows a pressure of 60 kPa in melting ice and 82 kPa in steam at normal boiling. Dipped into the water of a hot spring it shows 74.3 kPa. The temperature of the spring water on this thermometer's scale is",
+    "options": [
+      "$90.6^\\circ$C",
+      "$74.3^\\circ$C",
+      "$55^\\circ$C",
+      "$65^\\circ$C"
+    ],
+    "answer": 3,
+    "explanation": "$t = \\frac{p - p_0}{p_{100} - p_0} \\times 100 = \\frac{74.3 - 60}{82 - 60} \\times 100 = \\frac{14.3}{22} \\times 100 = 65^\\circ$C."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermometry and Expansion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A platinum resistance thermometer has a resistance of 50.0 Ω at $0^\\circ$C and 69.5 Ω at $100^\\circ$C. Placed inside a bakery oven, its resistance is 85.1 Ω. Taking the resistance to vary linearly, the oven temperature is",
+    "options": [
+      "$122^\\circ$C",
+      "$180^\\circ$C",
+      "$140^\\circ$C",
+      "$200^\\circ$C"
+    ],
+    "answer": 1,
+    "explanation": "$t = \\frac{R - R_0}{R_{100} - R_0} \\times 100 = \\frac{35.1}{19.5} \\times 100 = 180^\\circ$C."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermometry and Expansion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A steel cable of a suspension bridge over the Kaligandaki is 240 m long on a $5^\\circ$C winter morning. Taking $\\alpha = 1.2 \\times 10^{-5}\\ \\mathrm{K^{-1}}$, how much longer is it on a $35^\\circ$C summer afternoon?",
+    "options": [
+      "10.1 cm",
+      "2.88 cm",
+      "8.64 cm",
+      "0.864 cm"
+    ],
+    "answer": 2,
+    "explanation": "$\\Delta L = L\\alpha\\Delta T = 240 \\times 1.2 \\times 10^{-5} \\times 30 = 0.0864$ m $= 8.64$ cm."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermometry and Expansion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A steel surveying tape gives correct lengths at $20^\\circ$C. A surveyor in Lukla uses it at $2^\\circ$C and reads a length of exactly 50.000 m. Taking $\\alpha_{steel} = 1.2 \\times 10^{-5}\\ \\mathrm{K^{-1}}$, the true length is about",
+    "options": [
+      "50.011 m",
+      "50.000 m",
+      "49.978 m",
+      "49.989 m"
+    ],
+    "answer": 3,
+    "explanation": "In the cold the tape shrinks, so each marked metre is short and the tape over-reads: true length $= 50 \\times (1 - 1.2 \\times 10^{-5} \\times 18) = 49.989$ m."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermometry and Expansion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The steel fuel tank of a bus is filled to the brim with 60 L of diesel on a $12^\\circ$C morning in Kathmandu. The bus is parked in the sun and both warm to $32^\\circ$C. Taking $\\gamma_{diesel} = 9.5 \\times 10^{-4}\\ \\mathrm{K^{-1}}$ and $\\alpha_{steel} = 1.2 \\times 10^{-5}\\ \\mathrm{K^{-1}}$, the diesel that overflows is about",
+    "options": [
+      "1.14 L",
+      "1.18 L",
+      "1.10 L",
+      "0.55 L"
+    ],
+    "answer": 2,
+    "explanation": "Overflow $= V(\\gamma_{diesel} - 3\\alpha_{steel})\\Delta T = 60 \\times (9.5 \\times 10^{-4} - 3.6 \\times 10^{-5}) \\times 20 \\approx 1.10$ L."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermometry and Expansion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A brass plate has a round hole of diameter 4.000 cm at $20^\\circ$C. Taking $\\alpha_{brass} = 1.9 \\times 10^{-5}\\ \\mathrm{K^{-1}}$, the diameter of the hole when the plate is heated to $220^\\circ$C is",
+    "options": [
+      "3.9848 cm",
+      "4.0152 cm",
+      "4.0304 cm",
+      "4.0076 cm"
+    ],
+    "answer": 1,
+    "explanation": "A hole expands like the metal it is cut from: $d = 4.000 \\times (1 + 1.9 \\times 10^{-5} \\times 200) = 4.0152$ cm."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermometry and Expansion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A pendulum clock with a brass rod ($\\alpha = 1.9 \\times 10^{-5}\\ \\mathrm{K^{-1}}$) keeps correct time at $15^\\circ$C in a Namche lodge. When the room stays at $30^\\circ$C, the clock in one day",
+    "options": [
+      "loses about 12.3 s",
+      "gains about 12.3 s",
+      "loses about 24.6 s",
+      "loses about 6.2 s"
+    ],
+    "answer": 0,
+    "explanation": "The rod lengthens, so the period grows by the fraction $\\frac{1}{2}\\alpha\\Delta T$; the clock loses $\\frac{1}{2} \\times 1.9 \\times 10^{-5} \\times 15 \\times 86400 \\approx 12.3$ s a day."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermometry and Expansion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A steel rod of cross-section 4 cm² in the gate mechanism of a micro-hydro plant is held between two rigid supports with no strain at first. Its temperature then rises by 25 K. Taking $Y = 2 \\times 10^{11}$ Pa and $\\alpha = 1.2 \\times 10^{-5}\\ \\mathrm{K^{-1}}$, the force it exerts on the supports is",
+    "options": [
+      "24 kN",
+      "60 kN",
+      "2.4 kN",
+      "9.6 kN"
+    ],
+    "answer": 0,
+    "explanation": "Thermal stress $= Y\\alpha\\Delta T = 2 \\times 10^{11} \\times 1.2 \\times 10^{-5} \\times 25 = 6 \\times 10^7$ Pa, and force $= 6 \\times 10^7 \\times 4 \\times 10^{-4} = 2.4 \\times 10^4$ N."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermometry and Expansion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A straight bimetallic strip made of brass and iron, riveted together, is heated evenly. Brass expands more than iron. The strip",
+    "options": [
+      "bends with the iron on the outer, convex side",
+      "stays straight but gets longer",
+      "twists about its own length",
+      "bends with the brass on the outer, convex side"
+    ],
+    "answer": 3,
+    "explanation": "The brass grows longer than the iron, and the longer strip must lie on the outside of the curve."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermometry and Expansion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A bottle of water is cooled steadily from $10^\\circ$C to $0^\\circ$C without freezing. Its volume",
+    "options": [
+      "first decreases, then increases",
+      "decreases all the way",
+      "increases all the way",
+      "first increases, then decreases"
+    ],
+    "answer": 0,
+    "explanation": "Water is densest, and so smallest in volume, at $4^\\circ$C; it contracts down to $4^\\circ$C and then expands down to $0^\\circ$C."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermometry and Expansion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The volume of a copper ball increases by 0.153% when it is heated by 30 K. The coefficient of linear expansion of copper is",
+    "options": [
+      "$1.7 \\times 10^{-5}\\ \\mathrm{K^{-1}}$",
+      "$5.1 \\times 10^{-5}\\ \\mathrm{K^{-1}}$",
+      "$2.55 \\times 10^{-5}\\ \\mathrm{K^{-1}}$",
+      "$5.1 \\times 10^{-4}\\ \\mathrm{K^{-1}}$"
+    ],
+    "answer": 0,
+    "explanation": "$\\gamma = \\frac{0.00153}{30} = 5.1 \\times 10^{-5}\\ \\mathrm{K^{-1}}$ and $\\alpha = \\frac{\\gamma}{3} = 1.7 \\times 10^{-5}\\ \\mathrm{K^{-1}}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermometry and Expansion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Petrol has a density of 740 kg/m³ at $10^\\circ$C and a volume expansion coefficient of $9.6 \\times 10^{-4}\\ \\mathrm{K^{-1}}$. Its density at a Terai fuel pump on a $35^\\circ$C day is about",
+    "options": [
+      "758 kg/m³",
+      "723 kg/m³",
+      "705 kg/m³",
+      "740 kg/m³"
+    ],
+    "answer": 1,
+    "explanation": "$\\rho = \\frac{\\rho_0}{1 + \\gamma\\Delta T} = \\frac{740}{1 + 9.6 \\times 10^{-4} \\times 25} = \\frac{740}{1.024} \\approx 723$ kg/m³."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermometry and Expansion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A steel rod and a brass rod are to be cut so that the steel one is always 10 cm longer than the brass one at every temperature. Taking $\\alpha_{steel} = 1.2 \\times 10^{-5}$ and $\\alpha_{brass} = 1.8 \\times 10^{-5}\\ \\mathrm{K^{-1}}$, their lengths must be",
+    "options": [
+      "steel 20 cm, brass 10 cm",
+      "steel 25 cm, brass 15 cm",
+      "steel 30 cm, brass 20 cm",
+      "steel 40 cm, brass 30 cm"
+    ],
+    "answer": 2,
+    "explanation": "Equal expansions need $L_s\\alpha_s = L_b\\alpha_b$, so $1.2L_s = 1.8L_b$; with $L_s - L_b = 10$ cm this gives $L_b = 20$ cm and $L_s = 30$ cm."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermometry and Expansion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In Jumla the air temperature rose by $27^\\circ$F between dawn and noon. The same rise on the Celsius scale is",
+    "options": [
+      "$27^\\circ$C",
+      "$15^\\circ$C",
+      "$-2.8^\\circ$C",
+      "$48.6^\\circ$C"
+    ],
+    "answer": 1,
+    "explanation": "A temperature difference converts without the 32: $\\Delta C = \\frac{5}{9} \\times 27 = 15^\\circ$C."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermometry and Expansion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which instrument is best suited to measure the temperature of molten steel at about $1500^\\circ$C in a steel plant?",
+    "options": [
+      "Mercury-in-glass thermometer",
+      "Radiation pyrometer",
+      "Alcohol thermometer",
+      "Clinical thermometer"
+    ],
+    "answer": 1,
+    "explanation": "Liquid-in-glass thermometers would boil or melt; a radiation pyrometer judges the temperature from the radiation without touching the metal."
+  },
+  {
+    "subject": "physics",
+    "topic": "Calorimetry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A solar geyser gives water at $65^\\circ$C and the tap gives water at $12^\\circ$C. To fill a 40 L bucket with water at $38^\\circ$C, ignoring heat losses, the volume of geyser water needed is about",
+    "options": [
+      "19.6 L",
+      "20.4 L",
+      "23.4 L",
+      "20.0 L"
+    ],
+    "answer": 0,
+    "explanation": "Heat lost by hot water = heat gained by cold: $V(65 - 38) = (40 - V)(38 - 12)$, so $V = \\frac{40 \\times 26}{53} \\approx 19.6$ L."
+  },
+  {
+    "subject": "physics",
+    "topic": "Calorimetry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A cup holds 200 g of tea at $90^\\circ$C. How much ice at $0^\\circ$C must be dropped in to bring it to $60^\\circ$C? Take the tea's specific heat as 4200 J kg⁻¹ K⁻¹, the latent heat of fusion of ice as $3.36 \\times 10^5$ J/kg and ignore the cup.",
+    "options": [
+      "42.9 g",
+      "75.0 g",
+      "30.0 g",
+      "60.0 g"
+    ],
+    "answer": 0,
+    "explanation": "Heat from tea $= 0.2 \\times 4200 \\times 30 = 25200$ J; each kg of ice takes $3.36 \\times 10^5 + 4200 \\times 60 = 5.88 \\times 10^5$ J, so $m = \\frac{25200}{5.88 \\times 10^5} = 42.9$ g."
+  },
+  {
+    "subject": "physics",
+    "topic": "Calorimetry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Water in a micro-hydro plant falls through a height of 45 m. If all its potential energy turned into heat in the water itself, its temperature would rise by about ($g = 9.8$ m/s², $c = 4200$ J kg⁻¹ K⁻¹)",
+    "options": [
+      "1.05 K",
+      "0.0105 K",
+      "0.441 K",
+      "0.105 K"
+    ],
+    "answer": 3,
+    "explanation": "$mgh = mc\\Delta T$, so $\\Delta T = \\frac{gh}{c} = \\frac{9.8 \\times 45}{4200} \\approx 0.105$ K."
+  },
+  {
+    "subject": "physics",
+    "topic": "Calorimetry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A bus of mass 8000 kg comes down a hill road at steady speed, dropping 50 m in height, using its brakes the whole way. The brake drums together have a mass of 40 kg and specific heat 460 J kg⁻¹ K⁻¹, and a quarter of the lost energy stays in them. Their rise in temperature is about ($g = 10$ m/s²)",
+    "options": [
+      "217 K",
+      "14 K",
+      "5.4 K",
+      "54 K"
+    ],
+    "answer": 3,
+    "explanation": "Energy lost $= 8000 \\times 10 \\times 50 = 4 \\times 10^6$ J; the drums keep $10^6$ J, so $\\Delta T = \\frac{10^6}{40 \\times 460} \\approx 54$ K."
+  },
+  {
+    "subject": "physics",
+    "topic": "Calorimetry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A 1.5 kW electric kettle with an efficiency of 84% heats 1.2 kg of water from $18^\\circ$C to $100^\\circ$C. Taking $c = 4200$ J kg⁻¹ K⁻¹, the time taken is about",
+    "options": [
+      "328 s",
+      "276 s",
+      "231 s",
+      "394 s"
+    ],
+    "answer": 0,
+    "explanation": "Heat needed $= 1.2 \\times 4200 \\times 82 = 413280$ J; useful power $= 0.84 \\times 1500 = 1260$ W, so $t = \\frac{413280}{1260} \\approx 328$ s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Calorimetry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Steam escaping from a pressure cooker condenses on a cold lid. How much heat is given out when 50 g of steam at $100^\\circ$C condenses and the water cools to $40^\\circ$C? ($L_v = 2.26 \\times 10^6$ J/kg, $c = 4200$ J kg⁻¹ K⁻¹)",
+    "options": [
+      "113.0 kJ",
+      "125.6 kJ",
+      "134.0 kJ",
+      "12.6 kJ"
+    ],
+    "answer": 1,
+    "explanation": "$Q = m(L_v + c\\Delta T) = 0.05 \\times (2.26 \\times 10^6 + 4200 \\times 60) = 0.05 \\times 2.512 \\times 10^6 = 125.6$ kJ."
+  },
+  {
+    "subject": "physics",
+    "topic": "Calorimetry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "100 g of ice at $-10^\\circ$C is put into 200 g of water at $25^\\circ$C in an insulated jug. Take $c_{water} = 4200$, $c_{ice} = 2100$ J kg⁻¹ K⁻¹ and $L_f = 3.36 \\times 10^5$ J/kg. When everything settles, the mass of ice left is about",
+    "options": [
+      "37.5 g",
+      "56.3 g",
+      "43.8 g",
+      "0 g"
+    ],
+    "answer": 2,
+    "explanation": "Water cooling to $0^\\circ$C gives 21000 J; warming the ice to $0^\\circ$C uses 2100 J, leaving 18900 J to melt $\\frac{18900}{3.36 \\times 10^5} = 56.25$ g. So $100 - 56.25 \\approx 43.8$ g of ice is left at $0^\\circ$C."
+  },
+  {
+    "subject": "physics",
+    "topic": "Calorimetry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Water is used as the coolant in the radiator of a bus engine mainly because water",
+    "options": [
+      "has a low boiling point",
+      "is a good conductor of heat",
+      "expands very little when heated",
+      "has a high specific heat capacity"
+    ],
+    "answer": 3,
+    "explanation": "A high specific heat lets each kilogram of water carry away a lot of heat for a small rise in its own temperature."
+  },
+  {
+    "subject": "physics",
+    "topic": "Calorimetry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A copper calorimeter has a mass of 150 g. Taking the specific heat of copper as 390 J kg⁻¹ K⁻¹ and of water as 4200 J kg⁻¹ K⁻¹, its water equivalent is about",
+    "options": [
+      "150 g",
+      "13.9 g",
+      "58.5 g",
+      "1615 g"
+    ],
+    "answer": 1,
+    "explanation": "Water equivalent $= \\frac{m c_{Cu}}{c_w} = \\frac{150 \\times 390}{4200} \\approx 13.9$ g."
+  },
+  {
+    "subject": "physics",
+    "topic": "Calorimetry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A 0.3 kg metal part from a rice mill, taken out of an oven at $150^\\circ$C, is dropped into 0.5 kg of water at $20^\\circ$C. The mixture settles at $30^\\circ$C. Ignoring the vessel and losses ($c_w = 4200$ J kg⁻¹ K⁻¹), the specific heat of the metal is about",
+    "options": [
+      "700 J kg⁻¹ K⁻¹",
+      "467 J kg⁻¹ K⁻¹",
+      "583 J kg⁻¹ K⁻¹",
+      "1750 J kg⁻¹ K⁻¹"
+    ],
+    "answer": 2,
+    "explanation": "$0.3 \\times c \\times (150 - 30) = 0.5 \\times 4200 \\times 10$, so $c = \\frac{21000}{36} \\approx 583$ J kg⁻¹ K⁻¹."
+  },
+  {
+    "subject": "physics",
+    "topic": "Calorimetry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A 1 kW immersion heater sits in water that is already boiling. Taking $L_v = 2.26 \\times 10^6$ J/kg and ignoring losses, the time it takes to boil away 0.4 kg of the water is about",
+    "options": [
+      "168 s",
+      "1808 s",
+      "452 s",
+      "904 s"
+    ],
+    "answer": 3,
+    "explanation": "$t = \\frac{mL_v}{P} = \\frac{0.4 \\times 2.26 \\times 10^6}{1000} = 904$ s, about 15 minutes."
+  },
+  {
+    "subject": "physics",
+    "topic": "Calorimetry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A 5 kW motor in a rice mill runs a huller for 6 minutes. 20% of its energy goes into heating 50 kg of rice of specific heat 1800 J kg⁻¹ K⁻¹. The rise in temperature of the rice is",
+    "options": [
+      "20 K",
+      "0.8 K",
+      "1.2 K",
+      "4 K"
+    ],
+    "answer": 3,
+    "explanation": "Heat to the rice $= 0.2 \\times 5000 \\times 360 = 3.6 \\times 10^5$ J, so $\\Delta T = \\frac{3.6 \\times 10^5}{50 \\times 1800} = 4$ K."
+  },
+  {
+    "subject": "physics",
+    "topic": "Calorimetry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The same amount of heat is given to 2 kg of water ($c = 4200$ J kg⁻¹ K⁻¹) and to 5 kg of mustard oil ($c = 2100$ J kg⁻¹ K⁻¹). The ratio of the rise in temperature of the water to that of the oil is",
+    "options": [
+      "0.8",
+      "1.25",
+      "2.5",
+      "0.4"
+    ],
+    "answer": 1,
+    "explanation": "$\\Delta T \\propto \\frac{1}{mc}$, so the ratio is $\\frac{5 \\times 2100}{2 \\times 4200} = \\frac{10500}{8400} = 1.25$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Calorimetry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "While ice is melting at $0^\\circ$C, its temperature does not rise even though heat is being supplied, because the heat",
+    "options": [
+      "increases the average kinetic energy of the molecules",
+      "is all lost to the surroundings",
+      "is stored as work done on the atmosphere",
+      "increases the potential energy of the molecules by loosening their bonds"
+    ],
+    "answer": 3,
+    "explanation": "At a change of state the heat goes into separating the molecules (potential energy); their average kinetic energy, and so the temperature, stays the same."
+  },
+  {
+    "subject": "physics",
+    "topic": "Calorimetry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "At a high village water boils below $100^\\circ$C, yet a pressure cooker still cooks rice quickly there. This is because inside the closed cooker",
+    "options": [
+      "the raised pressure lowers the boiling point of water",
+      "the raised pressure raises the boiling point of water",
+      "the steam has a lower latent heat",
+      "the water has a lower specific heat"
+    ],
+    "answer": 1,
+    "explanation": "Trapped steam raises the pressure, and a higher pressure raises the boiling point, so the food cooks in hotter water."
+  },
+  {
+    "subject": "physics",
+    "topic": "Calorimetry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "20 g of steam at $100^\\circ$C is passed into 200 g of ice at $0^\\circ$C in an insulated box. Take $L_v = 2.26 \\times 10^6$ J/kg, $L_f = 3.36 \\times 10^5$ J/kg and $c = 4200$ J kg⁻¹ K⁻¹. The final state is",
+    "options": [
+      "$0^\\circ$C, with 220 g of water",
+      "$0^\\circ$C, with about 180 g of water",
+      "about $8^\\circ$C, with 220 g of water",
+      "$0^\\circ$C, with about 155 g of water"
+    ],
+    "answer": 1,
+    "explanation": "Steam condensing and cooling to $0^\\circ$C gives $0.02 \\times (2.26 \\times 10^6 + 4.2 \\times 10^5) = 53600$ J, less than the 67200 J needed for all the ice, so it melts $\\frac{53600}{3.36 \\times 10^5} \\approx 160$ g; water $= 20 + 160 \\approx 180$ g at $0^\\circ$C."
+  },
+  {
+    "subject": "physics",
+    "topic": "Calorimetry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The 100 L tank of a rooftop solar water heater warms from $15^\\circ$C to $55^\\circ$C over 6 hours of sunshine. Taking 1 L of water as 1 kg and $c = 4200$ J kg⁻¹ K⁻¹, the average power taken up by the water is about",
+    "options": [
+      "4.67 kW",
+      "389 W",
+      "778 W",
+      "1.07 kW"
+    ],
+    "answer": 2,
+    "explanation": "$P = \\frac{mc\\Delta T}{t} = \\frac{100 \\times 4200 \\times 40}{6 \\times 3600} = \\frac{1.68 \\times 10^7}{21600} \\approx 778$ W."
+  },
+  {
+    "subject": "physics",
+    "topic": "Calorimetry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Taking the latent heat of fusion of ice as $3.36 \\times 10^5$ J/kg, the heat needed to melt a 2.5 kg block of ice already at $0^\\circ$C is",
+    "options": [
+      "$1.34 \\times 10^5$ J",
+      "$3.36 \\times 10^5$ J",
+      "$8.4 \\times 10^4$ J",
+      "$8.4 \\times 10^5$ J"
+    ],
+    "answer": 3,
+    "explanation": "$Q = mL_f = 2.5 \\times 3.36 \\times 10^5 = 8.4 \\times 10^5$ J."
+  },
+  {
+    "subject": "physics",
+    "topic": "Heat Transfer",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A cup of tea cools from $80^\\circ$C to $64^\\circ$C in 4 minutes in a room at $20^\\circ$C. Using Newton's law of cooling, the time it takes to cool further from $64^\\circ$C to $52^\\circ$C is about",
+    "options": [
+      "4.1 min",
+      "3.0 min",
+      "5.3 min",
+      "6.0 min"
+    ],
+    "answer": 0,
+    "explanation": "Rate $\\propto$ (mean temperature $-$ room): $\\frac{16}{4} = k(72 - 20)$ gives $k = \\frac{1}{13}$; then $\\frac{12}{t} = \\frac{58 - 20}{13}$, so $t = \\frac{12 \\times 13}{38} \\approx 4.1$ min."
+  },
+  {
+    "subject": "physics",
+    "topic": "Heat Transfer",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A glass window in a Kathmandu house is 1.5 m by 1.2 m and 4 mm thick, with $k = 0.8$ W m⁻¹ K⁻¹. If its inner face is at $20^\\circ$C and its outer face at $6^\\circ$C, heat flows through it at",
+    "options": [
+      "504 W",
+      "5040 W",
+      "2520 W",
+      "10080 W"
+    ],
+    "answer": 1,
+    "explanation": "$P = \\frac{kA\\Delta T}{d} = \\frac{0.8 \\times 1.8 \\times 14}{0.004} = 5040$ W."
+  },
+  {
+    "subject": "physics",
+    "topic": "Heat Transfer",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A wall of area 10 m² is made of 20 cm of brick ($k = 0.6$ W m⁻¹ K⁻¹) lined with 5 cm of insulating board ($k = 0.05$ W m⁻¹ K⁻¹). The inside is at $22^\\circ$C and the outside at $2^\\circ$C. The heat flow through the wall is",
+    "options": [
+      "600 W",
+      "150 W",
+      "200 W",
+      "1.5 kW"
+    ],
+    "answer": 1,
+    "explanation": "Thermal resistance per m² $= \\frac{0.2}{0.6} + \\frac{0.05}{0.05} = \\frac{4}{3}$, so $P = \\frac{20}{4/3} \\times 10 = 150$ W."
+  },
+  {
+    "subject": "physics",
+    "topic": "Heat Transfer",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A copper rod 50 cm long ($k = 400$ W m⁻¹ K⁻¹) is joined end to end with a steel rod 10 cm long ($k = 50$ W m⁻¹ K⁻¹) of the same cross-section. The free end of the copper is kept at $100^\\circ$C and that of the steel at $0^\\circ$C, and the sides are insulated. The temperature of the junction is about",
+    "options": [
+      "$38.5^\\circ$C",
+      "$88.9^\\circ$C",
+      "$61.5^\\circ$C",
+      "$50^\\circ$C"
+    ],
+    "answer": 2,
+    "explanation": "Equal heat currents: $\\frac{400}{0.5}(100 - T) = \\frac{50}{0.1}T$, so $800(100 - T) = 500T$ and $T = \\frac{80000}{1300} \\approx 61.5^\\circ$C."
+  },
+  {
+    "subject": "physics",
+    "topic": "Heat Transfer",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A solar panel of area 1.6 m² and emissivity 0.9 has its surface at $52^\\circ$C. Taking $\\sigma = 5.67 \\times 10^{-8}$ W m⁻² K⁻⁴, the power it radiates is about",
+    "options": [
+      "1012 W",
+      "911 W",
+      "456 W",
+      "0.60 W"
+    ],
+    "answer": 1,
+    "explanation": "$P = e\\sigma AT^4 = 0.9 \\times 5.67 \\times 10^{-8} \\times 1.6 \\times 325^4 \\approx 911$ W, with $T = 325$ K."
+  },
+  {
+    "subject": "physics",
+    "topic": "Heat Transfer",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The plate of an electric stove is heated from $227^\\circ$C to $477^\\circ$C. The power it radiates increases by a factor of about",
+    "options": [
+      "2.10",
+      "1.50",
+      "5.06",
+      "3.38"
+    ],
+    "answer": 2,
+    "explanation": "Use kelvin: $\\left(\\frac{750}{500}\\right)^4 = 1.5^4 \\approx 5.06$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Heat Transfer",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The radiation from a glowing heater coil is strongest at a wavelength of 2.2 μm. Taking Wien's constant as $2.9 \\times 10^{-3}$ m K, the temperature of the coil is about",
+    "options": [
+      "659 K",
+      "1318 K",
+      "2636 K",
+      "$6.4 \\times 10^{-9}$ K"
+    ],
+    "answer": 1,
+    "explanation": "$T = \\frac{b}{\\lambda_m} = \\frac{2.9 \\times 10^{-3}}{2.2 \\times 10^{-6}} \\approx 1318$ K."
+  },
+  {
+    "subject": "physics",
+    "topic": "Heat Transfer",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The heating element of an electric kettle is placed at the bottom so that the whole of the water is heated quickly by",
+    "options": [
+      "conduction",
+      "radiation",
+      "evaporation",
+      "convection"
+    ],
+    "answer": 3,
+    "explanation": "Water warmed at the bottom becomes less dense and rises, while cooler water sinks to take its place, setting up convection currents."
+  },
+  {
+    "subject": "physics",
+    "topic": "Heat Transfer",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two black spheres of the same material hang in empty space. Sphere P has radius 10 cm and is at 600 K; sphere Q has radius 20 cm and is at 300 K. The ratio of the power radiated by P to that radiated by Q is",
+    "options": [
+      "0.25",
+      "2",
+      "4",
+      "16"
+    ],
+    "answer": 2,
+    "explanation": "$P \\propto r^2T^4$: $\\frac{1^2 \\times 2^4}{2^2 \\times 1^4} = \\frac{16}{4} = 4$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Heat Transfer",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The black drum of a grain dryer at a rice mill, with an outer surface area of 0.5 m², is at 400 K while its surroundings are at 300 K. Treating it as a black body ($\\sigma = 5.67 \\times 10^{-8}$ W m⁻² K⁻⁴), its net loss of heat by radiation is about",
+    "options": [
+      "496 W",
+      "726 W",
+      "230 W",
+      "2.8 W"
+    ],
+    "answer": 0,
+    "explanation": "$P = \\sigma A(T^4 - T_0^4) = 5.67 \\times 10^{-8} \\times 0.5 \\times (2.56 \\times 10^{10} - 8.1 \\times 10^9) \\approx 496$ W."
+  },
+  {
+    "subject": "physics",
+    "topic": "Heat Transfer",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Water boils away at a steady 0.5 g/s in an aluminium pan whose base is 5 mm thick with an area of 0.03 m² ($k = 205$ W m⁻¹ K⁻¹, $L_v = 2.26 \\times 10^6$ J/kg). All the heat passes through the base. The temperature difference across the base is about",
+    "options": [
+      "9.2 K",
+      "0.092 K",
+      "4.6 K",
+      "0.92 K"
+    ],
+    "answer": 3,
+    "explanation": "Heat current $= 0.0005 \\times 2.26 \\times 10^6 = 1130$ W, and $\\Delta T = \\frac{Pd}{kA} = \\frac{1130 \\times 0.005}{205 \\times 0.03} \\approx 0.92$ K."
+  },
+  {
+    "subject": "physics",
+    "topic": "Heat Transfer",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two slabs of equal thickness and area, with thermal conductivities 0.4 and 1.2 W m⁻¹ K⁻¹, are placed face to face so heat flows through one and then the other. The single conductivity of a slab of the same total thickness that would pass the same heat is",
+    "options": [
+      "0.6 W m⁻¹ K⁻¹",
+      "0.8 W m⁻¹ K⁻¹",
+      "0.3 W m⁻¹ K⁻¹",
+      "1.6 W m⁻¹ K⁻¹"
+    ],
+    "answer": 0,
+    "explanation": "For equal thicknesses in series $k = \\frac{2k_1k_2}{k_1 + k_2} = \\frac{2 \\times 0.4 \\times 1.2}{1.6} = 0.6$ W m⁻¹ K⁻¹."
+  },
+  {
+    "subject": "physics",
+    "topic": "Heat Transfer",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Three stars look red, yellow and blue-white. Treating them as black bodies, the one with the hottest surface is",
+    "options": [
+      "the red star",
+      "the yellow star",
+      "the blue-white star",
+      "all three are equally hot"
+    ],
+    "answer": 2,
+    "explanation": "By Wien's law the peak wavelength is shorter for a hotter body, and blue-white light has the shortest wavelengths of the three."
+  },
+  {
+    "subject": "physics",
+    "topic": "Heat Transfer",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A cup of milk tea at $85^\\circ$C cools at 3 K per minute in a room at $25^\\circ$C. By Newton's law of cooling, when it has reached $55^\\circ$C it cools at about",
+    "options": [
+      "1.9 K per minute",
+      "1.5 K per minute",
+      "2.0 K per minute",
+      "3.0 K per minute"
+    ],
+    "answer": 1,
+    "explanation": "The rate is proportional to the excess over the room: $3 \\times \\frac{55 - 25}{85 - 25} = 1.5$ K per minute."
+  },
+  {
+    "subject": "physics",
+    "topic": "Heat Transfer",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A thin dark roof tile faces the noon sun, which delivers 1000 W/m² onto it, all absorbed. Its back is perfectly insulated and convection is ignored, so it loses heat only by radiation from its front face as a black body ($\\sigma = 5.67 \\times 10^{-8}$ W m⁻² K⁻⁴). Its steady temperature is about",
+    "options": [
+      "364 K",
+      "306 K",
+      "433 K",
+      "273 K"
+    ],
+    "answer": 0,
+    "explanation": "In steady state $\\sigma T^4 = 1000$, so $T = \\left(\\frac{1000}{5.67 \\times 10^{-8}}\\right)^{1/4} \\approx 364$ K."
+  },
+  {
+    "subject": "physics",
+    "topic": "Heat Transfer",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A copper rod 0.5 m long with a cross-section of 2 cm² has its sides insulated and its ends kept at $100^\\circ$C and $20^\\circ$C. Taking $k = 390$ W m⁻¹ K⁻¹, the heat that flows along it in 5 minutes is about",
+    "options": [
+      "12.5 J",
+      "936 J",
+      "3744 J",
+      "4680 J"
+    ],
+    "answer": 2,
+    "explanation": "$P = \\frac{kA\\Delta T}{L} = \\frac{390 \\times 2 \\times 10^{-4} \\times 80}{0.5} = 12.48$ W, so $Q = 12.48 \\times 300 \\approx 3744$ J."
+  },
+  {
+    "subject": "physics",
+    "topic": "Heat Transfer",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The filament of a lamp radiates 60 W at 2400 K. If the same filament is run at 2600 K and all its power is radiated, the power becomes about",
+    "options": [
+      "82.6 W",
+      "76.3 W",
+      "70.4 W",
+      "65.0 W"
+    ],
+    "answer": 0,
+    "explanation": "$P \\propto T^4$: $60 \\times \\left(\\frac{2600}{2400}\\right)^4 = 60 \\times 1.377 \\approx 82.6$ W."
+  },
+  {
+    "subject": "physics",
+    "topic": "Heat Transfer",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A woollen shawl keeps a person warm on a cold Jumla night mainly because",
+    "options": [
+      "wool produces heat of its own",
+      "wool is a good absorber of radiation from the body",
+      "air trapped between its fibres is a poor conductor of heat",
+      "wool is a good conductor that spreads the body's heat evenly"
+    ],
+    "answer": 2,
+    "explanation": "Still air caught in the wool conducts heat very poorly and cannot set up convection currents, so less body heat escapes."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinetic Theory of Gases",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "On a winter morning in Kathmandu the air is at $7^\\circ$C. Taking $R = 8.31$ J mol⁻¹ K⁻¹, the rms speed of oxygen molecules ($M = 32$ g/mol) in it is about",
+    "options": [
+      "381 m/s",
+      "270 m/s",
+      "467 m/s",
+      "14.8 m/s"
+    ],
+    "answer": 2,
+    "explanation": "$v_{rms} = \\sqrt{\\frac{3RT}{M}} = \\sqrt{\\frac{3 \\times 8.31 \\times 280}{0.032}} \\approx 467$ m/s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinetic Theory of Gases",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "At what temperature would hydrogen molecules have the same rms speed as oxygen molecules at $47^\\circ$C?",
+    "options": [
+      "320 K",
+      "20 K",
+      "80 K",
+      "5120 K"
+    ],
+    "answer": 1,
+    "explanation": "Equal rms speeds need equal $\\frac{T}{M}$: $T_H = 320 \\times \\frac{2}{32} = 20$ K."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinetic Theory of Gases",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The air in a bus tyre is at an absolute pressure of 700 kPa and $12^\\circ$C before a hill drive. After the drive the air is at $47^\\circ$C. Taking the tyre's volume as fixed, its absolute pressure is about",
+    "options": [
+      "786 kPa",
+      "624 kPa",
+      "2742 kPa",
+      "735 kPa"
+    ],
+    "answer": 0,
+    "explanation": "At constant volume $p \\propto T$: $p = 700 \\times \\frac{320}{285} \\approx 786$ kPa."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinetic Theory of Gases",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The average translational kinetic energy of a gas molecule at $127^\\circ$C is (take $k = 1.38 \\times 10^{-23}$ J/K)",
+    "options": [
+      "$2.63 \\times 10^{-21}$ J",
+      "$5.52 \\times 10^{-21}$ J",
+      "$8.28 \\times 10^{-21}$ J",
+      "$1.24 \\times 10^{-20}$ J"
+    ],
+    "answer": 2,
+    "explanation": "$E = \\frac{3}{2}kT = 1.5 \\times 1.38 \\times 10^{-23} \\times 400 = 8.28 \\times 10^{-21}$ J."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinetic Theory of Gases",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A cable car cabin holds 4 m³ of air at 80 kPa and 280 K. Taking $k = 1.38 \\times 10^{-23}$ J/K, the number of air molecules in it is about",
+    "options": [
+      "$8.3 \\times 10^{22}$",
+      "$1.4 \\times 10^{26}$",
+      "$2.1 \\times 10^{25}$",
+      "$8.3 \\times 10^{25}$"
+    ],
+    "answer": 3,
+    "explanation": "$N = \\frac{pV}{kT} = \\frac{80000 \\times 4}{1.38 \\times 10^{-23} \\times 280} \\approx 8.3 \\times 10^{25}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinetic Theory of Gases",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A sealed balloon holds 2.0 L of air at 101 kPa and $25^\\circ$C in Kathmandu. It is carried to Everest base camp, where the pressure is 53 kPa and the temperature $-10^\\circ$C. Assuming its skin exerts no extra pressure, its volume there is about",
+    "options": [
+      "3.36 L",
+      "3.81 L",
+      "4.32 L",
+      "1.19 L"
+    ],
+    "answer": 0,
+    "explanation": "$V_2 = V_1\\frac{p_1}{p_2}\\frac{T_2}{T_1} = 2.0 \\times \\frac{101}{53} \\times \\frac{263}{298} \\approx 3.36$ L."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinetic Theory of Gases",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The total translational kinetic energy of the molecules of a gas in a 3 L container is 600 J. The pressure of the gas is about",
+    "options": [
+      "$6.67 \\times 10^4$ Pa",
+      "$2.0 \\times 10^5$ Pa",
+      "$3.0 \\times 10^5$ Pa",
+      "$1.33 \\times 10^5$ Pa"
+    ],
+    "answer": 3,
+    "explanation": "$p = \\frac{2}{3}\\frac{E}{V} = \\frac{2}{3} \\times \\frac{600}{0.003} \\approx 1.33 \\times 10^5$ Pa."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinetic Theory of Gases",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A cylinder of oxygen ($M = 32$ g/mol) and a balloon of hydrogen ($M = 2$ g/mol) sit side by side in a cold store at the same temperature. The ratio of the average translational kinetic energy of an oxygen molecule to that of a hydrogen molecule is",
+    "options": [
+      "16 : 1",
+      "4 : 1",
+      "1 : 16",
+      "1 : 1"
+    ],
+    "answer": 3,
+    "explanation": "The average translational kinetic energy per molecule is $\\frac{3}{2}kT$, which depends only on temperature, so the ratio is 1 : 1 whatever the masses."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinetic Theory of Gases",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For a diatomic ideal gas such as nitrogen at room temperature, the ratio $\\gamma = \\frac{C_p}{C_v}$ is",
+    "options": [
+      "1.40",
+      "1.67",
+      "1.33",
+      "1.29"
+    ],
+    "answer": 0,
+    "explanation": "Five degrees of freedom give $C_v = \\frac{5}{2}R$ and $C_p = \\frac{7}{2}R$, so $\\gamma = \\frac{7}{5} = 1.40$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinetic Theory of Gases",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The internal energy of 2 mol of nitrogen, treated as an ideal diatomic gas at 300 K, is about ($R = 8.31$ J mol⁻¹ K⁻¹)",
+    "options": [
+      "12.5 kJ",
+      "7.5 kJ",
+      "17.5 kJ",
+      "5.0 kJ"
+    ],
+    "answer": 0,
+    "explanation": "$U = \\frac{5}{2}nRT = 2.5 \\times 2 \\times 8.31 \\times 300 \\approx 12.5$ kJ."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinetic Theory of Gases",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A 3 L cylinder of air at 200 kPa is joined by a thin pipe to a 5 L cylinder of air at 120 kPa, both at the same temperature. When the tap between them is opened and the temperature stays the same, the common pressure is",
+    "options": [
+      "150 kPa",
+      "160 kPa",
+      "320 kPa",
+      "75 kPa"
+    ],
+    "answer": 0,
+    "explanation": "$p = \\frac{p_1V_1 + p_2V_2}{V_1 + V_2} = \\frac{600 + 600}{8} = 150$ kPa."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinetic Theory of Gases",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Air has a density of 1.2 kg/m³ at 100 kPa and 300 K. Its density at a hill station where the pressure is 60 kPa and the temperature is 270 K is",
+    "options": [
+      "0.65 kg/m³",
+      "0.80 kg/m³",
+      "0.72 kg/m³",
+      "1.33 kg/m³"
+    ],
+    "answer": 1,
+    "explanation": "$\\rho \\propto \\frac{p}{T}$: $\\rho = 1.2 \\times \\frac{60}{100} \\times \\frac{300}{270} = 0.80$ kg/m³."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinetic Theory of Gases",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A gas starts at $27^\\circ$C. To what temperature must it be heated so that the rms speed of its molecules rises by 10%?",
+    "options": [
+      "$57^\\circ$C",
+      "$90^\\circ$C",
+      "$29.7^\\circ$C",
+      "$117^\\circ$C"
+    ],
+    "answer": 1,
+    "explanation": "$T \\propto v_{rms}^2$, so $T = 300 \\times 1.1^2 = 363$ K $= 90^\\circ$C."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinetic Theory of Gases",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A 10 L oxygen cylinder for climbers is filled to 15 MPa at $27^\\circ$C. High on the mountain, at $-13^\\circ$C, its gauge shows that the pressure has fallen to 6 MPa. Taking $R = 8.31$ J mol⁻¹ K⁻¹ and $M = 32$ g/mol, the mass of oxygen used is about",
+    "options": [
+      "1.04 kg",
+      "1.16 kg",
+      "0.89 kg",
+      "1.93 kg"
+    ],
+    "answer": 0,
+    "explanation": "$m = \\frac{pVM}{RT}$: at first $\\frac{15 \\times 10^6 \\times 0.01 \\times 0.032}{8.31 \\times 300} \\approx 1.93$ kg, later $\\frac{6 \\times 10^6 \\times 0.01 \\times 0.032}{8.31 \\times 260} \\approx 0.89$ kg, so about 1.04 kg was used."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinetic Theory of Gases",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A room of volume 60 m³ in a Kathmandu house is warmed from $7^\\circ$C to $22^\\circ$C by a heater, while the pressure stays at 100 kPa because air leaks out through gaps. Taking the molar mass of air as 29 g/mol and $R = 8.31$ J mol⁻¹ K⁻¹, the mass of air that leaves the room is about",
+    "options": [
+      "71.0 kg",
+      "74.8 kg",
+      "15.2 kg",
+      "3.8 kg"
+    ],
+    "answer": 3,
+    "explanation": "$m = \\frac{pVM}{RT}$ gives $\\frac{10^5 \\times 60 \\times 0.029}{8.31 \\times 280} \\approx 74.8$ kg at first and $\\frac{10^5 \\times 60 \\times 0.029}{8.31 \\times 295} \\approx 71.0$ kg after, so about 3.8 kg leaves."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinetic Theory of Gases",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A fixed mass of an ideal gas is compressed slowly so that its pressure doubles while its temperature stays the same. The rms speed of its molecules",
+    "options": [
+      "doubles",
+      "becomes $\\sqrt{2}$ times",
+      "stays the same",
+      "becomes half"
+    ],
+    "answer": 2,
+    "explanation": "$v_{rms} = \\sqrt{\\frac{3RT}{M}}$ depends only on temperature and molar mass, neither of which changes."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinetic Theory of Gases",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "At the same temperature, the ratio of the rms speed of hydrogen molecules ($M = 2$) to that of nitrogen molecules ($M = 28$) is about",
+    "options": [
+      "14",
+      "0.27",
+      "3.74",
+      "1"
+    ],
+    "answer": 2,
+    "explanation": "$\\frac{v_H}{v_N} = \\sqrt{\\frac{28}{2}} = \\sqrt{14} \\approx 3.74$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinetic Theory of Gases",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A mixture contains 2 mol of helium (monatomic) and 3 mol of nitrogen (diatomic), both ideal. The ratio $\\gamma = \\frac{C_p}{C_v}$ for the mixture is about",
+    "options": [
+      "1.51",
+      "1.48",
+      "1.40",
+      "1.67"
+    ],
+    "answer": 1,
+    "explanation": "$C_v = \\frac{2 \\times 1.5R + 3 \\times 2.5R}{5} = 2.1R$ and $C_p = 3.1R$, so $\\gamma = \\frac{3.1}{2.1} \\approx 1.48$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermodynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Steam in a pressure cooker takes in 1.2 kJ of heat while it pushes back a piston-like weight, so that its volume increases from 2 L to 5 L at a steady 120 kPa. The change in its internal energy is",
+    "options": [
+      "1560 J",
+      "1200 J",
+      "840 J",
+      "360 J"
+    ],
+    "answer": 2,
+    "explanation": "Work done by the gas $= p\\Delta V = 120000 \\times 0.003 = 360$ J, so $\\Delta U = Q - W = 1200 - 360 = 840$ J."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermodynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "0.5 mol of an ideal gas at 300 K expands isothermally to three times its volume. Taking $R = 8.31$ J mol⁻¹ K⁻¹ and $\\ln 3 = 1.099$, the work it does is about",
+    "options": [
+      "2.49 kJ",
+      "1.25 kJ",
+      "0.59 kJ",
+      "1.37 kJ"
+    ],
+    "answer": 3,
+    "explanation": "$W = nRT\\ln\\frac{V_2}{V_1} = 0.5 \\times 8.31 \\times 300 \\times 1.099 \\approx 1.37$ kJ."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermodynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In a bus's diesel engine, air at 300 K is compressed adiabatically to $\\frac{1}{16}$ of its volume. Taking $\\gamma = 1.4$ and $16^{0.4} = 3.03$, the temperature at the end of compression is about",
+    "options": [
+      "909 K",
+      "1200 K",
+      "4800 K",
+      "600 K"
+    ],
+    "answer": 0,
+    "explanation": "$TV^{\\gamma - 1}$ is constant, so $T = 300 \\times 16^{0.4} = 300 \\times 3.03 \\approx 909$ K."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermodynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A Carnot engine works between $377^\\circ$C and $52^\\circ$C. If it takes in 4.2 kJ of heat in each cycle, the work it gives out per cycle is",
+    "options": [
+      "3.6 kJ",
+      "0.58 kJ",
+      "1.05 kJ",
+      "2.1 kJ"
+    ],
+    "answer": 3,
+    "explanation": "$\\eta = 1 - \\frac{325}{650} = 0.5$ using kelvin, so $W = 0.5 \\times 4.2 = 2.1$ kJ."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermodynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "An ideal refrigerator keeps its freezer at $-13^\\circ$C in a kitchen at $39^\\circ$C. The least work it needs to freeze 1 kg of water already at $0^\\circ$C, taking $L_f = 3.36 \\times 10^5$ J/kg, is",
+    "options": [
+      "56.0 kJ",
+      "403 kJ",
+      "1.68 MJ",
+      "67.2 kJ"
+    ],
+    "answer": 3,
+    "explanation": "$COP = \\frac{T_c}{T_h - T_c} = \\frac{260}{52} = 5$, so $W = \\frac{3.36 \\times 10^5}{5} = 6.72 \\times 10^4$ J."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermodynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In an isothermal expansion of an ideal gas, the change in its internal energy is",
+    "options": [
+      "zero",
+      "equal to the heat absorbed",
+      "equal to the work done by the gas",
+      "negative"
+    ],
+    "answer": 0,
+    "explanation": "The internal energy of an ideal gas depends only on temperature, which stays constant; so all the heat absorbed goes into work."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermodynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "When a bicycle tube bursts suddenly, the escaping air feels cool. The expansion of this air is nearly",
+    "options": [
+      "isothermal, so its temperature stays fixed",
+      "adiabatic, so it does work at the cost of its internal energy",
+      "isobaric, so its pressure stays fixed",
+      "isochoric, so it does no work"
+    ],
+    "answer": 1,
+    "explanation": "The expansion is too quick for heat to flow in, so $Q \\approx 0$ and the work done by the air lowers its internal energy and temperature."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermodynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "700 J of heat is given to a diatomic ideal gas kept at constant pressure. The work done by the gas as it expands is",
+    "options": [
+      "500 J",
+      "280 J",
+      "200 J",
+      "400 J"
+    ],
+    "answer": 2,
+    "explanation": "At constant pressure $\\frac{W}{Q} = \\frac{nR\\Delta T}{nC_p\\Delta T} = \\frac{R}{\\frac{7}{2}R} = \\frac{2}{7}$, so $W = \\frac{2}{7} \\times 700 = 200$ J."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermodynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For air, take the molar mass as 29 g/mol, $\\gamma = 1.4$ and $R = 8.31$ J mol⁻¹ K⁻¹. Its specific heat at constant volume is about",
+    "options": [
+      "1003 J kg⁻¹ K⁻¹",
+      "287 J kg⁻¹ K⁻¹",
+      "716 J kg⁻¹ K⁻¹",
+      "205 J kg⁻¹ K⁻¹"
+    ],
+    "answer": 2,
+    "explanation": "Per kilogram $c_p - c_v = \\frac{R}{M} = \\frac{8.31}{0.029} \\approx 287$, and $c_v = \\frac{287}{\\gamma - 1} = \\frac{287}{0.4} \\approx 716$ J kg⁻¹ K⁻¹."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermodynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A gas is taken round a cycle that is a rectangle on a p–V graph, with pressures of 100 kPa and 300 kPa and volumes of 2 L and 5 L. The net heat it absorbs in one cycle is",
+    "options": [
+      "600 J",
+      "1500 J",
+      "900 J",
+      "300 J"
+    ],
+    "answer": 0,
+    "explanation": "Over a cycle $\\Delta U = 0$, so the net heat equals the enclosed area: $(300 - 100) \\times 10^3 \\times (5 - 2) \\times 10^{-3} = 600$ J."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermodynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Air ($\\gamma = 1.4$) in a pump is compressed adiabatically to one quarter of its volume. Taking $4^{1.4} = 6.96$, its pressure becomes about",
+    "options": [
+      "4 times",
+      "6.96 times",
+      "1.74 times",
+      "5.6 times"
+    ],
+    "answer": 1,
+    "explanation": "$pV^\\gamma$ is constant, so $\\frac{p_2}{p_1} = 4^{1.4} \\approx 6.96$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermodynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Snow lying on a roof contains 2 kg of ice, which melts at $0^\\circ$C. Taking $L_f = 3.36 \\times 10^5$ J/kg, the increase in the entropy of the ice as it melts is about",
+    "options": [
+      "2.46 kJ/K",
+      "1.23 kJ/K",
+      "24.6 kJ/K",
+      "0.67 kJ/K"
+    ],
+    "answer": 0,
+    "explanation": "$\\Delta S = \\frac{Q}{T} = \\frac{2 \\times 3.36 \\times 10^5}{273} \\approx 2.46 \\times 10^3$ J/K."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermodynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "An engine takes in 5 kJ of heat from a source at 600 K and gives out 3.5 kJ to a sink at 300 K in each cycle. Its efficiency, as a percentage of the Carnot efficiency between the same temperatures, is",
+    "options": [
+      "30%",
+      "60%",
+      "50%",
+      "70%"
+    ],
+    "answer": 1,
+    "explanation": "Its efficiency is $\\frac{5 - 3.5}{5} = 30\\%$ and the Carnot value is $1 - \\frac{300}{600} = 50\\%$, so it reaches $\\frac{30}{50} = 60\\%$ of it."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermodynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A monatomic ideal gas at 480 K expands adiabatically to 8 times its volume. Its final temperature is",
+    "options": [
+      "60 K",
+      "120 K",
+      "209 K",
+      "240 K"
+    ],
+    "answer": 1,
+    "explanation": "$TV^{\\gamma - 1}$ is constant with $\\gamma - 1 = \\frac{2}{3}$, so $T = 480 \\times 8^{-2/3} = \\frac{480}{4} = 120$ K."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermodynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "0.3 mol of a diatomic ideal gas sealed in a rigid tin is warmed by 40 K in the sun. Taking $R = 8.31$ J mol⁻¹ K⁻¹, the heat it absorbs is about",
+    "options": [
+      "349 J",
+      "150 J",
+      "100 J",
+      "249 J"
+    ],
+    "answer": 3,
+    "explanation": "At constant volume $Q = nC_v\\Delta T = 0.3 \\times \\frac{5}{2} \\times 8.31 \\times 40 \\approx 249$ J."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermodynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In which process does an ideal gas do no work on its surroundings?",
+    "options": [
+      "Isochoric",
+      "Isobaric",
+      "Isothermal",
+      "Adiabatic"
+    ],
+    "answer": 0,
+    "explanation": "Work is $\\int p\\,dV$, which is zero when the volume does not change."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermodynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A Carnot engine with its sink at $7^\\circ$C has an efficiency of 30%. Keeping the sink the same, by how much must the source temperature be raised to make the efficiency 50%?",
+    "options": [
+      "80 K",
+      "120 K",
+      "200 K",
+      "160 K"
+    ],
+    "answer": 3,
+    "explanation": "$T_1 = \\frac{280}{1 - 0.3} = 400$ K at first and $\\frac{280}{1 - 0.5} = 560$ K afterwards, a rise of 160 K."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermodynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "An ideal heat pump keeps a house in Jumla at $22^\\circ$C while it is $-3^\\circ$C outside. To deliver 2 kW of heat into the house it needs an electrical power of about",
+    "options": [
+      "185 W",
+      "2.0 kW",
+      "23.6 kW",
+      "169 W"
+    ],
+    "answer": 3,
+    "explanation": "For heating $COP = \\frac{T_h}{T_h - T_c} = \\frac{295}{25} = 11.8$, so $P = \\frac{2000}{11.8} \\approx 169$ W."
+  }
+]

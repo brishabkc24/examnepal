@@ -1,0 +1,1442 @@
+[
+  {
+    "subject": "mathematics",
+    "topic": "Quadratic Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Squaring each root of $x^2 + 3x - 5 = 0$ produces the two roots of which quadratic equation?",
+    "options": [
+      "$x^2 + 19x + 25 = 0$",
+      "$x^2 - 9x + 25 = 0$",
+      "$x^2 - 19x - 25 = 0$",
+      "$x^2 - 19x + 25 = 0$"
+    ],
+    "answer": 3,
+    "explanation": "$\\alpha^2 + \\beta^2 = (-3)^2 - 2(-5) = 19$ and $\\alpha^2\\beta^2 = 25$, so the equation is $x^2 - 19x + 25 = 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Complex Numbers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $\\frac{z - 2}{z + 2}$ is purely imaginary (and non-zero), then $|z|$ equals",
+    "options": [
+      "$2$",
+      "$4$",
+      "$1$",
+      "$\\sqrt{2}$"
+    ],
+    "answer": 0,
+    "explanation": "With $z = x + iy$, the real part of $\\frac{(z - 2)(\\bar{z} + 2)}{|z + 2|^2}$ is $\\frac{x^2 + y^2 - 4}{|z + 2|^2}$. Setting it to zero gives $|z| = 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Complex Numbers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The conjugate of $\\frac{(2 + i)^2}{3 - i}$ is",
+    "options": [
+      "$\\frac{1 + 3i}{2}$",
+      "$\\frac{3 - i}{2}$",
+      "$\\frac{1 - 3i}{2}$",
+      "$\\frac{-1 + 3i}{2}$"
+    ],
+    "answer": 2,
+    "explanation": "$(2 + i)^2 = 3 + 4i$, and $\\frac{3 + 4i}{3 - i} = \\frac{(3 + 4i)(3 + i)}{10} = \\frac{5 + 15i}{10} = \\frac{1 + 3i}{2}$. Its conjugate is $\\frac{1 - 3i}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Quadratic Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The two roots of $x^2 - 3x + 1 = 0$ are named so that $\\alpha > \\beta$. The value of $\\alpha^2 - \\beta^2$ is",
+    "options": [
+      "$3\\sqrt{5}$",
+      "$\\sqrt{5}$",
+      "$5$",
+      "$7$"
+    ],
+    "answer": 0,
+    "explanation": "$\\alpha - \\beta = \\sqrt{(\\alpha + \\beta)^2 - 4\\alpha\\beta} = \\sqrt{5}$, so $\\alpha^2 - \\beta^2 = (\\alpha + \\beta)(\\alpha - \\beta) = 3\\sqrt{5}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Quadratic Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Let $\\alpha$ and $\\beta$ be the zeros of $2x^2 - 3x - 4$. A new quadratic, written with integer coefficients and leading coefficient $4$, has zeros $\\alpha + \\frac{1}{\\beta}$ and $\\beta + \\frac{1}{\\alpha}$. It is",
+    "options": [
+      "$4x^2 + 3x - 2 = 0$",
+      "$4x^2 - 3x + 2 = 0$",
+      "$4x^2 - 3x - 2 = 0$",
+      "$4x^2 - 9x - 2 = 0$"
+    ],
+    "answer": 2,
+    "explanation": "Here $\\alpha + \\beta = \\frac{3}{2}$ and $\\alpha\\beta = -2$. The new sum is $\\frac{3}{2} + \\frac{3/2}{-2} = \\frac{3}{4}$ and the new product is $\\alpha\\beta + 2 + \\frac{1}{\\alpha\\beta} = -\\frac{1}{2}$, giving $4x^2 - 3x - 2 = 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Complex Numbers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For real $\\theta$, the number $\\frac{1 + i\\cos\\theta}{1 - 2i\\cos\\theta}$ is purely imaginary exactly when ($n$ an integer)",
+    "options": [
+      "$\\theta = 2n\\pi \\pm \\frac{\\pi}{4}$",
+      "$\\theta = n\\pi \\pm \\frac{\\pi}{3}$",
+      "$\\theta = n\\pi \\pm \\frac{\\pi}{4}$",
+      "$\\theta = (2n + 1)\\frac{\\pi}{2}$"
+    ],
+    "answer": 2,
+    "explanation": "Multiplying by the conjugate of the denominator, the numerator becomes $(1 - 2\\cos^2\\theta) + 3i\\cos\\theta$. The real part vanishes when $\\cos^2\\theta = \\frac{1}{2}$, that is $\\theta = n\\pi \\pm \\frac{\\pi}{4}$, where the imaginary part is non-zero."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Quadratic Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The roots of $(a - b)x^2 + (b - c)x + (c - a) = 0$, where $a \\ne b$, are equal. Then",
+    "options": [
+      "$2a = b + c$",
+      "$2b = a + c$",
+      "$2c = a + b$",
+      "$a + b + c = 0$"
+    ],
+    "answer": 0,
+    "explanation": "The coefficients add to $0$, so $x = 1$ is a root; equal roots means both are $1$. Their product $\\frac{c - a}{a - b} = 1$ gives $2a = b + c$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Quadratic Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The sum of the squares of the roots of $x^2 - (a - 2)x - a - 1 = 0$ is least when $a$ equals",
+    "options": [
+      "$2$",
+      "$-1$",
+      "$0$",
+      "$1$"
+    ],
+    "answer": 3,
+    "explanation": "The sum of squares is $(a - 2)^2 + 2(a + 1) = a^2 - 2a + 6 = (a - 1)^2 + 5$, which is least at $a = 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Polynomial Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The sum of all the roots of $(x^2 + x)^2 - 8(x^2 + x) + 12 = 0$ is",
+    "options": [
+      "$0$",
+      "$-2$",
+      "$8$",
+      "$-4$"
+    ],
+    "answer": 1,
+    "explanation": "With $t = x^2 + x$, $t = 2$ or $6$. Then $x^2 + x - 2 = 0$ gives $1, -2$ and $x^2 + x - 6 = 0$ gives $2, -3$; the sum is $-2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Quadratic Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The sum of all real roots of $|x - 1|^2 - 3|x - 1| + 2 = 0$ is",
+    "options": [
+      "$3$",
+      "$4$",
+      "$6$",
+      "$0$"
+    ],
+    "answer": 1,
+    "explanation": "With $t = |x - 1|$, $t^2 - 3t + 2 = 0$ gives $t = 1$ or $2$. So $x = 0, 2, -1, 3$, whose sum is $4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Polynomial Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A quadratic polynomial $P$ has $P(1) = 2$, $P(2) = 5$ and $P(3) = 10$. The value of $P(4)$ is",
+    "options": [
+      "$15$",
+      "$14$",
+      "$19$",
+      "$17$"
+    ],
+    "answer": 3,
+    "explanation": "Writing $P(x) = ax^2 + bx + c$ and solving gives $a = 1$, $b = 0$, $c = 1$, so $P(x) = x^2 + 1$ and $P(4) = 17$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Quadratic Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The number of integers $k$ for which $x^2 + kx + 16 = 0$ has no real roots is",
+    "options": [
+      "$16$",
+      "$17$",
+      "$14$",
+      "$15$"
+    ],
+    "answer": 3,
+    "explanation": "No real roots needs $k^2 - 64 < 0$, so $-8 < k < 8$, which contains the $15$ integers $-7, \\dots, 7$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Polynomial Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The equation whose roots are the reciprocals of the roots of $2x^3 - 5x^2 + 3x - 1 = 0$ is",
+    "options": [
+      "$x^3 - 3x^2 + 5x - 2 = 0$",
+      "$x^3 - 5x^2 + 3x - 2 = 0$",
+      "$2x^3 - 3x^2 + 5x - 1 = 0$",
+      "$x^3 + 3x^2 - 5x + 2 = 0$"
+    ],
+    "answer": 0,
+    "explanation": "Replace $x$ by $\\frac{1}{x}$ and multiply by $x^3$: $2 - 5x + 3x^2 - x^3 = 0$, that is $x^3 - 3x^2 + 5x - 2 = 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Complex Numbers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "$ABCD$ is a square with its vertices in anticlockwise order. If $A = 1 + i$ and $B = 4 + 2i$, then $C$ is",
+    "options": [
+      "$5 - i$",
+      "$4i$",
+      "$3 + 5i$",
+      "$2 + 6i$"
+    ],
+    "answer": 2,
+    "explanation": "$\\overrightarrow{BC}$ is $\\overrightarrow{AB} = 3 + i$ turned through $+90^\\circ$: $i(3 + i) = -1 + 3i$. So $C = 4 + 2i + (-1 + 3i) = 3 + 5i$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Polynomial Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The cubic $2x^3 + 5x^2 - 4x + 3 = 0$ has roots $p$, $q$, $r$. The value of $\\frac{1}{p^2} + \\frac{1}{q^2} + \\frac{1}{r^2}$ is",
+    "options": [
+      "$-\\frac{14}{9}$",
+      "$\\frac{16}{9}$",
+      "$\\frac{46}{9}$",
+      "$\\frac{14}{9}$"
+    ],
+    "answer": 0,
+    "explanation": "$\\sum\\frac{1}{p} = \\frac{\\sum pq}{pqr} = \\frac{-2}{-3/2} = \\frac{4}{3}$ and $\\sum\\frac{1}{pq} = \\frac{\\sum p}{pqr} = \\frac{-5/2}{-3/2} = \\frac{5}{3}$. So the sum is $\\frac{16}{9} - \\frac{10}{3} = -\\frac{14}{9}$ (negative because two roots are non-real)."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Complex Numbers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "If $|z| = 2$, then $z + \\frac{4}{z}$ is always",
+    "options": [
+      "a purely imaginary number",
+      "a number of modulus $2$",
+      "equal to $0$",
+      "a real number in $[-4, 4]$"
+    ],
+    "answer": 3,
+    "explanation": "$|z| = 2$ gives $z\\bar{z} = 4$, so $\\frac{4}{z} = \\bar{z}$ and $z + \\frac{4}{z} = z + \\bar{z} = 2\\,\\mathrm{Re}(z)$, a real number between $-4$ and $4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Complex Numbers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The three roots of $z^3 = 8i$ are the vertices of a triangle whose area is",
+    "options": [
+      "$6\\sqrt{3}$",
+      "$\\sqrt{3}$",
+      "$3\\sqrt{3}$",
+      "$12\\sqrt{3}$"
+    ],
+    "answer": 2,
+    "explanation": "All roots have modulus $2$ and are $120^\\circ$ apart, so they form an equilateral triangle with circumradius $2$ and side $2\\sqrt{3}$. Its area is $\\frac{\\sqrt{3}}{4} \\times 12 = 3\\sqrt{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Complex Numbers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The roots of $z^2 - (5 - i)z + 8 - i = 0$ are $z_1$ and $z_2$. The value of $|z_1| + |z_2|$ is",
+    "options": [
+      "$\\sqrt{5} + \\sqrt{13}$",
+      "$\\sqrt{26}$",
+      "$2\\sqrt{5}$",
+      "$\\sqrt{34}$"
+    ],
+    "answer": 0,
+    "explanation": "The roots are $2 + i$ and $3 - 2i$ (sum $5 - i$, product $6 - 4i + 3i + 2 = 8 - i$). Their moduli are $\\sqrt{5}$ and $\\sqrt{13}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Quadratic Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Each root of $x^2 + px + q = 0$ is $3$ more than a root of $x^2 - 7x + 11 = 0$. The value of $p + q$ is",
+    "options": [
+      "$28$",
+      "$-2$",
+      "$54$",
+      "$4$"
+    ],
+    "answer": 0,
+    "explanation": "The new equation comes from replacing $x$ by $x - 3$: $(x - 3)^2 - 7(x - 3) + 11 = x^2 - 13x + 41$. So $p = -13$, $q = 41$ and $p + q = 28$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Quadratic Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The sum of the real solutions of $4^x - 3 \\cdot 2^{x+1} + 8 = 0$ is",
+    "options": [
+      "$6$",
+      "$2$",
+      "$3$",
+      "$8$"
+    ],
+    "answer": 2,
+    "explanation": "With $t = 2^x$, $t^2 - 6t + 8 = 0$ gives $t = 2$ or $4$, so $x = 1$ or $2$, and the sum is $3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Complex Numbers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The four roots of $z^4 + 81 = 0$ are the vertices of a square in the Argand plane. Its area is",
+    "options": [
+      "$36$",
+      "$9$",
+      "$18$",
+      "$81$"
+    ],
+    "answer": 2,
+    "explanation": "All roots have modulus $3$, so the square has diagonals of length $6$. Its area is $\\frac{1}{2} \\times 6 \\times 6 = 18$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Complex Numbers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The square roots of $-15 - 8i$ are",
+    "options": [
+      "$\\pm(4 - i)$",
+      "$\\pm(1 + 4i)$",
+      "$\\pm(4 + i)$",
+      "$\\pm(1 - 4i)$"
+    ],
+    "answer": 3,
+    "explanation": "$(1 - 4i)^2 = 1 - 8i - 16 = -15 - 8i$. The other choices square to $15 - 8i$, $-15 + 8i$ and $15 + 8i$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Complex Numbers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Written in polar form with a positive modulus, the number $-2\\left(\\cos\\frac{\\pi}{6} + i\\sin\\frac{\\pi}{6}\\right)$ has principal argument",
+    "options": [
+      "$\\frac{\\pi}{6}$",
+      "$-\\frac{5\\pi}{6}$",
+      "$\\frac{5\\pi}{6}$",
+      "$\\frac{7\\pi}{6}$"
+    ],
+    "answer": 1,
+    "explanation": "The number is $-\\sqrt{3} - i$, in the third quadrant. Multiplying by $-1$ adds $\\pi$ to the argument: $\\frac{\\pi}{6} + \\pi = \\frac{7\\pi}{6}$, whose principal value is $-\\frac{5\\pi}{6}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Polynomial Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The remainder when $x^{100}$ is divided by $x^2 - 3x + 2$ is",
+    "options": [
+      "$(2^{100} - 1)x + 2 - 2^{100}$",
+      "$(2^{100} - 1)x + 2^{100} - 2$",
+      "$(2^{100} + 1)x - 2^{100}$",
+      "$2^{100}x - 2^{100} + 1$"
+    ],
+    "answer": 0,
+    "explanation": "Write $x^{100} = (x - 1)(x - 2)q(x) + ax + b$. Putting $x = 1, 2$: $a + b = 1$ and $2a + b = 2^{100}$, so $a = 2^{100} - 1$ and $b = 2 - 2^{100}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Complex Numbers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $x$ and $y$ are real and $(x + iy)(2 - 3i) = 4 + i$, then $x + y$ equals",
+    "options": [
+      "$\\frac{11}{13}$",
+      "$1$",
+      "$\\frac{9}{13}$",
+      "$\\frac{19}{13}$"
+    ],
+    "answer": 3,
+    "explanation": "$x + iy = \\frac{4 + i}{2 - 3i} = \\frac{(4 + i)(2 + 3i)}{13} = \\frac{5 + 14i}{13}$, so $x + y = \\frac{19}{13}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Quadratic Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The equations $x^2 - 5x + k = 0$ and $x^2 - 7x + 2k = 0$ have a common non-zero root. The value of $k$ is",
+    "options": [
+      "$3$",
+      "$6$",
+      "$4$",
+      "$12$"
+    ],
+    "answer": 1,
+    "explanation": "For the common root $r$, subtracting the equations gives $2r - k = 0$, so $k = 2r$. Then $r^2 - 5r + 2r = 0$ gives $r = 3$ and $k = 6$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Quadratic Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The number $2$ lies strictly between the roots of $x^2 - kx + k + 3 = 0$ exactly when",
+    "options": [
+      "$k < 7$",
+      "$k > 7$",
+      "$k > 6$",
+      "$2 < k < 6$"
+    ],
+    "answer": 1,
+    "explanation": "For an upward parabola, $2$ lies between the roots exactly when $f(2) < 0$: $4 - 2k + k + 3 < 0$, so $k > 7$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Quadratic Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $3 - 2i$ is a root of $x^2 + px + q = 0$, where $p$ and $q$ are real, then $p + q$ equals",
+    "options": [
+      "$19$",
+      "$-7$",
+      "$-19$",
+      "$7$"
+    ],
+    "answer": 3,
+    "explanation": "The other root is $3 + 2i$. The sum of roots is $6$, so $p = -6$, and the product is $9 + 4 = 13$, so $q = 13$. Hence $p + q = 7$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Complex Numbers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The roots of $z^2 - 6z + 13 = 0$ are $z_1$ and $z_2$. The value of $|z_1 - z_2|$ is",
+    "options": [
+      "$2$",
+      "$4$",
+      "$6$",
+      "$\\sqrt{13}$"
+    ],
+    "answer": 1,
+    "explanation": "The roots are $3 \\pm 2i$, so $z_1 - z_2 = \\pm 4i$ and its modulus is $4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Complex Numbers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The value of $1 + i + i^2 + i^3 + \\cdots + i^{2026}$ is",
+    "options": [
+      "$1 + i$",
+      "$0$",
+      "$i$",
+      "$-1$"
+    ],
+    "answer": 2,
+    "explanation": "There are $2027$ terms. Each block of four consecutive powers adds to $0$, and $2027 = 4 \\times 506 + 3$, leaving $i^{2024} + i^{2025} + i^{2026} = 1 + i - 1 = i$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Quadratic Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Both roots $\\alpha$ and $\\beta$ of $x^2 - 4x + 1 = 0$ are positive. The value of $\\sqrt{\\alpha} + \\sqrt{\\beta}$ is",
+    "options": [
+      "$6$",
+      "$2\\sqrt{2}$",
+      "$\\sqrt{6}$",
+      "$\\sqrt{3} + 1$"
+    ],
+    "answer": 2,
+    "explanation": "$(\\sqrt{\\alpha} + \\sqrt{\\beta})^2 = \\alpha + \\beta + 2\\sqrt{\\alpha\\beta} = 4 + 2 = 6$, and the sum is positive, so it equals $\\sqrt{6}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Quadratic Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Let $\\alpha$ and $\\beta$ be the roots of $x^2 - 4x - 3 = 0$ and $S_n = \\alpha^n + \\beta^n$. Using the recurrence these power sums obey, $\\frac{S_7 - 3S_5}{S_6}$ equals",
+    "options": [
+      "$3$",
+      "$4$",
+      "$-4$",
+      "$1$"
+    ],
+    "answer": 1,
+    "explanation": "Each root satisfies $x^2 = 4x + 3$, so $x^7 = 4x^6 + 3x^5$ and $S_7 = 4S_6 + 3S_5$. Hence $\\frac{S_7 - 3S_5}{S_6} = 4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Quadratic Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The roots of $x^2 - kx + 9 = 0$ are real and the sum of their squares is $18$. Then $k$ equals",
+    "options": [
+      "$6$ only",
+      "$\\pm 3\\sqrt{2}$",
+      "$\\pm 3$",
+      "$\\pm 6$"
+    ],
+    "answer": 3,
+    "explanation": "$\\alpha^2 + \\beta^2 = k^2 - 18 = 18$ gives $k^2 = 36$. For $k = \\pm 6$ the discriminant $k^2 - 36 = 0$, so the roots are real."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Complex Numbers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "If $z + \\frac{1}{z} = 1$, then $z^{100} + \\frac{1}{z^{100}}$ equals",
+    "options": [
+      "$1$",
+      "$-1$",
+      "$2$",
+      "$-2$"
+    ],
+    "answer": 1,
+    "explanation": "$z^2 - z + 1 = 0$ gives $z = \\cos\\frac{\\pi}{3} \\pm i\\sin\\frac{\\pi}{3}$. Then $z^{100} + z^{-100} = 2\\cos\\frac{100\\pi}{3} = 2\\cos\\frac{4\\pi}{3} = -1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Polynomial Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $x^2 - 3x + 2$ is a factor of $x^4 - px^2 + q$, then $(p, q)$ is",
+    "options": [
+      "$(5, 4)$",
+      "$(4, 5)$",
+      "$(5, -4)$",
+      "$(-5, 4)$"
+    ],
+    "answer": 0,
+    "explanation": "The zeros $1$ and $2$ must satisfy the quartic: $1 - p + q = 0$ and $16 - 4p + q = 0$. Subtracting gives $p = 5$, then $q = 4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Polynomial Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The equation whose roots are each $2$ less than the roots of $x^3 - 6x^2 + 11x - 6 = 0$ is",
+    "options": [
+      "$x^3 + x = 0$",
+      "$x^3 - 3x^2 + 2x = 0$",
+      "$x^3 - x = 0$",
+      "$x^3 - 2x = 0$"
+    ],
+    "answer": 2,
+    "explanation": "Replace $x$ by $x + 2$. The original roots $1, 2, 3$ become $-1, 0, 1$, so the new equation is $x(x - 1)(x + 1) = x^3 - x = 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Quadratic Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A quadratic equation has real roots whose sum is $5$ and whose cubes add up to $35$. The monic form of this equation is",
+    "options": [
+      "$x^2 - 5x - 6 = 0$",
+      "$x^2 - 5x + 6 = 0$",
+      "$x^2 + 5x + 6 = 0$",
+      "$x^2 - 5x + 4 = 0$"
+    ],
+    "answer": 1,
+    "explanation": "With sum $s = 5$ and product $p$: $s^3 - 3ps = 125 - 15p = 35$, so $p = 6$. The equation is $x^2 - 5x + 6 = 0$ (roots $2$ and $3$)."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Polynomial Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The sum of the squares of the roots of $x^3 - 4x^2 + x + 6 = 0$ is",
+    "options": [
+      "$16$",
+      "$18$",
+      "$12$",
+      "$14$"
+    ],
+    "answer": 3,
+    "explanation": "The sum of squares is $(\\sum\\alpha)^2 - 2\\sum\\alpha\\beta = 16 - 2 = 14$. (The roots are $-1$, $2$, $3$.)"
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Complex Numbers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $z = \\frac{1 + i}{\\sqrt{2}}$, then $z^{2026}$ equals",
+    "options": [
+      "$-i$",
+      "$i$",
+      "$1$",
+      "$-1$"
+    ],
+    "answer": 1,
+    "explanation": "$z = \\cos\\frac{\\pi}{4} + i\\sin\\frac{\\pi}{4}$, so $z^8 = 1$. As $2026 = 8 \\times 253 + 2$, $z^{2026} = z^2 = i$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Polynomial Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The real roots of $(x - 1)(x - 2)(x - 3)(x - 4) = 24$ are",
+    "options": [
+      "$1$ and $4$",
+      "$0$ and $5$",
+      "$-1$ and $6$",
+      "$2$ and $3$"
+    ],
+    "answer": 1,
+    "explanation": "Pair the factors: $(x^2 - 5x + 4)(x^2 - 5x + 6) = 24$. With $y = x^2 - 5x$, $y^2 + 10y = 0$, so $y = 0$ (giving $x = 0, 5$) or $y = -10$ (no real $x$)."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Complex Numbers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $z = 3 + 4i$, then $\\frac{1}{z} + \\frac{1}{\\bar{z}}$ equals",
+    "options": [
+      "$\\frac{6}{25}$",
+      "$\\frac{6}{5}$",
+      "$\\frac{8i}{25}$",
+      "$0$"
+    ],
+    "answer": 0,
+    "explanation": "$\\frac{1}{z} + \\frac{1}{\\bar{z}} = \\frac{z + \\bar{z}}{z\\bar{z}} = \\frac{6}{25}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Complex Numbers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The value of $\\sum_{k=1}^{8} k\\,i^k$ is",
+    "options": [
+      "$4 + 4i$",
+      "$-4 + 4i$",
+      "$4 - 4i$",
+      "$0$"
+    ],
+    "answer": 2,
+    "explanation": "The terms are $i, -2, -3i, 4, 5i, -6, -7i, 8$. Real parts: $-2 + 4 - 6 + 8 = 4$; imaginary parts: $1 - 3 + 5 - 7 = -4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Polynomial Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The equation $x^3 + 3x^2 - 4 = 0$ has",
+    "options": [
+      "a simple root $-1$ and a double root $2$",
+      "a simple root $1$ and a double root $-2$",
+      "three distinct real roots",
+      "one real root and two non-real roots"
+    ],
+    "answer": 1,
+    "explanation": "$x = 1$ is a root, and $x^3 + 3x^2 - 4 = (x - 1)(x^2 + 4x + 4) = (x - 1)(x + 2)^2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Polynomial Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The equation $x^4 + x^2 - 12 = 0$ has two real and two non-real roots. Multiplying only the real roots together gives",
+    "options": [
+      "$-12$",
+      "$3$",
+      "$4$",
+      "$-3$"
+    ],
+    "answer": 3,
+    "explanation": "As a quadratic in $x^2$: $(x^2 + 4)(x^2 - 3) = 0$. The real roots are $\\pm\\sqrt{3}$, with product $-3$; the roots $\\pm 2i$ are not real."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Complex Numbers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Expressed in the form $a + ib$, the product $(1 + i)^5(1 - i\\sqrt{3})^3$ equals",
+    "options": [
+      "$32 + 32i$",
+      "$-32 - 32i$",
+      "$32 - 32i$",
+      "$-32 + 32i$"
+    ],
+    "answer": 0,
+    "explanation": "$(1 + i)^5 = (2i)^2(1 + i) = -4 - 4i$ and $(1 - i\\sqrt{3})^3 = 8(\\cos(-\\pi) + i\\sin(-\\pi)) = -8$. The product is $32 + 32i$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Complex Numbers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The points $0$, $2 + 2i$ and $z$ form an equilateral triangle, with $z$ obtained by turning $2 + 2i$ anticlockwise through $60^\\circ$ about $0$. Then $z$ is",
+    "options": [
+      "$(1 - \\sqrt{3}) + (1 + \\sqrt{3})i$",
+      "$(1 + \\sqrt{3}) + (1 - \\sqrt{3})i$",
+      "$(1 - \\sqrt{3}) - (1 + \\sqrt{3})i$",
+      "$(\\sqrt{3} - 1) + (1 + \\sqrt{3})i$"
+    ],
+    "answer": 0,
+    "explanation": "$z = (2 + 2i)\\left(\\frac{1}{2} + \\frac{\\sqrt{3}}{2}i\\right) = 1 + \\sqrt{3}\\,i + i - \\sqrt{3} = (1 - \\sqrt{3}) + (1 + \\sqrt{3})i$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Complex Numbers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Write $z = x + iy$ and compare real and imaginary parts to solve $|z| - z = 1 + 2i$. The solution is",
+    "options": [
+      "$\\frac{3}{2} + 2i$",
+      "$-\\frac{3}{2} - 2i$",
+      "$\\frac{3}{2} - 2i$",
+      "$\\frac{1}{2} - 2i$"
+    ],
+    "answer": 2,
+    "explanation": "With $z = x + iy$: $-y = 2$, so $y = -2$, and $\\sqrt{x^2 + 4} - x = 1$ gives $x^2 + 4 = (1 + x)^2$, so $x = \\frac{3}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Complex Numbers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Using principal arguments, the argument of the quotient $\\frac{1 + i\\sqrt{3}}{1 - i}$ lies in the second quadrant and equals",
+    "options": [
+      "$\\frac{\\pi}{12}$",
+      "$-\\frac{\\pi}{12}$",
+      "$\\frac{7\\pi}{12}$",
+      "$\\frac{5\\pi}{12}$"
+    ],
+    "answer": 2,
+    "explanation": "$\\arg(1 + i\\sqrt{3}) = \\frac{\\pi}{3}$ and $\\arg(1 - i) = -\\frac{\\pi}{4}$, so the argument is $\\frac{\\pi}{3} + \\frac{\\pi}{4} = \\frac{7\\pi}{12}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Quadratic Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Both roots of $x^2 - 2mx + m^2 - 1 = 0$ lie strictly between $-2$ and $4$ exactly when",
+    "options": [
+      "$-2 < m < 4$",
+      "$-1 < m < 4$",
+      "$-1 < m < 3$",
+      "$-3 < m < 1$"
+    ],
+    "answer": 2,
+    "explanation": "The equation is $(x - m)^2 = 1$, so the roots are $m - 1$ and $m + 1$. We need $m - 1 > -2$ and $m + 1 < 4$, giving $-1 < m < 3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Complex Numbers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The product of all four roots of $z^4 + 16 = 0$ is",
+    "options": [
+      "$-16$",
+      "$16$",
+      "$0$",
+      "$8$"
+    ],
+    "answer": 1,
+    "explanation": "For $z^4 + 0z^3 + 0z^2 + 0z + 16 = 0$, the product of the roots is $(+1) \\times 16 = 16$. (The roots are $\\sqrt{2}(\\pm 1 \\pm i)$.)"
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Complex Numbers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The sum of the squares of the three cube roots of $-27$ is",
+    "options": [
+      "$27$",
+      "$0$",
+      "$-27$",
+      "$9$"
+    ],
+    "answer": 1,
+    "explanation": "The cube roots are the roots of $z^3 + 27 = 0$, for which $\\sum z = 0$ and $\\sum z_1 z_2 = 0$. So $\\sum z^2 = 0^2 - 2 \\times 0 = 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Complex Numbers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $\\alpha$ and $\\beta$ are the roots of $x^2 + x + 1 = 0$, then $\\alpha^{2027} + \\beta^{2027}$ equals",
+    "options": [
+      "$-1$",
+      "$2$",
+      "$1$",
+      "$0$"
+    ],
+    "answer": 0,
+    "explanation": "The roots are $\\omega$ and $\\omega^2$. As $2027 = 3 \\times 675 + 2$, the sum is $\\omega^2 + \\omega^4 = \\omega^2 + \\omega = -1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Polynomial Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The roots of $x^3 - 3x^2 - 4x + 12 = 0$ are",
+    "options": [
+      "$-3$, $2$, $-2$",
+      "$3$, $4$, $-1$",
+      "$3$, $-4$, $1$",
+      "$3$, $2$, $-2$"
+    ],
+    "answer": 3,
+    "explanation": "Grouping: $x^2(x - 3) - 4(x - 3) = (x - 3)(x - 2)(x + 2)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Polynomial Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The equation $x^3 - 3x + k = 0$ has a repeated root exactly when $k$ equals",
+    "options": [
+      "$\\pm 1$",
+      "$\\pm 3$",
+      "$0$",
+      "$\\pm 2$"
+    ],
+    "answer": 3,
+    "explanation": "A repeated root also satisfies $3x^2 - 3 = 0$, so it is $1$ or $-1$. Then $1 - 3 + k = 0$ or $-1 + 3 + k = 0$, giving $k = 2$ or $-2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Complex Numbers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "If $z = \\frac{(3 + 4i)(1 - i)}{2 + i}$, then $|z|$ equals",
+    "options": [
+      "$10$",
+      "$5\\sqrt{2}$",
+      "$\\sqrt{10}$",
+      "$2\\sqrt{5}$"
+    ],
+    "answer": 2,
+    "explanation": "$|z| = \\frac{|3 + 4i|\\,|1 - i|}{|2 + i|} = \\frac{5\\sqrt{2}}{\\sqrt{5}} = \\sqrt{10}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Polynomial Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The sum of the squares of the roots of $x^4 - 3x^3 + x^2 + 2x - 5 = 0$ is",
+    "options": [
+      "$7$",
+      "$11$",
+      "$9$",
+      "$3$"
+    ],
+    "answer": 0,
+    "explanation": "$\\sum\\alpha = 3$ and $\\sum\\alpha\\beta = 1$, so $\\sum\\alpha^2 = 3^2 - 2 \\times 1 = 7$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Quadratic Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The quadratic $x^2 - (k + 1)x + k + 4 = 0$ has a repeated root for exactly two real values of $k$. The repeated roots obtained for these two values of $k$ are",
+    "options": [
+      "$3$ and $-1$",
+      "$5$ and $-3$",
+      "$-3$ and $1$",
+      "$6$ and $-2$"
+    ],
+    "answer": 0,
+    "explanation": "The discriminant $(k + 1)^2 - 4(k + 4) = k^2 - 2k - 15 = 0$ gives $k = 5$ or $-3$. The repeated root is $\\frac{k + 1}{2}$, which is $3$ or $-1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Polynomial Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "If $\\alpha$, $\\beta$, $\\gamma$ are the roots of $x^3 - 2x^2 - x + 2 = 0$, the sum of the six terms $\\alpha^2\\beta + \\alpha^2\\gamma + \\beta^2\\alpha + \\beta^2\\gamma + \\gamma^2\\alpha + \\gamma^2\\beta$ is",
+    "options": [
+      "$-4$",
+      "$2$",
+      "$8$",
+      "$4$"
+    ],
+    "answer": 3,
+    "explanation": "This sum equals $(\\sum\\alpha)(\\sum\\alpha\\beta) - 3\\alpha\\beta\\gamma = 2(-1) - 3(-2) = 4$. (The roots are $1$, $-1$, $2$.)"
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Quadratic Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For which real values of $k$ does the quadratic $x^2 - 2kx + k + 6 = 0$ have two real roots that are both positive (equal roots allowed)?",
+    "options": [
+      "$k > -6$",
+      "$k \\le -2$",
+      "$k \\ge 3$",
+      "$0 < k \\le 3$"
+    ],
+    "answer": 2,
+    "explanation": "Real roots need $k^2 - k - 6 \\ge 0$, so $k \\le -2$ or $k \\ge 3$. Positive roots also need sum $2k > 0$ and product $k + 6 > 0$, which leaves $k \\ge 3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Complex Numbers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Let $\\omega$ be a complex cube root of unity other than $1$, and put $u = 3 + 5\\omega + 3\\omega^2$ and $v = 3 + 3\\omega + 5\\omega^2$. Then $u^2 + v^2$ equals",
+    "options": [
+      "$4$",
+      "$16$",
+      "$-4$",
+      "$0$"
+    ],
+    "answer": 2,
+    "explanation": "Using $1 + \\omega + \\omega^2 = 0$, the brackets are $2\\omega$ and $2\\omega^2$. The sum is $4\\omega^2 + 4\\omega^4 = 4(\\omega^2 + \\omega) = -4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Quadratic Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The equation $x^2 + ax + a + 3 = 0$, with $a$ real, has non-real roots exactly when",
+    "options": [
+      "$-6 < a < 2$",
+      "$-2 < a < 6$",
+      "$a < -2$ or $a > 6$",
+      "$-3 < a < 4$"
+    ],
+    "answer": 1,
+    "explanation": "Non-real roots need $a^2 - 4(a + 3) < 0$, that is $(a - 6)(a + 2) < 0$, so $-2 < a < 6$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Polynomial Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A polynomial $f(x)$ has $f(1) = 4$ and $f(2) = 7$. The remainder when $f(x)$ is divided by $(x - 1)(x - 2)$ is",
+    "options": [
+      "$3x - 1$",
+      "$3x + 1$",
+      "$x + 3$",
+      "$4x + 7$"
+    ],
+    "answer": 1,
+    "explanation": "The remainder is $ax + b$ with $a + b = 4$ and $2a + b = 7$, so $a = 3$ and $b = 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Polynomial Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "If $x = 1 + i$, the value of $x^4 - 2x^3 + 3x^2 - 2x + 5$ is",
+    "options": [
+      "$5$",
+      "$0$",
+      "$2 + 2i$",
+      "$3$"
+    ],
+    "answer": 3,
+    "explanation": "$x = 1 + i$ satisfies $x^2 - 2x + 2 = 0$. Division gives $x^4 - 2x^3 + 3x^2 - 2x + 5 = (x^2 - 2x + 2)(x^2 + 1) + 3$, so the value is $3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Polynomial Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Let $p$, $q$, $r$ be the three roots of $x^3 - x - 1 = 0$. Using the relation $x^3 = x + 1$ repeatedly, $p^5 + q^5 + r^5$ equals",
+    "options": [
+      "$3$",
+      "$2$",
+      "$5$",
+      "$7$"
+    ],
+    "answer": 2,
+    "explanation": "Each root satisfies $x^3 = x + 1$, so $S_n = S_{n-2} + S_{n-3}$ for power sums. With $S_0 = 3$, $S_1 = 0$, $S_2 = 2$: $S_3 = 3$, $S_4 = 2$, $S_5 = 5$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Quadratic Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "One root of $3x^2 - 10x + k = 0$ is the reciprocal of the other. The roots are",
+    "options": [
+      "$5$ and $\\frac{1}{5}$",
+      "$-3$ and $-\\frac{1}{3}$",
+      "$3$ and $\\frac{1}{3}$",
+      "$2$ and $\\frac{1}{2}$"
+    ],
+    "answer": 2,
+    "explanation": "Reciprocal roots have product $1$, so $\\frac{k}{3} = 1$ and $k = 3$. Then $3x^2 - 10x + 3 = (3x - 1)(x - 3) = 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Complex Numbers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A complex number $z$ has argument $\\frac{\\pi}{4}$ and satisfies $|z - 3i| = 3$. Then $z$ is",
+    "options": [
+      "$2 + 2i$",
+      "$3 + 3i$",
+      "$\\frac{3}{2} + \\frac{3}{2}i$",
+      "$6 + 6i$"
+    ],
+    "answer": 1,
+    "explanation": "Write $z = t + ti$ with $t > 0$. Then $t^2 + (t - 3)^2 = 9$ gives $2t^2 - 6t = 0$, so $t = 3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Complex Numbers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The non-zero complex numbers $z$ that satisfy $z^2 = 4\\bar{z}$ are",
+    "options": [
+      "three in number, each of modulus $4$",
+      "four in number, each of modulus $4$",
+      "three in number, each of modulus $2$",
+      "two in number, each of modulus $4$"
+    ],
+    "answer": 0,
+    "explanation": "Taking moduli, $|z|^2 = 4|z|$, so $|z| = 4$. Multiplying by $z$: $z^3 = 4z\\bar{z} = 64$, which has three roots, all of modulus $4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Complex Numbers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Let $\\omega \\ne 1$ satisfy $\\omega^3 = 1$. Multiplying the four factors $2 + \\omega$, $2 + \\omega^2$, $2 + \\omega^4$ and $2 + \\omega^8$ together gives",
+    "options": [
+      "$3$",
+      "$1$",
+      "$9$",
+      "$81$"
+    ],
+    "answer": 2,
+    "explanation": "$\\omega^4 = \\omega$ and $\\omega^8 = \\omega^2$, so the product is $[(2 + \\omega)(2 + \\omega^2)]^2 = [4 + 2(\\omega + \\omega^2) + 1]^2 = 3^2 = 9$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Complex Numbers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The smallest positive integer $n$ for which $(1 + i)^{2n} = (1 - i)^{2n}$ holds is",
+    "options": [
+      "$1$",
+      "$4$",
+      "$8$",
+      "$2$"
+    ],
+    "answer": 3,
+    "explanation": "$(1 + i)^2 = 2i$ and $(1 - i)^2 = -2i$, so the condition is $(2i)^n = (-2i)^n$, that is $(-1)^n = 1$. The least such $n$ is $2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Polynomial Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Let $p$, $q$, $r$ be the roots of $x^3 + 2x^2 + 3x + 4 = 0$. Using $x^2 + 1 = (x - i)(x + i)$, the product $(p^2 + 1)(q^2 + 1)(r^2 + 1)$ equals",
+    "options": [
+      "$4$",
+      "$8$",
+      "$16$",
+      "$10$"
+    ],
+    "answer": 1,
+    "explanation": "With $P(x) = (x - p)(x - q)(x - r)$, the product is $P(i)P(-i)$ (the sign changes cancel). $P(i) = -i - 2 + 3i + 4 = 2 + 2i$ and $P(-i) = 2 - 2i$, so it equals $8$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Quadratic Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The roots of $x^2 - 6x + k = 0$ are in the ratio $1 : 2$. With this value of $k$, the larger root of $x^2 - kx + 15 = 0$ is",
+    "options": [
+      "$3$",
+      "$8$",
+      "$6$",
+      "$5$"
+    ],
+    "answer": 3,
+    "explanation": "Roots $r$ and $2r$ give $3r = 6$, so $r = 2$ and $k = 8$. Then $x^2 - 8x + 15 = (x - 3)(x - 5) = 0$, whose larger root is $5$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Quadratic Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Putting $t = |x|$ turns $x^2 - |x| - 6 = 0$ into a quadratic in $t$. How many real roots does the original equation have, and what is their product?",
+    "options": [
+      "$4$ roots, product $36$",
+      "$2$ roots, product $-9$",
+      "$2$ roots, product $-6$",
+      "$4$ roots, product $-36$"
+    ],
+    "answer": 1,
+    "explanation": "$t^2 - t - 6 = 0$ gives $t = 3$ or $t = -2$; only $t = 3$ is allowed since $t = |x| \\ge 0$. So $x = \\pm 3$: two roots with product $-9$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Quadratic Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Let $p$ and $q$ be the two non-real solutions of $x^2 - 2x + 3 = 0$. Then $(p - 1)^6 + (q - 1)^6$ equals",
+    "options": [
+      "$-16$",
+      "$16$",
+      "$-8$",
+      "$8$"
+    ],
+    "answer": 0,
+    "explanation": "The equation is $(x - 1)^2 = -2$, so $(p - 1)^2 = (q - 1)^2 = -2$. Each sixth power is $(-2)^3 = -8$, and the sum is $-16$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Complex Numbers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The complex numbers $z$ with $|z - 1| = |z - i|$ and $|z| = \\sqrt{2}$ are",
+    "options": [
+      "$\\pm(1 + i)$",
+      "$\\pm(1 - i)$",
+      "$1 + i$ only",
+      "$\\pm\\sqrt{2}$"
+    ],
+    "answer": 0,
+    "explanation": "$|z - 1| = |z - i|$ is the line $y = x$. On it, $|z| = \\sqrt{2}$ gives $2x^2 = 2$, so $x = \\pm 1$ and $z = \\pm(1 + i)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Complex Numbers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Using De Moivre's theorem, the power $(\\sqrt{3} + i)^7$ simplifies to",
+    "options": [
+      "$64\\sqrt{3} + 64i$",
+      "$-64\\sqrt{3} + 64i$",
+      "$-64\\sqrt{3} - 64i$",
+      "$-64 - 64\\sqrt{3}\\,i$"
+    ],
+    "answer": 2,
+    "explanation": "$\\sqrt{3} + i = 2\\left(\\cos\\frac{\\pi}{6} + i\\sin\\frac{\\pi}{6}\\right)$, so the seventh power is $128\\left(\\cos\\frac{7\\pi}{6} + i\\sin\\frac{7\\pi}{6}\\right) = -64\\sqrt{3} - 64i$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Polynomial Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The remainder when $x^{2026} + 1$ is divided by $x^2 + x + 1$ is",
+    "options": [
+      "$2$",
+      "$x + 1$",
+      "$x - 1$",
+      "$-x$"
+    ],
+    "answer": 1,
+    "explanation": "The zeros of $x^2 + x + 1$ are $\\omega$ and $\\omega^2$, with $\\omega^3 = 1$. As $2026 = 3 \\times 675 + 1$, $x^{2026} + 1$ takes the same values as $x + 1$ at both zeros, so the remainder is $x + 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Polynomial Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The monic cubic equation with real coefficients that has $3$ and $2 + i$ among its roots is",
+    "options": [
+      "$x^3 - 7x^2 + 17x + 15 = 0$",
+      "$x^3 - 7x^2 + 17x - 15 = 0$",
+      "$x^3 + 7x^2 + 17x + 15 = 0$",
+      "$x^3 - 5x^2 + 7x - 15 = 0$"
+    ],
+    "answer": 1,
+    "explanation": "The third root is $2 - i$, and $(x - 2 - i)(x - 2 + i) = x^2 - 4x + 5$. Then $(x - 3)(x^2 - 4x + 5) = x^3 - 7x^2 + 17x - 15$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Quadratic Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For real $x$, the greatest value of $\\frac{x^2 - 2x + 4}{x^2 + 2x + 4}$ is",
+    "options": [
+      "$1$",
+      "$3$",
+      "$\\frac{1}{3}$",
+      "$4$"
+    ],
+    "answer": 1,
+    "explanation": "Setting the expression equal to $y$ gives $(y - 1)x^2 + 2(y + 1)x + 4(y - 1) = 0$. Real $x$ needs $(y + 1)^2 - 4(y - 1)^2 \\ge 0$, that is $(3 - y)(3y - 1) \\ge 0$, so $\\frac{1}{3} \\le y \\le 3$; $y = 3$ occurs at $x = -2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Polynomial Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The polynomial $x^3 + ax^2 + bx + 6$ is divisible by $x - 2$ and leaves remainder $3$ when divided by $x - 3$. Then $(a, b)$ is",
+    "options": [
+      "$(-3, -1)$",
+      "$(-1, -3)$",
+      "$(3, 1)$",
+      "$(-3, 1)$"
+    ],
+    "answer": 0,
+    "explanation": "$f(2) = 0$ gives $2a + b = -7$, and $f(3) = 3$ gives $27 + 9a + 3b + 6 = 3$, so $3a + b = -10$. Subtracting, $a = -3$ and $b = -1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Complex Numbers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "If $(1 + i)z = 3 - i$, then $\\bar{z}$ equals",
+    "options": [
+      "$1 + 2i$",
+      "$1 - 2i$",
+      "$2 + i$",
+      "$-1 + 2i$"
+    ],
+    "answer": 0,
+    "explanation": "$z = \\frac{3 - i}{1 + i} = \\frac{(3 - i)(1 - i)}{2} = \\frac{2 - 4i}{2} = 1 - 2i$, so $\\bar{z} = 1 + 2i$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Quadratic Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Solving $\\sqrt{x + 5} + x = 7$ by squaring gives two candidate values. After rejecting any extraneous candidate, the solution set is",
+    "options": [
+      "$\\{11\\}$",
+      "$\\{4, 11\\}$",
+      "$\\{4\\}$",
+      "$\\{-4\\}$"
+    ],
+    "answer": 2,
+    "explanation": "Squaring $\\sqrt{x + 5} = 7 - x$ gives $x^2 - 15x + 44 = 0$, so $x = 4$ or $11$. But $x = 11$ makes $7 - x < 0$, so only $x = 4$ works."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Quadratic Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Writing the roots $\\alpha$, $\\beta$ of $x^2 + 2x + 4 = 0$ in terms of the complex cube roots of unity, the value of $\\alpha^{12} + \\beta^{12}$ is",
+    "options": [
+      "$8192$",
+      "$4096$",
+      "$-4096$",
+      "$16$"
+    ],
+    "answer": 0,
+    "explanation": "The roots are $-1 \\pm i\\sqrt{3} = 2\\omega$ and $2\\omega^2$. So $\\alpha^{12} + \\beta^{12} = 2^{12}(\\omega^{12} + \\omega^{24}) = 4096 \\times 2 = 8192$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Polynomial Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The roots of $x^3 - 12x^2 + 39x - 28 = 0$ are in arithmetic progression. Their positive common difference is",
+    "options": [
+      "$4$",
+      "$2$",
+      "$6$",
+      "$3$"
+    ],
+    "answer": 3,
+    "explanation": "Take the roots $a - d$, $a$, $a + d$. Then $3a = 12$ gives $a = 4$, and the product $4(16 - d^2) = 28$ gives $d^2 = 9$, so $d = 3$ (roots $1, 4, 7$)."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Quadratic Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which monic quadratic equation with rational coefficients is satisfied by $x = 2 - \\sqrt{3}$?",
+    "options": [
+      "$x^2 + 4x + 1 = 0$",
+      "$x^2 - 4x - 1 = 0$",
+      "$x^2 - 4x + 7 = 0$",
+      "$x^2 - 4x + 1 = 0$"
+    ],
+    "answer": 3,
+    "explanation": "The other root is $2 + \\sqrt{3}$. The sum is $4$ and the product is $4 - 3 = 1$, giving $x^2 - 4x + 1 = 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Complex Numbers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "If $|z_1| = |z_2| = 1$ and $|z_1 + z_2| = 1$, then $|z_1 - z_2|$ equals",
+    "options": [
+      "$\\sqrt{3}$",
+      "$1$",
+      "$2$",
+      "$\\sqrt{2}$"
+    ],
+    "answer": 0,
+    "explanation": "By the parallelogram law, $|z_1 + z_2|^2 + |z_1 - z_2|^2 = 2(|z_1|^2 + |z_2|^2) = 4$, so $|z_1 - z_2|^2 = 3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Polynomial Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "One root of $x^3 - 7x + k = 0$ is twice another, and $k > 0$. The value of $k$ is",
+    "options": [
+      "$-6$",
+      "$7$",
+      "$3$",
+      "$6$"
+    ],
+    "answer": 3,
+    "explanation": "With roots $a$, $2a$ and (since the sum is $0$) $-3a$: $\\sum\\alpha\\beta = 2a^2 - 3a^2 - 6a^2 = -7a^2 = -7$, so $a = \\pm 1$. The product $-6a^3 = -k$ gives $k = 6a^3$, and $k > 0$ needs $a = 1$, so $k = 6$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Complex Numbers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The points $z$ with $|z - 2| = 2|z + 1|$ form a circle of radius",
+    "options": [
+      "$2$",
+      "$4$",
+      "$1$",
+      "$\\sqrt{2}$"
+    ],
+    "answer": 0,
+    "explanation": "With $z = x + iy$: $(x - 2)^2 + y^2 = 4[(x + 1)^2 + y^2]$, which simplifies to $x^2 + y^2 + 4x = 0$, a circle with centre $(-2, 0)$ and radius $2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Polynomial Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $2$ is a root of $x^3 + ax^2 - 4x + 4 = 0$, the sum of the squares of its other two roots is",
+    "options": [
+      "$9$",
+      "$3$",
+      "$1$",
+      "$5$"
+    ],
+    "answer": 3,
+    "explanation": "$8 + 4a - 8 + 4 = 0$ gives $a = -1$. Then $x^3 - x^2 - 4x + 4 = (x - 2)(x + 2)(x - 1)$, and $(-2)^2 + 1^2 = 5$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Polynomial Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The roots of $x^3 - 14x^2 + 56x - 64 = 0$ are in geometric progression. The largest root is",
+    "options": [
+      "$4$",
+      "$8$",
+      "$16$",
+      "$2$"
+    ],
+    "answer": 1,
+    "explanation": "Take the roots $\\frac{a}{r}$, $a$, $ar$. Their product $a^3 = 64$ gives $a = 4$, and then $\\frac{4}{r} + 4 + 4r = 14$ gives $r = 2$, so the roots are $2, 4, 8$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Complex Numbers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Using principal square roots, $\\sqrt{-16} \\times \\sqrt{-9}$ equals",
+    "options": [
+      "$12$",
+      "$12i$",
+      "$-12i$",
+      "$-12$"
+    ],
+    "answer": 3,
+    "explanation": "$\\sqrt{-16} = 4i$ and $\\sqrt{-9} = 3i$, so the product is $12i^2 = -12$; the rule $\\sqrt{a}\\sqrt{b} = \\sqrt{ab}$ fails here."
+  }
+]

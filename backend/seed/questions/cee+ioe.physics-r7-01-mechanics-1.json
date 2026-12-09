@@ -1,0 +1,1442 @@
+[
+  {
+    "subject": "physics",
+    "topic": "Units and Measurement",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A micro-hydro plant in a hill village delivers a steady 25 kW to the local grid. The energy it supplies in 6 hours, in megajoules, is",
+    "options": [
+      "150 MJ",
+      "540 MJ",
+      "9 MJ",
+      "5.4 MJ"
+    ],
+    "answer": 1,
+    "explanation": "Energy = power × time = $25 \\times 10^3 \\times 6 \\times 3600 = 5.4 \\times 10^8$ J = 540 MJ."
+  },
+  {
+    "subject": "physics",
+    "topic": "Units and Measurement",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The power $P$ carried by the water in a micro-hydro penstock is assumed to depend on the water's density $\\rho$, its speed $v$ and the pipe's cross-sectional area $A$ as $P = k\\rho^a v^b A^c$, where $k$ is a pure number. Dimensional analysis gives $(a, b, c)$ as",
+    "options": [
+      "(1, 2, 1)",
+      "(1, 3, 1)",
+      "(1, 3, 2)",
+      "(2, 3, 1)"
+    ],
+    "answer": 1,
+    "explanation": "$[P] = [\\mathrm{ML^2T^{-3}}]$. Matching M gives $a = 1$, matching T gives $b = 3$, and matching L gives $-3 + 3 + 2c = 2$, so $c = 1$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Units and Measurement",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The side of a square solar panel is measured as $(1.20 \\pm 0.01)$ m. The percentage error in the area worked out from this reading is about",
+    "options": [
+      "0.83%",
+      "3.33%",
+      "1.67%",
+      "0.01%"
+    ],
+    "answer": 2,
+    "explanation": "For $A = l^2$, the relative error doubles: $2 \\times \\frac{0.01}{1.20} \\times 100 = 1.67\\%$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Units and Measurement",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The pressure under the whistle of a pressure cooker is found from $P = \\frac{mg}{\\pi r^2}$, where $m$ is the whistle's mass and $r$ the radius of the vent. If $m$ is measured with a 1% error and $r$ with a 2% error, the largest possible percentage error in $P$ is",
+    "options": [
+      "3%",
+      "5%",
+      "1%",
+      "4%"
+    ],
+    "answer": 1,
+    "explanation": "Relative errors add, with the power of $r$ as a multiplier: $1\\% + 2 \\times 2\\% = 5\\%$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Units and Measurement",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A shopkeeper at a rice mill records the mass of a sample as 0.04050 kg. The number of significant figures in this reading is",
+    "options": [
+      "5",
+      "3",
+      "4",
+      "6"
+    ],
+    "answer": 2,
+    "explanation": "Leading zeros are not significant, but the zero between 4 and 5 and the trailing zero after the decimal point are, giving 4, 0, 5, 0: four figures."
+  },
+  {
+    "subject": "physics",
+    "topic": "Units and Measurement",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "At a rice mill, three sacks are weighed on different scales as 25.6 kg, 3.08 kg and 0.152 kg. Their total mass, written to the correct precision, is",
+    "options": [
+      "28.8 kg",
+      "28.83 kg",
+      "28.832 kg",
+      "29 kg"
+    ],
+    "answer": 0,
+    "explanation": "The sum is 28.832 kg, but a sum keeps only as many decimal places as the least precise reading (one, from 25.6 kg), so it is 28.8 kg."
+  },
+  {
+    "subject": "physics",
+    "topic": "Units and Measurement",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In a new system of units, the unit of mass is 5 kg, the unit of length is 2 m and the unit of time is 0.5 s. A force of 100 N measured in this system is",
+    "options": [
+      "5 units",
+      "2.5 units",
+      "0.4 units",
+      "10 units"
+    ],
+    "answer": 1,
+    "explanation": "The new unit of force is $\\frac{5 \\times 2}{0.5^2} = 40$ N, so 100 N is $\\frac{100}{40} = 2.5$ units. Forgetting to square the time unit gives 20 N and 5 units."
+  },
+  {
+    "subject": "physics",
+    "topic": "Units and Measurement",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The sideways position of a cabin on a swaying cable-car line is modelled as $x = A\\sin(\\omega t) + Bt$, with $x$ in metres and $t$ in seconds. The dimensions of $\\frac{A\\omega}{B}$ are",
+    "options": [
+      "$[\\mathrm{LT^{-1}}]$",
+      "$[\\mathrm{T}]$",
+      "$[\\mathrm{LT^{-2}}]$",
+      "$[\\mathrm{M^0L^0T^0}]$"
+    ],
+    "answer": 3,
+    "explanation": "$A$ has the dimension of length, $\\omega$ is $[\\mathrm{T^{-1}}]$ and $B$ is a speed $[\\mathrm{LT^{-1}}]$, so $\\frac{A\\omega}{B} = \\frac{\\mathrm{L\\,T^{-1}}}{\\mathrm{L\\,T^{-1}}}$ is dimensionless."
+  },
+  {
+    "subject": "physics",
+    "topic": "Units and Measurement",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The load on the deck of a suspension bridge is quoted in newtons per metre of length. This quantity has the same dimensions as",
+    "options": [
+      "pressure",
+      "the spring constant of a spring",
+      "momentum",
+      "power"
+    ],
+    "answer": 1,
+    "explanation": "N/m is $[\\mathrm{MLT^{-2}}]/[\\mathrm{L}] = [\\mathrm{MT^{-2}}]$, the same as a spring constant, which is force per unit extension."
+  },
+  {
+    "subject": "physics",
+    "topic": "Units and Measurement",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "On a vernier caliper, 20 vernier divisions equal 19 main-scale divisions of 1 mm each. Measuring a bolt from a micro-hydro turbine, the main-scale reading is 32 mm and the 7th vernier division lines up with a main-scale mark. The caliper has a positive zero error of 0.15 mm. The corrected diameter of the bolt is",
+    "options": [
+      "32.50 mm",
+      "32.35 mm",
+      "32.07 mm",
+      "32.20 mm"
+    ],
+    "answer": 3,
+    "explanation": "Least count $= 1 - \\frac{19}{20} = 0.05$ mm, so the reading is $32 + 7 \\times 0.05 = 32.35$ mm. Subtracting the positive zero error gives $32.35 - 0.15 = 32.20$ mm."
+  },
+  {
+    "subject": "physics",
+    "topic": "Units and Measurement",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A screw gauge has a pitch of 0.5 mm and 50 divisions on its circular scale. Measuring a solar-panel cable strand, the main-scale reading is 2.5 mm and the 36th circular division is on the reference line. The gauge has a zero error of $-0.03$ mm. The true thickness is",
+    "options": [
+      "2.83 mm",
+      "2.86 mm",
+      "2.89 mm",
+      "2.68 mm"
+    ],
+    "answer": 2,
+    "explanation": "Least count $= \\frac{0.5}{50} = 0.01$ mm, so the reading is $2.5 + 36 \\times 0.01 = 2.86$ mm. Removing a negative zero error means adding 0.03 mm: 2.89 mm."
+  },
+  {
+    "subject": "physics",
+    "topic": "Units and Measurement",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student times a cable-car cabin between two towers four times and gets 52.4 s, 52.8 s, 52.6 s and 52.2 s. The mean absolute error and the percentage error of the mean are",
+    "options": [
+      "0.3 s and 0.57%",
+      "0.2 s and 0.19%",
+      "0.8 s and 1.52%",
+      "0.2 s and 0.38%"
+    ],
+    "answer": 3,
+    "explanation": "The mean is 52.5 s and the absolute deviations are 0.1, 0.3, 0.1 and 0.3 s, whose mean is 0.2 s. The percentage error is $\\frac{0.2}{52.5} \\times 100 = 0.38\\%$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Units and Measurement",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A bus pulling away from a stop on a hill road accelerates at 0.5 $\\mathrm{m\\,s^{-2}}$. Expressed in $\\mathrm{km\\,h^{-2}}$, this acceleration is",
+    "options": [
+      "1800",
+      "6.48",
+      "6480",
+      "1.8"
+    ],
+    "answer": 2,
+    "explanation": "$1\\ \\mathrm{m\\,s^{-2}} = \\frac{10^{-3}\\ \\mathrm{km}}{(1/3600\\ \\mathrm{h})^2} = 12960\\ \\mathrm{km\\,h^{-2}}$, so 0.5 $\\mathrm{m\\,s^{-2}}$ is 6480 $\\mathrm{km\\,h^{-2}}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Units and Measurement",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The steam pressure inside a pressure cooker, written in SI base units, has the unit",
+    "options": [
+      "$\\mathrm{kg\\,m\\,s^{-2}}$",
+      "$\\mathrm{kg\\,m^{-2}\\,s^{-2}}$",
+      "$\\mathrm{kg\\,m^{-1}\\,s^{-2}}$",
+      "$\\mathrm{kg\\,m^{2}\\,s^{-2}}$"
+    ],
+    "answer": 2,
+    "explanation": "Pressure is force per area: $\\frac{\\mathrm{kg\\,m\\,s^{-2}}}{\\mathrm{m^2}} = \\mathrm{kg\\,m^{-1}\\,s^{-2}}$, which is the pascal."
+  },
+  {
+    "subject": "physics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A cable-car cabin travels at a steady 6 m/s along a straight cable inclined at 30° to the horizontal. The height it gains in 50 s is",
+    "options": [
+      "260 m",
+      "300 m",
+      "173 m",
+      "150 m"
+    ],
+    "answer": 3,
+    "explanation": "The vertical component of velocity is $6\\sin 30^\\circ = 3$ m/s, so the rise in 50 s is $3 \\times 50 = 150$ m."
+  },
+  {
+    "subject": "physics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two ropes are tied to a bus stuck in mud. One is pulled with 540 N and the other with 720 N, and the ropes are at right angles to each other. The resultant pull on the bus is",
+    "options": [
+      "900 N, at about 37° to the 720 N rope",
+      "1260 N, along the bisector of the ropes",
+      "900 N, at about 53° to the 720 N rope",
+      "180 N, along the 720 N rope"
+    ],
+    "answer": 0,
+    "explanation": "$R = \\sqrt{540^2 + 720^2} = 900$ N, and its angle with the 720 N rope is $\\tan^{-1}\\frac{540}{720} = \\tan^{-1}0.75 \\approx 37^\\circ$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two porters pull a load with forces of 7 N and 8 N, and the resultant of their pulls is 13 N. The angle between the two forces is",
+    "options": [
+      "30°",
+      "60°",
+      "90°",
+      "120°"
+    ],
+    "answer": 1,
+    "explanation": "$13^2 = 7^2 + 8^2 + 2(7)(8)\\cos\\theta$ gives $169 = 113 + 112\\cos\\theta$, so $\\cos\\theta = 0.5$ and $\\theta = 60^\\circ$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A force $\\vec F = (3\\hat i + 4\\hat j - 2\\hat k)$ N acts on a rice-sack trolley while it is displaced by $\\vec d = (5\\hat i - 2\\hat j + 6\\hat k)$ m. The work done by this force is",
+    "options": [
+      "$-5$ J",
+      "35 J",
+      "5 J",
+      "19 J"
+    ],
+    "answer": 0,
+    "explanation": "$W = \\vec F \\cdot \\vec d = 3(5) + 4(-2) + (-2)(6) = 15 - 8 - 12 = -5$ J."
+  },
+  {
+    "subject": "physics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A force $\\vec F = (6\\hat i + 2\\hat j + 3\\hat k)$ N acts on a crate pushed along a ramp whose direction is $\\vec r = 2\\hat i - \\hat j + 2\\hat k$. The component of the force along the ramp is",
+    "options": [
+      "16 N",
+      "2.29 N",
+      "7 N",
+      "5.33 N"
+    ],
+    "answer": 3,
+    "explanation": "Component $= \\frac{\\vec F \\cdot \\vec r}{|\\vec r|} = \\frac{12 - 2 + 6}{\\sqrt{4 + 1 + 4}} = \\frac{16}{3} = 5.33$ N."
+  },
+  {
+    "subject": "physics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Two edges of a parallelogram-shaped solar panel are given by $\\vec a = (3\\hat i + \\hat j - \\hat k)$ m and $\\vec b = (\\hat i - 2\\hat j + 2\\hat k)$ m. The area of the panel is",
+    "options": [
+      "$\\frac{7}{\\sqrt{2}}$ $\\mathrm{m^2}$",
+      "$7\\sqrt{2}$ $\\mathrm{m^2}$",
+      "7 $\\mathrm{m^2}$",
+      "14 $\\mathrm{m^2}$"
+    ],
+    "answer": 1,
+    "explanation": "$\\vec a \\times \\vec b = (1 \\cdot 2 - (-1)(-2))\\hat i - (3 \\cdot 2 - (-1)(1))\\hat j + (3(-2) - 1 \\cdot 1)\\hat k = -7\\hat j - 7\\hat k$, whose magnitude is $7\\sqrt{2}$ $\\mathrm{m^2}$, the area of the parallelogram."
+  },
+  {
+    "subject": "physics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A drone surveying a rooftop solar farm makes two displacements, $(2\\hat i + 4\\hat j)$ m and $(\\hat i - 4\\hat j + 4\\hat k)$ m. A unit vector along its total displacement is",
+    "options": [
+      "$\\frac{3\\hat i + 8\\hat j + 4\\hat k}{\\sqrt{89}}$",
+      "$\\frac{3\\hat i + 4\\hat k}{5}$",
+      "$3\\hat i + 4\\hat k$",
+      "$\\frac{3\\hat i + 4\\hat k}{7}$"
+    ],
+    "answer": 1,
+    "explanation": "The total displacement is $3\\hat i + 0\\hat j + 4\\hat k$, of magnitude $\\sqrt{9 + 16} = 5$, so the unit vector is $\\frac{3\\hat i + 4\\hat k}{5}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Rain falls straight down at 12 m/s on a still day while a motorcyclist rides east at 5 m/s. To the rider, the rain appears to fall at",
+    "options": [
+      "17 m/s, vertically",
+      "13 m/s, at about 23° to the vertical, coming from behind",
+      "13 m/s, at about 23° to the vertical, coming from the front",
+      "7 m/s, at about 67° to the vertical, coming from the front"
+    ],
+    "answer": 2,
+    "explanation": "Relative to the rider the rain has a westward component of 5 m/s and a downward component of 12 m/s, so its speed is $\\sqrt{12^2 + 5^2} = 13$ m/s at $\\tan^{-1}\\frac{5}{12} \\approx 23^\\circ$ to the vertical, meeting the rider from the front."
+  },
+  {
+    "subject": "physics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A ferry on a river 150 m wide moves at 4 m/s relative to the water, and the river flows at 2 m/s. To land at the point directly opposite its start, the ferry takes about",
+    "options": [
+      "43.3 s",
+      "37.5 s",
+      "33.5 s",
+      "75 s"
+    ],
+    "answer": 0,
+    "explanation": "It must head upstream so that $4\\sin\\alpha = 2$, giving $\\alpha = 30^\\circ$ from the perpendicular. Its speed across is $4\\cos 30^\\circ = 3.46$ m/s, so $t = \\frac{150}{3.46} \\approx 43.3$ s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Two forces of 4 N and 9 N act on an anchor block of a suspension bridge. Which of these could be their resultant?",
+    "options": [
+      "11 N",
+      "4 N",
+      "14 N",
+      "3 N"
+    ],
+    "answer": 0,
+    "explanation": "The resultant of two forces lies between their difference and their sum, here between 5 N and 13 N; only 11 N is in that range."
+  },
+  {
+    "subject": "physics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A bus on a hill road is moving north at 15 m/s. After a 90° turn it moves east at 15 m/s. The change in its velocity is",
+    "options": [
+      "about 21.2 m/s towards the north-east",
+      "zero, since the speed is unchanged",
+      "about 21.2 m/s towards the south-east",
+      "30 m/s towards the east"
+    ],
+    "answer": 2,
+    "explanation": "$\\Delta\\vec v = \\vec v_f - \\vec v_i = 15\\hat i - 15\\hat j$ (east as $\\hat i$, north as $\\hat j$), of magnitude $15\\sqrt{2} \\approx 21.2$ m/s pointing south-east."
+  },
+  {
+    "subject": "physics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which of these quantities connected with a pressure cooker is a scalar?",
+    "options": [
+      "The weight of the cooker",
+      "The momentum of the whistle as it lifts",
+      "The force of the steam on the lid",
+      "The pressure of the steam inside it"
+    ],
+    "answer": 3,
+    "explanation": "Pressure has magnitude only and acts equally in all directions, so it is a scalar; weight, momentum and force all have direction."
+  },
+  {
+    "subject": "physics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A drone flying over a micro-hydro site makes the displacement $(2\\hat i - 6\\hat j + 3\\hat k)$ m. The size of this displacement is",
+    "options": [
+      "11 m",
+      "7 m",
+      "49 m",
+      "5 m"
+    ],
+    "answer": 1,
+    "explanation": "$|\\vec d| = \\sqrt{2^2 + 6^2 + 3^2} = \\sqrt{49} = 7$ m."
+  },
+  {
+    "subject": "physics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A vector $\\vec A = 3\\hat i + 4\\hat j$ is added to a vector $\\vec B$ so that the sum points along the positive $y$-axis and has magnitude 10. The vector $\\vec B$ is",
+    "options": [
+      "$-3\\hat i + 6\\hat j$",
+      "$3\\hat i + 6\\hat j$",
+      "$-3\\hat i + 14\\hat j$",
+      "$7\\hat i + 6\\hat j$"
+    ],
+    "answer": 0,
+    "explanation": "$\\vec A + \\vec B = 10\\hat j$, so $\\vec B = 10\\hat j - 3\\hat i - 4\\hat j = -3\\hat i + 6\\hat j$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinematics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A bus climbs 18 km up a hill road at an average of 24 km/h and comes back down the same road at 40 km/h. For the round trip, its average speed and the size of its average velocity are",
+    "options": [
+      "32 km/h and zero",
+      "30 km/h and zero",
+      "30 km/h and 30 km/h",
+      "32 km/h and 32 km/h"
+    ],
+    "answer": 1,
+    "explanation": "Time = $\\frac{18}{24} + \\frac{18}{40} = 0.75 + 0.45 = 1.2$ h, so average speed = $\\frac{36}{1.2} = 30$ km/h. The bus ends where it started, so its average velocity is zero."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinematics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A city bus starts from rest and accelerates uniformly at 1.5 $\\mathrm{m\\,s^{-2}}$ for 12 s, then runs at constant speed for 40 s, and then brakes uniformly to rest in 6 s. The total distance it covers is",
+    "options": [
+      "882 m",
+      "828 m",
+      "936 m",
+      "774 m"
+    ],
+    "answer": 0,
+    "explanation": "It reaches $1.5 \\times 12 = 18$ m/s. Distances: $\\frac{1}{2}(1.5)(12^2) = 108$ m, $18 \\times 40 = 720$ m and $\\frac{1}{2}(18)(6) = 54$ m, a total of 882 m."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinematics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A driver going at 54 km/h on the highway sees a cow on the road and brakes. Her reaction time is 0.6 s and the brakes then give a steady retardation of 2.5 $\\mathrm{m\\,s^{-2}}$. The total distance from seeing the cow to stopping is",
+    "options": [
+      "45 m",
+      "54 m",
+      "99 m",
+      "63 m"
+    ],
+    "answer": 1,
+    "explanation": "54 km/h = 15 m/s. During the reaction time she covers $15 \\times 0.6 = 9$ m; braking takes $\\frac{15^2}{2 \\times 2.5} = 45$ m. Total 54 m."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinematics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A stone is dropped from a high suspension bridge, and the splash is heard 3.2 s after release. Taking $g = 10$ $\\mathrm{m\\,s^{-2}}$ and the speed of sound as 340 m/s, the height of the bridge above the water is about",
+    "options": [
+      "47 m",
+      "51 m",
+      "43 m",
+      "32 m"
+    ],
+    "answer": 0,
+    "explanation": "With fall time $t$, the sound takes $\\frac{5t^2}{340}$, so $t + \\frac{5t^2}{340} = 3.2$, giving $t \\approx 3.06$ s, so $h = 5t^2 \\approx 47$ m. Ignoring the sound's travel time would give 51 m."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinematics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A mason on a roof 25 m above the ground tosses a hammer straight up at 20 m/s and fails to catch it. Taking $g = 10$ $\\mathrm{m\\,s^{-2}}$, the hammer reaches the ground after",
+    "options": [
+      "4 s",
+      "5 s",
+      "1 s",
+      "6 s"
+    ],
+    "answer": 1,
+    "explanation": "Taking up as positive, $-25 = 20t - 5t^2$, so $t^2 - 4t - 5 = 0$ and $t = 5$ s (the other root is negative)."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinematics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "During a test run, the position of a cable-car cabin along its track is $x = 4t^3 - 6t^2 + 2$, with $x$ in metres and $t$ in seconds. At the moment (after $t = 0$) when the cabin is momentarily at rest, its acceleration is",
+    "options": [
+      "zero",
+      "$-12$ $\\mathrm{m\\,s^{-2}}$",
+      "24 $\\mathrm{m\\,s^{-2}}$",
+      "12 $\\mathrm{m\\,s^{-2}}$"
+    ],
+    "answer": 3,
+    "explanation": "$v = 12t^2 - 12t = 0$ at $t = 1$ s, and $a = 24t - 12 = 12$ $\\mathrm{m\\,s^{-2}}$ at that moment."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinematics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A microbus moving with uniform acceleration covers 17 m in the 4th second and 25 m in the 6th second of its motion. The distance it covers in the first 8 seconds is",
+    "options": [
+      "128 m",
+      "168 m",
+      "152 m",
+      "136 m"
+    ],
+    "answer": 2,
+    "explanation": "$s_n = u + \\frac{a}{2}(2n - 1)$. The difference $25 - 17 = 2a$ gives $a = 4$ $\\mathrm{m\\,s^{-2}}$, and $17 = u + 2(7)$ gives $u = 3$ m/s. So $s = 3(8) + \\frac{1}{2}(4)(64) = 152$ m."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinematics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A cable-car cabin starts from rest at the lower station and accelerates uniformly at 0.4 $\\mathrm{m\\,s^{-2}}$ for 15 s. The distance it travels in this time is",
+    "options": [
+      "45 m",
+      "90 m",
+      "6 m",
+      "22.5 m"
+    ],
+    "answer": 0,
+    "explanation": "$s = \\frac{1}{2}at^2 = \\frac{1}{2}(0.4)(15^2) = 45$ m."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinematics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Two buses move in the same direction on a straight highway at 72 km/h and 54 km/h. The faster one is 200 m behind the slower one. It catches up after",
+    "options": [
+      "5.7 s",
+      "11.1 s",
+      "4 s",
+      "40 s"
+    ],
+    "answer": 3,
+    "explanation": "Relative speed $= 72 - 54 = 18$ km/h $= 5$ m/s, so the time is $\\frac{200}{5} = 40$ s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinematics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A bus passes a traffic-police jeep at a steady 72 km/h. At that instant the jeep starts from rest after it with a uniform acceleration of 2.5 $\\mathrm{m\\,s^{-2}}$. The jeep catches the bus after travelling",
+    "options": [
+      "320 m",
+      "160 m",
+      "640 m",
+      "80 m"
+    ],
+    "answer": 0,
+    "explanation": "Equal distances: $20t = \\frac{1}{2}(2.5)t^2$ gives $t = 16$ s, so the distance is $20 \\times 16 = 320$ m."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinematics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A stone falls freely from rest from a cliff above a lake and covers 35 m in the last second of its fall. Taking $g = 10$ $\\mathrm{m\\,s^{-2}}$, the height of the cliff is",
+    "options": [
+      "61.25 m",
+      "45 m",
+      "125 m",
+      "80 m"
+    ],
+    "answer": 3,
+    "explanation": "$5t^2 - 5(t - 1)^2 = 35$ gives $10t - 5 = 35$, so $t = 4$ s and $h = 5(4^2) = 80$ m."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinematics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A cable-car cabin starts from rest on a test track, and its acceleration grows with time as $a = 6t$ $\\mathrm{m\\,s^{-2}}$ ($t$ in seconds). The distance it covers in the first 2 s is",
+    "options": [
+      "8 m",
+      "12 m",
+      "24 m",
+      "4 m"
+    ],
+    "answer": 0,
+    "explanation": "Integrating, $v = 3t^2$ and $x = t^3$, so in 2 s it covers $2^3 = 8$ m. (12 m/s is its speed at that time.)"
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinematics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A runner goes halfway round a circular track of radius 35 m. The ratio of the distance covered to the size of the displacement is about",
+    "options": [
+      "3.14",
+      "1.57",
+      "1",
+      "0.64"
+    ],
+    "answer": 1,
+    "explanation": "Distance $= \\pi r$ and displacement $= 2r$, so the ratio is $\\frac{\\pi}{2} \\approx 1.57$, whatever the radius."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinematics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "On a rice-mill conveyor, a sack starts from the end of the belt and its speed changes with distance as $v = 3\\sqrt{x}$, with $v$ in m/s and $x$ in metres. Its acceleration is",
+    "options": [
+      "4.5 $\\mathrm{m\\,s^{-2}}$, constant",
+      "3 $\\mathrm{m\\,s^{-2}}$, constant",
+      "9 $\\mathrm{m\\,s^{-2}}$, constant",
+      "increasing with $x$"
+    ],
+    "answer": 0,
+    "explanation": "$v^2 = 9x$; comparing with $v^2 = 2ax$ for motion from rest gives $a = 4.5$ $\\mathrm{m\\,s^{-2}}$. Equivalently $a = v\\frac{dv}{dx} = 3\\sqrt{x} \\cdot \\frac{3}{2\\sqrt{x}} = 4.5$ $\\mathrm{m\\,s^{-2}}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinematics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A bus slowing down uniformly passes one lamp post at 20 m/s and the next, 100 m further on, at 10 m/s. Keeping the same retardation, it stops a further",
+    "options": [
+      "100 m beyond the second post",
+      "50 m beyond the second post",
+      "66.7 m beyond the second post",
+      "33.3 m beyond the second post"
+    ],
+    "answer": 3,
+    "explanation": "$10^2 = 20^2 - 2a(100)$ gives $a = 1.5$ $\\mathrm{m\\,s^{-2}}$. It then needs $\\frac{10^2}{2 \\times 1.5} = 33.3$ m to stop."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinematics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A hammer slips from a worker on a cable-car tower 45 m high. Taking $g = 10$ $\\mathrm{m\\,s^{-2}}$ and ignoring air drag, it hits the ground at",
+    "options": [
+      "45 m/s",
+      "15 m/s",
+      "30 m/s",
+      "900 m/s"
+    ],
+    "answer": 2,
+    "explanation": "$v = \\sqrt{2gh} = \\sqrt{2 \\times 10 \\times 45} = 30$ m/s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinematics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A ball thrown straight up from the ground passes a balcony on its way up 2 s after launch and again on its way down 6 s after launch. Taking $g = 10$ $\\mathrm{m\\,s^{-2}}$, the height of the balcony and the launch speed are",
+    "options": [
+      "60 m and 80 m/s",
+      "60 m and 40 m/s",
+      "120 m and 40 m/s",
+      "40 m and 60 m/s"
+    ],
+    "answer": 1,
+    "explanation": "The two times are roots of $h = ut - 5t^2$, so their sum $\\frac{u}{5} = 8$ gives $u = 40$ m/s, and their product $\\frac{h}{5} = 12$ gives $h = 60$ m."
+  },
+  {
+    "subject": "physics",
+    "topic": "Projectile Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A test jet of water leaves a horizontal nozzle 5 m above a flat floor at 12 m/s. Taking $g = 10$ $\\mathrm{m\\,s^{-2}}$, it lands at a horizontal distance of",
+    "options": [
+      "12 m",
+      "6 m",
+      "24 m",
+      "60 m"
+    ],
+    "answer": 0,
+    "explanation": "Fall time $= \\sqrt{\\frac{2 \\times 5}{10}} = 1$ s, so the horizontal distance is $12 \\times 1 = 12$ m."
+  },
+  {
+    "subject": "physics",
+    "topic": "Projectile Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A footballer kicks a ball from level ground at 20 m/s at 30° above the horizontal. Taking $g = 10$ $\\mathrm{m\\,s^{-2}}$, the ball lands at a distance of about",
+    "options": [
+      "40 m",
+      "34.6 m",
+      "20 m",
+      "17.3 m"
+    ],
+    "answer": 1,
+    "explanation": "$R = \\frac{u^2\\sin 2\\theta}{g} = \\frac{400 \\times \\sin 60^\\circ}{10} = 20\\sqrt{3} \\approx 34.6$ m."
+  },
+  {
+    "subject": "physics",
+    "topic": "Projectile Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A ball is thrown from level ground so that its horizontal range is $4\\sqrt{3}$ times its greatest height. The angle of projection is",
+    "options": [
+      "60°",
+      "45°",
+      "30°",
+      "15°"
+    ],
+    "answer": 2,
+    "explanation": "$\\frac{R}{H} = \\frac{2u^2\\sin\\theta\\cos\\theta/g}{u^2\\sin^2\\theta/2g} = 4\\cot\\theta$. Setting $4\\cot\\theta = 4\\sqrt{3}$ gives $\\tan\\theta = \\frac{1}{\\sqrt{3}}$, so $\\theta = 30^\\circ$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Projectile Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A relief helicopter flying level at 180 km/h, 245 m above flat ground, releases a food packet. Taking $g = 9.8$ $\\mathrm{m\\,s^{-2}}$ and ignoring air drag, the packet lands ahead of the release point by about",
+    "options": [
+      "354 m",
+      "1273 m",
+      "250 m",
+      "177 m"
+    ],
+    "answer": 0,
+    "explanation": "Fall time $= \\sqrt{\\frac{2 \\times 245}{9.8}} = \\sqrt{50} \\approx 7.07$ s, and 180 km/h = 50 m/s, so the distance is $50 \\times 7.07 \\approx 354$ m."
+  },
+  {
+    "subject": "physics",
+    "topic": "Projectile Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A ball is thrown from the top of a 40 m tall building at 20 m/s, 30° above the horizontal. Taking $g = 10$ $\\mathrm{m\\,s^{-2}}$, it lands on the ground at a horizontal distance from the building of about",
+    "options": [
+      "34.6 m",
+      "40 m",
+      "69.3 m",
+      "80 m"
+    ],
+    "answer": 2,
+    "explanation": "Vertically, $-40 = 10t - 5t^2$, so $t^2 - 2t - 8 = 0$ and $t = 4$ s. Horizontally, $20\\cos 30^\\circ \\times 4 = 17.32 \\times 4 \\approx 69.3$ m."
+  },
+  {
+    "subject": "physics",
+    "topic": "Projectile Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A stone is thrown at 25 m/s at an angle of 53° above the horizontal ($\\sin 53^\\circ = 0.8$, $\\cos 53^\\circ = 0.6$). Its speed at the highest point of its path is",
+    "options": [
+      "20 m/s",
+      "zero",
+      "15 m/s",
+      "25 m/s"
+    ],
+    "answer": 2,
+    "explanation": "At the top only the horizontal component remains: $25\\cos 53^\\circ = 25 \\times 0.6 = 15$ m/s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Projectile Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Two stones are thrown from the same point on level ground with the same speed, at 15° and at 75° above the horizontal. The ratio of their times of flight, $\\frac{T_{15}}{T_{75}}$, is",
+    "options": [
+      "$2 + \\sqrt{3}$",
+      "$2 - \\sqrt{3}$",
+      "1",
+      "$\\frac{1}{\\sqrt{3}}$"
+    ],
+    "answer": 1,
+    "explanation": "$T = \\frac{2u\\sin\\theta}{g}$, so the ratio is $\\frac{\\sin 15^\\circ}{\\sin 75^\\circ} = \\tan 15^\\circ = 2 - \\sqrt{3} \\approx 0.27$. They have equal ranges but not equal times."
+  },
+  {
+    "subject": "physics",
+    "topic": "Projectile Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A garden sprinkler on a rooftop sends water out at 8 m/s. Taking $g = 10$ $\\mathrm{m\\,s^{-2}}$, the farthest it can throw water on a level roof is",
+    "options": [
+      "3.2 m",
+      "12.8 m",
+      "6.4 m",
+      "0.8 m"
+    ],
+    "answer": 2,
+    "explanation": "Maximum range is at 45°: $R_{max} = \\frac{u^2}{g} = \\frac{64}{10} = 6.4$ m."
+  },
+  {
+    "subject": "physics",
+    "topic": "Projectile Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The path of a projectile is $y = \\sqrt{3}\\,x - 0.2x^2$, with $x$ and $y$ in metres. Taking $g = 10$ $\\mathrm{m\\,s^{-2}}$, its speed of projection is",
+    "options": [
+      "5 m/s",
+      "10 m/s",
+      "20 m/s",
+      "8.66 m/s"
+    ],
+    "answer": 1,
+    "explanation": "Comparing with $y = x\\tan\\theta - \\frac{gx^2}{2u^2\\cos^2\\theta}$: $\\tan\\theta = \\sqrt{3}$, so $\\theta = 60^\\circ$, and $\\frac{10}{2u^2(0.25)} = 0.2$ gives $u^2 = 100$, $u = 10$ m/s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Projectile Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A ball is projected at 30 m/s at 60° above the horizontal. Taking $g = 10$ $\\mathrm{m\\,s^{-2}}$, the time after launch when its velocity is perpendicular to its initial velocity is about",
+    "options": [
+      "2.6 s",
+      "5.2 s",
+      "6 s",
+      "3.46 s"
+    ],
+    "answer": 3,
+    "explanation": "Perpendicular velocities have a zero dot product: $u_x^2 + u_y(u_y - gt) = 0$, which gives $t = \\frac{u}{g\\sin\\theta} = \\frac{30}{10 \\times 0.866} \\approx 3.46$ s, within the 5.2 s flight."
+  },
+  {
+    "subject": "physics",
+    "topic": "Projectile Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A ball rolls off the flat edge of a roof 1.8 m high at 8 m/s. Taking $g = 10$ $\\mathrm{m\\,s^{-2}}$, it strikes the ground with a velocity of",
+    "options": [
+      "10 m/s at about 53° below the horizontal",
+      "10 m/s at about 37° below the horizontal",
+      "14 m/s at about 37° below the horizontal",
+      "8 m/s, horizontally"
+    ],
+    "answer": 1,
+    "explanation": "Its vertical speed on landing is $\\sqrt{2 \\times 10 \\times 1.8} = 6$ m/s, so its speed is $\\sqrt{8^2 + 6^2} = 10$ m/s at $\\tan^{-1}\\frac{6}{8} \\approx 37^\\circ$ below the horizontal."
+  },
+  {
+    "subject": "physics",
+    "topic": "Projectile Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For a stone thrown at an angle to the horizontal, ignoring air resistance, which statement about the highest point of its path is true?",
+    "options": [
+      "Its acceleration there is $g$, directed downwards",
+      "Its velocity and acceleration are both zero there",
+      "Its acceleration there is zero",
+      "Its velocity there is vertical"
+    ],
+    "answer": 0,
+    "explanation": "Gravity acts throughout the flight, so the acceleration stays $g$ downwards; at the top only the vertical velocity is zero, and the horizontal velocity remains."
+  },
+  {
+    "subject": "physics",
+    "topic": "Projectile Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "From a suspension bridge, one pebble is simply dropped while, at the same instant, another is thrown horizontally from the same height. Ignoring air resistance,",
+    "options": [
+      "the dropped pebble reaches the water first",
+      "both reach the water at the same time",
+      "the thrown pebble reaches the water first",
+      "the thrown pebble reaches the water with the same speed as the dropped one"
+    ],
+    "answer": 1,
+    "explanation": "Both start with zero vertical velocity and have the same downward acceleration $g$, so their fall times are equal; the thrown one lands faster because of its horizontal speed."
+  },
+  {
+    "subject": "physics",
+    "topic": "Projectile Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A boy can throw a stone across a river to a greatest distance of 80 m on level ground. When he throws it to reach this greatest distance, the highest point of its path is",
+    "options": [
+      "40 m above the ground",
+      "80 m above the ground",
+      "20 m above the ground",
+      "10 m above the ground"
+    ],
+    "answer": 2,
+    "explanation": "The greatest range is at 45°, where $R = \\frac{u^2}{g}$ and $H = \\frac{u^2}{4g}$, so $H = \\frac{R}{4} = 20$ m."
+  },
+  {
+    "subject": "physics",
+    "topic": "Projectile Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A projectile is launched at 50 m/s at 37° above the horizontal ($\\sin 37^\\circ = 0.6$). Taking $g = 10$ $\\mathrm{m\\,s^{-2}}$, its speed 2 s after launch is about",
+    "options": [
+      "41.2 m/s",
+      "50 m/s",
+      "40 m/s",
+      "30 m/s"
+    ],
+    "answer": 0,
+    "explanation": "$v_x = 50 \\times 0.8 = 40$ m/s stays fixed and $v_y = 30 - 10 \\times 2 = 10$ m/s, so $v = \\sqrt{40^2 + 10^2} = \\sqrt{1700} \\approx 41.2$ m/s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Laws of Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A 60 kg shopper stands on a bathroom scale in a lift that is speeding up at 1.5 $\\mathrm{m\\,s^{-2}}$ on its way up. Taking $g = 9.8$ $\\mathrm{m\\,s^{-2}}$, the scale reads",
+    "options": [
+      "588 N",
+      "678 N",
+      "498 N",
+      "90 N"
+    ],
+    "answer": 1,
+    "explanation": "$N - mg = ma$, so $N = m(g + a) = 60(9.8 + 1.5) = 678$ N."
+  },
+  {
+    "subject": "physics",
+    "topic": "Laws of Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "At a building site, a 7 kg bucket and a 3 kg bucket hang from the two ends of a light rope over a smooth pulley. Taking $g = 10$ $\\mathrm{m\\,s^{-2}}$, the tension in the rope once they are released is",
+    "options": [
+      "30 N",
+      "70 N",
+      "42 N",
+      "40 N"
+    ],
+    "answer": 2,
+    "explanation": "$a = \\frac{(7 - 3)10}{7 + 3} = 4$ $\\mathrm{m\\,s^{-2}}$, and $T = 3(10 + 4) = 42$ N, which also equals $7(10 - 4)$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Laws of Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A loaded bus of mass 8000 kg climbs a hill road that rises 1 m for every 20 m along the road. Road and air resistance together are 2000 N. Taking $g = 10$ $\\mathrm{m\\,s^{-2}}$, the driving force needed to make it speed up at 0.5 $\\mathrm{m\\,s^{-2}}$ is",
+    "options": [
+      "6000 N",
+      "4000 N",
+      "10 000 N",
+      "8000 N"
+    ],
+    "answer": 2,
+    "explanation": "Forces opposing motion: $mg\\sin\\theta = 8000 \\times 10 \\times \\frac{1}{20} = 4000$ N plus 2000 N resistance. Adding $ma = 8000 \\times 0.5 = 4000$ N gives 10 000 N."
+  },
+  {
+    "subject": "physics",
+    "topic": "Laws of Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A 0.4 kg futsal ball moving at 15 m/s is kicked straight back at 10 m/s. The foot is in contact with the ball for 0.05 s. The average force on the ball is",
+    "options": [
+      "40 N",
+      "200 N",
+      "120 N",
+      "80 N"
+    ],
+    "answer": 1,
+    "explanation": "Change of momentum $= 0.4(10 - (-15)) = 10$ N s, so $F = \\frac{10}{0.05} = 200$ N. Ignoring the reversal of direction would give 40 N."
+  },
+  {
+    "subject": "physics",
+    "topic": "Laws of Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In a micro-hydro test rig, a jet delivers 5 kg of water per second at 18 m/s straight onto a flat plate, where the water stops and drips away. The force of the jet on the plate is",
+    "options": [
+      "180 N",
+      "45 N",
+      "3.6 N",
+      "90 N"
+    ],
+    "answer": 3,
+    "explanation": "Force = rate of change of momentum = $\\frac{dm}{dt}v = 5 \\times 18 = 90$ N. Only if the water bounced straight back would it be 180 N."
+  },
+  {
+    "subject": "physics",
+    "topic": "Laws of Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Three rice sacks of 20 kg, 30 kg and 50 kg stand in a row in contact on a smooth floor. A horizontal push of 200 N is applied to the 20 kg sack. The force that the 30 kg sack exerts on the 50 kg sack is",
+    "options": [
+      "160 N",
+      "200 N",
+      "60 N",
+      "100 N"
+    ],
+    "answer": 3,
+    "explanation": "$a = \\frac{200}{100} = 2$ $\\mathrm{m\\,s^{-2}}$, and the 50 kg sack needs $50 \\times 2 = 100$ N. (The force between the 20 kg and 30 kg sacks is 160 N.)"
+  },
+  {
+    "subject": "physics",
+    "topic": "Laws of Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A 50 kg girl standing on a 100 kg raft at rest on a still pond jumps off horizontally at 3 m/s. The raft moves back at",
+    "options": [
+      "3 m/s",
+      "1.5 m/s",
+      "6 m/s",
+      "1 m/s"
+    ],
+    "answer": 1,
+    "explanation": "Total momentum stays zero: $50 \\times 3 = 100 \\times v$, so $v = 1.5$ m/s in the opposite direction."
+  },
+  {
+    "subject": "physics",
+    "topic": "Laws of Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A 30 N lantern hangs from the middle of a prayer-flag line tied between two poles at equal height. At the lantern, each half of the line makes 6° with the horizontal ($\\sin 6^\\circ = 0.105$). The tension in the line is about",
+    "options": [
+      "15 N",
+      "286 N",
+      "30 N",
+      "143 N"
+    ],
+    "answer": 3,
+    "explanation": "The two upward components balance the weight: $2T\\sin 6^\\circ = 30$, so $T = \\frac{30}{2 \\times 0.105} \\approx 143$ N. A nearly straight line needs a large tension."
+  },
+  {
+    "subject": "physics",
+    "topic": "Laws of Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A 1500 kg microbus moving at 72 km/h is brought to rest in 5 s. The average braking force on it is",
+    "options": [
+      "21 600 N",
+      "300 N",
+      "30 000 N",
+      "6000 N"
+    ],
+    "answer": 3,
+    "explanation": "72 km/h = 20 m/s, so $F = \\frac{m\\Delta v}{t} = \\frac{1500 \\times 20}{5} = 6000$ N."
+  },
+  {
+    "subject": "physics",
+    "topic": "Laws of Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two crates of solar-panel parts, 2 kg and 3 kg, are joined by a light string and hauled up a smooth ramp inclined at 30° by a 40 N force parallel to the ramp, applied to the 3 kg crate. Taking $g = 10$ $\\mathrm{m\\,s^{-2}}$, the tension in the string joining them is",
+    "options": [
+      "16 N",
+      "24 N",
+      "6 N",
+      "10 N"
+    ],
+    "answer": 0,
+    "explanation": "For both, $a = \\frac{40 - 5 \\times 10 \\times 0.5}{5} = 3$ $\\mathrm{m\\,s^{-2}}$. For the 2 kg crate, $T - 2 \\times 10 \\times 0.5 = 2 \\times 3$, so $T = 16$ N."
+  },
+  {
+    "subject": "physics",
+    "topic": "Laws of Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A 2 kg bag hangs from a spring balance fixed to the roof of a cable-car cabin moving at a steady speed along a straight inclined cable. Taking $g = 9.8$ $\\mathrm{m\\,s^{-2}}$, the balance reads",
+    "options": [
+      "19.6 N",
+      "zero",
+      "more than 19.6 N",
+      "less than 19.6 N"
+    ],
+    "answer": 0,
+    "explanation": "At constant velocity the acceleration is zero, so the balance simply supports the weight: $2 \\times 9.8 = 19.6$ N."
+  },
+  {
+    "subject": "physics",
+    "topic": "Laws of Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The momentum of a trolley in a rice mill changes with time as $p = 3t^2 + 2t$, with $p$ in kg m/s and $t$ in seconds. The net force on it at $t = 2$ s is",
+    "options": [
+      "16 N",
+      "8 N",
+      "12 N",
+      "14 N"
+    ],
+    "answer": 3,
+    "explanation": "$F = \\frac{dp}{dt} = 6t + 2 = 14$ N at $t = 2$ s. (16 kg m/s is the momentum at that time.)"
+  },
+  {
+    "subject": "physics",
+    "topic": "Laws of Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A bus tows a 1500 kg jeep with a rope along a level road. Both speed up at 0.8 $\\mathrm{m\\,s^{-2}}$, and road friction on the jeep is 300 N. The tension in the tow rope is",
+    "options": [
+      "1200 N",
+      "900 N",
+      "300 N",
+      "1500 N"
+    ],
+    "answer": 3,
+    "explanation": "For the jeep, $T - 300 = 1500 \\times 0.8 = 1200$, so $T = 1500$ N."
+  },
+  {
+    "subject": "physics",
+    "topic": "Laws of Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "During bridge repairs, a 40 kg load hangs from a ring. The ring is held by a horizontal rope and by a second rope rising at 30° above the horizontal. Taking $g = 10$ $\\mathrm{m\\,s^{-2}}$, the tension in the horizontal rope is about",
+    "options": [
+      "400 N",
+      "800 N",
+      "462 N",
+      "693 N"
+    ],
+    "answer": 3,
+    "explanation": "Vertically, $T_2\\sin 30^\\circ = 400$, so $T_2 = 800$ N. Horizontally, $T_1 = T_2\\cos 30^\\circ = 800 \\times 0.866 \\approx 693$ N."
+  },
+  {
+    "subject": "physics",
+    "topic": "Laws of Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "When a person walks along a road, the external force that pushes the person forward is",
+    "options": [
+      "the force of the person's feet on the ground",
+      "the person's weight",
+      "the friction force of the ground on the person's feet",
+      "the force of the leg muscles on the body"
+    ],
+    "answer": 2,
+    "explanation": "The foot pushes backwards on the ground, and by Newton's third law the ground's friction pushes the person forwards; internal muscle forces cannot move the body as a whole."
+  },
+  {
+    "subject": "physics",
+    "topic": "Laws of Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A 0.3 kg firecracker at rest bursts during Tihar into two pieces of 0.1 kg and 0.2 kg. The 0.1 kg piece flies off at 24 m/s. The other piece moves at",
+    "options": [
+      "12 m/s in the opposite direction",
+      "24 m/s in the opposite direction",
+      "48 m/s in the opposite direction",
+      "8 m/s in the opposite direction"
+    ],
+    "answer": 0,
+    "explanation": "Momentum stays zero: $0.1 \\times 24 = 0.2 \\times v$, so $v = 12$ m/s opposite to the first piece."
+  },
+  {
+    "subject": "physics",
+    "topic": "Friction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A 50 kg rice sack rests on a mill floor where $\\mu_s = 0.5$ and $\\mu_k = 0.4$. A worker pushes it horizontally with 220 N. Taking $g = 10$ $\\mathrm{m\\,s^{-2}}$, the friction force on the sack is",
+    "options": [
+      "250 N",
+      "200 N",
+      "zero",
+      "220 N"
+    ],
+    "answer": 3,
+    "explanation": "Limiting friction is $0.5 \\times 500 = 250$ N. The 220 N push is less than this, so the sack stays still and static friction just balances it: 220 N."
+  },
+  {
+    "subject": "physics",
+    "topic": "Friction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A bus moving at 54 km/h on a level road brakes hard with its wheels locked. The coefficient of friction between tyres and road is 0.6. Taking $g = 10$ $\\mathrm{m\\,s^{-2}}$, it skids to rest in",
+    "options": [
+      "37.5 m",
+      "9.4 m",
+      "25 m",
+      "18.75 m"
+    ],
+    "answer": 3,
+    "explanation": "Retardation $= \\mu g = 6$ $\\mathrm{m\\,s^{-2}}$, and 54 km/h = 15 m/s, so $s = \\frac{15^2}{2 \\times 6} = 18.75$ m."
+  },
+  {
+    "subject": "physics",
+    "topic": "Friction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A box slides down a tin roof inclined at 37° to the horizontal ($\\sin 37^\\circ = 0.6$), and the coefficient of kinetic friction is 0.25. Taking $g = 10$ $\\mathrm{m\\,s^{-2}}$, its acceleration is",
+    "options": [
+      "6 $\\mathrm{m\\,s^{-2}}$",
+      "8 $\\mathrm{m\\,s^{-2}}$",
+      "4 $\\mathrm{m\\,s^{-2}}$",
+      "2 $\\mathrm{m\\,s^{-2}}$"
+    ],
+    "answer": 2,
+    "explanation": "$a = g(\\sin\\theta - \\mu\\cos\\theta) = 10(0.6 - 0.25 \\times 0.8) = 10(0.6 - 0.2) = 4$ $\\mathrm{m\\,s^{-2}}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Friction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Husked rice poured onto the floor of a mill forms a heap. If the coefficient of static friction between grains is 0.75, the steepest slope the heap's side can have is about",
+    "options": [
+      "37°",
+      "53°",
+      "45°",
+      "41°"
+    ],
+    "answer": 0,
+    "explanation": "Grains just stay put when $\\tan\\theta = \\mu_s = 0.75$, which gives the angle of repose $\\theta \\approx 37^\\circ$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Friction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A 40 kg load of rice on a wooden sledge is pulled across a floor at constant speed by a rope at 37° above the horizontal ($\\sin 37^\\circ = 0.6$). The coefficient of kinetic friction is 0.3. Taking $g = 10$ $\\mathrm{m\\,s^{-2}}$, the pull in the rope is about",
+    "options": [
+      "122 N",
+      "150 N",
+      "120 N",
+      "96 N"
+    ],
+    "answer": 0,
+    "explanation": "The rope lifts part of the weight: $N = 400 - 0.6F$. For constant speed $0.8F = 0.3(400 - 0.6F)$, so $0.98F = 120$ and $F \\approx 122$ N."
+  },
+  {
+    "subject": "physics",
+    "topic": "Friction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A 2 kg block is held against a vertical wall by a horizontal push. The coefficient of static friction between block and wall is 0.4. Taking $g = 10$ $\\mathrm{m\\,s^{-2}}$, the least push that keeps the block from sliding down is",
+    "options": [
+      "8 N",
+      "20 N",
+      "50 N",
+      "5 N"
+    ],
+    "answer": 2,
+    "explanation": "Friction $\\mu N$ must balance the weight: $0.4F = 20$, so $F = 50$ N."
+  },
+  {
+    "subject": "physics",
+    "topic": "Friction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A crate sits on the flat bed of a truck, and the coefficient of static friction between them is 0.35. The truck is moving at 72 km/h. Taking $g = 10$ $\\mathrm{m\\,s^{-2}}$, the shortest distance in which it can stop uniformly without the crate sliding is about",
+    "options": [
+      "57 m",
+      "29 m",
+      "114 m",
+      "40 m"
+    ],
+    "answer": 0,
+    "explanation": "Friction can give the crate at most $\\mu g = 3.5$ $\\mathrm{m\\,s^{-2}}$, so the truck must not slow faster than this. With 72 km/h = 20 m/s, $s = \\frac{20^2}{2 \\times 3.5} \\approx 57$ m."
+  },
+  {
+    "subject": "physics",
+    "topic": "Friction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The coefficient of friction between two surfaces has",
+    "options": [
+      "the unit newton",
+      "the unit N/kg",
+      "the unit N m",
+      "no unit"
+    ],
+    "answer": 3,
+    "explanation": "It is the ratio of the friction force to the normal force, two forces, so it is a pure number."
+  },
+  {
+    "subject": "physics",
+    "topic": "Friction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A 12 kg solar panel lies, not yet fixed, on a roof inclined at 30° to the horizontal. The coefficient of static friction is 0.8. Taking $g = 10$ $\\mathrm{m\\,s^{-2}}$, the friction force acting on the panel is",
+    "options": [
+      "83 N",
+      "104 N",
+      "60 N",
+      "96 N"
+    ],
+    "answer": 2,
+    "explanation": "The panel is at rest, so friction just balances the component of weight down the slope: $mg\\sin 30^\\circ = 120 \\times 0.5 = 60$ N. The limiting value $\\mu mg\\cos 30^\\circ \\approx 83$ N is not reached."
+  },
+  {
+    "subject": "physics",
+    "topic": "Friction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A worker pushes a 10 kg rice sack up a ramp inclined at 30° at constant speed, with a push parallel to the ramp. The coefficient of kinetic friction is 0.2. Taking $g = 10$ $\\mathrm{m\\,s^{-2}}$, the push is about",
+    "options": [
+      "33 N",
+      "67 N",
+      "50 N",
+      "117 N"
+    ],
+    "answer": 1,
+    "explanation": "Going up, friction acts down the ramp: $F = mg(\\sin 30^\\circ + \\mu\\cos 30^\\circ) = 100(0.5 + 0.2 \\times 0.866) \\approx 67$ N."
+  },
+  {
+    "subject": "physics",
+    "topic": "Friction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A flat wooden block is given a push across a mill floor at 6 m/s and slides 9 m before stopping. Taking $g = 10$ $\\mathrm{m\\,s^{-2}}$, the coefficient of kinetic friction is",
+    "options": [
+      "0.2",
+      "0.4",
+      "0.1",
+      "0.33"
+    ],
+    "answer": 0,
+    "explanation": "Retardation $a = \\frac{6^2}{2 \\times 9} = 2$ $\\mathrm{m\\,s^{-2}}$ $= \\mu g$, so $\\mu = 0.2$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Friction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A 5 kg block on a rough table ($\\mu_k = 0.2$) is tied by a string over a smooth pulley at the table's edge to a 3 kg mass hanging freely. Taking $g = 10$ $\\mathrm{m\\,s^{-2}}$, the tension in the string while they move is",
+    "options": [
+      "30 N",
+      "20 N",
+      "18.75 N",
+      "22.5 N"
+    ],
+    "answer": 3,
+    "explanation": "$a = \\frac{30 - 0.2 \\times 50}{5 + 3} = \\frac{20}{8} = 2.5$ $\\mathrm{m\\,s^{-2}}$, so $T = 3(10 - 2.5) = 22.5$ N (check: $5 \\times 2.5 + 10 = 22.5$ N)."
+  },
+  {
+    "subject": "physics",
+    "topic": "Friction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A heavy sack of rice needs a big push to start it moving, but a smaller push then keeps it sliding at steady speed. This is because",
+    "options": [
+      "the sack's mass decreases once it moves",
+      "friction becomes zero once the sack moves",
+      "kinetic friction is less than limiting static friction",
+      "the normal force on the sack decreases once it moves"
+    ],
+    "answer": 2,
+    "explanation": "The coefficient of kinetic friction is smaller than that of static friction, so less force is needed to keep the sack moving than to start it."
+  },
+  {
+    "subject": "physics",
+    "topic": "Friction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A hill road rises 1 m for every 4 m measured horizontally. The least coefficient of static friction that lets a parked bus stay on it without sliding, with its wheels locked, is",
+    "options": [
+      "0.24",
+      "4",
+      "0.25",
+      "0.97"
+    ],
+    "answer": 2,
+    "explanation": "The bus stays put if $\\mu_s \\ge \\tan\\theta$, and $\\tan\\theta = \\frac{1}{4} = 0.25$. (0.24 is $\\sin\\theta$.)"
+  }
+]

@@ -1,0 +1,1442 @@
+[
+  {
+    "subject": "physics",
+    "topic": "Units and Measurement",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which pair of quantities share the same dimensional formula?",
+    "options": [
+      "Work and torque",
+      "Force and impulse",
+      "Momentum and kinetic energy",
+      "Power and pressure"
+    ],
+    "answer": 0,
+    "explanation": "Work is force times distance and torque is force times perpendicular distance, so both are $[\\mathrm{ML^2T^{-2}}]$. The other pairs differ by a factor of time or length."
+  },
+  {
+    "subject": "physics",
+    "topic": "Units and Measurement",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A new system of units keeps the kilogram but makes the units of length and of time each twice as large as the metre and the second. The number that expresses a given speed in the new system is",
+    "options": [
+      "twice the SI number",
+      "half the SI number",
+      "the same as in SI",
+      "four times the SI number"
+    ],
+    "answer": 2,
+    "explanation": "The new unit of speed is $\\frac{2\\ \\text{m}}{2\\ \\text{s}} = 1$ m/s, the same size as the SI unit, so the number does not change."
+  },
+  {
+    "subject": "physics",
+    "topic": "Units and Measurement",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In a new system the unit of mass is 2 kg, the unit of length is 2 m and the unit of time is 0.5 s. A force of 32 N expressed in this system has the numerical value",
+    "options": [
+      "512",
+      "2",
+      "8",
+      "16"
+    ],
+    "answer": 1,
+    "explanation": "The new unit of force is $\\frac{2 \\times 2}{0.5^2} = 16$ N, so 32 N is $\\frac{32}{16} = 2$ new units."
+  },
+  {
+    "subject": "physics",
+    "topic": "Units and Measurement",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Taking many more readings of the same quantity and averaging them mainly reduces",
+    "options": [
+      "systematic error",
+      "the zero error of the instrument",
+      "the least count of the instrument",
+      "random error"
+    ],
+    "answer": 3,
+    "explanation": "Random errors scatter readings both ways and partly cancel on averaging; a systematic or zero error shifts every reading the same way and is not removed by averaging."
+  },
+  {
+    "subject": "physics",
+    "topic": "Units and Measurement",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The length and breadth of a rectangular card are measured as $(5.0 \\pm 0.1)$ cm and $(2.0 \\pm 0.1)$ cm. Its area, with the maximum absolute error, is",
+    "options": [
+      "$(10.0 \\pm 0.2)\\ \\mathrm{cm^2}$",
+      "$(10.0 \\pm 0.01)\\ \\mathrm{cm^2}$",
+      "$(10.0 \\pm 0.07)\\ \\mathrm{cm^2}$",
+      "$(10.0 \\pm 0.7)\\ \\mathrm{cm^2}$"
+    ],
+    "answer": 3,
+    "explanation": "Fractional errors add for a product: $\\frac{0.1}{5.0} + \\frac{0.1}{2.0} = 0.07$, so the error is $0.07 \\times 10.0 = 0.7\\ \\mathrm{cm^2}$. Adding the absolute errors (0.2) is the common slip."
+  },
+  {
+    "subject": "physics",
+    "topic": "Units and Measurement",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which quantity has an SI unit but no dimensions?",
+    "options": [
+      "Strain",
+      "Plane angle",
+      "Refractive index",
+      "Frequency"
+    ],
+    "answer": 1,
+    "explanation": "Plane angle is arc divided by radius, so it is dimensionless, yet it has the unit radian. Strain and refractive index have neither unit nor dimensions, and frequency has dimensions $[\\mathrm{T^{-1}}]$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Units and Measurement",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "How many significant figures are there in 0.003050?",
+    "options": [
+      "4",
+      "3",
+      "6",
+      "7"
+    ],
+    "answer": 0,
+    "explanation": "Leading zeros only fix the decimal point; the digits 3, 0, 5 and the trailing 0 after the decimal point are significant, giving 4."
+  },
+  {
+    "subject": "physics",
+    "topic": "Units and Measurement",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The product $2.5 \\times 3.14159$, written with the correct number of significant figures, is",
+    "options": [
+      "7.85",
+      "7.853975",
+      "7.9",
+      "8"
+    ],
+    "answer": 2,
+    "explanation": "The answer can have no more significant figures than the least precise factor, 2.5, which has two. So 7.853975 is rounded to 7.9."
+  },
+  {
+    "subject": "physics",
+    "topic": "Units and Measurement",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In the relation $P = \\frac{a - t^2}{bx}$, $P$ is pressure, $x$ is distance and $t$ is time. The dimensions of $\\frac{a}{b}$ are",
+    "options": [
+      "$[\\mathrm{MLT^{-2}}]$",
+      "$[\\mathrm{ML^{-1}T^{-2}}]$",
+      "$[\\mathrm{MT^{-2}}]$",
+      "$[\\mathrm{T^2}]$"
+    ],
+    "answer": 2,
+    "explanation": "Only like quantities can be subtracted, so $a$ has dimensions $[\\mathrm{T^2}]$, and then $b = \\frac{t^2}{Px}$. So $\\frac{a}{b} = Px = [\\mathrm{ML^{-1}T^{-2}}][\\mathrm{L}] = [\\mathrm{MT^{-2}}]$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Units and Measurement",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "If force $F$, velocity $v$ and time $T$ are taken as the fundamental quantities, the dimensions of mass are",
+    "options": [
+      "$[F v^{-1} T]$",
+      "$[F v T^{-1}]$",
+      "$[F v^{-2} T^{2}]$",
+      "$[F^{-1} v T]$"
+    ],
+    "answer": 0,
+    "explanation": "From $F = ma = m\\frac{v}{T}$, mass $m = \\frac{FT}{v}$, that is $[F v^{-1} T]$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Units and Measurement",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A screw gauge has a positive zero error that a student forgets to correct. Compared with the true values, all the diameters the student records will be",
+    "options": [
+      "too small by the same amount",
+      "scattered randomly above and below",
+      "too large by an amount that grows with the diameter",
+      "too large by the same amount"
+    ],
+    "answer": 3,
+    "explanation": "A zero error is a systematic error: the same offset is added to every reading, so a positive zero error makes each reading too large by that fixed amount."
+  },
+  {
+    "subject": "physics",
+    "topic": "Units and Measurement",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which of these can dimensional analysis NOT do?",
+    "options": [
+      "Check whether an equation is dimensionally consistent",
+      "Find the value of a pure-number constant in a formula",
+      "Convert a value from one system of units to another",
+      "Suggest how a quantity depends on others it is a power product of"
+    ],
+    "answer": 1,
+    "explanation": "Pure numbers such as $\\frac{1}{2}$ or $2\\pi$ have no dimensions, so dimensional analysis cannot reveal them."
+  },
+  {
+    "subject": "physics",
+    "topic": "Units and Measurement",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student writes the equation of motion as $s = ut + at^2$, leaving out the factor $\\frac{1}{2}$. This equation is",
+    "options": [
+      "dimensionally wrong and physically wrong",
+      "dimensionally correct but physically wrong",
+      "dimensionally wrong but physically right",
+      "dimensionally and physically correct"
+    ],
+    "answer": 1,
+    "explanation": "Every term has the dimension of length, so it passes the dimensional test, but the true relation has $\\frac{1}{2}at^2$; a dimensional check cannot catch a missing number."
+  },
+  {
+    "subject": "physics",
+    "topic": "Units and Measurement",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A vernier caliper has main scale divisions of 0.5 mm, and 50 vernier divisions match 49 main scale divisions. Its least count is",
+    "options": [
+      "0.05 mm",
+      "0.1 mm",
+      "0.02 mm",
+      "0.01 mm"
+    ],
+    "answer": 3,
+    "explanation": "Least count $= 1$ MSD $- 1$ VSD $= 0.5 - \\frac{49 \\times 0.5}{50} = \\frac{0.5}{50} = 0.01$ mm."
+  },
+  {
+    "subject": "physics",
+    "topic": "Units and Measurement",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In finding $g$ from $g = \\frac{4\\pi^2 L}{T^2}$, the length $L$ is known to 0.5% and the period $T$ to 1%. Which change reduces the maximum percentage error in $g$ the most?",
+    "options": [
+      "Halving the percentage error in $L$",
+      "Taking $\\pi$ to more decimal places",
+      "Halving the percentage error in $T$",
+      "Using a heavier bob of the same size"
+    ],
+    "answer": 2,
+    "explanation": "The error in $g$ is $0.5 + 2 \\times 1 = 2.5$%. Halving the error in $T$ gives $0.5 + 1 = 1.5$%, while halving the error in $L$ gives only $0.25 + 2 = 2.25$%."
+  },
+  {
+    "subject": "physics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which of these is a scalar, even though it can have a negative value?",
+    "options": [
+      "Work",
+      "Displacement",
+      "Impulse",
+      "Weight"
+    ],
+    "answer": 0,
+    "explanation": "Work is the dot product $\\vec F \\cdot \\vec s$, a scalar, and it is negative when force and displacement are opposed. The other three are vectors."
+  },
+  {
+    "subject": "physics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Two vectors have magnitudes 3 units and 4 units. Their resultant can NOT be",
+    "options": [
+      "8 units",
+      "1 unit",
+      "5 units",
+      "7 units"
+    ],
+    "answer": 0,
+    "explanation": "The resultant must lie between $4 - 3 = 1$ and $4 + 3 = 7$ units, so 8 units is impossible."
+  },
+  {
+    "subject": "physics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Two vectors of equal magnitude $A$ start at a common point. As the angle between them is increased from $0^\\circ$ to $180^\\circ$, the magnitude of their resultant",
+    "options": [
+      "rises steadily from zero to $2A$",
+      "first rises and then falls",
+      "falls steadily from $2A$ to zero",
+      "stays equal to $2A$"
+    ],
+    "answer": 2,
+    "explanation": "The resultant is $2A\\cos\\frac{\\theta}{2}$, which falls steadily from $2A$ at $0^\\circ$ to zero at $180^\\circ$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For two vectors, the dot product is 12 units and the magnitude of the cross product is 5 units. The product of their magnitudes, $AB$, is",
+    "options": [
+      "17",
+      "13",
+      "7",
+      "60"
+    ],
+    "answer": 1,
+    "explanation": "$(AB\\cos\\theta)^2 + (AB\\sin\\theta)^2 = (AB)^2$, so $AB = \\sqrt{12^2 + 5^2} = 13$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The vectors $2\\hat i + 3\\hat j - \\hat k$ and $\\hat i - \\hat j + p\\hat k$ are perpendicular. The value of $p$ is",
+    "options": [
+      "$1$",
+      "$5$",
+      "$-5$",
+      "$-1$"
+    ],
+    "answer": 3,
+    "explanation": "Their dot product must be zero: $2 - 3 - p = 0$, so $p = -1$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The component of $\\vec A = 3\\hat i + 4\\hat j$ along the direction of $\\vec B = \\hat i + \\hat j$ has magnitude",
+    "options": [
+      "$7$",
+      "$5$",
+      "$\\frac{7}{2}$",
+      "$\\frac{7}{\\sqrt 2}$"
+    ],
+    "answer": 3,
+    "explanation": "Component $= \\frac{\\vec A \\cdot \\vec B}{|\\vec B|} = \\frac{3 + 4}{\\sqrt 2} = \\frac{7}{\\sqrt 2}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which statement about two non-parallel vectors $\\vec A$ and $\\vec B$ is NOT correct?",
+    "options": [
+      "$\\vec A \\cdot \\vec B = \\vec B \\cdot \\vec A$",
+      "$\\vec A \\times \\vec B = \\vec B \\times \\vec A$",
+      "$\\vec A \\times \\vec A = \\vec 0$",
+      "$\\vec A \\times \\vec B$ is perpendicular to $\\vec A$"
+    ],
+    "answer": 1,
+    "explanation": "The cross product changes sign when the order is reversed: $\\vec A \\times \\vec B = -\\vec B \\times \\vec A$. The other three are true."
+  },
+  {
+    "subject": "physics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "If a vector is multiplied by 3, its unit vector",
+    "options": [
+      "stays the same",
+      "becomes three times as long",
+      "becomes one third as long",
+      "reverses its direction"
+    ],
+    "answer": 0,
+    "explanation": "A unit vector is the vector divided by its own magnitude, so scaling by a positive number changes neither its length (always 1) nor its direction."
+  },
+  {
+    "subject": "physics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The area of the parallelogram whose adjacent sides are $\\hat i + 2\\hat j$ and $3\\hat i - \\hat j$ (in metres) is",
+    "options": [
+      "$5\\ \\mathrm{m^2}$",
+      "$1\\ \\mathrm{m^2}$",
+      "$7\\ \\mathrm{m^2}$",
+      "$3.5\\ \\mathrm{m^2}$"
+    ],
+    "answer": 2,
+    "explanation": "Area $= |\\vec A \\times \\vec B| = |1 \\times (-1) - 2 \\times 3| = |-7| = 7\\ \\mathrm{m^2}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A vector of magnitude $A$ is turned through $90^\\circ$ without changing its length. The magnitude of the change in the vector is",
+    "options": [
+      "zero",
+      "$2A$",
+      "$\\sqrt 2 A$",
+      "$A$"
+    ],
+    "answer": 2,
+    "explanation": "The change is $\\vec A_2 - \\vec A_1$ with the two at right angles, so its magnitude is $\\sqrt{A^2 + A^2} = \\sqrt 2 A$; only the magnitude of the vector, not the vector, stays unchanged."
+  },
+  {
+    "subject": "physics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A particle stays at rest under three forces of 3 N, 4 N and 5 N. If only the 4 N force is removed, the net force on the particle is",
+    "options": [
+      "4 N, opposite to the removed force",
+      "zero",
+      "8 N, along the removed force",
+      "4 N, along the removed force"
+    ],
+    "answer": 0,
+    "explanation": "The three forces add to zero, so the remaining two add to minus the removed one: 4 N pointing opposite to where the 4 N force pointed."
+  },
+  {
+    "subject": "physics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which of these operations has no meaning?",
+    "options": [
+      "Multiplying a vector by a scalar",
+      "Taking the dot product of two vectors",
+      "Dividing a vector by a scalar",
+      "Adding a scalar to a vector"
+    ],
+    "answer": 3,
+    "explanation": "A vector and a scalar are different kinds of quantity, so they cannot be added; the other three operations are defined."
+  },
+  {
+    "subject": "physics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The angle that the vector $\\hat i + \\hat j + \\sqrt 2\\,\\hat k$ makes with the x-axis is",
+    "options": [
+      "$45^\\circ$",
+      "$60^\\circ$",
+      "$30^\\circ$",
+      "$90^\\circ$"
+    ],
+    "answer": 1,
+    "explanation": "Its magnitude is $\\sqrt{1 + 1 + 2} = 2$, so $\\cos\\alpha = \\frac{1}{2}$ and $\\alpha = 60^\\circ$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The resultant of $\\vec A$ and $\\vec B$ has magnitude $R$. When $\\vec B$ is reversed, the resultant has magnitude $S$. Then $R^2 + S^2$ equals",
+    "options": [
+      "$A^2 + B^2$",
+      "$2(A^2 + B^2)$",
+      "$4AB$",
+      "$(A + B)^2$"
+    ],
+    "answer": 1,
+    "explanation": "$R^2 = A^2 + B^2 + 2AB\\cos\\theta$ and $S^2 = A^2 + B^2 - 2AB\\cos\\theta$; adding cancels the cosine terms and leaves $2(A^2 + B^2)$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A displacement of 5 m in the xy-plane has an x-component of $-3$ m. Its y-component is",
+    "options": [
+      "only $+4$ m",
+      "$2$ m",
+      "$8$ m",
+      "either $+4$ m or $-4$ m"
+    ],
+    "answer": 3,
+    "explanation": "$y^2 = 5^2 - 3^2 = 16$, so $y = \\pm 4$ m; the magnitude alone cannot fix the sign, so both are possible."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinematics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Over a time interval, which of these can be true for a moving body?",
+    "options": [
+      "Its average velocity is not zero while its average speed is zero",
+      "The size of its displacement is greater than the distance it covers",
+      "Its average speed is not zero while its average velocity is zero",
+      "Its average speed is less than the size of its average velocity"
+    ],
+    "answer": 2,
+    "explanation": "A body that returns to its start has zero displacement and so zero average velocity, yet it has covered distance. Distance can never be less than the size of the displacement."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinematics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A ball is thrown straight up. Which statement about the instant it reaches the top is NOT correct?",
+    "options": [
+      "Its acceleration is zero there",
+      "Its velocity is zero there",
+      "Its acceleration is $g$ downward there",
+      "It is changing from moving up to moving down"
+    ],
+    "answer": 0,
+    "explanation": "Gravity acts all the time, so the acceleration is $g$ downward even at the top; only the velocity is momentarily zero."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinematics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A position-time graph is a straight line sloping downward. The body is moving with",
+    "options": [
+      "constant velocity in the negative direction",
+      "constant negative acceleration",
+      "decreasing speed",
+      "increasing speed in the negative direction"
+    ],
+    "answer": 0,
+    "explanation": "The slope of a position-time graph is the velocity; a straight line has a constant slope, here negative, so the velocity is constant and in the negative direction."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinematics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A velocity-time graph is a straight sloping line that crosses the time axis. At the crossing point the body",
+    "options": [
+      "stops and stays at rest",
+      "has zero acceleration",
+      "reverses its direction while its acceleration stays the same",
+      "is back at its starting point"
+    ],
+    "answer": 2,
+    "explanation": "Velocity changes sign at the crossing, so the direction reverses; the slope, which is the acceleration, is unchanged along the straight line."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinematics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A car brakes with the same steady deceleration from two speeds, one twice the other. The stopping distance from the higher speed is",
+    "options": [
+      "twice as long",
+      "four times as long",
+      "the same",
+      "eight times as long"
+    ],
+    "answer": 1,
+    "explanation": "From $v^2 = 2as$, $s = \\frac{u^2}{2a}$, so doubling $u$ makes the stopping distance $2^2 = 4$ times as long."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinematics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A body starts from rest and moves with uniform acceleration. The ratio of the distance it covers in the 3rd second to the distance it covers in the first 3 seconds is",
+    "options": [
+      "$\\frac{1}{3}$",
+      "$\\frac{3}{5}$",
+      "$\\frac{5}{3}$",
+      "$\\frac{5}{9}$"
+    ],
+    "answer": 3,
+    "explanation": "Distance in the $n$th second is $\\frac{a}{2}(2n - 1) = \\frac{5a}{2}$, and in 3 s it is $\\frac{a}{2}(3^2) = \\frac{9a}{2}$; the ratio is $\\frac{5}{9}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinematics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A stone dropped from rest at height $h$ takes time $t$ to reach the ground. After time $\\frac{t}{2}$ its height above the ground is",
+    "options": [
+      "$\\frac{h}{2}$",
+      "$\\frac{h}{4}$",
+      "$\\frac{2h}{3}$",
+      "$\\frac{3h}{4}$"
+    ],
+    "answer": 3,
+    "explanation": "Distance fallen grows as $t^2$, so in half the time it falls $\\frac{h}{4}$ and is still $h - \\frac{h}{4} = \\frac{3h}{4}$ above the ground."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinematics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "From the top of a tower one ball is thrown straight up and another straight down, both with the same speed. Ignoring air, they reach the ground with",
+    "options": [
+      "the upward ball faster",
+      "equal speeds",
+      "the downward ball faster",
+      "speeds that depend on their masses"
+    ],
+    "answer": 1,
+    "explanation": "The upward ball returns to the top with the same speed, now moving down, so it then repeats the second ball's motion; from $v^2 = u^2 + 2gh$ both land with the same speed."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinematics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The velocity-time graph of a body is a horizontal line above the time axis. Which statement is correct?",
+    "options": [
+      "Its acceleration is zero and its displacement grows uniformly with time",
+      "It is at rest",
+      "Its acceleration is constant and not zero",
+      "Its displacement stays the same"
+    ],
+    "answer": 0,
+    "explanation": "A horizontal line means a constant velocity, so the slope (acceleration) is zero and the area under the line (displacement) grows in proportion to time."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinematics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A bus travels north at 20 m/s and a car travels east at 15 m/s. The velocity of the car as seen from the bus is",
+    "options": [
+      "25 m/s, about $53^\\circ$ north of east",
+      "35 m/s towards the north-east",
+      "25 m/s, about $53^\\circ$ south of east",
+      "5 m/s towards the south"
+    ],
+    "answer": 2,
+    "explanation": "$\\vec v_{car} - \\vec v_{bus}$ has 15 m/s east and 20 m/s south, so its size is $\\sqrt{15^2 + 20^2} = 25$ m/s at $\\tan^{-1}\\frac{20}{15} \\approx 53^\\circ$ south of east."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinematics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Rain falls vertically at 12 m/s and a man runs east at 5 m/s. The speed of the rain as he sees it, and the way he should tilt his umbrella, are",
+    "options": [
+      "13 m/s, tilted backward towards the west",
+      "7 m/s, tilted forward towards the east",
+      "13 m/s, tilted forward towards the east",
+      "17 m/s, held vertically"
+    ],
+    "answer": 2,
+    "explanation": "Relative to the man the rain has 12 m/s down and 5 m/s westward, giving $\\sqrt{12^2 + 5^2} = 13$ m/s coming at him from the front, so he tilts the umbrella forward."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinematics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A swimmer wants to cross a river with a steady current in the least possible time. The swimmer should head",
+    "options": [
+      "straight across, at right angles to the bank",
+      "a little upstream so as to land directly opposite",
+      "a little downstream",
+      "parallel to the current first"
+    ],
+    "answer": 0,
+    "explanation": "The crossing time is the width divided by the velocity component across the river, which is largest when the swimmer heads straight across; the current only carries the swimmer downstream."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinematics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The position of a particle moving along a line is $x = 4t - t^2$, with $x$ in metres and $t$ in seconds. The distance it covers in the first 3 s is",
+    "options": [
+      "3 m",
+      "4 m",
+      "7 m",
+      "5 m"
+    ],
+    "answer": 3,
+    "explanation": "$v = 4 - 2t$ is zero at $t = 2$ s. It goes from $x = 0$ to $x = 4$ m and then back to $x(3) = 3$ m, covering $4 + 1 = 5$ m though its displacement is only 3 m."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinematics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A lift's velocity-time graph rises in a straight line from 0 to 2 m/s in 2 s, stays flat at 2 m/s for 6 s, then falls in a straight line to 0 in 2 s. The distance the lift travels is",
+    "options": [
+      "20 m",
+      "16 m",
+      "12 m",
+      "14 m"
+    ],
+    "answer": 1,
+    "explanation": "The area under the graph is $\\frac{1}{2}(2)(2) + 2 \\times 6 + \\frac{1}{2}(2)(2) = 2 + 12 + 2 = 16$ m; taking 2 m/s for all 10 s wrongly gives 20 m."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinematics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A particle starts from the origin with velocity $v = 3t^2$ m/s. Its average velocity over the first 2 s and its instantaneous velocity at $t = 2$ s are",
+    "options": [
+      "6 m/s and 12 m/s",
+      "4 m/s and 12 m/s",
+      "12 m/s and 4 m/s",
+      "6 m/s and 6 m/s"
+    ],
+    "answer": 1,
+    "explanation": "$x = t^3$, so in 2 s it moves 8 m and the average velocity is $\\frac{8}{2} = 4$ m/s, while $v(2) = 3 \\times 4 = 12$ m/s. Taking the mean of 0 and 12 wrongly gives 6 m/s, because the acceleration is not uniform."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinematics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A ball is thrown straight up. If its launch speed is doubled, then",
+    "options": [
+      "its time of flight and maximum height both double",
+      "its time of flight becomes four times and its maximum height doubles",
+      "its time of flight stays the same and its maximum height doubles",
+      "its time of flight doubles and its maximum height becomes four times"
+    ],
+    "answer": 3,
+    "explanation": "Time of flight is $\\frac{2u}{g}$, proportional to $u$, and maximum height is $\\frac{u^2}{2g}$, proportional to $u^2$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Projectile Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "At the highest point of the path of a ball thrown at an angle to the ground (no air resistance),",
+    "options": [
+      "its velocity and acceleration are both zero",
+      "its velocity is zero and its acceleration is downward",
+      "its velocity is horizontal and its acceleration is vertically downward",
+      "its velocity and acceleration are both horizontal"
+    ],
+    "answer": 2,
+    "explanation": "At the top the vertical part of the velocity is zero but the horizontal part remains, while gravity still gives an acceleration $g$ straight down."
+  },
+  {
+    "subject": "physics",
+    "topic": "Projectile Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two balls are projected with the same speed at $30^\\circ$ and $60^\\circ$ to the horizontal. The ratio of their maximum heights, $H_{30} : H_{60}$, is",
+    "options": [
+      "1 : 3",
+      "1 : 1",
+      "1 : $\\sqrt 3$",
+      "3 : 1"
+    ],
+    "answer": 0,
+    "explanation": "$H = \\frac{u^2\\sin^2\\theta}{2g}$, so the ratio is $\\sin^2 30^\\circ : \\sin^2 60^\\circ = \\frac{1}{4} : \\frac{3}{4} = 1 : 3$, although their ranges are equal."
+  },
+  {
+    "subject": "physics",
+    "topic": "Projectile Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A ball is projected at a fixed angle, and its launch speed is then doubled. Which statement is NOT correct?",
+    "options": [
+      "Its range doubles",
+      "Its time of flight doubles",
+      "Its maximum height becomes four times",
+      "Its speed at the highest point doubles"
+    ],
+    "answer": 0,
+    "explanation": "Range $\\frac{u^2\\sin 2\\theta}{g}$ goes as $u^2$, so it becomes four times, not twice. Time of flight and the speed at the top go as $u$, and height as $u^2$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Projectile Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "From the same height, one ball is dropped and at the same instant another is thrown horizontally. Ignoring air, which reaches the ground first?",
+    "options": [
+      "The dropped ball",
+      "The thrown ball",
+      "Both reach together",
+      "The heavier ball"
+    ],
+    "answer": 2,
+    "explanation": "Both start with zero vertical velocity and have the same vertical acceleration $g$, so their falls take the same time; horizontal motion does not affect it."
+  },
+  {
+    "subject": "physics",
+    "topic": "Projectile Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A ball thrown horizontally from a height $h$ lands a horizontal distance $d$ away. If it is thrown with the same speed from a height $4h$, it lands a horizontal distance of",
+    "options": [
+      "$4d$",
+      "$2d$",
+      "$d$",
+      "$16d$"
+    ],
+    "answer": 1,
+    "explanation": "The fall time is $\\sqrt{\\frac{2h}{g}}$, so four times the height doubles the time, and at the same horizontal speed the distance doubles."
+  },
+  {
+    "subject": "physics",
+    "topic": "Projectile Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "At what angle to the horizontal must a ball be projected so that its range is exactly twice its maximum height?",
+    "options": [
+      "$45^\\circ$",
+      "$\\tan^{-1} 4$",
+      "$\\tan^{-1} \\frac{1}{2}$",
+      "$\\tan^{-1} 2$"
+    ],
+    "answer": 3,
+    "explanation": "$\\frac{R}{H} = \\frac{2u^2\\sin\\theta\\cos\\theta / g}{u^2\\sin^2\\theta / 2g} = \\frac{4}{\\tan\\theta}$. Setting this equal to 2 gives $\\tan\\theta = 2$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Projectile Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "During the flight of a projectile in the absence of air, which of these keeps changing?",
+    "options": [
+      "The horizontal component of its velocity",
+      "Its acceleration",
+      "The horizontal component of its momentum",
+      "The direction of its velocity"
+    ],
+    "answer": 3,
+    "explanation": "No horizontal force acts, so the horizontal velocity and momentum stay fixed, and the acceleration is always $g$; the vertical velocity changes, so the direction of the velocity changes."
+  },
+  {
+    "subject": "physics",
+    "topic": "Projectile Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A ball's speed at the highest point of its flight is half its speed of projection. The angle of projection is",
+    "options": [
+      "$30^\\circ$",
+      "$60^\\circ$",
+      "$45^\\circ$",
+      "$75^\\circ$"
+    ],
+    "answer": 1,
+    "explanation": "At the top the speed is $u\\cos\\theta$, so $\\cos\\theta = \\frac{1}{2}$ and $\\theta = 60^\\circ$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Projectile Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "On the Moon, where $g$ is about one sixth of its value on Earth, a ball is launched with the same speed and angle as on Earth. Its horizontal range is about",
+    "options": [
+      "6 times as large",
+      "$\\frac{1}{6}$ as large",
+      "$\\sqrt 6$ times as large",
+      "36 times as large"
+    ],
+    "answer": 0,
+    "explanation": "Range $= \\frac{u^2\\sin 2\\theta}{g}$ is inversely proportional to $g$, so one sixth of $g$ gives six times the range."
+  },
+  {
+    "subject": "physics",
+    "topic": "Projectile Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A passenger in a train moving at a steady velocity on a straight track throws a ball straight up. Ignoring air, a person standing on the ground sees the ball move along",
+    "options": [
+      "a vertical line, and it lands behind the passenger",
+      "a parabola, and it lands behind the passenger",
+      "a parabola, and it lands back in the passenger's hand",
+      "a vertical line, and it lands back in the passenger's hand"
+    ],
+    "answer": 2,
+    "explanation": "The ball keeps the train's horizontal velocity, so from the ground it follows a parabola, and it moves forward exactly as far as the passenger does."
+  },
+  {
+    "subject": "physics",
+    "topic": "Projectile Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The path of a projectile is $y = x - \\frac{x^2}{20}$, with $x$ and $y$ in metres and $x$ measured from the launch point along level ground. Its horizontal range is",
+    "options": [
+      "10 m",
+      "5 m",
+      "20 m",
+      "40 m"
+    ],
+    "answer": 2,
+    "explanation": "The ball is back at ground level when $y = 0$, that is $x\\left(1 - \\frac{x}{20}\\right) = 0$, giving $x = 20$ m. The peak, 5 m high, is at $x = 10$ m."
+  },
+  {
+    "subject": "physics",
+    "topic": "Projectile Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two balls are projected with different speeds and at different angles, but both rise to the same maximum height. Their times of flight are",
+    "options": [
+      "equal",
+      "in the ratio of their launch speeds",
+      "in the ratio of their ranges",
+      "greater for the ball with the larger range"
+    ],
+    "answer": 0,
+    "explanation": "Both depend only on the vertical launch speed: $H = \\frac{u_y^2}{2g}$ and $T = \\frac{2u_y}{g}$. The same height means the same $u_y$ and so the same time."
+  },
+  {
+    "subject": "physics",
+    "topic": "Projectile Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A ball is projected with speed $u$ at $45^\\circ$ and lands at the same level. The change in its velocity between launch and landing is",
+    "options": [
+      "zero",
+      "$\\sqrt 2\\,u$, horizontal",
+      "$\\frac{u}{\\sqrt 2}$, vertically downward",
+      "$\\sqrt 2\\,u$, vertically downward"
+    ],
+    "answer": 3,
+    "explanation": "The horizontal part is unchanged and the vertical part goes from $+\\frac{u}{\\sqrt 2}$ to $-\\frac{u}{\\sqrt 2}$, a change of $\\frac{2u}{\\sqrt 2} = \\sqrt 2\\,u$ downward. The speeds are equal, but the velocity is not."
+  },
+  {
+    "subject": "physics",
+    "topic": "Projectile Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Ignoring air, the path of a projectile seen from the ground is a parabola because",
+    "options": [
+      "both its horizontal and vertical velocities are constant",
+      "its horizontal velocity is constant while its vertical acceleration is constant",
+      "its acceleration is always along its velocity",
+      "its speed stays the same throughout the flight"
+    ],
+    "answer": 1,
+    "explanation": "Uniform horizontal motion gives $x \\propto t$ and uniformly accelerated vertical motion gives a $t^2$ term in $y$, so $y$ depends on $x^2$: a parabola."
+  },
+  {
+    "subject": "physics",
+    "topic": "Laws of Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A car moves at a steady 60 km/h along a straight level road. The net force on the car is",
+    "options": [
+      "forward, because the engine force exceeds the resistance",
+      "zero",
+      "backward, because of friction and air",
+      "equal to its weight"
+    ],
+    "answer": 1,
+    "explanation": "Constant velocity means zero acceleration, so by Newton's first law the forward push and the resisting forces balance and the net force is zero."
+  },
+  {
+    "subject": "physics",
+    "topic": "Laws of Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A horse pulls a cart forward and the cart pulls the horse back with an equal force. The two still move forward because",
+    "options": [
+      "the horse's pull is slightly larger than the cart's",
+      "the cart's pull starts a moment after the horse's",
+      "the forces cancel only when the cart is at rest",
+      "the two forces act on different bodies, so they do not cancel"
+    ],
+    "answer": 3,
+    "explanation": "Action and reaction act on different bodies. The motion of the horse-cart system depends on the external forces, mainly the forward push of the ground on the horse's hooves."
+  },
+  {
+    "subject": "physics",
+    "topic": "Laws of Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A person stands on a weighing scale in a lift that is moving upward at a steady speed. The scale reads",
+    "options": [
+      "more than the true weight",
+      "less than the true weight",
+      "the person's true weight",
+      "zero"
+    ],
+    "answer": 2,
+    "explanation": "At steady speed the acceleration is zero, so the normal force equals $mg$; the direction of motion does not matter, only the acceleration."
+  },
+  {
+    "subject": "physics",
+    "topic": "Laws of Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A spring balance in a lift reads 60 N for a hanging object when the lift is at rest. When the lift accelerates downward at $\\frac{g}{4}$, it reads",
+    "options": [
+      "45 N",
+      "75 N",
+      "60 N",
+      "15 N"
+    ],
+    "answer": 0,
+    "explanation": "The reading is $m(g - a) = mg\\left(1 - \\frac{1}{4}\\right) = 60 \\times \\frac{3}{4} = 45$ N."
+  },
+  {
+    "subject": "physics",
+    "topic": "Laws of Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A cricketer pulls the hands back while catching a fast ball because doing so",
+    "options": [
+      "makes the stopping time longer, so the force on the hands is smaller",
+      "reduces the change in momentum of the ball",
+      "reduces the ball's speed before it touches the hands",
+      "increases the impulse the ball gives to the hands"
+    ],
+    "answer": 0,
+    "explanation": "The change in momentum is fixed; spreading it over a longer time makes $F = \\frac{\\Delta p}{\\Delta t}$ smaller."
+  },
+  {
+    "subject": "physics",
+    "topic": "Laws of Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Blocks of 2 kg and 3 kg touch each other on a smooth floor. A horizontal 10 N force pushes the 2 kg block, and the contact force between them is 6 N. If the same 10 N force instead pushes the 3 kg block from the other side, the contact force becomes",
+    "options": [
+      "6 N",
+      "10 N",
+      "4 N",
+      "5 N"
+    ],
+    "answer": 2,
+    "explanation": "The acceleration is still $\\frac{10}{5} = 2\\ \\mathrm{m\\,s^{-2}}$, but now the contact force only has to accelerate the 2 kg block: $2 \\times 2 = 4$ N."
+  },
+  {
+    "subject": "physics",
+    "topic": "Laws of Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Masses of 3 kg and 5 kg hang at the two ends of a light string over a smooth, light pulley. Taking $g = 10\\ \\mathrm{m\\,s^{-2}}$, the acceleration of the masses and the tension in the string are",
+    "options": [
+      "$2.5\\ \\mathrm{m\\,s^{-2}}$ and 50 N",
+      "$2.5\\ \\mathrm{m\\,s^{-2}}$ and 37.5 N",
+      "$10\\ \\mathrm{m\\,s^{-2}}$ and 20 N",
+      "$4\\ \\mathrm{m\\,s^{-2}}$ and 37.5 N"
+    ],
+    "answer": 1,
+    "explanation": "$a = \\frac{(5 - 3) \\times 10}{8} = 2.5\\ \\mathrm{m\\,s^{-2}}$ and $T = 3(10 + 2.5) = 37.5$ N; check: $5(10 - 2.5) = 37.5$ N."
+  },
+  {
+    "subject": "physics",
+    "topic": "Laws of Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A rocket can speed up in empty space where there is no air to push against because",
+    "options": [
+      "the exhaust gases push against the vacuum behind it",
+      "its engines reduce the gravity acting on it",
+      "its mass grows as the fuel burns",
+      "it pushes the exhaust gases backward and the gases push it forward"
+    ],
+    "answer": 3,
+    "explanation": "By Newton's third law the forward force on the rocket is the reaction to the backward force it exerts on its exhaust; nothing outside is needed."
+  },
+  {
+    "subject": "physics",
+    "topic": "Laws of Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "On a momentum-time graph for a body, a horizontal line shows that",
+    "options": [
+      "the body is at rest",
+      "the body has constant acceleration",
+      "a constant non-zero force acts on the body",
+      "the net force on the body is zero"
+    ],
+    "answer": 3,
+    "explanation": "The slope of a momentum-time graph is the net force, $F = \\frac{dp}{dt}$; a horizontal line has zero slope, though the body may still be moving."
+  },
+  {
+    "subject": "physics",
+    "topic": "Laws of Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A 4 kg gun fires a 20 g bullet. The ratio of the kinetic energy of the recoiling gun to that of the bullet is",
+    "options": [
+      "1 : 1",
+      "1 : 200",
+      "200 : 1",
+      "1 : 40000"
+    ],
+    "answer": 1,
+    "explanation": "Both get equal momentum $p$, and $K = \\frac{p^2}{2m}$, so $\\frac{K_{gun}}{K_{bullet}} = \\frac{m_{bullet}}{m_{gun}} = \\frac{0.02}{4} = \\frac{1}{200}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Laws of Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A 2 kg body moving at 3 m/s is acted on for 2 s by a constant 4 N force directed against its motion. At the end of the 2 s its velocity is",
+    "options": [
+      "1 m/s, opposite to its original direction",
+      "zero",
+      "1 m/s, in its original direction",
+      "7 m/s, opposite to its original direction"
+    ],
+    "answer": 0,
+    "explanation": "The impulse is $-4 \\times 2 = -8\\ \\mathrm{kg\\,m\\,s^{-1}}$, so the momentum goes from $+6$ to $-2\\ \\mathrm{kg\\,m\\,s^{-1}}$ and $v = \\frac{-2}{2} = -1$ m/s, reversed."
+  },
+  {
+    "subject": "physics",
+    "topic": "Laws of Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A body stays in equilibrium under exactly three forces. Which must be true?",
+    "options": [
+      "All three forces are equal in size",
+      "Two of the forces are perpendicular",
+      "The forces lie in one plane and add to zero",
+      "The three forces are parallel"
+    ],
+    "answer": 2,
+    "explanation": "For equilibrium the vector sum is zero, so the three force vectors form a closed triangle, which lies in a single plane."
+  },
+  {
+    "subject": "physics",
+    "topic": "Laws of Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A uniform rope of mass $m$ lies on a smooth floor and is pulled at one end by a horizontal force $F$. The tension at the middle of the rope is",
+    "options": [
+      "$F$",
+      "zero",
+      "$\\frac{F}{2}$",
+      "$\\frac{F}{4}$"
+    ],
+    "answer": 2,
+    "explanation": "The whole rope accelerates at $\\frac{F}{m}$; the rear half, of mass $\\frac{m}{2}$, is pulled only by the tension at the middle, so $T = \\frac{m}{2} \\cdot \\frac{F}{m} = \\frac{F}{2}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Laws of Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A person standing on a scale in a lift reads MORE than their true weight when the lift is",
+    "options": [
+      "moving down and slowing down",
+      "moving up and slowing down",
+      "moving down at a steady speed",
+      "moving down and speeding up"
+    ],
+    "answer": 0,
+    "explanation": "The scale reads more than $mg$ when the acceleration is upward; a lift moving down and slowing down has an upward acceleration."
+  },
+  {
+    "subject": "physics",
+    "topic": "Laws of Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "An empty truck and a fully loaded truck are moving at the same speed. The loaded truck needs a larger braking force to stop in the same distance because it has",
+    "options": [
+      "a greater speed",
+      "a smaller momentum",
+      "less friction with the road",
+      "greater mass, and so greater inertia"
+    ],
+    "answer": 3,
+    "explanation": "Inertia, measured by mass, is the resistance to a change in motion; the loaded truck has more mass and more momentum at the same speed, so it needs a larger force to stop in the same distance."
+  },
+  {
+    "subject": "physics",
+    "topic": "Laws of Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A 3 kg block on a smooth table is tied by a string over a light pulley at the edge to a 1 kg block hanging freely. If the two blocks are swapped, so that the 1 kg block is on the table and the 3 kg block hangs, then",
+    "options": [
+      "the acceleration and the tension both become three times as large",
+      "the acceleration becomes three times as large while the tension is unchanged",
+      "the acceleration is unchanged while the tension triples",
+      "the acceleration and the tension are both unchanged"
+    ],
+    "answer": 1,
+    "explanation": "$a = \\frac{m_{hang}\\,g}{4}$ goes from $\\frac{g}{4}$ to $\\frac{3g}{4}$, while $T = \\frac{m_1 m_2 g}{m_1 + m_2} = \\frac{3g}{4}$ is the same both ways."
+  },
+  {
+    "subject": "physics",
+    "topic": "Friction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A box rests on a rough floor where the limiting static friction is 12 N. A child pushes it horizontally with 5 N and it does not move. The friction on the box is",
+    "options": [
+      "12 N",
+      "5 N",
+      "7 N",
+      "17 N"
+    ],
+    "answer": 1,
+    "explanation": "Static friction adjusts itself to balance the applied force up to its limit, so here it is exactly 5 N, not the 12 N maximum."
+  },
+  {
+    "subject": "physics",
+    "topic": "Friction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A brick lying on its broad face is turned to lie on its narrow face on the same floor. The horizontal force needed to just start it sliding",
+    "options": [
+      "increases",
+      "decreases",
+      "becomes zero",
+      "stays the same"
+    ],
+    "answer": 3,
+    "explanation": "Limiting friction is $\\mu_s N$, which depends on the normal force (the weight) and not on the area of contact."
+  },
+  {
+    "subject": "physics",
+    "topic": "Friction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A block resting on a plank just begins to slide when the plank is tilted to $37^\\circ$ with the horizontal. Taking $\\tan 37^\\circ = 0.75$, the coefficient of static friction is",
+    "options": [
+      "0.6",
+      "0.8",
+      "0.75",
+      "1.33"
+    ],
+    "answer": 2,
+    "explanation": "At the point of slipping, $mg\\sin\\theta = \\mu_s mg\\cos\\theta$, so $\\mu_s = \\tan 37^\\circ = 0.75$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Friction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "It is easier to pull a lawn roller at an angle above the horizontal than to push it with the same force at the same angle below the horizontal because pulling",
+    "options": [
+      "reduces the normal force and so the friction",
+      "increases the normal force and so the grip",
+      "removes friction completely",
+      "increases the horizontal part of the force"
+    ],
+    "answer": 0,
+    "explanation": "Pulling upward at an angle lifts part of the weight, lowering the normal force and the friction; pushing downward at an angle adds to the normal force."
+  },
+  {
+    "subject": "physics",
+    "topic": "Friction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "When a person walks forward on a level floor, the friction force of the floor on the person's foot acts",
+    "options": [
+      "forward",
+      "backward",
+      "vertically upward",
+      "sideways"
+    ],
+    "answer": 0,
+    "explanation": "The foot pushes backward on the floor, and friction opposes this backward slipping by acting forward on the foot; that forward force is what moves the person."
+  },
+  {
+    "subject": "physics",
+    "topic": "Friction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A block slides down a rough plane inclined at $45^\\circ$ where the coefficient of kinetic friction is 0.5. Taking $g = 10\\ \\mathrm{m\\,s^{-2}}$, its acceleration is about",
+    "options": [
+      "$7.1\\ \\mathrm{m\\,s^{-2}}$",
+      "$10.6\\ \\mathrm{m\\,s^{-2}}$",
+      "$3.5\\ \\mathrm{m\\,s^{-2}}$",
+      "$5.0\\ \\mathrm{m\\,s^{-2}}$"
+    ],
+    "answer": 2,
+    "explanation": "$a = g(\\sin\\theta - \\mu_k\\cos\\theta) = 10 \\times 0.707 \\times (1 - 0.5) \\approx 3.5\\ \\mathrm{m\\,s^{-2}}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Friction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Ball bearings are used between the moving parts of a machine mainly because",
+    "options": [
+      "they increase the normal force between the parts",
+      "rolling friction is much smaller than sliding friction",
+      "they make the coefficient of static friction zero",
+      "they turn kinetic friction into static friction"
+    ],
+    "answer": 1,
+    "explanation": "The bearings replace sliding between surfaces with rolling, and rolling friction is far smaller."
+  },
+  {
+    "subject": "physics",
+    "topic": "Friction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A 5 kg box lies on a floor with $\\mu_s = 0.4$ and $\\mu_k = 0.3$. A horizontal force of 25 N is applied. Taking $g = 10\\ \\mathrm{m\\,s^{-2}}$, the acceleration of the box is",
+    "options": [
+      "$1\\ \\mathrm{m\\,s^{-2}}$",
+      "$5\\ \\mathrm{m\\,s^{-2}}$",
+      "zero",
+      "$2\\ \\mathrm{m\\,s^{-2}}$"
+    ],
+    "answer": 3,
+    "explanation": "25 N exceeds the limiting friction $0.4 \\times 50 = 20$ N, so the box slides; then kinetic friction is $0.3 \\times 50 = 15$ N and $a = \\frac{25 - 15}{5} = 2\\ \\mathrm{m\\,s^{-2}}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Friction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two boxes of the same material, one twice as heavy as the other, slide on the same floor with the same starting speed until friction stops them. The heavier box slides",
+    "options": [
+      "half as far",
+      "twice as far",
+      "four times as far",
+      "the same distance"
+    ],
+    "answer": 3,
+    "explanation": "The friction force $\\mu mg$ grows with mass, so the deceleration $\\mu g$ is the same, and $s = \\frac{u^2}{2\\mu g}$ does not depend on mass."
+  },
+  {
+    "subject": "physics",
+    "topic": "Friction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A 2 kg block is held still against a vertical wall by a horizontal push of 40 N, the least push that holds it, with $\\mu_s = 0.5$ and $g = 10\\ \\mathrm{m\\,s^{-2}}$. If the push is increased to 80 N, the friction force on the block becomes",
+    "options": [
+      "40 N",
+      "20 N",
+      "80 N",
+      "10 N"
+    ],
+    "answer": 1,
+    "explanation": "The block stays at rest, so friction just balances its weight, $2 \\times 10 = 20$ N; a larger push raises only the limit, $\\mu_s N$, to 40 N."
+  },
+  {
+    "subject": "physics",
+    "topic": "Friction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A car takes a flat, unbanked curve, relying on friction between the tyres and the road. If the radius of the curve is doubled, the greatest safe speed becomes",
+    "options": [
+      "$\\sqrt 2$ times as large",
+      "twice as large",
+      "half as large",
+      "four times as large"
+    ],
+    "answer": 0,
+    "explanation": "Friction supplies the centripetal force: $\\frac{mv^2}{r} = \\mu mg$, so $v_{max} = \\sqrt{\\mu g r}$, which grows as $\\sqrt r$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Friction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about the coefficient of friction is correct?",
+    "options": [
+      "Its unit is the newton",
+      "It can never be greater than 1",
+      "It has no unit and can be greater than 1",
+      "It depends on the area of contact"
+    ],
+    "answer": 2,
+    "explanation": "It is a ratio of two forces, $\\frac{f}{N}$, so it has no unit, and for some very grippy surfaces it exceeds 1."
+  },
+  {
+    "subject": "physics",
+    "topic": "Friction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A 2 kg block rests on a 4 kg block lying on a smooth floor; the coefficient of static friction between the blocks is 0.3. Taking $g = 10\\ \\mathrm{m\\,s^{-2}}$, the largest horizontal force on the lower block that keeps the two moving together is",
+    "options": [
+      "6 N",
+      "12 N",
+      "18 N",
+      "9 N"
+    ],
+    "answer": 2,
+    "explanation": "Friction can give the top block at most $\\mu g = 3\\ \\mathrm{m\\,s^{-2}}$, so both together can accelerate at most at that rate: $F = 6 \\times 3 = 18$ N."
+  },
+  {
+    "subject": "physics",
+    "topic": "Friction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about the force of friction is correct?",
+    "options": [
+      "It opposes relative sliding, or the tendency to slide, between surfaces in contact",
+      "It always opposes the motion of a body relative to the ground",
+      "It always acts opposite to the applied force, whatever its size",
+      "It always slows a body down"
+    ],
+    "answer": 0,
+    "explanation": "Friction opposes slipping between the two surfaces; it can even act in the direction of motion, as on a crate carried along on an accelerating truck."
+  }
+]

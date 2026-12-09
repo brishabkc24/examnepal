@@ -1,0 +1,1442 @@
+[
+  {
+    "subject": "mathematics",
+    "topic": "Quadratic Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $a$, $b$ and $c$ are all positive real numbers, then a root of $ax^2 + bx + c = 0$ can never be",
+    "options": [
+      "a negative real number",
+      "a positive real number",
+      "a non-real complex number",
+      "a repeated root"
+    ],
+    "answer": 1,
+    "explanation": "If the roots are real, their sum $-\\frac{b}{a}$ is negative and their product $\\frac{c}{a}$ is positive, so both are negative. Non-real roots are not positive reals either, so no root is a positive real number."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Quadratic Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For real numbers $p$, $q$ and $r$, the roots of $(x - p)(x - q) = r^2$ are",
+    "options": [
+      "always real",
+      "always non-real",
+      "real only when $p = q$",
+      "real only when $r = 0$"
+    ],
+    "answer": 0,
+    "explanation": "The equation is $x^2 - (p + q)x + pq - r^2 = 0$ with discriminant $(p + q)^2 - 4pq + 4r^2 = (p - q)^2 + 4r^2 \\ge 0$, so the roots are always real."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Quadratic Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A quadratic equation with rational coefficients has $3 - \\sqrt{5}$ as one root. Its other root is",
+    "options": [
+      "$-3 + \\sqrt{5}$",
+      "$3 + \\sqrt{5}$",
+      "$-3 - \\sqrt{5}$",
+      "$\\frac{1}{3 - \\sqrt{5}}$"
+    ],
+    "answer": 1,
+    "explanation": "Irrational roots of the form $a \\pm \\sqrt{b}$ occur in conjugate pairs when the coefficients are rational, so the other root is $3 + \\sqrt{5}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Quadratic Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The range of $f(x) = x^2 - 6x + 11$ over all real $x$ is",
+    "options": [
+      "$[2, \\infty)$",
+      "$[3, \\infty)$",
+      "$(-\\infty, 2]$",
+      "$[11, \\infty)$"
+    ],
+    "answer": 0,
+    "explanation": "$f(x) = (x - 3)^2 + 2$, whose least value is 2 at $x = 3$ and which grows without bound, so the range is $[2, \\infty)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Quadratic Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The range of $y = \\frac{x}{x^2 + 1}$ over all real $x$ is",
+    "options": [
+      "$[-1, 1]$",
+      "$\\left[0, \\frac{1}{2}\\right]$",
+      "$\\left[-\\frac{1}{2}, \\frac{1}{2}\\right]$",
+      "$\\left(-\\frac{1}{2}, \\frac{1}{2}\\right)$"
+    ],
+    "answer": 2,
+    "explanation": "Rewrite as $yx^2 - x + y = 0$. For real $x$ (and $y = 0$ at $x = 0$) we need $1 - 4y^2 \\ge 0$, so $-\\frac{1}{2} \\le y \\le \\frac{1}{2}$, with the ends reached at $x = \\pm 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Quadratic Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The roots of $ax^2 + bx + c = 0$ ($a, c \\ne 0$) are reciprocals of each other exactly when",
+    "options": [
+      "$b = 0$",
+      "$a = -c$",
+      "$a = c$",
+      "$b = c$"
+    ],
+    "answer": 2,
+    "explanation": "Reciprocal roots have product 1, and the product of the roots is $\\frac{c}{a}$, so $c = a$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Quadratic Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The roots of $ax^2 + bx + c = 0$ are equal in size but opposite in sign. Then",
+    "options": [
+      "$b = 0$",
+      "$c = 0$",
+      "$a = c$",
+      "$a + c = 0$"
+    ],
+    "answer": 0,
+    "explanation": "Roots $\\alpha$ and $-\\alpha$ have sum 0, and the sum is $-\\frac{b}{a}$, so $b = 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Quadratic Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "One root of $ax^2 + bx + c = 0$ is zero and the other root is positive. Then",
+    "options": [
+      "$c = 0$ and $ab > 0$",
+      "$c = 0$ and $ab < 0$",
+      "$b = 0$ and $ac < 0$",
+      "$b = 0$ and $c = 0$"
+    ],
+    "answer": 1,
+    "explanation": "A zero root forces $c = 0$, leaving $x(ax + b) = 0$. The other root $-\\frac{b}{a}$ is positive only when $a$ and $b$ have opposite signs, i.e. $ab < 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Quadratic Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "If $f(x) = ax^2 + bx + c$ has real coefficients with $a > 0$ and $b^2 - 4ac < 0$, then for every real $x$",
+    "options": [
+      "$f(x) < 0$",
+      "$f(x)$ takes both signs",
+      "$f(x) \\ge 0$ with equality at exactly one point",
+      "$f(x) > 0$"
+    ],
+    "answer": 3,
+    "explanation": "With no real root the graph never meets the x-axis, and since $a > 0$ it opens upward, so it lies wholly above the axis."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Quadratic Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For $f(x) = ax^2 + bx + c$ with real coefficients, $a > 0$ and $f(1) < 0$. Which statement must be true?",
+    "options": [
+      "The roots are non-real",
+      "Both roots are greater than 1",
+      "The roots are real and distinct, and 1 lies between them",
+      "Both roots are less than 1"
+    ],
+    "answer": 2,
+    "explanation": "An upward parabola that is below the axis at $x = 1$ must cross the axis once on each side of 1, so the roots are real, distinct and 1 lies between them."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Quadratic Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The lowest point of the graph of $y = 2x^2 - 8x + 3$ is",
+    "options": [
+      "$(-2, 27)$",
+      "$(2, 5)$",
+      "$(4, 3)$",
+      "$(2, -5)$"
+    ],
+    "answer": 3,
+    "explanation": "The vertex is at $x = -\\frac{b}{2a} = 2$, where $y = 8 - 16 + 3 = -5$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Quadratic Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The graph of $y = ax^2 + bx + c$ ($a \\ne 0$) touches the x-axis at exactly one point when",
+    "options": [
+      "$b^2 = 4ac$",
+      "$b^2 > 4ac$",
+      "$c = 0$",
+      "$b = 0$"
+    ],
+    "answer": 0,
+    "explanation": "The x-axis meets the graph at the real roots; a single touching point means one repeated root, i.e. zero discriminant $b^2 = 4ac$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Quadratic Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The whole graph of $y = ax^2 + bx + c$ lies below the x-axis. Then",
+    "options": [
+      "$a < 0$ and $b^2 < 4ac$",
+      "$a > 0$ and $b^2 < 4ac$",
+      "$a < 0$ and $b^2 > 4ac$",
+      "$c < 0$ and $b^2 > 4ac$"
+    ],
+    "answer": 0,
+    "explanation": "The graph must open downward ($a < 0$) and never meet the x-axis, so there is no real root: $b^2 - 4ac < 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Quadratic Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The graph of $y = ax^2 + bx + c$ opens upward and cuts the y-axis below the origin. The roots of $ax^2 + bx + c = 0$ are",
+    "options": [
+      "real and both negative",
+      "non-real",
+      "real and both positive",
+      "real and of opposite signs"
+    ],
+    "answer": 3,
+    "explanation": "Here $a > 0$ and $c < 0$, so the product of the roots $\\frac{c}{a}$ is negative. That also makes $b^2 - 4ac > 0$, so the roots are real with opposite signs."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Quadratic Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For a quadratic with real roots $\\alpha$ and $\\beta$, the vertical line $x = \\frac{\\alpha + \\beta}{2}$ is",
+    "options": [
+      "the tangent at the vertex",
+      "the axis of symmetry of its graph",
+      "always the y-axis",
+      "the line through both roots"
+    ],
+    "answer": 1,
+    "explanation": "The axis of symmetry is $x = -\\frac{b}{2a}$, and since $\\alpha + \\beta = -\\frac{b}{a}$ this is exactly the midpoint of the roots."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Quadratic Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The greatest value of $\\frac{1}{x^2 - 4x + 7}$ for real $x$ is",
+    "options": [
+      "$\\frac{1}{7}$",
+      "$\\frac{1}{3}$",
+      "$3$",
+      "$\\frac{1}{4}$"
+    ],
+    "answer": 1,
+    "explanation": "$x^2 - 4x + 7 = (x - 2)^2 + 3 \\ge 3$, so the fraction is largest, $\\frac{1}{3}$, at $x = 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Quadratic Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $\\alpha$ and $\\beta$ are the non-zero roots of $x^2 + px + q = 0$, the equation whose roots are $\\frac{1}{\\alpha}$ and $\\frac{1}{\\beta}$ is",
+    "options": [
+      "$x^2 + qx + p = 0$",
+      "$qx^2 - px + 1 = 0$",
+      "$qx^2 + px + 1 = 0$",
+      "$px^2 + qx + 1 = 0$"
+    ],
+    "answer": 2,
+    "explanation": "Replacing $x$ by $\\frac{1}{x}$ and multiplying by $x^2$ gives $1 + px + qx^2 = 0$, whose roots are the reciprocals."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Quadratic Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For how many integers $k$ does $x^2 + kx + 4 = 0$ have non-real roots?",
+    "options": [
+      "$9$",
+      "$8$",
+      "$5$",
+      "$7$"
+    ],
+    "answer": 3,
+    "explanation": "Non-real roots need $k^2 - 16 < 0$, i.e. $-4 < k < 4$, which holds for the seven integers $-3, -2, \\dots, 3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Quadratic Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The roots of $x^2 - 3x + \\lambda = 0$ are such that one is twice the other. Then $\\lambda$ equals",
+    "options": [
+      "$2$",
+      "$-2$",
+      "$3$",
+      "$\\frac{9}{2}$"
+    ],
+    "answer": 0,
+    "explanation": "Let the roots be $\\beta$ and $2\\beta$. Then $3\\beta = 3$, so $\\beta = 1$ and the roots are 1 and 2, giving $\\lambda = 1 \\times 2 = 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Quadratic Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "If $p$ and $q$ are real and $p \\ne q$, the roots of $(p - q)x^2 + 5(p + q)x - 2(p - q) = 0$ are",
+    "options": [
+      "real and equal",
+      "non-real",
+      "always rational",
+      "real and unequal"
+    ],
+    "answer": 3,
+    "explanation": "The discriminant is $25(p + q)^2 + 8(p - q)^2$, which is positive because $(p - q)^2 > 0$. So the roots are real and unequal."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Quadratic Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $ax^2 + bx + c = 0$ is satisfied by three different values of $x$, then",
+    "options": [
+      "$a = 0$ only",
+      "$b^2 = 4ac$",
+      "$a = b = c = 0$",
+      "$c = 0$ only"
+    ],
+    "answer": 2,
+    "explanation": "A non-zero polynomial of degree at most 2 has at most two roots. Three roots force it to be the zero polynomial, so $a = b = c = 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Polynomial Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A polynomial equation of degree 5 with real coefficients must have at least how many real roots?",
+    "options": [
+      "$0$",
+      "$2$",
+      "$1$",
+      "$5$"
+    ],
+    "answer": 2,
+    "explanation": "Non-real roots of a real polynomial come in conjugate pairs, so an odd degree leaves at least one root real."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Polynomial Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A cubic equation with real coefficients has $2$ and $1 + i$ as two of its roots. The third root is",
+    "options": [
+      "$-1 + i$",
+      "$-1 - i$",
+      "$-2$",
+      "$1 - i$"
+    ],
+    "answer": 3,
+    "explanation": "With real coefficients the conjugate $1 - i$ of the root $1 + i$ must also be a root."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Polynomial Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A polynomial with rational coefficients has $1 + \\sqrt{2}$ and $3i$ among its roots. The least possible degree of the polynomial is",
+    "options": [
+      "$2$",
+      "$3$",
+      "$6$",
+      "$4$"
+    ],
+    "answer": 3,
+    "explanation": "Its roots must also include $1 - \\sqrt{2}$ and $-3i$, so there are at least four roots. $(x^2 - 2x - 1)(x^2 + 9)$ has degree 4 and works."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Polynomial Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The equation $x^5 + 2x^3 + x + 7 = 0$ has",
+    "options": [
+      "exactly one real root, and it is positive",
+      "exactly three real roots",
+      "exactly one real root, and it is negative",
+      "five real roots"
+    ],
+    "answer": 2,
+    "explanation": "The derivative $5x^4 + 6x^2 + 1$ is always positive, so the function is increasing and crosses zero once. As $f(0) = 7 > 0$, that crossing is at a negative $x$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Polynomial Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The sum of the roots of $2x^3 - 5x^2 + 3x - 7 = 0$ is",
+    "options": [
+      "$\\frac{5}{2}$",
+      "$-\\frac{5}{2}$",
+      "$\\frac{7}{2}$",
+      "$\\frac{3}{2}$"
+    ],
+    "answer": 0,
+    "explanation": "For $ax^3 + bx^2 + cx + d = 0$ the sum of the roots is $-\\frac{b}{a} = \\frac{5}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Polynomial Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The product of the roots of $x^4 - 3x^3 + 2x - 8 = 0$ is",
+    "options": [
+      "$8$",
+      "$-8$",
+      "$3$",
+      "$-2$"
+    ],
+    "answer": 1,
+    "explanation": "For a quartic the product of the roots is $+\\frac{\\text{constant}}{\\text{leading coefficient}}$ (the sign is $(-1)^4$), giving $-8$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Polynomial Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "If $x - 1$ is a factor of $x^3 + kx^2 - 4x + 2$, then $k$ equals",
+    "options": [
+      "$1$",
+      "$-1$",
+      "$3$",
+      "$2$"
+    ],
+    "answer": 0,
+    "explanation": "By the factor theorem the polynomial is zero at $x = 1$: $1 + k - 4 + 2 = 0$, so $k = 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Polynomial Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A polynomial equation has integer coefficients and leading coefficient 1. Any rational root it has must be",
+    "options": [
+      "a fraction whose denominator divides the constant term",
+      "an integer that divides the constant term",
+      "a positive integer",
+      "zero"
+    ],
+    "answer": 1,
+    "explanation": "By the rational root test a root $\\frac{p}{q}$ in lowest terms has $q$ dividing the leading coefficient 1, so it is an integer, and $p$ divides the constant term."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Polynomial Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "$p(x)$ is a polynomial with real coefficients and $p(a)$, $p(b)$ have opposite signs, where $a < b$. Then $p(x) = 0$ has",
+    "options": [
+      "exactly one root between $a$ and $b$",
+      "no root between $a$ and $b$",
+      "at least one root between $a$ and $b$",
+      "an even number of roots between $a$ and $b$"
+    ],
+    "answer": 2,
+    "explanation": "A polynomial is continuous, so changing sign on $[a, b]$ means it passes through zero at least once there (it may do so three times, five times, and so on)."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Polynomial Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A cubic equation with real coefficients can have how many non-real roots?",
+    "options": [
+      "either 0 or 2",
+      "0, 1, 2 or 3",
+      "only 2",
+      "either 1 or 3"
+    ],
+    "answer": 0,
+    "explanation": "Non-real roots of a real polynomial occur in conjugate pairs, so among three roots there are none or exactly two."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Polynomial Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Given that $x = 2$ is a repeated root of $x^3 - 3x^2 + 4 = 0$, the remaining root is",
+    "options": [
+      "$1$",
+      "$3$",
+      "$-2$",
+      "$-1$"
+    ],
+    "answer": 3,
+    "explanation": "The roots add to 3, so the third root is $3 - 2 - 2 = -1$. Check: $(x - 2)^2(x + 1) = x^3 - 3x^2 + 4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Polynomial Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "To get the equation whose roots are each one more than the roots of $x^3 - 2x^2 + 3x - 1 = 0$, one replaces $x$ by",
+    "options": [
+      "$x - 1$",
+      "$x + 1$",
+      "$\\frac{1}{x}$",
+      "$-x$"
+    ],
+    "answer": 0,
+    "explanation": "If $y = x + 1$ for each root $x$, then $x = y - 1$; substituting $y - 1$ for $x$ gives an equation satisfied by the new roots."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Polynomial Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The roots of $x^3 - 7x^2 + 14x - 8 = 0$ are in geometric progression. The middle root is",
+    "options": [
+      "$\\frac{7}{3}$",
+      "$2$",
+      "$8$",
+      "$4$"
+    ],
+    "answer": 1,
+    "explanation": "Write the roots as $\\frac{a}{r}$, $a$, $ar$. Their product $a^3 = 8$ gives $a = 2$ (the roots are 1, 2, 4)."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Polynomial Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For a real number $k \\ne 0$, the equation $x^3 = k$ has",
+    "options": [
+      "three real roots",
+      "two real roots and one non-real root",
+      "exactly one real root and two non-real roots",
+      "no real root"
+    ],
+    "answer": 2,
+    "explanation": "$x^3 - k$ is increasing, so it has one real root $\\sqrt[3]{k}$; the other two roots are $\\sqrt[3]{k}\\,\\omega$ and $\\sqrt[3]{k}\\,\\omega^2$, which are non-real."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Polynomial Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A polynomial with real coefficients has even degree, a positive leading coefficient and a negative constant term. Then it has",
+    "options": [
+      "no real root",
+      "only positive real roots",
+      "at least one positive and at least one negative real root",
+      "no negative real root"
+    ],
+    "answer": 2,
+    "explanation": "$p(0) < 0$, while $p(x) \\to +\\infty$ as $x \\to \\pm\\infty$ for even degree with positive leading coefficient. So the graph crosses zero on each side of the origin."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Complex Numbers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For a positive integer $n$, the sum $1 + i + i^2 + \\dots + i^n$ is zero exactly when",
+    "options": [
+      "$n$ is even",
+      "$n$ leaves remainder 3 on division by 4",
+      "$n$ is a multiple of 4",
+      "$n$ leaves remainder 1 on division by 4"
+    ],
+    "answer": 1,
+    "explanation": "The sum has $n + 1$ terms and every block of four consecutive powers adds to $1 + i - 1 - i = 0$. It is zero only when $n + 1$ is a multiple of 4, i.e. $n = 4m + 3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Complex Numbers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In the Argand plane, multiplying a complex number $z$ by $i$ has the effect of",
+    "options": [
+      "rotating $z$ through $90^\\circ$ anticlockwise about the origin",
+      "reflecting $z$ in the real axis",
+      "rotating $z$ through $90^\\circ$ clockwise about the origin",
+      "reflecting $z$ in the imaginary axis"
+    ],
+    "answer": 0,
+    "explanation": "$i = \\cos 90^\\circ + i\\sin 90^\\circ$ has modulus 1 and argument $90^\\circ$, so multiplying by it keeps $|z|$ and adds $90^\\circ$ to the argument."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Complex Numbers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In the Argand plane the point $\\bar{z}$ is the image of $z$ under reflection in",
+    "options": [
+      "the imaginary axis",
+      "the origin",
+      "the real axis",
+      "the line $y = x$"
+    ],
+    "answer": 2,
+    "explanation": "$z = x + iy$ and $\\bar{z} = x - iy$ have the same real part and opposite imaginary parts."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Complex Numbers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For $z = x + iy$, the point $i\\bar{z}$ is the image of $z$ under reflection in",
+    "options": [
+      "the line $y = -x$",
+      "the real axis",
+      "the origin",
+      "the line $y = x$"
+    ],
+    "answer": 3,
+    "explanation": "$i\\bar{z} = i(x - iy) = y + ix$, the point $(y, x)$, which is the mirror image of $(x, y)$ in $y = x$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Complex Numbers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The locus of $z$ satisfying $|z - 2i| = 3$ is a circle with",
+    "options": [
+      "centre $(2, 0)$ and radius 3",
+      "centre $(0, -2)$ and radius 3",
+      "centre $(0, 2)$ and radius 9",
+      "centre $(0, 2)$ and radius 3"
+    ],
+    "answer": 3,
+    "explanation": "$|z - z_0| = r$ is the circle of radius $r$ about $z_0$; here $z_0 = 2i$, the point $(0, 2)$, and $r = 3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Complex Numbers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The locus of $z$ satisfying $|z - 1| + |z + 1| = 4$ is",
+    "options": [
+      "an ellipse",
+      "a hyperbola",
+      "a circle",
+      "a line segment"
+    ],
+    "answer": 0,
+    "explanation": "The sum of the distances from the fixed points $1$ and $-1$ is the constant 4, which exceeds the distance 2 between them, so the locus is an ellipse with these foci."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Complex Numbers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A point $z$ moves in the Argand plane so that the sum of its distances from $1$ and $-1$ is always exactly 2. The path of $z$ is",
+    "options": [
+      "the line segment joining $-1$ and $1$",
+      "an ellipse with foci $\\pm 1$",
+      "the whole real axis",
+      "the circle $|z| = 1$"
+    ],
+    "answer": 0,
+    "explanation": "The constant sum 2 equals the distance between $-1$ and $1$, so by the triangle inequality $z$ must lie on the segment joining them."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Complex Numbers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The set of all $z$ with $\\arg z = \\frac{\\pi}{4}$ is",
+    "options": [
+      "the whole line $y = x$",
+      "a half-line from the origin (origin excluded) at $45^\\circ$ to the positive real axis",
+      "the circle $|z| = \\frac{\\pi}{4}$",
+      "the line $y = x + 1$"
+    ],
+    "answer": 1,
+    "explanation": "Every such $z$ is $r(\\cos\\frac{\\pi}{4} + i\\sin\\frac{\\pi}{4})$ with $r > 0$, which traces the ray $y = x$, $x > 0$; points with $x < 0$ have argument $-\\frac{3\\pi}{4}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Complex Numbers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For $z = x + iy$ with $x$, $y$ real, $z^2$ is a real number exactly when",
+    "options": [
+      "$x = y$",
+      "$x^2 = y^2$",
+      "$xy = 0$",
+      "$x + y = 0$"
+    ],
+    "answer": 2,
+    "explanation": "$z^2 = x^2 - y^2 + 2ixy$, so its imaginary part $2xy$ is zero exactly when $x = 0$ or $y = 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Complex Numbers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For a non-zero $z = x + iy$ with $x$, $y$ real, $z^2$ is purely imaginary exactly when",
+    "options": [
+      "$|x| = |y|$",
+      "$xy = 0$",
+      "$x = 2y$",
+      "$x^2 + y^2 = 1$"
+    ],
+    "answer": 0,
+    "explanation": "The real part of $z^2 = x^2 - y^2 + 2ixy$ is $x^2 - y^2$, which is zero when $|x| = |y|$; then $2xy \\ne 0$ since $z \\ne 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Complex Numbers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For non-zero complex numbers, $|z_1 + z_2| = |z_1| + |z_2|$ holds exactly when",
+    "options": [
+      "$\\arg z_1 - \\arg z_2 = \\pi$",
+      "$\\arg z_1 - \\arg z_2 = \\frac{\\pi}{2}$",
+      "$|z_1| = |z_2|$",
+      "$\\arg z_1 = \\arg z_2$"
+    ],
+    "answer": 3,
+    "explanation": "Equality in the triangle inequality happens only when the two vectors point the same way, i.e. have the same argument."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Complex Numbers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For non-zero complex numbers, $|z_1 + z_2| = |z_1 - z_2|$ holds exactly when",
+    "options": [
+      "$\\arg z_1 = \\arg z_2$",
+      "$|z_1| = |z_2|$",
+      "$\\arg z_1$ and $\\arg z_2$ differ by $\\pi$",
+      "$\\arg z_1$ and $\\arg z_2$ differ by $\\frac{\\pi}{2}$"
+    ],
+    "answer": 3,
+    "explanation": "Squaring, $|z_1 + z_2|^2 - |z_1 - z_2|^2 = 4\\,\\mathrm{Re}(z_1\\bar{z}_2) = 0$, so the vectors are perpendicular: the parallelogram on them has equal diagonals and is a rectangle."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Complex Numbers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For an integer $n \\ge 2$, the product of all the $n$th roots of unity is",
+    "options": [
+      "$(-1)^{n+1}$",
+      "$1$",
+      "$0$",
+      "$(-1)^n$"
+    ],
+    "answer": 0,
+    "explanation": "They are the roots of $z^n - 1 = 0$, so their product is $(-1)^n \\times (-1) = (-1)^{n+1}$. For $n = 2$: $1 \\times (-1) = -1$, as the formula gives."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Complex Numbers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For $n \\ge 3$, the $n$th roots of unity, plotted in the Argand plane, are",
+    "options": [
+      "points on a straight line through the origin",
+      "the vertices of a regular $n$-gon inscribed in $|z| = 1$",
+      "points on the circle $|z| = n$",
+      "points on the real axis"
+    ],
+    "answer": 1,
+    "explanation": "They are $\\cos\\frac{2\\pi k}{n} + i\\sin\\frac{2\\pi k}{n}$, all of modulus 1 and spaced $\\frac{2\\pi}{n}$ apart in argument."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Complex Numbers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "If $z \\ne 0$ has argument $\\theta$, then an argument of $\\frac{1}{\\bar{z}}$ is",
+    "options": [
+      "$-\\theta$",
+      "$\\pi - \\theta$",
+      "$\\theta$",
+      "$\\pi + \\theta$"
+    ],
+    "answer": 2,
+    "explanation": "$\\frac{1}{\\bar{z}} = \\frac{z}{z\\bar{z}} = \\frac{z}{|z|^2}$, a positive multiple of $z$, so it has the same argument $\\theta$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Complex Numbers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The square roots of $i$ are",
+    "options": [
+      "$\\pm\\frac{1 - i}{\\sqrt{2}}$",
+      "$\\pm(1 + i)$",
+      "$\\pm\\frac{1 + i}{2}$",
+      "$\\pm\\frac{1 + i}{\\sqrt{2}}$"
+    ],
+    "answer": 3,
+    "explanation": "$\\left(\\frac{1 + i}{\\sqrt{2}}\\right)^2 = \\frac{1 + 2i - 1}{2} = i$; the other root is its negative."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Complex Numbers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $|z - 3| \\le 2$, the greatest possible value of $|z|$ is",
+    "options": [
+      "$5$",
+      "$1$",
+      "$3$",
+      "$\\sqrt{13}$"
+    ],
+    "answer": 0,
+    "explanation": "$z$ lies in the disc of radius 2 about 3, whose farthest point from the origin is $3 + 2 = 5$ (by $|z| \\le |z - 3| + 3$)."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Complex Numbers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $|z| = 2$, then the points $\\frac{1}{z}$ lie on",
+    "options": [
+      "the circle of radius 2 about the origin",
+      "the circle of radius $\\frac{1}{2}$ about the origin",
+      "a straight line",
+      "the circle of radius $\\frac{1}{4}$ about the origin"
+    ],
+    "answer": 1,
+    "explanation": "$\\left|\\frac{1}{z}\\right| = \\frac{1}{|z|} = \\frac{1}{2}$, and every point of that circle is reached."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Complex Numbers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For a non-zero complex number $z$, the area of the triangle with vertices $0$, $z$ and $iz$ is",
+    "options": [
+      "$\\frac{1}{2}|z|^2$",
+      "$|z|^2$",
+      "$\\frac{1}{2}|z|$",
+      "$2|z|^2$"
+    ],
+    "answer": 0,
+    "explanation": "$iz$ is $z$ turned through $90^\\circ$, so the triangle is right-angled at 0 with both legs of length $|z|$; area $\\frac{1}{2}|z|^2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Complex Numbers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The locus of $z = x + iy$ satisfying $|z + 1| = |z - i|$ is the line",
+    "options": [
+      "$y = x$",
+      "$y = -x$",
+      "$x = 0$",
+      "$x + y = 1$"
+    ],
+    "answer": 1,
+    "explanation": "These are the points equidistant from $-1$ and $i$: $(x + 1)^2 + y^2 = x^2 + (y - 1)^2$ gives $2x = -2y$, i.e. $y = -x$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Complex Numbers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For $z \\ne 0$, the real part of $\\frac{1}{z}$ is zero exactly when",
+    "options": [
+      "$z$ is real",
+      "$|z| = 1$",
+      "$z$ is purely imaginary",
+      "$\\arg z = \\frac{\\pi}{4}$"
+    ],
+    "answer": 2,
+    "explanation": "$\\frac{1}{z} = \\frac{\\bar{z}}{|z|^2} = \\frac{x - iy}{x^2 + y^2}$, whose real part is zero exactly when $x = 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Complex Numbers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The locus of $z$ satisfying $\\arg\\left(\\frac{z - 1}{z + 1}\\right) = \\frac{\\pi}{2}$ is",
+    "options": [
+      "the upper half of the circle $|z| = 1$, without $\\pm 1$",
+      "the whole circle $|z| = 1$",
+      "the lower half of the circle $|z| = 1$, without $\\pm 1$",
+      "the imaginary axis"
+    ],
+    "answer": 0,
+    "explanation": "The segment from $-1$ to $1$ subtends a right angle at $z$, so $z$ is on the circle with that diameter, $|z| = 1$. Testing $z = i$ gives $\\frac{i - 1}{i + 1} = i$, argument $\\frac{\\pi}{2}$, so it is the upper half."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Complex Numbers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The locus of $z$ satisfying $\\mathrm{Re}(z^2) = 1$ is",
+    "options": [
+      "a circle",
+      "a rectangular hyperbola",
+      "a pair of straight lines",
+      "a parabola"
+    ],
+    "answer": 1,
+    "explanation": "With $z = x + iy$, $\\mathrm{Re}(z^2) = x^2 - y^2 = 1$, a hyperbola with perpendicular asymptotes $y = \\pm x$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Complex Numbers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The locus of $z$ satisfying $|z| = \\mathrm{Re}(z) + 1$ is",
+    "options": [
+      "a parabola",
+      "an ellipse",
+      "a circle",
+      "a straight line"
+    ],
+    "answer": 0,
+    "explanation": "$\\sqrt{x^2 + y^2} = x + 1$ squares to $y^2 = 2x + 1$, a parabola (its distance from the origin equals its distance from the line $x = -1$)."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Complex Numbers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement is true for all complex numbers $z_1$ and $z_2$?",
+    "options": [
+      "$|z_1 + z_2| = |z_1| + |z_2|$",
+      "$|z_1 z_2| = |z_1||z_2|$",
+      "$\\arg(z_1 z_2) = \\arg z_1 \\cdot \\arg z_2$",
+      "$|z_1 - z_2| = |z_1| - |z_2|$"
+    ],
+    "answer": 1,
+    "explanation": "Moduli multiply, as $|r_1e^{i\\theta_1} r_2e^{i\\theta_2}| = r_1 r_2$. The sum and difference rules fail for $z_1 = 1$, $z_2 = -1$, and arguments add rather than multiply."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Complex Numbers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Using principal square roots, $\\sqrt{-4}\\cdot\\sqrt{-9}$ equals",
+    "options": [
+      "$-6$",
+      "$6$",
+      "$6i$",
+      "$-6i$"
+    ],
+    "answer": 0,
+    "explanation": "$\\sqrt{-4} = 2i$ and $\\sqrt{-9} = 3i$, so the product is $6i^2 = -6$. The rule $\\sqrt{a}\\sqrt{b} = \\sqrt{ab}$ fails for two negatives."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Complex Numbers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "If $z = r(\\cos\\theta + i\\sin\\theta)$, then $|e^{iz}|$ equals",
+    "options": [
+      "$e^{r\\sin\\theta}$",
+      "$e^{r\\cos\\theta}$",
+      "$e^{-r\\sin\\theta}$",
+      "$1$"
+    ],
+    "answer": 2,
+    "explanation": "$iz = -r\\sin\\theta + ir\\cos\\theta$, and $|e^{a + ib}| = e^a$, so $|e^{iz}| = e^{-r\\sin\\theta}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Complex Numbers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The four fourth roots of $-16$ are the vertices of a square whose side is",
+    "options": [
+      "$2\\sqrt{2}$",
+      "$2$",
+      "$4$",
+      "$\\sqrt{2}$"
+    ],
+    "answer": 0,
+    "explanation": "Each root has modulus $16^{1/4} = 2$, and neighbouring roots are $90^\\circ$ apart, so a side is $\\sqrt{2^2 + 2^2} = 2\\sqrt{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Complex Numbers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For $z = \\frac{1 + i\\sqrt{3}}{2}$, the smallest positive integer $n$ with $z^n = 1$ is",
+    "options": [
+      "$6$",
+      "$3$",
+      "$12$",
+      "$2$"
+    ],
+    "answer": 0,
+    "explanation": "$z = \\cos\\frac{\\pi}{3} + i\\sin\\frac{\\pi}{3}$, so $z^n = 1$ needs $\\frac{n\\pi}{3}$ to be a multiple of $2\\pi$; the least $n$ is 6."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Complex Numbers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Non-zero $z_1$ and $z_2$ satisfy $|z_1| = |z_2|$ and $\\arg z_1 + \\arg z_2 = 0$. Then",
+    "options": [
+      "$z_2 = -z_1$",
+      "$z_2 = z_1$",
+      "$z_2 = -\\bar{z}_1$",
+      "$z_2 = \\bar{z}_1$"
+    ],
+    "answer": 3,
+    "explanation": "$z_2$ has the same modulus as $z_1$ and the opposite argument, which describes $\\bar{z}_1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Quadratic Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In $ax^2 + bx + c = 0$ the real coefficients satisfy $a + b + c = 0$ with $a \\ne 0$. Which number is certainly a root?",
+    "options": [
+      "$-1$",
+      "$0$",
+      "$1$",
+      "$\\frac{b}{a}$"
+    ],
+    "answer": 2,
+    "explanation": "Putting $x = 1$ gives $a + b + c$, which is 0, so 1 is a root (the other is $\\frac{c}{a}$)."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Quadratic Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $a - b + c = 0$ for the equation $ax^2 + bx + c = 0$ ($a \\ne 0$), its roots are",
+    "options": [
+      "$1$ and $\\frac{c}{a}$",
+      "$-1$ and $-\\frac{c}{a}$",
+      "$-1$ and $\\frac{c}{a}$",
+      "$1$ and $-\\frac{c}{a}$"
+    ],
+    "answer": 1,
+    "explanation": "$x = -1$ gives $a - b + c = 0$, so $-1$ is a root. The product of the roots is $\\frac{c}{a}$, so the other root is $-\\frac{c}{a}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Quadratic Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "$f(x) = x^2 + bx + c$ has real coefficients, and both $f(-1)$ and $f(3)$ are negative. Which statement must be true?",
+    "options": [
+      "The roots are non-real",
+      "The roots are real and differ by more than 4",
+      "Both roots lie between $-1$ and $3$",
+      "Exactly one root lies between $-1$ and $3$"
+    ],
+    "answer": 1,
+    "explanation": "The upward parabola is below the axis at $-1$ and at $3$, so both points lie strictly between the two real roots. The roots are therefore more than $3 - (-1) = 4$ apart."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Quadratic Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A quadratic with real coefficients has discriminant $-20$. Its graph",
+    "options": [
+      "touches the x-axis at one point",
+      "cuts the x-axis at two points",
+      "does not meet the x-axis",
+      "passes through the origin"
+    ],
+    "answer": 2,
+    "explanation": "A negative discriminant means no real root, and real roots are exactly where the graph meets the x-axis."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Quadratic Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The horizontal line $y = k$ meets the parabola $y = x^2 - 4x + 1$ in two distinct points exactly when",
+    "options": [
+      "$k \\ge -3$",
+      "$k < -3$",
+      "$k > -3$",
+      "$k > 1$"
+    ],
+    "answer": 2,
+    "explanation": "$x^2 - 4x + 1 = (x - 2)^2 - 3$ has least value $-3$. A line above the vertex level cuts the parabola twice; at $k = -3$ it only touches."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Quadratic Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The graph of $y = x^2 + px + q$ has its vertex on the x-axis and passes through $(0, 4)$. Then $p$ is",
+    "options": [
+      "$4$ only",
+      "$2$ or $-2$",
+      "$16$",
+      "$4$ or $-4$"
+    ],
+    "answer": 3,
+    "explanation": "Through $(0, 4)$ means $q = 4$. Vertex on the axis means a repeated root, $p^2 = 4q = 16$, so $p = \\pm 4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Quadratic Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The roots $\\alpha$ and $\\beta$ of $x^2 - 6x + k = 0$ satisfy $\\alpha - \\beta = 4$. Then $k$ equals",
+    "options": [
+      "$4$",
+      "$20$",
+      "$8$",
+      "$5$"
+    ],
+    "answer": 3,
+    "explanation": "$4\\alpha\\beta = (\\alpha + \\beta)^2 - (\\alpha - \\beta)^2 = 36 - 16 = 20$, so $k = \\alpha\\beta = 5$ (roots 5 and 1)."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Quadratic Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The number of real solutions of $\\sqrt{x} = x - 2$ is",
+    "options": [
+      "$2$",
+      "$0$",
+      "$3$",
+      "$1$"
+    ],
+    "answer": 3,
+    "explanation": "Squaring gives $x^2 - 5x + 4 = 0$, so $x = 1$ or $4$. But $x = 1$ gives $1 = -1$, which is false; only $x = 4$ works."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Quadratic Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The equation $(a - 2)x^2 + 2x + 1 = 0$ is a genuine quadratic with real roots exactly when",
+    "options": [
+      "$a \\le 3$",
+      "$a \\le 3$ and $a \\ne 2$",
+      "$a < 2$",
+      "$a \\ge 3$"
+    ],
+    "answer": 1,
+    "explanation": "It is quadratic only if $a \\ne 2$. Real roots need $4 - 4(a - 2) \\ge 0$, i.e. $a \\le 3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Polynomial Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A cubic polynomial $p(x)$ with real coefficients has $p(-1) = 3$, $p(0) = -2$ and $p(2) = 5$. How many real roots does $p(x) = 0$ have?",
+    "options": [
+      "$2$",
+      "$3$",
+      "$1$",
+      "$0$"
+    ],
+    "answer": 1,
+    "explanation": "The sign changes on $(-1, 0)$ and on $(0, 2)$ give two real roots. Non-real roots come in pairs, so the third root of a real cubic must be real as well."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Polynomial Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A polynomial $p(x)$ with real coefficients has $p(3 + 2i) = 0$. Which of these must be a factor of $p(x)$?",
+    "options": [
+      "$x^2 + 6x + 13$",
+      "$x^2 - 6x + 13$",
+      "$x^2 - 6x + 5$",
+      "$x^2 - 6x - 13$"
+    ],
+    "answer": 1,
+    "explanation": "$3 - 2i$ is also a root, and $(x - 3 - 2i)(x - 3 + 2i) = (x - 3)^2 + 4 = x^2 - 6x + 13$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Polynomial Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "By the fundamental theorem of algebra, a polynomial equation of degree $n \\ge 1$, counted with multiplicity, has exactly",
+    "options": [
+      "$n$ real roots",
+      "$n - 1$ complex roots",
+      "$2n$ complex roots",
+      "$n$ complex roots"
+    ],
+    "answer": 3,
+    "explanation": "Every polynomial of degree $n \\ge 1$ splits into $n$ linear factors over the complex numbers, giving $n$ roots counted with multiplicity."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Polynomial Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "$x = 0$ is a root of multiplicity exactly 2 of $x^4 + ax^3 + bx^2 + cx + d = 0$. Then",
+    "options": [
+      "$d = 0$ only",
+      "$b = c = d = 0$",
+      "$a = b = 0$",
+      "$c = d = 0$ and $b \\ne 0$"
+    ],
+    "answer": 3,
+    "explanation": "$x^2$ must divide the polynomial, so $d = c = 0$, leaving $x^2(x^2 + ax + b)$. For $x^3$ not to divide it, $b \\ne 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Polynomial Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The equation $x^4 - 4x^3 + 6x^2 - 4x + 1 = 0$ has how many distinct roots?",
+    "options": [
+      "$4$",
+      "$2$",
+      "$1$",
+      "$0$"
+    ],
+    "answer": 2,
+    "explanation": "The left side is $(x - 1)^4$, so the only root is $x = 1$, repeated four times."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Polynomial Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A polynomial equation with real coefficients has $2 - i$ as a root of multiplicity 2. Its degree is at least",
+    "options": [
+      "$4$",
+      "$2$",
+      "$3$",
+      "$5$"
+    ],
+    "answer": 0,
+    "explanation": "The conjugate $2 + i$ is then also a double root, so the polynomial has the factor $(x^2 - 4x + 5)^2$, of degree 4."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Polynomial Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The graph of $y = x^4 + 2x^2 + 7$",
+    "options": [
+      "crosses the x-axis twice",
+      "lies wholly above the x-axis, with least value 7",
+      "touches the x-axis at the origin",
+      "crosses the x-axis four times"
+    ],
+    "answer": 1,
+    "explanation": "$x^4$ and $2x^2$ are never negative, so $y \\ge 7$, with $y = 7$ only at $x = 0$; the equation $y = 0$ has no real root."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Complex Numbers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A complex number $z$ satisfies $z\\bar{z} = 4$ and $z + \\bar{z} = 2$. Then $z$ is",
+    "options": [
+      "$\\sqrt{3} \\pm i$",
+      "$2 \\pm 2i$",
+      "$1 \\pm 2i$",
+      "$1 \\pm i\\sqrt{3}$"
+    ],
+    "answer": 3,
+    "explanation": "$|z|^2 = 4$ and $2\\,\\mathrm{Re}(z) = 2$, so $x = 1$ and $1 + y^2 = 4$, giving $y = \\pm\\sqrt{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Complex Numbers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Which of these sets of complex numbers is closed under multiplication?",
+    "options": [
+      "$\\{z : |z| = 2\\}$",
+      "$\\{z : |z| = 1\\}$",
+      "$\\{z : \\mathrm{Re}(z) = 1\\}$",
+      "$\\{z : \\mathrm{Im}(z) = 1\\}$"
+    ],
+    "answer": 1,
+    "explanation": "If $|z_1| = |z_2| = 1$ then $|z_1 z_2| = 1$. The others fail: $|2 \\cdot 2| = 4$, $(1 + i)^2 = 2i$ has real part 0, and $i \\cdot i = -1$ has imaginary part 0."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Complex Numbers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "If $\\frac{z - i}{z + i}$ is a real number ($z \\ne -i$), then $z$ lies on",
+    "options": [
+      "the real axis",
+      "the circle $|z| = 1$",
+      "the imaginary axis",
+      "the line $y = x$"
+    ],
+    "answer": 2,
+    "explanation": "With $z = x + iy$, the imaginary part of $(x + i(y - 1))(x - i(y + 1))$ is $x(y - 1) - x(y + 1) = -2x$, which is zero only when $x = 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Complex Numbers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $\\left|\\frac{z - i}{z + i}\\right| = 1$, then $z$ lies on",
+    "options": [
+      "the imaginary axis",
+      "the circle $|z| = 1$",
+      "the real axis",
+      "the line $y = 1$"
+    ],
+    "answer": 2,
+    "explanation": "The condition says $|z - i| = |z + i|$: $z$ is equidistant from $i$ and $-i$, so it lies on their perpendicular bisector, the real axis."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Complex Numbers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Which inequality holds for every complex number $z$?",
+    "options": [
+      "$|z| \\ge |\\mathrm{Re}(z)| + |\\mathrm{Im}(z)|$",
+      "$|\\mathrm{Re}(z)| > |z|$",
+      "$|z| \\le |\\mathrm{Re}(z)| + |\\mathrm{Im}(z)|$",
+      "$|z|^2 \\le |\\mathrm{Re}(z)|$"
+    ],
+    "answer": 2,
+    "explanation": "$(|x| + |y|)^2 = x^2 + y^2 + 2|xy| \\ge x^2 + y^2 = |z|^2$. The reverse fails for $z = 1 + i$, and the last fails for $z = 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Complex Numbers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $\\arg z = \\frac{2\\pi}{3}$, the principal argument of $z^4$ is",
+    "options": [
+      "$\\frac{8\\pi}{3}$",
+      "$-\\frac{2\\pi}{3}$",
+      "$\\frac{\\pi}{3}$",
+      "$\\frac{2\\pi}{3}$"
+    ],
+    "answer": 3,
+    "explanation": "$\\arg(z^4) = 4 \\cdot \\frac{2\\pi}{3} = \\frac{8\\pi}{3}$, and subtracting $2\\pi$ brings it into $(-\\pi, \\pi]$: $\\frac{2\\pi}{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Complex Numbers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "How many complex numbers $z$ satisfy both $|z| = 3$ and $z = \\bar{z}$?",
+    "options": [
+      "$1$",
+      "$4$",
+      "infinitely many",
+      "$2$"
+    ],
+    "answer": 3,
+    "explanation": "$z = \\bar{z}$ means $z$ is real, and the real numbers with modulus 3 are $3$ and $-3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Complex Numbers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The point $2 + i$ is rotated through $90^\\circ$ clockwise about the origin. The new point is",
+    "options": [
+      "$-1 + 2i$",
+      "$1 - 2i$",
+      "$2 - i$",
+      "$-1 - 2i$"
+    ],
+    "answer": 1,
+    "explanation": "A clockwise quarter turn is multiplication by $-i$: $-i(2 + i) = -2i - i^2 = 1 - 2i$."
+  }
+]

@@ -47,14 +47,14 @@ Android project's `strings.xml`. The Android app id is `app.exam.prep`.
 
 ## The question bank
 
-26,623 questions ship in `backend/seed/questions/`:
+46,736 questions ship in `backend/seed/questions/`:
 
 | Exam | Questions |
 | --- | --- |
-| CEE Medical | 10,013 (zoology 1,660, botany 1,660, chemistry 2,662, physics 2,662, mental agility 1,369) |
-| IOE Entrance | 10,061 (mathematics 3,100, physics 2,667, chemistry 2,664, English 1,630) |
-| Loksewa | 2,545, all in Nepali (Nepal GK 904, constitution 540, world GK 549, IQ 552) |
-| Job Interviews | 4,004 (245 HR cards, 720 CS cards, 3,039 aptitude questions) |
+| CEE Medical | 17,031 (zoology 3,189, botany 3,190, chemistry 4,101, physics 4,102, mental agility 2,449) |
+| IOE Entrance | 17,080 (mathematics 5,800, physics 4,107, chemistry 4,103, English 3,070) |
+| Loksewa | 5,601, all in Nepali (Nepal GK 1,804, constitution 1,077, world GK 1,358, IQ 1,362) |
+| Job Interviews | 7,024 (425 HR cards, 1,220 CS cards, 5,379 aptitude questions) |
 
 The mental agility questions include 359 "count the shapes" problems with line
 drawings (see Drawings in `backend/seed/FORMAT.md`).
@@ -71,6 +71,13 @@ second time, blind, by a solver who had not seen the answers; each difference an
 each doubtful fact was then settled by hand, and every drawing was recounted by
 `backend/tools/check_figures.py`. Interview cards have no options to answer blind, so each
 batch of cards was read by a second reviewer instead.
+
+The latest 20,113 (December 2026) went through the same blind second answer, but
+the differences were settled by a third solver working each one out, not by
+hand: of some 210 questions flagged, 3 answers were corrected, about 48 questions
+reworded and 5 deleted. Among those 20,113, the Loksewa questions on Nepal's history, culture and
+constitution are the likeliest to hold a mistake; report one through the admin
+page and it can be fixed or hidden there.
 
 Exams, subjects and mock tests are listed in `backend/seed/catalog.json`, which
 the server reads at every start. A mock test is hidden from students until each
@@ -172,7 +179,9 @@ never are.
 
 A week runs from Sunday to Saturday, Nepal time. **The week's best scorer in each
 exam wins a free pass**: for the two weeks that follow, mock tests cost them
-nothing and their wallet is left alone (`PRIZE_DAYS` in `board.py`). Nothing runs
+nothing and their wallet is left alone (`PRIZE_DAYS` in `board.py`). The winning
+paper must reach 40% of the marks (`PRIZE_MIN_SHARE`); a week in which nobody
+does has no winner. Nothing runs
 on a timer. The pass is given the first time anyone opens the board after the
 week has ended, once for each exam and week (table `free_passes`). The winner
 sees it on the board, on the test's page and on their account page; the admin's

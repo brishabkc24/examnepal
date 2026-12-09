@@ -1,0 +1,1442 @@
+[
+  {
+    "subject": "aptitude",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Seven customers arrive together at the single cash counter of a bank branch in Pokhara. In how many different orders can they be served?",
+    "options": [
+      "5,040",
+      "720",
+      "49",
+      "2,520"
+    ],
+    "answer": 0,
+    "explanation": "Seven different people can be ordered in $7! = 5040$ ways."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A telecom company sells vanity SIM numbers whose last four digits are all odd and all different. How many such endings are possible?",
+    "options": [
+      "625",
+      "24",
+      "60",
+      "120"
+    ],
+    "answer": 3,
+    "explanation": "There are 5 odd digits; filling four places without repeating gives $5 \\times 4 \\times 3 \\times 2 = 120$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A bank's staff welfare committee of 4 is chosen from 6 men and 5 women. In how many ways can it have exactly 2 women?",
+    "options": [
+      "330",
+      "25",
+      "300",
+      "150"
+    ],
+    "answer": 3,
+    "explanation": "Choose 2 men in ${}^{6}C_{2} = 15$ ways and 2 women in ${}^{5}C_{2} = 10$ ways: $15 \\times 10 = 150$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A committee of 4 is to be formed from 7 men and 4 women working in a Lalitpur office. In how many ways can it include at least one woman?",
+    "options": [
+      "295",
+      "330",
+      "35",
+      "280"
+    ],
+    "answer": 0,
+    "explanation": "All committees: ${}^{11}C_{4} = 330$; committees with no woman: ${}^{7}C_{4} = 35$. So $330 - 35 = 295$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "An IT firm has 8 developers. In how many ways can it pick a team lead and a deputy lead from them?",
+    "options": [
+      "28",
+      "64",
+      "16",
+      "56"
+    ],
+    "answer": 3,
+    "explanation": "The two posts are different, so order matters: $8 \\times 7 = 56$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A mobile shop displays 5 different phones and 3 different tablets in one row. In how many ways can they be arranged if the 3 tablets must stand together?",
+    "options": [
+      "720",
+      "40,320",
+      "4,320",
+      "1,440"
+    ],
+    "answer": 2,
+    "explanation": "Treat the tablets as one block: 6 units give $6! = 720$ orders, and the tablets arrange among themselves in $3! = 6$ ways: $720 \\times 6 = 4320$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A mobile shop displays 5 different phones and 3 different tablets in one row. In how many ways can they be arranged so that no two tablets stand next to each other?",
+    "options": [
+      "4,320",
+      "36,000",
+      "14,400",
+      "7,200"
+    ],
+    "answer": 2,
+    "explanation": "Arrange the phones in $5! = 120$ ways, creating 6 gaps; place the 3 tablets in different gaps in ${}^{6}P_{3} = 120$ ways: $120 \\times 120 = 14400$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Four trainees walk into a hall with 12 empty chairs. In how many ways can they take seats, one trainee per chair?",
+    "options": [
+      "11,880",
+      "495",
+      "20,736",
+      "48"
+    ],
+    "answer": 0,
+    "explanation": "The first trainee has 12 chairs, then 11, 10 and 9: $12 \\times 11 \\times 10 \\times 9 = 11880$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In how many arrangements of all the letters of the word POKHARA do the three vowels stand together?",
+    "options": [
+      "720",
+      "120",
+      "2,520",
+      "360"
+    ],
+    "answer": 3,
+    "explanation": "Vowels O, A, A form one block, giving 5 units and $5! = 120$ orders; inside the block they arrange in $\\frac{3!}{2!} = 3$ ways: $120 \\times 3 = 360$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Six officers of a telecom company sit around a circular table for a meeting. In how many distinct ways can they be seated?",
+    "options": [
+      "120",
+      "720",
+      "60",
+      "360"
+    ],
+    "answer": 0,
+    "explanation": "For $n$ people round a table the count is $(n-1)!$, so $5! = 120$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Seven staff members of a cooperative sit around a round table. In how many ways can they be seated if the manager and the accountant must sit next to each other?",
+    "options": [
+      "720",
+      "1,440",
+      "120",
+      "240"
+    ],
+    "answer": 3,
+    "explanation": "Treat the pair as one unit: 6 units round a table give $5! = 120$ ways, and the pair can swap seats: $120 \\times 2 = 240$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "At a meeting of 12 branch managers, every manager shakes hands with every other manager exactly once. How many handshakes take place?",
+    "options": [
+      "132",
+      "144",
+      "66",
+      "78"
+    ],
+    "answer": 2,
+    "explanation": "Each handshake is a pair of managers: ${}^{12}C_{2} = 66$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A telecom engineer marks 12 points on a site map, and exactly 5 of them lie on one straight line. How many different straight lines can be drawn through pairs of these points?",
+    "options": [
+      "66",
+      "56",
+      "57",
+      "58"
+    ],
+    "answer": 2,
+    "explanation": "Pairs give ${}^{12}C_{2} = 66$ lines, but the ${}^{5}C_{2} = 10$ pairs on the common line give just one line: $66 - 10 + 1 = 57$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Twelve points lie in a plane and exactly 5 of them are on one straight line. How many triangles have their corners at these points?",
+    "options": [
+      "220",
+      "200",
+      "215",
+      "210"
+    ],
+    "answer": 3,
+    "explanation": "Any 3 points give ${}^{12}C_{3} = 220$ choices; the ${}^{5}C_{3} = 10$ choices from the collinear points form no triangle: $220 - 10 = 210$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A 4-digit ATM PIN can use any digits 0 to 9 with repetition allowed. How many PINs have at least one digit repeated?",
+    "options": [
+      "4,960",
+      "5,040",
+      "10,000",
+      "4,950"
+    ],
+    "answer": 0,
+    "explanation": "All PINs: $10^4 = 10000$; PINs with all digits different: $10 \\times 9 \\times 8 \\times 7 = 5040$. So $10000 - 5040 = 4960$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A 4-digit office door code uses digits 0 to 9 with no digit repeated (0 may come first). How many codes end in an even digit?",
+    "options": [
+      "5,040",
+      "2,000",
+      "2,240",
+      "2,520"
+    ],
+    "answer": 3,
+    "explanation": "The last digit can be any of 5 even digits; the other three places take ${}^{9}P_{3} = 504$ ways: $5 \\times 504 = 2520$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "An IT firm's staff IDs are 2 different letters chosen from A to E followed by 3 digits, where digits may repeat. How many IDs are possible?",
+    "options": [
+      "25,000",
+      "10,000",
+      "14,400",
+      "20,000"
+    ],
+    "answer": 3,
+    "explanation": "Letters in order without repetition: $5 \\times 4 = 20$; digits: $10^3 = 1000$; so $20 \\times 1000 = 20000$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "How many 3-digit numbers greater than 500 can be formed from the digits 2, 3, 5, 6 and 8 if no digit is repeated?",
+    "options": [
+      "60",
+      "24",
+      "36",
+      "48"
+    ],
+    "answer": 2,
+    "explanation": "The first digit must be 5, 6 or 8 (3 ways); then 4 and 3 choices remain: $3 \\times 4 \\times 3 = 36$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A bank picks 3 officers for a training course from 5 senior and 4 junior officers. In how many ways can it pick them if at most one junior officer is included?",
+    "options": [
+      "50",
+      "84",
+      "40",
+      "74"
+    ],
+    "answer": 0,
+    "explanation": "No junior: ${}^{5}C_{3} = 10$; one junior: ${}^{5}C_{2} \\times 4 = 40$. Total $10 + 40 = 50$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "An auditor will check 5 of the 9 loan files at a branch, and one flagged file must always be among them. In how many ways can the 5 files be chosen?",
+    "options": [
+      "70",
+      "126",
+      "56",
+      "84"
+    ],
+    "answer": 0,
+    "explanation": "The flagged file is fixed, so 4 more are chosen from the other 8: ${}^{8}C_{4} = 70$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A team of 4 is to be chosen from 10 IT staff, but two particular staff members refuse to work together. How many teams are possible?",
+    "options": [
+      "210",
+      "70",
+      "182",
+      "168"
+    ],
+    "answer": 2,
+    "explanation": "All teams: ${}^{10}C_{4} = 210$; teams containing both of them: ${}^{8}C_{2} = 28$. So $210 - 28 = 182$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Six different files are handed out to 3 clerks so that each clerk gets exactly 2 files. In how many ways can this be done?",
+    "options": [
+      "15",
+      "729",
+      "90",
+      "540"
+    ],
+    "answer": 2,
+    "explanation": "Choose 2 for the first clerk, 2 for the second and the last 2 go to the third: ${}^{6}C_{2} \\times {}^{4}C_{2} = 15 \\times 6 = 90$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Six new recruits at a firm are to be split into 3 pairs for a training exercise; the pairs are not named or numbered. In how many ways can the pairing be done?",
+    "options": [
+      "90",
+      "15",
+      "45",
+      "20"
+    ],
+    "answer": 1,
+    "explanation": "Ordered pairing gives $\\frac{6!}{2!\\,2!\\,2!} = 90$; the 3 pairs are unnamed, so divide by $3! = 6$: $90 \\div 6 = 15$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Eight identical laptops are to be sent to 3 branch offices so that every branch receives at least one. In how many ways can this be done?",
+    "options": [
+      "21",
+      "45",
+      "28",
+      "56"
+    ],
+    "answer": 0,
+    "explanation": "Give each branch one laptop first, then share the other 5 freely: ${}^{7}C_{2} = 21$ (equivalently, the solutions of $a+b+c=8$ with each at least 1)."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Seven identical gift vouchers are shared among 4 sales teams; a team may get none. In how many ways can they be shared?",
+    "options": [
+      "35",
+      "84",
+      "120",
+      "210"
+    ],
+    "answer": 2,
+    "explanation": "Count the non-negative solutions of $a+b+c+d = 7$: ${}^{10}C_{3} = 120$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A delivery rider in a grid of lanes must go 5 blocks east and 3 blocks north to reach a shop, moving only east or north. How many shortest routes are there?",
+    "options": [
+      "15",
+      "56",
+      "40,320",
+      "336"
+    ],
+    "answer": 1,
+    "explanation": "Each route is an order of 8 moves of which 3 are north: ${}^{8}C_{3} = 56$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A momo shop offers 4 kinds of momo, 3 drinks and 2 desserts. How many different meals of one momo, one drink and one dessert can a customer order?",
+    "options": [
+      "9",
+      "24",
+      "12",
+      "36"
+    ],
+    "answer": 1,
+    "explanation": "By the multiplication rule: $4 \\times 3 \\times 2 = 24$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "An online screening test has 6 true-or-false questions. In how many different ways can a candidate answer all of them?",
+    "options": [
+      "12",
+      "36",
+      "64",
+      "720"
+    ],
+    "answer": 2,
+    "explanation": "Each question has 2 possible answers: $2^6 = 64$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A manager can attach any number of 6 different reports to an email, but at least one. How many different selections of reports are possible?",
+    "options": [
+      "64",
+      "720",
+      "62",
+      "63"
+    ],
+    "answer": 3,
+    "explanation": "Each report is either attached or not, giving $2^6 = 64$ subsets; remove the empty one: $64 - 1 = 63$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A stationery drawer holds 4 identical red pens and 3 identical blue pens. In how many ways can a clerk take at least one pen?",
+    "options": [
+      "127",
+      "19",
+      "12",
+      "20"
+    ],
+    "answer": 1,
+    "explanation": "The red count can be 0 to 4 (5 ways) and the blue count 0 to 3 (4 ways): $5 \\times 4 = 20$, minus the case of taking nothing: 19."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A telecom company will give 2 of its 6 towers a solar upgrade and 1 of the remaining towers a battery upgrade. In how many ways can it choose the towers?",
+    "options": [
+      "120",
+      "60",
+      "20",
+      "15"
+    ],
+    "answer": 1,
+    "explanation": "Choose the solar pair in ${}^{6}C_{2} = 15$ ways, then the battery tower from the other 4: $15 \\times 4 = 60$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "How many arrangements of all the letters of the word LALITPUR begin with L?",
+    "options": [
+      "20,160",
+      "5,040",
+      "2,520",
+      "40,320"
+    ],
+    "answer": 1,
+    "explanation": "Fix one L first; the remaining 7 letters A, L, I, T, P, U, R are all different: $7! = 5040$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In how many arrangements of the letters of the word NEPAL do the vowels occupy only odd positions (1st, 3rd, 5th)?",
+    "options": [
+      "12",
+      "72",
+      "120",
+      "36"
+    ],
+    "answer": 3,
+    "explanation": "Place E and A in 2 of the 3 odd places: ${}^{3}P_{2} = 6$ ways; the 3 consonants fill the rest in $3! = 6$ ways: $6 \\times 6 = 36$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Four men and three women stand in a row for an office photo so that men and women alternate. In how many ways can they stand?",
+    "options": [
+      "288",
+      "144",
+      "5,040",
+      "72"
+    ],
+    "answer": 1,
+    "explanation": "The pattern must be M W M W M W M: men in $4! = 24$ ways, women in $3! = 6$ ways: $24 \\times 6 = 144$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Five men and five women sit around a round table at a staff dinner so that men and women alternate. In how many ways can this be done?",
+    "options": [
+      "14,400",
+      "2,880",
+      "1,440",
+      "5,760"
+    ],
+    "answer": 1,
+    "explanation": "Seat the men first in $(5-1)! = 24$ ways; the 5 gaps between them take the women in $5! = 120$ ways: $24 \\times 120 = 2880$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A handicraft shop in Bhaktapur strings 8 different beads into a closed garland. How many different garlands are possible, if turning a garland over does not make it new?",
+    "options": [
+      "2,520",
+      "5,040",
+      "40,320",
+      "20,160"
+    ],
+    "answer": 0,
+    "explanation": "Circular arrangements of 8 are $7! = 5040$; a garland looks the same from both sides, so divide by 2: 2520."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A staff union of 12 members must elect a president, a secretary and a treasurer, with no one holding two posts. In how many ways can this be done?",
+    "options": [
+      "1,320",
+      "220",
+      "1,728",
+      "660"
+    ],
+    "answer": 0,
+    "explanation": "The three posts are different: $12 \\times 11 \\times 10 = 1320$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A bank picks 3 interns from 7 IT applicants and 5 finance applicants, and the group must include at least one from each field. In how many ways can it do this?",
+    "options": [
+      "220",
+      "350",
+      "175",
+      "185"
+    ],
+    "answer": 2,
+    "explanation": "All groups: ${}^{12}C_{3} = 220$; remove all-IT ${}^{7}C_{3} = 35$ and all-finance ${}^{5}C_{3} = 10$: $220 - 45 = 175$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Six staff members line up for a group photo. In how many ways can they stand if the branch manager must be at one of the two ends?",
+    "options": [
+      "120",
+      "720",
+      "480",
+      "240"
+    ],
+    "answer": 3,
+    "explanation": "The manager takes either end (2 ways) and the other 5 fill the rest in $5! = 120$ ways: $2 \\times 120 = 240$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Seven people stand in a queue at a remittance counter. In how many orders can they stand if two friends among them must not stand next to each other?",
+    "options": [
+      "1,440",
+      "5,040",
+      "3,960",
+      "3,600"
+    ],
+    "answer": 3,
+    "explanation": "All orders: $7! = 5040$; orders with the friends together: $2 \\times 6! = 1440$. So $5040 - 1440 = 3600$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Six candidates are called for interviews one after another. In how many orders can they be called if Sita must be interviewed some time before Hari (not necessarily just before)?",
+    "options": [
+      "720",
+      "360",
+      "120",
+      "240"
+    ],
+    "answer": 1,
+    "explanation": "In exactly half of the $6! = 720$ orders Sita comes before Hari: $720 \\div 2 = 360$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "How many 5-digit even numbers can be formed using each of the digits 0, 1, 2, 3, 4 exactly once?",
+    "options": [
+      "48",
+      "72",
+      "120",
+      "60"
+    ],
+    "answer": 3,
+    "explanation": "Ending in 0: $4! = 24$. Ending in 2 or 4: the first digit cannot be 0, so $3 \\times 3! = 18$ each, giving 36. Total $24 + 36 = 60$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A set of 5 parallel lines is cut by another set of 4 parallel lines. How many parallelograms are formed?",
+    "options": [
+      "20",
+      "60",
+      "120",
+      "36"
+    ],
+    "answer": 1,
+    "explanation": "A parallelogram needs 2 lines from each set: ${}^{5}C_{2} \\times {}^{4}C_{2} = 10 \\times 6 = 60$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A telecom company will post 3 of its 7 engineers to Jhapa, Dang and Jumla, one engineer to each district. In how many ways can it do this?",
+    "options": [
+      "35",
+      "210",
+      "343",
+      "21"
+    ],
+    "answer": 1,
+    "explanation": "The districts are different, so order matters: $7 \\times 6 \\times 5 = 210$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A bank makes 3-letter branch codes from the 26 English letters with no letter repeated. How many codes contain the letter X?",
+    "options": [
+      "15,600",
+      "600",
+      "1,800",
+      "1,875"
+    ],
+    "answer": 2,
+    "explanation": "Put X in one of 3 places, then fill the other two from 25 letters without repetition: $3 \\times 25 \\times 24 = 1800$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A clerk puts 5 different letters into their 5 addressed envelopes at random, one letter per envelope. In how many ways can every letter go into a wrong envelope?",
+    "options": [
+      "119",
+      "60",
+      "44",
+      "24"
+    ],
+    "answer": 2,
+    "explanation": "This is the derangement number $D_5 = 5!\\left(1 - 1 + \\frac{1}{2!} - \\frac{1}{3!} + \\frac{1}{4!} - \\frac{1}{5!}\\right) = 44$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Four cars arrive at an office car park with 6 empty numbered slots. In how many ways can the cars be parked, one car per slot?",
+    "options": [
+      "360",
+      "15",
+      "1,296",
+      "24"
+    ],
+    "answer": 0,
+    "explanation": "The first car has 6 slots, then 5, 4 and 3: $6 \\times 5 \\times 4 \\times 3 = 360$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two fair dice are rolled. What is the probability that the sum of the numbers is a prime number?",
+    "options": [
+      "$\\frac{5}{12}$",
+      "$\\frac{1}{2}$",
+      "$\\frac{7}{18}$",
+      "$\\frac{4}{9}$"
+    ],
+    "answer": 0,
+    "explanation": "Prime sums 2, 3, 5, 7, 11 occur in $1 + 2 + 4 + 6 + 2 = 15$ of 36 outcomes: $\\frac{15}{36} = \\frac{5}{12}$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A Kathmandu office has 40 staff, of whom 16 travel by the office bus. One staff member is picked at random. What is the probability that this person does not use the office bus?",
+    "options": [
+      "$\\frac{3}{5}$",
+      "$\\frac{2}{5}$",
+      "$\\frac{3}{8}$",
+      "$\\frac{2}{3}$"
+    ],
+    "answer": 0,
+    "explanation": "$40 - 16 = 24$ staff do not use the bus: $\\frac{24}{40} = \\frac{3}{5}$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "An office drawer has 5 blue, 4 black and 3 red pens. One pen is taken at random. What is the probability that it is not red?",
+    "options": [
+      "$\\frac{3}{4}$",
+      "$\\frac{1}{4}$",
+      "$\\frac{1}{3}$",
+      "$\\frac{5}{12}$"
+    ],
+    "answer": 0,
+    "explanation": "Non-red pens: $5 + 4 = 9$ out of 12, so $\\frac{9}{12} = \\frac{3}{4}$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "An office drawer has 5 blue, 4 black and 3 red pens. Two pens are taken at random together. What is the probability that both are blue?",
+    "options": [
+      "$\\frac{25}{144}$",
+      "$\\frac{5}{12}$",
+      "$\\frac{5}{33}$",
+      "$\\frac{1}{6}$"
+    ],
+    "answer": 2,
+    "explanation": "${}^{5}C_{2} = 10$ blue pairs out of ${}^{12}C_{2} = 66$ pairs: $\\frac{10}{66} = \\frac{5}{33}$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "An office drawer has 5 blue, 4 black and 3 red pens. Three pens are taken at random together. What is the probability that there is one pen of each colour?",
+    "options": [
+      "$\\frac{5}{144}$",
+      "$\\frac{3}{11}$",
+      "$\\frac{1}{3}$",
+      "$\\frac{1}{11}$"
+    ],
+    "answer": 1,
+    "explanation": "Favourable: $5 \\times 4 \\times 3 = 60$; total ${}^{12}C_{3} = 220$; so $\\frac{60}{220} = \\frac{3}{11}$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A shop's promotion spinner has 8 equal sectors numbered 1 to 8. It is spun twice. What is the probability that both results are greater than 5?",
+    "options": [
+      "$\\frac{3}{8}$",
+      "$\\frac{9}{64}$",
+      "$\\frac{3}{28}$",
+      "$\\frac{3}{32}$"
+    ],
+    "answer": 1,
+    "explanation": "Each spin gives 6, 7 or 8 with probability $\\frac{3}{8}$; the spins are independent: $\\left(\\frac{3}{8}\\right)^2 = \\frac{9}{64}$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "At a bank branch, 60% of customers use mobile banking, 40% use the ATM and 25% use both. What is the probability that a customer picked at random uses neither?",
+    "options": [
+      "0.35",
+      "0.15",
+      "0.75",
+      "0.25"
+    ],
+    "answer": 3,
+    "explanation": "P(at least one) $= 0.60 + 0.40 - 0.25 = 0.75$, so P(neither) $= 1 - 0.75 = 0.25$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "At a bank branch, 60% of customers use mobile banking, 40% use the ATM and 25% use both. What is the probability that a customer picked at random uses mobile banking but not the ATM?",
+    "options": [
+      "0.60",
+      "0.25",
+      "0.20",
+      "0.35"
+    ],
+    "answer": 3,
+    "explanation": "Mobile only $= 0.60 - 0.25 = 0.35$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "At a bank branch, 60% of customers use mobile banking, 40% use the ATM and 25% use both. A customer is known to use the ATM. What is the probability that this customer also uses mobile banking?",
+    "options": [
+      "$\\frac{5}{8}$",
+      "$\\frac{5}{12}$",
+      "$\\frac{1}{4}$",
+      "$\\frac{3}{8}$"
+    ],
+    "answer": 0,
+    "explanation": "P(mobile | ATM) $= \\frac{0.25}{0.40} = \\frac{5}{8}$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two servers in a data centre fail independently on a given day with probabilities 0.1 and 0.2. What is the probability that at least one server keeps working that day?",
+    "options": [
+      "0.72",
+      "0.70",
+      "0.98",
+      "0.02"
+    ],
+    "answer": 2,
+    "explanation": "Both fail with probability $0.1 \\times 0.2 = 0.02$, so at least one works with $1 - 0.02 = 0.98$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two servers in a data centre fail independently on a given day with probabilities 0.1 and 0.2. What is the probability that exactly one of them fails?",
+    "options": [
+      "0.30",
+      "0.26",
+      "0.28",
+      "0.02"
+    ],
+    "answer": 1,
+    "explanation": "$0.1 \\times 0.8 + 0.9 \\times 0.2 = 0.08 + 0.18 = 0.26$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Ram's chance of being selected at a telecom interview is $\\frac{1}{3}$ and Shyam's is $\\frac{2}{5}$, independently. What is the probability that exactly one of them is selected?",
+    "options": [
+      "$\\frac{2}{15}$",
+      "$\\frac{7}{15}$",
+      "$\\frac{11}{15}$",
+      "$\\frac{8}{15}$"
+    ],
+    "answer": 1,
+    "explanation": "$\\frac{1}{3}\\cdot\\frac{3}{5} + \\frac{2}{3}\\cdot\\frac{2}{5} = \\frac{3}{15} + \\frac{4}{15} = \\frac{7}{15}$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Gita's chance of clearing a bank's written test is $\\frac{1}{3}$ and Rita's is $\\frac{2}{5}$, independently. What is the probability that neither of them clears it?",
+    "options": [
+      "$\\frac{2}{15}$",
+      "$\\frac{2}{5}$",
+      "$\\frac{3}{5}$",
+      "$\\frac{4}{15}$"
+    ],
+    "answer": 1,
+    "explanation": "$\\left(1-\\frac{1}{3}\\right)\\left(1-\\frac{2}{5}\\right) = \\frac{2}{3} \\times \\frac{3}{5} = \\frac{2}{5}$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Three programmers independently try to fix a bug, with chances $\\frac{1}{2}$, $\\frac{1}{3}$ and $\\frac{1}{4}$ of succeeding. What is the probability that the bug gets fixed?",
+    "options": [
+      "$\\frac{1}{4}$",
+      "$\\frac{11}{24}$",
+      "$\\frac{1}{24}$",
+      "$\\frac{3}{4}$"
+    ],
+    "answer": 3,
+    "explanation": "All three fail with $\\frac{1}{2}\\cdot\\frac{2}{3}\\cdot\\frac{3}{4} = \\frac{1}{4}$, so the bug is fixed with $1 - \\frac{1}{4} = \\frac{3}{4}$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A panel of 3 is chosen at random from 5 men and 4 women in an office. What is the probability that all three are women?",
+    "options": [
+      "$\\frac{4}{9}$",
+      "$\\frac{1}{84}$",
+      "$\\frac{1}{21}$",
+      "$\\frac{4}{21}$"
+    ],
+    "answer": 2,
+    "explanation": "${}^{4}C_{3} = 4$ all-women panels out of ${}^{9}C_{3} = 84$: $\\frac{4}{84} = \\frac{1}{21}$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A panel of 3 is chosen at random from 5 men and 4 women in an office. What is the probability that the panel has at least one woman?",
+    "options": [
+      "$\\frac{37}{42}$",
+      "$\\frac{5}{42}$",
+      "$\\frac{20}{21}$",
+      "$\\frac{9}{14}$"
+    ],
+    "answer": 0,
+    "explanation": "All-men panels: ${}^{5}C_{3} = 10$ of 84, so $1 - \\frac{10}{84} = \\frac{74}{84} = \\frac{37}{42}$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The letters of the word SAVING are arranged at random in a row. What is the probability that the two vowels are next to each other?",
+    "options": [
+      "$\\frac{1}{6}$",
+      "$\\frac{1}{15}$",
+      "$\\frac{1}{3}$",
+      "$\\frac{2}{3}$"
+    ],
+    "answer": 2,
+    "explanation": "Favourable: $5! \\times 2 = 240$ of $6! = 720$ arrangements: $\\frac{240}{720} = \\frac{1}{3}$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A data-entry operator makes an error on any form with probability 0.05, independently. Out of 2 forms, what is the probability that exactly one has an error?",
+    "options": [
+      "0.095",
+      "0.05",
+      "0.1",
+      "0.0975"
+    ],
+    "answer": 0,
+    "explanation": "Either form can be the faulty one: $2 \\times 0.05 \\times 0.95 = 0.095$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two fair dice are rolled. What is the probability that the numbers differ by exactly 2?",
+    "options": [
+      "$\\frac{2}{9}$",
+      "$\\frac{1}{9}$",
+      "$\\frac{1}{6}$",
+      "$\\frac{5}{18}$"
+    ],
+    "answer": 0,
+    "explanation": "Pairs (1,3), (2,4), (3,5), (4,6) in either order give 8 of 36 outcomes: $\\frac{8}{36} = \\frac{2}{9}$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Token numbers 1 to 50 are given out at a bank counter, and one is picked at random. What is the probability that it is a multiple of 3 or of 7?",
+    "options": [
+      "$\\frac{23}{50}$",
+      "$\\frac{21}{50}$",
+      "$\\frac{2}{5}$",
+      "$\\frac{19}{50}$"
+    ],
+    "answer": 1,
+    "explanation": "Multiples of 3: 16, of 7: 7, of 21: 2. So $16 + 7 - 2 = 21$, giving $\\frac{21}{50}$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Slips numbered 1 to 60 are put in a box for a bank's customer lucky draw, and one slip is drawn. What is the probability that it shows a two-digit number?",
+    "options": [
+      "$\\frac{5}{6}$",
+      "$\\frac{3}{20}$",
+      "$\\frac{4}{5}$",
+      "$\\frac{17}{20}$"
+    ],
+    "answer": 3,
+    "explanation": "Two-digit numbers are 10 to 60, which is 51 slips: $\\frac{51}{60} = \\frac{17}{20}$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A box at an electrical shop holds 20 LED bulbs, 4 of which are faulty. Two bulbs are taken at random together. What is the probability that both work?",
+    "options": [
+      "$\\frac{16}{25}$",
+      "$\\frac{4}{5}$",
+      "$\\frac{12}{19}$",
+      "$\\frac{3}{95}$"
+    ],
+    "answer": 2,
+    "explanation": "${}^{16}C_{2} = 120$ good pairs out of ${}^{20}C_{2} = 190$: $\\frac{120}{190} = \\frac{12}{19}$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A box at an electrical shop holds 20 LED bulbs, 4 of which are faulty. Two bulbs are taken at random together. What is the probability that exactly one is faulty?",
+    "options": [
+      "$\\frac{8}{25}$",
+      "$\\frac{32}{95}$",
+      "$\\frac{12}{19}$",
+      "$\\frac{1}{5}$"
+    ],
+    "answer": 1,
+    "explanation": "$\\frac{16 \\times 4}{{}^{20}C_{2}} = \\frac{64}{190} = \\frac{32}{95}$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The odds in favour of a sales officer meeting her monthly target are 3 : 5. What is the probability that she meets it?",
+    "options": [
+      "$\\frac{3}{5}$",
+      "$\\frac{3}{8}$",
+      "$\\frac{5}{8}$",
+      "$\\frac{2}{5}$"
+    ],
+    "answer": 1,
+    "explanation": "Odds $a : b$ in favour give probability $\\frac{a}{a+b} = \\frac{3}{8}$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The probability that a project is NOT finished on time is 0.65. What are the odds against finishing it on time?",
+    "options": [
+      "7 : 13",
+      "13 : 7",
+      "13 : 20",
+      "7 : 20"
+    ],
+    "answer": 1,
+    "explanation": "P(on time) $= 0.35$, so the odds against are $0.65 : 0.35 = 13 : 7$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A shop's scratch coupon gives Rs. 100 with probability 0.1, Rs. 20 with probability 0.3, and nothing otherwise. What is the expected value of one coupon?",
+    "options": [
+      "Rs. 16",
+      "Rs. 40",
+      "Rs. 60",
+      "Rs. 12"
+    ],
+    "answer": 0,
+    "explanation": "$100 \\times 0.1 + 20 \\times 0.3 = 10 + 6 =$ Rs. 16."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Branch X handles 60% of a bank's loan files with a 2% error rate; Branch Y handles 40% with a 5% error rate. A file picked at random has an error. What is the probability that it came from Branch Y?",
+    "options": [
+      "$\\frac{3}{8}$",
+      "$\\frac{2}{5}$",
+      "$\\frac{1}{20}$",
+      "$\\frac{5}{8}$"
+    ],
+    "answer": 3,
+    "explanation": "P(error) $= 0.6 \\times 0.02 + 0.4 \\times 0.05 = 0.032$; P(Y | error) $= \\frac{0.020}{0.032} = \\frac{5}{8}$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Branch X handles 60% of a bank's loan files with a 2% error rate; Branch Y handles 40% with a 5% error rate. What is the probability that a file picked at random has an error?",
+    "options": [
+      "3.5%",
+      "7%",
+      "3.2%",
+      "2.6%"
+    ],
+    "answer": 2,
+    "explanation": "$0.6 \\times 0.02 + 0.4 \\times 0.05 = 0.012 + 0.020 = 0.032$, that is 3.2%."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Of 10 customers waiting at a bank, 3 want foreign exchange. Two of the 10 are called at random. What is the probability that at least one of them wants foreign exchange?",
+    "options": [
+      "$\\frac{7}{15}$",
+      "$\\frac{51}{100}$",
+      "$\\frac{1}{15}$",
+      "$\\frac{8}{15}$"
+    ],
+    "answer": 3,
+    "explanation": "Neither wants it: $\\frac{{}^{7}C_{2}}{{}^{10}C_{2}} = \\frac{21}{45}$; so at least one: $1 - \\frac{21}{45} = \\frac{24}{45} = \\frac{8}{15}$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Three employees are picked at random. Assuming each is equally likely to be born on any day of the week, what is the probability that all three were born on different days of the week?",
+    "options": [
+      "$\\frac{30}{49}$",
+      "$\\frac{19}{49}$",
+      "$\\frac{6}{49}$",
+      "$\\frac{5}{7}$"
+    ],
+    "answer": 0,
+    "explanation": "$\\frac{7 \\times 6 \\times 5}{7^3} = \\frac{210}{343} = \\frac{30}{49}$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A 4-digit PIN is chosen at random from 0000 to 9999. What is the probability that all four digits are different?",
+    "options": [
+      "$\\frac{62}{125}$",
+      "$\\frac{1}{2}$",
+      "$\\frac{63}{125}$",
+      "$\\frac{9}{10}$"
+    ],
+    "answer": 2,
+    "explanation": "$\\frac{10 \\times 9 \\times 8 \\times 7}{10^4} = \\frac{5040}{10000} = \\frac{63}{125}$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A three-digit number is picked at random. What is the probability that it is divisible by 5?",
+    "options": [
+      "$\\frac{1}{10}$",
+      "$\\frac{1}{5}$",
+      "$\\frac{2}{9}$",
+      "$\\frac{9}{50}$"
+    ],
+    "answer": 1,
+    "explanation": "180 of the 900 three-digit numbers end in 0 or 5: $\\frac{180}{900} = \\frac{1}{5}$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Six colleagues sit at random around a round table. What is the probability that two particular colleagues sit next to each other?",
+    "options": [
+      "$\\frac{2}{5}$",
+      "$\\frac{1}{3}$",
+      "$\\frac{1}{5}$",
+      "$\\frac{2}{3}$"
+    ],
+    "answer": 0,
+    "explanation": "Seat one of them; the other has 5 equally likely seats, 2 of which are beside the first: $\\frac{2}{5}$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Six candidates stand in a row at random. What is the probability that two particular candidates stand at the two ends?",
+    "options": [
+      "$\\frac{1}{15}$",
+      "$\\frac{1}{30}$",
+      "$\\frac{2}{15}$",
+      "$\\frac{1}{6}$"
+    ],
+    "answer": 0,
+    "explanation": "Favourable: $2 \\times 4! = 48$ of $6! = 720$: $\\frac{48}{720} = \\frac{1}{15}$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two of 8 shortlisted applicants, 3 of them women, are hired at random. What is the probability that exactly one woman is hired?",
+    "options": [
+      "$\\frac{3}{28}$",
+      "$\\frac{15}{28}$",
+      "$\\frac{5}{14}$",
+      "$\\frac{15}{64}$"
+    ],
+    "answer": 1,
+    "explanation": "$\\frac{3 \\times 5}{{}^{8}C_{2}} = \\frac{15}{28}$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A message passes through 3 relay stations in a row, and each works independently with probability 0.9. What is the probability that the message gets through all three?",
+    "options": [
+      "0.9",
+      "0.27",
+      "0.999",
+      "0.729"
+    ],
+    "answer": 3,
+    "explanation": "All three must work: $0.9^3 = 0.729$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A fair die is thrown three times. What is the probability of getting at least one six?",
+    "options": [
+      "$\\frac{1}{2}$",
+      "$\\frac{91}{216}$",
+      "$\\frac{125}{216}$",
+      "$\\frac{25}{72}$"
+    ],
+    "answer": 1,
+    "explanation": "No six in three throws: $\\left(\\frac{5}{6}\\right)^3 = \\frac{125}{216}$, so at least one six: $1 - \\frac{125}{216} = \\frac{91}{216}$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A box has 6 white and 4 green tokens. Two tokens are drawn one after another WITH replacement. What is the probability that both are the same colour?",
+    "options": [
+      "$\\frac{12}{25}$",
+      "$\\frac{7}{15}$",
+      "$\\frac{13}{25}$",
+      "$\\frac{9}{25}$"
+    ],
+    "answer": 2,
+    "explanation": "$\\left(\\frac{6}{10}\\right)^2 + \\left(\\frac{4}{10}\\right)^2 = 0.36 + 0.16 = 0.52 = \\frac{13}{25}$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A box has 6 white and 4 green tokens. Two tokens are drawn one after another without replacement. What is the probability that the first is white and the second green?",
+    "options": [
+      "$\\frac{6}{25}$",
+      "$\\frac{8}{15}$",
+      "$\\frac{2}{5}$",
+      "$\\frac{4}{15}$"
+    ],
+    "answer": 3,
+    "explanation": "$\\frac{6}{10} \\times \\frac{4}{9} = \\frac{24}{90} = \\frac{4}{15}$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Of 250 customers surveyed by a telecom company, 90 complained about the network, 60 about billing and 30 about both. What is the probability that a customer picked at random complained about neither?",
+    "options": [
+      "$\\frac{12}{25}$",
+      "$\\frac{7}{25}$",
+      "$\\frac{2}{5}$",
+      "$\\frac{13}{25}$"
+    ],
+    "answer": 3,
+    "explanation": "Complained about at least one: $90 + 60 - 30 = 120$; neither: 130, so $\\frac{130}{250} = \\frac{13}{25}$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Two fair dice are rolled and the sum is known to be 8. What is the probability that both numbers are even?",
+    "options": [
+      "$\\frac{1}{3}$",
+      "$\\frac{1}{12}$",
+      "$\\frac{3}{5}$",
+      "$\\frac{2}{5}$"
+    ],
+    "answer": 2,
+    "explanation": "Sum 8 comes from (2,6), (3,5), (4,4), (5,3), (6,2); three of these five are both even: $\\frac{3}{5}$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Events A and B are independent with P(A) = 0.5 and P(B) = 0.4. What is P(A or B)?",
+    "options": [
+      "0.7",
+      "0.9",
+      "0.2",
+      "0.6"
+    ],
+    "answer": 0,
+    "explanation": "$P(A \\cup B) = 0.5 + 0.4 - 0.5 \\times 0.4 = 0.9 - 0.2 = 0.7$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In a town, 70% of households have a mobile data plan, and 20% have both a data plan and a fibre connection. A household with a data plan is picked at random. What is the probability that it also has fibre?",
+    "options": [
+      "$\\frac{1}{5}$",
+      "$\\frac{2}{9}$",
+      "$\\frac{2}{7}$",
+      "$\\frac{7}{10}$"
+    ],
+    "answer": 2,
+    "explanation": "P(fibre | data plan) $= \\frac{0.20}{0.70} = \\frac{2}{7}$."
+  }
+]

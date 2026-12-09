@@ -1,0 +1,1442 @@
+[
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The set of real $x$ for which $f(x) = \\sqrt{\\log_{1/2}(x - 1)}$ is defined is",
+    "options": [
+      "$(1, 2]$",
+      "$[2, \\infty)$",
+      "$(1, 2)$",
+      "$(1, \\infty)$"
+    ],
+    "answer": 0,
+    "explanation": "We need $x - 1 > 0$ and $\\log_{1/2}(x - 1) \\ge 0$. With base less than 1 the log is non-negative when $0 < x - 1 \\le 1$, so $1 < x \\le 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The range of $f(x) = \\frac{x^2}{1 + x^2}$, $x \\in \\mathbb{R}$, is",
+    "options": [
+      "$[0, 1]$",
+      "$[0, \\infty)$",
+      "$(0, 1)$",
+      "$[0, 1)$"
+    ],
+    "answer": 3,
+    "explanation": "$f(x) = 1 - \\frac{1}{1 + x^2}$. Since $0 < \\frac{1}{1+x^2} \\le 1$, $f(x)$ takes $0$ at $x = 0$ and gets close to $1$ without reaching it."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If a set $A$ has 4 elements, the number of subsets of $A \\times A$ is",
+    "options": [
+      "$2^{16}$",
+      "$2^{8}$",
+      "$16$",
+      "$2^{4}$"
+    ],
+    "answer": 0,
+    "explanation": "$A \\times A$ has $4 \\times 4 = 16$ elements, so it has $2^{16}$ subsets."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $A \\subseteq B$, where $A$ has $m$ elements and $B$ has $n$ elements, then the number of sets $C$ with $A \\subseteq C \\subseteq B$ is",
+    "options": [
+      "$2^{n - m}$",
+      "$2^n$",
+      "$2^n - 2^m$",
+      "$n - m$"
+    ],
+    "answer": 0,
+    "explanation": "$C$ must contain all of $A$, and each of the $n - m$ elements of $B$ outside $A$ may or may not be in $C$: $2^{n-m}$ choices."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $n(A) = 12$, $n(B) = 9$ and $n(A \\cap B) = 4$, then the number of elements in the symmetric difference $A \\,\\Delta\\, B$ is",
+    "options": [
+      "$13$",
+      "$25$",
+      "$21$",
+      "$17$"
+    ],
+    "answer": 0,
+    "explanation": "$n(A \\,\\Delta\\, B) = n(A) + n(B) - 2n(A \\cap B) = 12 + 9 - 8 = 13$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For any two sets $A$ and $B$ in a universal set, $A - B$ is equal to",
+    "options": [
+      "$A \\cap B'$",
+      "$A' \\cap B$",
+      "$A' \\cup B$",
+      "$A \\cup B'$"
+    ],
+    "answer": 0,
+    "explanation": "$A - B$ holds the elements that are in $A$ and not in $B$, which is $A \\cap B'$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which of the following identities holds for all sets $A$, $B$ and $C$?",
+    "options": [
+      "$A \\cup (B \\cap C) = (A \\cup B) \\cap C$",
+      "$(A \\cap B)' = A' \\cap B'$",
+      "$A \\cup (B \\cap C) = (A \\cup B) \\cap (A \\cup C)$",
+      "$A - (B \\cup C) = (A - B) \\cup (A - C)$"
+    ],
+    "answer": 2,
+    "explanation": "Union distributes over intersection. The others fail: the correct forms are $A - (B \\cup C) = (A - B) \\cap (A - C)$ and $(A \\cap B)' = A' \\cup B'$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The range of $f(x) = \\frac{x}{1 + |x|}$, $x \\in \\mathbb{R}$, is",
+    "options": [
+      "$[-1, 1]$",
+      "$(-1, 1)$",
+      "$(0, 1)$",
+      "$\\mathbb{R}$"
+    ],
+    "answer": 1,
+    "explanation": "$|f(x)| = \\frac{|x|}{1 + |x|} < 1$ always, and as $x \\to \\pm\\infty$ the value approaches $\\pm 1$ without reaching it; every value in between is taken since $f$ is continuous and odd."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "If $f(x) = \\frac{ax + b}{cx - a}$ with $a^2 + bc \\ne 0$, then $f(f(x))$, wherever defined, equals",
+    "options": [
+      "$-x$",
+      "$\\frac{1}{x}$",
+      "$f(x)$",
+      "$x$"
+    ],
+    "answer": 3,
+    "explanation": "Solving $y = \\frac{ax + b}{cx - a}$ for $x$ gives $x(cy - a) = ay + b$, so $x = \\frac{ay + b}{cy - a}$: $f$ is its own inverse and $f(f(x)) = x$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which of the following is an even function?",
+    "options": [
+      "$e^x - x^2$",
+      "$x\\cos x$",
+      "$x^3 + \\sin x$",
+      "$x\\sin x$"
+    ],
+    "answer": 3,
+    "explanation": "$(-x)\\sin(-x) = x\\sin x$, so $x\\sin x$ is even. $x\\cos x$ and $x^3 + \\sin x$ are odd, and $e^x - x^2$ is neither."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The function $f(x) = \\ln\\left(x + \\sqrt{x^2 + 1}\\right)$ is",
+    "options": [
+      "neither even nor odd",
+      "both even and odd",
+      "an even function",
+      "an odd function"
+    ],
+    "answer": 3,
+    "explanation": "$f(-x) = \\ln(\\sqrt{x^2+1} - x) = \\ln\\frac{1}{\\sqrt{x^2+1} + x} = -f(x)$, so $f$ is odd."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "If $f(x) = \\frac{1}{1 - x}$, then $f(f(f(x)))$, wherever it is defined, equals",
+    "options": [
+      "$-x$",
+      "$\\frac{1}{1 - x}$",
+      "$\\frac{x - 1}{x}$",
+      "$x$"
+    ],
+    "answer": 3,
+    "explanation": "$f(f(x)) = \\frac{1}{1 - \\frac{1}{1-x}} = \\frac{x - 1}{x}$, and $f\\left(\\frac{x-1}{x}\\right) = \\frac{1}{1 - \\frac{x-1}{x}} = x$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The graph of $y = f^{-1}(x)$ is the mirror image of the graph of $y = f(x)$ in",
+    "options": [
+      "the line $y = x$",
+      "the origin",
+      "the $x$-axis",
+      "the $y$-axis"
+    ],
+    "answer": 0,
+    "explanation": "If $(a, b)$ lies on $y = f(x)$, then $(b, a)$ lies on $y = f^{-1}(x)$, and swapping coordinates is reflection in $y = x$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The graph of $y = f(x - 2) + 3$ is obtained from the graph of $y = f(x)$ by shifting it",
+    "options": [
+      "2 units left and 3 units up",
+      "3 units right and 2 units up",
+      "2 units right and 3 units down",
+      "2 units right and 3 units up"
+    ],
+    "answer": 3,
+    "explanation": "Replacing $x$ by $x - 2$ moves the graph 2 units to the right, and adding 3 moves it 3 units up."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For any function $f$ defined on $\\mathbb{R}$, the graph of $y = f(|x|)$ is always",
+    "options": [
+      "symmetric about the $y$-axis",
+      "symmetric about the line $y = x$",
+      "symmetric about the $x$-axis",
+      "symmetric about the origin"
+    ],
+    "answer": 0,
+    "explanation": "$f(|-x|) = f(|x|)$, so the function is even; the part for $x \\ge 0$ is kept and mirrored in the $y$-axis."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The fundamental period of $f(x) = \\sin^4 x + \\cos^4 x$ is",
+    "options": [
+      "$2\\pi$",
+      "$\\frac{\\pi}{4}$",
+      "$\\pi$",
+      "$\\frac{\\pi}{2}$"
+    ],
+    "answer": 3,
+    "explanation": "$\\sin^4 x + \\cos^4 x = 1 - \\frac{1}{2}\\sin^2 2x = \\frac{3}{4} + \\frac{1}{4}\\cos 4x$, whose period is $\\frac{2\\pi}{4} = \\frac{\\pi}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The domain of $f(x) = \\log_x (5 - x)$ is",
+    "options": [
+      "$(0, 1) \\cup (1, 5]$",
+      "$(0, 1) \\cup (1, 5)$",
+      "$(0, 5)$",
+      "$(1, 5)$"
+    ],
+    "answer": 1,
+    "explanation": "The base needs $x > 0$ and $x \\ne 1$, and the argument needs $5 - x > 0$, i.e. $x < 5$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The range of $f(x) = \\frac{1}{2 - \\cos 3x}$ is",
+    "options": [
+      "$[1, 3]$",
+      "$[\\frac{1}{3}, 1]$",
+      "$(0, 1]$",
+      "$[-1, 1]$"
+    ],
+    "answer": 1,
+    "explanation": "$\\cos 3x \\in [-1, 1]$, so $2 - \\cos 3x \\in [1, 3]$ and its reciprocal lies in $[\\frac{1}{3}, 1]$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The relation $R$ on $\\mathbb{Z}$ given by $a\\,R\\,b \\iff 5$ divides $a - b$ splits $\\mathbb{Z}$ into how many equivalence classes?",
+    "options": [
+      "$4$",
+      "$5$",
+      "$1$",
+      "infinitely many"
+    ],
+    "answer": 1,
+    "explanation": "Each integer is related exactly to those with the same remainder on division by 5, so the classes are the remainders $0, 1, 2, 3, 4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "On the set of all lines in a plane, the relation 'is perpendicular to' is",
+    "options": [
+      "an equivalence relation",
+      "symmetric but neither reflexive nor transitive",
+      "reflexive and symmetric but not transitive",
+      "transitive but not symmetric"
+    ],
+    "answer": 1,
+    "explanation": "No line is perpendicular to itself; if $l \\perp m$ then $m \\perp l$; and $l \\perp m$, $m \\perp n$ make $l$ parallel to $n$, not perpendicular."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $f(x) = x^2$ and $g(x) = \\sqrt{x}$ for $x \\ge 0$, then $(g \\circ f)(x)$ for every real $x$ equals",
+    "options": [
+      "$-x$",
+      "$x$",
+      "$|x|$",
+      "$x^2$"
+    ],
+    "answer": 2,
+    "explanation": "$(g \\circ f)(x) = \\sqrt{x^2} = |x|$, which differs from $x$ when $x < 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The domain of $f(x) = \\sin^{-1}(2x - 3)$ is",
+    "options": [
+      "$[\\frac{3}{2}, 2]$",
+      "$[1, 3]$",
+      "$[1, 2]$",
+      "$[-1, 1]$"
+    ],
+    "answer": 2,
+    "explanation": "We need $-1 \\le 2x - 3 \\le 1$, i.e. $2 \\le 2x \\le 4$, so $1 \\le x \\le 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The number of real solutions of $|x| = e^{-x}$ is",
+    "options": [
+      "$1$",
+      "$2$",
+      "$3$",
+      "$0$"
+    ],
+    "answer": 0,
+    "explanation": "For $x \\ge 0$, $x = e^{-x}$ has exactly one root since $x - e^{-x}$ increases from $-1$. For $x < 0$, put $t = -x > 0$: $e^{t} > t$ always, so there is no root."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $A$ and $B$ are sets with $A \\cup B = A \\cap B$, then",
+    "options": [
+      "$A \\cap B = \\varnothing$",
+      "$A = B$",
+      "$A$ is a proper subset of $B$",
+      "$B = \\varnothing$"
+    ],
+    "answer": 1,
+    "explanation": "$A \\subseteq A \\cup B = A \\cap B \\subseteq B$ and likewise $B \\subseteq A$, so $A = B$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The range of the fractional part function $f(x) = x - \\lfloor x \\rfloor$ is",
+    "options": [
+      "$(0, 1)$",
+      "$(-1, 1)$",
+      "$[0, 1]$",
+      "$[0, 1)$"
+    ],
+    "answer": 3,
+    "explanation": "Since $\\lfloor x \\rfloor \\le x < \\lfloor x \\rfloor + 1$, the value $x - \\lfloor x \\rfloor$ lies in $[0, 1)$; it is 0 at integers and never reaches 1."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The solution set of $\\lfloor x \\rfloor^2 - 3\\lfloor x \\rfloor + 2 = 0$ is",
+    "options": [
+      "$[1, 2]$",
+      "$[1, 3)$",
+      "$[1, 3]$",
+      "$\\{1, 2\\}$"
+    ],
+    "answer": 1,
+    "explanation": "$(\\lfloor x \\rfloor - 1)(\\lfloor x \\rfloor - 2) = 0$ gives $\\lfloor x \\rfloor = 1$ or $2$, i.e. $1 \\le x < 2$ or $2 \\le x < 3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $f\\left(x + \\frac{1}{x}\\right) = x^2 + \\frac{1}{x^2}$, then $f(x)$ is",
+    "options": [
+      "$x^2 - 2$",
+      "$x^2 - 1$",
+      "$x^2 + 2$",
+      "$x^2$"
+    ],
+    "answer": 0,
+    "explanation": "$x^2 + \\frac{1}{x^2} = \\left(x + \\frac{1}{x}\\right)^2 - 2$, so $f(t) = t^2 - 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $f(x) = \\frac{x - 1}{x + 1}$, then for $x \\ne 0, \\pm 1$, $f\\left(\\frac{1}{x}\\right)$ equals",
+    "options": [
+      "$f(x)$",
+      "$-\\frac{1}{f(x)}$",
+      "$\\frac{1}{f(x)}$",
+      "$-f(x)$"
+    ],
+    "answer": 3,
+    "explanation": "$f\\left(\\frac{1}{x}\\right) = \\frac{\\frac{1}{x} - 1}{\\frac{1}{x} + 1} = \\frac{1 - x}{1 + x} = -f(x)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For which value of $k$ is the function $f : \\mathbb{R} \\to \\mathbb{R}$, $f(x) = x^3 + kx$, NOT one-one?",
+    "options": [
+      "$k = -3$",
+      "$k = 2$",
+      "$k = 0$",
+      "$k = 5$"
+    ],
+    "answer": 0,
+    "explanation": "$f'(x) = 3x^2 + k$. For $k \\ge 0$, $f$ is increasing and one-one; for $k = -3$, $f(0) = f(\\sqrt{3}) = 0$, so it is not one-one."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "If $A$ and $B$ are sets with $A \\cap B = A$, then which of the following must be true?",
+    "options": [
+      "$B \\subseteq A$",
+      "$A \\cap B = \\varnothing$",
+      "$A = B$",
+      "$A \\subseteq B$"
+    ],
+    "answer": 3,
+    "explanation": "$A \\cap B = A$ means every element of $A$ is also in $B$, i.e. $A \\subseteq B$; $B$ may still have extra elements."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The negation of the statement 'All birds can fly' is",
+    "options": [
+      "Some birds can fly",
+      "No bird can fly",
+      "Some birds cannot fly",
+      "All birds cannot fly"
+    ],
+    "answer": 2,
+    "explanation": "The negation of 'for all, P' is 'there exists one for which not P', so it is 'Some birds cannot fly'."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The statement $p \\to q$ is logically equivalent to",
+    "options": [
+      "$\\neg p \\wedge q$",
+      "$q \\to p$",
+      "$\\neg q \\to \\neg p$",
+      "$\\neg p \\to \\neg q$"
+    ],
+    "answer": 2,
+    "explanation": "A conditional and its contrapositive $\\neg q \\to \\neg p$ have the same truth table; the converse and inverse do not."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The negation of $p \\to q$ is logically equivalent to",
+    "options": [
+      "$\\neg p \\vee q$",
+      "$p \\wedge \\neg q$",
+      "$\\neg p \\to \\neg q$",
+      "$\\neg p \\wedge q$"
+    ],
+    "answer": 1,
+    "explanation": "$p \\to q \\equiv \\neg p \\vee q$, and by De Morgan $\\neg(\\neg p \\vee q) \\equiv p \\wedge \\neg q$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which of the following is a tautology?",
+    "options": [
+      "$p \\to \\neg p$",
+      "$(p \\wedge q) \\to p$",
+      "$p \\to (p \\wedge q)$",
+      "$(p \\vee q) \\to p$"
+    ],
+    "answer": 1,
+    "explanation": "Whenever $p \\wedge q$ is true, $p$ is true, so the conditional is never false. The others fail, e.g. $p$ true and $q$ false makes $p \\to (p \\wedge q)$ false."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The statement $p \\to (q \\to p)$ is",
+    "options": [
+      "true only when $p$ and $q$ are both true",
+      "true only when $q$ is true",
+      "a tautology",
+      "a contradiction"
+    ],
+    "answer": 2,
+    "explanation": "If $p$ is true, then $q \\to p$ is true; if $p$ is false, the outer conditional is true. So it is true in every row."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The converse of 'If a triangle is equilateral, then it is isosceles' is",
+    "options": [
+      "If a triangle is not equilateral, then it is not isosceles",
+      "If a triangle is not isosceles, then it is not equilateral",
+      "If a triangle is isosceles, then it is equilateral",
+      "A triangle is equilateral and not isosceles"
+    ],
+    "answer": 2,
+    "explanation": "The converse of $p \\to q$ is $q \\to p$: the hypothesis and conclusion are swapped."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $p$ is false and $q$ is true, which of the following statements is false?",
+    "options": [
+      "$\\neg p \\leftrightarrow q$",
+      "$p \\vee \\neg q$",
+      "$p \\to q$",
+      "$\\neg p \\wedge q$"
+    ],
+    "answer": 1,
+    "explanation": "$p \\vee \\neg q$ is $F \\vee F = F$. The others are $F \\to T = T$, $T \\wedge T = T$ and $T \\leftrightarrow T = T$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The dual of the statement $p \\wedge (q \\vee T)$, where $T$ is a tautology, is",
+    "options": [
+      "$p \\wedge (q \\vee F)$",
+      "$p \\vee (q \\wedge F)$",
+      "$p \\vee (q \\wedge T)$",
+      "$\\neg p \\vee (\\neg q \\wedge F)$"
+    ],
+    "answer": 1,
+    "explanation": "The dual swaps $\\wedge$ with $\\vee$ and $T$ with $F$, leaving the variables unchanged."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which of the following statements about real numbers is always true?",
+    "options": [
+      "The sum of two irrational numbers is irrational",
+      "The sum of a rational number and an irrational number is irrational",
+      "The product of two irrational numbers is irrational",
+      "The product of a non-zero rational number and an irrational number is rational"
+    ],
+    "answer": 1,
+    "explanation": "If $r + s$ were rational with $r$ rational, then $s = (r + s) - r$ would be rational. The others fail, e.g. $\\sqrt{2} \\cdot \\sqrt{2} = 2$ and $\\sqrt{2} + (-\\sqrt{2}) = 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The least upper bound of the set $\\left\\{1 - \\frac{1}{n} : n \\in \\mathbb{N}\\right\\}$ is",
+    "options": [
+      "$\\frac{1}{2}$",
+      "$2$",
+      "$0$",
+      "$1$"
+    ],
+    "answer": 3,
+    "explanation": "Every element is less than 1, and $1 - \\frac{1}{n}$ gets as close to 1 as we like, so no number below 1 is an upper bound."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The supremum of the set $\\left\\{\\frac{(-1)^n}{n} : n \\in \\mathbb{N}\\right\\}$ is",
+    "options": [
+      "$1$",
+      "$\\frac{1}{2}$",
+      "$-1$",
+      "$0$"
+    ],
+    "answer": 1,
+    "explanation": "The elements are $-1, \\frac{1}{2}, -\\frac{1}{3}, \\frac{1}{4}, \\dots$; the positive ones are $\\frac{1}{2}, \\frac{1}{4}, \\dots$, so the largest element, and the supremum, is $\\frac{1}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The inequality $|x - 3| < 2$ describes the interval",
+    "options": [
+      "$[1, 5]$",
+      "$(-1, 5)$",
+      "$(-5, -1)$",
+      "$(1, 5)$"
+    ],
+    "answer": 3,
+    "explanation": "$|x - 3| < 2$ means $-2 < x - 3 < 2$, i.e. $1 < x < 5$: the points within 2 units of 3."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The solution set of $|2x - 1| \\ge 3$ is",
+    "options": [
+      "$(-\\infty, -1] \\cup [2, \\infty)$",
+      "$[-1, 2]$",
+      "$(-\\infty, -2] \\cup [1, \\infty)$",
+      "$(-1, 2)$"
+    ],
+    "answer": 0,
+    "explanation": "$2x - 1 \\ge 3$ gives $x \\ge 2$, and $2x - 1 \\le -3$ gives $x \\le -1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The real number $x$ that satisfies $|x - 2| = |x + 6|$ is",
+    "options": [
+      "$-2$",
+      "$-4$",
+      "$4$",
+      "$2$"
+    ],
+    "answer": 0,
+    "explanation": "$x$ is equally far from $2$ and $-6$ on the number line, so it is their midpoint $\\frac{2 + (-6)}{2} = -2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "How many integers $x$ satisfy $|x - 1| + |x + 3| \\le 6$?",
+    "options": [
+      "$7$",
+      "$9$",
+      "$5$",
+      "$6$"
+    ],
+    "answer": 0,
+    "explanation": "The sum of distances from 1 and $-3$ is at least 4, and equals 6 at $x = -4$ and $x = 2$, so the solutions are $-4 \\le x \\le 2$: the integers $-4, -3, \\dots, 2$, seven in all."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The number of real roots of $|x|^2 - 5|x| + 6 = 0$ is",
+    "options": [
+      "$4$",
+      "$3$",
+      "$2$",
+      "$0$"
+    ],
+    "answer": 0,
+    "explanation": "$(|x| - 2)(|x| - 3) = 0$ gives $|x| = 2$ or $3$, so $x = \\pm 2, \\pm 3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Between any two distinct real numbers there always lies",
+    "options": [
+      "a rational number, but not necessarily an irrational number",
+      "an integer",
+      "an irrational number, but not necessarily a rational number",
+      "both a rational and an irrational number"
+    ],
+    "answer": 3,
+    "explanation": "Both the rationals and the irrationals are dense in $\\mathbb{R}$, so every open interval contains numbers of each kind; an interval such as $(0.1, 0.2)$ holds no integer."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The recurring decimal $0.\\overline{36}$ is equal to",
+    "options": [
+      "$\\frac{9}{25}$",
+      "$\\frac{4}{9}$",
+      "$\\frac{4}{11}$",
+      "$\\frac{3}{11}$"
+    ],
+    "answer": 2,
+    "explanation": "$0.\\overline{36} = \\frac{36}{99} = \\frac{4}{11}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The least upper bound property (every non-empty subset that is bounded above has a least upper bound in the set) fails for",
+    "options": [
+      "$\\mathbb{Q}$",
+      "$\\mathbb{Z}$",
+      "$\\mathbb{N}$",
+      "$\\mathbb{R}$"
+    ],
+    "answer": 0,
+    "explanation": "$\\{x \\in \\mathbb{Q} : x^2 < 2\\}$ is bounded above but its least upper bound $\\sqrt{2}$ is not rational. In $\\mathbb{Z}$ and $\\mathbb{N}$ a bounded-above non-empty set has a largest element."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The negation of the statement '$\\exists x \\in \\mathbb{R}$ such that $x^2 < 0$' is",
+    "options": [
+      "$\\exists x \\in \\mathbb{R}$ such that $x^2 \\ge 0$",
+      "$\\forall x \\in \\mathbb{R}$, $x^2 < 0$",
+      "$\\forall x \\in \\mathbb{R}$, $x^2 \\ge 0$",
+      "$\\exists x \\in \\mathbb{R}$ such that $x^2 > 0$"
+    ],
+    "answer": 2,
+    "explanation": "Negating 'there exists $x$ with P' gives 'for all $x$, not P', and the negation of $x^2 < 0$ is $x^2 \\ge 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which of the following statements is true?",
+    "options": [
+      "$x^2 > x$ for every $x \\in \\mathbb{R}$",
+      "$\\forall x \\in \\mathbb{R}\\ \\exists y \\in \\mathbb{R}$ such that $y > x$",
+      "$\\exists x \\in \\mathbb{R}$ such that $x^2 = -1$",
+      "$\\exists y \\in \\mathbb{R}$ such that $y > x$ for every $x \\in \\mathbb{R}$"
+    ],
+    "answer": 1,
+    "explanation": "For any $x$, the number $y = x + 1$ is larger. No single $y$ beats every real number, $x = \\frac{1}{2}$ gives $x^2 < x$, and no real square is negative."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If the statement $p \\to q$ is false, which of the following is true?",
+    "options": [
+      "$p \\wedge q$",
+      "$(p \\vee q) \\to \\neg q$",
+      "$\\neg p \\vee q$",
+      "$q \\leftrightarrow p$"
+    ],
+    "answer": 1,
+    "explanation": "$p \\to q$ is false only when $p$ is true and $q$ is false. Then $p \\vee q$ is true and $\\neg q$ is true, so $(p \\vee q) \\to \\neg q$ is true; the other three are false."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement is logically equivalent to 'If it rains, then the match is cancelled'?",
+    "options": [
+      "If the match is cancelled, then it rains",
+      "If it does not rain, then the match is not cancelled",
+      "If the match is not cancelled, then it does not rain",
+      "It rains and the match is not cancelled"
+    ],
+    "answer": 2,
+    "explanation": "A conditional is equivalent to its contrapositive: 'not cancelled' implies 'not raining'. The converse and inverse are not equivalent, and the last option is the negation."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Suppose the conditional $p \\to q$ is known to be true and $q$ is known to be false. What can be concluded?",
+    "options": [
+      "$p$ is true",
+      "$p$ is false",
+      "$p$ may be either true or false",
+      "$\\neg p \\to q$ is true"
+    ],
+    "answer": 1,
+    "explanation": "If $p$ were true, $p \\to q$ would force $q$ to be true. Since $q$ is false, $p$ must be false (modus tollens); then $\\neg p \\to q$ is $T \\to F$, which is false."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In the truth table of $(p \\to q) \\wedge (q \\to r)$ with the 8 combinations of $p, q, r$, the statement is true in how many rows?",
+    "options": [
+      "$6$",
+      "$5$",
+      "$3$",
+      "$4$"
+    ],
+    "answer": 3,
+    "explanation": "Both conditionals hold for $(p,q,r) = (T,T,T), (F,T,T), (F,F,T), (F,F,F)$; any row with $p$ true and $q$ false, or $q$ true and $r$ false, fails. That is 4 rows."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For real numbers $a$ and $b$, the equality $|a + b| = |a| + |b|$ holds if and only if",
+    "options": [
+      "$ab \\ge 0$",
+      "$a = b$",
+      "$a = -b$",
+      "$ab \\le 0$"
+    ],
+    "answer": 0,
+    "explanation": "Squaring, $|a + b|^2 = a^2 + 2ab + b^2$ and $(|a| + |b|)^2 = a^2 + 2|ab| + b^2$; these are equal exactly when $ab = |ab|$, i.e. $ab \\ge 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "If $|x - 2| < 1$, then the least upper bound of the values of $|x^2 - 4|$ is",
+    "options": [
+      "$1$",
+      "$3$",
+      "$5$",
+      "$4$"
+    ],
+    "answer": 2,
+    "explanation": "$|x^2 - 4| = |x - 2|\\,|x + 2|$. On $(1, 3)$ this approaches $1 \\times 5 = 5$ as $x \\to 3$ and stays below 5 because $|x-2| < 1$ and $|x+2| < 5$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The solution set of $\\frac{x - 1}{x + 2} \\le 0$ is",
+    "options": [
+      "$[-2, 1]$",
+      "$(-2, 1)$",
+      "$(-2, 1]$",
+      "$(-\\infty, -2) \\cup [1, \\infty)$"
+    ],
+    "answer": 2,
+    "explanation": "The fraction is negative between the critical points $-2$ and $1$, zero at $x = 1$, and undefined at $x = -2$, giving $(-2, 1]$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The number of real solutions of $|x - 1| + |x - 3| = 2$ is",
+    "options": [
+      "infinitely many",
+      "$0$",
+      "$1$",
+      "$2$"
+    ],
+    "answer": 0,
+    "explanation": "The sum of the distances from $x$ to 1 and to 3 equals the distance 2 between them for every $x$ in $[1, 3]$, so every point of that interval is a solution."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The number $\\sqrt{2} + \\sqrt{3}$ is",
+    "options": [
+      "a natural number",
+      "irrational",
+      "an integer",
+      "rational but not an integer"
+    ],
+    "answer": 1,
+    "explanation": "If $\\sqrt{2} + \\sqrt{3} = r$ were rational, then $r^2 = 5 + 2\\sqrt{6}$ would make $\\sqrt{6}$ rational, which it is not."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The statement $p \\wedge q$ is true",
+    "options": [
+      "when exactly one of $p$, $q$ is true",
+      "when at least one of $p$, $q$ is true",
+      "only when both $p$ and $q$ are false",
+      "only when both $p$ and $q$ are true"
+    ],
+    "answer": 3,
+    "explanation": "A conjunction is true only in the single row where both parts are true."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In a proof by mathematical induction of a statement $P(n)$ for all $n \\in \\mathbb{N}$, the first step is to",
+    "options": [
+      "check $P(n)$ for a few large values of $n$",
+      "assume $P(n)$ is true for every $n$",
+      "show that $P(1)$ is true",
+      "prove $P(k + 1)$ without any assumption"
+    ],
+    "answer": 2,
+    "explanation": "Induction needs a base case, $P(1)$, and then the step $P(k) \\Rightarrow P(k+1)$; checking examples proves nothing."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The largest integer that divides $n^3 - n$ for every integer $n \\ge 2$ is",
+    "options": [
+      "$2$",
+      "$3$",
+      "$12$",
+      "$6$"
+    ],
+    "answer": 3,
+    "explanation": "$n^3 - n = (n-1)n(n+1)$ is a product of three consecutive integers, so it is divisible by 6; at $n = 2$ it equals 6, so nothing larger works."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The largest integer that divides $5^{2n} - 1$ for every $n \\in \\mathbb{N}$ is",
+    "options": [
+      "$25$",
+      "$24$",
+      "$48$",
+      "$12$"
+    ],
+    "answer": 1,
+    "explanation": "$5^{2n} - 1 = 25^n - 1$ is divisible by $25 - 1 = 24$; at $n = 1$ it equals 24, so 24 is the largest."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For every $n \\in \\mathbb{N}$, the number $3^{2n+2} - 8n - 9$ is divisible by",
+    "options": [
+      "$81$",
+      "$27$",
+      "$128$",
+      "$64$"
+    ],
+    "answer": 3,
+    "explanation": "At $n = 1$ it is $81 - 17 = 64$ and at $n = 2$ it is $729 - 25 = 704 = 64 \\times 11$; induction using $9^{n+1} = 9 \\cdot 9^n$ shows 64 always divides it, while 128 does not divide 704."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The inequality $2^n > n^2$ is true for all natural numbers $n \\ge$",
+    "options": [
+      "$5$",
+      "$4$",
+      "$3$",
+      "$1$"
+    ],
+    "answer": 0,
+    "explanation": "It fails at $n = 2, 3, 4$ ($4 = 4$, $8 < 9$, $16 = 16$) and holds at $n = 5$ ($32 > 25$); from there induction keeps it true."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The smallest natural number $m$ such that $n! > 2^n$ for every $n \\ge m$ is",
+    "options": [
+      "$4$",
+      "$5$",
+      "$3$",
+      "$2$"
+    ],
+    "answer": 0,
+    "explanation": "$3! = 6 < 8$, but $4! = 24 > 16$, and if $k! > 2^k$ with $k \\ge 4$ then $(k+1)! > (k+1)2^k > 2^{k+1}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For every $n \\in \\mathbb{N}$, the sum $1 \\cdot 1! + 2 \\cdot 2! + 3 \\cdot 3! + \\cdots + n \\cdot n!$ equals",
+    "options": [
+      "$n! - 1$",
+      "$n \\cdot n!$",
+      "$(n + 1)! - 1$",
+      "$(n + 1)!$"
+    ],
+    "answer": 2,
+    "explanation": "$k \\cdot k! = (k + 1)! - k!$, so the sum telescopes to $(n + 1)! - 1! = (n+1)! - 1$; check $n = 1$: $1 = 2 - 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For every $n \\in \\mathbb{N}$, $\\frac{1}{2} + \\frac{2}{2^2} + \\frac{3}{2^3} + \\cdots + \\frac{n}{2^n}$ equals",
+    "options": [
+      "$2 - \\frac{n + 2}{2^n}$",
+      "$2 - \\frac{n + 1}{2^n}$",
+      "$2 - \\frac{n}{2^n}$",
+      "$1 - \\frac{n + 2}{2^{n+1}}$"
+    ],
+    "answer": 0,
+    "explanation": "At $n = 1$: $2 - \\frac{3}{2} = \\frac{1}{2}$, and at $n = 2$: $2 - 1 = 1 = \\frac{1}{2} + \\frac{2}{4}$. Inductively, $2 - \\frac{k+2}{2^k} + \\frac{k+1}{2^{k+1}} = 2 - \\frac{k+3}{2^{k+1}}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Let $P(n)$ be the statement '$n^2 + n + 1$ is even'. Which of the following is correct?",
+    "options": [
+      "$P(n)$ is true for every $n \\in \\mathbb{N}$",
+      "$P(1)$ is true, but $P(k)$ does not imply $P(k+1)$",
+      "$P(k)$ implies $P(k+1)$ for every $k$, but $P(1)$ is false",
+      "$P(n)$ is true only for even $n$"
+    ],
+    "answer": 2,
+    "explanation": "$(k+1)^2 + (k+1) + 1 = (k^2 + k + 1) + 2(k + 1)$ has the same parity, so the step works; but $P(1)$ says 3 is even, so the base fails (in fact $n^2 + n + 1$ is always odd)."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For positive numbers $a$ and $b$, equality holds in $\\frac{a + b}{2} \\ge \\sqrt{ab}$ exactly when",
+    "options": [
+      "$ab = 1$",
+      "$a + b = 1$",
+      "$a = b$",
+      "$a = 2b$"
+    ],
+    "answer": 2,
+    "explanation": "$\\frac{a+b}{2} - \\sqrt{ab} = \\frac{1}{2}(\\sqrt{a} - \\sqrt{b})^2$, which is zero only when $a = b$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The least value of $4x + \\frac{1}{x}$ for $x > 0$ is",
+    "options": [
+      "$\\frac{1}{2}$",
+      "$5$",
+      "$2$",
+      "$4$"
+    ],
+    "answer": 3,
+    "explanation": "By AM-GM, $4x + \\frac{1}{x} \\ge 2\\sqrt{4x \\cdot \\frac{1}{x}} = 4$, with equality when $4x = \\frac{1}{x}$, i.e. $x = \\frac{1}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $a, b, c$ are positive and $a + b + c = 12$, the greatest possible value of $abc$ is",
+    "options": [
+      "$144$",
+      "$64$",
+      "$48$",
+      "$27$"
+    ],
+    "answer": 1,
+    "explanation": "By AM-GM, $\\sqrt[3]{abc} \\le \\frac{12}{3} = 4$, so $abc \\le 64$, reached at $a = b = c = 4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For $x > 1$, the least value of $x + \\frac{1}{x - 1}$ is",
+    "options": [
+      "$3$",
+      "$2$",
+      "$1$",
+      "$4$"
+    ],
+    "answer": 0,
+    "explanation": "$x + \\frac{1}{x-1} = (x - 1) + \\frac{1}{x - 1} + 1 \\ge 2 + 1 = 3$ by AM-GM, with equality at $x = 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The greatest value of $\\frac{x}{x^2 + 4}$ for $x > 0$ is",
+    "options": [
+      "$\\frac{1}{2}$",
+      "$1$",
+      "$\\frac{1}{8}$",
+      "$\\frac{1}{4}$"
+    ],
+    "answer": 3,
+    "explanation": "By AM-GM, $x^2 + 4 \\ge 4x$, so $\\frac{x}{x^2 + 4} \\le \\frac{1}{4}$, with equality at $x = 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $x^2 + y^2 = 1$, the greatest value of $3x + 4y$ is",
+    "options": [
+      "$1$",
+      "$5$",
+      "$7$",
+      "$\\sqrt{7}$"
+    ],
+    "answer": 1,
+    "explanation": "By the Cauchy-Schwarz inequality, $(3x + 4y)^2 \\le (3^2 + 4^2)(x^2 + y^2) = 25$, with equality at $x = \\frac{3}{5}, y = \\frac{4}{5}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "If $a < b$ and $c < 0$, then",
+    "options": [
+      "$ac > bc$",
+      "$a + c > b + c$",
+      "$\\frac{a}{c} < \\frac{b}{c}$",
+      "$ac < bc$"
+    ],
+    "answer": 0,
+    "explanation": "Multiplying or dividing an inequality by a negative number reverses it, so $ac > bc$ (and $\\frac{a}{c} > \\frac{b}{c}$); adding $c$ keeps $a + c < b + c$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "If $0 < a < b$, which of the following is true?",
+    "options": [
+      "$a^2 > b^2$",
+      "$\\sqrt{a} > \\sqrt{b}$",
+      "$-a < -b$",
+      "$\\frac{1}{a} > \\frac{1}{b}$"
+    ],
+    "answer": 3,
+    "explanation": "Dividing $a < b$ by the positive number $ab$ gives $\\frac{1}{b} < \\frac{1}{a}$. Squaring and square roots keep the order for positives, and negation reverses it to $-a > -b$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The expression $x^2 + 2x + k$ is positive for every real $x$ if and only if",
+    "options": [
+      "$k \\ge 1$",
+      "$k > -1$",
+      "$k > 1$",
+      "$k < 1$"
+    ],
+    "answer": 2,
+    "explanation": "$x^2 + 2x + k = (x + 1)^2 + (k - 1)$, whose least value $k - 1$ must be positive. At $k = 1$ the expression is zero at $x = -1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The solution set of $\\frac{x^2 - 9}{x - 1} \\ge 0$ is",
+    "options": [
+      "$(-\\infty, -3] \\cup (1, 3]$",
+      "$[-3, 1) \\cup [3, \\infty)$",
+      "$[-3, 3]$",
+      "$[-3, 1] \\cup [3, \\infty)$"
+    ],
+    "answer": 1,
+    "explanation": "The critical points are $-3, 1, 3$. The fraction is positive on $(-3, 1)$ and $(3, \\infty)$, zero at $\\pm 3$, and undefined at $x = 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Bernoulli's inequality $(1 + x)^n \\ge 1 + nx$, proved by induction on $n \\in \\mathbb{N}$, holds for",
+    "options": [
+      "only $0 < x < 1$",
+      "only $x > 0$",
+      "every real $x \\ge -1$",
+      "every real $x$ and every $n$"
+    ],
+    "answer": 2,
+    "explanation": "The inductive step multiplies by $1 + x$, which must be non-negative, so $x \\ge -1$ is needed; for $x < -1$ it can fail, e.g. $n = 3$, $x = -4$ gives $-27 < -11$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For every $n \\in \\mathbb{N}$, the sum $\\frac{1}{n + 1} + \\frac{1}{n + 2} + \\cdots + \\frac{1}{2n}$ is",
+    "options": [
+      "$\\ge \\frac{1}{2}$",
+      "$= \\frac{1}{2}$",
+      "$\\ge 1$",
+      "$\\le \\frac{1}{3}$"
+    ],
+    "answer": 0,
+    "explanation": "There are $n$ terms and each is at least $\\frac{1}{2n}$, so the sum is at least $\\frac{1}{2}$; at $n = 2$ it is $\\frac{7}{12}$, so it is not always exactly $\\frac{1}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A statement $P(n)$ is true for $n = 1$, and $P(k)$ true implies $P(k + 2)$ true. Then $P(n)$ is certainly true for",
+    "options": [
+      "only $n = 1$",
+      "every natural number",
+      "every even natural number",
+      "every odd natural number"
+    ],
+    "answer": 3,
+    "explanation": "From $P(1)$ we get $P(3)$, then $P(5)$, and so on; nothing reaches the even numbers."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The largest integer that divides $4^n + 15n - 1$ for every $n \\in \\mathbb{N}$ is",
+    "options": [
+      "$3$",
+      "$27$",
+      "$18$",
+      "$9$"
+    ],
+    "answer": 3,
+    "explanation": "At $n = 1$ the value is 18 and at $n = 2$ it is 45; $\\gcd(18, 45) = 9$, and induction shows 9 always divides it."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For two unequal positive numbers, the arithmetic mean (AM), geometric mean (GM) and harmonic mean (HM) satisfy",
+    "options": [
+      "AM $>$ HM $>$ GM",
+      "AM $>$ GM $>$ HM",
+      "GM $>$ AM $>$ HM",
+      "HM $>$ GM $>$ AM"
+    ],
+    "answer": 1,
+    "explanation": "For unequal positives AM $>$ GM by AM-GM, and GM$^2$ = AM $\\times$ HM then gives GM $>$ HM."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "If $x, y, z > 0$ and $xyz = 8$, the least value of $x + 2y + 4z$ is",
+    "options": [
+      "$14$",
+      "$12$",
+      "$6$",
+      "$24$"
+    ],
+    "answer": 1,
+    "explanation": "By AM-GM, $x + 2y + 4z \\ge 3\\sqrt[3]{8xyz} = 3\\sqrt[3]{64} = 12$, with equality at $x = 2y = 4z = 4$, i.e. $x = 4, y = 2, z = 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $a$ and $b$ are positive with $ab = 36$, then the least value of $a + 4b$ is",
+    "options": [
+      "$12$",
+      "$37$",
+      "$24$",
+      "$40$"
+    ],
+    "answer": 2,
+    "explanation": "By AM-GM, $a + 4b \\ge 2\\sqrt{4ab} = 2\\sqrt{144} = 24$, with equality when $a = 4b$, i.e. $a = 12$, $b = 3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Using induction, $\\sqrt{n} < \\frac{1}{\\sqrt{1}} + \\frac{1}{\\sqrt{2}} + \\cdots + \\frac{1}{\\sqrt{n}}$ is true for all natural numbers $n \\ge$",
+    "options": [
+      "$3$",
+      "$1$",
+      "$2$",
+      "$4$"
+    ],
+    "answer": 2,
+    "explanation": "At $n = 1$ both sides equal 1, so the strict inequality fails; at $n = 2$, $1 + 0.707 > 1.414$. Each term $\\frac{1}{\\sqrt{k}} \\ge \\frac{1}{\\sqrt{n}}$ with equality only at $k = n$, so the sum exceeds $n \\cdot \\frac{1}{\\sqrt{n}} = \\sqrt{n}$ for $n \\ge 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The geometric meaning of the inequality $|x - 5| \\le 3$ on the number line is the set of points",
+    "options": [
+      "whose distance from 0 is between 3 and 5",
+      "whose distance from 3 is at most 5",
+      "whose distance from 5 is at most 3",
+      "whose distance from $-5$ is at most 3"
+    ],
+    "answer": 2,
+    "explanation": "$|x - a|$ is the distance between $x$ and $a$, so $|x - 5| \\le 3$ is the closed interval $[2, 8]$ of points within 3 of 5."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The set of values of $m$ for which $x^2 - mx + m + 3 > 0$ for every real $x$ is",
+    "options": [
+      "$(-\\infty, -2) \\cup (6, \\infty)$",
+      "$(-6, 2)$",
+      "$(-2, 6)$",
+      "$[-2, 6]$"
+    ],
+    "answer": 2,
+    "explanation": "The quadratic is always positive when its discriminant is negative: $m^2 - 4(m + 3) < 0$, i.e. $(m - 6)(m + 2) < 0$, so $-2 < m < 6$."
+  }
+]

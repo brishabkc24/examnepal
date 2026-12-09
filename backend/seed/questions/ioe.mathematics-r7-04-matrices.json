@@ -1,0 +1,1442 @@
+[
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "If $A = \\begin{pmatrix} 3 & -2 \\\\ 5 & 1 \\end{pmatrix}$, then $|3A|$ equals",
+    "options": [
+      "$39$",
+      "$13$",
+      "$117$",
+      "$351$"
+    ],
+    "answer": 2,
+    "explanation": "$|A| = 3 + 10 = 13$. For a matrix of order 2, $|3A| = 3^2|A| = 9 \\times 13 = 117$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Let $B = 2A$, where $A$ is a $3 \\times 3$ matrix whose determinant is $-2$. The determinant of the adjoint of $B$ is",
+    "options": [
+      "$32$",
+      "$-128$",
+      "$256$",
+      "$16$"
+    ],
+    "answer": 2,
+    "explanation": "$|B| = 2^3(-2) = -16$, and for order 3 the adjoint has determinant $|B|^2$. So it is $(-16)^2 = 256$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "$A$ is a non-singular matrix of order 3 with $|A| = 4$. The value of $|A^{-1}\\,\\text{adj}\\,A|$ is",
+    "options": [
+      "$\\frac{1}{4}$",
+      "$16$",
+      "$4$",
+      "$64$"
+    ],
+    "answer": 2,
+    "explanation": "$\\text{adj}\\,A = |A|A^{-1} = 4A^{-1}$, so $A^{-1}\\text{adj}\\,A = 4A^{-2}$. Its determinant is $4^3 \\cdot \\frac{1}{16} = 4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Raise $\\begin{pmatrix} 1 & 1 \\\\ 0 & 2 \\end{pmatrix}$ to the third power. The four entries of the result add up to",
+    "options": [
+      "$9$",
+      "$27$",
+      "$15$",
+      "$16$"
+    ],
+    "answer": 3,
+    "explanation": "The square is $\\begin{pmatrix} 1 & 3 \\\\ 0 & 4 \\end{pmatrix}$ and the cube is $\\begin{pmatrix} 1 & 7 \\\\ 0 & 8 \\end{pmatrix}$, whose entries add up to $1 + 7 + 0 + 8 = 16$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The real values of $k$ that make $\\begin{pmatrix} k & 3 \\\\ 2 & k - 5 \\end{pmatrix}$ a singular matrix are",
+    "options": [
+      "$-6$ or $1$",
+      "$6$ or $-1$",
+      "$3$ or $2$",
+      "$5$ only"
+    ],
+    "answer": 1,
+    "explanation": "The determinant must vanish: $k(k - 5) - 6 = k^2 - 5k - 6 = (k - 6)(k + 1) = 0$, so $k = 6$ or $k = -1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which matrix gives the identity matrix when multiplied by $\\begin{pmatrix} 4 & 3 \\\\ 2 & 2 \\end{pmatrix}$?",
+    "options": [
+      "$\\begin{pmatrix} 2 & -3 \\\\ -2 & 4 \\end{pmatrix}$",
+      "$\\begin{pmatrix} 1 & \\frac{3}{2} \\\\ 1 & 2 \\end{pmatrix}$",
+      "$\\begin{pmatrix} 1 & -\\frac{3}{2} \\\\ -1 & 2 \\end{pmatrix}$",
+      "$\\begin{pmatrix} 2 & -\\frac{3}{2} \\\\ -1 & 1 \\end{pmatrix}$"
+    ],
+    "answer": 2,
+    "explanation": "The required matrix is the inverse. The determinant is $8 - 6 = 2$ and the adjoint is $\\begin{pmatrix} 2 & -3 \\\\ -2 & 4 \\end{pmatrix}$, so the inverse is half of it, $\\begin{pmatrix} 1 & -\\frac{3}{2} \\\\ -1 & 2 \\end{pmatrix}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For $A = \\begin{pmatrix} 3 & -2 \\\\ 4 & -1 \\end{pmatrix}$, the inverse can be written as $A^{-1} = pA + qI$, where $I$ is the unit matrix. Then $(p, q)$ is",
+    "options": [
+      "$\\left(\\frac{1}{5}, -\\frac{2}{5}\\right)$",
+      "$\\left(-\\frac{1}{5}, \\frac{3}{5}\\right)$",
+      "$\\left(-\\frac{2}{5}, \\frac{1}{5}\\right)$",
+      "$\\left(-\\frac{1}{5}, \\frac{2}{5}\\right)$"
+    ],
+    "answer": 3,
+    "explanation": "Trace $= 2$ and $|A| = -3 + 8 = 5$, so $A^2 - 2A + 5I = O$. Multiplying by $A^{-1}$: $A - 2I + 5A^{-1} = O$, giving $A^{-1} = -\\frac{1}{5}A + \\frac{2}{5}I$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The rows of a $3 \\times 3$ array are the squares $1, 4, 9$; then $4, 9, 16$; then $9, 16, 25$. Its determinant is",
+    "options": [
+      "$0$",
+      "$8$",
+      "$-8$",
+      "$-16$"
+    ],
+    "answer": 2,
+    "explanation": "$C_3 \\to C_3 - C_2$ and $C_2 \\to C_2 - C_1$ give columns $(3, 5, 7)$ and $(5, 7, 9)$; then $C_3 \\to C_3 - C_2$ leaves $(2, 2, 2)$. Expanding gives $-8$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The sum of all the roots of the equation $\\begin{vmatrix} x & 2 & 3 \\\\ x & x & 3 \\\\ x & x & x \\end{vmatrix} = 0$ is",
+    "options": [
+      "$6$",
+      "$5$",
+      "$3$",
+      "$8$"
+    ],
+    "answer": 1,
+    "explanation": "$R_3 \\to R_3 - R_2$ and $R_2 \\to R_2 - R_1$ make the determinant triangular: $x(x - 2)(x - 3)$. The roots $0, 2, 3$ add up to $5$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A determinant has first row $(1, 1, 1)$, second row $(2, 3, 5)$ and third row made of the squares of the second row. Its value is",
+    "options": [
+      "$6$",
+      "$-6$",
+      "$12$",
+      "$30$"
+    ],
+    "answer": 0,
+    "explanation": "This is a Vandermonde determinant in $2, 3, 5$, equal to $(3 - 2)(5 - 2)(5 - 3) = 1 \\cdot 3 \\cdot 2 = 6$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A $3 \\times 3$ matrix has every off-diagonal entry equal to 1 and diagonal entries 2, 3 and 4. Its determinant is",
+    "options": [
+      "$17$",
+      "$24$",
+      "$11$",
+      "$23$"
+    ],
+    "answer": 0,
+    "explanation": "Expanding along the first row: $2(12 - 1) - 1(4 - 1) + 1(1 - 3) = 22 - 3 - 2 = 17$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A triangle with corners $(2, 1)$, $(5, -2)$ and $(k, 4)$ encloses 9 square units. The possible values of $k$ are",
+    "options": [
+      "$-5$ or $7$",
+      "$5$ only",
+      "$3$ or $-9$",
+      "$5$ or $-7$"
+    ],
+    "answer": 3,
+    "explanation": "Area $= \\frac{1}{2}|2(-2 - 4) + 5(4 - 1) + k(1 + 2)| = \\frac{1}{2}|3 + 3k| = 9$, so $3 + 3k = \\pm 18$, giving $k = 5$ or $k = -7$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The point $(k, 3)$ lies on the straight line through $(3, -1)$ and $(-3, -5)$. Using a determinant, $k$ equals",
+    "options": [
+      "$9$",
+      "$6$",
+      "$-9$",
+      "$3$"
+    ],
+    "answer": 0,
+    "explanation": "The three points are collinear, so $\\begin{vmatrix} 3 & -1 & 1 \\\\ k & 3 & 1 \\\\ -3 & -5 & 1 \\end{vmatrix} = 0$, which expands to $36 - 4k = 0$, giving $k = 9$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In the matrix $\\begin{pmatrix} 2 & -1 & 4 \\\\ 0 & 3 & 5 \\\\ 1 & 6 & -2 \\end{pmatrix}$, the cofactor of the element 5 is",
+    "options": [
+      "$-13$",
+      "$13$",
+      "$-11$",
+      "$11$"
+    ],
+    "answer": 0,
+    "explanation": "The element 5 is in row 2, column 3, so its cofactor is $(-1)^{2+3}\\begin{vmatrix} 2 & -1 \\\\ 1 & 6 \\end{vmatrix} = -(12 + 1) = -13$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For $A = \\begin{pmatrix} 2 & -1 & 4 \\\\ 3 & 0 & 5 \\\\ 1 & 6 & -2 \\end{pmatrix}$, let $C_{ij}$ be the cofactor of $a_{ij}$. The value of $a_{11}C_{21} + a_{12}C_{22} + a_{13}C_{23}$ is",
+    "options": [
+      "$1$",
+      "$0$",
+      "$-1$",
+      "$3$"
+    ],
+    "answer": 1,
+    "explanation": "Elements of one row multiplied by the cofactors of a different row always add up to $0$: the sum is the determinant with two equal rows."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "$A$ is a skew-symmetric matrix of order 3. The value of $|A^2 + A^TA|$ is",
+    "options": [
+      "$1$",
+      "$-1$",
+      "$0$",
+      "$2$"
+    ],
+    "answer": 2,
+    "explanation": "$A^T = -A$, so $A^TA = -A^2$ and $A^2 + A^TA = O$, whose determinant is $0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For $A = \\begin{pmatrix} 1 & 0 \\\\ 2 & 1 \\end{pmatrix}$, the element in the second row and first column of $A^{25}$ is",
+    "options": [
+      "$2^{25}$",
+      "$50$",
+      "$25$",
+      "$52$"
+    ],
+    "answer": 1,
+    "explanation": "$A^2 = \\begin{pmatrix} 1 & 0 \\\\ 4 & 1 \\end{pmatrix}$, and by induction $A^n = \\begin{pmatrix} 1 & 0 \\\\ 2n & 1 \\end{pmatrix}$. For $n = 25$ the element is $50$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For $A = \\begin{pmatrix} 2 & 2 \\\\ 2 & 2 \\end{pmatrix}$, each element of $A^5$ equals",
+    "options": [
+      "$32$",
+      "$512$",
+      "$1024$",
+      "$256$"
+    ],
+    "answer": 1,
+    "explanation": "$A^2 = 4A$, so $A^n = 4^{n-1}A$. Then $A^5 = 4^4 A = 256A$, and each element is $256 \\times 2 = 512$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Two square matrices $A$ and $B$ of the same order satisfy $AB = A$ and $BA = B$. Which of these must then hold?",
+    "options": [
+      "$A^2 = A$",
+      "$A^2 = B$",
+      "$A^2 = I$",
+      "$A^2 = O$"
+    ],
+    "answer": 0,
+    "explanation": "$A^2 = (AB)A = A(BA) = AB = A$, using $AB = A$, then $BA = B$, then $AB = A$ again."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "$A$ is a square matrix with $A^2 = I$, the unit matrix. Then $(A + I)^3 - 7A$ equals",
+    "options": [
+      "$4I - 3A$",
+      "$I - 3A$",
+      "$8I - 7A$",
+      "$4I + 3A$"
+    ],
+    "answer": 0,
+    "explanation": "$(A + I)^2 = A^2 + 2A + I = 2(A + I)$, so $(A + I)^3 = 2(A + I)^2 = 4(A + I)$. Then $4A + 4I - 7A = 4I - 3A$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A $2 \\times 2$ matrix $A$ has trace 7 and determinant 10. With $I$ the unit matrix, $A^2 - 7A$ equals",
+    "options": [
+      "$10I$",
+      "$7I$",
+      "$O$",
+      "$-10I$"
+    ],
+    "answer": 3,
+    "explanation": "Every $2 \\times 2$ matrix satisfies $A^2 - (\\text{trace})A + |A|I = O$, so $A^2 - 7A = -10I$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A $2 \\times 2$ matrix $A$ has trace 5 and determinant 6. The trace of $A^2$ is",
+    "options": [
+      "$25$",
+      "$19$",
+      "$36$",
+      "$13$"
+    ],
+    "answer": 3,
+    "explanation": "$A^2 = 5A - 6I$, so trace$(A^2) = 5 \\times 5 - 6 \\times 2 = 13$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For a $4 \\times 4$ matrix $A$ with determinant 3, the product of $A$ and its adjoint has determinant",
+    "options": [
+      "$81$",
+      "$27$",
+      "$9$",
+      "$12$"
+    ],
+    "answer": 0,
+    "explanation": "$A(\\text{adj}\\,A) = |A|I = 3I$ of order 4, whose determinant is $3^4 = 81$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Starting from a $3 \\times 3$ matrix whose determinant is 5, the adjoint is taken twice in a row. The determinant of the final matrix is",
+    "options": [
+      "$125$",
+      "$625$",
+      "$25$",
+      "$3125$"
+    ],
+    "answer": 1,
+    "explanation": "The first adjoint has determinant $5^{2} = 25$, and the adjoint of that has determinant $25^2 = 625$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "It is given that $\\begin{vmatrix} a & b & c \\\\ p & q & r \\\\ x & y & z \\end{vmatrix} = 6$. The value of $\\begin{vmatrix} 3x & 3y & 3z \\\\ p & q & r \\\\ a + 2p & b + 2q & c + 2r \\end{vmatrix}$ is",
+    "options": [
+      "$18$",
+      "$-36$",
+      "$-18$",
+      "$36$"
+    ],
+    "answer": 2,
+    "explanation": "Adding $2R_2$ to a row does not change the value, the factor 3 multiplies it by 3, and the first and third rows are interchanged, so the value is $-3 \\times 6 = -18$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The non-zero root of $\\begin{vmatrix} x + 2 & 2 & 2 \\\\ 2 & x + 2 & 2 \\\\ 2 & 2 & x + 2 \\end{vmatrix} = 0$ is",
+    "options": [
+      "$6$",
+      "$-2$",
+      "$2$",
+      "$-6$"
+    ],
+    "answer": 3,
+    "explanation": "$C_1 \\to C_1 + C_2 + C_3$ takes out $x + 6$, and then subtracting $R_1$ from the other rows leaves $(x + 6)x^2$. The non-zero root is $-6$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "$A$ and $B$ are square matrices of order 3 with $|A| = 2$ and $|B| = -3$. The value of $|2AB^{-1}|$ is",
+    "options": [
+      "$\\frac{16}{3}$",
+      "$-\\frac{16}{3}$",
+      "$-\\frac{4}{3}$",
+      "$-\\frac{8}{3}$"
+    ],
+    "answer": 1,
+    "explanation": "$|2AB^{-1}| = 2^3 |A| \\cdot \\frac{1}{|B|} = 8 \\times 2 \\times \\left(-\\frac{1}{3}\\right) = -\\frac{16}{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A scalar matrix $A = kI$ of order 3, with $k$ real, has $|A| = 64$. The value of $k$ is",
+    "options": [
+      "$\\frac{64}{3}$",
+      "$8$",
+      "$4$",
+      "$16$"
+    ],
+    "answer": 2,
+    "explanation": "$|kI| = k^3 = 64$ for order 3, so $k = 4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For what value of $x$ is $\\begin{pmatrix} 2 & x + 1 \\\\ 3x - 5 & 4 \\end{pmatrix}$ equal to its own transpose?",
+    "options": [
+      "$2$",
+      "$-3$",
+      "$1$",
+      "$3$"
+    ],
+    "answer": 3,
+    "explanation": "Equal to its transpose means the off-diagonal entries match: $x + 1 = 3x - 5$, so $x = 3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The transpose of $\\begin{pmatrix} 0 & a & 3 \\\\ 2 & 0 & b \\\\ c & -4 & 0 \\end{pmatrix}$ equals its negative. Then $a + b + c$ equals",
+    "options": [
+      "$1$",
+      "$9$",
+      "$-9$",
+      "$-1$"
+    ],
+    "answer": 3,
+    "explanation": "$A^T = -A$ means $a_{ij} = -a_{ji}$: $a = -2$, $b = 4$ and $c = -3$, so $a + b + c = -1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For $A = \\begin{pmatrix} 1 & 2 \\\\ 0 & -1 \\end{pmatrix}$ and $B = \\begin{pmatrix} 3 & 1 \\\\ 2 & 4 \\end{pmatrix}$, the element in the first row and second column of $(AB)^T$ is",
+    "options": [
+      "$9$",
+      "$-2$",
+      "$7$",
+      "$-4$"
+    ],
+    "answer": 1,
+    "explanation": "$AB = \\begin{pmatrix} 7 & 9 \\\\ -2 & -4 \\end{pmatrix}$. The $(1, 2)$ element of $(AB)^T$ is the $(2, 1)$ element of $AB$, which is $-2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For $A = \\begin{pmatrix} \\cos\\theta & -\\sin\\theta \\\\ \\sin\\theta & \\cos\\theta \\end{pmatrix}$ with $\\theta = \\frac{3\\pi}{4}$, the smallest positive integer $n$ with $A^n = I$ is",
+    "options": [
+      "$4$",
+      "$3$",
+      "$6$",
+      "$8$"
+    ],
+    "answer": 3,
+    "explanation": "$A^n$ is the same matrix with angle $n\\theta$, so we need $\\frac{3n\\pi}{4}$ to be a multiple of $2\\pi$, that is $3n$ a multiple of 8. The least such $n$ is $8$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For $A = \\begin{pmatrix} 3 & 1 \\\\ -1 & 2 \\end{pmatrix}$ and the unit matrix $I$, $A^2 - 5A + kI = O$ when $k$ equals",
+    "options": [
+      "$-7$",
+      "$7$",
+      "$5$",
+      "$1$"
+    ],
+    "answer": 1,
+    "explanation": "$A^2 = \\begin{pmatrix} 8 & 5 \\\\ -5 & 3 \\end{pmatrix}$, and $A^2 - 5A = \\begin{pmatrix} -7 & 0 \\\\ 0 & -7 \\end{pmatrix} = -7I$. So $k = 7$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Pre-multiplying an unknown $2 \\times 2$ matrix $X$ by $\\begin{pmatrix} 2 & 1 \\\\ 5 & 3 \\end{pmatrix}$ gives $\\begin{pmatrix} 4 & -1 \\\\ 11 & 2 \\end{pmatrix}$. Then $X$ is",
+    "options": [
+      "$\\begin{pmatrix} 2 & 9 \\\\ 1 & -5 \\end{pmatrix}$",
+      "$\\begin{pmatrix} 1 & -5 \\\\ 2 & 9 \\end{pmatrix}$",
+      "$\\begin{pmatrix} 1 & 2 \\\\ -5 & 9 \\end{pmatrix}$",
+      "$\\begin{pmatrix} 23 & -5 \\\\ -42 & 9 \\end{pmatrix}$"
+    ],
+    "answer": 1,
+    "explanation": "The given matrix has determinant 1 and inverse $\\begin{pmatrix} 3 & -1 \\\\ -5 & 2 \\end{pmatrix}$, so $X = \\begin{pmatrix} 3 & -1 \\\\ -5 & 2 \\end{pmatrix}\\begin{pmatrix} 4 & -1 \\\\ 11 & 2 \\end{pmatrix} = \\begin{pmatrix} 1 & -5 \\\\ 2 & 9 \\end{pmatrix}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The matrix $\\frac{1}{3}\\begin{pmatrix} 1 & 2 & 2 \\\\ 2 & 1 & -2 \\\\ k & 2 & -1 \\end{pmatrix}$ is orthogonal ($AA^T = I$). The value of $k$ is",
+    "options": [
+      "$2$",
+      "$-1$",
+      "$-2$",
+      "$1$"
+    ],
+    "answer": 2,
+    "explanation": "The rows must be perpendicular. Row 3 with row 1: $k + 4 - 2 = 0$, so $k = -2$; then row 3 with row 2 gives $-4 + 2 + 2 = 0$ and its length is $\\frac{1}{3}\\sqrt{9} = 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For any real numbers $a$ and $b$, the matrix $A = \\begin{pmatrix} 1 & 0 & 0 \\\\ 0 & 1 & 0 \\\\ a & b & -1 \\end{pmatrix}$ satisfies",
+    "options": [
+      "$A^2 = A$",
+      "$A^2 = O$",
+      "$A^2 = -I$",
+      "$A^2 = I$"
+    ],
+    "answer": 3,
+    "explanation": "The third row of $A^2$ is $(a - a,\\ b - b,\\ 1) = (0, 0, 1)$ and the first two rows stay those of $I$, so $A^2 = I$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The sum of the diagonal elements of the inverse of $\\begin{pmatrix} 2 & 0 & 0 \\\\ 0 & -3 & 0 \\\\ 0 & 0 & \\frac{1}{2} \\end{pmatrix}$ is",
+    "options": [
+      "$\\frac{13}{6}$",
+      "$-\\frac{1}{2}$",
+      "$\\frac{7}{6}$",
+      "$\\frac{3}{2}$"
+    ],
+    "answer": 0,
+    "explanation": "The inverse of a diagonal matrix has the reciprocals on its diagonal: $\\frac{1}{2} - \\frac{1}{3} + 2 = \\frac{13}{6}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Find the determinant of the inverse of the upper triangular matrix $\\begin{pmatrix} 1 & 2 & 3 \\\\ 0 & 4 & 5 \\\\ 0 & 0 & 6 \\end{pmatrix}$.",
+    "options": [
+      "$24$",
+      "$\\frac{1}{24}$",
+      "$\\frac{1}{11}$",
+      "$-\\frac{1}{24}$"
+    ],
+    "answer": 1,
+    "explanation": "A triangular matrix has determinant equal to the product of its diagonal, $1 \\cdot 4 \\cdot 6 = 24$, and the inverse has the reciprocal, $\\frac{1}{24}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Subtract the transpose of $\\begin{pmatrix} 1 & -1 \\\\ 2 & 3 \\end{pmatrix}$ from the matrix itself. The result is",
+    "options": [
+      "$\\begin{pmatrix} 0 & 3 \\\\ -3 & 0 \\end{pmatrix}$",
+      "$\\begin{pmatrix} 0 & -3 \\\\ 3 & 0 \\end{pmatrix}$",
+      "$\\begin{pmatrix} 2 & 1 \\\\ 1 & 6 \\end{pmatrix}$",
+      "$\\begin{pmatrix} 0 & -1 \\\\ 1 & 0 \\end{pmatrix}$"
+    ],
+    "answer": 1,
+    "explanation": "The transpose is $\\begin{pmatrix} 1 & 2 \\\\ -1 & 3 \\end{pmatrix}$, and the difference is $\\begin{pmatrix} 0 & -3 \\\\ 3 & 0 \\end{pmatrix}$, a skew-symmetric matrix."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For $A = \\begin{pmatrix} 1 & 2 & -1 \\\\ 0 & 3 & 4 \\\\ 2 & 1 & 0 \\end{pmatrix}$, the value of $|\\text{adj}\\,A|$ is",
+    "options": [
+      "$18$",
+      "$5832$",
+      "$324$",
+      "$-18$"
+    ],
+    "answer": 2,
+    "explanation": "$|A| = 1(0 - 4) - 2(0 - 8) - 1(0 - 6) = -4 + 16 + 6 = 18$. For order 3, $|\\text{adj}\\,A| = |A|^2 = 324$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "System of Linear Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The system $3x - 2y = 7$, $5x + 4y = 19$ is solved by Cramer's rule. The determinant $D_x$ equals",
+    "options": [
+      "$22$",
+      "$66$",
+      "$-66$",
+      "$3$"
+    ],
+    "answer": 1,
+    "explanation": "$D_x$ replaces the $x$-column by the constants: $\\begin{vmatrix} 7 & -2 \\\\ 19 & 4 \\end{vmatrix} = 28 + 38 = 66$, and with $D = 22$ this gives $x = 3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "System of Linear Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The system $kx + 2y = 5$, $3x + (k - 1)y = 7$ has no solution when $k$ is",
+    "options": [
+      "$-3$ or $2$",
+      "$3$ only",
+      "$3$ or $-2$",
+      "$-2$ only"
+    ],
+    "answer": 2,
+    "explanation": "$D = k(k - 1) - 6 = (k - 3)(k + 2) = 0$ gives $k = 3$ or $-2$. For $k = 3$ the equations are $3x + 2y = 5$ and $3x + 2y = 7$; for $k = -2$ they are $-2x + 2y = 5$ and $3x - 3y = 7$; both pairs are parallel lines."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "System of Linear Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The system $2x + 3y = 5$, $6x + ky = m$ has infinitely many solutions. The value of $k + m$ is",
+    "options": [
+      "$15$",
+      "$24$",
+      "$9$",
+      "$20$"
+    ],
+    "answer": 1,
+    "explanation": "The second equation must be 3 times the first, so $k = 9$ and $m = 15$, and $k + m = 24$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "System of Linear Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The system $x + 2y + z = 0$, $2x - y + kz = 0$, $x + y + 3z = 0$ has a non-zero solution when $k$ equals",
+    "options": [
+      "$-12$",
+      "$6$",
+      "$4$",
+      "$12$"
+    ],
+    "answer": 3,
+    "explanation": "A non-trivial solution needs $D = 1(-3 - k) - 2(6 - k) + 1(2 + 1) = k - 12 = 0$, so $k = 12$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "System of Linear Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The system $x + y + z = 4$, $x + 3y + 2z = 9$, $x + 5y + \\lambda z = \\mu$ has infinitely many solutions when $(\\lambda, \\mu)$ is",
+    "options": [
+      "$(3, 10)$",
+      "$(2, 14)$",
+      "$(3, 14)$",
+      "$(1, 9)$"
+    ],
+    "answer": 2,
+    "explanation": "Subtracting the first equation: $2y + z = 5$ and $4y + (\\lambda - 1)z = \\mu - 4$. These are the same equation when $\\lambda - 1 = 2$ and $\\mu - 4 = 10$, so $\\lambda = 3$, $\\mu = 14$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "System of Linear Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Using the inverse of the coefficient matrix, the solution of $2x + y = 7$, $5x + 3y = 18$ is",
+    "options": [
+      "$x = 3,\\ y = 1$",
+      "$x = 1,\\ y = 3$",
+      "$x = 4,\\ y = -1$",
+      "$x = 2,\\ y = 3$"
+    ],
+    "answer": 0,
+    "explanation": "$|A| = 1$ and $A^{-1} = \\begin{pmatrix} 3 & -1 \\\\ -5 & 2 \\end{pmatrix}$, so $x = 3(7) - 18 = 3$ and $y = -5(7) + 2(18) = 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "System of Linear Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The solution of $x + y + z = 9$, $2x - y + z = 5$, $x + 2y - z = 4$ has $z$ equal to",
+    "options": [
+      "$3$",
+      "$2$",
+      "$5$",
+      "$4$"
+    ],
+    "answer": 3,
+    "explanation": "Adding the first and third equations: $2x + 3y = 13$; adding the second and third: $3x + y = 9$. These give $x = 2$, $y = 3$, and then $z = 9 - 5 = 4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "System of Linear Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For the system $2x + y - z = -3$, $x - y + 2z = 9$, $3x + 2y + z = 2$, solved by Cramer's rule, the determinant $D_y$ equals",
+    "options": [
+      "$20$",
+      "$-20$",
+      "$-10$",
+      "$10$"
+    ],
+    "answer": 0,
+    "explanation": "$D = \\begin{vmatrix} 2 & 1 & -1 \\\\ 1 & -1 & 2 \\\\ 3 & 2 & 1 \\end{vmatrix} = -10$ and the solution is $(1, -2, 3)$. Since $y = \\frac{D_y}{D}$, $D_y = (-2)(-10) = 20$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "System of Linear Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A homogeneous system $AX = O$ of three equations in three unknowns has $|A| \\ne 0$. The system has",
+    "options": [
+      "infinitely many solutions",
+      "no solution",
+      "only the zero solution",
+      "exactly two solutions"
+    ],
+    "answer": 2,
+    "explanation": "With $|A| \\ne 0$, $A^{-1}$ exists and $X = A^{-1}O = O$, so the trivial solution is the only one."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "System of Linear Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For the system $AX = B$ with $A$ a square matrix, $|A| = 0$ and $(\\text{adj}\\,A)B \\ne O$. The system",
+    "options": [
+      "has a unique solution",
+      "has no solution",
+      "has infinitely many solutions",
+      "has only the zero solution"
+    ],
+    "answer": 1,
+    "explanation": "If a solution $X$ existed, then $(\\text{adj}\\,A)B = (\\text{adj}\\,A)AX = |A|X = O$, a contradiction. So the system is inconsistent."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "System of Linear Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The system $kx + 2y + 2z = 0$, $2x + ky + 2z = 0$, $2x + 2y + kz = 0$ has non-zero solutions when $k$ is",
+    "options": [
+      "$2$ or $-4$",
+      "$-2$ or $4$",
+      "$2$ only",
+      "$1$ or $-2$"
+    ],
+    "answer": 0,
+    "explanation": "$D = (k + 4)(k - 2)^2$, found by adding all columns to the first and taking out $k + 4$. $D = 0$ gives $k = 2$ or $k = -4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "System of Linear Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two pens, three pencils and one eraser cost Rs. 31; one pen, two pencils and two erasers cost Rs. 22; three pens, one pencil and two erasers cost Rs. 34. The price of one eraser is",
+    "options": [
+      "Rs. 4",
+      "Rs. 8",
+      "Rs. 3",
+      "Rs. 5"
+    ],
+    "answer": 2,
+    "explanation": "With pen $p$, pencil $q$ and eraser $e$, solving $2p + 3q + e = 31$, $p + 2q + 2e = 22$, $3p + q + 2e = 34$ gives $p = 8$, $q = 4$, $e = 3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "System of Linear Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Back substitution in $x + 2y - z = 3$, $3y + 2z = 13$, $4z = 8$ gives $x$ equal to",
+    "options": [
+      "$-1$",
+      "$1$",
+      "$3$",
+      "$5$"
+    ],
+    "answer": 0,
+    "explanation": "$z = 2$, then $3y = 13 - 4$ gives $y = 3$, and $x = 3 - 6 + 2 = -1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "System of Linear Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The coefficient matrix of a system of three equations has inverse $\\begin{pmatrix} 2 & 0 & -1 \\\\ 1 & 1 & 0 \\\\ 0 & -1 & 1 \\end{pmatrix}$, and the column of constants is $\\begin{pmatrix} 3 \\\\ 1 \\\\ 4 \\end{pmatrix}$. The solution $(x, y, z)$ is",
+    "options": [
+      "$(3, 1, 4)$",
+      "$(4, 2, 3)$",
+      "$(2, 4, 3)$",
+      "$(10, 4, 3)$"
+    ],
+    "answer": 2,
+    "explanation": "$X = A^{-1}B$: $x = 6 + 0 - 4 = 2$, $y = 3 + 1 + 0 = 4$, $z = 0 - 1 + 4 = 3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "System of Linear Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The system $x - 3y = 2$, $-2x + 6y = k$ has at least one solution only when $k$ equals",
+    "options": [
+      "$4$",
+      "$2$",
+      "$-4$",
+      "$-2$"
+    ],
+    "answer": 2,
+    "explanation": "The left side of the second equation is $-2$ times the first, so the right side must be $-2 \\times 2 = -4$; otherwise the lines are parallel."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "System of Linear Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The lines $2x + y = 5$, $x - y = 1$ and $kx + 3y = 9$ pass through one point. The value of $k$ is",
+    "options": [
+      "$2$",
+      "$3$",
+      "$-3$",
+      "$6$"
+    ],
+    "answer": 1,
+    "explanation": "The first two lines meet at $(2, 1)$. Putting it in the third: $2k + 3 = 9$, so $k = 3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "System of Linear Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For which value of $k$ does the system $x - y + z = 2$, $2x + y - z = 1$, $x + 2y + kz = 3$ have no solution?",
+    "options": [
+      "$-2$",
+      "$2$",
+      "$-3$",
+      "$3$"
+    ],
+    "answer": 0,
+    "explanation": "$D = 3k + 6 = 0$ at $k = -2$. Then adding the first two equations gives $x = 1$ and $y - z = -1$, but the third gives $y - z = 1$, a contradiction."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "System of Linear Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "If $\\begin{pmatrix} x + y & 2 \\\\ 5 & x - y \\end{pmatrix} = \\begin{pmatrix} 6 & 2 \\\\ 5 & 2 \\end{pmatrix}$, then $xy$ equals",
+    "options": [
+      "$6$",
+      "$4$",
+      "$8$",
+      "$12$"
+    ],
+    "answer": 2,
+    "explanation": "Equal matrices have equal elements: $x + y = 6$ and $x - y = 2$, so $x = 4$, $y = 2$ and $xy = 8$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "System of Linear Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Cramer's rule cannot be used for the system $4x - 3y = 1$, $2x + ky = 3$ when $k$ equals",
+    "options": [
+      "$\\frac{3}{2}$",
+      "$-\\frac{2}{3}$",
+      "$-6$",
+      "$-\\frac{3}{2}$"
+    ],
+    "answer": 3,
+    "explanation": "Cramer's rule needs $D \\ne 0$. Here $D = 4k + 6 = 0$ at $k = -\\frac{3}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "System of Linear Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The digits of a three-digit number add up to 14, the middle digit is the sum of the other two, and reversing the digits increases the number by 297. The number is",
+    "options": [
+      "$275$",
+      "$572$",
+      "$374$",
+      "$176$"
+    ],
+    "answer": 0,
+    "explanation": "With digits $a, b, c$: $a + b + c = 14$ and $b = a + c$ give $b = 7$, $a + c = 7$; reversing gives $99(c - a) = 297$, so $c - a = 3$. Thus $a = 2$, $c = 5$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "System of Linear Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Rs. 10,000 is split between two schemes paying 8% and 10% simple interest a year. The total interest for one year is Rs. 880. The amount put in the 10% scheme is",
+    "options": [
+      "Rs. 6,000",
+      "Rs. 4,400",
+      "Rs. 8,800",
+      "Rs. 4,000"
+    ],
+    "answer": 3,
+    "explanation": "$x + y = 10000$ and $0.08x + 0.10y = 880$. Subtracting $0.08$ times the first: $0.02y = 80$, so $y = 4000$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "System of Linear Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The equations $x + 2y - z = 0$ and $3x - y + 2z = 0$ have non-zero solutions with $x : y : z$ equal to",
+    "options": [
+      "$3 : 5 : 7$",
+      "$-3 : -5 : 7$",
+      "$5 : -3 : -7$",
+      "$3 : -5 : -7$"
+    ],
+    "answer": 3,
+    "explanation": "By cross-multiplication, $x : y : z = (4 - 1) : (-3 - 2) : (-1 - 6) = 3 : -5 : -7$. Check: $3 - 10 + 7 = 0$ and $9 + 5 - 14 = 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "System of Linear Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The solution of $x + y = 5$, $y + z = 7$, $z + x = 8$ has $y$ equal to",
+    "options": [
+      "$2$",
+      "$3$",
+      "$5$",
+      "$10$"
+    ],
+    "answer": 0,
+    "explanation": "Adding all three: $2(x + y + z) = 20$, so $x + y + z = 10$ and $y = 10 - (z + x) = 10 - 8 = 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "System of Linear Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For $A = \\begin{pmatrix} 1 & 2 & 0 \\\\ 0 & 1 & 3 \\\\ 0 & 0 & 1 \\end{pmatrix}$ and $B = \\begin{pmatrix} 5 \\\\ 7 \\\\ 2 \\end{pmatrix}$, the solution of $AX = B$ has $x + y + z$ equal to",
+    "options": [
+      "$6$",
+      "$14$",
+      "$8$",
+      "$5$"
+    ],
+    "answer": 0,
+    "explanation": "The equations are $x + 2y = 5$, $y + 3z = 7$, $z = 2$. So $y = 1$, $x = 3$ and $x + y + z = 6$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "System of Linear Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For a system of three equations solved by Cramer's rule, $D = 5$, $D_x = 10$, $D_y = -15$ and $D_z = 20$. The value of $x + y + z$ is",
+    "options": [
+      "$3$",
+      "$15$",
+      "$1$",
+      "$-3$"
+    ],
+    "answer": 0,
+    "explanation": "$x = \\frac{10}{5} = 2$, $y = \\frac{-15}{5} = -3$, $z = \\frac{20}{5} = 4$, so $x + y + z = 3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "System of Linear Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The system $x + ky = 1$, $kx + y = 1$ has infinitely many solutions when $k$ equals",
+    "options": [
+      "$-1$",
+      "$1$",
+      "$\\pm 1$",
+      "$0$"
+    ],
+    "answer": 1,
+    "explanation": "$D = 1 - k^2 = 0$ at $k = \\pm 1$. For $k = 1$ both equations are $x + y = 1$; for $k = -1$ they are $x - y = 1$ and $-x + y = 1$, which contradict each other."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "System of Linear Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The curve $y = ax^2 + bx + c$ passes through $(1, 2)$, $(-1, 4)$ and $(2, 7)$. The value of $a$ is",
+    "options": [
+      "$1$",
+      "$2$",
+      "$-1$",
+      "$3$"
+    ],
+    "answer": 1,
+    "explanation": "$a + b + c = 2$ and $a - b + c = 4$ give $b = -1$, $a + c = 3$. Then $4a - 2 + c = 7$ gives $4a + c = 9$, so $3a = 6$ and $a = 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "System of Linear Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "An adult ticket and a child ticket to a show cost different amounts. Three adults and one child pay Rs. 1,100; one adult and two children pay Rs. 700. One adult ticket costs",
+    "options": [
+      "Rs. 300",
+      "Rs. 200",
+      "Rs. 350",
+      "Rs. 250"
+    ],
+    "answer": 0,
+    "explanation": "$3a + c = 1100$ and $a + 2c = 700$. Doubling the first and subtracting the second: $5a = 1500$, so $a = 300$ (and $c = 200$)."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Linear Programming",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The corner points of a bounded feasible region are $(0, 0)$, $(6, 0)$, $(3, 4)$ and $(0, 5)$. The maximum of $Z = 3x + 5y$ over the region is",
+    "options": [
+      "$25$",
+      "$18$",
+      "$32$",
+      "$29$"
+    ],
+    "answer": 3,
+    "explanation": "At the corners $Z = 0, 18, 29, 25$. The largest is $29$, at $(3, 4)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Linear Programming",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Subject to $2x + y \\le 10$, $x + y \\le 7$, $x \\ge 0$, $y \\ge 0$, the maximum value of $Z = 7x + 4y$ is",
+    "options": [
+      "$35$",
+      "$28$",
+      "$37$",
+      "$49$"
+    ],
+    "answer": 2,
+    "explanation": "The corners are $(0, 0)$, $(5, 0)$, $(3, 4)$ and $(0, 7)$, giving $Z = 0, 35, 37, 28$. The maximum is $37$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Linear Programming",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Subject to $x + 2y \\ge 8$, $3x + y \\ge 9$, $x \\ge 0$, $y \\ge 0$, the minimum value of $Z = 3x + 4y$ is",
+    "options": [
+      "$24$",
+      "$36$",
+      "$18$",
+      "$17$"
+    ],
+    "answer": 2,
+    "explanation": "The corners of the unbounded region are $(0, 9)$, $(2, 3)$ and $(8, 0)$, with $Z = 36, 18, 24$. Since $Z$ grows outward, the minimum is $18$ at $(2, 3)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Linear Programming",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Maximise $Z = x + 3y$ when $x + y \\le 10$ and $y - x \\le 4$, with $x$ and $y$ non-negative. The largest value of $Z$ is",
+    "options": [
+      "$30$",
+      "$24$",
+      "$10$",
+      "$21$"
+    ],
+    "answer": 1,
+    "explanation": "The corners are $(0, 0)$, $(10, 0)$, $(3, 7)$ and $(0, 4)$, giving $Z = 0, 10, 24, 12$. The largest is $24$ at $(3, 7)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Linear Programming",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The objective function $Z = px + qy$ (with $p, q > 0$) takes its maximum value at both corner points $(3, 2)$ and $(1, 4)$. Then",
+    "options": [
+      "$p = 2q$",
+      "$q = 2p$",
+      "$p = q$",
+      "$p = 3q$"
+    ],
+    "answer": 2,
+    "explanation": "Equal values at both points: $3p + 2q = p + 4q$, so $2p = 2q$ and $p = q$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Linear Programming",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In a linear programming problem whose feasible region is bounded and non-empty, the optimal value of the objective function is always attained",
+    "options": [
+      "only at an interior point",
+      "only at the origin",
+      "at the centre of the region",
+      "at a corner point of the region"
+    ],
+    "answer": 3,
+    "explanation": "By the corner point theorem, a linear function on a bounded convex polygon reaches its maximum and minimum at vertices."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Linear Programming",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Subject to $x - y \\le 1$, $x \\ge 0$, $y \\ge 0$, the objective $Z = x + y$ has",
+    "options": [
+      "no maximum value",
+      "maximum value 1",
+      "maximum value 0",
+      "maximum value 2"
+    ],
+    "answer": 0,
+    "explanation": "The points $(t, t)$ are feasible for every $t \\ge 0$ and give $Z = 2t$, which grows without limit, so the region is unbounded and $Z$ has no maximum."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Linear Programming",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The number of corner points of the feasible region given by $x + 2y \\le 10$, $x + y \\le 6$, $x \\le 4$, $x \\ge 0$, $y \\ge 0$ is",
+    "options": [
+      "$4$",
+      "$6$",
+      "$3$",
+      "$5$"
+    ],
+    "answer": 3,
+    "explanation": "The corners are $(0, 0)$, $(4, 0)$, $(4, 2)$, $(2, 4)$ and $(0, 5)$: five in all."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Linear Programming",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Subject to $x + 2y \\le 10$, $x + y \\le 6$, $x \\le 4$, $x \\ge 0$, $y \\ge 0$, the maximum value of $Z = 5x + 3y$ is",
+    "options": [
+      "$22$",
+      "$20$",
+      "$30$",
+      "$26$"
+    ],
+    "answer": 3,
+    "explanation": "At the corners $(0, 0)$, $(4, 0)$, $(4, 2)$, $(2, 4)$, $(0, 5)$, $Z = 0, 20, 26, 22, 15$. The maximum is $26$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Linear Programming",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A tailor makes shirts and trousers. A shirt needs 2 hours of cutting and 1 hour of stitching; a pair of trousers needs 1 hour of cutting and 2 hours of stitching. At most 16 cutting hours and 14 stitching hours are available, and the profit is Rs. 60 a shirt and Rs. 50 a pair of trousers. The greatest profit is",
+    "options": [
+      "Rs. 560",
+      "Rs. 480",
+      "Rs. 600",
+      "Rs. 350"
+    ],
+    "answer": 0,
+    "explanation": "Maximise $60x + 50y$ with $2x + y \\le 16$, $x + 2y \\le 14$. The corners $(8, 0)$, $(6, 4)$, $(0, 7)$ give Rs. 480, 560 and 350, so the best is Rs. 560."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Linear Programming",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Food A costs Rs. 20 a unit and gives 2 units of vitamin and 1 unit of mineral; food B costs Rs. 30 a unit and gives 1 unit of vitamin and 3 units of mineral. At least 8 units of vitamin and 9 units of mineral are needed. The least cost is",
+    "options": [
+      "Rs. 180",
+      "Rs. 120",
+      "Rs. 240",
+      "Rs. 110"
+    ],
+    "answer": 1,
+    "explanation": "Minimise $20x + 30y$ with $2x + y \\ge 8$, $x + 3y \\ge 9$. The corners $(0, 8)$, $(3, 2)$, $(9, 0)$ cost Rs. 240, 120 and 180, so the least is Rs. 120."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Linear Programming",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which point lies in the feasible region of $3x + 2y \\le 12$, $x + 3y \\le 9$, $x \\ge 0$, $y \\ge 0$?",
+    "options": [
+      "$(3, 2)$",
+      "$(1, 3)$",
+      "$(2, 2)$",
+      "$(4, 1)$"
+    ],
+    "answer": 2,
+    "explanation": "$(2, 2)$ gives $10 \\le 12$ and $8 \\le 9$. $(3, 2)$ and $(4, 1)$ break the first constraint and $(1, 3)$ breaks the second."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Linear Programming",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Over the region $x + y \\le 7$, $0 \\le x \\le 5$, $y \\ge 1$, the greatest value of $Z = 4x - y$ is",
+    "options": [
+      "$18$",
+      "$20$",
+      "$19$",
+      "$28$"
+    ],
+    "answer": 2,
+    "explanation": "The corners are $(0, 1)$, $(5, 1)$, $(5, 2)$ and $(0, 7)$, giving $Z = -1, 19, 18, -7$. The greatest is $19$ at $(5, 1)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Linear Programming",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A factory makes $x$ units of product P and $y$ units of product Q. The rule that it must make at least three times as many units of P as of Q is written as",
+    "options": [
+      "$x \\ge 3y$",
+      "$3x \\ge y$",
+      "$x \\le 3y$",
+      "$x + y \\ge 3$"
+    ],
+    "answer": 0,
+    "explanation": "The number of P units, $x$, must be at least 3 times the number of Q units, $y$: $x \\ge 3y$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Linear Programming",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Subject to $2x + 3y \\le 18$, $x + y \\le 7$, $x \\ge 0$, $y \\ge 0$, the maximum of $Z = 4x + 6y$ is 36. It is attained",
+    "options": [
+      "only at $(3, 4)$",
+      "at every point of the segment joining $(3, 4)$ and $(0, 6)$",
+      "only at $(0, 6)$",
+      "only at $(7, 0)$"
+    ],
+    "answer": 1,
+    "explanation": "$Z = 2(2x + 3y)$ is parallel to the edge $2x + 3y = 18$. Both $(3, 4)$ and $(0, 6)$ give $36$, while $(7, 0)$ gives $28$, so every point of that edge is optimal."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Linear Programming",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Subject to $x + y \\le 5$, $3x + 2y \\le 12$, $x \\ge 0$, $y \\ge 0$, the maximum value of $Z = 6x + 5y$ is",
+    "options": [
+      "$27$",
+      "$25$",
+      "$24$",
+      "$30$"
+    ],
+    "answer": 0,
+    "explanation": "The corners are $(0, 0)$, $(4, 0)$, $(2, 3)$ and $(0, 5)$, giving $Z = 0, 24, 27, 25$. The maximum is $27$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Linear Programming",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A bounded feasible region has corner points $(0, 4)$, $(2, 6)$, $(5, 3)$ and $(6, 0)$. The maximum of $Z = 3x + 2y$ is",
+    "options": [
+      "$18$",
+      "$21$",
+      "$8$",
+      "$24$"
+    ],
+    "answer": 1,
+    "explanation": "At the corners $Z = 8, 18, 21, 18$. The maximum is $21$ at $(5, 3)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Linear Programming",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Subject to $3x + y \\le 12$, $2x + 5y \\le 34$, $x \\ge 0$, $y \\ge 0$, the maximum value of $Z = 10x + 6y$ is",
+    "options": [
+      "$40$",
+      "$56$",
+      "$40.8$",
+      "$76$"
+    ],
+    "answer": 1,
+    "explanation": "The corners are $(0, 0)$, $(4, 0)$, $(2, 6)$ and $(0, 6.8)$, giving $Z = 0, 40, 56, 40.8$. The maximum is $56$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Linear Programming",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The area of the feasible region given by $x + y \\le 4$, $x \\ge 1$, $y \\ge 1$ is",
+    "options": [
+      "$4$",
+      "$8$",
+      "$4.5$",
+      "$2$"
+    ],
+    "answer": 3,
+    "explanation": "The region is the triangle with corners $(1, 1)$, $(3, 1)$ and $(1, 3)$, whose legs are 2 long, so its area is $\\frac{1}{2} \\times 2 \\times 2 = 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Linear Programming",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Find the maximum of $Z = 3x + y$ on the region where $x + y \\le 6$, $x - y \\le 2$ and both variables are non-negative.",
+    "options": [
+      "$14$",
+      "$18$",
+      "$6$",
+      "$12$"
+    ],
+    "answer": 0,
+    "explanation": "The corners are $(0, 0)$, $(2, 0)$, $(4, 2)$ and $(0, 6)$, giving $Z = 0, 6, 14, 6$. The maximum is $14$ at $(4, 2)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Linear Programming",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A bounded feasible region has corner points $(0, 0)$, $(4, 0)$, $(3, 3)$ and $(0, 5)$. The objective $Z = kx + y$ has its maximum only at $(3, 3)$ when",
+    "options": [
+      "$k > 3$",
+      "$0 < k < \\frac{2}{3}$",
+      "$\\frac{3}{2} < k < 3$",
+      "$\\frac{2}{3} < k < 3$"
+    ],
+    "answer": 3,
+    "explanation": "We need $3k + 3 > 4k$, so $k < 3$, and $3k + 3 > 5$, so $k > \\frac{2}{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Linear Programming",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The minimum of $Z = 2x + 5y$ over the triangle cut off by $x + y \\ge 5$, $x \\le 4$ and $y \\le 4$ is",
+    "options": [
+      "$22$",
+      "$10$",
+      "$28$",
+      "$13$"
+    ],
+    "answer": 3,
+    "explanation": "The triangle has corners $(1, 4)$, $(4, 1)$ and $(4, 4)$, giving $Z = 22, 13, 28$. The minimum is $13$ at $(4, 1)$."
+  }
+]

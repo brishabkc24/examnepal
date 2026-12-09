@@ -1,0 +1,1442 @@
+[
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Three positive numbers in A.P. add up to $15$. If $1$, $4$ and $19$ are added to them in order, the results form a G.P. The product of the three original numbers is",
+    "options": [
+      "$80$",
+      "$120$",
+      "$105$",
+      "$60$"
+    ],
+    "answer": 0,
+    "explanation": "Take $5 - d, 5, 5 + d$. Then $(6 - d)(24 + d) = 81$, so $d^2 + 18d - 63 = 0$ and $d = 3$ (the other root $-21$ gives a negative number). The numbers are $2, 5, 8$ with product $80$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student adds the products of consecutive whole numbers, $1 \\cdot 2 + 2 \\cdot 3 + 3 \\cdot 4 + \\cdots$, and stops after the twentieth product. The total obtained is",
+    "options": [
+      "$3360$",
+      "$2870$",
+      "$3010$",
+      "$3080$"
+    ],
+    "answer": 3,
+    "explanation": "$\\sum_{k=1}^{n} k(k + 1) = \\frac{n(n + 1)(n + 2)}{3}$. With $n = 20$: $\\frac{20 \\cdot 21 \\cdot 22}{3} = 3080$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The sum $1^2 + 3^2 + 5^2 + \\cdots + 19^2$ of the squares of the first ten odd numbers is",
+    "options": [
+      "$1210$",
+      "$1540$",
+      "$1330$",
+      "$1450$"
+    ],
+    "answer": 2,
+    "explanation": "$\\sum_{k=1}^{n}(2k - 1)^2 = \\frac{n(2n - 1)(2n + 1)}{3}$. With $n = 10$: $\\frac{10 \\cdot 19 \\cdot 21}{3} = 1330$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Each term of $1 + \\frac{2}{3} + \\frac{3}{9} + \\frac{4}{27} + \\cdots$ is a counting number divided by a power of $3$. Continued forever, these terms add up to",
+    "options": [
+      "$\\frac{3}{2}$",
+      "$\\frac{9}{4}$",
+      "$2$",
+      "$3$"
+    ],
+    "answer": 1,
+    "explanation": "This is $\\sum_{n \\ge 1} n x^{n - 1}$ with $x = \\frac{1}{3}$, which equals $\\frac{1}{(1 - x)^2} = \\frac{1}{(2/3)^2} = \\frac{9}{4}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In the never-ending series $1 + \\frac{3}{2} + \\frac{5}{4} + \\frac{7}{8} + \\cdots$ the numerators are odd numbers and the denominators are powers of $2$. Its total is",
+    "options": [
+      "$4$",
+      "$6$",
+      "$8$",
+      "$5$"
+    ],
+    "answer": 1,
+    "explanation": "For $|x| < 1$, $1 + 3x + 5x^2 + \\cdots = \\frac{1}{1 - x} + \\frac{2x}{(1 - x)^2} = \\frac{1 + x}{(1 - x)^2}$. At $x = \\frac{1}{2}$: $\\frac{3/2}{1/4} = 6$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A pair of positive numbers has $10$ as their average and $8$ as the square root of their product. What is the harmonic mean of the pair?",
+    "options": [
+      "$\\frac{32}{5}$",
+      "$6$",
+      "$5$",
+      "$\\frac{36}{5}$"
+    ],
+    "answer": 0,
+    "explanation": "For two positive numbers $G^2 = AH$, so $H = \\frac{64}{10} = \\frac{32}{5}$. (The numbers are $16$ and $4$: $\\frac{2 \\cdot 64}{20} = \\frac{32}{5}$.)"
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Five geometric means are inserted between $\\frac{1}{3}$ and $243$. The product of these five means is",
+    "options": [
+      "$3^{9}$",
+      "$3^{12}$",
+      "$3^{15}$",
+      "$3^{10}$"
+    ],
+    "answer": 3,
+    "explanation": "The product of $n$ geometric means between $a$ and $b$ is $(\\sqrt{ab})^n$. Here $ab = 81$, so the product is $9^5 = 3^{10}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The sum of the first $n$ terms of a sequence is $S_n = 3n^2 + 5n$. Which term of the sequence equals $152$?",
+    "options": [
+      "$26$th",
+      "$24$th",
+      "$25$th",
+      "$30$th"
+    ],
+    "answer": 2,
+    "explanation": "$t_n = S_n - S_{n - 1} = 6n + 2$ (also true for $n = 1$, since $t_1 = 8$). Then $6n + 2 = 152$ gives $n = 25$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "An infinite G.P. has sum $20$, and the sum of the squares of its terms is $100$. The first term of the G.P. is",
+    "options": [
+      "$5$",
+      "$10$",
+      "$8$",
+      "$12$"
+    ],
+    "answer": 2,
+    "explanation": "$\\frac{a}{1 - r} = 20$ and $\\frac{a^2}{1 - r^2} = 100$. Dividing, $\\frac{a}{1 + r} = 5$. So $20(1 - r) = 5(1 + r)$, $r = \\frac{3}{5}$ and $a = 8$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Adding the first $n$ numbers of the list $0.7, 0.77, 0.777, \\ldots$ (each one has one more digit $7$ after the point) gives",
+    "options": [
+      "$\\frac{7}{9}\\left(n - 1 + 10^{-n}\\right)$",
+      "$\\frac{7}{81}\\left(9n - 1 + 10^{-n}\\right)$",
+      "$\\frac{7}{81}\\left(9n + 1 - 10^{-n}\\right)$",
+      "$\\frac{7}{9}\\left(9n - 1 + 10^{-n}\\right)$"
+    ],
+    "answer": 1,
+    "explanation": "The $k$th term is $\\frac{7}{9}(1 - 10^{-k})$. Summing, $\\frac{7}{9}\\left[n - \\frac{1 - 10^{-n}}{9}\\right] = \\frac{7}{81}(9n - 1 + 10^{-n})$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The value of $\\sum_{k=1}^{10} k \\cdot 2^k$ is",
+    "options": [
+      "$18434$",
+      "$18432$",
+      "$20482$",
+      "$16386$"
+    ],
+    "answer": 0,
+    "explanation": "For an arithmetico-geometric series, $\\sum_{k=1}^{n} k \\cdot 2^k = (n - 1)2^{n + 1} + 2$. With $n = 10$: $9 \\cdot 2048 + 2 = 18434$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The sum $\\frac{1}{1 \\cdot 3} + \\frac{1}{3 \\cdot 5} + \\frac{1}{5 \\cdot 7} + \\cdots + \\frac{1}{19 \\cdot 21}$ equals",
+    "options": [
+      "$\\frac{9}{19}$",
+      "$\\frac{20}{21}$",
+      "$\\frac{11}{21}$",
+      "$\\frac{10}{21}$"
+    ],
+    "answer": 3,
+    "explanation": "$\\frac{1}{(2k - 1)(2k + 1)} = \\frac{1}{2}\\left(\\frac{1}{2k - 1} - \\frac{1}{2k + 1}\\right)$, so the sum telescopes to $\\frac{1}{2}\\left(1 - \\frac{1}{21}\\right) = \\frac{10}{21}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Each term of a series is the reciprocal of a product of three consecutive natural numbers: $\\frac{1}{1 \\cdot 2 \\cdot 3} + \\frac{1}{2 \\cdot 3 \\cdot 4} + \\cdots$. Taken to infinity, the series totals",
+    "options": [
+      "$\\frac{1}{3}$",
+      "$\\frac{1}{2}$",
+      "$\\frac{1}{6}$",
+      "$\\frac{1}{4}$"
+    ],
+    "answer": 3,
+    "explanation": "$\\frac{1}{k(k + 1)(k + 2)} = \\frac{1}{2}\\left[\\frac{1}{k(k + 1)} - \\frac{1}{(k + 1)(k + 2)}\\right]$. The sum telescopes to $\\frac{1}{2} \\cdot \\frac{1}{1 \\cdot 2} = \\frac{1}{4}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The first, second and fifth terms of an A.P. with non-zero common difference are in G.P. The common ratio of this G.P. is",
+    "options": [
+      "$4$",
+      "$2$",
+      "$3$",
+      "$5$"
+    ],
+    "answer": 2,
+    "explanation": "$(a + d)^2 = a(a + 4d)$ gives $d^2 = 2ad$, so $d = 2a$. The terms are $a, 3a, 9a$, with ratio $3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "How many terms of the G.P. $3, 6, 12, \\ldots$ must be added to make the sum $765$?",
+    "options": [
+      "$7$",
+      "$8$",
+      "$9$",
+      "$10$"
+    ],
+    "answer": 1,
+    "explanation": "$3(2^n - 1) = 765$ gives $2^n = 256$, so $n = 8$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The sum of all two-digit numbers that are divisible by $3$ but not by $9$ is",
+    "options": [
+      "$1080$",
+      "$1665$",
+      "$1170$",
+      "$990$"
+    ],
+    "answer": 0,
+    "explanation": "Two-digit multiples of $3$: $12, \\ldots, 99$, $30$ terms, sum $15 \\times 111 = 1665$. Multiples of $9$: $18, \\ldots, 99$, $10$ terms, sum $5 \\times 117 = 585$. The difference is $1080$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The $4$th term of an H.P. is $\\frac{3}{5}$ and its $8$th term is $\\frac{1}{3}$. Its $12$th term is",
+    "options": [
+      "$\\frac{3}{13}$",
+      "$\\frac{1}{5}$",
+      "$\\frac{3}{11}$",
+      "$\\frac{1}{7}$"
+    ],
+    "answer": 0,
+    "explanation": "The reciprocals form an A.P. with $4$th term $\\frac{5}{3}$ and $8$th term $3$, so $4d = \\frac{4}{3}$ and $d = \\frac{1}{3}$. The $12$th reciprocal is $3 + \\frac{4}{3} = \\frac{13}{3}$, giving $\\frac{3}{13}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The sum of the first $8$ terms of the series $\\frac{1^3}{1} + \\frac{1^3 + 2^3}{1 + 3} + \\frac{1^3 + 2^3 + 3^3}{1 + 3 + 5} + \\cdots$ is",
+    "options": [
+      "$51$",
+      "$96$",
+      "$284$",
+      "$71$"
+    ],
+    "answer": 3,
+    "explanation": "The $n$th term is $\\frac{n^2(n + 1)^2/4}{n^2} = \\frac{(n + 1)^2}{4}$. The sum is $\\frac{1}{4}(2^2 + 3^2 + \\cdots + 9^2) = \\frac{285 - 1}{4} = 71$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A G.P. has first term $2$ and common ratio $4$. The sum $\\log_2 t_1 + \\log_2 t_2 + \\cdots + \\log_2 t_{10}$ of the logarithms of its first ten terms is",
+    "options": [
+      "$90$",
+      "$110$",
+      "$100$",
+      "$55$"
+    ],
+    "answer": 2,
+    "explanation": "$t_k = 2 \\cdot 4^{k - 1} = 2^{2k - 1}$, so $\\log_2 t_k = 2k - 1$. The sum of the first ten odd numbers is $10^2 = 100$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "An infinite G.P. with first term $a$ has sum equal to three times its first term. The sum of the squares of its terms is",
+    "options": [
+      "$9a^2$",
+      "$\\frac{9a^2}{5}$",
+      "$\\frac{3a^2}{2}$",
+      "$\\frac{9a^2}{8}$"
+    ],
+    "answer": 1,
+    "explanation": "$\\frac{1}{1 - r} = 3$ gives $r = \\frac{2}{3}$. The squares form a G.P. with ratio $\\frac{4}{9}$, so their sum is $\\frac{a^2}{1 - 4/9} = \\frac{9a^2}{5}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The numbers $3, 6, 11, 18, 27, \\ldots$ have differences $3, 5, 7, 9, \\ldots$. The sum of the first twelve of them is",
+    "options": [
+      "$650$",
+      "$674$",
+      "$662$",
+      "$698$"
+    ],
+    "answer": 1,
+    "explanation": "The differences show $t_n = n^2 + 2$. The sum is $\\sum_{n=1}^{12} n^2 + 24 = 650 + 24 = 674$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The sum of the first $6$ terms of the series $1 + 4 + 13 + 40 + \\cdots$, in which each term is three times the previous one plus $1$, is",
+    "options": [
+      "$543$",
+      "$364$",
+      "$546$",
+      "$1086$"
+    ],
+    "answer": 0,
+    "explanation": "$t_n = \\frac{3^n - 1}{2}$. The sum is $\\frac{1}{2}\\left(\\frac{3^7 - 3}{2} - 6\\right) = \\frac{1}{2}(1092 - 6) = 543$. (Check: $1 + 4 + 13 + 40 + 121 + 364 = 543$.)"
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Logarithm and Exponential Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Splitting the numerator and using the exponential series, the total $\\sum_{n=0}^{\\infty} \\frac{n + 1}{n!}$ simplifies to",
+    "options": [
+      "$3e$",
+      "$e$",
+      "$e + 1$",
+      "$2e$"
+    ],
+    "answer": 3,
+    "explanation": "$\\sum_{n \\ge 0} \\frac{n}{n!} = \\sum_{n \\ge 1} \\frac{1}{(n - 1)!} = e$ and $\\sum_{n \\ge 0} \\frac{1}{n!} = e$. The total is $2e$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Logarithm and Exponential Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Writing $n^3$ in falling factorials and using the series for $e$, the total $\\sum_{n=1}^{\\infty} \\frac{n^3}{n!}$ works out to",
+    "options": [
+      "$4e$",
+      "$6e$",
+      "$5e$",
+      "$3e$"
+    ],
+    "answer": 2,
+    "explanation": "Write $n^3 = n(n - 1)(n - 2) + 3n(n - 1) + n$. Each part gives $e$ after cancelling with $n!$, so the sum is $(1 + 3 + 1)e = 5e$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Logarithm and Exponential Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "By writing $n = (n + 1) - 1$ in each numerator, the telescoping total $\\sum_{n=1}^{\\infty} \\frac{n}{(n + 1)!}$ comes to",
+    "options": [
+      "$e - 2$",
+      "$e - 1$",
+      "$1$",
+      "$e$"
+    ],
+    "answer": 2,
+    "explanation": "$\\frac{n}{(n + 1)!} = \\frac{1}{n!} - \\frac{1}{(n + 1)!}$, so the series telescopes to $\\frac{1}{1!} = 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Logarithm and Exponential Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "When the product $(1 + x)e^x$ is written as a power series, the number multiplying $x^3$ is",
+    "options": [
+      "$\\frac{1}{6}$",
+      "$\\frac{2}{3}$",
+      "$\\frac{1}{2}$",
+      "$\\frac{1}{3}$"
+    ],
+    "answer": 1,
+    "explanation": "$x^3$ comes from $1 \\cdot \\frac{x^3}{3!}$ and $x \\cdot \\frac{x^2}{2!}$: $\\frac{1}{6} + \\frac{1}{2} = \\frac{2}{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Logarithm and Exponential Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "When the product $(1 - x)^2 e^x$ is written as a power series, the number multiplying $x^4$ is",
+    "options": [
+      "$\\frac{5}{24}$",
+      "$\\frac{1}{24}$",
+      "$\\frac{7}{24}$",
+      "$-\\frac{5}{24}$"
+    ],
+    "answer": 0,
+    "explanation": "$(1 - 2x + x^2)e^x$ gives $\\frac{1}{4!} - \\frac{2}{3!} + \\frac{1}{2!} = \\frac{1 - 8 + 12}{24} = \\frac{5}{24}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Logarithm and Exponential Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For small $|x|$, the coefficient of $x^3$ in the expansion of $\\ln(1 + x + x^2)$ is",
+    "options": [
+      "$-\\frac{1}{3}$",
+      "$\\frac{1}{3}$",
+      "$\\frac{2}{3}$",
+      "$-\\frac{2}{3}$"
+    ],
+    "answer": 3,
+    "explanation": "$1 + x + x^2 = \\frac{1 - x^3}{1 - x}$, so $\\ln(1 + x + x^2) = \\ln(1 - x^3) - \\ln(1 - x)$. The $x^3$ coefficient is $-1 + \\frac{1}{3} = -\\frac{2}{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Logarithm and Exponential Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Multiplying the logarithmic series for $\\ln(1 + x)$ by the geometric series for $\\frac{1}{1 - x}$ ($|x| < 1$), the resulting coefficient of $x^3$ is",
+    "options": [
+      "$\\frac{1}{2}$",
+      "$\\frac{1}{3}$",
+      "$\\frac{11}{6}$",
+      "$\\frac{5}{6}$"
+    ],
+    "answer": 3,
+    "explanation": "Multiplying by $\\frac{1}{1 - x}$ adds up the coefficients of $\\ln(1 + x)$: $1 - \\frac{1}{2} + \\frac{1}{3} = \\frac{5}{6}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Logarithm and Exponential Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Using the logarithmic series for $\\ln\\frac{1 + x}{1 - x}$, the total of $\\frac{1}{3} + \\frac{1}{3 \\cdot 3^3} + \\frac{1}{5 \\cdot 3^5} + \\frac{1}{7 \\cdot 3^7} + \\cdots$ comes to",
+    "options": [
+      "$\\ln \\frac{3}{2}$",
+      "$\\ln 2$",
+      "$\\frac{1}{2}\\ln 2$",
+      "$\\frac{1}{2}\\ln 3$"
+    ],
+    "answer": 2,
+    "explanation": "$x + \\frac{x^3}{3} + \\frac{x^5}{5} + \\cdots = \\frac{1}{2}\\ln\\frac{1 + x}{1 - x}$. With $x = \\frac{1}{3}$ this is $\\frac{1}{2}\\ln\\frac{4/3}{2/3} = \\frac{1}{2}\\ln 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Logarithm and Exponential Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Splitting the numerator and using the series for $e^2$, the total $\\sum_{n=0}^{\\infty} \\frac{(n + 1)2^n}{n!}$ simplifies to",
+    "options": [
+      "$2e^2$",
+      "$3e^2$",
+      "$e^2$",
+      "$4e^2$"
+    ],
+    "answer": 1,
+    "explanation": "$\\sum \\frac{2^n}{n!} = e^2$ and $\\sum \\frac{n 2^n}{n!} = 2\\sum \\frac{2^{n - 1}}{(n - 1)!} = 2e^2$. The total is $3e^2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Logarithm and Exponential Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In the series $\\frac{1}{1!} + \\frac{1 + 2}{2!} + \\frac{1 + 2 + 3}{3!} + \\frac{1 + 2 + 3 + 4}{4!} + \\cdots$ each numerator is a triangular number. Continued forever, it totals",
+    "options": [
+      "$\\frac{3e}{2}$",
+      "$2e$",
+      "$e$",
+      "$\\frac{e}{2}$"
+    ],
+    "answer": 0,
+    "explanation": "The $n$th term is $\\frac{n(n + 1)}{2 \\cdot n!} = \\frac{1}{2}\\left[\\frac{1}{(n - 2)!} + \\frac{2}{(n - 1)!}\\right]$ (the first part only from $n = 2$). The sum is $\\frac{1}{2}(e + 2e) = \\frac{3e}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Logarithm and Exponential Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For small $|x|$, the coefficient of $x^3$ in the expansion of $\\ln(1 + 3x + 2x^2)$ is",
+    "options": [
+      "$3$",
+      "$-3$",
+      "$\\frac{7}{3}$",
+      "$\\frac{9}{2}$"
+    ],
+    "answer": 0,
+    "explanation": "$1 + 3x + 2x^2 = (1 + x)(1 + 2x)$, so the coefficient is $\\frac{1}{3} + \\frac{2^3}{3} = 3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Logarithm and Exponential Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $\\log_2 x + \\log_4 x + \\log_{16} x = \\frac{21}{4}$, then $x$ equals",
+    "options": [
+      "$2$",
+      "$16$",
+      "$4$",
+      "$8$"
+    ],
+    "answer": 3,
+    "explanation": "In base $2$ the left side is $\\log_2 x\\left(1 + \\frac{1}{2} + \\frac{1}{4}\\right) = \\frac{7}{4}\\log_2 x$. So $\\log_2 x = 3$ and $x = 8$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Logarithm and Exponential Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The three logarithms $\\log 4$, $\\log(2^x - 6)$ and $\\log(2^x - 7)$ form an arithmetic progression in this order. The real number $x$ must be",
+    "options": [
+      "$2$",
+      "$4$",
+      "$3$",
+      "$\\log_2 7$"
+    ],
+    "answer": 2,
+    "explanation": "$(2^x - 6)^2 = 4(2^x - 7)$. With $y = 2^x$: $y^2 - 16y + 64 = 0$, so $y = 8$, which keeps both logarithms defined. Hence $x = 3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Logarithm and Exponential Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Using the series for $e^{-1}$ with alternating signs, the total $\\sum_{n=0}^{\\infty} \\frac{(-1)^n (n + 1)}{n!}$ simplifies to",
+    "options": [
+      "$\\frac{1}{e}$",
+      "$0$",
+      "$\\frac{2}{e}$",
+      "$-\\frac{1}{e}$"
+    ],
+    "answer": 1,
+    "explanation": "$\\sum \\frac{(-1)^n}{n!} = e^{-1}$ and $\\sum \\frac{(-1)^n n}{n!} = -\\sum \\frac{(-1)^{n - 1}}{(n - 1)!} = -e^{-1}$. They cancel, giving $0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Logarithm and Exponential Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The series $x + \\frac{x^2}{2} + \\frac{x^3}{3} + \\cdots$, with $|x| < 1$, adds up to exactly $\\ln 4$. The number $x$ is",
+    "options": [
+      "$\\frac{1}{4}$",
+      "$\\frac{3}{4}$",
+      "$3$",
+      "$\\frac{1}{2}$"
+    ],
+    "answer": 1,
+    "explanation": "The series equals $-\\ln(1 - x)$. Setting $-\\ln(1 - x) = \\ln 4$ gives $1 - x = \\frac{1}{4}$, so $x = \\frac{3}{4}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Logarithm and Exponential Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Given $\\log_{10} 2 = 0.30103$, the number of digits in $2^{50}$ is",
+    "options": [
+      "$16$",
+      "$15$",
+      "$17$",
+      "$50$"
+    ],
+    "answer": 0,
+    "explanation": "$\\log_{10} 2^{50} = 50 \\times 0.30103 = 15.05$. The characteristic is $15$, so the number has $15 + 1 = 16$ digits."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Logarithm and Exponential Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Given $\\log_{10} 2 = 0.30103$, when $(0.2)^{20}$ is written as a decimal, the number of zeros between the decimal point and the first non-zero digit is",
+    "options": [
+      "$20$",
+      "$14$",
+      "$12$",
+      "$13$"
+    ],
+    "answer": 3,
+    "explanation": "$\\log_{10}(0.2)^{20} = 20(0.30103 - 1) = -13.979$, whose characteristic is $-14$. So $13$ zeros come before the first significant digit."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Logarithm and Exponential Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Splitting the numerator into three parts and using the series for $e$, the total $\\sum_{n=0}^{\\infty} \\frac{n^2 + n + 1}{n!}$ comes to",
+    "options": [
+      "$5e$",
+      "$3e$",
+      "$4e$",
+      "$2e$"
+    ],
+    "answer": 2,
+    "explanation": "$\\sum \\frac{n^2}{n!} = 2e$, $\\sum \\frac{n}{n!} = e$ and $\\sum \\frac{1}{n!} = e$. The total is $4e$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Logarithm and Exponential Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $y = x - \\frac{x^2}{2} + \\frac{x^3}{3} - \\frac{x^4}{4} + \\cdots$ for $|x| < 1$, then $x$ in terms of $y$ is",
+    "options": [
+      "$1 + y + \\frac{y^2}{2!} + \\cdots$",
+      "$y - \\frac{y^2}{2!} + \\frac{y^3}{3!} - \\cdots$",
+      "$y + \\frac{y^2}{2!} + \\frac{y^3}{3!} + \\cdots$",
+      "$y + \\frac{y^2}{2} + \\frac{y^3}{3} + \\cdots$"
+    ],
+    "answer": 2,
+    "explanation": "$y = \\ln(1 + x)$, so $x = e^y - 1 = y + \\frac{y^2}{2!} + \\frac{y^3}{3!} + \\cdots$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Logarithm and Exponential Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $a = \\log_{12} 18$ and $b = \\log_{24} 54$, then $ab + 5(a - b)$ equals",
+    "options": [
+      "$0$",
+      "$1$",
+      "$2$",
+      "$5$"
+    ],
+    "answer": 1,
+    "explanation": "With $p = \\log_2 3$: $a = \\frac{1 + 2p}{2 + p}$ and $b = \\frac{1 + 3p}{3 + p}$. Expanding $ab + 5(a - b)$ over $(2 + p)(3 + p)$ gives numerator $p^2 + 5p + 6$, so the value is $1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Binomial Theorem",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "After $\\left(2x^2 - \\frac{1}{x}\\right)^9$ is fully multiplied out, the constant term (free of $x$) has the value",
+    "options": [
+      "$672$",
+      "$-672$",
+      "$5376$",
+      "$84$"
+    ],
+    "answer": 0,
+    "explanation": "$T_{r+1} = \\binom{9}{r}(2x^2)^{9 - r}\\left(-\\frac{1}{x}\\right)^r$ has power $18 - 3r$, zero at $r = 6$. The term is $\\binom{9}{6} 2^3 (-1)^6 = 84 \\times 8 = 672$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Binomial Theorem",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "When the product $(1 + 2x)(1 - x)^8$ is multiplied out, the number in front of $x^5$ is",
+    "options": [
+      "$-196$",
+      "$-56$",
+      "$196$",
+      "$84$"
+    ],
+    "answer": 3,
+    "explanation": "From $(1 - x)^8$: $x^5$ coefficient $-\\binom{8}{5} = -56$ and $x^4$ coefficient $\\binom{8}{4} = 70$. So $-56 + 2 \\times 70 = 84$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Binomial Theorem",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "When the product $(1 + x + x^2)(1 - x)^6$ is multiplied out, the number in front of $x^4$ is",
+    "options": [
+      "$-20$",
+      "$15$",
+      "$50$",
+      "$10$"
+    ],
+    "answer": 3,
+    "explanation": "The coefficients of $x^4, x^3, x^2$ in $(1 - x)^6$ are $15, -20, 15$. Adding them gives $15 - 20 + 15 = 10$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Binomial Theorem",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In the expansion of $(3 + 2x)^{10}$ with $x = 1$, the numerically greatest term is the",
+    "options": [
+      "$6$th term",
+      "$4$th term",
+      "$5$th term",
+      "$7$th term"
+    ],
+    "answer": 2,
+    "explanation": "$\\frac{T_{r+1}}{T_r} = \\frac{11 - r}{r} \\cdot \\frac{2}{3} \\ge 1$ when $22 - 2r \\ge 3r$, that is $r \\le 4.4$. So terms grow up to $T_5$ and then fall: $T_5$ is greatest."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Binomial Theorem",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The sum of the binomial coefficients in the expansion of $\\left(x^3 + \\frac{3}{x}\\right)^n$ is $256$. The term independent of $x$ is",
+    "options": [
+      "$252$",
+      "$20412$",
+      "$2268$",
+      "$5103$"
+    ],
+    "answer": 1,
+    "explanation": "$2^n = 256$ gives $n = 8$. $T_{r+1} = \\binom{8}{r}x^{3(8 - r)}3^r x^{-r}$ has power $24 - 4r = 0$ at $r = 6$: $\\binom{8}{6}3^6 = 28 \\times 729 = 20412$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Binomial Theorem",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Expanding $\\left(\\frac{x}{2} + \\frac{2}{x}\\right)^{12}$ by the binomial theorem gives thirteen terms. The seventh (middle) one is",
+    "options": [
+      "$924$",
+      "$462$",
+      "$1848$",
+      "$792$"
+    ],
+    "answer": 0,
+    "explanation": "The middle term is $T_7 = \\binom{12}{6}\\left(\\frac{x}{2}\\right)^6\\left(\\frac{2}{x}\\right)^6 = 924 \\times 1 = 924$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Binomial Theorem",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The value of $\\binom{9}{0} + \\frac{1}{2}\\binom{9}{1} + \\frac{1}{3}\\binom{9}{2} + \\cdots + \\frac{1}{10}\\binom{9}{9}$ is",
+    "options": [
+      "$\\frac{1023}{10}$",
+      "$\\frac{1024}{10}$",
+      "$\\frac{511}{9}$",
+      "$\\frac{1023}{9}$"
+    ],
+    "answer": 0,
+    "explanation": "$\\frac{1}{r + 1}\\binom{9}{r} = \\frac{1}{10}\\binom{10}{r + 1}$. Summing over $r = 0$ to $9$ gives $\\frac{1}{10}(2^{10} - 1) = \\frac{1023}{10}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Binomial Theorem",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The value of $\\sum_{r=0}^{10} r^2\\binom{10}{r}$ is",
+    "options": [
+      "$56320$",
+      "$25600$",
+      "$5120$",
+      "$28160$"
+    ],
+    "answer": 3,
+    "explanation": "$\\sum r^2\\binom{n}{r} = n(n + 1)2^{n - 2}$. With $n = 10$: $10 \\times 11 \\times 256 = 28160$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Binomial Theorem",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The value of $\\binom{8}{0}^2 + \\binom{8}{1}^2 + \\binom{8}{2}^2 + \\cdots + \\binom{8}{8}^2$ is",
+    "options": [
+      "$65536$",
+      "$256$",
+      "$12870$",
+      "$6435$"
+    ],
+    "answer": 2,
+    "explanation": "Comparing the $x^8$ coefficient on both sides of $(1 + x)^8(1 + x)^8 = (1 + x)^{16}$ gives $\\sum \\binom{8}{r}^2 = \\binom{16}{8} = 12870$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Binomial Theorem",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The value of $\\binom{5}{0}\\binom{5}{1} + \\binom{5}{1}\\binom{5}{2} + \\binom{5}{2}\\binom{5}{3} + \\binom{5}{3}\\binom{5}{4} + \\binom{5}{4}\\binom{5}{5}$ is",
+    "options": [
+      "$252$",
+      "$210$",
+      "$120$",
+      "$126$"
+    ],
+    "answer": 1,
+    "explanation": "The sum is $\\sum \\binom{5}{r}\\binom{5}{5 - r - 1}$, the $x^4$ coefficient of $(1 + x)^{10}$, which is $\\binom{10}{4} = 210$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Binomial Theorem",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The remainder when $7^{103}$ is divided by $25$ is",
+    "options": [
+      "$7$",
+      "$18$",
+      "$24$",
+      "$1$"
+    ],
+    "answer": 1,
+    "explanation": "$7^{103} = 7(49)^{51} = 7(50 - 1)^{51}$. Every term of the expansion except the last is a multiple of $50$, so $7^{103} \\equiv 7(-1) = -7 \\equiv 18 \\pmod{25}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Binomial Theorem",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The last two digits of $3^{100}$ are",
+    "options": [
+      "$01$",
+      "$49$",
+      "$81$",
+      "$43$"
+    ],
+    "answer": 0,
+    "explanation": "$3^{100} = (10 - 1)^{50} = 1 - 50 \\cdot 10 + \\binom{50}{2}10^2 - \\cdots$. Every term after the first is a multiple of $100$, so the last two digits are $01$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Binomial Theorem",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "How many terms of the expansion of $\\left(\\sqrt{2} + \\sqrt[4]{3}\\right)^{16}$ are rational?",
+    "options": [
+      "$17$",
+      "$4$",
+      "$9$",
+      "$5$"
+    ],
+    "answer": 3,
+    "explanation": "$T_{r+1} = \\binom{16}{r}2^{(16 - r)/2}3^{r/4}$ is rational when $r$ is a multiple of $4$: $r = 0, 4, 8, 12, 16$, giving $5$ terms."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Binomial Theorem",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For $|x| < 1$, when $\\frac{1 + x}{(1 - x)^3}$ is expanded in ascending powers of $x$, the coefficient of $x^5$ is",
+    "options": [
+      "$15$",
+      "$21$",
+      "$36$",
+      "$56$"
+    ],
+    "answer": 2,
+    "explanation": "$(1 - x)^{-3} = \\sum \\binom{k + 2}{2}x^k$, so the $x^5$ coefficient is $\\binom{7}{2} + \\binom{6}{2} = 21 + 15 = 36$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Binomial Theorem",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Using the binomial expansion of $10\\left(1 - \\frac{1}{100}\\right)^{1/2}$ up to the term in $\\frac{1}{100^2}$, the value of $\\sqrt{99}$ correct to four decimal places is",
+    "options": [
+      "$9.9487$",
+      "$9.9500$",
+      "$9.9499$",
+      "$9.9512$"
+    ],
+    "answer": 2,
+    "explanation": "$10\\left(1 - \\frac{1}{200} - \\frac{1}{80000}\\right) = 10 - 0.05 - 0.000125 = 9.949875$, which is $9.9499$ to four places."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Binomial Theorem",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Three consecutive coefficients in the expansion of $(1 + x)^n$ are in the ratio $1 : 3 : 5$. Then $n$ equals",
+    "options": [
+      "$8$",
+      "$7$",
+      "$9$",
+      "$6$"
+    ],
+    "answer": 1,
+    "explanation": "$\\frac{n - r + 1}{r} = 3$ and $\\frac{n - r}{r + 1} = \\frac{5}{3}$. The first gives $n = 4r - 1$; then $3(3r - 1) = 5r + 5$, so $r = 2$ and $n = 7$ (coefficients $7, 21, 35$)."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Binomial Theorem",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The expansion of $(1 + ax)^n$ begins $1 + 12x + 64x^2 + \\cdots$. Then $n$ equals",
+    "options": [
+      "$9$",
+      "$8$",
+      "$12$",
+      "$6$"
+    ],
+    "answer": 0,
+    "explanation": "$na = 12$ and $\\frac{n(n - 1)}{2}a^2 = 64$. Substituting $a = \\frac{12}{n}$: $\\frac{72(n - 1)}{n} = 64$, so $n = 9$ (and $a = \\frac{4}{3}$)."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Binomial Theorem",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Putting $x = 1$ and $x = -1$ in $(1 + 2x)^7$ helps to find the total of the coefficients of $x, x^3, x^5, x^7$. That total is",
+    "options": [
+      "$1086$",
+      "$1093$",
+      "$2187$",
+      "$1094$"
+    ],
+    "answer": 3,
+    "explanation": "With $f(x) = (1 + 2x)^7$, the odd-power coefficients add to $\\frac{f(1) - f(-1)}{2} = \\frac{2187 + 1}{2} = 1094$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Binomial Theorem",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Pairing $(\\sqrt{3} + 1)^4$ with its conjugate $(\\sqrt{3} - 1)^4$, the greatest integer not exceeding $(\\sqrt{3} + 1)^4$ is found to be",
+    "options": [
+      "$28$",
+      "$56$",
+      "$54$",
+      "$55$"
+    ],
+    "answer": 3,
+    "explanation": "$(\\sqrt{3} + 1)^4 + (\\sqrt{3} - 1)^4 = 2(9 + 6 \\cdot 3 + 1) = 56$, and $0 < (\\sqrt{3} - 1)^4 < 1$. So $(\\sqrt{3} + 1)^4 = 56 - 0.29\\ldots$, with integer part $55$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Binomial Theorem",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The coefficient of $x^{11}$ in the expansion of $\\left(x^2 - \\frac{3}{x}\\right)^{10}$ is",
+    "options": [
+      "$-1080$",
+      "$3240$",
+      "$-3240$",
+      "$-405$"
+    ],
+    "answer": 2,
+    "explanation": "$T_{r+1} = \\binom{10}{r}x^{20 - 2r}(-3)^r x^{-r}$ has power $20 - 3r = 11$ at $r = 3$: $\\binom{10}{3}(-3)^3 = 120 \\times (-27) = -3240$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Binomial Theorem",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The number of terms in the expansion of $\\left(x + \\frac{1}{x}\\right)^{9}\\left(x - \\frac{1}{x}\\right)^{9}$ is",
+    "options": [
+      "$19$",
+      "$10$",
+      "$18$",
+      "$20$"
+    ],
+    "answer": 1,
+    "explanation": "The product is $\\left(x^2 - \\frac{1}{x^2}\\right)^9$, which has $9 + 1 = 10$ terms."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In how many ways can the letters of the word SUCCESS be arranged so that no two S's are next to each other?",
+    "options": [
+      "$120$",
+      "$420$",
+      "$60$",
+      "$240$"
+    ],
+    "answer": 0,
+    "explanation": "Arrange U, C, C, E in $\\frac{4!}{2!} = 12$ ways. They leave $5$ gaps, and the three S's go into $3$ of them in $\\binom{5}{3} = 10$ ways. Total $120$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "All arrangements of the letters of NEPAL are listed in dictionary order. The position of the word NEPAL in this list is",
+    "options": [
+      "$83$",
+      "$82$",
+      "$77$",
+      "$89$"
+    ],
+    "answer": 0,
+    "explanation": "Words starting A, E or L: $3 \\times 24 = 72$. Then NA...: $6$. Then NEA... and NEL...: $2 \\times 2 = 4$. NEPAL is next: $72 + 6 + 4 + 1 = 83$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "How many even four-digit numbers greater than $4000$ can be formed from the digits $1, 2, 3, 4, 5, 6$ without repetition?",
+    "options": [
+      "$120$",
+      "$72$",
+      "$96$",
+      "$84$"
+    ],
+    "answer": 3,
+    "explanation": "First digit $4$ or $6$: last digit has $2$ even choices, middle $4 \\times 3$: $2 \\times 2 \\times 12 = 48$. First digit $5$: last digit $3$ choices: $36$. Total $84$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A committee of $5$ is chosen from $6$ men and $4$ women. In how many ways can this be done if it must include at least $2$ women?",
+    "options": [
+      "$120$",
+      "$246$",
+      "$186$",
+      "$180$"
+    ],
+    "answer": 2,
+    "explanation": "All committees: $\\binom{10}{5} = 252$. With no woman: $\\binom{6}{5} = 6$; with one woman: $4\\binom{6}{4} = 60$. So $252 - 66 = 186$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Four people are to be chosen from nine, two of whom refuse to be chosen together. In how many ways can the four be chosen?",
+    "options": [
+      "$126$",
+      "$105$",
+      "$70$",
+      "$91$"
+    ],
+    "answer": 1,
+    "explanation": "All choices: $\\binom{9}{4} = 126$. Choices containing both of the two: $\\binom{7}{2} = 21$. So $126 - 21 = 105$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In how many ways can $5$ men and $5$ women sit round a circular table so that men and women sit alternately?",
+    "options": [
+      "$14400$",
+      "$2880$",
+      "$1440$",
+      "$5760$"
+    ],
+    "answer": 1,
+    "explanation": "Seat the men round the table in $4! = 24$ ways. The $5$ gaps between them are now fixed seats for the women: $5! = 120$. Total $2880$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Seven people sit round a circular table. In how many arrangements are two particular people not next to each other?",
+    "options": [
+      "$480$",
+      "$600$",
+      "$240$",
+      "$720$"
+    ],
+    "answer": 0,
+    "explanation": "All arrangements: $6! = 720$. With the two together (as one unit, which can be ordered $2$ ways): $2 \\times 5! = 240$. So $720 - 240 = 480$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In how many ways can $10$ identical balls be put into $4$ different boxes so that no box is empty?",
+    "options": [
+      "$210$",
+      "$286$",
+      "$120$",
+      "$84$"
+    ],
+    "answer": 3,
+    "explanation": "Put one ball in each box first, then share the other $6$ freely: $\\binom{6 + 3}{3} = 84$ (the same as $\\binom{9}{3}$)."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "How many solutions in non-negative integers does $x + y + z = 12$ have with $x \\ge 2$?",
+    "options": [
+      "$78$",
+      "$91$",
+      "$66$",
+      "$55$"
+    ],
+    "answer": 2,
+    "explanation": "Put $x = x' + 2$: then $x' + y + z = 10$ with all non-negative, which has $\\binom{12}{2} = 66$ solutions."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "How many even positive divisors does $2160$ have?",
+    "options": [
+      "$24$",
+      "$40$",
+      "$32$",
+      "$8$"
+    ],
+    "answer": 2,
+    "explanation": "$2160 = 2^4 \\cdot 3^3 \\cdot 5$. An even divisor has $2^a$ with $1 \\le a \\le 4$: $4 \\times 4 \\times 2 = 32$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Six points lie on one straight line and five points lie on a different line parallel to it. How many triangles have all three corners among these $11$ points?",
+    "options": [
+      "$165$",
+      "$135$",
+      "$150$",
+      "$120$"
+    ],
+    "answer": 1,
+    "explanation": "A triangle needs two points on one line and one on the other: $\\binom{6}{2} \\cdot 5 + \\binom{5}{2} \\cdot 6 = 75 + 60 = 135$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A set of $5$ parallel lines is crossed by another set of $4$ parallel lines. How many parallelograms are formed?",
+    "options": [
+      "$60$",
+      "$20$",
+      "$120$",
+      "$36$"
+    ],
+    "answer": 0,
+    "explanation": "A parallelogram needs two lines from each set: $\\binom{5}{2}\\binom{4}{2} = 10 \\times 6 = 60$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "How many four-letter arrangements can be made from the letters of the word EXAMINATION?",
+    "options": [
+      "$2472$",
+      "$1680$",
+      "$2436$",
+      "$2454$"
+    ],
+    "answer": 3,
+    "explanation": "Letters: A, I, N twice each and E, X, M, T, O once (8 kinds). All different: $^8P_4 = 1680$. One pair + two others: $3\\binom{7}{2}\\frac{4!}{2!} = 756$. Two pairs: $\\binom{3}{2}\\frac{4!}{2!2!} = 18$. Total $2454$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "If $^nP_4 = 20 \\cdot {}^nP_2$, then $n$ equals",
+    "options": [
+      "$5$",
+      "$6$",
+      "$8$",
+      "$7$"
+    ],
+    "answer": 3,
+    "explanation": "$n(n - 1)(n - 2)(n - 3) = 20n(n - 1)$ gives $(n - 2)(n - 3) = 20$, so $n = 7$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $^{2n}C_3 : {}^nC_3 = 12 : 1$, then $n$ equals",
+    "options": [
+      "$4$",
+      "$6$",
+      "$5$",
+      "$8$"
+    ],
+    "answer": 2,
+    "explanation": "$\\frac{2n(2n - 1)(2n - 2)}{n(n - 1)(n - 2)} = \\frac{4(2n - 1)}{n - 2} = 12$, so $8n - 4 = 12n - 24$ and $n = 5$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The value of $^{10}C_3 + {}^{10}C_4 + {}^{11}C_5$ is",
+    "options": [
+      "$^{12}C_4$",
+      "$^{12}C_5$",
+      "$^{11}C_6$",
+      "$^{13}C_5$"
+    ],
+    "answer": 1,
+    "explanation": "By Pascal's rule $^{10}C_3 + {}^{10}C_4 = {}^{11}C_4$, and $^{11}C_4 + {}^{11}C_5 = {}^{12}C_5$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Every four-digit number using each of the digits $2, 4, 6, 8$ exactly once is written down. Their total is",
+    "options": [
+      "$133320$",
+      "$120000$",
+      "$13332$",
+      "$22220$"
+    ],
+    "answer": 0,
+    "explanation": "There are $24$ numbers, and each digit sits in each place $6$ times. Each place sums to $6(2 + 4 + 6 + 8) = 120$, so the total is $120 \\times 1111 = 133320$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "From $4$ identical apples, $3$ identical bananas and $2$ different mangoes, in how many ways can a selection of at least one fruit be made?",
+    "options": [
+      "$79$",
+      "$80$",
+      "$59$",
+      "$47$"
+    ],
+    "answer": 0,
+    "explanation": "Apples: $5$ choices ($0$ to $4$); bananas: $4$; each mango in or out: $2 \\times 2 = 4$. So $5 \\times 4 \\times 4 - 1 = 79$ (removing the empty selection)."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In how many arrangements of the letters of ORANGE do the three vowels come together?",
+    "options": [
+      "$24$",
+      "$720$",
+      "$36$",
+      "$144$"
+    ],
+    "answer": 3,
+    "explanation": "Treat O, A, E as one block: $4!$ arrangements of the block and R, N, G, and $3!$ inside the block. $24 \\times 6 = 144$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "On a grid, a path from $(0, 0)$ to $(5, 4)$ uses only unit steps to the right or up. How many such paths pass through $(2, 2)$?",
+    "options": [
+      "$66$",
+      "$126$",
+      "$60$",
+      "$16$"
+    ],
+    "answer": 2,
+    "explanation": "From $(0, 0)$ to $(2, 2)$: $\\binom{4}{2} = 6$. From $(2, 2)$ to $(5, 4)$: $3$ right and $2$ up, $\\binom{5}{2} = 10$. Total $6 \\times 10 = 60$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Five letters are put into their five addressed envelopes, one in each. In how many ways do exactly two letters go into their correct envelopes?",
+    "options": [
+      "$10$",
+      "$20$",
+      "$30$",
+      "$45$"
+    ],
+    "answer": 1,
+    "explanation": "Choose the two correct letters in $\\binom{5}{2} = 10$ ways; the other three must all be wrong, a derangement of $3$ with $D_3 = 2$ ways. Total $20$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In how many ways can $12$ different books be shared equally among $3$ students?",
+    "options": [
+      "$5775$",
+      "$34650$",
+      "$1320$",
+      "$69300$"
+    ],
+    "answer": 1,
+    "explanation": "The first student takes $\\binom{12}{4}$, the second $\\binom{8}{4}$, the third the rest: $495 \\times 70 = 34650 = \\frac{12!}{(4!)^3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In how many ways can $5$ different balls be put into $3$ different boxes so that no box is empty?",
+    "options": [
+      "$150$",
+      "$243$",
+      "$60$",
+      "$90$"
+    ],
+    "answer": 0,
+    "explanation": "All placements: $3^5 = 243$. Inclusion-exclusion removes those missing a box: $243 - 3 \\cdot 2^5 + 3 \\cdot 1 = 243 - 96 + 3 = 150$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "How many diagonals of a regular $12$-sided polygon do not pass through its centre?",
+    "options": [
+      "$60$",
+      "$54$",
+      "$42$",
+      "$48$"
+    ],
+    "answer": 3,
+    "explanation": "Total diagonals $\\frac{12 \\times 9}{2} = 54$. The $6$ diagonals joining opposite vertices pass through the centre, leaving $48$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The sum $\\binom{10}{1} + 2\\binom{10}{2} + 3\\binom{10}{3} + \\cdots + 10\\binom{10}{10}$ equals",
+    "options": [
+      "$2560$",
+      "$10240$",
+      "$5120$",
+      "$1024$"
+    ],
+    "answer": 2,
+    "explanation": "$r\\binom{10}{r} = 10\\binom{9}{r - 1}$, so the sum is $10 \\times 2^9 = 5120$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Let $S = \\sum_{r=1}^{n} \\binom{r + 1}{2}$. For $n = 10$, $S$ equals",
+    "options": [
+      "$286$",
+      "$165$",
+      "$220$",
+      "$55$"
+    ],
+    "answer": 2,
+    "explanation": "By the hockey-stick identity $\\sum_{r=1}^{n}\\binom{r + 1}{2} = \\binom{n + 2}{3}$. With $n = 10$: $\\binom{12}{3} = 220$. (Also $\\sum \\frac{r(r + 1)}{2} = \\frac{10 \\cdot 11 \\cdot 12}{6}$.)"
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Logarithm and Exponential Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The coefficient of $x^{n}$ in the expansion of $e^{2x} \\cdot e^{3x}$ equals $\\frac{625}{24}$ when $n$ equals",
+    "options": [
+      "$3$",
+      "$4$",
+      "$5$",
+      "$6$"
+    ],
+    "answer": 1,
+    "explanation": "$e^{2x}e^{3x} = e^{5x}$, whose $x^n$ coefficient is $\\frac{5^n}{n!}$. For $n = 4$ this is $\\frac{625}{24}$."
+  }
+]

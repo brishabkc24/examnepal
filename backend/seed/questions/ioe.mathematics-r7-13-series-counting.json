@@ -1,0 +1,1442 @@
+[
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which of the following sequences is both an A.P. and a G.P.?",
+    "options": [
+      "$5, 5, 5, 5, \\ldots$",
+      "$1, 2, 4, 8, \\ldots$",
+      "$1, -1, 1, -1, \\ldots$",
+      "$2, 4, 6, 8, \\ldots$"
+    ],
+    "answer": 0,
+    "explanation": "A constant non-zero sequence has common difference $0$ and common ratio $1$, so it is both. The others are only a G.P., only a G.P., and only an A.P."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The sequence with general term $t_n = 3n^2 + 2$ has which property?",
+    "options": [
+      "It is an A.P.",
+      "Its first differences form an A.P.",
+      "Its second differences are all zero",
+      "It is a G.P."
+    ],
+    "answer": 1,
+    "explanation": "$t_{n+1} - t_n = 3(2n + 1) = 6n + 3$, which is linear in $n$, so the first differences form an A.P. with common difference $6$; the second differences are $6$, not $0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The sequence whose $n$th term is $t_n = 5 - 2n$ is",
+    "options": [
+      "an A.P. with common difference $5$",
+      "a G.P. with common ratio $-2$",
+      "an A.P. with common difference $-2$",
+      "an A.P. with common difference $2$"
+    ],
+    "answer": 2,
+    "explanation": "$t_{n+1} - t_n = (5 - 2n - 2) - (5 - 2n) = -2$ for every $n$, a constant, so it is an A.P. with $d = -2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The sum of the first $n$ terms of a sequence is $S_n = 2n^2 + 3n$. The sequence is",
+    "options": [
+      "an A.P. with common difference $2$",
+      "an A.P. with common difference $3$",
+      "not an A.P.",
+      "an A.P. with common difference $4$"
+    ],
+    "answer": 3,
+    "explanation": "$t_n = S_n - S_{n-1} = 4n + 1$ for $n \\ge 2$, and $t_1 = S_1 = 5$ fits the same formula, so the terms $5, 9, 13, \\ldots$ form an A.P. with $d = 4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The sum of the first $n$ terms of a sequence is $S_n = n^2 + 4n + k$. The sequence is an A.P. starting from its very first term exactly when",
+    "options": [
+      "$k = 4$",
+      "$k = 1$",
+      "$k = 0$",
+      "$k$ is any real number"
+    ],
+    "answer": 2,
+    "explanation": "For $n \\ge 2$, $t_n = S_n - S_{n-1} = 2n + 3$, which gives $t_2 = 7, t_3 = 9, \\ldots$. For an A.P. we need $t_1 = 5$, but $t_1 = S_1 = 5 + k$, so $k = 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The infinite series $1 + \\frac{x - 1}{3} + \\left(\\frac{x - 1}{3}\\right)^2 + \\cdots$ has a finite sum exactly when",
+    "options": [
+      "$-2 < x < 4$",
+      "$-2 \\le x \\le 4$",
+      "$-4 < x < 2$",
+      "$x < 4$"
+    ],
+    "answer": 0,
+    "explanation": "A geometric series converges only when the ratio satisfies $\\left|\\frac{x - 1}{3}\\right| < 1$, that is $-3 < x - 1 < 3$, or $-2 < x < 4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "An infinite G.P. has first term $4$ and a common ratio $r$ that may be any number with $|r| < 1$. The set of all possible values of its sum $S$ is",
+    "options": [
+      "$(0, 4)$",
+      "$(4, \\infty)$",
+      "$(2, 4)$",
+      "$(2, \\infty)$"
+    ],
+    "answer": 3,
+    "explanation": "$S = \\frac{4}{1 - r}$. As $r$ runs over $(-1, 1)$, $1 - r$ runs over $(0, 2)$, so $S$ runs over $(2, \\infty)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Let $x, y, z$ be in G.P. and let $a^x = b^y = c^z$, where $a, b, c$ are positive numbers other than $1$. Then $\\log a, \\log b, \\log c$ are in",
+    "options": [
+      "A.P.",
+      "G.P.",
+      "H.P.",
+      "an A.P. with common difference $1$"
+    ],
+    "answer": 1,
+    "explanation": "Put $a^x = b^y = c^z = t$; then $\\log a = \\frac{\\log t}{x}$, $\\log b = \\frac{\\log t}{y}$, $\\log c = \\frac{\\log t}{z}$. Since $x, y, z$ are in G.P., so are their reciprocals, hence $\\log a, \\log b, \\log c$ are in G.P."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For $x > 0$, the least value of $\\frac{x^2 + 3x + 16}{x}$ is",
+    "options": [
+      "$8$",
+      "$11$",
+      "$3$",
+      "$19$"
+    ],
+    "answer": 1,
+    "explanation": "The expression is $x + \\frac{16}{x} + 3$. By A.M. $\\ge$ G.M., $x + \\frac{16}{x} \\ge 2\\sqrt{16} = 8$, with equality at $x = 4$, so the least value is $11$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "If every term of an A.P. is multiplied by the same non-zero constant $k$, the new sequence is",
+    "options": [
+      "an A.P. with the same common difference",
+      "a G.P. with common ratio $k$",
+      "an A.P. whose common difference is increased by $k$",
+      "an A.P. whose common difference is $k$ times the old one"
+    ],
+    "answer": 3,
+    "explanation": "If the terms are $a + (n - 1)d$, the new terms are $ka + (n - 1)kd$, an A.P. with common difference $kd$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The reciprocals of the terms of a G.P. with common ratio $r$ form",
+    "options": [
+      "a G.P. with common ratio $\\frac{1}{r}$",
+      "a G.P. with common ratio $r$",
+      "an A.P. with common difference $\\frac{1}{r}$",
+      "an H.P."
+    ],
+    "answer": 0,
+    "explanation": "If the terms are $ar^{n-1}$, their reciprocals are $\\frac{1}{a}\\left(\\frac{1}{r}\\right)^{n-1}$, a G.P. with ratio $\\frac{1}{r}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A G.P. has positive first term $a$ and positive common ratio $r$. Taking the logarithm of every term gives",
+    "options": [
+      "a G.P. with common ratio $\\log r$",
+      "an A.P. with common difference $r$",
+      "an A.P. with common difference $\\log r$",
+      "a G.P. with common ratio $r$"
+    ],
+    "answer": 2,
+    "explanation": "$\\log(ar^{n-1}) = \\log a + (n - 1)\\log r$, which is linear in $n$: an A.P. with first term $\\log a$ and common difference $\\log r$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The $n$th term of an A.P. is $t_n = pn + q$. When the points $(n, t_n)$ are plotted, they lie on",
+    "options": [
+      "a parabola",
+      "a straight line of slope $q$",
+      "an exponential curve",
+      "a straight line of slope $p$"
+    ],
+    "answer": 3,
+    "explanation": "The points satisfy $y = px + q$, a straight line with slope $p$ (the common difference) and intercept $q$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For an A.P. with non-zero common difference, the points $(n, S_n)$, where $S_n$ is the sum of the first $n$ terms, lie on",
+    "options": [
+      "a straight line through the origin",
+      "a straight line not through the origin",
+      "a parabola through the origin",
+      "an exponential curve"
+    ],
+    "answer": 2,
+    "explanation": "$S_n = \\frac{d}{2}n^2 + \\left(a - \\frac{d}{2}\\right)n$ is a quadratic in $n$ with no constant term, so the points lie on a parabola through $(0, 0)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "How many terms of the A.P. $20, 17, 14, \\ldots$ must be added to make the sum as large as possible?",
+    "options": [
+      "$8$",
+      "$7$",
+      "$6$",
+      "$14$"
+    ],
+    "answer": 1,
+    "explanation": "The terms are $20, 17, 14, 11, 8, 5, 2, -1, \\ldots$. The sum grows while the terms are positive, so it is largest after the $7$ positive terms ($S_7 = 77$)."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The $p$th, $q$th and $r$th terms of a G.P. with common ratio not $0$ or $\\pm 1$ are themselves in G.P. Then $p, q, r$ are in",
+    "options": [
+      "A.P.",
+      "G.P.",
+      "H.P.",
+      "decreasing order"
+    ],
+    "answer": 0,
+    "explanation": "$(ak^{q-1})^2 = ak^{p-1}\\cdot ak^{r-1}$ gives $k^{2q - 2} = k^{p + r - 2}$, so $2q = p + r$: $p, q, r$ are in A.P."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $a, b, c$ are in A.P., which of the following is also always in A.P.?",
+    "options": [
+      "$b + c,\\ c + a,\\ a + b$",
+      "$a^2, b^2, c^2$",
+      "$\\frac{1}{a}, \\frac{1}{b}, \\frac{1}{c}$",
+      "$2^a, 2^b, 2^c$"
+    ],
+    "answer": 0,
+    "explanation": "The differences are $(c + a) - (b + c) = a - b$ and $(a + b) - (c + a) = b - c$, which are equal because $b - a = c - b$. (Note $2^a, 2^b, 2^c$ is a G.P.)"
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For how many real numbers $x$ do $1, x, x^2$ (in this order) form an A.P.?",
+    "options": [
+      "Exactly two",
+      "Exactly one",
+      "None",
+      "Infinitely many"
+    ],
+    "answer": 1,
+    "explanation": "We need $2x = 1 + x^2$, that is $(x - 1)^2 = 0$, so $x = 1$ only (the constant sequence $1, 1, 1$)."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For every positive integer $n$, the sum $\\sum_{k=1}^{n} \\frac{1}{k(k + 1)}$ is",
+    "options": [
+      "greater than $1$, and it tends to $1$ as $n$ grows",
+      "less than $1$, and it tends to $\\frac{1}{2}$ as $n$ grows",
+      "less than $1$, and it tends to $1$ as $n$ grows",
+      "unbounded as $n$ grows"
+    ],
+    "answer": 2,
+    "explanation": "Since $\\frac{1}{k(k + 1)} = \\frac{1}{k} - \\frac{1}{k + 1}$, the sum telescopes to $1 - \\frac{1}{n + 1} = \\frac{n}{n + 1}$, which is below $1$ and tends to $1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For every positive integer $n$, the sum $1 + 3 + 5 + \\cdots + (2n - 1)$ of the first $n$ odd numbers is",
+    "options": [
+      "a perfect cube",
+      "an even number",
+      "a prime number",
+      "a perfect square"
+    ],
+    "answer": 3,
+    "explanation": "It is an A.P. with first term $1$ and common difference $2$, so the sum is $\\frac{n}{2}\\left[1 + (2n - 1)\\right] = n^2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which of the following infinite series has a finite sum?",
+    "options": [
+      "$1 + \\frac{1}{2} + \\frac{1}{3} + \\frac{1}{4} + \\cdots$",
+      "$1 - 1 + 1 - 1 + \\cdots$",
+      "$1 - \\frac{1}{2} + \\frac{1}{4} - \\frac{1}{8} + \\cdots$",
+      "$1 + \\frac{3}{2} + \\frac{9}{4} + \\cdots$"
+    ],
+    "answer": 2,
+    "explanation": "It is a G.P. with ratio $-\\frac{1}{2}$, $|r| < 1$, so its sum is $\\frac{1}{1 + 1/2} = \\frac{2}{3}$. The harmonic series diverges, $1 - 1 + \\cdots$ oscillates, and ratio $\\frac{3}{2}$ diverges."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "An A.P. has positive first term and negative common difference. As $n$ increases, the sum $S_n$ of its first $n$ terms",
+    "options": [
+      "first increases, then decreases and eventually becomes negative",
+      "always increases",
+      "always decreases",
+      "increases and approaches a finite limit"
+    ],
+    "answer": 0,
+    "explanation": "$S_n$ grows while the terms are positive, falls once they turn negative, and since $S_n$ is a quadratic in $n$ with negative leading coefficient $\\frac{d}{2}$, it finally goes below zero."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In a G.P. of positive terms, every term from the third onward equals the sum of the two terms just before it. The common ratio is",
+    "options": [
+      "$\\frac{\\sqrt{5} - 1}{2}$",
+      "$\\frac{1 - \\sqrt{5}}{2}$",
+      "$2$",
+      "$\\frac{1 + \\sqrt{5}}{2}$"
+    ],
+    "answer": 3,
+    "explanation": "$ar^{n+1} = ar^n + ar^{n-1}$ gives $r^2 = r + 1$, so $r = \\frac{1 \\pm \\sqrt{5}}{2}$. Positive terms need $r > 0$, hence $r = \\frac{1 + \\sqrt{5}}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Logarithm and Exponential Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The domain of $f(x) = \\ln(4 - x^2)$ is",
+    "options": [
+      "$[-2, 2]$",
+      "$(-2, 2)$",
+      "$(-\\infty, -2) \\cup (2, \\infty)$",
+      "$(0, 2)$"
+    ],
+    "answer": 1,
+    "explanation": "The logarithm needs $4 - x^2 > 0$, that is $x^2 < 4$, so $-2 < x < 2$; the end points give $\\ln 0$, which is undefined."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Logarithm and Exponential Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The domain of $f(x) = \\sqrt{\\log_{10}(x - 2)}$ is",
+    "options": [
+      "$(2, \\infty)$",
+      "$[3, \\infty)$",
+      "$(3, \\infty)$",
+      "$[2, \\infty)$"
+    ],
+    "answer": 1,
+    "explanation": "We need $x - 2 > 0$ for the logarithm and $\\log_{10}(x - 2) \\ge 0$ for the square root, so $x - 2 \\ge 1$, that is $x \\ge 3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Logarithm and Exponential Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The range of $f(x) = \\ln(1 + x^2)$, $x$ real, is",
+    "options": [
+      "$(0, \\infty)$",
+      "$(-\\infty, \\infty)$",
+      "$[1, \\infty)$",
+      "$[0, \\infty)$"
+    ],
+    "answer": 3,
+    "explanation": "$1 + x^2$ takes every value in $[1, \\infty)$, and $\\ln$ maps this onto $[0, \\infty)$; the value $0$ is reached at $x = 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Logarithm and Exponential Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "How many real solutions does the equation $\\log_2 x = 2 - x$ have?",
+    "options": [
+      "Exactly one",
+      "Exactly two",
+      "None",
+      "Three"
+    ],
+    "answer": 0,
+    "explanation": "$\\log_2 x$ is increasing and $2 - x$ is decreasing, so they meet at most once. At $x = 1$ the left side ($0$) is smaller and at $x = 2$ it ($1$) is larger, so they meet exactly once."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Logarithm and Exponential Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "How many real solutions does the equation $\\ln x = x - 1$ have?",
+    "options": [
+      "Exactly two",
+      "None",
+      "Exactly one",
+      "Infinitely many"
+    ],
+    "answer": 2,
+    "explanation": "The line $y = x - 1$ is the tangent to the concave curve $y = \\ln x$ at $(1, 0)$, so $\\ln x \\le x - 1$ with equality only at $x = 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Logarithm and Exponential Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The rule $\\log(x^2) = 2\\log x$ holds for exactly the real numbers $x$ with",
+    "options": [
+      "$x \\ne 0$",
+      "$x \\ge 1$",
+      "$x$ any real number",
+      "$x > 0$"
+    ],
+    "answer": 3,
+    "explanation": "$\\log(x^2)$ is defined for all $x \\ne 0$, but $2\\log x$ needs $x > 0$. For $x < 0$ the correct form is $\\log(x^2) = 2\\log|x|$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Logarithm and Exponential Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "If $0 < a < 1$, the function $y = \\log_a x$ is",
+    "options": [
+      "increasing on $(0, \\infty)$",
+      "decreasing on all real numbers",
+      "decreasing on $(0, \\infty)$",
+      "constant on $(0, \\infty)$"
+    ],
+    "answer": 2,
+    "explanation": "$\\log_a x = \\frac{\\ln x}{\\ln a}$ and $\\ln a < 0$ when $a < 1$, so the function is decreasing; it is defined only for $x > 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Logarithm and Exponential Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For a base $a > 1$, $\\log_a x$ is negative exactly when",
+    "options": [
+      "$x < 0$",
+      "$0 < x < 1$",
+      "$x > 1$",
+      "$0 < x < a$"
+    ],
+    "answer": 1,
+    "explanation": "With $a > 1$, $\\log_a x$ is increasing and $\\log_a 1 = 0$, so it is negative for $0 < x < 1$; it is undefined for $x \\le 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Logarithm and Exponential Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For $a > 0$, $a \\ne 1$, the graphs of $y = a^x$ and $y = \\log_a x$ are",
+    "options": [
+      "mirror images of each other in the line $y = x$",
+      "mirror images of each other in the $x$-axis",
+      "mirror images of each other in the $y$-axis",
+      "mirror images of each other in the line $y = -x$"
+    ],
+    "answer": 0,
+    "explanation": "The two functions are inverses of each other, and the graph of an inverse is the reflection of the original graph in the line $y = x$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Logarithm and Exponential Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The number $\\log_2 3$ is",
+    "options": [
+      "irrational",
+      "rational and equal to $\\frac{3}{2}$",
+      "an integer",
+      "rational but not an integer"
+    ],
+    "answer": 0,
+    "explanation": "If $\\log_2 3 = \\frac{p}{q}$ with positive integers $p, q$, then $2^p = 3^q$, which is impossible because the left side is even and the right side is odd."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Logarithm and Exponential Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Comparing the numbers $\\log_2 3$ and $\\log_3 5$ with each other and with $\\frac{3}{2}$, which conclusion is correct?",
+    "options": [
+      "$\\log_2 3 < \\log_3 5$",
+      "$\\log_2 3 > \\log_3 5$",
+      "$\\log_2 3 = \\log_3 5$",
+      "$\\log_3 5 > \\frac{3}{2}$"
+    ],
+    "answer": 1,
+    "explanation": "$2^{3/2} = \\sqrt{8} < 3$, so $\\log_2 3 > \\frac{3}{2}$; and $3^{3/2} = \\sqrt{27} > 5$, so $\\log_3 5 < \\frac{3}{2}$. Hence $\\log_2 3 > \\frac{3}{2} > \\log_3 5$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Logarithm and Exponential Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The sum $\\frac{1}{1!} + \\frac{1}{3!} + \\frac{1}{5!} + \\cdots$ equals",
+    "options": [
+      "$\\frac{e + e^{-1}}{2}$",
+      "$e - 1$",
+      "$\\frac{e - e^{-1}}{2}$",
+      "$\\frac{e}{2}$"
+    ],
+    "answer": 2,
+    "explanation": "$e = \\sum \\frac{1}{n!}$ and $e^{-1} = \\sum \\frac{(-1)^n}{n!}$. Subtracting cancels the even terms and doubles the odd ones, so the odd-factorial sum is $\\frac{e - e^{-1}}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Logarithm and Exponential Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "When the function $\\frac{e^x + e^{-x}}{2}$ is written as a power series in $x$, the series contains",
+    "options": [
+      "only odd powers of $x$",
+      "only even powers of $x$, with alternating signs",
+      "every power of $x$",
+      "only even powers of $x$, all with positive coefficients"
+    ],
+    "answer": 3,
+    "explanation": "Adding $e^x = \\sum\\frac{x^n}{n!}$ and $e^{-x} = \\sum\\frac{(-x)^n}{n!}$ cancels the odd powers and doubles the even ones, giving $1 + \\frac{x^2}{2!} + \\frac{x^4}{4!} + \\cdots$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Logarithm and Exponential Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The expansion $\\ln(1 + x) = x - \\frac{x^2}{2} + \\frac{x^3}{3} - \\cdots$ is valid exactly for",
+    "options": [
+      "$-1 \\le x \\le 1$",
+      "$-1 < x < 1$",
+      "$-1 < x \\le 1$",
+      "all real $x > -1$"
+    ],
+    "answer": 2,
+    "explanation": "The series converges for $|x| < 1$; at $x = 1$ it becomes the convergent alternating series for $\\ln 2$, while at $x = -1$ it is minus the divergent harmonic series."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Logarithm and Exponential Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The expansion $e^x = 1 + x + \\frac{x^2}{2!} + \\frac{x^3}{3!} + \\cdots$ is valid for",
+    "options": [
+      "all real $x$",
+      "$|x| < 1$ only",
+      "$x > 0$ only",
+      "$-1 < x \\le 1$ only"
+    ],
+    "answer": 0,
+    "explanation": "The exponential series converges for every real $x$ because $n!$ grows faster than any power $|x|^n$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Logarithm and Exponential Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The sum $\\frac{1}{2} - \\frac{1}{2 \\cdot 2^2} + \\frac{1}{3 \\cdot 2^3} - \\frac{1}{4 \\cdot 2^4} + \\cdots$ equals",
+    "options": [
+      "$\\ln 2$",
+      "$\\ln \\frac{1}{2}$",
+      "$e^{1/2} - 1$",
+      "$\\ln \\frac{3}{2}$"
+    ],
+    "answer": 3,
+    "explanation": "It is $x - \\frac{x^2}{2} + \\frac{x^3}{3} - \\cdots$ with $x = \\frac{1}{2}$, which is $\\ln(1 + \\frac{1}{2}) = \\ln \\frac{3}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Logarithm and Exponential Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The sum $\\sum_{n=1}^{\\infty} \\frac{1}{n \\cdot 2^n}$ equals",
+    "options": [
+      "$\\ln \\frac{3}{2}$",
+      "$\\ln 2$",
+      "$1$",
+      "$\\frac{1}{2}\\ln 2$"
+    ],
+    "answer": 1,
+    "explanation": "$-\\ln(1 - x) = x + \\frac{x^2}{2} + \\frac{x^3}{3} + \\cdots$; with $x = \\frac{1}{2}$ the sum is $-\\ln\\frac{1}{2} = \\ln 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Logarithm and Exponential Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For which real numbers $x$ is the expansion $2^x = 1 + x\\ln 2 + \\frac{(x\\ln 2)^2}{2!} + \\frac{(x\\ln 2)^3}{3!} + \\cdots$ true?",
+    "options": [
+      "Only for $|x| < 1$",
+      "For every real $x$",
+      "Only for $x > 0$",
+      "Only for $|x\\ln 2| < 1$"
+    ],
+    "answer": 1,
+    "explanation": "$2^x = e^{x\\ln 2}$, and the exponential series $e^y = \\sum \\frac{y^n}{n!}$ converges to $e^y$ for every real $y$, so the expansion holds for all real $x$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Logarithm and Exponential Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For $|x| < 1$, the expansion of $\\ln \\frac{1 + x}{1 - x}$ in powers of $x$ contains",
+    "options": [
+      "only even powers of $x$",
+      "every power of $x$, with alternating signs",
+      "a constant term $\\ln 2$",
+      "only odd powers of $x$"
+    ],
+    "answer": 3,
+    "explanation": "$\\ln(1 + x) - \\ln(1 - x) = 2\\left(x + \\frac{x^3}{3} + \\frac{x^5}{5} + \\cdots\\right)$: the even powers cancel, as expected for an odd function."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Logarithm and Exponential Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For every positive $x$, which comparison between $\\ln(1 + x)$ or $e^x$ and a simple polynomial in $x$ is correct?",
+    "options": [
+      "$\\ln(1 + x) < x$",
+      "$\\ln(1 + x) > x$",
+      "$e^x < 1 + x$",
+      "$e^x < 1 + x + \\frac{x^2}{2}$"
+    ],
+    "answer": 0,
+    "explanation": "$g(x) = x - \\ln(1 + x)$ has $g(0) = 0$ and $g'(x) = \\frac{x}{1 + x} > 0$, so $\\ln(1 + x) < x$. For $x > 0$ every term of the series of $e^x$ is positive, so $e^x$ exceeds both partial sums."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Logarithm and Exponential Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "How many real solutions does the equation $e^x = x$ have?",
+    "options": [
+      "Exactly one",
+      "Exactly two",
+      "None",
+      "Infinitely many"
+    ],
+    "answer": 2,
+    "explanation": "For every real $x$, $e^x \\ge 1 + x > x$, so $e^x$ never equals $x$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Logarithm and Exponential Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The equation $e^x = kx$ has exactly two real solutions exactly when",
+    "options": [
+      "$k = e$",
+      "$0 < k < e$",
+      "$k < 0$",
+      "$k > e$"
+    ],
+    "answer": 3,
+    "explanation": "The line $y = ex$ touches $y = e^x$ at $(1, e)$. A steeper line $k > e$ cuts the curve twice; $0 \\le k < e$ gives no solution, $k = e$ one, and $k < 0$ one negative solution."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Binomial Theorem",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The expansion of $(2x - 3y)^{11}$ has",
+    "options": [
+      "11 terms, with one middle term",
+      "12 terms, with one middle term",
+      "12 terms, with two middle terms",
+      "11 terms, with two middle terms"
+    ],
+    "answer": 2,
+    "explanation": "$(a + b)^n$ has $n + 1$ terms, so here $12$ terms; an even number of terms has two middle ones (the 6th and 7th)."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Binomial Theorem",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For a positive integer $n$, a term not containing $x$ appears in the expansion of $\\left(x^3 - \\frac{2}{x^2}\\right)^n$ exactly when",
+    "options": [
+      "$n$ is a multiple of $3$",
+      "$n$ is a multiple of $5$",
+      "$n$ is a multiple of $15$",
+      "$n$ is any positive integer"
+    ],
+    "answer": 1,
+    "explanation": "The general term is $\\binom{n}{r}(-2)^r x^{3(n - r) - 2r} = \\binom{n}{r}(-2)^r x^{3n - 5r}$. It is free of $x$ when $3n = 5r$ for an integer $r$, which is possible exactly when $5$ divides $n$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Binomial Theorem",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For $n \\ge 1$, the sum $\\binom{n}{0} + \\binom{n}{2} + \\binom{n}{4} + \\cdots$ of the coefficients of the odd-numbered terms of $(1 + x)^n$ equals",
+    "options": [
+      "$2^{n-1}$",
+      "$2^n$",
+      "$2^{n-2}$",
+      "$\\frac{n}{2}$"
+    ],
+    "answer": 0,
+    "explanation": "Putting $x = 1$ and $x = -1$ in $(1 + x)^n$ gives $\\sum \\binom{n}{r} = 2^n$ and $\\sum (-1)^r\\binom{n}{r} = 0$. Adding, twice the even-index sum is $2^n$, so it is $2^{n-1}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Binomial Theorem",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In the expansion of $(a + b)^n$, the binomial coefficients of two terms equally far from the beginning and from the end are",
+    "options": [
+      "equal",
+      "in the ratio $n : 1$",
+      "different by $1$",
+      "together equal to $2^n$"
+    ],
+    "answer": 0,
+    "explanation": "The $(r + 1)$th term from the start has coefficient $\\binom{n}{r}$ and the $(r + 1)$th from the end has $\\binom{n}{n - r}$, and $\\binom{n}{r} = \\binom{n}{n - r}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Binomial Theorem",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "When $n$ is odd, the greatest binomial coefficient in the expansion of $(1 + x)^n$ occurs",
+    "options": [
+      "at the single middle term only",
+      "at the two middle terms, which have equal coefficients",
+      "at the first and last terms",
+      "at the second-to-last term only"
+    ],
+    "answer": 1,
+    "explanation": "For odd $n$ there are $n + 1$ (an even number of) terms, and the largest coefficients are $\\binom{n}{\\frac{n-1}{2}} = \\binom{n}{\\frac{n+1}{2}}$, the two middle ones."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Binomial Theorem",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The expansion $(1 + x)^{-1} = 1 - x + x^2 - x^3 + \\cdots$ is valid exactly when",
+    "options": [
+      "$x \\ne -1$",
+      "$x > -1$",
+      "$-1 < x < 1$",
+      "$-1 \\le x \\le 1$"
+    ],
+    "answer": 2,
+    "explanation": "The right side is a geometric series with ratio $-x$, which converges only when $|x| < 1$; at $x = 1$ it oscillates and at $x = -1$ it diverges."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Binomial Theorem",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The expansion of $(2 + x)^{-3}$ in ascending powers of $x$ is valid for",
+    "options": [
+      "$|x| < 1$",
+      "$|x| < \\frac{1}{2}$",
+      "$|x| < 3$",
+      "$|x| < 2$"
+    ],
+    "answer": 3,
+    "explanation": "$(2 + x)^{-3} = \\frac{1}{8}\\left(1 + \\frac{x}{2}\\right)^{-3}$, and the series for $(1 + t)^{-3}$ needs $|t| < 1$, so $\\left|\\frac{x}{2}\\right| < 1$, that is $|x| < 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Binomial Theorem",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "When $n$ is a negative integer, the binomial expansion of $(1 + x)^n$",
+    "options": [
+      "has $n + 1$ terms and holds for all real $x$",
+      "has $|n| + 1$ terms and holds for all real $x$",
+      "has infinitely many terms and needs $|x| < 1$",
+      "has infinitely many terms and holds for all real $x$"
+    ],
+    "answer": 2,
+    "explanation": "For a negative index the coefficients $\\frac{n(n - 1)\\cdots(n - r + 1)}{r!}$ never become zero, so the series never ends, and it converges only for $|x| < 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Binomial Theorem",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For $|x| < 1$, the coefficient of $x^2$ in the expansion of $\\sqrt{1 + x}$ is",
+    "options": [
+      "$-\\frac{1}{8}$",
+      "$\\frac{1}{8}$",
+      "$-\\frac{1}{4}$",
+      "$\\frac{1}{4}$"
+    ],
+    "answer": 0,
+    "explanation": "With $n = \\frac{1}{2}$, the coefficient is $\\frac{n(n - 1)}{2!} = \\frac{\\frac{1}{2}\\cdot\\left(-\\frac{1}{2}\\right)}{2} = -\\frac{1}{8}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Binomial Theorem",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For a positive integer $n$, the number $(\\sqrt{2} + 1)^n + (\\sqrt{2} - 1)^n$ is an integer exactly when",
+    "options": [
+      "$n$ is odd",
+      "$n$ is a multiple of $4$",
+      "$n$ is any positive integer",
+      "$n$ is even"
+    ],
+    "answer": 3,
+    "explanation": "The sum is $\\sum\\binom{n}{k}(\\sqrt{2})^{n - k}\\left[1 + (-1)^k\\right] = 2\\sum_{k\\ \\mathrm{even}}\\binom{n}{k}(\\sqrt{2})^{n - k}$. For even $n$ each $n - k$ is even, giving an integer; for odd $n$ each $n - k$ is odd, giving $\\sqrt{2}$ times an integer (e.g. $n = 1$ gives $2\\sqrt{2}$)."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Binomial Theorem",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In the expansion of $(1 - x)^{10}$, the coefficients of successive powers of $x$",
+    "options": [
+      "are all positive",
+      "alternate in sign, starting with a positive one",
+      "are all negative",
+      "alternate in sign, starting with a negative one"
+    ],
+    "answer": 1,
+    "explanation": "The general term is $\\binom{10}{r}(-x)^r = (-1)^r\\binom{10}{r}x^r$, positive for even $r$ (including $r = 0$) and negative for odd $r$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Binomial Theorem",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The sum of all the coefficients in the expansion of $(3x - 2)^7$ is",
+    "options": [
+      "$5^7$",
+      "$1$",
+      "$-1$",
+      "$3^7$"
+    ],
+    "answer": 1,
+    "explanation": "The sum of the coefficients of a polynomial is its value at $x = 1$: $(3 - 2)^7 = 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Binomial Theorem",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For $n \\ge 1$, the value of $\\binom{n}{0} - \\binom{n}{1} + \\binom{n}{2} - \\cdots + (-1)^n\\binom{n}{n}$ is",
+    "options": [
+      "$1$",
+      "$2^n$",
+      "$-1$",
+      "$0$"
+    ],
+    "answer": 3,
+    "explanation": "It is the expansion of $(1 - 1)^n = 0^n = 0$ for $n \\ge 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Binomial Theorem",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The sum $\\sum_{r=0}^{n} r\\binom{n}{r}$ equals",
+    "options": [
+      "$n \\cdot 2^{n-1}$",
+      "$n \\cdot 2^n$",
+      "$2^{n-1}$",
+      "$(n + 1)2^{n-1}$"
+    ],
+    "answer": 0,
+    "explanation": "Since $r\\binom{n}{r} = n\\binom{n-1}{r-1}$, the sum is $n\\sum\\binom{n-1}{r-1} = n \\cdot 2^{n-1}$. (Or differentiate $(1 + x)^n$ and put $x = 1$.)"
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Binomial Theorem",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In the expansion of $\\left(x + \\frac{1}{x}\\right)^n$, the powers of $x$ that occur",
+    "options": [
+      "are all even, whatever $n$ is",
+      "are all non-negative",
+      "are all even or all odd, matching whether $n$ is even or odd",
+      "are all odd, whatever $n$ is"
+    ],
+    "answer": 2,
+    "explanation": "The general term is $\\binom{n}{r}x^{n - r}x^{-r} = \\binom{n}{r}x^{n - 2r}$, so the powers are $n, n - 2, \\ldots, -n$, all differing from $n$ by an even number."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Binomial Theorem",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "When $\\left(\\sqrt[3]{2} + \\sqrt{5}\\right)^{10}$ is expanded, how many of its eleven terms are integers?",
+    "options": [
+      "$3$",
+      "$4$",
+      "$1$",
+      "$2$"
+    ],
+    "answer": 3,
+    "explanation": "The general term is $\\binom{10}{r}2^{\\frac{10 - r}{3}}5^{\\frac{r}{2}}$. It is an integer when $r$ is even and $10 - r$ is a multiple of $3$, that is $r = 4$ or $r = 10$: two terms."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Binomial Theorem",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which identity holds for $1 \\le r \\le n$?",
+    "options": [
+      "$\\binom{n}{r} + \\binom{n}{r + 1} = \\binom{n + 1}{r}$",
+      "$\\binom{n}{r} = \\binom{n}{n + r}$",
+      "$\\binom{n}{r} + \\binom{n}{r - 1} = \\binom{n + 1}{r}$",
+      "$\\binom{n}{r} + \\binom{n}{r - 1} = \\binom{n + 1}{r - 1}$"
+    ],
+    "answer": 2,
+    "explanation": "This is Pascal's rule: a choice of $r$ from $n + 1$ objects either leaves out one fixed object ($\\binom{n}{r}$ ways) or includes it ($\\binom{n}{r - 1}$ ways)."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Binomial Theorem",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In the expansion of $(a + b)^n$, the ratio $\\frac{T_{r+1}}{T_r}$ of the $(r + 1)$th term to the $r$th term is",
+    "options": [
+      "$\\frac{n - r}{r + 1}\\cdot\\frac{b}{a}$",
+      "$\\frac{n - r + 1}{r}\\cdot\\frac{b}{a}$",
+      "$\\frac{n - r + 1}{r}\\cdot\\frac{a}{b}$",
+      "$\\frac{r}{n - r + 1}\\cdot\\frac{b}{a}$"
+    ],
+    "answer": 1,
+    "explanation": "$T_{r+1} = \\binom{n}{r}a^{n - r}b^r$ and $T_r = \\binom{n}{r - 1}a^{n - r + 1}b^{r - 1}$, and $\\frac{\\binom{n}{r}}{\\binom{n}{r-1}} = \\frac{n - r + 1}{r}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Binomial Theorem",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For every positive integer $n$, the number $9^n - 8n - 1$ is divisible by",
+    "options": [
+      "$64$",
+      "$128$",
+      "$72$",
+      "$81$"
+    ],
+    "answer": 0,
+    "explanation": "$9^n = (1 + 8)^n = 1 + 8n + \\binom{n}{2}8^2 + \\cdots$, so $9^n - 8n - 1$ is a multiple of $64$. For $n = 2$ it equals exactly $64$, so $72$, $81$ and $128$ fail."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Binomial Theorem",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Using the binomial theorem, the value of $(1.01)^{10}$ is closest to",
+    "options": [
+      "$1.105$",
+      "$1.010$",
+      "$1.100$",
+      "$1.110$"
+    ],
+    "answer": 0,
+    "explanation": "$(1 + 0.01)^{10} \\approx 1 + 10(0.01) + 45(0.0001) + 120(0.000001) = 1 + 0.1 + 0.0045 + 0.00012 \\approx 1.1046$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Binomial Theorem",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For $|x| < 1$, the infinite series $1 + 2x + 3x^2 + 4x^3 + \\cdots$ adds up to",
+    "options": [
+      "$\\frac{1}{1 - x}$",
+      "$\\frac{1}{(1 - x)^2}$",
+      "$\\frac{1}{(1 + x)^2}$",
+      "$\\frac{x}{(1 - x)^2}$"
+    ],
+    "answer": 1,
+    "explanation": "By the binomial theorem for index $-2$, $(1 - x)^{-2} = \\sum \\frac{2 \\cdot 3 \\cdots (r + 1)}{r!}x^r = \\sum (r + 1)x^r$, which is exactly this series."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Binomial Theorem",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "After simplifying, how many terms does $(1 + x)^{10} + (1 - x)^{10}$ have?",
+    "options": [
+      "$11$",
+      "$22$",
+      "$6$",
+      "$5$"
+    ],
+    "answer": 2,
+    "explanation": "The odd powers of $x$ cancel and the even ones double, leaving the powers $x^0, x^2, \\ldots, x^{10}$: six terms."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For $0 \\le r \\le n$, the numbers ${}^nP_r$ and ${}^nC_r$ are related by",
+    "options": [
+      "${}^nC_r = r! \\cdot {}^nP_r$",
+      "${}^nP_r = n! \\cdot {}^nC_r$",
+      "${}^nP_r = (n - r)! \\cdot {}^nC_r$",
+      "${}^nP_r = r! \\cdot {}^nC_r$"
+    ],
+    "answer": 3,
+    "explanation": "An arrangement of $r$ objects is a choice of the $r$ objects (${}^nC_r$ ways) followed by an ordering of them ($r!$ ways)."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which statement is true for every positive integer $n$?",
+    "options": [
+      "$\\binom{n}{0} = 0$ and $\\binom{n}{n} = 1$",
+      "$\\binom{n}{1} = \\binom{n}{n} = n$",
+      "$\\binom{n}{0} = \\binom{n}{n} = 1$",
+      "$\\binom{n}{0} = n$"
+    ],
+    "answer": 2,
+    "explanation": "There is exactly one way to choose nothing and exactly one way to choose everything; algebraically $\\frac{n!}{0!\\,n!} = 1$ with $0! = 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "If $\\binom{n}{a} = \\binom{n}{b}$ where $a \\ne b$ and both lie between $0$ and $n$, then",
+    "options": [
+      "$a + b = n$",
+      "$a = b + 1$",
+      "$ab = n$",
+      "$a - b = n$"
+    ],
+    "answer": 0,
+    "explanation": "Choosing $a$ objects is the same as leaving out $n - a$, so $\\binom{n}{a} = \\binom{n}{n - a}$; equal values with $a \\ne b$ force $b = n - a$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For a fixed $n \\ge 2$, as $r$ increases from $1$ to $n$, the value of ${}^nP_r$",
+    "options": [
+      "increases up to the middle and then decreases",
+      "decreases",
+      "stays the same",
+      "increases, except that ${}^nP_{n-1} = {}^nP_n$"
+    ],
+    "answer": 3,
+    "explanation": "${}^nP_{r+1} = {}^nP_r \\cdot (n - r)$, and the factor $n - r$ exceeds $1$ until $r = n - 1$, where it equals $1$, giving ${}^nP_{n-1} = {}^nP_n = n!$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "How many different arrangements of the letters of the word SEEDED are there?",
+    "options": [
+      "$120$",
+      "$60$",
+      "$720$",
+      "$30$"
+    ],
+    "answer": 1,
+    "explanation": "The word has six letters with E three times and D twice, so the count is $\\frac{6!}{3!\\,2!} = \\frac{720}{12} = 60$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Why is the number of ways to seat $n$ different people round a circular table $(n - 1)!$ and not $n!$?",
+    "options": [
+      "One person must always be left standing",
+      "Each circular seating appears $n$ times among the $n!$ row arrangements, once for each rotation",
+      "A seating and its mirror image are always counted as the same",
+      "The first chair at a round table cannot be used"
+    ],
+    "answer": 1,
+    "explanation": "Rotating everyone one place gives the same circular seating, and there are $n$ such rotations, so the count is $\\frac{n!}{n} = (n - 1)!$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "How many different necklaces can be made from $7$ different beads, if turning the necklace over gives the same necklace?",
+    "options": [
+      "$720$",
+      "$5040$",
+      "$2520$",
+      "$360$"
+    ],
+    "answer": 3,
+    "explanation": "Circular arrangements number $(7 - 1)! = 720$, and each necklace is counted twice (once for each way it can be flipped), giving $\\frac{720}{2} = 360$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A convex polygon has exactly twice as many diagonals as sides. How many sides does it have?",
+    "options": [
+      "$7$",
+      "$8$",
+      "$6$",
+      "$10$"
+    ],
+    "answer": 0,
+    "explanation": "A convex $n$-gon has $\\frac{n(n - 3)}{2}$ diagonals. Setting this equal to $2n$ gives $n - 3 = 4$, so $n = 7$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Ten points lie in a plane, and exactly four of them lie on one straight line; no other three are collinear. How many triangles have their vertices among these points?",
+    "options": [
+      "$120$",
+      "$112$",
+      "$116$",
+      "$117$"
+    ],
+    "answer": 2,
+    "explanation": "Any three points form a triangle unless they are collinear: $\\binom{10}{3} - \\binom{4}{3} = 120 - 4 = 116$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Twelve points lie in a plane, and exactly five of them lie on one straight line; no other three are collinear. How many different straight lines do these points determine?",
+    "options": [
+      "$56$",
+      "$66$",
+      "$61$",
+      "$57$"
+    ],
+    "answer": 3,
+    "explanation": "Pairs give $\\binom{12}{2} = 66$ lines, but the $\\binom{5}{2} = 10$ pairs from the collinear points all give the same single line: $66 - 10 + 1 = 57$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Eight straight lines lie in a plane, no two parallel and no three passing through one point. How many points of intersection do they have?",
+    "options": [
+      "$56$",
+      "$16$",
+      "$28$",
+      "$64$"
+    ],
+    "answer": 2,
+    "explanation": "Each pair of lines meets in exactly one point and no point is shared by three lines, so the count is $\\binom{8}{2} = 28$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "What is the greatest possible number of points in which six circles in a plane can intersect one another?",
+    "options": [
+      "$15$",
+      "$30$",
+      "$36$",
+      "$12$"
+    ],
+    "answer": 1,
+    "explanation": "Two circles meet in at most $2$ points, and there are $\\binom{6}{2} = 15$ pairs, so at most $2 \\times 15 = 30$ points."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "How many rectangles (squares included) can be found on an $8 \\times 8$ chessboard?",
+    "options": [
+      "$1296$",
+      "$204$",
+      "$784$",
+      "$1024$"
+    ],
+    "answer": 0,
+    "explanation": "A rectangle is fixed by choosing $2$ of the $9$ horizontal lines and $2$ of the $9$ vertical lines: $\\binom{9}{2}^2 = 36^2 = 1296$. ($204$ counts only the squares.)"
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "After collecting like terms, how many different terms does the expansion of $(a + b + c)^8$ have?",
+    "options": [
+      "$45$",
+      "$9$",
+      "$27$",
+      "$36$"
+    ],
+    "answer": 0,
+    "explanation": "Each term is $a^p b^q c^s$ with $p + q + s = 8$ and $p, q, s \\ge 0$; the number of such triples is $\\binom{8 + 2}{2} = 45$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "How many triangles can be formed by joining vertices of a regular hexagon so that no side of the triangle is a side of the hexagon?",
+    "options": [
+      "$20$",
+      "$2$",
+      "$6$",
+      "$12$"
+    ],
+    "answer": 1,
+    "explanation": "No two chosen vertices may be adjacent, and among six vertices round a hexagon this leaves only alternate vertices: $\\{1, 3, 5\\}$ and $\\{2, 4, 6\\}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "From $3$ identical apples and $4$ identical oranges, in how many ways can a selection containing at least one fruit be made?",
+    "options": [
+      "$20$",
+      "$12$",
+      "$19$",
+      "$127$"
+    ],
+    "answer": 2,
+    "explanation": "The number of apples can be $0$ to $3$ ($4$ choices) and of oranges $0$ to $4$ ($5$ choices): $4 \\times 5 = 20$, minus the empty selection, gives $19$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "How many positive divisors does $360$ have?",
+    "options": [
+      "$18$",
+      "$30$",
+      "$12$",
+      "$24$"
+    ],
+    "answer": 3,
+    "explanation": "$360 = 2^3 \\cdot 3^2 \\cdot 5$. A divisor picks an exponent for each prime, giving $(3 + 1)(2 + 1)(1 + 1) = 24$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In how many ways can $5$ boys and $3$ girls stand in a row so that no two girls stand next to each other?",
+    "options": [
+      "$4320$",
+      "$2880$",
+      "$14400$",
+      "$720$"
+    ],
+    "answer": 2,
+    "explanation": "Arrange the boys in $5! = 120$ ways; this leaves $6$ gaps, and the girls take $3$ of them in order in ${}^6P_3 = 120$ ways: $120 \\times 120 = 14400$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In how many ways can $6$ different books be split into $3$ groups of $2$ books each, the groups not being labelled?",
+    "options": [
+      "$15$",
+      "$90$",
+      "$30$",
+      "$45$"
+    ],
+    "answer": 0,
+    "explanation": "Into labelled groups: $\\frac{6!}{2!\\,2!\\,2!} = 90$. The $3$ groups can be labelled in $3! = 6$ ways, so unlabelled groups number $\\frac{90}{6} = 15$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "How many four-digit numbers have all their digits different?",
+    "options": [
+      "$5040$",
+      "$4320$",
+      "$3024$",
+      "$4536$"
+    ],
+    "answer": 3,
+    "explanation": "The first digit can be $1$ to $9$ ($9$ ways), then the remaining three places are filled from the other $9$ digits in $9 \\times 8 \\times 7$ ways: $9 \\times 504 = 4536$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Four letters are put into four addressed envelopes, one letter per envelope. In how many ways can this be done so that no letter goes into its own envelope?",
+    "options": [
+      "$8$",
+      "$9$",
+      "$11$",
+      "$23$"
+    ],
+    "answer": 1,
+    "explanation": "By inclusion-exclusion the number of derangements is $4!\\left(1 - 1 + \\frac{1}{2!} - \\frac{1}{3!} + \\frac{1}{4!}\\right) = 24 - 24 + 12 - 4 + 1 = 9$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Of the $n!$ arrangements of $n$ different objects in a row ($n \\ge 2$), how many have two particular objects side by side?",
+    "options": [
+      "$(n - 1)!$",
+      "$2(n - 1)!$",
+      "$2(n - 2)!$",
+      "$n(n - 1)$"
+    ],
+    "answer": 1,
+    "explanation": "Tie the two objects into one block: $n - 1$ units can be arranged in $(n - 1)!$ ways, and the two objects inside the block in $2$ ways."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "If ${}^nP_r = 720$ and ${}^nC_r = 120$, then $r$ equals",
+    "options": [
+      "$4$",
+      "$6$",
+      "$2$",
+      "$3$"
+    ],
+    "answer": 3,
+    "explanation": "${}^nP_r = r! \\cdot {}^nC_r$, so $r! = \\frac{720}{120} = 6$, which gives $r = 3$."
+  }
+]

@@ -1,0 +1,1442 @@
+[
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A fair die is rolled three times. The probability that the three numbers come out in strictly increasing order is",
+    "options": [
+      "$\\frac{5}{108}$",
+      "$\\frac{5}{9}$",
+      "$\\frac{1}{6}$",
+      "$\\frac{5}{54}$"
+    ],
+    "answer": 3,
+    "explanation": "Any $3$ distinct numbers can appear in increasing order in exactly one way: $\\binom63 = 20$ outcomes of $216$, so $\\frac{20}{216} = \\frac{5}{54}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A two-digit number ($10$ to $99$) is picked at random. The probability that its digits add up to $9$ is",
+    "options": [
+      "$\\frac{1}{9}$",
+      "$\\frac{4}{45}$",
+      "$\\frac{1}{10}$",
+      "$\\frac{1}{11}$"
+    ],
+    "answer": 2,
+    "explanation": "The numbers are $18, 27, 36, 45, 54, 63, 72, 81, 90$: $9$ of the $90$ two-digit numbers, so $\\frac{1}{10}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "All distinct arrangements of the letters of KARMA are written on slips and one slip is drawn. The probability that the arrangement begins and ends with A is",
+    "options": [
+      "$\\frac{1}{20}$",
+      "$\\frac{1}{5}$",
+      "$\\frac{1}{10}$",
+      "$\\frac{2}{5}$"
+    ],
+    "answer": 2,
+    "explanation": "There are $\\frac{5!}{2!} = 60$ arrangements. With A at both ends, K, R, M fill the middle in $3! = 6$ ways, so $\\frac{6}{60} = \\frac{1}{10}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For events $A$ and $B$, $P(A) = 0.5$, $P(B) = 0.4$ and $P(A \\cup B) = 0.7$. Then $P(A \\mid B)$ is",
+    "options": [
+      "$0.5$",
+      "$0.4$",
+      "$0.2$",
+      "$0.35$"
+    ],
+    "answer": 0,
+    "explanation": "$P(A \\cap B) = 0.5 + 0.4 - 0.7 = 0.2$, so $P(A \\mid B) = \\frac{0.2}{0.4} = 0.5$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Events $E$ and $F$ are independent with $P(E) = 0.25$ and $P(E \\cap F) = 0.15$. Then $P(E \\cup F)$ is",
+    "options": [
+      "$0.85$",
+      "$0.7$",
+      "$0.75$",
+      "$0.55$"
+    ],
+    "answer": 1,
+    "explanation": "$P(F) = \\frac{0.15}{0.25} = 0.6$, so $P(E \\cup F) = 0.25 + 0.6 - 0.15 = 0.7$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Bag I has $3$ red and $2$ black balls; Bag II has $2$ red and $4$ black balls. A bag is picked at random and a ball drawn from it is red. The probability that it came from Bag I is",
+    "options": [
+      "$\\frac{9}{14}$",
+      "$\\frac{3}{5}$",
+      "$\\frac{5}{14}$",
+      "$\\frac{1}{2}$"
+    ],
+    "answer": 0,
+    "explanation": "By Bayes' theorem, $P = \\frac{\\frac12 \\cdot \\frac35}{\\frac12 \\cdot \\frac35 + \\frac12 \\cdot \\frac13} = \\frac{3/5}{14/15} = \\frac{9}{14}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student guesses every answer in a true/false quiz of $5$ questions. The probability of getting exactly $4$ right is",
+    "options": [
+      "$\\frac{5}{32}$",
+      "$\\frac{1}{8}$",
+      "$\\frac{3}{16}$",
+      "$\\frac{1}{32}$"
+    ],
+    "answer": 0,
+    "explanation": "$\\binom54\\left(\\frac12\\right)^5 = \\frac{5}{32}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A binomial variate has mean $6$ and variance $4$. The number of trials $n$ is",
+    "options": [
+      "$9$",
+      "$12$",
+      "$18$",
+      "$24$"
+    ],
+    "answer": 2,
+    "explanation": "$q = \\frac{npq}{np} = \\frac{4}{6} = \\frac23$, so $p = \\frac13$ and $n = \\frac{6}{1/3} = 18$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A biased coin shows heads with probability $\\frac23$. It is tossed $5$ times. The probability of getting more heads than tails is",
+    "options": [
+      "$\\frac{17}{81}$",
+      "$\\frac{64}{81}$",
+      "$\\frac{1}{2}$",
+      "$\\frac{112}{243}$"
+    ],
+    "answer": 1,
+    "explanation": "$P(3) + P(4) + P(5) = \\frac{10 \\cdot 8 + 5 \\cdot 16 + 32}{243} = \\frac{192}{243} = \\frac{64}{81}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two fair dice are thrown. The probability that the product of the two numbers is a prime number is",
+    "options": [
+      "$\\frac{1}{12}$",
+      "$\\frac{1}{4}$",
+      "$\\frac{1}{6}$",
+      "$\\frac{1}{9}$"
+    ],
+    "answer": 2,
+    "explanation": "A product is prime only when one die shows $1$ and the other $2$, $3$ or $5$: $3 \\times 2 = 6$ ordered pairs, so $\\frac{6}{36} = \\frac16$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "An event has probability $0.35$. The odds in favour of the event are",
+    "options": [
+      "$13 : 7$",
+      "$7 : 20$",
+      "$1 : 3$",
+      "$7 : 13$"
+    ],
+    "answer": 3,
+    "explanation": "$0.35 = \\frac{7}{20}$: $7$ favourable to $13$ unfavourable, so the odds in favour are $7 : 13$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "$A$ and $B$ are mutually exclusive events with $P(A) = 0.35$ and $P(B) = 0.45$. The probability that neither occurs is",
+    "options": [
+      "$0.8$",
+      "$0.3575$",
+      "$0.2$",
+      "$0.1$"
+    ],
+    "answer": 2,
+    "explanation": "Since $A \\cap B$ is empty, $P(A \\cup B) = 0.35 + 0.45 = 0.8$, and $P(\\text{neither}) = 1 - 0.8 = 0.2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Four fair coins are tossed. The probability of getting at least $3$ heads is",
+    "options": [
+      "$\\frac{1}{4}$",
+      "$\\frac{3}{8}$",
+      "$\\frac{5}{16}$",
+      "$\\frac{11}{16}$"
+    ],
+    "answer": 2,
+    "explanation": "$P(3) + P(4) = \\frac{\\binom43 + \\binom44}{16} = \\frac{4 + 1}{16} = \\frac{5}{16}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Three different numbers are taken at random from $1, 2, \\ldots, 7$. The probability that their product is odd is",
+    "options": [
+      "$\\frac{4}{7}$",
+      "$\\frac{64}{343}$",
+      "$\\frac{1}{8}$",
+      "$\\frac{4}{35}$"
+    ],
+    "answer": 3,
+    "explanation": "All three must be odd, chosen from $1, 3, 5, 7$: $\\frac{\\binom43}{\\binom73} = \\frac{4}{35}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "From $4$ seniors and $6$ juniors, a captain and a vice-captain are picked at random. The probability that both are juniors is",
+    "options": [
+      "$\\frac{9}{25}$",
+      "$\\frac{2}{15}$",
+      "$\\frac{1}{3}$",
+      "$\\frac{3}{5}$"
+    ],
+    "answer": 2,
+    "explanation": "$\\frac{6}{10} \\times \\frac{5}{9} = \\frac13$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "One card is drawn from a well-shuffled pack of $52$. The probability that it is a red face card is",
+    "options": [
+      "$\\frac{3}{13}$",
+      "$\\frac{1}{26}$",
+      "$\\frac{3}{26}$",
+      "$\\frac{6}{13}$"
+    ],
+    "answer": 2,
+    "explanation": "There are $6$ red face cards (J, Q, K of hearts and diamonds), so $\\frac{6}{52} = \\frac{3}{26}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "$P(A) = 0.6$, $P(B \\mid A) = 0.5$ and $P(B \\mid A') = 0.25$. Then $P(B)$ is",
+    "options": [
+      "$0.75$",
+      "$0.3$",
+      "$0.4$",
+      "$0.375$"
+    ],
+    "answer": 2,
+    "explanation": "By total probability, $P(B) = 0.6(0.5) + 0.4(0.25) = 0.3 + 0.1 = 0.4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "$P(A) = 0.4$, $P(B \\mid A) = 0.7$ and $P(B \\mid A') = 0.3$. Then $P(A \\mid B)$ is",
+    "options": [
+      "$\\frac{7}{10}$",
+      "$\\frac{7}{25}$",
+      "$\\frac{9}{23}$",
+      "$\\frac{14}{23}$"
+    ],
+    "answer": 3,
+    "explanation": "$P(A \\cap B) = 0.28$ and $P(B) = 0.28 + 0.6(0.3) = 0.46$, so $P(A \\mid B) = \\frac{0.28}{0.46} = \\frac{14}{23}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A random variable $X$ takes the values $0, 1, 2$ with probabilities $k, 2k, 3k$. The mean of $X$ is",
+    "options": [
+      "$1$",
+      "$\\frac{4}{3}$",
+      "$\\frac{5}{3}$",
+      "$\\frac{2}{3}$"
+    ],
+    "answer": 1,
+    "explanation": "$6k = 1$ gives $k = \\frac16$. $E(X) = 0 \\cdot k + 1 \\cdot 2k + 2 \\cdot 3k = 8k = \\frac43$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A random variable $X$ has $P(X = x) = c\\,x^2$ for $x = 1, 2, 3$. The variance of $X$ is",
+    "options": [
+      "$\\frac{19}{49}$",
+      "$\\frac{18}{7}$",
+      "$\\frac{25}{49}$",
+      "$\\frac{1}{7}$"
+    ],
+    "answer": 0,
+    "explanation": "$14c = 1$, so $c = \\frac{1}{14}$. $E(X) = \\frac{36}{14} = \\frac{18}{7}$, $E(X^2) = \\frac{98}{14} = 7$, so $\\mathrm{Var} = 7 - \\frac{324}{49} = \\frac{19}{49}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A red die and a blue die are rolled. The probability that the red die shows at least twice the number on the blue die is",
+    "options": [
+      "$\\frac{1}{6}$",
+      "$\\frac{5}{18}$",
+      "$\\frac{1}{4}$",
+      "$\\frac{1}{3}$"
+    ],
+    "answer": 2,
+    "explanation": "Blue $1$: red $2$ to $6$ ($5$); blue $2$: red $4$ to $6$ ($3$); blue $3$: red $6$ ($1$). Total $9$, so $\\frac{9}{36} = \\frac14$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A four-digit number is formed at random from the digits $1, 2, 3, 4, 5$ without repetition. The probability that it is divisible by $5$ is",
+    "options": [
+      "$\\frac{1}{4}$",
+      "$\\frac{1}{5}$",
+      "$\\frac{4}{5}$",
+      "$\\frac{1}{10}$"
+    ],
+    "answer": 1,
+    "explanation": "It must end in $5$; each of the five digits is equally likely to be last, so the probability is $\\frac15$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Three shooters hit a target independently with probabilities $\\frac12$, $\\frac13$ and $\\frac14$. The probability that exactly two of them hit is",
+    "options": [
+      "$\\frac{1}{4}$",
+      "$\\frac{11}{24}$",
+      "$\\frac{1}{24}$",
+      "$\\frac{3}{4}$"
+    ],
+    "answer": 0,
+    "explanation": "$\\frac12 \\cdot \\frac13 \\cdot \\frac34 + \\frac12 \\cdot \\frac23 \\cdot \\frac14 + \\frac12 \\cdot \\frac13 \\cdot \\frac14 = \\frac{3 + 2 + 1}{24} = \\frac14$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Two independent events have probabilities $0.2$ and $0.5$. The probability that at least one of them happens is",
+    "options": [
+      "$0.7$",
+      "$0.1$",
+      "$0.4$",
+      "$0.6$"
+    ],
+    "answer": 3,
+    "explanation": "$1 - (1 - 0.2)(1 - 0.5) = 1 - 0.4 = 0.6$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two balls are drawn without replacement from an urn holding $5$ white and $3$ black balls. The probability that they are of different colours is",
+    "options": [
+      "$\\frac{15}{56}$",
+      "$\\frac{15}{64}$",
+      "$\\frac{13}{28}$",
+      "$\\frac{15}{28}$"
+    ],
+    "answer": 3,
+    "explanation": "$\\frac{5 \\times 3}{\\binom82} = \\frac{15}{28}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two balls are drawn one by one with replacement from an urn holding $5$ white and $3$ black balls. The probability that both have the same colour is",
+    "options": [
+      "$\\frac{17}{32}$",
+      "$\\frac{13}{28}$",
+      "$\\frac{15}{32}$",
+      "$\\frac{1}{2}$"
+    ],
+    "answer": 0,
+    "explanation": "$\\left(\\frac58\\right)^2 + \\left(\\frac38\\right)^2 = \\frac{25 + 9}{64} = \\frac{17}{32}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "$P(A) = \\frac13$, $P(B) = \\frac14$ and $P(A \\cap B) = \\frac16$. Then $P(A' \\cap B')$ is",
+    "options": [
+      "$\\frac{7}{12}$",
+      "$\\frac{1}{2}$",
+      "$\\frac{5}{12}$",
+      "$\\frac{5}{6}$"
+    ],
+    "answer": 0,
+    "explanation": "$P(A \\cup B) = \\frac13 + \\frac14 - \\frac16 = \\frac{5}{12}$, and $P(A' \\cap B') = 1 - \\frac{5}{12} = \\frac{7}{12}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "If $P(A) = 0.7$ and $P(A \\cap B) = 0.25$, then $P(A \\cap B')$ is",
+    "options": [
+      "$0.95$",
+      "$0.175$",
+      "$0.55$",
+      "$0.45$"
+    ],
+    "answer": 3,
+    "explanation": "$P(A \\cap B') = P(A) - P(A \\cap B) = 0.7 - 0.25 = 0.45$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Five people sit in a row of five chairs at random. The probability that two particular people sit next to each other is",
+    "options": [
+      "$\\frac{1}{5}$",
+      "$\\frac{2}{5}$",
+      "$\\frac{3}{5}$",
+      "$\\frac{1}{10}$"
+    ],
+    "answer": 1,
+    "explanation": "Together: $2 \\times 4! = 48$ of the $120$ arrangements, so $\\frac{48}{120} = \\frac25$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Six people A, B, C, D, E, F stand in a queue in random order. The probability that A is ahead of B and B is ahead of C is",
+    "options": [
+      "$\\frac{1}{3}$",
+      "$\\frac{1}{6}$",
+      "$\\frac{1}{2}$",
+      "$\\frac{1}{20}$"
+    ],
+    "answer": 1,
+    "explanation": "The $3! = 6$ relative orders of A, B, C are equally likely and only one is A, B, C, so $\\frac16$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two fair dice are thrown. The probability that the number on the first die divides the number on the second is",
+    "options": [
+      "$\\frac{7}{18}$",
+      "$\\frac{1}{3}$",
+      "$\\frac{5}{12}$",
+      "$\\frac{2}{9}$"
+    ],
+    "answer": 0,
+    "explanation": "First die $1, 2, 3, 4, 5, 6$ allow $6, 3, 2, 1, 1, 1$ values: $14$ outcomes, so $\\frac{14}{36} = \\frac{7}{18}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A fair die is rolled again and again until a six appears. The probability that more than $3$ rolls are needed is",
+    "options": [
+      "$\\frac{91}{216}$",
+      "$\\frac{125}{216}$",
+      "$\\frac{25}{216}$",
+      "$\\frac{625}{1296}$"
+    ],
+    "answer": 1,
+    "explanation": "More than $3$ rolls means the first $3$ rolls are all not six: $\\left(\\frac56\\right)^3 = \\frac{125}{216}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A and B throw a fair die in turn, A first. The first to throw a number greater than $4$ wins. The probability that A wins is",
+    "options": [
+      "$\\frac{1}{2}$",
+      "$\\frac{2}{5}$",
+      "$\\frac{1}{3}$",
+      "$\\frac{3}{5}$"
+    ],
+    "answer": 3,
+    "explanation": "Each throw succeeds with $p = \\frac13$. $P(A) = \\frac13\\left(1 + \\frac49 + \\left(\\frac49\\right)^2 + \\cdots\\right) = \\frac{1/3}{5/9} = \\frac35$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "An event has probability $\\frac13$ in each of $4$ independent trials. The probability that it happens at least once is",
+    "options": [
+      "$\\frac{16}{81}$",
+      "$\\frac{65}{81}$",
+      "$\\frac{80}{81}$",
+      "$\\frac{4}{9}$"
+    ],
+    "answer": 1,
+    "explanation": "$1 - \\left(\\frac23\\right)^4 = 1 - \\frac{16}{81} = \\frac{65}{81}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The least number of tosses of a fair coin needed so that the probability of getting at least one head is at least $0.99$ is",
+    "options": [
+      "$6$",
+      "$8$",
+      "$10$",
+      "$7$"
+    ],
+    "answer": 3,
+    "explanation": "Need $\\left(\\frac12\\right)^n \\le 0.01$. $\\frac1{64} \\approx 0.0156$ is too big, $\\frac1{128} \\approx 0.0078$ works, so $n = 7$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For a binomial variate $X$ with $n = 10$, the largest possible value of its variance (over all $p$) is",
+    "options": [
+      "$5$",
+      "$10$",
+      "$2.5$",
+      "$0.25$"
+    ],
+    "answer": 2,
+    "explanation": "$\\mathrm{Var} = 10p(1 - p)$, which is greatest at $p = \\frac12$: $10 \\times \\frac14 = 2.5$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A binomial variate has $n = 20$ and $p = 0.3$. Its variance is",
+    "options": [
+      "$4.2$",
+      "$6$",
+      "$14$",
+      "$2.1$"
+    ],
+    "answer": 0,
+    "explanation": "$\\mathrm{Var} = npq = 20 \\times 0.3 \\times 0.7 = 4.2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A family has three children, each equally likely to be a boy or a girl. Given that the eldest is a girl, the probability that the family has at least two girls is",
+    "options": [
+      "$\\frac{1}{2}$",
+      "$\\frac{3}{4}$",
+      "$\\frac{3}{8}$",
+      "$\\frac{7}{8}$"
+    ],
+    "answer": 1,
+    "explanation": "We need at least one girl among the other two children: $1 - \\frac14 = \\frac34$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Machine A makes $60\\%$ of the items in a factory and machine B the rest. Their defect rates are $2\\%$ and $5\\%$. A randomly chosen item is defective. The probability that B made it is",
+    "options": [
+      "$\\frac{3}{8}$",
+      "$\\frac{5}{8}$",
+      "$\\frac{2}{5}$",
+      "$\\frac{1}{20}$"
+    ],
+    "answer": 1,
+    "explanation": "$P(\\text{def}) = 0.6(0.02) + 0.4(0.05) = 0.032$. $P(B \\mid \\text{def}) = \\frac{0.02}{0.032} = \\frac58$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "$A$ and $B$ are independent with $P(A \\cup B) = 0.8$ and $P(A) = 0.5$. Then $P(B)$ is",
+    "options": [
+      "$0.3$",
+      "$0.4$",
+      "$0.5$",
+      "$0.6$"
+    ],
+    "answer": 3,
+    "explanation": "$0.8 = 0.5 + p - 0.5p$ gives $0.5p = 0.3$, so $p = 0.6$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "An integer $x$ is chosen at random from $1, 2, \\ldots, 10$. The probability that $x^2 - 7x + 10 < 0$ is",
+    "options": [
+      "$\\frac{3}{10}$",
+      "$\\frac{2}{5}$",
+      "$\\frac{1}{10}$",
+      "$\\frac{1}{5}$"
+    ],
+    "answer": 3,
+    "explanation": "$(x - 2)(x - 5) < 0$ means $2 < x < 5$, so $x = 3, 4$: probability $\\frac{2}{10} = \\frac15$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A letter is picked at random from the ten letters of the word STATISTICS. The probability that it is a vowel is",
+    "options": [
+      "$\\frac{1}{5}$",
+      "$\\frac{3}{10}$",
+      "$\\frac{3}{7}$",
+      "$\\frac{1}{2}$"
+    ],
+    "answer": 1,
+    "explanation": "The vowels are A, I, I: $3$ of the $10$ letters, so $\\frac{3}{10}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two fair dice are thrown. The probability that the sum is a perfect square is",
+    "options": [
+      "$\\frac{1}{6}$",
+      "$\\frac{2}{9}$",
+      "$\\frac{7}{36}$",
+      "$\\frac{1}{4}$"
+    ],
+    "answer": 2,
+    "explanation": "Square sums are $4$ ($3$ ways) and $9$ ($4$ ways): $\\frac{7}{36}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A box of $10$ bulbs has $3$ defective ones. Three bulbs are taken at random. The probability that exactly one is defective is",
+    "options": [
+      "$\\frac{7}{40}$",
+      "$\\frac{7}{24}$",
+      "$\\frac{3}{10}$",
+      "$\\frac{21}{40}$"
+    ],
+    "answer": 3,
+    "explanation": "$\\frac{\\binom31 \\binom72}{\\binom{10}{3}} = \\frac{3 \\times 21}{120} = \\frac{21}{40}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Four letters are placed at random in their four addressed envelopes, one in each. The probability that no letter is in its own envelope is",
+    "options": [
+      "$\\frac{5}{8}$",
+      "$\\frac{3}{8}$",
+      "$\\frac{1}{24}$",
+      "$\\frac{3}{4}$"
+    ],
+    "answer": 1,
+    "explanation": "The number of derangements of $4$ is $24 - 24 + 12 - 4 + 1 = 9$, so the probability is $\\frac{9}{24} = \\frac38$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "$P(A) = 0.3$, $P(B) = 0.2$ and $P(A \\cup B) = 0.44$. Then $P(A' \\mid B)$ is",
+    "options": [
+      "$0.3$",
+      "$0.06$",
+      "$0.7$",
+      "$0.56$"
+    ],
+    "answer": 2,
+    "explanation": "$P(A \\cap B) = 0.3 + 0.2 - 0.44 = 0.06 = P(A)P(B)$, so $A, B$ are independent and $P(A' \\mid B) = P(A') = 0.7$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In a game a fair die is thrown. A player wins Rs. $3k$ if the die shows an odd number $k$, and loses Rs. $6$ otherwise. The expected gain per game is",
+    "options": [
+      "Rs. $4.5$",
+      "Rs. $1.5$",
+      "Rs. $-1.5$",
+      "Rs. $3$"
+    ],
+    "answer": 1,
+    "explanation": "$E = \\frac16(3 + 9 + 15) - \\frac12(6) = 4.5 - 3 = 1.5$, a gain of Rs. $1.5$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Four tickets marked $1, 1, 2$ and $4$ are in a hat. One is drawn and its mark noted. The variance of the mark is",
+    "options": [
+      "$\\frac{11}{2}$",
+      "$\\frac{3}{2}$",
+      "$2$",
+      "$\\frac{5}{4}$"
+    ],
+    "answer": 1,
+    "explanation": "Mean $= \\frac{8}{4} = 2$ and mean of squares $= \\frac{1 + 1 + 4 + 16}{4} = \\frac{11}{2}$, so the variance is $\\frac{11}{2} - 4 = \\frac32$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The mean of six numbers is $14$. When one number, $24$, is removed, the mean of the remaining five is",
+    "options": [
+      "$10$",
+      "$14$",
+      "$12$",
+      "$11$"
+    ],
+    "answer": 2,
+    "explanation": "Total $= 6 \\times 14 = 84$. After removing $24$: $\\frac{60}{5} = 12$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The median of $13, 7, 21, 9, 16, 4, 18, 11$ is",
+    "options": [
+      "$12$",
+      "$11$",
+      "$13$",
+      "$12.375$"
+    ],
+    "answer": 0,
+    "explanation": "Sorted: $4, 7, 9, 11, 13, 16, 18, 21$. Median $= \\frac{11 + 13}{2} = 12$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The mode of the data $4, 6, 6, 7, 9, 9, 9, 10, 6, 9$ is",
+    "options": [
+      "$9$",
+      "$6$",
+      "$7.5$",
+      "$7$"
+    ],
+    "answer": 0,
+    "explanation": "$9$ occurs four times, more than any other value ($6$ occurs three times)."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For a moderately skewed distribution the mean is $34$ and the median is $31$. By the empirical relation, the mode is about",
+    "options": [
+      "$28$",
+      "$25$",
+      "$37$",
+      "$40$"
+    ],
+    "answer": 1,
+    "explanation": "Mode $= 3\\,\\text{Median} - 2\\,\\text{Mean} = 93 - 68 = 25$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The variance of $2, 4, 6, 8, 10$ is",
+    "options": [
+      "$10$",
+      "$8$",
+      "$2\\sqrt{2}$",
+      "$40$"
+    ],
+    "answer": 1,
+    "explanation": "Mean $6$; squared deviations $16, 4, 0, 4, 16$ add to $40$, so variance $= \\frac{40}{5} = 8$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The standard deviation of the first $11$ natural numbers is",
+    "options": [
+      "$10$",
+      "$\\sqrt{11}$",
+      "$6$",
+      "$\\sqrt{10}$"
+    ],
+    "answer": 3,
+    "explanation": "For $1, \\ldots, n$ the variance is $\\frac{n^2 - 1}{12} = \\frac{120}{12} = 10$, so SD $= \\sqrt{10}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The standard deviation of a set of data is $4$. Each value is multiplied by $3$ and then $5$ is added. The new standard deviation is",
+    "options": [
+      "$17$",
+      "$12$",
+      "$4$",
+      "$36$"
+    ],
+    "answer": 1,
+    "explanation": "Adding a constant does not change spread; multiplying by $3$ multiplies SD by $3$: $12$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The variance of a set of data is $5$. Each value is multiplied by $-2$ and then $7$ is added. The new variance is",
+    "options": [
+      "$20$",
+      "$-10$",
+      "$27$",
+      "$10$"
+    ],
+    "answer": 0,
+    "explanation": "Variance is multiplied by $(-2)^2 = 4$ and unchanged by adding $7$: $4 \\times 5 = 20$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Batsman A scores with mean $50$ and SD $10$; batsman B with mean $40$ and SD $6$. Which batsman is more consistent?",
+    "options": [
+      "A, coefficient of variation $20\\%$",
+      "A, because his mean is higher",
+      "B, coefficient of variation $6.67\\%$",
+      "B, coefficient of variation $15\\%$"
+    ],
+    "answer": 3,
+    "explanation": "CV of A $= \\frac{10}{50} = 20\\%$, CV of B $= \\frac{6}{40} = 15\\%$. Smaller CV means more consistent, so B."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A distribution has mean $30$ and coefficient of variation $20\\%$. Its variance is",
+    "options": [
+      "$36$",
+      "$6$",
+      "$150$",
+      "$600$"
+    ],
+    "answer": 0,
+    "explanation": "$\\sigma = 0.2 \\times 30 = 6$, so variance $= 36$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The mean deviation about the mean of $3, 5, 9, 11, 12$ is",
+    "options": [
+      "$3$",
+      "$0$",
+      "$4$",
+      "$3.2$"
+    ],
+    "answer": 3,
+    "explanation": "Mean $= 8$; absolute deviations $5, 3, 1, 3, 4$ add to $16$, so MD $= \\frac{16}{5} = 3.2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The mean deviation about the median of $2, 5, 6, 9, 13$ is",
+    "options": [
+      "$3$",
+      "$3.2$",
+      "$7$",
+      "$2$"
+    ],
+    "answer": 0,
+    "explanation": "Median $= 6$; absolute deviations $4, 1, 0, 3, 7$ add to $15$, so MD $= \\frac{15}{5} = 3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In a set of data the largest value is $45$ and the smallest is $15$. The coefficient of range is",
+    "options": [
+      "$30$",
+      "$3$",
+      "$0.5$",
+      "$0.33$"
+    ],
+    "answer": 2,
+    "explanation": "Coefficient of range $= \\frac{L - S}{L + S} = \\frac{30}{60} = 0.5$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The first and third quartiles of a distribution are $22$ and $38$. The coefficient of quartile deviation is",
+    "options": [
+      "$\\frac{4}{15}$",
+      "$8$",
+      "$\\frac{8}{15}$",
+      "$16$"
+    ],
+    "answer": 0,
+    "explanation": "$\\frac{Q_3 - Q_1}{Q_3 + Q_1} = \\frac{16}{60} = \\frac{4}{15}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A group of $30$ students has mean mark $52$ and another group of $20$ has mean mark $47$. The mean of all $50$ students is",
+    "options": [
+      "$49.5$",
+      "$50$",
+      "$49$",
+      "$51$"
+    ],
+    "answer": 1,
+    "explanation": "$\\frac{30(52) + 20(47)}{50} = \\frac{1560 + 940}{50} = 50$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Two groups of $10$ observations each have means $10$ and $20$ and variances $4$ and $9$. The variance of all $20$ observations together is",
+    "options": [
+      "$6.5$",
+      "$13$",
+      "$25$",
+      "$31.5$"
+    ],
+    "answer": 3,
+    "explanation": "Combined mean $15$. Variance $= \\frac{10(4 + 25) + 10(9 + 25)}{20} = \\frac{630}{20} = 31.5$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The variance of the first $10$ odd natural numbers $1, 3, 5, \\ldots, 19$ is",
+    "options": [
+      "$33$",
+      "$8.25$",
+      "$100$",
+      "$11$"
+    ],
+    "answer": 0,
+    "explanation": "These are $2k - 1$ for $k = 1, \\ldots, 10$, so the variance is $4 \\times \\frac{10^2 - 1}{12} = 33$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The lines $x + 2y = 5$ and $2x + 3y = 8$ are the two regression lines of a bivariate data set. The mean point $(\\bar x, \\bar y)$ is",
+    "options": [
+      "$(2, 1)$",
+      "$(3, 1)$",
+      "$(1, 3)$",
+      "$(1, 2)$"
+    ],
+    "answer": 3,
+    "explanation": "Both regression lines pass through $(\\bar x, \\bar y)$. Solving: $x = 5 - 2y$, so $10 - 4y + 3y = 8$, giving $y = 2$, $x = 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The regression coefficients of $y$ on $x$ and of $x$ on $y$ are $0.8$ and $0.45$. The correlation coefficient is",
+    "options": [
+      "$0.6$",
+      "$0.36$",
+      "$0.625$",
+      "$1.25$"
+    ],
+    "answer": 0,
+    "explanation": "$r^2 = b_{yx}b_{xy} = 0.36$, and $r$ takes the sign of the coefficients, so $r = 0.6$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The regression coefficient of $y$ on $x$ is $1.6$, with $\\sigma_x = 2$ and $\\sigma_y = 4$. The correlation coefficient is",
+    "options": [
+      "$0.8$",
+      "$3.2$",
+      "$0.4$",
+      "$0.64$"
+    ],
+    "answer": 0,
+    "explanation": "$b_{yx} = r\\frac{\\sigma_y}{\\sigma_x}$, so $r = 1.6 \\times \\frac24 = 0.8$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The two regression lines of a data set are $x + 4y = 12$ and $x + y = 6$. The correlation coefficient is",
+    "options": [
+      "$\\frac{1}{2}$",
+      "$-\\frac{1}{4}$",
+      "$-\\frac{1}{2}$",
+      "$-\\frac{1}{16}$"
+    ],
+    "answer": 2,
+    "explanation": "Taking $x + 4y = 12$ as $y$ on $x$ gives $b_{yx} = -\\frac14$ and $x + y = 6$ as $x$ on $y$ gives $b_{xy} = -1$; product $\\frac14 \\le 1$ (the other choice gives $4$). So $r = -\\frac12$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For $5$ pairs of ranks the sum of squared rank differences is $\\sum d^2 = 6$. Spearman's rank correlation coefficient is",
+    "options": [
+      "$0.3$",
+      "$0.85$",
+      "$0.94$",
+      "$0.7$"
+    ],
+    "answer": 3,
+    "explanation": "$\\rho = 1 - \\frac{6\\sum d^2}{n(n^2 - 1)} = 1 - \\frac{36}{120} = 0.7$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For two variables, $\\mathrm{Cov}(x, y) = 12$, $\\sigma_x = 4$ and $\\sigma_y = 5$. The correlation coefficient is",
+    "options": [
+      "$2.4$",
+      "$0.15$",
+      "$0.06$",
+      "$0.6$"
+    ],
+    "answer": 3,
+    "explanation": "$r = \\frac{\\mathrm{Cov}(x, y)}{\\sigma_x\\sigma_y} = \\frac{12}{20} = 0.6$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The correlation coefficient between $x$ and $y$ is $0.4$. If $u = 3 - 2x$ and $v = 5y + 1$, the correlation coefficient between $u$ and $v$ is",
+    "options": [
+      "$0.4$",
+      "$-0.4$",
+      "$-4$",
+      "$0.04$"
+    ],
+    "answer": 1,
+    "explanation": "Change of origin has no effect; scale factors $-2$ and $5$ have opposite signs, so $r_{uv} = -r_{xy} = -0.4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which measure of dispersion depends only on the largest and smallest observations?",
+    "options": [
+      "Quartile deviation",
+      "Mean deviation",
+      "Range",
+      "Standard deviation"
+    ],
+    "answer": 2,
+    "explanation": "Range $=$ largest $-$ smallest, so it uses only the two extreme values."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The sum of the deviations of a set of observations from their arithmetic mean is always",
+    "options": [
+      "the least possible positive value",
+      "one",
+      "zero",
+      "equal to the number of observations"
+    ],
+    "answer": 2,
+    "explanation": "$\\sum (x_i - \\bar x) = \\sum x_i - n\\bar x = 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The mean deviation of a set of observations is smallest when it is taken about the",
+    "options": [
+      "median",
+      "mean",
+      "mode",
+      "midpoint of the range"
+    ],
+    "answer": 0,
+    "explanation": "$\\sum |x_i - a|$ is least when $a$ is the median."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For the classes $0$–$10$, $10$–$20$, $20$–$30$, $30$–$40$ with frequencies $3, 5, 8, 4$, the mean is",
+    "options": [
+      "$20$",
+      "$21.5$",
+      "$22.5$",
+      "$21$"
+    ],
+    "answer": 1,
+    "explanation": "Mid-values $5, 15, 25, 35$: $\\frac{15 + 75 + 200 + 140}{20} = \\frac{430}{20} = 21.5$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For the classes $0$–$10$, $10$–$20$, $20$–$30$, $30$–$40$ with frequencies $3, 5, 8, 4$, the median is",
+    "options": [
+      "$21.5$",
+      "$22.5$",
+      "$25$",
+      "$20$"
+    ],
+    "answer": 1,
+    "explanation": "$N/2 = 10$; cumulative frequencies $3, 8, 16, 20$, so the median class is $20$–$30$: $20 + \\frac{10 - 8}{8} \\times 10 = 22.5$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A frequency table has classes $0$–$20$, $20$–$40$, $40$–$60$, $60$–$80$ with frequencies $7, 12, 18, 10$. The modal value is",
+    "options": [
+      "$50$",
+      "$46\\frac{2}{3}$",
+      "$48\\frac{4}{7}$",
+      "$47\\frac{1}{2}$"
+    ],
+    "answer": 2,
+    "explanation": "Modal class $40$–$60$: $40 + \\frac{18 - 12}{36 - 12 - 10} \\times 20 = 40 + \\frac{60}{7} = 48\\frac47$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The mean of $n$ observations is $\\bar x$. If the first is increased by $1$, the second by $2$, and so on, the $n$-th by $n$, the new mean is",
+    "options": [
+      "$\\bar x + n$",
+      "$\\bar x + \\frac{n(n + 1)}{2}$",
+      "$\\bar x + \\frac{n + 1}{2}$",
+      "$\\bar x + \\frac{n - 1}{2}$"
+    ],
+    "answer": 2,
+    "explanation": "The total rises by $1 + 2 + \\cdots + n = \\frac{n(n + 1)}{2}$, so the mean rises by $\\frac{n + 1}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For $8$ observations, the deviations from $20$ add up to $16$ and their squares add up to $112$. The variance of the observations is",
+    "options": [
+      "$14$",
+      "$12$",
+      "$10$",
+      "$18$"
+    ],
+    "answer": 2,
+    "explanation": "With $d = x - 20$: $\\bar d = 2$ and variance $= \\frac{112}{8} - 2^2 = 14 - 4 = 10$ (shifting the origin does not change it)."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Ten observations have variance $5$. If $4$ is added to every observation, the new variance is",
+    "options": [
+      "$9$",
+      "$25$",
+      "$5$",
+      "$20$"
+    ],
+    "answer": 2,
+    "explanation": "Adding a constant shifts every value and the mean equally, so the variance stays $5$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The standard deviation of the two numbers $7$ and $15$ is",
+    "options": [
+      "$4$",
+      "$8$",
+      "$16$",
+      "$2\\sqrt{2}$"
+    ],
+    "answer": 0,
+    "explanation": "Mean $11$; both deviations are $\\pm 4$, so the SD is $\\sqrt{\\frac{16 + 16}{2}} = 4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Marks $60$, $75$ and $80$ carry weights $2$, $3$ and $5$. The weighted mean is",
+    "options": [
+      "$74.5$",
+      "$71.67$",
+      "$75$",
+      "$72.5$"
+    ],
+    "answer": 0,
+    "explanation": "$\\frac{2(60) + 3(75) + 5(80)}{10} = \\frac{745}{10} = 74.5$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The geometric mean of $4$, $9$ and $48$ is",
+    "options": [
+      "$\\frac{61}{3}$",
+      "$12$",
+      "$9$",
+      "$8$"
+    ],
+    "answer": 1,
+    "explanation": "$\\sqrt[3]{4 \\times 9 \\times 48} = \\sqrt[3]{1728} = 12$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A car covers equal distances at $40$ km/h and at $60$ km/h. Its average speed for the whole journey is",
+    "options": [
+      "$48$ km/h",
+      "$50$ km/h",
+      "$49$ km/h",
+      "$45$ km/h"
+    ],
+    "answer": 0,
+    "explanation": "For equal distances the average speed is the harmonic mean: $\\frac{2 \\times 40 \\times 60}{40 + 60} = 48$ km/h."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The mean of $25$ observations was found to be $40$, but one value $36$ had been copied as $61$. The correct mean is",
+    "options": [
+      "$41$",
+      "$38$",
+      "$39.5$",
+      "$39$"
+    ],
+    "answer": 3,
+    "explanation": "Correct total $= 1000 - 61 + 36 = 975$, so the mean is $\\frac{975}{25} = 39$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Ten observations gave mean $12$ and standard deviation $3$, but one value $5$ had been recorded as $15$. The correct variance is",
+    "options": [
+      "$9$",
+      "$12$",
+      "$13$",
+      "$14$"
+    ],
+    "answer": 1,
+    "explanation": "$\\sum x = 120 \\to 110$; $\\sum x^2 = 10(9 + 144) = 1530 \\to 1530 - 225 + 25 = 1330$. Variance $= 133 - 11^2 = 12$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For the data $3, 5, 7, 8, 10, 12, 15, 18, 20, 22, 25$, the quartile deviation is",
+    "options": [
+      "$13$",
+      "$7$",
+      "$6$",
+      "$6.5$"
+    ],
+    "answer": 3,
+    "explanation": "$n = 11$: $Q_1$ is the $3$rd value $7$ and $Q_3$ the $9$th value $20$, so $\\text{QD} = \\frac{20 - 7}{2} = 6.5$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The less-than ogive and the more-than ogive of a distribution cross at a point whose $x$-coordinate is the",
+    "options": [
+      "mean",
+      "mode",
+      "first quartile",
+      "median"
+    ],
+    "answer": 3,
+    "explanation": "At the crossing, the numbers below and above are both $\\frac N2$, which defines the median."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The line of regression of $y$ on $x$ and that of $x$ on $y$ become one and the same line exactly when",
+    "options": [
+      "$r = \\pm 1$",
+      "$r = 0$",
+      "$r = \\pm\\frac{1}{2}$",
+      "$|r| < 1$"
+    ],
+    "answer": 0,
+    "explanation": "The angle between the lines vanishes only when $r^2 = 1$, i.e. perfect correlation."
+  }
+]

@@ -1,0 +1,1442 @@
+[
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Substituting $t = \\cos x$ turns $\\int_0^{\\pi/2} \\sin^3 x\\cos^2 x\\,dx$ into a polynomial integral. Its value is",
+    "options": [
+      "$\\frac{2}{15}$",
+      "$\\frac{1}{15}$",
+      "$\\frac{4}{15}$",
+      "$\\frac{2}{35}$"
+    ],
+    "answer": 0,
+    "explanation": "Put $t = \\cos x$: the integral becomes $\\int_0^1 (1 - t^2)t^2\\,dt = \\frac{1}{3} - \\frac{1}{5} = \\frac{2}{15}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "After the substitution $t = x^2$ and one integration by parts, $\\int_0^1 x^3 e^{x^2}\\,dx$ works out to",
+    "options": [
+      "$\\frac{e}{2}$",
+      "$1$",
+      "$\\frac{e - 1}{2}$",
+      "$\\frac{1}{2}$"
+    ],
+    "answer": 3,
+    "explanation": "Put $t = x^2$, $dt = 2x\\,dx$: the integral is $\\frac{1}{2}\\int_0^1 t e^t\\,dt = \\frac{1}{2}\\left[(t - 1)e^t\\right]_0^1 = \\frac{1}{2}(0 + 1) = \\frac{1}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Pairing $x$ with $\\pi - x$ (the reflection property of definite integrals), $\\int_0^{\\pi} x\\sin^2 x\\,dx$ simplifies to",
+    "options": [
+      "$\\frac{\\pi^2}{2}$",
+      "$\\frac{\\pi}{4}$",
+      "$\\frac{\\pi^2}{4}$",
+      "$\\frac{\\pi^2}{8}$"
+    ],
+    "answer": 2,
+    "explanation": "Replacing $x$ by $\\pi - x$ and adding gives $2I = \\pi\\int_0^{\\pi}\\sin^2 x\\,dx = \\pi \\cdot \\frac{\\pi}{2}$, so $I = \\frac{\\pi^2}{4}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A function $f$ is integrable on $[0, 2]$ and satisfies $f(x) + f(2 - x) = 6$ for every $x$. Then $\\int_0^2 f(x)\\,dx$ is",
+    "options": [
+      "$12$",
+      "$6$",
+      "$3$",
+      "$4$"
+    ],
+    "answer": 1,
+    "explanation": "Replacing $x$ by $2 - x$, $I = \\int_0^2 f(2 - x)\\,dx$. Adding the two forms, $2I = \\int_0^2 6\\,dx = 12$, so $I = 6$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Splitting the integrand into its odd and even parts, $\\int_{-1}^{1} \\left(x^3\\cos x + |x|\\right)dx$ comes out as",
+    "options": [
+      "$0$",
+      "$1$",
+      "$2$",
+      "$\\frac{1}{2}$"
+    ],
+    "answer": 1,
+    "explanation": "$x^3\\cos x$ is odd, so its integral over $[-1, 1]$ is 0; $|x|$ is even, giving $2\\int_0^1 x\\,dx = 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "If $[\\,\\cdot\\,]$ denotes the greatest integer function, then $\\int_0^2 [x^2]\\,dx$ equals",
+    "options": [
+      "$5 - \\sqrt{2} - \\sqrt{3}$",
+      "$4 - \\sqrt{2} - \\sqrt{3}$",
+      "$5 + \\sqrt{2} - \\sqrt{3}$",
+      "$6 - \\sqrt{2} - \\sqrt{3}$"
+    ],
+    "answer": 0,
+    "explanation": "$[x^2]$ is 0, 1, 2, 3 on $[0,1)$, $[1,\\sqrt{2})$, $[\\sqrt{2},\\sqrt{3})$, $[\\sqrt{3},2)$. The integral is $(\\sqrt{2} - 1) + 2(\\sqrt{3} - \\sqrt{2}) + 3(2 - \\sqrt{3}) = 5 - \\sqrt{2} - \\sqrt{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Recognising the pattern $e^x\\left[f(x) + f'(x)\\right]$, the integral $\\int_0^{\\pi/4} e^x\\left(\\tan x + \\sec^2 x\\right)dx$ evaluates to",
+    "options": [
+      "$e^{\\pi/4} - 1$",
+      "$2e^{\\pi/4}$",
+      "$1$",
+      "$e^{\\pi/4}$"
+    ],
+    "answer": 3,
+    "explanation": "Since $\\frac{d}{dx}\\tan x = \\sec^2 x$, the integrand is $\\frac{d}{dx}\\left(e^x\\tan x\\right)$. So the value is $e^{\\pi/4}\\tan\\frac{\\pi}{4} - e^0\\tan 0 = e^{\\pi/4}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The upper limit $a > 0$ for which the definite integral $\\int_0^a \\frac{dx}{4 + x^2}$ is exactly $\\frac{\\pi}{8}$ is",
+    "options": [
+      "$1$",
+      "$4$",
+      "$2$",
+      "$2\\sqrt{3}$"
+    ],
+    "answer": 2,
+    "explanation": "$\\int_0^a \\frac{dx}{4 + x^2} = \\frac{1}{2}\\tan^{-1}\\frac{a}{2} = \\frac{\\pi}{8}$, so $\\tan^{-1}\\frac{a}{2} = \\frac{\\pi}{4}$ and $a = 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "If $F(x) = \\int_x^{x^2} \\ln t\\,dt$ for $x > 1$, then $F'(e)$ equals",
+    "options": [
+      "$4e$",
+      "$2e - 1$",
+      "$4e - 1$",
+      "$4e + 1$"
+    ],
+    "answer": 2,
+    "explanation": "By the Leibniz rule, $F'(x) = 2x\\ln(x^2) - \\ln x = 4x\\ln x - \\ln x$. At $x = e$ this is $4e - 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Read as a Riemann sum, the limit $\\lim_{n \\to \\infty} \\sum_{r=1}^{n} \\frac{r}{n^2 + r^2}$ becomes a definite integral whose value is",
+    "options": [
+      "$\\ln 2$",
+      "$\\frac{1}{2}\\ln 2$",
+      "$\\frac{\\pi}{4}$",
+      "$\\frac{1}{2}$"
+    ],
+    "answer": 1,
+    "explanation": "Write the term as $\\frac{1}{n}\\cdot\\frac{r/n}{1 + (r/n)^2}$. The limit is $\\int_0^1 \\frac{x}{1 + x^2}\\,dx = \\frac{1}{2}\\ln 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Expanding after the swap $x \\to 1 - x$, the integral $\\int_0^1 x^2(1 - x)^5\\,dx$ evaluates to",
+    "options": [
+      "$\\frac{1}{168}$",
+      "$\\frac{1}{84}$",
+      "$\\frac{1}{336}$",
+      "$\\frac{1}{120}$"
+    ],
+    "answer": 0,
+    "explanation": "The swap gives $\\int_0^1 (1 - x)^2x^5\\,dx = \\int_0^1 (x^5 - 2x^6 + x^7)\\,dx = \\frac{1}{6} - \\frac{2}{7} + \\frac{1}{8} = \\frac{28 - 48 + 21}{168} = \\frac{1}{168}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Multiplying numerator and denominator by $x^3$ and putting $t = x^4$, the antiderivative $\\int \\frac{dx}{x(x^4 + 1)}$ is",
+    "options": [
+      "$\\frac{1}{4}\\ln\\frac{x^4 + 1}{x^4} + C$",
+      "$\\ln\\frac{x^4}{x^4 + 1} + C$",
+      "$\\frac{1}{2}\\ln\\frac{x^4}{x^4 + 1} + C$",
+      "$\\frac{1}{4}\\ln\\frac{x^4}{x^4 + 1} + C$"
+    ],
+    "answer": 3,
+    "explanation": "Multiply top and bottom by $x^3$ and put $t = x^4$: $\\frac{1}{4}\\int \\frac{dt}{t(t + 1)} = \\frac{1}{4}\\ln\\frac{t}{t + 1} + C = \\frac{1}{4}\\ln\\frac{x^4}{x^4 + 1} + C$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Because $|\\cos x|$ repeats with period $\\pi$, the integral $\\int_0^{3\\pi/2} |\\cos x|\\,dx$, taken over one and a half periods, is",
+    "options": [
+      "$1$",
+      "$2$",
+      "$0$",
+      "$3$"
+    ],
+    "answer": 3,
+    "explanation": "$|\\cos x|$ has area 1 on each of $[0, \\frac{\\pi}{2}]$, $[\\frac{\\pi}{2}, \\pi]$ and $[\\pi, \\frac{3\\pi}{2}]$, so the total is 3."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Integrating by parts with $\\tan^{-1}x$ as the first function, $\\int_0^1 x\\tan^{-1}x\\,dx$ equals",
+    "options": [
+      "$\\frac{\\pi}{4} + \\frac{1}{2}$",
+      "$\\frac{\\pi}{8} - \\frac{1}{2}$",
+      "$\\frac{\\pi}{4} - \\frac{1}{2}$",
+      "$\\frac{\\pi}{2} - 1$"
+    ],
+    "answer": 2,
+    "explanation": "By parts, $I = \\left[\\frac{x^2}{2}\\tan^{-1}x\\right]_0^1 - \\frac{1}{2}\\int_0^1 \\frac{x^2}{1 + x^2}dx = \\frac{\\pi}{8} - \\frac{1}{2}\\left(1 - \\frac{\\pi}{4}\\right) = \\frac{\\pi}{4} - \\frac{1}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "With $t = \\sin x$ and partial fractions, $\\int_0^{\\pi/2} \\frac{\\cos x}{(1 + \\sin x)(2 + \\sin x)}\\,dx$ reduces to",
+    "options": [
+      "$\\ln\\frac{3}{2}$",
+      "$\\ln\\frac{4}{3}$",
+      "$\\ln 2$",
+      "$\\ln\\frac{2}{3}$"
+    ],
+    "answer": 1,
+    "explanation": "Put $t = \\sin x$: $\\int_0^1 \\frac{dt}{(1 + t)(2 + t)} = \\left[\\ln\\frac{1 + t}{2 + t}\\right]_0^1 = \\ln\\frac{2}{3} - \\ln\\frac{1}{2} = \\ln\\frac{4}{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Writing $\\sec^4 x = (1 + \\tan^2 x)\\sec^2 x$, the integral $\\int_0^{\\pi/4} \\sec^4 x\\,dx$ evaluates to",
+    "options": [
+      "$\\frac{4}{3}$",
+      "$1$",
+      "$\\frac{2}{3}$",
+      "$\\frac{5}{3}$"
+    ],
+    "answer": 0,
+    "explanation": "Write $\\sec^4 x = (1 + \\tan^2 x)\\sec^2 x$ and put $t = \\tan x$: $\\int_0^1 (1 + t^2)\\,dt = 1 + \\frac{1}{3} = \\frac{4}{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Using the half-angle substitution $t = \\tan\\frac{x}{2}$, the integral $\\int_0^{\\pi/2} \\frac{dx}{2 + \\cos x}$ equals",
+    "options": [
+      "$\\frac{\\pi}{3\\sqrt{3}}$",
+      "$\\frac{\\pi}{6\\sqrt{3}}$",
+      "$\\frac{2\\pi}{3\\sqrt{3}}$",
+      "$\\frac{\\pi}{3}$"
+    ],
+    "answer": 0,
+    "explanation": "With $t = \\tan\\frac{x}{2}$, $2 + \\cos x = \\frac{3 + t^2}{1 + t^2}$ and $dx = \\frac{2\\,dt}{1 + t^2}$, so the integral is $\\int_0^1 \\frac{2\\,dt}{3 + t^2} = \\frac{2}{\\sqrt{3}}\\tan^{-1}\\frac{1}{\\sqrt{3}} = \\frac{2}{\\sqrt{3}}\\cdot\\frac{\\pi}{6} = \\frac{\\pi}{3\\sqrt{3}}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Breaking $[0, 4]$ at the corners $x = 1$ and $x = 3$, the integral $\\int_0^4 \\left(|x - 1| + |x - 3|\\right)dx$ equals",
+    "options": [
+      "$8$",
+      "$12$",
+      "$6$",
+      "$10$"
+    ],
+    "answer": 3,
+    "explanation": "The integrand is $4 - 2x$ on $[0, 1]$, $2$ on $[1, 3]$ and $2x - 4$ on $[3, 4]$, giving $3 + 4 + 3 = 10$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Taking $u = \\ln x$ and $dv = x^{-2}dx$ in integration by parts, $\\int \\frac{\\ln x}{x^2}\\,dx$ comes to",
+    "options": [
+      "$\\frac{1 + \\ln x}{x} + C$",
+      "$\\frac{1 - \\ln x}{x} + C$",
+      "$-\\frac{1 + \\ln x}{x} + C$",
+      "$-\\frac{\\ln x}{x} + C$"
+    ],
+    "answer": 2,
+    "explanation": "By parts with $u = \\ln x$, $dv = x^{-2}dx$: $-\\frac{\\ln x}{x} + \\int \\frac{dx}{x^2} = -\\frac{\\ln x}{x} - \\frac{1}{x} + C$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Applying integration by parts twice, the definite integral $\\int_1^e (\\ln x)^2\\,dx$ has the value",
+    "options": [
+      "$e - 1$",
+      "$e - 2$",
+      "$2e - 2$",
+      "$e + 2$"
+    ],
+    "answer": 1,
+    "explanation": "By parts twice, $\\int (\\ln x)^2dx = x(\\ln x)^2 - 2x\\ln x + 2x$. From 1 to $e$: $(e - 2e + 2e) - 2 = e - 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The substitution $x \\to \\frac{\\pi}{2} - x$ leaves $\\sin 2x$ unchanged but flips the sign of $\\ln(\\tan x)$. Hence $\\int_0^{\\pi/2} \\sin 2x\\,\\ln(\\tan x)\\,dx$ equals",
+    "options": [
+      "$\\frac{\\pi}{4}$",
+      "$0$",
+      "$\\ln 2$",
+      "$1$"
+    ],
+    "answer": 1,
+    "explanation": "Replacing $x$ by $\\frac{\\pi}{2} - x$ keeps $\\sin 2x$ but turns $\\ln\\tan x$ into $\\ln\\cot x = -\\ln\\tan x$, so $I = -I$ and $I = 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Adding the integral to its mirror image under $x \\to -x$, one finds that $\\int_{-\\pi/2}^{\\pi/2} \\frac{\\cos x}{1 + e^x}\\,dx$ is",
+    "options": [
+      "$1$",
+      "$2$",
+      "$0$",
+      "$\\frac{1}{2}$"
+    ],
+    "answer": 0,
+    "explanation": "Replacing $x$ by $-x$ gives $\\int \\frac{e^x\\cos x}{1 + e^x}dx$; adding the two forms gives $2I = \\int_{-\\pi/2}^{\\pi/2}\\cos x\\,dx = 2$, so $I = 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Pairing the integrand at $x$ and at $-x$, the value of $\\int_{-1}^{1} \\frac{x^4}{1 + e^{3x}}\\,dx$ is",
+    "options": [
+      "$\\frac{2}{5}$",
+      "$\\frac{1}{10}$",
+      "$0$",
+      "$\\frac{1}{5}$"
+    ],
+    "answer": 3,
+    "explanation": "Replacing $x$ by $-x$ gives $\\int_{-1}^{1}\\frac{e^{3x}x^4}{1 + e^{3x}}dx$. Adding the two forms, $2I = \\int_{-1}^{1}x^4\\,dx = \\frac{2}{5}$, so $I = \\frac{1}{5}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Rewriting the integrand as $\\frac{e^x}{1 + e^{2x}}$, the definite integral $\\int_0^{\\ln\\sqrt{3}} \\frac{dx}{e^x + e^{-x}}$ equals",
+    "options": [
+      "$\\frac{\\pi}{3}$",
+      "$\\frac{\\pi}{6}$",
+      "$\\frac{\\pi}{12}$",
+      "$\\frac{\\pi}{4}$"
+    ],
+    "answer": 2,
+    "explanation": "The integrand is $\\frac{e^x}{e^{2x} + 1}$, whose integral is $\\tan^{-1}(e^x)$. From 0 to $\\ln\\sqrt{3}$: $\\tan^{-1}\\sqrt{3} - \\tan^{-1}1 = \\frac{\\pi}{3} - \\frac{\\pi}{4} = \\frac{\\pi}{12}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Since $1 - \\sin 2x = (\\cos x - \\sin x)^2$, the integral $\\int_0^{\\pi/2} \\sqrt{1 - \\sin 2x}\\,dx$ needs care with the sign. Its value is",
+    "options": [
+      "$0$",
+      "$\\sqrt{2} - 1$",
+      "$2\\sqrt{2} - 2$",
+      "$2\\sqrt{2}$"
+    ],
+    "answer": 2,
+    "explanation": "$\\sqrt{1 - \\sin 2x} = |\\cos x - \\sin x|$. By symmetry about $\\frac{\\pi}{4}$ the integral is $2\\int_0^{\\pi/4}(\\cos x - \\sin x)dx = 2(\\sqrt{2} - 1)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The integrals $I_n = \\int_0^{\\pi/4} \\tan^n x\\,dx$ obey the reduction formula $I_n + I_{n-2} = \\frac{1}{n - 1}$. Starting from $I_0$, the value of $I_4$ is",
+    "options": [
+      "$\\frac{2}{3} - \\frac{\\pi}{4}$",
+      "$\\frac{\\pi}{4} - \\frac{2}{3}$",
+      "$\\frac{\\pi}{4} - \\frac{1}{3}$",
+      "$\\frac{1}{3}$"
+    ],
+    "answer": 1,
+    "explanation": "$I_0 = \\frac{\\pi}{4}$, so $I_2 = 1 - \\frac{\\pi}{4}$ and $I_4 = \\frac{1}{3} - I_2 = \\frac{\\pi}{4} - \\frac{2}{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Integrating by parts twice and solving for the repeated integral, $\\int_0^{\\pi} e^x\\sin x\\,dx$ equals",
+    "options": [
+      "$\\frac{e^{\\pi} + 1}{2}$",
+      "$\\frac{e^{\\pi} - 1}{2}$",
+      "$e^{\\pi} + 1$",
+      "$\\frac{1 - e^{\\pi}}{2}$"
+    ],
+    "answer": 0,
+    "explanation": "$\\int e^x\\sin x\\,dx = \\frac{e^x(\\sin x - \\cos x)}{2}$. From 0 to $\\pi$: $\\frac{e^{\\pi}(0 + 1)}{2} - \\frac{1 \\cdot (0 - 1)}{2} = \\frac{e^{\\pi} + 1}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Completing the square in the denominator, the integral $\\int_{-2}^{3\\sqrt{3} - 2} \\frac{dx}{x^2 + 4x + 13}$ is",
+    "options": [
+      "$\\frac{\\pi}{3}$",
+      "$\\frac{\\pi}{27}$",
+      "$\\frac{\\pi}{6}$",
+      "$\\frac{\\pi}{9}$"
+    ],
+    "answer": 3,
+    "explanation": "$x^2 + 4x + 13 = (x + 2)^2 + 9$, so the integral is $\\frac{1}{3}\\left[\\tan^{-1}\\frac{x + 2}{3}\\right] = \\frac{1}{3}\\left(\\tan^{-1}\\sqrt{3} - 0\\right) = \\frac{\\pi}{9}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "By the mean value theorem for integrals, $f(x) = x^2$ takes its average value over $[0, 3]$ at some point $c$ of that interval. That point is",
+    "options": [
+      "$\\frac{3}{2}$",
+      "$3$",
+      "$\\sqrt{2}$",
+      "$\\sqrt{3}$"
+    ],
+    "answer": 3,
+    "explanation": "Average value $= \\frac{1}{3}\\int_0^3 x^2dx = \\frac{1}{3}\\cdot 9 = 3$. Then $c^2 = 3$ gives $c = \\sqrt{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Using the trigonometric substitution $x = \\sin\\theta$, the integral $\\int_0^1 x^2\\sqrt{1 - x^2}\\,dx$ evaluates to",
+    "options": [
+      "$\\frac{\\pi}{8}$",
+      "$\\frac{\\pi}{4}$",
+      "$\\frac{\\pi}{16}$",
+      "$\\frac{\\pi}{32}$"
+    ],
+    "answer": 2,
+    "explanation": "Put $x = \\sin\\theta$: $\\int_0^{\\pi/2}\\sin^2\\theta\\cos^2\\theta\\,d\\theta = \\frac{1}{4}\\int_0^{\\pi/2}\\sin^2 2\\theta\\,d\\theta = \\frac{1}{4}\\cdot\\frac{\\pi}{4} = \\frac{\\pi}{16}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Writing $\\sin x\\cos x = \\frac{1}{2}\\sin 2x$ and then applying Wallis, the value of $\\int_0^{\\pi/2} \\sin^4 x\\cos^4 x\\,dx$ is",
+    "options": [
+      "$\\frac{3\\pi}{128}$",
+      "$\\frac{3\\pi}{256}$",
+      "$\\frac{3\\pi}{512}$",
+      "$\\frac{9\\pi}{256}$"
+    ],
+    "answer": 1,
+    "explanation": "$\\sin^4 x\\cos^4 x = \\frac{1}{16}\\sin^4 2x$, and with $u = 2x$ the integral is $\\frac{1}{32}\\int_0^{\\pi}\\sin^4 u\\,du = \\frac{1}{32}\\cdot 2\\cdot\\frac{3 \\cdot 1}{4 \\cdot 2}\\cdot\\frac{\\pi}{2} = \\frac{3\\pi}{256}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Since the numerator is the derivative of the denominator, $\\int_0^1 \\frac{2x + 3}{x^2 + 3x + 5}\\,dx$ is simply",
+    "options": [
+      "$\\ln\\frac{9}{5}$",
+      "$\\ln 9$",
+      "$\\ln\\frac{5}{9}$",
+      "$\\frac{9}{5}$"
+    ],
+    "answer": 0,
+    "explanation": "The numerator is the derivative of the denominator, so the integral is $\\left[\\ln(x^2 + 3x + 5)\\right]_0^1 = \\ln 9 - \\ln 5 = \\ln\\frac{9}{5}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "If $f$ is continuous and $\\int_0^x f(t)\\,dt = x^2 + \\sin x$ for all $x$, then $f(\\pi)$ equals",
+    "options": [
+      "$2\\pi - 1$",
+      "$2\\pi + 1$",
+      "$\\pi^2$",
+      "$2\\pi$"
+    ],
+    "answer": 0,
+    "explanation": "Differentiating both sides gives $f(x) = 2x + \\cos x$, so $f(\\pi) = 2\\pi + \\cos\\pi = 2\\pi - 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "With the substitution $t = \\sin^2 x$, the integral $\\int_0^{\\pi/2} \\frac{\\sin x\\cos x}{1 + \\sin^4 x}\\,dx$ turns into an inverse tangent and equals",
+    "options": [
+      "$\\frac{\\pi}{4}$",
+      "$\\frac{\\pi}{2}$",
+      "$\\frac{\\pi}{16}$",
+      "$\\frac{\\pi}{8}$"
+    ],
+    "answer": 3,
+    "explanation": "Put $t = \\sin^2 x$, $dt = 2\\sin x\\cos x\\,dx$: $\\frac{1}{2}\\int_0^1 \\frac{dt}{1 + t^2} = \\frac{1}{2}\\cdot\\frac{\\pi}{4} = \\frac{\\pi}{8}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The parabola $y = x^2 - 4$ and the straight line $y = 2 - x$ cross at two points. The area trapped between them is",
+    "options": [
+      "$\\frac{125}{3}$",
+      "$\\frac{25}{6}$",
+      "$\\frac{125}{6}$",
+      "$\\frac{61}{6}$"
+    ],
+    "answer": 2,
+    "explanation": "They meet where $x^2 + x - 6 = 0$, at $x = -3$ and $x = 2$. Area $= \\int_{-3}^{2}(6 - x - x^2)\\,dx = \\frac{(2 - (-3))^3}{6} = \\frac{125}{6}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Integrating along the $y$-direction, the area of the region bounded by the parabola $y^2 = 4x$ and the line $y = 2x - 4$ is",
+    "options": [
+      "$18$",
+      "$9$",
+      "$\\frac{27}{2}$",
+      "$6$"
+    ],
+    "answer": 1,
+    "explanation": "Substituting $x = \\frac{y + 4}{2}$ gives $y^2 - 2y - 8 = 0$, so $y = -2, 4$. Area $= \\int_{-2}^{4}\\left(\\frac{y + 4}{2} - \\frac{y^2}{4}\\right)dy = 9$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The area of the region bounded by $y = \\sin x$, $y = \\cos x$ and the $y$-axis, in the first quadrant, is",
+    "options": [
+      "$\\sqrt{2} + 1$",
+      "$\\sqrt{2} - 1$",
+      "$2\\sqrt{2} - 2$",
+      "$1$"
+    ],
+    "answer": 1,
+    "explanation": "The curves meet at $x = \\frac{\\pi}{4}$, with $\\cos x$ on top before that. Area $= \\int_0^{\\pi/4}(\\cos x - \\sin x)\\,dx = \\left(\\frac{1}{\\sqrt{2}} + \\frac{1}{\\sqrt{2}}\\right) - 1 = \\sqrt{2} - 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The area of the smaller region cut off from the ellipse $4x^2 + 9y^2 = 36$ by the line $2x + 3y = 6$ is",
+    "options": [
+      "$\\frac{3(\\pi - 2)}{2}$",
+      "$\\frac{3(\\pi - 2)}{4}$",
+      "$3(\\pi - 2)$",
+      "$\\frac{3(\\pi + 2)}{2}$"
+    ],
+    "answer": 0,
+    "explanation": "The ellipse has $a = 3$, $b = 2$; the line joins $(3, 0)$ and $(0, 2)$. The region is a quarter ellipse $\\frac{\\pi \\cdot 3 \\cdot 2}{4} = \\frac{3\\pi}{2}$ minus the triangle of area 3, i.e. $\\frac{3(\\pi - 2)}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The curve $y = \\ln x$ lies above the $x$-axis for $x > 1$. The area beneath it from $x = 1$ to $x = e^2$ is",
+    "options": [
+      "$e^2 - 1$",
+      "$2e^2$",
+      "$e^2$",
+      "$e^2 + 1$"
+    ],
+    "answer": 3,
+    "explanation": "$\\int_1^{e^2}\\ln x\\,dx = [x\\ln x - x]_1^{e^2} = (2e^2 - e^2) - (0 - 1) = e^2 + 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The odd function $y = x|x|$ has zero signed integral over $[-1, 1]$. The actual area between its graph, the $x$-axis and the lines $x = \\pm 1$ is",
+    "options": [
+      "$0$",
+      "$\\frac{1}{3}$",
+      "$\\frac{2}{3}$",
+      "$\\frac{4}{3}$"
+    ],
+    "answer": 2,
+    "explanation": "The curve is $-x^2$ for $x < 0$ and $x^2$ for $x \\ge 0$. Each side encloses $\\int_0^1 x^2dx = \\frac{1}{3}$, so the total area is $\\frac{2}{3}$ (the signed integral would be 0)."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The cubic $y = x^3$ and the line $y = 4x$ meet at three points and enclose two loops. Their combined area is",
+    "options": [
+      "$4$",
+      "$0$",
+      "$8$",
+      "$16$"
+    ],
+    "answer": 2,
+    "explanation": "They meet at $x = -2, 0, 2$. By symmetry the area is $2\\int_0^2(4x - x^3)\\,dx = 2(8 - 4) = 8$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The exponential curves $y = e^x$ and $y = e^{-x}$ cross on the $y$-axis. The area they enclose with the vertical line $x = 1$ is",
+    "options": [
+      "$e - \\frac{1}{e}$",
+      "$e + \\frac{1}{e} - 2$",
+      "$e + \\frac{1}{e}$",
+      "$e - 2$"
+    ],
+    "answer": 1,
+    "explanation": "The curves meet at $x = 0$. Area $= \\int_0^1 (e^x - e^{-x})\\,dx = (e + e^{-1}) - (1 + 1) = e + \\frac{1}{e} - 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The region $\\{(x, y) : |x| \\le y \\le 2 - x^2\\}$ lies under a downward parabola and above a V-shaped graph. Its area is",
+    "options": [
+      "$\\frac{7}{3}$",
+      "$\\frac{7}{6}$",
+      "$\\frac{10}{3}$",
+      "$\\frac{5}{3}$"
+    ],
+    "answer": 0,
+    "explanation": "$|x| = 2 - x^2$ at $x = \\pm 1$. By symmetry the area is $2\\int_0^1 (2 - x^2 - x)\\,dx = 2\\left(2 - \\frac{1}{3} - \\frac{1}{2}\\right) = \\frac{7}{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For the parabola $x^2 = 8y$, the chord through the focus parallel to the directrix (the latus rectum) cuts off a region. Its area is",
+    "options": [
+      "$\\frac{16}{3}$",
+      "$\\frac{64}{3}$",
+      "$8$",
+      "$\\frac{32}{3}$"
+    ],
+    "answer": 3,
+    "explanation": "Here $4a = 8$, so the latus rectum is $y = 2$, meeting the parabola at $x = \\pm 4$. Area $= \\int_{-4}^{4}\\left(2 - \\frac{x^2}{8}\\right)dx = 16 - \\frac{16}{3} = \\frac{32}{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The V-shaped graph of $y = |x - 2|$ and the horizontal line $y = 3$ enclose a triangle. Its area is",
+    "options": [
+      "$6$",
+      "$18$",
+      "$12$",
+      "$9$"
+    ],
+    "answer": 3,
+    "explanation": "$|x - 2| = 3$ at $x = -1$ and $x = 5$. The region is a triangle with base 6 and height 3, so its area is $\\frac{1}{2} \\cdot 6 \\cdot 3 = 9$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Integrating $\\tan x$ as $\\ln\\sec x$, the area under $y = \\tan x$ from the origin to $x = \\frac{\\pi}{3}$ is",
+    "options": [
+      "$\\ln 3$",
+      "$\\frac{1}{2}\\ln 2$",
+      "$\\ln 2$",
+      "$\\sqrt{3}$"
+    ],
+    "answer": 2,
+    "explanation": "$\\int_0^{\\pi/3}\\tan x\\,dx = [\\ln\\sec x]_0^{\\pi/3} = \\ln 2 - \\ln 1 = \\ln 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The hyperbola $y = \\frac{1}{x}$ encloses an area of exactly 2 with the $x$-axis between $x = 1$ and $x = a$, where $a > 1$. The value of $a$ is",
+    "options": [
+      "$2$",
+      "$e^2$",
+      "$e$",
+      "$2e$"
+    ],
+    "answer": 1,
+    "explanation": "$\\int_1^a \\frac{dx}{x} = \\ln a = 2$, so $a = e^2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The graph of $|x| + |y| = 3$ is a square tilted at $45^\\circ$. The area inside it is",
+    "options": [
+      "$18$",
+      "$9$",
+      "$36$",
+      "$12$"
+    ],
+    "answer": 0,
+    "explanation": "The curve is a square with vertices $(\\pm 3, 0)$ and $(0, \\pm 3)$; its diagonals are 6 each, so the area is $\\frac{1}{2}\\cdot 6 \\cdot 6 = 18$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The curves $y = \\sqrt{x}$ and $y = \\frac{x}{2}$ meet at the origin and at one other point. The area between them is",
+    "options": [
+      "$\\frac{4}{3}$",
+      "$\\frac{8}{3}$",
+      "$\\frac{2}{3}$",
+      "$\\frac{16}{3}$"
+    ],
+    "answer": 0,
+    "explanation": "They meet at $x = 0$ and $x = 4$. Area $= \\int_0^4\\left(\\sqrt{x} - \\frac{x}{2}\\right)dx = \\frac{16}{3} - 4 = \\frac{4}{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The cubic $y = x(x - 1)(x - 2)$ crosses the $x$-axis three times, so its signed integral over $[0, 2]$ is zero. The actual total area between the cubic and the axis is",
+    "options": [
+      "$0$",
+      "$\\frac{1}{4}$",
+      "$1$",
+      "$\\frac{1}{2}$"
+    ],
+    "answer": 3,
+    "explanation": "The cubic is positive on $(0, 1)$ and negative on $(1, 2)$. Each part has area $\\int_0^1(x^3 - 3x^2 + 2x)\\,dx = \\frac{1}{4}$, so the total is $\\frac{1}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Using integration by parts, the area under $y = xe^{-x}$ over the interval $[0, 1]$ is",
+    "options": [
+      "$1 - \\frac{1}{e}$",
+      "$\\frac{2}{e}$",
+      "$1 - \\frac{2}{e}$",
+      "$1 + \\frac{2}{e}$"
+    ],
+    "answer": 2,
+    "explanation": "$\\int xe^{-x}dx = -(x + 1)e^{-x}$. From 0 to 1: $-2e^{-1} + 1 = 1 - \\frac{2}{e}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Either by parts or by integrating along the $y$-axis, the area bounded by $y = \\sin^{-1}x$, the $x$-axis and the line $x = 1$ is",
+    "options": [
+      "$\\frac{\\pi}{2}$",
+      "$\\frac{\\pi}{2} - 1$",
+      "$1$",
+      "$\\frac{\\pi}{2} + 1$"
+    ],
+    "answer": 1,
+    "explanation": "$\\int_0^1\\sin^{-1}x\\,dx = [x\\sin^{-1}x + \\sqrt{1 - x^2}]_0^1 = \\frac{\\pi}{2} - 1$. (Equivalently, the rectangle $1 \\times \\frac{\\pi}{2}$ minus $\\int_0^{\\pi/2}\\sin y\\,dy = 1$.)"
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The upward parabola $y = x^2 - 4$ and the downward parabola $y = 4 - x^2$ share the same two $x$-intercepts. The area of the lens between them is",
+    "options": [
+      "$\\frac{32}{3}$",
+      "$\\frac{64}{3}$",
+      "$\\frac{128}{3}$",
+      "$\\frac{16}{3}$"
+    ],
+    "answer": 1,
+    "explanation": "They meet at $x = \\pm 2$. Area $= \\int_{-2}^{2}(8 - 2x^2)\\,dx = 32 - \\frac{32}{3} = \\frac{64}{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The parabola $y = 2x - x^2$ and the line $y = x$ cut off a small segment. Its area is",
+    "options": [
+      "$\\frac{1}{6}$",
+      "$\\frac{1}{3}$",
+      "$\\frac{1}{2}$",
+      "$\\frac{1}{12}$"
+    ],
+    "answer": 0,
+    "explanation": "$2x - x^2 = x$ at $x = 0, 1$. Area $= \\int_0^1 (x - x^2)\\,dx = \\frac{1}{2} - \\frac{1}{3} = \\frac{1}{6}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The tangent to $y = x^2$ at the point $(1, 1)$, the parabola itself and the $x$-axis bound a curved triangle. Its area is",
+    "options": [
+      "$\\frac{1}{6}$",
+      "$\\frac{1}{3}$",
+      "$\\frac{1}{4}$",
+      "$\\frac{1}{12}$"
+    ],
+    "answer": 3,
+    "explanation": "The tangent is $y = 2x - 1$, meeting the $x$-axis at $x = \\frac{1}{2}$. Area $= \\int_0^1 x^2dx - \\frac{1}{2}\\cdot\\frac{1}{2}\\cdot 1 = \\frac{1}{3} - \\frac{1}{4} = \\frac{1}{12}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The tangent to $y = \\ln x$ at $x = e$ passes through the origin. The area bounded by this curve, the tangent and the $x$-axis is",
+    "options": [
+      "$\\frac{e}{2}$",
+      "$e - 1$",
+      "$\\frac{e}{2} - 1$",
+      "$\\frac{e}{2} + 1$"
+    ],
+    "answer": 2,
+    "explanation": "The tangent is $y = \\frac{x}{e}$. The triangle under it from 0 to $e$ has area $\\frac{e}{2}$; removing $\\int_1^e\\ln x\\,dx = 1$ leaves $\\frac{e}{2} - 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "One arch of the wave $y = \\sin 3x$ runs between consecutive zeros. The area under one such arch is",
+    "options": [
+      "$2$",
+      "$\\frac{1}{3}$",
+      "$\\frac{2}{3}$",
+      "$\\frac{3}{2}$"
+    ],
+    "answer": 2,
+    "explanation": "One arch runs from $x = 0$ to $x = \\frac{\\pi}{3}$. $\\int_0^{\\pi/3}\\sin 3x\\,dx = \\left[-\\frac{\\cos 3x}{3}\\right]_0^{\\pi/3} = \\frac{2}{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The line $y = 1$ and the graph of $y = |x^2 - 1|$, whose middle part is folded upward, enclose a region. Its area is",
+    "options": [
+      "$\\frac{4(\\sqrt{2} - 1)}{3}$",
+      "$\\frac{8(\\sqrt{2} - 1)}{3}$",
+      "$\\frac{8\\sqrt{2}}{3}$",
+      "$\\frac{4}{3}$"
+    ],
+    "answer": 1,
+    "explanation": "$|x^2 - 1| \\le 1$ for $|x| \\le \\sqrt{2}$. On $[0, \\sqrt{2}]$ the area is $\\int_0^1 x^2dx + \\int_1^{\\sqrt{2}}(2 - x^2)dx = \\frac{1}{3} + \\frac{4\\sqrt{2} - 5}{3} = \\frac{4(\\sqrt{2} - 1)}{3}$; doubling gives $\\frac{8(\\sqrt{2} - 1)}{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The two parabolas $y^2 = x$ and $y^2 = 4 - 3x$, opening in opposite directions, enclose a region. Integrating with respect to $y$, its area is",
+    "options": [
+      "$\\frac{16}{9}$",
+      "$\\frac{8}{9}$",
+      "$\\frac{32}{9}$",
+      "$\\frac{4}{3}$"
+    ],
+    "answer": 0,
+    "explanation": "They meet where $x = 4 - 3x$, i.e. $x = 1$, $y = \\pm 1$. Area $= \\int_{-1}^{1}\\left(\\frac{4 - y^2}{3} - y^2\\right)dy = \\int_{-1}^{1}\\frac{4 - 4y^2}{3}dy = \\frac{16}{9}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "After clearing the square root, the equation $\\frac{d^2y}{dx^2} = \\sqrt{1 + \\left(\\frac{dy}{dx}\\right)^3}$ has",
+    "options": [
+      "order 2, degree 1",
+      "order 1, degree 3",
+      "order 2, degree 3",
+      "order 2, degree 2"
+    ],
+    "answer": 3,
+    "explanation": "Squaring removes the root: $\\left(\\frac{d^2y}{dx^2}\\right)^2 = 1 + \\left(\\frac{dy}{dx}\\right)^3$. The highest derivative is second order and its power is 2."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Eliminating $A$ and $B$ from $y = Ae^{2x} + Be^{-3x}$ by differentiating twice gives the equation",
+    "options": [
+      "$y'' - y' - 6y = 0$",
+      "$y'' + y' + 6y = 0$",
+      "$y'' - 5y' + 6y = 0$",
+      "$y'' + y' - 6y = 0$"
+    ],
+    "answer": 3,
+    "explanation": "The roots 2 and $-3$ come from $m^2 - (2 - 3)m + (2)(-3) = m^2 + m - 6 = 0$, so the equation is $y'' + y' - 6y = 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Every circle tangent to the $y$-axis at the origin has the form $x^2 + y^2 = 2ax$. Eliminating $a$ gives the equation",
+    "options": [
+      "$2xy\\frac{dy}{dx} = x^2 - y^2$",
+      "$xy\\frac{dy}{dx} = y^2 - x^2$",
+      "$2xy\\frac{dy}{dx} = y^2 - x^2$",
+      "$2xy\\frac{dy}{dx} = x^2 + y^2$"
+    ],
+    "answer": 2,
+    "explanation": "The circles are $x^2 + y^2 = 2ax$. Differentiating, $a = x + yy'$; substituting back gives $x^2 + y^2 = 2x^2 + 2xyy'$, i.e. $2xyy' = y^2 - x^2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Writing $e^{x - y} = \\frac{e^x}{e^y}$, the equation $\\frac{dy}{dx} = e^{x - y}$ with $y(0) = \\ln 2$ has the solution",
+    "options": [
+      "$y = x + \\ln 2$",
+      "$y = \\ln(e^x + 1)$",
+      "$y = \\ln(e^x + 2)$",
+      "$y = \\ln(2e^x - 1)$"
+    ],
+    "answer": 1,
+    "explanation": "Separating, $e^y\\,dy = e^x\\,dx$, so $e^y = e^x + C$. At $x = 0$: $2 = 1 + C$, so $C = 1$ and $y = \\ln(e^x + 1)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The linear equation $x\\frac{dy}{dx} - 2y = x^3$ ($x > 0$) is solved with an integrating factor, and the solution through $(1, 3)$ is chosen. Its value at $x = 2$ is",
+    "options": [
+      "$16$",
+      "$12$",
+      "$8$",
+      "$20$"
+    ],
+    "answer": 0,
+    "explanation": "In linear form $y' - \\frac{2}{x}y = x^2$ with integrating factor $x^{-2}$: $\\frac{d}{dx}\\left(\\frac{y}{x^2}\\right) = 1$, so $y = x^3 + Cx^2$. $y(1) = 3$ gives $C = 2$, and $y(2) = 8 + 8 = 16$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Using the integrating factor $\\sec x$, the particular solution of $\\frac{dy}{dx} + y\\tan x = \\sec x$ that passes through $(0, 1)$ is",
+    "options": [
+      "$y = \\sin x + \\cos x$",
+      "$y = \\cos x - \\sin x$",
+      "$y = \\sec x + \\tan x$",
+      "$y = (1 + x)\\cos x$"
+    ],
+    "answer": 0,
+    "explanation": "The integrating factor is $e^{\\int\\tan x\\,dx} = \\sec x$, so $\\frac{d}{dx}(y\\sec x) = \\sec^2 x$ and $y\\sec x = \\tan x + C$. $y(0) = 1$ gives $C = 1$, so $y = \\sin x + \\cos x$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The homogeneous equation $\\frac{dy}{dx} = \\frac{x + y}{x}$, $x > 0$, is solved by putting $y = vx$, and the solution through $(1, 0)$ is taken. Its value at $x = e$ is",
+    "options": [
+      "$1$",
+      "$e^2$",
+      "$2e$",
+      "$e$"
+    ],
+    "answer": 3,
+    "explanation": "Put $y = vx$: $v + xv' = 1 + v$, so $v = \\ln x + C$. $y(1) = 0$ gives $C = 0$, so $y = x\\ln x$ and $y(e) = e$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Through the homogeneous substitution $y = vx$, the solution of $\\frac{dy}{dx} = \\frac{y}{x} + \\frac{x}{y}$ ($x > 0$) with $y(1) = 1$ and $y > 0$ has, at $x = e$, the value",
+    "options": [
+      "$\\sqrt{2}\\,e$",
+      "$3e$",
+      "$\\sqrt{3}\\,e$",
+      "$e$"
+    ],
+    "answer": 2,
+    "explanation": "$v + xv' = v + \\frac{1}{v}$ gives $v\\,dv = \\frac{dx}{x}$, so $v^2 = 2\\ln x + C$; $v(1) = 1$ gives $C = 1$. At $x = e$, $v^2 = 3$, so $y = \\sqrt{3}\\,e$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A bacterial culture follows $\\frac{dP}{dt} = kP$ and doubles in size every 5 hours. Starting from $P_0$, it reaches $8P_0$ after",
+    "options": [
+      "20 hours",
+      "15 hours",
+      "40 hours",
+      "25 hours"
+    ],
+    "answer": 1,
+    "explanation": "$P = P_0e^{kt}$ with $e^{5k} = 2$. Reaching $8P_0$ means $e^{kt} = 8 = 2^3$, so $t = 3 \\times 5 = 15$ hours."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Tea at $80^\\circ$C is left in a room kept at $20^\\circ$C and is at $50^\\circ$C ten minutes later. If it obeys Newton's law of cooling, its temperature ten minutes after that is",
+    "options": [
+      "$20^\\circ$C",
+      "$35^\\circ$C",
+      "$30^\\circ$C",
+      "$40^\\circ$C"
+    ],
+    "answer": 1,
+    "explanation": "$T - 20 = 60e^{-kt}$. At $t = 10$, $30 = 60e^{-10k}$, so $e^{-10k} = \\frac{1}{2}$. At $t = 20$, $T - 20 = 60 \\cdot \\frac{1}{4} = 15$, so $T = 35^\\circ$C."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A substance decays by the law $\\frac{dN}{dt} = -kN$ and loses 25% of its mass in 10 years. The fraction of the original mass left after 20 years is",
+    "options": [
+      "$\\frac{9}{16}$",
+      "$\\frac{1}{2}$",
+      "$\\frac{1}{4}$",
+      "$\\frac{7}{16}$"
+    ],
+    "answer": 0,
+    "explanation": "$N = N_0e^{-kt}$ with $e^{-10k} = \\frac{3}{4}$. After 20 years the fraction is $\\left(\\frac{3}{4}\\right)^2 = \\frac{9}{16}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Through $(0, 1)$ runs a curve whose gradient at each point $(x, y)$ equals $y + 1$. On this curve, the value of $y$ at $x = \\ln 3$ is",
+    "options": [
+      "$3$",
+      "$6$",
+      "$2$",
+      "$5$"
+    ],
+    "answer": 3,
+    "explanation": "$\\frac{dy}{y + 1} = dx$ gives $y + 1 = Ce^x$; at $(0, 1)$, $C = 2$. So $y = 2e^x - 1$ and at $x = \\ln 3$, $y = 6 - 1 = 5$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A curve whose subnormal $y\\frac{dy}{dx}$ has the same constant value at every point is",
+    "options": [
+      "a circle",
+      "an ellipse",
+      "a parabola",
+      "a rectangular hyperbola"
+    ],
+    "answer": 2,
+    "explanation": "$y\\frac{dy}{dx} = k$ integrates to $\\frac{y^2}{2} = kx + c$, i.e. $y^2 = 2kx + 2c$, which is a parabola."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The solution of the exact equation $(2xy + \\cos y)\\,dx + (x^2 - x\\sin y)\\,dy = 0$ is",
+    "options": [
+      "$x^2y - x\\cos y = C$",
+      "$x^2y + x\\sin y = C$",
+      "$x^2y + x\\cos y = C$",
+      "$xy^2 + x\\cos y = C$"
+    ],
+    "answer": 2,
+    "explanation": "$\\frac{\\partial}{\\partial y}(2xy + \\cos y) = 2x - \\sin y = \\frac{\\partial}{\\partial x}(x^2 - x\\sin y)$, so it is exact. $F = x^2y + x\\cos y$ has $F_x = 2xy + \\cos y$ and $F_y = x^2 - x\\sin y$, so $x^2y + x\\cos y = C$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Separating variables in $\\frac{dy}{dx} = \\frac{1 + y^2}{1 + x^2}$ and using the addition formula for $\\tan^{-1}$, the solution with $y(0) = 1$ is",
+    "options": [
+      "$y = \\frac{1 - x}{1 + x}$",
+      "$y = \\frac{1 + x}{1 - x}$",
+      "$y = 1 + x$",
+      "$y = \\frac{x + 1}{x - 1}$"
+    ],
+    "answer": 1,
+    "explanation": "Separating, $\\tan^{-1}y = \\tan^{-1}x + C$, and $y(0) = 1$ gives $C = \\frac{\\pi}{4}$. So $y = \\tan\\left(\\tan^{-1}x + \\frac{\\pi}{4}\\right) = \\frac{x + 1}{1 - x}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The solution of the linear equation $\\frac{dy}{dx} + 2y = e^{-x}$ that starts at $y(0) = 0$ rises and then falls. Its maximum value is",
+    "options": [
+      "$\\frac{1}{4}$",
+      "$\\frac{1}{2}$",
+      "$1$",
+      "$\\frac{1}{8}$"
+    ],
+    "answer": 0,
+    "explanation": "With integrating factor $e^{2x}$: $ye^{2x} = e^x + C$, and $y(0) = 0$ gives $y = e^{-x} - e^{-2x}$. Setting $y' = -e^{-x} + 2e^{-2x} = 0$ gives $e^{-x} = \\frac{1}{2}$, so $y_{\\max} = \\frac{1}{2} - \\frac{1}{4} = \\frac{1}{4}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A curve through $(1, 2)$ satisfies $\\frac{dy}{dx} = \\frac{y}{x} + x$. The area under this curve between $x = 0$ and $x = 1$ is",
+    "options": [
+      "$\\frac{1}{2}$",
+      "$\\frac{4}{3}$",
+      "$\\frac{7}{6}$",
+      "$\\frac{5}{6}$"
+    ],
+    "answer": 3,
+    "explanation": "With integrating factor $\\frac{1}{x}$, $\\frac{d}{dx}\\left(\\frac{y}{x}\\right) = 1$, so $y = x^2 + Cx$; $(1, 2)$ gives $C = 1$. Area $= \\int_0^1(x^2 + x)\\,dx = \\frac{1}{3} + \\frac{1}{2} = \\frac{5}{6}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The differential equation satisfied by $y = a\\cos 3x + b\\sin 3x$ for all constants $a$ and $b$ is",
+    "options": [
+      "$y'' - 9y = 0$",
+      "$y'' + 3y = 0$",
+      "$y' + 9y = 0$",
+      "$y'' + 9y = 0$"
+    ],
+    "answer": 3,
+    "explanation": "Differentiating twice, $y'' = -9a\\cos 3x - 9b\\sin 3x = -9y$, so $y'' + 9y = 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The differential equation of all parabolas with vertex at the origin and axis along the $x$-axis is",
+    "options": [
+      "$x\\frac{dy}{dx} = 2y$",
+      "$2y\\frac{dy}{dx} = x$",
+      "$2x\\frac{dy}{dx} = y$",
+      "$\\frac{dy}{dx} = 2xy$"
+    ],
+    "answer": 2,
+    "explanation": "The family is $y^2 = 4ax$. Differentiating, $2yy' = 4a = \\frac{y^2}{x}$, so $2xy' = y$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The differential equation of all non-vertical straight lines at unit distance from the origin, with $p = \\frac{dy}{dx}$, is",
+    "options": [
+      "$(y - xp)^2 = 1 - p^2$",
+      "$(y - xp)^2 = 1 + p^2$",
+      "$(y + xp)^2 = 1 + p^2$",
+      "$(x - yp)^2 = 1 + p^2$"
+    ],
+    "answer": 1,
+    "explanation": "Such a line is $y = mx + c$ with $\\frac{|c|}{\\sqrt{1 + m^2}} = 1$. Here $m = p$ and $c = y - xp$, so $(y - xp)^2 = 1 + p^2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Dividing $(x + 1)\\frac{dy}{dx} - y = (x + 1)^2$ by $(x + 1)^2$ makes the left side an exact derivative. The solution with $y(0) = 2$ then gives $y(1)$ as",
+    "options": [
+      "$6$",
+      "$4$",
+      "$3$",
+      "$8$"
+    ],
+    "answer": 0,
+    "explanation": "With integrating factor $\\frac{1}{x + 1}$: $\\frac{d}{dx}\\left(\\frac{y}{x + 1}\\right) = 1$, so $y = (x + 1)(x + C)$. $y(0) = 2$ gives $C = 2$, so $y(1) = 2 \\cdot 3 = 6$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The substitution $v = x + y$ turns $\\frac{dy}{dx} = \\sin(x + y)$ into a separable equation. Its general solution is",
+    "options": [
+      "$\\tan(x + y) - \\sec(x + y) = x + C$",
+      "$\\tan(x + y) + \\sec(x + y) = x + C$",
+      "$\\sec(x + y) - \\tan(x + y) = x + C$",
+      "$\\tan(x + y) - \\sec(x + y) = C - x$"
+    ],
+    "answer": 0,
+    "explanation": "$\\frac{dv}{dx} = 1 + \\sin v$, so $\\int\\frac{dv}{1 + \\sin v} = \\int\\frac{1 - \\sin v}{\\cos^2 v}dv = \\tan v - \\sec v = x + C$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A curve passes through $(1, 1)$, and the tangent at each point $(x, y)$ of it meets the $x$-axis at $\\left(\\frac{x}{2}, 0\\right)$. The value of $y$ at $x = 3$ is",
+    "options": [
+      "$6$",
+      "$3$",
+      "$27$",
+      "$9$"
+    ],
+    "answer": 3,
+    "explanation": "The tangent meets the $x$-axis at $x - \\frac{y}{y'} = \\frac{x}{2}$, so $\\frac{y'}{y} = \\frac{2}{x}$ and $y = Cx^2$. Through $(1, 1)$, $y = x^2$, so $y(3) = 9$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A curve through $(2, 3)$ has the property that its normal at any point $(x, y)$ has gradient $\\frac{x}{y}$. The equation of the curve is",
+    "options": [
+      "$x^2 + y^2 = 13$",
+      "$x^2 - y^2 = -5$",
+      "$xy = 6$",
+      "$2y = 3x$"
+    ],
+    "answer": 2,
+    "explanation": "Normal slope $-\\frac{1}{y'} = \\frac{x}{y}$ gives $y' = -\\frac{y}{x}$, so $\\frac{dy}{y} = -\\frac{dx}{x}$ and $xy = C$. Through $(2, 3)$: $xy = 6$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "If $x\\,dy - y\\,dx = x^2e^x\\,dx$ for $x > 0$ and $y(1) = e + 1$, then $y(2)$ equals",
+    "options": [
+      "$2e^2$",
+      "$2e^2 + 2$",
+      "$e^2 + 2$",
+      "$2e^2 + 1$"
+    ],
+    "answer": 1,
+    "explanation": "Dividing by $x^2$: $d\\left(\\frac{y}{x}\\right) = e^x dx$, so $y = xe^x + Cx$. $y(1) = e + 1$ gives $C = 1$, so $y(2) = 2e^2 + 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The left side of $(1 + x^2)\\frac{dy}{dx} + 2xy = 4x^2$ is the derivative of a product. The solution satisfying $y(0) = 0$ is",
+    "options": [
+      "$y = \\frac{4x^3}{1 + x^2}$",
+      "$y = \\frac{4x^3}{3(1 + x^2)}$",
+      "$y = \\frac{4x^2}{3(1 + x^2)}$",
+      "$y = \\frac{4x^3}{3(1 + x)^2}$"
+    ],
+    "answer": 1,
+    "explanation": "The left side is $\\frac{d}{dx}\\left[(1 + x^2)y\\right]$, so $(1 + x^2)y = \\frac{4x^3}{3} + C$; $y(0) = 0$ gives $C = 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Although $y = Ae^{x + B}$ appears to contain two arbitrary constants $A$ and $B$, the order of its differential equation is",
+    "options": [
+      "$1$",
+      "$2$",
+      "$3$",
+      "$0$"
+    ],
+    "answer": 0,
+    "explanation": "$Ae^{x + B} = (Ae^B)e^x = Ke^x$, so the family has only one essential constant. Its equation $y' = y$ is of order 1."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The curve $y = f(x)$ has $f''(x) = 12x^2 - 2$, passes through the origin and has slope 1 there. Its $y$-coordinate at $x = 2$ is",
+    "options": [
+      "$12$",
+      "$16$",
+      "$10$",
+      "$14$"
+    ],
+    "answer": 3,
+    "explanation": "Integrating, $f'(x) = 4x^3 - 2x + 1$ (slope 1 at 0) and $f(x) = x^4 - x^2 + x$ (through the origin). So $f(2) = 16 - 4 + 2 = 14$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Separating the variables in $\\frac{dy}{dx} = xy^2$ with the starting value $y(0) = 1$, the value of $y(1)$ is",
+    "options": [
+      "$\\frac{1}{2}$",
+      "$\\frac{3}{2}$",
+      "$2$",
+      "$\\sqrt{e}$"
+    ],
+    "answer": 2,
+    "explanation": "Separating, $\\frac{dy}{y^2} = x\\,dx$, so $-\\frac{1}{y} = \\frac{x^2}{2} - 1$, i.e. $y = \\frac{2}{2 - x^2}$. At $x = 1$, $y = 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "If $\\frac{dy}{dx} = \\frac{2y}{x}$, the curve passes through $(1, 2)$, and $A$ is the area between this curve and the $x$-axis from $x = 0$ to $x = 3$, then $A$ equals",
+    "options": [
+      "$9$",
+      "$27$",
+      "$18$",
+      "$6$"
+    ],
+    "answer": 2,
+    "explanation": "Separating, $\\ln y = 2\\ln x + c$, so $y = Cx^2$; through $(1, 2)$, $y = 2x^2$. Area $= \\int_0^3 2x^2dx = \\frac{2 \\cdot 27}{3} = 18$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A curve through $(0, 2)$ has slope $\\frac{dy}{dx} = -2xy$. The value of $\\int_0^{\\infty}\\!x\\,y\\,dx$ along this curve is",
+    "options": [
+      "$2$",
+      "$1$",
+      "$\\frac{1}{2}$",
+      "$4$"
+    ],
+    "answer": 1,
+    "explanation": "Separating, $y = 2e^{-x^2}$. Then $\\int_0^{\\infty}2xe^{-x^2}dx = \\left[-e^{-x^2}\\right]_0^{\\infty} = 1$."
+  }
+]

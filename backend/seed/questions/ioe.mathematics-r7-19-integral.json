@@ -1,0 +1,1442 @@
+[
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "If $F(x)$ and $G(x)$ are both antiderivatives of the same continuous function $f(x)$ on an interval, then $F(x) - G(x)$ on that interval is",
+    "options": [
+      "always zero",
+      "equal to $f(x)$",
+      "a constant",
+      "a linear function of $x$"
+    ],
+    "answer": 2,
+    "explanation": "Since $F' = G' = f$, the derivative of $F - G$ is zero on the interval, so $F - G$ is a constant (not necessarily zero)."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For a continuous function $f$, the statement $\\int_{-a}^{a} f(x)\\,dx = 0$ for every $a > 0$ is guaranteed when $f$ is",
+    "options": [
+      "an even function",
+      "an odd function",
+      "a periodic function",
+      "a positive function"
+    ],
+    "answer": 1,
+    "explanation": "For odd $f$, $f(-x) = -f(x)$, so the area on $[-a, 0]$ cancels the area on $[0, a]$ and the integral is $0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The value of $\\int_{-1}^{1} x^3\\cos x\\,dx$ is",
+    "options": [
+      "$2\\cos 1$",
+      "$2\\sin 1$",
+      "$1$",
+      "$0$"
+    ],
+    "answer": 3,
+    "explanation": "$x^3$ is odd and $\\cos x$ is even, so $x^3\\cos x$ is odd and its integral over the symmetric interval $[-1, 1]$ is $0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For a function $f$ continuous on $[a, b]$, which statement is always true?",
+    "options": [
+      "$\\int_a^b f(x)\\,dx = \\int_a^b f(b - x)\\,dx$",
+      "$\\int_a^b f(x)\\,dx = \\int_0^{b - a} f(x)\\,dx$",
+      "$\\int_a^b f(x)\\,dx = -\\int_a^b f(a + b - x)\\,dx$",
+      "$\\int_a^b f(x)\\,dx = \\int_a^b f(a + b - x)\\,dx$"
+    ],
+    "answer": 3,
+    "explanation": "Put $x = a + b - t$: the limits $a$ and $b$ swap and $dx = -dt$, so the two signs cancel and $\\int_a^b f(x)\\,dx = \\int_a^b f(a + b - t)\\,dt$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Using the substitution that replaces $x$ by $a + b - x$, the integral $\\int_{1}^{4} \\frac{\\ln x}{\\ln x + \\ln(5 - x)}\\,dx$ works out to",
+    "options": [
+      "$3$",
+      "$\\frac{5}{2}$",
+      "$\\ln 4$",
+      "$\\frac{3}{2}$"
+    ],
+    "answer": 3,
+    "explanation": "Here $a + b = 5$, so $I = \\int_1^4 \\frac{\\ln(5 - x)}{\\ln(5 - x) + \\ln x}\\,dx$ as well. Adding the two forms, $2I = \\int_1^4 1\\,dx = 3$, so $I = \\frac{3}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $f$ is continuous and periodic with period $T$, then $\\int_a^{a + T} f(x)\\,dx$",
+    "options": [
+      "has the same value for every real $a$",
+      "is $0$ for every such $f$",
+      "equals $T\\,f(a)$",
+      "increases as $a$ increases"
+    ],
+    "answer": 0,
+    "explanation": "Over any interval of length one period the graph repeats exactly, so the integral equals $\\int_0^T f(x)\\,dx$ whatever $a$ is."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Let $G(x) = \\int_{\\sin x}^{1} \\frac{dt}{1 + t^2}$. The rate of change $G'(x)$ is",
+    "options": [
+      "$\\frac{\\cos x}{1 + \\sin^2 x}$",
+      "$-\\frac{\\cos x}{1 + \\sin^2 x}$",
+      "$-\\frac{1}{1 + \\sin^2 x}$",
+      "$-\\frac{\\cos x}{1 + x^2}$"
+    ],
+    "answer": 1,
+    "explanation": "The variable is in the lower limit, so $G'(x) = -\\frac{1}{1 + \\sin^2 x}\\cdot\\frac{d}{dx}(\\sin x) = -\\frac{\\cos x}{1 + \\sin^2 x}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The function $F(x) = \\int_0^x (t - 1)(t - 3)\\,dt$ has a local maximum at",
+    "options": [
+      "$x = 3$",
+      "$x = 1$",
+      "$x = 2$",
+      "$x = 0$"
+    ],
+    "answer": 1,
+    "explanation": "$F'(x) = (x - 1)(x - 3)$ is positive for $x < 1$ and negative for $1 < x < 3$, so $F$ rises then falls at $x = 1$: a local maximum (and a minimum at $x = 3$)."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "How many local extreme points does $F(x) = \\int_0^x t^2(t - 2)\\,dt$ have?",
+    "options": [
+      "$2$",
+      "$1$",
+      "$3$",
+      "$0$"
+    ],
+    "answer": 1,
+    "explanation": "$F'(x) = x^2(x - 2)$ is zero at $x = 0$ and $x = 2$, but it keeps the same sign on both sides of $x = 0$; it changes sign only at $x = 2$, giving one extremum (a minimum)."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "$f$ is continuous on $[0, 2]$ with $f(x) \\ge 0$ there, and $\\int_0^2 f(x)\\,dx = 0$. Which statement must be true?",
+    "options": [
+      "$f(1) = 0$, but $f$ may be positive elsewhere",
+      "$f(x) = 0$ for every $x$ in $[0, 2]$",
+      "$f$ must be negative somewhere in $[0, 2]$",
+      "$f$ is a non-zero constant"
+    ],
+    "answer": 1,
+    "explanation": "If a continuous non-negative $f$ were positive at one point, it would stay positive on a small interval and make the integral positive; so $f$ is zero throughout."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For $I = \\int_0^1 e^{x^2}\\,dx$, which statement is true?",
+    "options": [
+      "$0 < I < 1$",
+      "$I > e$",
+      "$I = e - 1$",
+      "$1 < I < e$"
+    ],
+    "answer": 3,
+    "explanation": "On $(0, 1)$, $1 < e^{x^2} < e$, so integrating over an interval of length $1$ gives $1 < I < e$. ($I$ is about $1.46$, not $e - 1 \\approx 1.72$.)"
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Let $I_1 = \\int_1^2 2^{x^2}\\,dx$ and $I_2 = \\int_1^2 2^{x^3}\\,dx$. Then",
+    "options": [
+      "$I_1 > I_2$",
+      "$I_2 > I_1$",
+      "$I_1 = I_2$",
+      "$I_2 = 2I_1$"
+    ],
+    "answer": 1,
+    "explanation": "For $1 < x < 2$, $x^3 > x^2$, so $2^{x^3} > 2^{x^2}$ on the interval and therefore $I_2 > I_1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A function $h$ has antiderivative $H$. Which function has $\\frac{1}{3}H(3x - 4)$ as one of its antiderivatives?",
+    "options": [
+      "$3h(3x - 4)$",
+      "$\\frac{1}{3}h(x)$",
+      "$\\frac{1}{3}h(3x - 4)$",
+      "$h(3x - 4)$"
+    ],
+    "answer": 3,
+    "explanation": "By the chain rule, $\\frac{d}{dx}\\left[\\frac{1}{3}H(3x - 4)\\right] = \\frac{1}{3}\\cdot 3\\,h(3x - 4) = h(3x - 4)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Writing $[x]$ for the floor function, the integral $\\int_{-1}^{2}[x]\\,dx$ evaluates to",
+    "options": [
+      "$1$",
+      "$-1$",
+      "$\\frac{3}{2}$",
+      "$0$"
+    ],
+    "answer": 3,
+    "explanation": "The floor takes the values $-1$, $0$, $1$ on $[-1, 0)$, $[0, 1)$, $[1, 2)$, each of length $1$, so the integral is $-1 + 0 + 1 = 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "If $\\{x\\} = x - [x]$ is the fractional part of $x$, then $\\int_0^{5/2} \\{x\\}\\,dx$ equals",
+    "options": [
+      "$\\frac{9}{8}$",
+      "$\\frac{5}{4}$",
+      "$1$",
+      "$\\frac{5}{8}$"
+    ],
+    "answer": 0,
+    "explanation": "$\\{x\\}$ has period $1$ and $\\int_0^1 \\{x\\}\\,dx = \\frac{1}{2}$. Two full periods give $1$, and $\\int_0^{1/2} x\\,dx = \\frac{1}{8}$, so the total is $\\frac{9}{8}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Splitting the integrand into its odd and even parts, $\\int_{-1}^{1}\\left(x^{3}\\tan^{2}x + 3x^{2}\\right)dx$ is found to be",
+    "options": [
+      "$2$",
+      "$0$",
+      "$6$",
+      "$1$"
+    ],
+    "answer": 0,
+    "explanation": "$x^3\\tan^2 x$ is odd (odd times even), so it contributes $0$; the even part gives $2\\int_0^1 3x^2\\,dx = 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The average (mean) value of $f(x) = \\sin x$ on the interval $[0, \\pi]$ is",
+    "options": [
+      "$\\frac{1}{2}$",
+      "$\\frac{1}{\\pi}$",
+      "$\\frac{2}{\\pi}$",
+      "$\\frac{\\pi}{2}$"
+    ],
+    "answer": 2,
+    "explanation": "Mean value $= \\frac{1}{\\pi - 0}\\int_0^{\\pi}\\sin x\\,dx = \\frac{2}{\\pi}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "If $f$ has a continuous derivative with $f(0) = 2$ and $f(1) = 7$, then $\\int_0^1 f'(x)\\,dx$ equals",
+    "options": [
+      "$9$",
+      "$5$",
+      "$7$",
+      "$-5$"
+    ],
+    "answer": 1,
+    "explanation": "By the fundamental theorem, $\\int_0^1 f'(x)\\,dx = f(1) - f(0) = 7 - 2 = 5$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A continuous $f$ satisfies $\\int_0^x f(t)\\,dt = xe^{x} - e^{x} + 1$ for every real $x$. What is $f(2)$?",
+    "options": [
+      "$2e^2$",
+      "$e^2$",
+      "$e^2 + 1$",
+      "$3e^2$"
+    ],
+    "answer": 0,
+    "explanation": "Differentiating, $f(x) = e^x + xe^x - e^x = xe^x$, so $f(2) = 2e^2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "$f$ is continuous on $x > 0$ and $\\int_1^x f(t)\\,dt = \\ln x + x^2 - 1$. Then $f(2)$ equals",
+    "options": [
+      "$4$",
+      "$\\frac{9}{2}$",
+      "$5$",
+      "$\\ln 2 + 3$"
+    ],
+    "answer": 1,
+    "explanation": "Differentiating gives $f(x) = \\frac{1}{x} + 2x$, so $f(2) = \\frac{1}{2} + 4 = \\frac{9}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For a differentiable function $f$, $\\int e^x\\left(f(x) + f'(x)\\right)dx$ equals",
+    "options": [
+      "$e^x f'(x) + C$",
+      "$e^x\\left(f(x) - f'(x)\\right) + C$",
+      "$e^x f(x) + C$",
+      "$e^{-x} f(x) + C$"
+    ],
+    "answer": 2,
+    "explanation": "By the product rule, $\\frac{d}{dx}\\left(e^x f(x)\\right) = e^x f(x) + e^x f'(x)$, which is the integrand."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For continuous $f$, the rule $\\int_0^{2a} f(x)\\,dx = 2\\int_0^a f(x)\\,dx$ holds whenever",
+    "options": [
+      "$f(2a - x) = -f(x)$",
+      "$f(-x) = f(x)$",
+      "$f(a - x) = f(x)$",
+      "$f(2a - x) = f(x)$"
+    ],
+    "answer": 3,
+    "explanation": "Split at $a$ and put $x = 2a - t$ in $\\int_a^{2a}$: it becomes $\\int_0^a f(2a - t)\\,dt$, which equals $\\int_0^a f(t)\\,dt$ when $f(2a - x) = f(x)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For a continuous function $g$, $\\int_0^{\\pi} x\\,g(\\sin x)\\,dx$ is always equal to",
+    "options": [
+      "$\\pi\\int_0^{\\pi} g(\\sin x)\\,dx$",
+      "$\\frac{1}{2}\\int_0^{\\pi} g(\\sin x)\\,dx$",
+      "$0$",
+      "$\\frac{\\pi}{2}\\int_0^{\\pi} g(\\sin x)\\,dx$"
+    ],
+    "answer": 3,
+    "explanation": "Replace $x$ by $\\pi - x$ (and $\\sin(\\pi - x) = \\sin x$): $I = \\int_0^{\\pi}(\\pi - x)g(\\sin x)\\,dx$. Adding the two forms, $2I = \\pi\\int_0^{\\pi} g(\\sin x)\\,dx$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $f$ is continuous and odd, then $F(x) = \\int_0^x f(t)\\,dt$ is",
+    "options": [
+      "an even function",
+      "an odd function",
+      "a periodic function",
+      "neither even nor odd in general"
+    ],
+    "answer": 0,
+    "explanation": "$F(-x) = \\int_0^{-x} f(t)\\,dt$; putting $t = -u$ gives $\\int_0^x f(-u)(-du) = \\int_0^x f(u)\\,du = F(x)$, so $F$ is even."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "$f$ is continuous with period $2$ and $\\int_0^2 f(x)\\,dx = 3$. Then $\\int_0^{10} f(x)\\,dx$ equals",
+    "options": [
+      "$30$",
+      "$5$",
+      "$15$",
+      "$6$"
+    ],
+    "answer": 2,
+    "explanation": "$[0, 10]$ holds $5$ full periods, each contributing $3$, so the integral is $5 \\times 3 = 15$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Since $|\\sin x|$ repeats with period $\\pi$, the integral of $|\\sin x|$ over $\\left[0, \\frac{7\\pi}{2}\\right]$ comes to",
+    "options": [
+      "$6$",
+      "$8$",
+      "$7$",
+      "$\\frac{7}{2}$"
+    ],
+    "answer": 2,
+    "explanation": "Each period contributes $\\int_0^{\\pi}\\sin x\\,dx = 2$; three periods give $6$, and the last half-arch $\\left[3\\pi, \\frac{7\\pi}{2}\\right]$ adds $1$, total $7$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which of the following definite integrals is negative?",
+    "options": [
+      "$\\int_0^{\\pi}\\sin x\\,dx$",
+      "$\\int_{\\pi}^{2\\pi}\\sin x\\,dx$",
+      "$\\int_{-1}^{1}x^2\\,dx$",
+      "$\\int_{-\\pi/2}^{\\pi/2}\\cos x\\,dx$"
+    ],
+    "answer": 1,
+    "explanation": "On $(\\pi, 2\\pi)$, $\\sin x < 0$, and $\\int_{\\pi}^{2\\pi}\\sin x\\,dx = [-\\cos x]_{\\pi}^{2\\pi} = -1 - 1 = -2$. The others equal $2$, $\\frac{2}{3}$ and $2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "$\\frac{d}{dx}\\int_x^1 e^{t^2}\\,dt$ equals",
+    "options": [
+      "$e^{x^2}$",
+      "$e - e^{x^2}$",
+      "$2x e^{x^2}$",
+      "$-e^{x^2}$"
+    ],
+    "answer": 3,
+    "explanation": "$\\int_x^1 e^{t^2}\\,dt = -\\int_1^x e^{t^2}\\,dt$, so its derivative is $-e^{x^2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Evaluate $\\lim_{x \\to 0^{+}} \\frac{1}{x^{2}}\\int_0^{x}\\ln(1 + t)\\,dt$.",
+    "options": [
+      "$1$",
+      "$\\frac{1}{2}$",
+      "$0$",
+      "$2$"
+    ],
+    "answer": 1,
+    "explanation": "The form is $\\frac{0}{0}$; L'Hospital's rule gives $\\lim\\frac{\\ln(1 + x)}{2x} = \\frac{1}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Read as a Riemann sum for an area, $\\lim_{n \\to \\infty}\\frac{1}{n}\\sum_{k=1}^{3n}\\left(\\frac{k}{n}\\right)^{2}$ equals",
+    "options": [
+      "$9$",
+      "$3$",
+      "$27$",
+      "$\\frac{1}{3}$"
+    ],
+    "answer": 0,
+    "explanation": "With $x = \\frac{k}{n}$ running from $0$ to $3$ in steps $\\frac{1}{n}$, the limit is $\\int_0^3 x^2\\,dx = 9$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Suppose $g$ is continuous and the signed area under $g$ from $0$ to $6$ is $12$. Then the signed area under $g(3u)$ from $u = 0$ to $u = 2$ is",
+    "options": [
+      "$36$",
+      "$4$",
+      "$12$",
+      "$2$"
+    ],
+    "answer": 1,
+    "explanation": "With $x = 3u$, $du = \\frac{dx}{3}$ and $x$ runs from $0$ to $6$, so $\\int_0^2 g(3u)\\,du = \\frac{12}{3} = 4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For $x > 0$, the function $F(x) = \\int_1^x \\frac{dt}{t}$ is",
+    "options": [
+      "increasing and concave down",
+      "increasing and concave up",
+      "decreasing and concave down",
+      "decreasing and concave up"
+    ],
+    "answer": 0,
+    "explanation": "$F'(x) = \\frac{1}{x} > 0$, so $F$ increases, and $F''(x) = -\\frac{1}{x^2} < 0$, so it is concave down."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "How many real numbers $x$ satisfy $\\int_0^x (t^2 - 1)\\,dt = 0$?",
+    "options": [
+      "$3$",
+      "$1$",
+      "$2$",
+      "$4$"
+    ],
+    "answer": 0,
+    "explanation": "The integral is $\\frac{x^3}{3} - x = \\frac{x(x^2 - 3)}{3}$, which is zero for $x = 0$ and $x = \\pm\\sqrt{3}$: three values."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "If $f$ is continuous on $[a, b]$ and changes sign there, the total area between $y = f(x)$ and the $x$-axis from $x = a$ to $x = b$ is",
+    "options": [
+      "$\\int_a^b |f(x)|\\,dx$",
+      "$\\left|\\int_a^b f(x)\\,dx\\right|$",
+      "$\\int_a^b f(x)\\,dx$",
+      "$\\int_a^b f(x)^2\\,dx$"
+    ],
+    "answer": 0,
+    "explanation": "Parts below the axis give negative integrals; taking $|f(x)|$ counts every part as positive area, so no cancellation happens."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The total area enclosed between $y = \\sin x$ and the $x$-axis for $0 \\le x \\le 2\\pi$ is",
+    "options": [
+      "$0$",
+      "$2$",
+      "$4$",
+      "$2\\pi$"
+    ],
+    "answer": 2,
+    "explanation": "Each arch has area $\\int_0^{\\pi}\\sin x\\,dx = 2$; the second arch lies below the axis but still counts as area $2$, so the total is $4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The area of the region enclosed by $\\frac{|x|}{2} + \\frac{|y|}{3} = 1$ is",
+    "options": [
+      "$6$",
+      "$12$",
+      "$24$",
+      "$10$"
+    ],
+    "answer": 1,
+    "explanation": "The curve is a rhombus with vertices $(\\pm 2, 0)$ and $(0, \\pm 3)$; its diagonals are $4$ and $6$, so the area is $\\frac{4 \\times 6}{2} = 12$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The area enclosed by the ellipse $\\frac{x^2}{16} + \\frac{y^2}{9} = 1$ is how many times the area of the circle $x^2 + y^2 = 9$?",
+    "options": [
+      "$\\frac{16}{9}$",
+      "$\\frac{3}{4}$",
+      "$4$",
+      "$\\frac{4}{3}$"
+    ],
+    "answer": 3,
+    "explanation": "Ellipse area $= \\pi ab = 12\\pi$ and circle area $= 9\\pi$, so the ratio is $\\frac{12\\pi}{9\\pi} = \\frac{4}{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "$f$ is continuous on $[a, b]$, not identically zero, and $\\int_a^b f(x)\\,dx = 0$. Geometrically this means",
+    "options": [
+      "$f(x) = 0$ for every $x$ in $[a, b]$",
+      "the graph does not cross the $x$-axis in $[a, b]$",
+      "the area above the $x$-axis equals the area below it",
+      "the area between the graph and the $x$-axis is zero"
+    ],
+    "answer": 2,
+    "explanation": "The integral is (area above the axis) minus (area below it); a zero value means the two areas are equal, though the total area is positive."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For $n > 1$, let $A_n$ be the area between $y = x$ and $y = x^n$ for $0 \\le x \\le 1$. As $n \\to \\infty$, $A_n$ approaches",
+    "options": [
+      "$1$",
+      "$0$",
+      "$\\frac{1}{3}$",
+      "$\\frac{1}{2}$"
+    ],
+    "answer": 3,
+    "explanation": "$A_n = \\int_0^1 (x - x^n)\\,dx = \\frac{1}{2} - \\frac{1}{n + 1}$, which tends to $\\frac{1}{2}$, the area of the triangle under $y = x$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For $k > 0$, the region under the hyperbola $xy = 1$ between $x = k$ and $x = 3k$ has an area that",
+    "options": [
+      "grows in proportion to $k$",
+      "is $2k$",
+      "is $\\ln 3$, whatever $k$ is",
+      "is $\\ln 3k$"
+    ],
+    "answer": 2,
+    "explanation": "Area $= \\int_k^{3k}\\frac{dx}{x} = \\ln 3k - \\ln k = \\ln 3$; the stretch of the interval exactly balances the lower height."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The region between $y = e^x$ and the $x$-axis for $x \\le 0$ stretches without end to the left. Its area is",
+    "options": [
+      "$1$",
+      "infinite",
+      "$e$",
+      "$\\frac{1}{e}$"
+    ],
+    "answer": 0,
+    "explanation": "$\\int_{-\\infty}^0 e^x\\,dx = \\lim_{t \\to -\\infty}(1 - e^t) = 1$, so the unbounded region has a finite area $1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The region bounded by $y = x^2$ and the line $y = k$ ($k > 0$) has area $36$. Then $k$ equals",
+    "options": [
+      "$3$",
+      "$27$",
+      "$9$",
+      "$6$"
+    ],
+    "answer": 2,
+    "explanation": "Area $= 2\\int_0^{\\sqrt{k}}(k - x^2)\\,dx = \\frac{4}{3}k^{3/2}$. Setting this to $36$ gives $k^{3/2} = 27$, so $k = 9$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The area of the region bounded by $y = |x|$ and $y = 1$ is",
+    "options": [
+      "$1$",
+      "$2$",
+      "$\\frac{1}{2}$",
+      "$4$"
+    ],
+    "answer": 0,
+    "explanation": "The region is a triangle with vertices $(0, 0)$, $(-1, 1)$ and $(1, 1)$: base $2$, height $1$, area $\\frac{1}{2}\\times 2 \\times 1 = 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Between their crossings at $x = \\frac{\\pi}{4}$ and $x = \\frac{5\\pi}{4}$, the region trapped between $y = \\sin x$ and $y = \\cos x$ has area",
+    "options": [
+      "$2\\sqrt{2}$",
+      "$\\sqrt{2}$",
+      "$2$",
+      "$4$"
+    ],
+    "answer": 0,
+    "explanation": "Here $\\sin x \\ge \\cos x$, so the area is $[-\\cos x - \\sin x]_{\\pi/4}^{5\\pi/4} = \\sqrt{2} - (-\\sqrt{2}) = 2\\sqrt{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For every $t > 0$, the area under a continuous curve $y = f(x) \\ge 0$ from $x = 0$ to $x = t$ is $t^3 + 2t$. Then $f(1)$ equals",
+    "options": [
+      "$3$",
+      "$6$",
+      "$4$",
+      "$5$"
+    ],
+    "answer": 3,
+    "explanation": "$\\int_0^t f(x)\\,dx = t^3 + 2t$, so differentiating gives $f(t) = 3t^2 + 2$ and $f(1) = 5$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "$x = g(y)$ is continuous with $g(y) \\ge 0$ for $c \\le y \\le d$. The area between this curve, the $y$-axis and the lines $y = c$, $y = d$ is",
+    "options": [
+      "$\\int_c^d g(x)\\,dx$",
+      "$\\pi\\int_c^d g(y)^2\\,dy$",
+      "$\\int_c^d g(y)\\,dy$",
+      "$\\int_c^d y\\,g(y)\\,dy$"
+    ],
+    "answer": 2,
+    "explanation": "Thin horizontal strips have length $x = g(y)$ and width $dy$, so the area is $\\int_c^d g(y)\\,dy$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The area enclosed between the curves $y = x^3$ and $y = x^{1/3}$ in the first quadrant is",
+    "options": [
+      "$\\frac{1}{2}$",
+      "$\\frac{1}{4}$",
+      "$1$",
+      "$\\frac{3}{4}$"
+    ],
+    "answer": 0,
+    "explanation": "They meet at $x = 0$ and $x = 1$, with $x^{1/3} \\ge x^3$ between. Area $= \\int_0^1 (x^{1/3} - x^3)\\,dx = \\frac{3}{4} - \\frac{1}{4} = \\frac{1}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The vertical line $x = c$ divides the area under $y = x^3$ from $x = 0$ to $x = 2$ into two equal parts. Then $c$ equals",
+    "options": [
+      "$2^{3/4}$",
+      "$1$",
+      "$\\sqrt{2}$",
+      "$2^{1/4}$"
+    ],
+    "answer": 0,
+    "explanation": "Total area $= \\int_0^2 x^3\\,dx = 4$. Setting $\\int_0^c x^3\\,dx = \\frac{c^4}{4} = 2$ gives $c^4 = 8$, so $c = 2^{3/4}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The arch of $y = 9 - x^2$ above the $x$-axis fits inside a rectangle of width $6$ and height $9$. The area of the arch is",
+    "options": [
+      "$36$",
+      "$54$",
+      "$27$",
+      "$18$"
+    ],
+    "answer": 0,
+    "explanation": "Area $= \\int_{-3}^{3}(9 - x^2)\\,dx = 54 - 18 = 36$, which is $\\frac{2}{3}$ of the rectangle's $54$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Find the size of the region lying under $y = \\ln x$, above the $x$-axis and to the left of $x = e^{2}$.",
+    "options": [
+      "$e^2$",
+      "$2e^2$",
+      "$e^2 - 1$",
+      "$e^2 + 1$"
+    ],
+    "answer": 3,
+    "explanation": "The curve rises above the axis from $x = 1$. Area $= [x\\ln x - x]_1^{e^2} = (2e^2 - e^2) - (0 - 1) = e^2 + 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The area of the region bounded by $y = \\ln x$, the $y$-axis, and the lines $y = 0$ and $y = 1$ is",
+    "options": [
+      "$1$",
+      "$e$",
+      "$e - 1$",
+      "$e + 1$"
+    ],
+    "answer": 2,
+    "explanation": "Using horizontal strips, $x = e^y$, so the area is $\\int_0^1 e^y\\,dy = e - 1$. (With the area $1$ under the curve from $x = 1$ to $e$, it fills the $e \\times 1$ rectangle.)"
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For $y = x|x|$ on $[-1, 1]$, the integral $\\int_{-1}^{1} x|x|\\,dx$ is $0$. The actual area between the curve and the $x$-axis on this interval is",
+    "options": [
+      "$\\frac{2}{3}$",
+      "$0$",
+      "$\\frac{1}{3}$",
+      "$\\frac{4}{3}$"
+    ],
+    "answer": 0,
+    "explanation": "$x|x|$ is odd, so the two parts cancel in the integral, but each part has area $\\int_0^1 x^2\\,dx = \\frac{1}{3}$, giving a total area of $\\frac{2}{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The area enclosed by $y = x^2$ and $y = mx$ ($m > 0$) is $\\frac{9}{2}$. Then $m$ equals",
+    "options": [
+      "$9$",
+      "$2$",
+      "$\\sqrt{3}$",
+      "$3$"
+    ],
+    "answer": 3,
+    "explanation": "They meet at $x = 0$ and $x = m$; area $= \\int_0^m (mx - x^2)\\,dx = \\frac{m^3}{6}$. Setting $\\frac{m^3}{6} = \\frac{9}{2}$ gives $m^3 = 27$, so $m = 3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For a constant $c > 0$, the area between the curves $y = f(x)$ and $y = f(x) + c$ from $x = a$ to $x = b$ is",
+    "options": [
+      "$c\\int_a^b f(x)\\,dx$",
+      "$c(b - a)$",
+      "$(b - a) + c$",
+      "different for different $f$"
+    ],
+    "answer": 1,
+    "explanation": "The vertical gap between the curves is always $c$, so the area is $\\int_a^b c\\,dx = c(b - a)$, whatever $f$ is."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The area of the region bounded by $y = \\sqrt{9 - x^2}$ and the $x$-axis is",
+    "options": [
+      "$9\\pi$",
+      "$3\\pi$",
+      "$\\frac{9\\pi}{2}$",
+      "$\\frac{9\\pi}{4}$"
+    ],
+    "answer": 2,
+    "explanation": "The curve is the upper half of the circle $x^2 + y^2 = 9$, so the region is a semicircle of radius $3$ with area $\\frac{1}{2}\\pi(3)^2 = \\frac{9\\pi}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The area under $y = f(x) \\ge 0$ from $x = 0$ to $x = 1$ is $A$. The area under $y = f\\left(\\frac{x}{2}\\right)$ from $x = 0$ to $x = 2$ is",
+    "options": [
+      "$\\frac{A}{2}$",
+      "$A$",
+      "$2A$",
+      "$4A$"
+    ],
+    "answer": 2,
+    "explanation": "Put $u = \\frac{x}{2}$: $\\int_0^2 f\\left(\\frac{x}{2}\\right)dx = 2\\int_0^1 f(u)\\,du = 2A$. Stretching the graph sideways by $2$ doubles the area."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The area bounded by $y = \\tan x$, the $x$-axis and the line $x = \\frac{\\pi}{4}$ is",
+    "options": [
+      "$\\ln 2$",
+      "$1$",
+      "$\\sqrt{2} - 1$",
+      "$\\frac{1}{2}\\ln 2$"
+    ],
+    "answer": 3,
+    "explanation": "Area $= \\int_0^{\\pi/4}\\tan x\\,dx = [\\ln\\sec x]_0^{\\pi/4} = \\ln\\sqrt{2} = \\frac{1}{2}\\ln 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Count the highest derivative and its exponent in $5\\left(\\frac{d^3y}{dx^3}\\right)^{2} - x\\frac{dy}{dx} = e^{y}$. The equation has",
+    "options": [
+      "order $3$, degree $2$",
+      "order $2$, degree $3$",
+      "order $3$, degree $1$",
+      "order $1$, degree $2$"
+    ],
+    "answer": 0,
+    "explanation": "The highest derivative is the third, so the order is $3$; it appears squared, and the equation is a polynomial in the derivatives, so the degree is $2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The radius-of-curvature relation $\\left(1 + \\left(\\frac{dy}{dx}\\right)^2\\right)^{3/2} = 4\\frac{d^2y}{dx^2}$, regarded as a differential equation, is of",
+    "options": [
+      "order $2$, degree $3$",
+      "order $2$, degree $\\frac{3}{2}$",
+      "order $2$, degree $2$",
+      "order $3$, degree $2$"
+    ],
+    "answer": 2,
+    "explanation": "Squaring gives $\\left(1 + y'^2\\right)^3 = 16(y'')^2$, a polynomial in the derivatives; the highest derivative $y''$ has power $2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For which differential equation is the degree not defined?",
+    "options": [
+      "$\\left(\\frac{dy}{dx}\\right)^2 = \\sin x$",
+      "$\\frac{d^2y}{dx^2} + y\\sin x = 0$",
+      "$\\frac{d^2y}{dx^2} = \\sqrt{y}$",
+      "$\\frac{dy}{dx} + \\sin\\left(\\frac{dy}{dx}\\right) = x$"
+    ],
+    "answer": 3,
+    "explanation": "Degree is defined only when the equation is a polynomial in its derivatives; $\\sin\\left(\\frac{dy}{dx}\\right)$ is not, so that equation has no degree."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "To get a particular solution from the general solution of a fourth-order differential equation, how many arbitrary constants must be fixed by conditions?",
+    "options": [
+      "$4$",
+      "$3$",
+      "$1$",
+      "$5$"
+    ],
+    "answer": 0,
+    "explanation": "The general solution of an $n$th-order equation has $n$ independent constants, so four conditions are needed to fix all of them."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Circles of fixed radius $2$, whose centres may lie anywhere in the plane, form a family whose differential equation has order",
+    "options": [
+      "$3$",
+      "$2$",
+      "$1$",
+      "$4$"
+    ],
+    "answer": 1,
+    "explanation": "$(x - h)^2 + (y - k)^2 = 4$ has two free constants $h$ and $k$ (the radius is fixed), so two differentiations remove them."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The differential equation of the family of all straight lines $y = mx + c$ (with $m$ and $c$ both arbitrary) is",
+    "options": [
+      "$\\frac{dy}{dx} = m$",
+      "$x\\frac{dy}{dx} = y$",
+      "$\\frac{dy}{dx} = 0$",
+      "$\\frac{d^2y}{dx^2} = 0$"
+    ],
+    "answer": 3,
+    "explanation": "Differentiating once gives $\\frac{dy}{dx} = m$, and again gives $\\frac{d^2y}{dx^2} = 0$, which removes both constants."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The family $y = Ae^{3x} + Be^{-3x}$, with $A$ and $B$ arbitrary, satisfies the differential equation",
+    "options": [
+      "$\\frac{d^2y}{dx^2} = -9y$",
+      "$\\frac{d^2y}{dx^2} = 3y$",
+      "$\\frac{d^2y}{dx^2} = 9y$",
+      "$\\frac{d^2y}{dx^2} + 9\\frac{dy}{dx} = 0$"
+    ],
+    "answer": 2,
+    "explanation": "$y' = 3Ae^{3x} - 3Be^{-3x}$ and $y'' = 9Ae^{3x} + 9Be^{-3x} = 9y$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A quantity obeys $\\frac{dQ}{dt} = -Q$ with $Q(0) = 4$. At $t = \\ln 2$ it equals",
+    "options": [
+      "$8$",
+      "$1$",
+      "$4 - \\ln 2$",
+      "$2$"
+    ],
+    "answer": 3,
+    "explanation": "$Q = 4e^{-t}$, so $Q(\\ln 2) = 4e^{-\\ln 2} = 4 \\times \\frac{1}{2} = 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Put in standard linear form, $x\\frac{dy}{dx} + 2y = x^{3}$ (with $x > 0$) is multiplied through by which integrating factor?",
+    "options": [
+      "$2x$",
+      "$x^2$",
+      "$x$",
+      "$e^{2x}$"
+    ],
+    "answer": 1,
+    "explanation": "Dividing by $x$: $y' + \\frac{2}{x}y = x^2$, so the factor is $e^{\\int \\frac{2}{x}dx} = e^{2\\ln x} = x^2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The function $\\mu(x)$ that turns $\\mu\\left(\\frac{dy}{dx} + 3y\\right)$ into the exact derivative $\\frac{d}{dx}(\\mu y)$ is",
+    "options": [
+      "$e^{3x}$",
+      "$3x$",
+      "$e^{-3x}$",
+      "$3e^{x}$"
+    ],
+    "answer": 0,
+    "explanation": "We need $\\mu' = 3\\mu$, so $\\mu = e^{3x}$; then $\\frac{d}{dx}(e^{3x}y) = e^{3x}(y' + 3y)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For which value of $n$ is $\\frac{dy}{dx} = \\frac{x^{n} + y^{3}}{xy^{2}}$ a homogeneous equation?",
+    "options": [
+      "$n = 1$",
+      "$n = 2$",
+      "$n = 3$",
+      "$n = 0$"
+    ],
+    "answer": 2,
+    "explanation": "The denominator $xy^2$ has degree $3$, so every term of the numerator must also have degree $3$; $y^3$ does, and $x^n$ needs $n = 3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The curve that solves $\\frac{dy}{dx} = e^{x - y}$ and passes through the origin is",
+    "options": [
+      "$y = -x$",
+      "$y = e^x - 1$",
+      "$y = x + \\ln 2$",
+      "$y = x$"
+    ],
+    "answer": 3,
+    "explanation": "Separating, $e^y\\,dy = e^x\\,dx$, so $e^y = e^x + C$; the origin gives $C = 0$, hence $e^y = e^x$ and $y = x$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The orthogonal trajectories of the family of parabolas $y = cx^2$ are a family of",
+    "options": [
+      "ellipses",
+      "parabolas",
+      "hyperbolas",
+      "straight lines through the origin"
+    ],
+    "answer": 0,
+    "explanation": "The family satisfies $\\frac{dy}{dx} = \\frac{2y}{x}$. Orthogonal curves have $\\frac{dy}{dx} = -\\frac{x}{2y}$, so $2y\\,dy = -x\\,dx$ and $x^2 + 2y^2 = C$: ellipses."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Every solution curve of $x + y\\frac{dy}{dx} = 0$ crosses each line through the origin",
+    "options": [
+      "at $45^\\circ$",
+      "by touching it",
+      "nowhere",
+      "at right angles"
+    ],
+    "answer": 3,
+    "explanation": "Integrating gives $x^2 + y^2 = C$, circles about the origin, and a circle's tangent is perpendicular to the radius along each such line."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Apart from the axis $y = 0$, the graphs that solve $x\\frac{dy}{dx} = 2y$ form a family of",
+    "options": [
+      "lines through the origin",
+      "circles about the origin",
+      "parabolas with vertex at the origin",
+      "hyperbolas $xy = c$"
+    ],
+    "answer": 2,
+    "explanation": "$\\frac{dy}{y} = \\frac{2\\,dx}{x}$ gives $\\ln|y| = 2\\ln|x| + C$, so $y = cx^2$: parabolas with vertex at the origin."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The solution of $\\frac{dy}{dx} = y^2$ with $y(0) = 1$ is defined on the largest interval containing $0$, which is",
+    "options": [
+      "all real numbers",
+      "$(-\\infty, 1)$",
+      "$(-1, 1)$",
+      "$(1, \\infty)$"
+    ],
+    "answer": 1,
+    "explanation": "$-\\frac{1}{y} = x + C$ with $y(0) = 1$ gives $y = \\frac{1}{1 - x}$, which blows up at $x = 1$; the interval containing $0$ is $(-\\infty, 1)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A population grows by $\\frac{dP}{dt} = 0.05P$ ($t$ in years). The time for the population to double is",
+    "options": [
+      "$20\\ln 2$ years",
+      "$20$ years",
+      "$10\\ln 2$ years",
+      "$\\frac{\\ln 2}{20}$ years"
+    ],
+    "answer": 0,
+    "explanation": "$P = P_0e^{0.05t}$; doubling needs $e^{0.05t} = 2$, so $t = \\frac{\\ln 2}{0.05} = 20\\ln 2$ years."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A substance decays by $\\frac{dm}{dt} = -km$ with $k > 0$. Its half-life is",
+    "options": [
+      "$\\frac{\\ln 2}{k}$ times the starting mass",
+      "$\\frac{\\ln 2}{k}$, the same for any starting mass",
+      "$\\frac{k}{\\ln 2}$",
+      "$\\frac{1}{2k}$"
+    ],
+    "answer": 1,
+    "explanation": "$m = m_0e^{-kt}$; $m = \\frac{m_0}{2}$ when $e^{-kt} = \\frac{1}{2}$, giving $t = \\frac{\\ln 2}{k}$, in which $m_0$ does not appear."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Every solution of $\\frac{dy}{dt} = 3 - y$, whatever the value of $y(0)$, tends as $t \\to \\infty$ to",
+    "options": [
+      "$0$",
+      "$3$",
+      "infinity",
+      "$-3$"
+    ],
+    "answer": 1,
+    "explanation": "The solution is $y = 3 + (y(0) - 3)e^{-t}$, and the exponential term dies away, leaving $3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "$y(x)$ satisfies $\\frac{dy}{dx} = y(2 - y)$ with $y(0) = 1$. As $x \\to \\infty$, $y(x)$ approaches",
+    "options": [
+      "$0$",
+      "$2$",
+      "$1$",
+      "infinity"
+    ],
+    "answer": 1,
+    "explanation": "For $0 < y < 2$ the slope $y(2 - y)$ is positive, so $y$ increases, but it can never cross the constant solution $y = 2$; it levels off at $2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In $\\frac{dy}{dx} + P(x)y = Q(x)$, suppose $Q(x) = 0$ for all $x$. Then the equation",
+    "options": [
+      "is separable, with solution $y = Ce^{-\\int P\\,dx}$",
+      "cannot be solved in closed form",
+      "has only the solution $y = 0$",
+      "becomes a second-order equation"
+    ],
+    "answer": 0,
+    "explanation": "With $Q = 0$, $\\frac{dy}{y} = -P\\,dx$, so $\\ln|y| = -\\int P\\,dx + c$ and $y = Ce^{-\\int P\\,dx}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The general solution of $\\frac{d^2y}{dx^2} = 0$ represents",
+    "options": [
+      "only straight lines through the origin",
+      "only horizontal lines",
+      "all non-vertical straight lines",
+      "parabolas"
+    ],
+    "answer": 2,
+    "explanation": "Integrating twice gives $y = Ax + B$ with $A$, $B$ arbitrary: every non-vertical straight line."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Recognising the left side as an exact differential, $x\\,dy + y\\,dx = \\cos x\\,dx$ has general solution",
+    "options": [
+      "$y = x\\sin x + C$",
+      "$xy = \\cos x + C$",
+      "$xy = \\sin x + C$",
+      "$x + y = \\sin x + C$"
+    ],
+    "answer": 2,
+    "explanation": "$x\\,dy + y\\,dx = d(xy)$, so $d(xy) = \\cos x\\,dx$ and integrating gives $xy = \\sin x + C$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The curve satisfying $\\frac{dy}{dx} = 2x$ that passes through $(1, 3)$ is",
+    "options": [
+      "$y = x^2 + 3$",
+      "$y = x^2 + 2$",
+      "$y = 2x + 1$",
+      "$y = x^2 + 1$"
+    ],
+    "answer": 1,
+    "explanation": "$y = x^2 + C$, and $3 = 1 + C$ gives $C = 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For $\\frac{dy}{dx} = x + y$, the solution curves have horizontal tangents exactly at points on the line",
+    "options": [
+      "$x = 0$",
+      "$y = 0$",
+      "$x - y = 0$",
+      "$x + y = 0$"
+    ],
+    "answer": 3,
+    "explanation": "A horizontal tangent needs $\\frac{dy}{dx} = 0$, that is $x + y = 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Which straight line is itself a solution curve of $\\frac{dy}{dx} = y - x$?",
+    "options": [
+      "$y = x + 1$",
+      "$y = x$",
+      "$y = x - 1$",
+      "$y = -x$"
+    ],
+    "answer": 0,
+    "explanation": "For $y = x + c$ the slope is $1$, and $y - x = c$; these agree only when $c = 1$, so $y = x + 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The family $y = Ce^{x^2}$, with $C$ arbitrary, is the general solution of",
+    "options": [
+      "$\\frac{dy}{dx} = 2x$",
+      "$\\frac{dy}{dx} = x^2y$",
+      "$\\frac{dy}{dx} = 2xy$",
+      "$\\frac{dy}{dx} = 2y$"
+    ],
+    "answer": 2,
+    "explanation": "Differentiating, $\\frac{dy}{dx} = 2xCe^{x^2} = 2xy$, which no longer contains $C$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "To turn the Bernoulli equation $\\frac{dy}{dx} + y = xy^3$ into a linear equation, the right substitution is",
+    "options": [
+      "$v = y^3$",
+      "$v = y^{-2}$",
+      "$v = y^{-3}$",
+      "$v = y^2$"
+    ],
+    "answer": 1,
+    "explanation": "For $y' + Py = Qy^n$ use $v = y^{1 - n}$; with $n = 3$ this is $v = y^{-2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A homogeneous equation $\\frac{dy}{dx} = f\\left(\\frac{y}{x}\\right)$ is solved by the substitution",
+    "options": [
+      "$y = v + x$",
+      "$y = vx$",
+      "$x = y + v$",
+      "$y = \\frac{v}{x}$"
+    ],
+    "answer": 1,
+    "explanation": "With $y = vx$, $\\frac{dy}{dx} = v + x\\frac{dv}{dx}$ and the equation becomes separable in $v$ and $x$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Eliminating the constant $c$ from $y = c\\,x^{3}$ produces the differential equation",
+    "options": [
+      "$\\frac{dy}{dx} = 3cx^2$",
+      "$x\\frac{dy}{dx} = y$",
+      "$\\frac{dy}{dx} = 3y$",
+      "$x\\frac{dy}{dx} = 3y$"
+    ],
+    "answer": 3,
+    "explanation": "$\\frac{dy}{dx} = 3cx^2$ and $c = \\frac{y}{x^3}$, so $\\frac{dy}{dx} = \\frac{3y}{x}$, i.e. $x\\frac{dy}{dx} = 3y$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which function solves $\\frac{d^{2}y}{dx^{2}} + y = 0$ with $y(0) = 0$ and $y'(0) = 2$?",
+    "options": [
+      "$y = 2\\cos x$",
+      "$y = \\sin 2x$",
+      "$y = 2\\sin x$",
+      "$y = 2e^{x}$"
+    ],
+    "answer": 2,
+    "explanation": "The general solution is $y = A\\cos x + B\\sin x$; $y(0) = 0$ gives $A = 0$ and $y'(0) = B = 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Along a certain curve with $y > 0$, the slope at each point is $\\frac{x}{y}$, and the curve goes through $(0, 1)$. The curve is",
+    "options": [
+      "the circle $x^2 + y^2 = 1$",
+      "the hyperbola $y^2 - x^2 = 1$",
+      "the parabola $y^2 = x + 1$",
+      "the line $y = x + 1$"
+    ],
+    "answer": 1,
+    "explanation": "$y\\,dy = x\\,dx$ gives $y^2 - x^2 = C$, and $(0, 1)$ gives $C = 1$: a rectangular hyperbola."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The curves whose subtangent $y\\Big/\\frac{dy}{dx}$ has the same constant value $k \\neq 0$ at every point are",
+    "options": [
+      "parabolas",
+      "circles",
+      "exponential curves",
+      "rectangular hyperbolas"
+    ],
+    "answer": 2,
+    "explanation": "$\\frac{dy}{y} = \\frac{dx}{k}$ gives $\\ln|y| = \\frac{x}{k} + C$, so $y = Ae^{x/k}$."
+  }
+]

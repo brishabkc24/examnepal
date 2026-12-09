@@ -1,0 +1,1442 @@
+[
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A 72 kg bus driver sitting on his seat compresses its springs by 3.0 cm. Taking $g = 9.8\\ \\mathrm{m\\,s^{-2}}$, if the seat bounces on a rough hill road, the frequency of the driver's vertical oscillation is about",
+    "options": [
+      "2.88 Hz",
+      "18.1 Hz",
+      "0.35 Hz",
+      "0.29 Hz"
+    ],
+    "answer": 0,
+    "explanation": "$\\frac{k}{m} = \\frac{g}{x} = \\frac{9.8}{0.03} = 326.7\\ \\mathrm{s^{-2}}$, so $\\omega = 18.07$ rad/s and $f = \\frac{\\omega}{2\\pi} = 2.88$ Hz. The mass cancels out."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The needle of a sewing machine moves up and down in SHM through a total travel of 2.4 cm, making 600 stitches per minute (one full oscillation per stitch). The greatest speed of the needle is about",
+    "options": [
+      "0.24 m/s",
+      "0.75 m/s",
+      "1.51 m/s",
+      "0.12 m/s"
+    ],
+    "answer": 1,
+    "explanation": "$f = \\frac{600}{60} = 10$ Hz and the amplitude is half the travel, 1.2 cm. $v_{max} = 2\\pi f A = 2\\pi \\times 10 \\times 0.012 = 0.75$ m/s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The flat sieve of a rice mill shakes horizontally in SHM with an amplitude of 2.0 cm. The coefficient of static friction between the grains and the sieve is 0.4. Taking $g = 9.8\\ \\mathrm{m\\,s^{-2}}$, the highest frequency at which the grains move with the sieve without slipping is about",
+    "options": [
+      "2.23 Hz",
+      "4.46 Hz",
+      "14.0 Hz",
+      "0.22 Hz"
+    ],
+    "answer": 0,
+    "explanation": "Slipping starts when $\\omega^2 A = \\mu g$, so $\\omega = \\sqrt{\\frac{0.4 \\times 9.8}{0.02}} = 14$ rad/s and $f = \\frac{14}{2\\pi} = 2.23$ Hz."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The piston of a hand pump moves in SHM with an amplitude of 10 cm and a frequency of 2 Hz. Its speed when it is 6 cm from the middle of its stroke is about",
+    "options": [
+      "0.50 m/s",
+      "1.26 m/s",
+      "0.75 m/s",
+      "1.01 m/s"
+    ],
+    "answer": 3,
+    "explanation": "$v = \\omega\\sqrt{A^2 - x^2} = 4\\pi\\sqrt{0.10^2 - 0.06^2} = 4\\pi \\times 0.08 = 1.01$ m/s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The pan of a spring balance at a vegetable market oscillates vertically in SHM with an amplitude of 8 cm. At what distance from the mean position is its kinetic energy three times its potential energy?",
+    "options": [
+      "4 cm",
+      "5.66 cm",
+      "6.93 cm",
+      "2 cm"
+    ],
+    "answer": 0,
+    "explanation": "If KE = 3 PE, then PE is a quarter of the total: $\\frac{1}{2}kx^2 = \\frac{1}{4} \\cdot \\frac{1}{2}kA^2$, so $x = \\frac{A}{2} = 4$ cm."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The deck of a suspension bridge oscillates vertically in SHM with a period of 2.4 s. The shortest time it takes to move from its mean position to a point half the amplitude away is",
+    "options": [
+      "0.3 s",
+      "0.2 s",
+      "0.4 s",
+      "0.6 s"
+    ],
+    "answer": 1,
+    "explanation": "$x = A\\sin\\omega t = \\frac{A}{2}$ gives $\\omega t = \\frac{\\pi}{6}$, so $t = \\frac{T}{12} = \\frac{2.4}{12} = 0.2$ s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A 2 kg parcel hangs from two light springs of force constants 300 N/m and 600 N/m joined end to end. The period of its vertical oscillation is about",
+    "options": [
+      "0.51 s",
+      "0.63 s",
+      "0.42 s",
+      "0.30 s"
+    ],
+    "answer": 1,
+    "explanation": "In series $k = \\frac{300 \\times 600}{300 + 600} = 200$ N/m, so $T = 2\\pi\\sqrt{\\frac{2}{200}} = 0.63$ s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A spring of force constant 240 N/m is cut into three equal pieces. Two of the pieces are placed side by side (in parallel) and a 1.6 kg mass is hung from them. The period of oscillation of the mass is about",
+    "options": [
+      "0.21 s",
+      "0.30 s",
+      "0.63 s",
+      "0.36 s"
+    ],
+    "answer": 0,
+    "explanation": "Each third of the spring has $k = 3 \\times 240 = 720$ N/m; two in parallel give 1440 N/m. $T = 2\\pi\\sqrt{\\frac{1.6}{1440}} = 2\\pi \\times \\frac{1}{30} = 0.21$ s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A pendulum clock keeps correct time at a place where $g = 9.80\\ \\mathrm{m\\,s^{-2}}$. It is moved to a place where $g = 9.78\\ \\mathrm{m\\,s^{-2}}$. In one day it",
+    "options": [
+      "loses about 44 s",
+      "loses about 88 s",
+      "loses about 176 s",
+      "gains about 88 s"
+    ],
+    "answer": 1,
+    "explanation": "$T \\propto \\frac{1}{\\sqrt{g}}$, so the period grows by the factor $\\sqrt{\\frac{9.80}{9.78}} = 1.00102$. The clock beats slowly and loses $86400 \\times 0.00102 \\approx 88$ s a day."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The ropes of a playground swing are made 44% longer. Treating the swing as a simple pendulum, its period of small swings becomes longer by",
+    "options": [
+      "44%",
+      "20%",
+      "88%",
+      "22%"
+    ],
+    "answer": 1,
+    "explanation": "$T \\propto \\sqrt{L}$, so the new period is $\\sqrt{1.44} = 1.2$ times the old one, 20% longer."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A small bob hangs on a 1.0 m thread from the roof of a bus that is speeding up at $3\\ \\mathrm{m\\,s^{-2}}$ on a level road. Taking $g = 9.8\\ \\mathrm{m\\,s^{-2}}$, the period of small oscillations of the bob is about",
+    "options": [
+      "1.76 s",
+      "2.41 s",
+      "1.96 s",
+      "2.01 s"
+    ],
+    "answer": 2,
+    "explanation": "The effective gravity is $\\sqrt{9.8^2 + 3^2} = 10.25\\ \\mathrm{m\\,s^{-2}}$, so $T = 2\\pi\\sqrt{\\frac{1.0}{10.25}} = 1.96$ s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A simple pendulum has a period of 1.5 s in a lift at rest. Taking $g = 9.8\\ \\mathrm{m\\,s^{-2}}$, its period while the lift accelerates upward at $2.45\\ \\mathrm{m\\,s^{-2}}$ is about",
+    "options": [
+      "1.34 s",
+      "1.68 s",
+      "1.20 s",
+      "1.73 s"
+    ],
+    "answer": 0,
+    "explanation": "The effective gravity is $9.8 + 2.45 = 12.25\\ \\mathrm{m\\,s^{-2}}$, so $T = 1.5\\sqrt{\\frac{9.8}{12.25}} = 1.5 \\times 0.894 = 1.34$ s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A 0.5 kg block fixed to a horizontal spring of force constant 200 N/m oscillates with an amplitude of 6 cm on a smooth floor. Its kinetic energy when it is 3 cm from the mean position is",
+    "options": [
+      "0.27 J",
+      "0.36 J",
+      "0.18 J",
+      "0.09 J"
+    ],
+    "answer": 0,
+    "explanation": "$KE = \\frac{1}{2}k(A^2 - x^2) = 100 \\times (0.0036 - 0.0009) = 0.27$ J."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The drum of a washing machine vibrates so that a point on its casing moves as $x = 3\\sin(50t)$ mm, with $t$ in seconds. The greatest acceleration of that point is",
+    "options": [
+      "$7500\\ \\mathrm{m\\,s^{-2}}$",
+      "$7.5\\ \\mathrm{m\\,s^{-2}}$",
+      "$0.15\\ \\mathrm{m\\,s^{-2}}$",
+      "$3.75\\ \\mathrm{m\\,s^{-2}}$"
+    ],
+    "answer": 1,
+    "explanation": "$a_{max} = \\omega^2 A = 50^2 \\times 0.003 = 7.5\\ \\mathrm{m\\,s^{-2}}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A uniform wooden pole 70 cm long floats upright in a pond with 49 cm of it under water. Pressed down a little and released, it bobs up and down. Taking $g = 9.8\\ \\mathrm{m\\,s^{-2}}$ and ignoring water drag, its period is about",
+    "options": [
+      "1.40 s",
+      "1.99 s",
+      "1.68 s",
+      "0.70 s"
+    ],
+    "answer": 0,
+    "explanation": "The restoring force is $\\rho_w g A y$ and the mass is $\\rho_w A h$ with $h$ the depth under water, so $T = 2\\pi\\sqrt{\\frac{h}{g}} = 2\\pi\\sqrt{\\frac{0.49}{9.8}} = 1.40$ s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A mason's clear U-shaped water-level pipe holds a water column of total length 40 cm. When the water is disturbed it oscillates. Taking $g = 9.8\\ \\mathrm{m\\,s^{-2}}$, the period is about",
+    "options": [
+      "1.27 s",
+      "0.90 s",
+      "0.63 s",
+      "0.45 s"
+    ],
+    "answer": 1,
+    "explanation": "For a liquid column of total length $L$ in a U-tube, $T = 2\\pi\\sqrt{\\frac{L}{2g}} = 2\\pi\\sqrt{\\frac{0.40}{19.6}} = 0.90$ s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "As people cross, the deck of a hill footbridge sways sideways in SHM with a greatest speed of 0.6 m/s and a greatest acceleration of $7.2\\ \\mathrm{m\\,s^{-2}}$. The amplitude of the sway is",
+    "options": [
+      "12 cm",
+      "8.3 cm",
+      "2.5 cm",
+      "5.0 cm"
+    ],
+    "answer": 3,
+    "explanation": "$\\omega = \\frac{a_{max}}{v_{max}} = \\frac{7.2}{0.6} = 12$ rad/s, so $A = \\frac{v_{max}}{\\omega} = \\frac{0.6}{12} = 0.05$ m = 5.0 cm."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "An empty pan on a spring scale oscillates vertically with a period of 0.6 s. When 0.5 kg of tomatoes is put in it, the period becomes 0.8 s. The mass of the empty pan is about",
+    "options": [
+      "500 g",
+      "643 g",
+      "1.5 kg",
+      "286 g"
+    ],
+    "answer": 1,
+    "explanation": "$T^2 \\propto m$, so $\\frac{m + 0.5}{m} = \\frac{0.64}{0.36} = \\frac{16}{9}$, giving $7m = 4.5$ and $m = 0.643$ kg."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A toy hung on a spring above a baby's cot oscillates up and down at 3 Hz. How many times each second does its kinetic energy reach a maximum?",
+    "options": [
+      "6",
+      "1.5",
+      "3",
+      "12"
+    ],
+    "answer": 0,
+    "explanation": "The kinetic energy is greatest each time the toy passes the mean position, which happens twice per oscillation: $2 \\times 3 = 6$ times per second."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The suspension of a bus has a natural frequency of 1.5 Hz. A stretch of hill road has ridges across it 4 m apart. At what speed does the bus bounce most violently?",
+    "options": [
+      "9.6 km/h",
+      "33.9 km/h",
+      "21.6 km/h",
+      "6.0 km/h"
+    ],
+    "answer": 2,
+    "explanation": "Resonance occurs when ridges are met 1.5 times per second: $v = 1.5 \\times 4 = 6$ m/s = 21.6 km/h."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The pendulum of a clock in a micro-hydro powerhouse makes 45 complete oscillations in one minute. Taking $g = 9.8\\ \\mathrm{m\\,s^{-2}}$, its length is about",
+    "options": [
+      "44.1 cm",
+      "2.77 m",
+      "14.0 cm",
+      "88.2 cm"
+    ],
+    "answer": 0,
+    "explanation": "$T = \\frac{60}{45} = 1.333$ s, so $L = \\frac{gT^2}{4\\pi^2} = \\frac{9.8 \\times 1.778}{39.48} = 0.441$ m."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A particle moves so that $x = 6\\sin(2\\pi t) + 8\\cos(2\\pi t)$, with $x$ in cm and $t$ in seconds. Its greatest speed is about",
+    "options": [
+      "31.4 cm/s",
+      "10.0 cm/s",
+      "88.0 cm/s",
+      "62.8 cm/s"
+    ],
+    "answer": 3,
+    "explanation": "The two terms combine into one SHM of amplitude $\\sqrt{6^2 + 8^2} = 10$ cm with $\\omega = 2\\pi$, so $v_{max} = 10 \\times 2\\pi = 62.8$ cm/s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The grading table of a rice mill vibrates in SHM at 5 Hz. Its acceleration when it is 2 cm from its mean position is about",
+    "options": [
+      "$39.5\\ \\mathrm{m\\,s^{-2}}$",
+      "$0.50\\ \\mathrm{m\\,s^{-2}}$",
+      "$0.63\\ \\mathrm{m\\,s^{-2}}$",
+      "$19.7\\ \\mathrm{m\\,s^{-2}}$"
+    ],
+    "answer": 3,
+    "explanation": "$a = \\omega^2 x = (2\\pi \\times 5)^2 \\times 0.02 = 19.7\\ \\mathrm{m\\,s^{-2}}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A 1 kg trolley on a smooth track is tied between two fixed posts by two springs, one of force constant 150 N/m on its left and one of 250 N/m on its right. Pulled sideways along the track and released, it oscillates with a period of about",
+    "options": [
+      "0.16 s",
+      "0.65 s",
+      "0.31 s",
+      "0.51 s"
+    ],
+    "answer": 2,
+    "explanation": "Both springs push the trolley back together, so $k = 150 + 250 = 400$ N/m and $T = 2\\pi\\sqrt{\\frac{1}{400}} = \\frac{2\\pi}{20} = 0.31$ s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A clockmaker in Bhaktapur wants a pendulum with a period of exactly 2 s at a place where $g = 9.78\\ \\mathrm{m\\,s^{-2}}$. The length he needs is about",
+    "options": [
+      "198 cm",
+      "99.1 cm",
+      "24.8 cm",
+      "49.5 cm"
+    ],
+    "answer": 1,
+    "explanation": "$L = \\frac{gT^2}{4\\pi^2} = \\frac{9.78 \\times 4}{39.48} = 0.991$ m."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A uniform wooden rod 1.2 m long hangs from a nail through a hole at one end and swings through small angles. Taking $g = 9.8\\ \\mathrm{m\\,s^{-2}}$, its period is about",
+    "options": [
+      "1.27 s",
+      "1.80 s",
+      "2.20 s",
+      "1.55 s"
+    ],
+    "answer": 1,
+    "explanation": "For a rod pivoted at its end, $T = 2\\pi\\sqrt{\\frac{I}{mgd}} = 2\\pi\\sqrt{\\frac{2L}{3g}} = 2\\pi\\sqrt{\\frac{2.4}{29.4}} = 1.80$ s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A body in SHM has a speed of 8 cm/s when it is 3 cm from the mean position and 6 cm/s when it is 4 cm from the mean position. Its amplitude is",
+    "options": [
+      "7 cm",
+      "10 cm",
+      "4.5 cm",
+      "5 cm"
+    ],
+    "answer": 3,
+    "explanation": "$\\omega^2(A^2 - 9) = 64$ and $\\omega^2(A^2 - 16) = 36$. Subtracting, $7\\omega^2 = 28$, so $\\omega = 2$ rad/s and $A^2 = 9 + 16 = 25$, $A = 5$ cm."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A load on a spring is set moving from its mean position so that $x = A\\sin\\omega t$. At $t = \\frac{T}{12}$, what percentage of its total energy is kinetic?",
+    "options": [
+      "25%",
+      "50%",
+      "75%",
+      "87%"
+    ],
+    "answer": 2,
+    "explanation": "At $t = \\frac{T}{12}$, $\\omega t = \\frac{\\pi}{6}$ and $x = \\frac{A}{2}$, so PE is $\\frac{1}{4}$ of the total and KE is $\\frac{3}{4}$, i.e. 75%."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A 10 kg load hangs from a steel wire 2 m long with a cross-section of $1\\ \\mathrm{mm^2}$. Taking $Y = 2 \\times 10^{11}$ Pa and ignoring the wire's mass, the frequency of small vertical oscillations of the load is about",
+    "options": [
+      "22.5 Hz",
+      "1.59 Hz",
+      "100 Hz",
+      "15.9 Hz"
+    ],
+    "answer": 3,
+    "explanation": "The wire acts as a spring with $k = \\frac{YA}{L} = \\frac{2 \\times 10^{11} \\times 10^{-6}}{2} = 10^5$ N/m, so $\\omega = \\sqrt{\\frac{10^5}{10}} = 100$ rad/s and $f = \\frac{100}{2\\pi} = 15.9$ Hz."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A steel hanger rod of a footbridge is 6 m long and 2 cm in diameter and carries a tension of 31.4 kN. Taking $Y = 2 \\times 10^{11}$ Pa, the rod stretches by about",
+    "options": [
+      "3.0 mm",
+      "30 mm",
+      "0.75 mm",
+      "1.5 mm"
+    ],
+    "answer": 0,
+    "explanation": "$A = \\pi(0.01)^2 = 3.14 \\times 10^{-4}\\ \\mathrm{m^2}$, so the stress is $10^8$ Pa, the strain $5 \\times 10^{-4}$, and $\\Delta L = 6 \\times 5 \\times 10^{-4} = 3.0$ mm."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two steel guy wires of a solar street light carry equal tensions. Wire P is twice as long as wire Q, but Q has twice the diameter of P. The ratio of the extension of P to that of Q is",
+    "options": [
+      "1 : 8",
+      "8 : 1",
+      "4 : 1",
+      "2 : 1"
+    ],
+    "answer": 1,
+    "explanation": "$\\Delta L = \\frac{FL}{YA} \\propto \\frac{L}{d^2}$, so $\\frac{\\Delta L_P}{\\Delta L_Q} = \\frac{2}{1} \\times \\frac{2^2}{1^2} = 8$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A 1 m steel wire and a 1 m copper wire, each of cross-section $1\\ \\mathrm{mm^2}$, are joined end to end and pulled by a 120 N force. Taking $Y$ as $2 \\times 10^{11}$ Pa for steel and $1.2 \\times 10^{11}$ Pa for copper, the total extension is",
+    "options": [
+      "0.8 mm",
+      "3.2 mm",
+      "1.6 mm",
+      "1.0 mm"
+    ],
+    "answer": 2,
+    "explanation": "Both carry 120 N. Steel stretches $\\frac{120 \\times 1}{10^{-6} \\times 2 \\times 10^{11}} = 0.6$ mm and copper $\\frac{120}{1.2 \\times 10^5} = 1.0$ mm; total 1.6 mm."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A steel guy wire holding a rooftop solar panel frame stretches by 2 mm when its tension is raised from zero to 1500 N. The elastic energy stored in it is",
+    "options": [
+      "0.75 J",
+      "3.0 J",
+      "3000 J",
+      "1.5 J"
+    ],
+    "answer": 3,
+    "explanation": "$U = \\frac{1}{2}F\\Delta L = \\frac{1}{2} \\times 1500 \\times 0.002 = 1.5$ J."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A steel hanger of a suspension bridge carries a stress of $1 \\times 10^8$ Pa. Taking $Y = 2 \\times 10^{11}$ Pa, the elastic energy stored per cubic metre of the steel is",
+    "options": [
+      "$2.5 \\times 10^{4}\\ \\mathrm{J\\,m^{-3}}$",
+      "$5 \\times 10^{-4}\\ \\mathrm{J\\,m^{-3}}$",
+      "$5 \\times 10^{4}\\ \\mathrm{J\\,m^{-3}}$",
+      "$1 \\times 10^{4}\\ \\mathrm{J\\,m^{-3}}$"
+    ],
+    "answer": 0,
+    "explanation": "Strain $= \\frac{10^8}{2 \\times 10^{11}} = 5 \\times 10^{-4}$, and energy per volume $= \\frac{1}{2} \\times 10^8 \\times 5 \\times 10^{-4} = 2.5 \\times 10^4\\ \\mathrm{J\\,m^{-3}}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A steel cable is lowered straight down a deep shaft. The steel breaks at a stress of $4.8 \\times 10^8$ Pa and has a density of $8000\\ \\mathrm{kg\\,m^{-3}}$. Taking $g = 10\\ \\mathrm{m\\,s^{-2}}$, the longest cable that can hang without snapping under its own weight is",
+    "options": [
+      "6 km",
+      "48 km",
+      "12 km",
+      "0.6 km"
+    ],
+    "answer": 0,
+    "explanation": "At the top the stress is $\\rho g L$, so $L = \\frac{4.8 \\times 10^8}{8000 \\times 10} = 6000$ m."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "When the pressure on 1 litre of brake oil in a bus is raised by $1 \\times 10^6$ Pa, its volume falls by $0.5\\ \\mathrm{cm^3}$. The bulk modulus of the oil is",
+    "options": [
+      "$5 \\times 10^{-10}$ Pa",
+      "$2 \\times 10^{6}$ Pa",
+      "$5 \\times 10^{8}$ Pa",
+      "$2 \\times 10^{9}$ Pa"
+    ],
+    "answer": 3,
+    "explanation": "Volume strain $= \\frac{0.5}{1000} = 5 \\times 10^{-4}$, so $B = \\frac{10^6}{5 \\times 10^{-4}} = 2 \\times 10^9$ Pa."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A wire 3 m long and 2 mm in diameter stretches by 3.6 mm under a load. If its Poisson's ratio is 0.25, its diameter decreases by",
+    "options": [
+      "0.6 μm",
+      "9.6 μm",
+      "0.3 μm",
+      "2.4 μm"
+    ],
+    "answer": 0,
+    "explanation": "Longitudinal strain $= \\frac{3.6}{3000} = 1.2 \\times 10^{-3}$, lateral strain $= 0.25 \\times 1.2 \\times 10^{-3} = 3 \\times 10^{-4}$, so $\\Delta d = 3 \\times 10^{-4} \\times 2$ mm = 0.6 μm."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A girder of a bridge rests on a rubber bearing pad 30 cm by 20 cm in area and 5 cm thick. The girder pushes sideways on the top face with a force of 6 kN. Taking the modulus of rigidity of the rubber as $1 \\times 10^6$ Pa, the top face shifts sideways by",
+    "options": [
+      "50 mm",
+      "10 mm",
+      "5 mm",
+      "0.5 mm"
+    ],
+    "answer": 2,
+    "explanation": "Shear stress $= \\frac{6000}{0.06} = 10^5$ Pa, shear strain $= \\frac{10^5}{10^6} = 0.1$, so the shift is $0.1 \\times 5$ cm = 5 mm."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A steel girder of cross-section $40\\ \\mathrm{cm^2}$ is fixed between two rigid supports so that it cannot expand. From morning to noon its temperature rises by $25\\ ^\\circ$C. Taking $Y = 2 \\times 10^{11}$ Pa and $\\alpha = 1.2 \\times 10^{-5}\\ \\mathrm{K^{-1}}$, the force it exerts on the supports is",
+    "options": [
+      "240 kN",
+      "120 kN",
+      "2400 kN",
+      "24 kN"
+    ],
+    "answer": 0,
+    "explanation": "Thermal stress $= Y\\alpha\\Delta T = 2 \\times 10^{11} \\times 1.2 \\times 10^{-5} \\times 25 = 6 \\times 10^7$ Pa, so $F = 6 \\times 10^7 \\times 4 \\times 10^{-3} = 2.4 \\times 10^5$ N."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A wire 2 m long with a cross-section of $0.5\\ \\mathrm{mm^2}$ stretches by 2 mm when it carries 100 N. Young's modulus of its material is",
+    "options": [
+      "$1 \\times 10^{11}$ Pa",
+      "$2 \\times 10^{8}$ Pa",
+      "$5 \\times 10^{11}$ Pa",
+      "$2 \\times 10^{11}$ Pa"
+    ],
+    "answer": 3,
+    "explanation": "Stress $= \\frac{100}{5 \\times 10^{-7}} = 2 \\times 10^8$ Pa and strain $= \\frac{0.002}{2} = 10^{-3}$, so $Y = 2 \\times 10^{11}$ Pa."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A steel wire stretches by 1.6 mm under a certain load. A second steel wire, twice as long and twice as thick in diameter, carries the same load. It stretches by",
+    "options": [
+      "1.6 mm",
+      "0.4 mm",
+      "3.2 mm",
+      "0.8 mm"
+    ],
+    "answer": 3,
+    "explanation": "$\\Delta L \\propto \\frac{L}{d^2}$: doubling $L$ doubles it and doubling $d$ quarters it, so the extension halves to 0.8 mm."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A 2 kg stone sinker of density $2500\\ \\mathrm{kg\\,m^{-3}}$ hangs from a steel wire, which it stretches by 1.0 mm in air. When the sinker is lowered fully into the water of a lake (density $1000\\ \\mathrm{kg\\,m^{-3}}$), the wire's extension becomes",
+    "options": [
+      "1.0 mm",
+      "0.8 mm",
+      "0.6 mm",
+      "0.4 mm"
+    ],
+    "answer": 2,
+    "explanation": "The upthrust removes $\\frac{1000}{2500} = 0.4$ of the weight, so the tension and hence the extension fall to $0.6 \\times 1.0 = 0.6$ mm."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A steel wire 4 m long with a cross-section of $2\\ \\mathrm{mm^2}$ behaves like a spring when pulled along its length. Taking $Y = 2 \\times 10^{11}$ Pa, its force constant is",
+    "options": [
+      "$1.0 \\times 10^{5}$ N/m",
+      "$1.6 \\times 10^{6}$ N/m",
+      "$1.0 \\times 10^{-5}$ N/m",
+      "$2.5 \\times 10^{4}$ N/m"
+    ],
+    "answer": 0,
+    "explanation": "$k = \\frac{YA}{L} = \\frac{2 \\times 10^{11} \\times 2 \\times 10^{-6}}{4} = 1.0 \\times 10^5$ N/m."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A haul rope of a goods ropeway must carry 20 kN, and the working stress must not exceed one quarter of the breaking stress of $8 \\times 10^8$ Pa. The smallest diameter of steel rope that can be used is about",
+    "options": [
+      "5.6 mm",
+      "10.0 mm",
+      "11.3 mm",
+      "22.6 mm"
+    ],
+    "answer": 2,
+    "explanation": "Working stress $= 2 \\times 10^8$ Pa, so $A = \\frac{2 \\times 10^4}{2 \\times 10^8} = 10^{-4}\\ \\mathrm{m^2}$ and $d = 2\\sqrt{\\frac{A}{\\pi}} = 11.3$ mm."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Water at the bottom of the penstock of a micro-hydro plant is under an extra pressure equal to a 220 m head. Taking $g = 10\\ \\mathrm{m\\,s^{-2}}$ and the bulk modulus of water as $2.2 \\times 10^9$ Pa, the water there is compressed by",
+    "options": [
+      "10% of its volume",
+      "0.1% of its volume",
+      "0.01% of its volume",
+      "1% of its volume"
+    ],
+    "answer": 1,
+    "explanation": "$P = \\rho g h = 1000 \\times 10 \\times 220 = 2.2 \\times 10^6$ Pa, so $\\frac{\\Delta V}{V} = \\frac{2.2 \\times 10^6}{2.2 \\times 10^9} = 10^{-3}$ = 0.1%."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A light rigid rod 1.2 m long hangs level from two vertical wires of the same length and cross-section, a steel wire at one end and a brass wire at the other. $Y$ of steel is twice that of brass. Where must a load be hung on the rod so that it stays level?",
+    "options": [
+      "0.4 m from the steel wire",
+      "0.4 m from the brass wire",
+      "at the middle of the rod",
+      "0.3 m from the steel wire"
+    ],
+    "answer": 0,
+    "explanation": "To stay level both wires must stretch equally, so the tensions are in the ratio of the Young's moduli, steel : brass = 2 : 1. Moments about the load: $2x = 1 \\times (1.2 - x)$, so $x = 0.4$ m from the steel wire."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The nylon rope of a swing stretches by 1.5 cm when a 30 kg child sits on it. Within the elastic limit, it stretches by how much when a 45 kg child sits on it?",
+    "options": [
+      "1.0 cm",
+      "3.0 cm",
+      "2.25 cm",
+      "0.75 cm"
+    ],
+    "answer": 2,
+    "explanation": "By Hooke's law the extension is proportional to the load: $1.5 \\times \\frac{45}{30} = 2.25$ cm."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A uniform steel cable 100 m long hangs freely down a borehole. Taking its density as $7800\\ \\mathrm{kg\\,m^{-3}}$, $Y = 2 \\times 10^{11}$ Pa and $g = 10\\ \\mathrm{m\\,s^{-2}}$, the cable stretches under its own weight by about",
+    "options": [
+      "1.95 mm",
+      "0.98 mm",
+      "19.5 mm",
+      "3.9 mm"
+    ],
+    "answer": 0,
+    "explanation": "For a cable stretched by its own weight $\\Delta L = \\frac{\\rho g L^2}{2Y} = \\frac{7800 \\times 10 \\times 100^2}{2 \\times 2 \\times 10^{11}} = 1.95 \\times 10^{-3}$ m."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The rubber strip of a catapult is 10 cm long with a cross-section of $20\\ \\mathrm{mm^2}$, and Young's modulus of the rubber is $5 \\times 10^6$ Pa. It is stretched by 5 cm and released to throw a 20 g stone. Ignoring losses, the stone leaves at about",
+    "options": [
+      "15.8 m/s",
+      "7.9 m/s",
+      "11.2 m/s",
+      "5.0 m/s"
+    ],
+    "answer": 2,
+    "explanation": "$k = \\frac{YA}{L} = \\frac{5 \\times 10^6 \\times 2 \\times 10^{-5}}{0.1} = 1000$ N/m, so $U = \\frac{1}{2} \\times 1000 \\times 0.05^2 = 1.25$ J and $v = \\sqrt{\\frac{2 \\times 1.25}{0.02}} = 11.2$ m/s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A steel wire 2 mm in diameter breaks under a load of 1200 N. A wire of the same steel 3 mm in diameter will break under a load of",
+    "options": [
+      "1800 N",
+      "4050 N",
+      "2700 N",
+      "1600 N"
+    ],
+    "answer": 2,
+    "explanation": "Breaking load = breaking stress × area, and area $\\propto d^2$: $1200 \\times \\left(\\frac{3}{2}\\right)^2 = 2700$ N."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Wires A and B have the same length and carry the same load. B has twice the diameter of A. A stretches by 2 mm and B by 1 mm. The ratio of Young's modulus of A to that of B is",
+    "options": [
+      "1 : 8",
+      "2 : 1",
+      "8 : 1",
+      "1 : 2"
+    ],
+    "answer": 1,
+    "explanation": "$Y = \\frac{FL}{A\\Delta L} \\propto \\frac{1}{d^2\\Delta L}$: $\\frac{Y_A}{Y_B} = \\frac{2^2 \\times 1}{1^2 \\times 2} = 2$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A cable-car cabin with its passengers, 1020 kg in all, hangs from a steel rod 2.5 m long and 3 cm in diameter. Taking $g = 9.8\\ \\mathrm{m\\,s^{-2}}$ and $Y = 2 \\times 10^{11}$ Pa, the rod stretches by about",
+    "options": [
+      "0.71 mm",
+      "0.044 mm",
+      "0.18 mm",
+      "1.8 mm"
+    ],
+    "answer": 2,
+    "explanation": "Stress $= \\frac{1020 \\times 9.8}{\\pi(0.015)^2} = 1.41 \\times 10^7$ Pa, strain $= 7.07 \\times 10^{-5}$, so $\\Delta L = 2.5 \\times 7.07 \\times 10^{-5} = 1.8 \\times 10^{-4}$ m."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A goods lift in a rice mill raises a 500 kg load with an upward acceleration of $1.2\\ \\mathrm{m\\,s^{-2}}$. Its steel cable is 20 m long with a cross-section of $0.5\\ \\mathrm{cm^2}$. Taking $g = 9.8\\ \\mathrm{m\\,s^{-2}}$, $Y = 2 \\times 10^{11}$ Pa and ignoring the cable's mass, the cable stretches by",
+    "options": [
+      "1.1 mm",
+      "8.6 mm",
+      "11 mm",
+      "9.8 mm"
+    ],
+    "answer": 2,
+    "explanation": "$T = m(g + a) = 500 \\times 11 = 5500$ N, stress $= \\frac{5500}{5 \\times 10^{-5}} = 1.1 \\times 10^8$ Pa, so $\\Delta L = \\frac{1.1 \\times 10^8}{2 \\times 10^{11}} \\times 20 = 0.011$ m."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "When a rubber cord is stretched, its volume stays almost unchanged. Its Poisson's ratio is therefore close to",
+    "options": [
+      "0",
+      "1.0",
+      "0.5",
+      "0.25"
+    ],
+    "answer": 2,
+    "explanation": "For a small stretch $\\frac{\\Delta V}{V} = (1 - 2\\sigma)\\frac{\\Delta L}{L}$, which is zero when $\\sigma = 0.5$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The steel wire holding the pan of a rice-mill weighing scale carries 200 N and has a cross-section of $4\\ \\mathrm{mm^2}$. The stress in it is",
+    "options": [
+      "50 Pa",
+      "800 Pa",
+      "$5 \\times 10^{7}$ Pa",
+      "$5 \\times 10^{5}$ Pa"
+    ],
+    "answer": 2,
+    "explanation": "$\\text{Stress} = \\frac{F}{A} = \\frac{200}{4 \\times 10^{-6}} = 5 \\times 10^7$ Pa."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A wire stretches by 1.2 mm under a certain load. The wire is folded in half, and the same load is hung from the two halves side by side. The new extension is",
+    "options": [
+      "2.4 mm",
+      "1.2 mm",
+      "0.3 mm",
+      "0.6 mm"
+    ],
+    "answer": 2,
+    "explanation": "Folding halves the length and doubles the area, so $\\Delta L = \\frac{FL}{YA}$ becomes a quarter: 0.3 mm."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A steel guy wire on a rooftop solar frame behaves like a spring of force constant $2 \\times 10^5$ N/m. The work needed to tighten it from an extension of 1 mm to an extension of 2 mm is",
+    "options": [
+      "0.4 J",
+      "0.1 J",
+      "0.3 J",
+      "0.2 J"
+    ],
+    "answer": 2,
+    "explanation": "$W = \\frac{1}{2}k(x_2^2 - x_1^2) = \\frac{1}{2} \\times 2 \\times 10^5 \\times (4 - 1) \\times 10^{-6} = 0.3$ J."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A steel wire and a copper wire of the same length and cross-section carry the same load. Taking $Y$ as $2 \\times 10^{11}$ Pa for steel and $1.2 \\times 10^{11}$ Pa for copper, the ratio of elastic energy stored in the copper wire to that in the steel wire is",
+    "options": [
+      "3 : 5",
+      "1 : 1",
+      "25 : 9",
+      "5 : 3"
+    ],
+    "answer": 3,
+    "explanation": "$U = \\frac{F^2 L}{2AY} \\propto \\frac{1}{Y}$, so $\\frac{U_{Cu}}{U_{steel}} = \\frac{2 \\times 10^{11}}{1.2 \\times 10^{11}} = \\frac{5}{3}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "An aluminium wire of cross-section $2\\ \\mathrm{mm^2}$ is to be stretched by 0.1% of its length. Taking $Y = 7 \\times 10^{10}$ Pa, the force needed is",
+    "options": [
+      "1400 N",
+      "140 N",
+      "14 N",
+      "70 N"
+    ],
+    "answer": 1,
+    "explanation": "Stress $= Y \\times \\text{strain} = 7 \\times 10^{10} \\times 10^{-3} = 7 \\times 10^7$ Pa, so $F = 7 \\times 10^7 \\times 2 \\times 10^{-6} = 140$ N."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A pressure cooker is used at a hill town where the atmospheric pressure is 70 kPa. The vent has an area of $10\\ \\mathrm{mm^2}$ and the weight on it has a mass of 80 g. Taking $g = 9.8\\ \\mathrm{m\\,s^{-2}}$, the absolute pressure inside when the weight just lifts is about",
+    "options": [
+      "78 kPa",
+      "71 kPa",
+      "180 kPa",
+      "148 kPa"
+    ],
+    "answer": 3,
+    "explanation": "The weight adds $\\frac{0.08 \\times 9.8}{10^{-5}} = 78.4$ kPa, so the inside pressure is $70 + 78.4 = 148$ kPa."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A micro-hydro plant takes $0.12\\ \\mathrm{m^3\\,s^{-1}}$ of water through a head of 40 m, and its turbine-generator set is 70% efficient. Taking $g = 9.8\\ \\mathrm{m\\,s^{-2}}$, its electrical output is about",
+    "options": [
+      "3.36 kW",
+      "47.0 kW",
+      "23.0 kW",
+      "32.9 kW"
+    ],
+    "answer": 3,
+    "explanation": "$P = \\eta\\rho g Q h = 0.7 \\times 1000 \\times 9.8 \\times 0.12 \\times 40 = 3.29 \\times 10^4$ W."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Water from a reservoir 45 m above a turbine leaves the penstock nozzle as a jet with a cross-section of $20\\ \\mathrm{cm^2}$. Ignoring losses and taking $g = 9.8\\ \\mathrm{m\\,s^{-2}}$, the flow through the nozzle is about",
+    "options": [
+      "59 L/s",
+      "30 L/s",
+      "594 L/s",
+      "42 L/s"
+    ],
+    "answer": 0,
+    "explanation": "$v = \\sqrt{2gh} = \\sqrt{2 \\times 9.8 \\times 45} = 29.7$ m/s, so $Q = 29.7 \\times 20 \\times 10^{-4} = 0.059\\ \\mathrm{m^3\\,s^{-1}}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Water flows at 1.5 m/s in a village supply pipe 10 cm in diameter, which narrows to 5 cm in diameter. Its speed in the narrow part is",
+    "options": [
+      "12 m/s",
+      "0.375 m/s",
+      "3.0 m/s",
+      "6.0 m/s"
+    ],
+    "answer": 3,
+    "explanation": "$A_1v_1 = A_2v_2$ and area $\\propto d^2$, so $v_2 = 1.5 \\times \\left(\\frac{10}{5}\\right)^2 = 6.0$ m/s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Water flows through a level pipe at 1.5 m/s where it is wide and at 6 m/s where it is narrow. The pressure in the wide part is greater than in the narrow part by about",
+    "options": [
+      "10.1 kPa",
+      "18.0 kPa",
+      "33.8 kPa",
+      "16.9 kPa"
+    ],
+    "answer": 3,
+    "explanation": "By Bernoulli's equation $\\Delta P = \\frac{1}{2}\\rho(v_2^2 - v_1^2) = 500 \\times (36 - 2.25) = 1.69 \\times 10^4$ Pa."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The water surface in a rooftop tank is 8 m above a ground-floor tap. Taking $g = 9.8\\ \\mathrm{m\\,s^{-2}}$, the gauge pressure at the closed tap is",
+    "options": [
+      "78.4 kPa",
+      "784 kPa",
+      "180 kPa",
+      "7.84 kPa"
+    ],
+    "answer": 0,
+    "explanation": "$P = \\rho g h = 1000 \\times 9.8 \\times 8 = 7.84 \\times 10^4$ Pa (gauge, so atmospheric pressure is not added)."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A bus workshop's hydraulic lift has a small piston 4 cm in diameter and a large piston 40 cm in diameter. Taking $g = 9.8\\ \\mathrm{m\\,s^{-2}}$, the force on the small piston needed to hold up a 6000 kg bus is",
+    "options": [
+      "5880 N",
+      "588 N",
+      "58.8 N",
+      "1176 N"
+    ],
+    "answer": 1,
+    "explanation": "The area ratio is $\\left(\\frac{40}{4}\\right)^2 = 100$, so $F = \\frac{6000 \\times 9.8}{100} = 588$ N."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In a hydraulic jack the large piston has 100 times the area of the small one. Each stroke pushes the small piston down 25 cm. How many strokes are needed to raise a bus by 15 cm?",
+    "options": [
+      "30",
+      "6",
+      "60",
+      "600"
+    ],
+    "answer": 2,
+    "explanation": "The liquid volume is the same, so each stroke raises the large piston $\\frac{25}{100} = 0.25$ cm; $\\frac{15}{0.25} = 60$ strokes."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A wooden block of density $650\\ \\mathrm{kg\\,m^{-3}}$ floats in a pond. What percentage of its volume stays above the water?",
+    "options": [
+      "15%",
+      "65%",
+      "35%",
+      "54%"
+    ],
+    "answer": 2,
+    "explanation": "The fraction under water is $\\frac{650}{1000} = 0.65$, so 35% is above."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A bamboo raft for a river crossing has a volume of $0.8\\ \\mathrm{m^3}$ and a density of $600\\ \\mathrm{kg\\,m^{-3}}$. The greatest load it can carry before it sinks level with the water is",
+    "options": [
+      "1280 kg",
+      "320 kg",
+      "800 kg",
+      "480 kg"
+    ],
+    "answer": 1,
+    "explanation": "Fully under water it displaces 800 kg of water; it weighs $600 \\times 0.8 = 480$ kg, so it can carry $800 - 480 = 320$ kg."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A metal part weighs 4.5 N in air and 2.7 N when fully in water. When fully in kerosene of density $800\\ \\mathrm{kg\\,m^{-3}}$ it will weigh",
+    "options": [
+      "2.25 N",
+      "1.44 N",
+      "3.06 N",
+      "2.70 N"
+    ],
+    "answer": 2,
+    "explanation": "The upthrust in water is 1.8 N; in kerosene it is $0.8 \\times 1.8 = 1.44$ N, so the reading is $4.5 - 1.44 = 3.06$ N."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In the settling basin of a micro-hydro plant, sand grains of radius 0.1 mm and density $2650\\ \\mathrm{kg\\,m^{-3}}$ fall through still water (viscosity $1 \\times 10^{-3}$ Pa s). Taking $g = 9.8\\ \\mathrm{m\\,s^{-2}}$ and that they fall at terminal velocity, how long does a grain take to settle through 1.8 m?",
+    "options": [
+      "31 s",
+      "25 s",
+      "100 s",
+      "50 s"
+    ],
+    "answer": 3,
+    "explanation": "$v = \\frac{2r^2(\\rho - \\sigma)g}{9\\eta} = \\frac{2 \\times 10^{-8} \\times 1650 \\times 9.8}{9 \\times 10^{-3}} = 0.036$ m/s, so $t = \\frac{1.8}{0.036} = 50$ s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A diver works 12 m below the surface of a lake where the atmospheric pressure is 80 kPa. Taking $g = 9.8\\ \\mathrm{m\\,s^{-2}}$, the total pressure on the diver is about",
+    "options": [
+      "198 kPa",
+      "219 kPa",
+      "92 kPa",
+      "118 kPa"
+    ],
+    "answer": 0,
+    "explanation": "$P = P_0 + \\rho g h = 80 + \\frac{1000 \\times 9.8 \\times 12}{1000} = 80 + 117.6 = 198$ kPa."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "At a high mountain lake the atmospheric pressure is 75 kPa. An air bubble doubles in volume as it rises from the bottom to the surface at constant temperature. Taking $g = 9.8\\ \\mathrm{m\\,s^{-2}}$, the depth of the lake is about",
+    "options": [
+      "7.65 m",
+      "15.3 m",
+      "10.3 m",
+      "3.83 m"
+    ],
+    "answer": 0,
+    "explanation": "By Boyle's law the pressure at the bottom is $2P_0$, so $\\rho g h = P_0$ and $h = \\frac{75000}{1000 \\times 9.8} = 7.65$ m."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A water manometer on the gas pipe of a household biogas plant shows a difference of 12 cm between its two water levels. Taking $g = 9.8\\ \\mathrm{m\\,s^{-2}}$, the gas is above atmospheric pressure by about",
+    "options": [
+      "11.8 kPa",
+      "16.0 kPa",
+      "0.118 kPa",
+      "1.18 kPa"
+    ],
+    "answer": 3,
+    "explanation": "$\\Delta P = \\rho g h = 1000 \\times 9.8 \\times 0.12 = 1176$ Pa."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A mercury barometer at a hill town reads 65 cm. Taking the density of mercury as 13.6 times that of water, a water barometer there would read about",
+    "options": [
+      "10.3 m",
+      "8.84 m",
+      "13.6 m",
+      "0.884 m"
+    ],
+    "answer": 1,
+    "explanation": "Equal pressures need $h_w = 13.6 \\times 0.65 = 8.84$ m of water."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A tank stands on the ground with a small hole in its side 1.8 m above the ground. The water surface is 0.8 m above the hole. How far from the tank's side does the jet strike the ground?",
+    "options": [
+      "2.4 m",
+      "3.2 m",
+      "1.8 m",
+      "1.2 m"
+    ],
+    "answer": 0,
+    "explanation": "$v = \\sqrt{2g \\times 0.8}$ and the fall time is $\\sqrt{\\frac{2 \\times 1.8}{g}}$, so the range is $2\\sqrt{0.8 \\times 1.8} = 2.4$ m."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Water comes out of a hose 2 cm in internal diameter at 1.5 m/s and fills a 500 L rooftop tank. The time taken is about",
+    "options": [
+      "1.8 min",
+      "17.7 min",
+      "4.4 min",
+      "70.7 min"
+    ],
+    "answer": 1,
+    "explanation": "$Q = \\pi(0.01)^2 \\times 1.5 = 4.71 \\times 10^{-4}\\ \\mathrm{m^3\\,s^{-1}}$, so $t = \\frac{0.5}{4.71 \\times 10^{-4}} = 1061$ s, about 17.7 min."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A storm wind blows at 25 m/s over a solar panel of area $1.6\\ \\mathrm{m^2}$ on a roof, while the air under it is nearly still. Taking the density of air as $1.2\\ \\mathrm{kg\\,m^{-3}}$, the upward force on the panel is about",
+    "options": [
+      "48 N",
+      "1200 N",
+      "600 N",
+      "300 N"
+    ],
+    "answer": 2,
+    "explanation": "By Bernoulli's equation $\\Delta P = \\frac{1}{2}\\rho v^2 = 0.6 \\times 625 = 375$ Pa, so $F = 375 \\times 1.6 = 600$ N."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A plate of area $0.04\\ \\mathrm{m^2}$ in a rice-mill machine slides at 0.5 m/s over a fixed surface, separated from it by an oil film 0.5 mm thick. If the oil's viscosity is 0.2 Pa s, the force needed to keep the plate moving is",
+    "options": [
+      "0.8 N",
+      "4 N",
+      "80 N",
+      "8 N"
+    ],
+    "answer": 3,
+    "explanation": "$F = \\eta A \\frac{v}{d} = 0.2 \\times 0.04 \\times \\frac{0.5}{5 \\times 10^{-4}} = 8$ N."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Scale builds up inside an old water pipe and reduces its inner radius by 20%. For the same pressure difference along the pipe and steady laminar flow, the rate of flow falls by about",
+    "options": [
+      "49%",
+      "59%",
+      "36%",
+      "20%"
+    ],
+    "answer": 1,
+    "explanation": "By Poiseuille's law $Q \\propto r^4$: $0.8^4 = 0.41$, so the flow falls by about 59%."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Flow of water (viscosity $1 \\times 10^{-3}$ Pa s) in a pipe stays laminar while the Reynolds number is below 2000. In a pipe 1.5 cm in diameter, the greatest speed for laminar flow is about",
+    "options": [
+      "0.067 m/s",
+      "0.13 m/s",
+      "1.33 m/s",
+      "13.3 m/s"
+    ],
+    "answer": 1,
+    "explanation": "$v = \\frac{Re\\,\\eta}{\\rho d} = \\frac{2000 \\times 10^{-3}}{1000 \\times 0.015} = 0.13$ m/s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A block floats in water with $\\frac{3}{5}$ of its volume submerged, and in an oil with $\\frac{3}{4}$ of its volume submerged. The density of the oil is",
+    "options": [
+      "$600\\ \\mathrm{kg\\,m^{-3}}$",
+      "$450\\ \\mathrm{kg\\,m^{-3}}$",
+      "$1250\\ \\mathrm{kg\\,m^{-3}}$",
+      "$800\\ \\mathrm{kg\\,m^{-3}}$"
+    ],
+    "answer": 3,
+    "explanation": "The block's weight equals each upthrust: $1000 \\times \\frac{3}{5} = \\rho \\times \\frac{3}{4}$, so $\\rho = 800\\ \\mathrm{kg\\,m^{-3}}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In a U-tube, a 16 cm column of an oil balances a 14 cm column of water, both measured above the oil–water boundary. The density of the oil is",
+    "options": [
+      "$1143\\ \\mathrm{kg\\,m^{-3}}$",
+      "$875\\ \\mathrm{kg\\,m^{-3}}$",
+      "$938\\ \\mathrm{kg\\,m^{-3}}$",
+      "$800\\ \\mathrm{kg\\,m^{-3}}$"
+    ],
+    "answer": 1,
+    "explanation": "Equal pressures at the boundary level: $\\rho \\times 16 = 1000 \\times 14$, so $\\rho = 875\\ \\mathrm{kg\\,m^{-3}}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The forebay tank of a micro-hydro plant has a vertical wall 4 m wide holding water 3 m deep. Taking $g = 9.8\\ \\mathrm{m\\,s^{-2}}$, the total force of the water on the wall is about",
+    "options": [
+      "118 kN",
+      "176 kN",
+      "88 kN",
+      "353 kN"
+    ],
+    "answer": 1,
+    "explanation": "The average pressure on the wall is $\\rho g \\frac{h}{2}$, so $F = 1000 \\times 9.8 \\times 1.5 \\times (4 \\times 3) = 1.76 \\times 10^5$ N."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A steel ball of radius 2 mm and density $7800\\ \\mathrm{kg\\,m^{-3}}$ falls through glycerine of density $1260\\ \\mathrm{kg\\,m^{-3}}$ at a steady 2 cm/s. Taking $g = 9.8\\ \\mathrm{m\\,s^{-2}}$, the viscosity of the glycerine is about",
+    "options": [
+      "11.4 Pa s",
+      "1.42 Pa s",
+      "3.40 Pa s",
+      "2.85 Pa s"
+    ],
+    "answer": 3,
+    "explanation": "$\\eta = \\frac{2r^2(\\rho - \\sigma)g}{9v} = \\frac{2 \\times 4 \\times 10^{-6} \\times 6540 \\times 9.8}{9 \\times 0.02} = 2.85$ Pa s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Tiny identical oil droplets in a mist each fall at a terminal speed of 2 cm/s. Eight of them merge into one drop. Assuming Stokes' law holds, the new drop falls at",
+    "options": [
+      "16 cm/s",
+      "4 cm/s",
+      "32 cm/s",
+      "8 cm/s"
+    ],
+    "answer": 3,
+    "explanation": "Eight times the volume means twice the radius, and terminal speed $\\propto r^2$, so $v = 4 \\times 2 = 8$ cm/s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A river 20 m wide and 2 m deep flows at 1.5 m/s. It then enters a gorge 8 m wide and 3 m deep. Its average speed in the gorge is",
+    "options": [
+      "3.75 m/s",
+      "2.5 m/s",
+      "0.9 m/s",
+      "1.0 m/s"
+    ],
+    "answer": 1,
+    "explanation": "Flow $= 20 \\times 2 \\times 1.5 = 60\\ \\mathrm{m^3\\,s^{-1}}$; in the gorge $v = \\frac{60}{8 \\times 3} = 2.5$ m/s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A pump lifts 600 L of water per minute from a well to a rooftop tank 15 m higher, and the water leaves the pipe at 3 m/s. Taking $g = 9.8\\ \\mathrm{m\\,s^{-2}}$ and ignoring losses, the power delivered to the water is about",
+    "options": [
+      "91 kW",
+      "1.56 kW",
+      "1.47 kW",
+      "1.52 kW"
+    ],
+    "answer": 3,
+    "explanation": "The mass flow is 10 kg/s, so $P = 10 \\times \\left(9.8 \\times 15 + \\frac{3^2}{2}\\right) = 10 \\times 151.5 = 1515$ W."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A wooden ball of density $600\\ \\mathrm{kg\\,m^{-3}}$ is held under water and released. Ignoring water drag, its upward acceleration just after release is about (take $g = 9.8\\ \\mathrm{m\\,s^{-2}}$)",
+    "options": [
+      "$6.53\\ \\mathrm{m\\,s^{-2}}$",
+      "$16.3\\ \\mathrm{m\\,s^{-2}}$",
+      "$9.8\\ \\mathrm{m\\,s^{-2}}$",
+      "$3.92\\ \\mathrm{m\\,s^{-2}}$"
+    ],
+    "answer": 0,
+    "explanation": "$a = \\frac{(\\rho_w - \\rho)Vg}{\\rho V} = 9.8 \\times \\frac{1000 - 600}{600} = 6.53\\ \\mathrm{m\\,s^{-2}}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "An open water tank 1.2 m long sits along the length of a bus that speeds up at $2\\ \\mathrm{m\\,s^{-2}}$ on a level road. Taking $g = 9.8\\ \\mathrm{m\\,s^{-2}}$, once the water settles the difference between its levels at the front and back walls is about",
+    "options": [
+      "20.0 cm",
+      "12.2 cm",
+      "24.5 cm",
+      "49.0 cm"
+    ],
+    "answer": 2,
+    "explanation": "The surface tilts so that $\\tan\\theta = \\frac{a}{g} = \\frac{2}{9.8}$; over 1.2 m the level changes by $1.2 \\times 0.204 = 0.245$ m."
+  }
+]

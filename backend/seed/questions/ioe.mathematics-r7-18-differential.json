@@ -1,0 +1,1442 @@
+[
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For the greatest integer function $f(x) = \\lfloor x \\rfloor$, which statement about $x = 3$ is true?",
+    "options": [
+      "It is continuous from the right but not from the left",
+      "It is continuous from the left but not from the right",
+      "It is continuous at $x = 3$",
+      "It is neither left-continuous nor right-continuous"
+    ],
+    "answer": 0,
+    "explanation": "$f(3) = 3$ and the right-hand limit is $3$, but the left-hand limit is $2$. So $f$ is right-continuous only."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The number of points in the open interval $(0, 5)$ at which $f(x) = \\lfloor x \\rfloor + \\lfloor -x \\rfloor$ is discontinuous is",
+    "options": [
+      "$5$",
+      "$4$",
+      "$3$",
+      "$0$"
+    ],
+    "answer": 1,
+    "explanation": "$f(x) = 0$ at integers and $-1$ elsewhere, so $f$ jumps at each integer. Inside $(0, 5)$ these are $1, 2, 3, 4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The function $f(x) = \\frac{\\tan^2 3x}{x\\sin x}$ for $x \\ne 0$ and $f(0) = k$ is continuous at $x = 0$ when $k$ equals",
+    "options": [
+      "$1$",
+      "$6$",
+      "$9$",
+      "$3$"
+    ],
+    "answer": 2,
+    "explanation": "$\\frac{\\tan^2 3x}{x\\sin x} = \\left(\\frac{\\tan 3x}{3x}\\right)^2 \\cdot \\frac{x}{\\sin x} \\cdot 9 \\to 9$, so $k = 9$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A function $f$ is continuous on $[a, b]$ with $f(a) < 0 < f(b)$. Which statement must be true?",
+    "options": [
+      "$f$ is differentiable in $(a, b)$",
+      "$f$ is increasing on $[a, b]$",
+      "$f$ has exactly one zero in $(a, b)$",
+      "$f$ has at least one zero in $(a, b)$"
+    ],
+    "answer": 3,
+    "explanation": "By the intermediate value theorem a continuous function takes every value between $f(a)$ and $f(b)$, including $0$. Nothing forces the zero to be unique."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $\\lim_{x \\to \\infty} \\frac{ax^2 + bx + 1}{2x + 3} = 5$, then",
+    "options": [
+      "$a = 10$, $b = 0$",
+      "$a = 0$, $b = 5$",
+      "$a = 0$, $b = 10$",
+      "$a = 5$, $b = 2$"
+    ],
+    "answer": 2,
+    "explanation": "A finite limit needs $a = 0$; then the limit is $\\frac{b}{2} = 5$, so $b = 10$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "If $\\lim_{x \\to 0} \\frac{\\sin x + ax}{x^3}$ is finite, then $a$ and the value of the limit are",
+    "options": [
+      "$a = 1$, limit $\\frac{1}{6}$",
+      "$a = -1$, limit $\\frac{1}{6}$",
+      "$a = 1$, limit $-\\frac{1}{6}$",
+      "$a = -1$, limit $-\\frac{1}{6}$"
+    ],
+    "answer": 3,
+    "explanation": "$\\sin x + ax = (1 + a)x - \\frac{x^3}{6} + \\dots$. The $x$ term must vanish, so $a = -1$, and the limit is $-\\frac{1}{6}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The limit $\\lim_{x \\to a} f(x)$ exists if and only if",
+    "options": [
+      "the left-hand and right-hand limits at $a$ both exist and are equal",
+      "$f(a)$ is defined",
+      "$f(a)$ equals the right-hand limit at $a$",
+      "$f$ is continuous at $a$"
+    ],
+    "answer": 0,
+    "explanation": "A two-sided limit exists exactly when both one-sided limits exist and agree; the value $f(a)$ plays no part."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The function $f(x) = \\frac{1}{\\ln|x|}$ is continuous on",
+    "options": [
+      "$(0, \\infty) \\setminus \\{1\\}$",
+      "$\\mathbb{R} \\setminus \\{0\\}$",
+      "$\\mathbb{R} \\setminus \\{-1, 0, 1\\}$",
+      "$\\mathbb{R} \\setminus \\{1\\}$"
+    ],
+    "answer": 2,
+    "explanation": "$\\ln|x|$ needs $x \\ne 0$, and the denominator vanishes when $|x| = 1$. Elsewhere $f$ is a quotient of continuous functions."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about $f(x) = \\frac{x^3 - 8}{x^2 - 4}$, which is undefined at $x = 2$ and $x = -2$, is true?",
+    "options": [
+      "Its discontinuity at $x = -2$ is removable, but the one at $x = 2$ is not",
+      "Its discontinuity at $x = 2$ is removable, but the one at $x = -2$ is not",
+      "Both discontinuities are removable",
+      "Neither discontinuity is removable"
+    ],
+    "answer": 1,
+    "explanation": "$f(x) = \\frac{x^2 + 2x + 4}{x + 2}$ for $x \\ne 2$, which tends to $3$ as $x \\to 2$ but grows without bound as $x \\to -2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Let $f(x) = x$ when $x$ is rational and $f(x) = -x$ when $x$ is irrational. The set of points at which $f$ is continuous is",
+    "options": [
+      "every rational number",
+      "every real number",
+      "empty",
+      "only the point $x = 0$"
+    ],
+    "answer": 3,
+    "explanation": "Near any $a \\ne 0$, $f$ takes values close to both $a$ and $-a$, so it has no limit there. At $0$, $|f(x)| = |x| \\to 0 = f(0)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The number of real points at which $f(x) = \\frac{1}{x^2 - 5x + 6}$ is discontinuous is",
+    "options": [
+      "$3$",
+      "$0$",
+      "$2$",
+      "$1$"
+    ],
+    "answer": 2,
+    "explanation": "$x^2 - 5x + 6 = (x - 2)(x - 3)$ vanishes at $x = 2$ and $x = 3$; $f$ is continuous everywhere else."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $\\lim_{x \\to a} f(x) = 3$ and $\\lim_{x \\to a} g(x) = 0$ with $g(x) \\ne 0$ near $a$, then $\\lim_{x \\to a} \\frac{f(x)}{g(x)}$",
+    "options": [
+      "equals $\\frac{1}{3}$",
+      "equals $0$",
+      "is not a finite number",
+      "equals $3$"
+    ],
+    "answer": 2,
+    "explanation": "Near $a$, $\\left|\\frac{f(x)}{g(x)}\\right| \\approx \\frac{3}{|g(x)|}$, which grows without bound, so no finite limit exists."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $f$ is continuous on $[0, 1]$ and $0 \\le f(x) \\le 1$ for every $x$ in $[0, 1]$, then the equation $f(x) = x$",
+    "options": [
+      "has no solution in $[0, 1]$",
+      "has at least one solution in $[0, 1]$",
+      "has exactly one solution in $[0, 1]$",
+      "has a solution only when $f$ is increasing"
+    ],
+    "answer": 1,
+    "explanation": "$g(x) = f(x) - x$ is continuous with $g(0) = f(0) \\ge 0$ and $g(1) = f(1) - 1 \\le 0$, so by the intermediate value theorem $g$ vanishes somewhere in $[0, 1]$. The constant $f = x$ shows the solution need not be unique."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $\\lim_{x \\to \\infty} \\left(1 + \\frac{k}{x}\\right)^{3x} = e^{12}$, then $k$ equals",
+    "options": [
+      "$12$",
+      "$36$",
+      "$4$",
+      "$9$"
+    ],
+    "answer": 2,
+    "explanation": "The limit is $e^{3k}$. Setting $3k = 12$ gives $k = 4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which statement about a real function is always true?",
+    "options": [
+      "A function continuous at a point is differentiable there",
+      "A function differentiable at a point is continuous there",
+      "A function with a limit at a point is continuous there",
+      "A function defined at a point is continuous there"
+    ],
+    "answer": 1,
+    "explanation": "Differentiability implies continuity, since $f(a + h) - f(a) = \\frac{f(a + h) - f(a)}{h}\\cdot h \\to f'(a)\\cdot 0 = 0$. The converse fails, as $|x|$ at $0$ shows."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "If $\\lim_{x \\to 0} \\frac{ae^x - b\\cos x}{x} = 2$, then",
+    "options": [
+      "$a = 2$, $b = 2$",
+      "$a = 2$, $b = 0$",
+      "$a = 2$, $b = -2$",
+      "$a = 1$, $b = 1$"
+    ],
+    "answer": 0,
+    "explanation": "The numerator must vanish at $0$, so $a = b$. Then the limit is the derivative of $ae^x - a\\cos x$ at $0$, which is $a$, so $a = b = 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The number of points in $[0, 2)$ at which $f(x) = \\lfloor x^2 \\rfloor$ is discontinuous is",
+    "options": [
+      "$4$",
+      "$3$",
+      "$2$",
+      "$1$"
+    ],
+    "answer": 1,
+    "explanation": "$\\lfloor x^2 \\rfloor$ jumps where $x^2$ is an integer: $x = 1, \\sqrt{2}, \\sqrt{3}$. At $x = 0$ it is continuous within $[0, 2)$, since $f = 0$ near $0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A function $f$ is continuous at $x = 2$ and $\\lim_{x \\to 2} \\frac{f(x) - 5}{x - 2} = 4$. Then $f(2)$ equals",
+    "options": [
+      "$4$",
+      "$0$",
+      "$5$",
+      "$9$"
+    ],
+    "answer": 2,
+    "explanation": "$f(x) - 5 = \\frac{f(x) - 5}{x - 2}\\cdot(x - 2) \\to 4 \\times 0 = 0$, so $\\lim_{x \\to 2} f(x) = 5$, and continuity gives $f(2) = 5$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The value of $\\lim_{x \\to 2} \\lfloor x \\rfloor$ is",
+    "options": [
+      "It does not exist",
+      "$2$",
+      "$\\frac{3}{2}$",
+      "$1$"
+    ],
+    "answer": 0,
+    "explanation": "The left-hand limit is $1$ and the right-hand limit is $2$. They differ, so the limit does not exist."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The number of real points at which $f(x) = \\operatorname{sgn}(x^2 - 3x + 2)$ is discontinuous is",
+    "options": [
+      "$1$",
+      "$0$",
+      "$3$",
+      "$2$"
+    ],
+    "answer": 3,
+    "explanation": "$x^2 - 3x + 2 = (x - 1)(x - 2)$ changes sign at $x = 1$ and $x = 2$, where the signum value jumps."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Let $f(x) = \\lim_{n \\to \\infty} \\frac{x^{2n} - 1}{x^{2n} + 1}$. The number of real points at which $f$ is discontinuous is",
+    "options": [
+      "infinitely many",
+      "$0$",
+      "$2$",
+      "$1$"
+    ],
+    "answer": 2,
+    "explanation": "$f(x) = -1$ for $|x| < 1$, $1$ for $|x| > 1$ and $0$ at $x = \\pm 1$. So $f$ jumps at $x = 1$ and $x = -1$ only."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The value of $\\lim_{x \\to 0} \\frac{\\tan(2x^\\circ)}{x}$ is",
+    "options": [
+      "$\\frac{\\pi}{90}$",
+      "$\\frac{\\pi}{180}$",
+      "$\\frac{90}{\\pi}$",
+      "$2$"
+    ],
+    "answer": 0,
+    "explanation": "$2x^\\circ = \\frac{2\\pi x}{180} = \\frac{\\pi x}{90}$ radians, and $\\tan\\theta \\approx \\theta$ near $0$, so the limit is $\\frac{\\pi}{90}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The equation $\\cos x = x$ has a root in the interval",
+    "options": [
+      "$\\left(\\frac{\\pi}{2}, \\pi\\right)$",
+      "$\\left(-\\frac{\\pi}{2}, 0\\right)$",
+      "$\\left(0, \\frac{\\pi}{2}\\right)$",
+      "$\\left(\\pi, \\frac{3\\pi}{2}\\right)$"
+    ],
+    "answer": 2,
+    "explanation": "$g(x) = \\cos x - x$ is continuous with $g(0) = 1 > 0$ and $g\\left(\\frac{\\pi}{2}\\right) = -\\frac{\\pi}{2} < 0$, so by the intermediate value theorem it vanishes in between."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "If $\\lim_{x \\to 3^+} f(x) = \\infty$, then the graph of $f$ has",
+    "options": [
+      "a removable hole at $x = 3$",
+      "a corner at $x = 3$",
+      "a horizontal asymptote $y = 3$",
+      "a vertical asymptote $x = 3$"
+    ],
+    "answer": 3,
+    "explanation": "An infinite one-sided limit at $x = 3$ means the graph rises without bound beside the line $x = 3$, which is a vertical asymptote."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The horizontal asymptotes of $y = \\frac{2x}{\\sqrt{x^2 + 1}}$ are",
+    "options": [
+      "$y = 2$ only",
+      "$y = 0$ only",
+      "$y = 2$ and $y = -2$",
+      "$y = 1$ and $y = -1$"
+    ],
+    "answer": 2,
+    "explanation": "$\\sqrt{x^2 + 1} \\approx |x|$ for large $|x|$, so $y \\to 2$ as $x \\to \\infty$ and $y \\to -2$ as $x \\to -\\infty$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $\\lim_{x \\to 1} \\frac{x^2 + kx + 3}{x - 1}$ exists, then $k$ and the limit are",
+    "options": [
+      "$k = -4$, limit $-2$",
+      "$k = 4$, limit $6$",
+      "$k = -3$, limit $-1$",
+      "$k = -4$, limit $2$"
+    ],
+    "answer": 0,
+    "explanation": "The numerator must vanish at $1$: $4 + k = 0$, so $k = -4$. Then $\\frac{(x - 1)(x - 3)}{x - 1} \\to -2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "If $f$ and $g$ are continuous at every real number, which function is necessarily continuous at every real number?",
+    "options": [
+      "$\\frac{f}{g}$",
+      "$f \\circ g$",
+      "$\\sqrt{f}$",
+      "$\\ln g$"
+    ],
+    "answer": 1,
+    "explanation": "A composition of continuous functions is continuous. The others can fail where $g = 0$, $f < 0$ or $g \\le 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The line $y = 1$ is a horizontal asymptote of which curve?",
+    "options": [
+      "$y = \\frac{x^2 + 1}{x^2 - 4}$",
+      "$y = \\frac{2x}{x + 3}$",
+      "$y = \\frac{x^2}{x + 1}$",
+      "$y = \\frac{x + 1}{x^2 + 1}$"
+    ],
+    "answer": 0,
+    "explanation": "For equal degrees the limit is the ratio of leading coefficients, here $\\frac{1}{1} = 1$. The others tend to $0$, $\\pm\\infty$ and $2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "If $\\lim_{x \\to 0} \\frac{\\ln(1 + kx)}{x} = 5$, then $k$ equals",
+    "options": [
+      "$\\ln 5$",
+      "$\\frac{1}{5}$",
+      "$5$",
+      "$e^5$"
+    ],
+    "answer": 2,
+    "explanation": "$\\frac{\\ln(1 + kx)}{x} = k \\cdot \\frac{\\ln(1 + kx)}{kx} \\to k$, so $k = 5$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The set of points in $(-2, 2)$ at which $f(x) = x\\lfloor x \\rfloor$ is discontinuous is",
+    "options": [
+      "$\\{0\\}$",
+      "$\\{-1, 0, 1\\}$",
+      "$\\{1\\}$",
+      "$\\{-1, 1\\}$"
+    ],
+    "answer": 3,
+    "explanation": "At $x = 1$ the one-sided limits are $0$ and $1$; at $x = -1$ they are $2$ and $1$. At $x = 0$ both are $0 = f(0)$, so $f$ is continuous there."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Geometrically, $f'(a)$ is",
+    "options": [
+      "the area under $y = f(x)$ up to $x = a$",
+      "the slope of the tangent to $y = f(x)$ at $(a, f(a))$",
+      "the $y$-intercept of the tangent at $x = a$",
+      "the slope of the normal to $y = f(x)$ at $(a, f(a))$"
+    ],
+    "answer": 1,
+    "explanation": "$f'(a) = \\lim_{h \\to 0}\\frac{f(a + h) - f(a)}{h}$ is the limit of chord slopes, which is the slope of the tangent at that point."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Let $g(x) = |x - 1|\\,h(x)$, where $h$ is continuous at $x = 1$. Then $g$ is differentiable at $x = 1$ exactly when",
+    "options": [
+      "$h'(1) = 0$",
+      "$h(1) = 1$",
+      "$h$ is differentiable at $x = 1$",
+      "$h(1) = 0$"
+    ],
+    "answer": 3,
+    "explanation": "$\\frac{g(1 + t) - g(1)}{t} = \\frac{|t|}{t}h(1 + t)$ tends to $h(1)$ from the right and $-h(1)$ from the left. These agree only when $h(1) = 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The number of real points at which $f(x) = |x^2 - 3x + 2|$ is not differentiable is",
+    "options": [
+      "$2$",
+      "$1$",
+      "$0$",
+      "$3$"
+    ],
+    "answer": 0,
+    "explanation": "$x^2 - 3x + 2$ has simple roots $1$ and $2$, where it changes sign with nonzero slope, so the modulus has a corner at each."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For $f(x) = |x|^3$, the largest $n$ for which the $n$th derivative $f^{(n)}(0)$ exists is",
+    "options": [
+      "$3$",
+      "$0$",
+      "$2$",
+      "$1$"
+    ],
+    "answer": 2,
+    "explanation": "$f'(x) = 3x|x|$ and $f''(x) = 6|x|$ both exist at $0$, but $6|x|$ has a corner at $0$, so $f'''(0)$ does not exist."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which function is NOT differentiable at $x = 0$?",
+    "options": [
+      "$x|x|$",
+      "$x^{5/3}$",
+      "$\\cos|x|$",
+      "$|\\sin x|$"
+    ],
+    "answer": 3,
+    "explanation": "$|\\sin x|$ has one-sided derivatives $-1$ and $1$ at $0$. $\\cos|x| = \\cos x$, $x|x|$ has derivative $2|x|$, and $x^{5/3}$ has derivative $\\frac{5}{3}x^{2/3}$, all fine at $0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "At the origin, the curve $y = x^{1/3}$ has",
+    "options": [
+      "no tangent line at all",
+      "a corner",
+      "a horizontal tangent",
+      "a vertical tangent"
+    ],
+    "answer": 3,
+    "explanation": "$y' = \\frac{1}{3}x^{-2/3} \\to \\infty$ as $x \\to 0$ while the curve stays continuous and smooth, so the tangent there is the vertical line $x = 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "If $f$ is an even differentiable function, then $f'$ is",
+    "options": [
+      "even",
+      "odd",
+      "neither even nor odd in general",
+      "constant"
+    ],
+    "answer": 1,
+    "explanation": "Differentiating $f(-x) = f(x)$ gives $-f'(-x) = f'(x)$, so $f'(-x) = -f'(x)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "If $f$ is differentiable and periodic with period $T$, then $f'$ is",
+    "options": [
+      "never periodic",
+      "periodic with period $T$",
+      "periodic with period $2T$ only",
+      "periodic with period $\\frac{T}{2}$"
+    ],
+    "answer": 1,
+    "explanation": "Differentiating $f(x + T) = f(x)$ gives $f'(x + T) = f'(x)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The largest set on which $\\sin^{-1}x$ is differentiable is",
+    "options": [
+      "$(-1, 1)$",
+      "$[0, 1]$",
+      "$\\mathbb{R}$",
+      "$[-1, 1]$"
+    ],
+    "answer": 0,
+    "explanation": "$\\frac{d}{dx}\\sin^{-1}x = \\frac{1}{\\sqrt{1 - x^2}}$, which is finite only for $|x| < 1$; at $x = \\pm 1$ the tangent is vertical."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "If $f$ is an odd differentiable function with $f'(2) = 5$, then $f'(-2)$ equals",
+    "options": [
+      "$-5$",
+      "$\\frac{1}{5}$",
+      "$0$",
+      "$5$"
+    ],
+    "answer": 3,
+    "explanation": "Differentiating $f(-x) = -f(x)$ gives $f'(-x) = f'(x)$, so the derivative of an odd function is even and $f'(-2) = 5$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For every $x \\ne 0$, $\\frac{d}{dx}\\ln|x|$ equals",
+    "options": [
+      "$\\frac{x}{|x|}$",
+      "$\\frac{1}{|x|}$",
+      "$-\\frac{1}{x}$",
+      "$\\frac{1}{x}$"
+    ],
+    "answer": 3,
+    "explanation": "For $x > 0$ it is $\\frac{1}{x}$; for $x < 0$, $\\ln(-x)$ has derivative $\\frac{-1}{-x} = \\frac{1}{x}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The largest set on which $\\sec^{-1}x$ is differentiable is",
+    "options": [
+      "$|x| > 1$",
+      "all real $x \\ne 0$",
+      "$|x| \\ge 1$",
+      "$-1 < x < 1$"
+    ],
+    "answer": 0,
+    "explanation": "$\\sec^{-1}x$ is defined only for $|x| \\ge 1$, and its derivative $\\frac{1}{|x|\\sqrt{x^2 - 1}}$ is finite only for $|x| > 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For the curve $x = t^2$, $y = t^3$, the tangent at the origin ($t = 0$) is",
+    "options": [
+      "the $x$-axis",
+      "the $y$-axis",
+      "not defined",
+      "the line $y = x$"
+    ],
+    "answer": 0,
+    "explanation": "$\\frac{dy}{dx} = \\frac{3t^2}{2t} = \\frac{3t}{2} \\to 0$ as $t \\to 0$, so the tangent at the cusp of $y^2 = x^3$ is the line $y = 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "If $f$ is invertible with $f(2) = 5$ and $f'(2) = 4$, then $(f^{-1})'(5)$ equals",
+    "options": [
+      "$-\\frac{1}{4}$",
+      "$4$",
+      "$\\frac{1}{4}$",
+      "$\\frac{1}{5}$"
+    ],
+    "answer": 2,
+    "explanation": "$(f^{-1})'(5) = \\frac{1}{f'(f^{-1}(5))} = \\frac{1}{f'(2)} = \\frac{1}{4}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The tangent to the circle $x^2 + y^2 - 4x = 0$ is vertical at the points",
+    "options": [
+      "$(2, 0)$ only",
+      "$(4, 0)$ only",
+      "$(2, 2)$ and $(2, -2)$",
+      "$(0, 0)$ and $(4, 0)$"
+    ],
+    "answer": 3,
+    "explanation": "$2x + 2yy' - 4 = 0$ gives $y' = \\frac{2 - x}{y}$, which is infinite when $y = 0$; then $x^2 - 4x = 0$, so $x = 0$ or $4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $f(x + y) = f(x)f(y)$ for all real $x, y$, with $f(0) \\ne 0$ and $f'(0) = 3$, then $f'(x)$ equals",
+    "options": [
+      "$3$",
+      "$f(3)f(x)$",
+      "$3f(x)$",
+      "$f(x) + 3$"
+    ],
+    "answer": 2,
+    "explanation": "$f(0) = 1$, and $f'(x) = \\lim_{h \\to 0}\\frac{f(x)f(h) - f(x)}{h} = f(x)f'(0) = 3f(x)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $f$ is differentiable, $f(x + y) = f(x) + f(y)$ for all real $x, y$, and $f'(0) = 2$, then $f(5)$ equals",
+    "options": [
+      "$10$",
+      "$5$",
+      "$2$",
+      "$25$"
+    ],
+    "answer": 0,
+    "explanation": "$f'(x) = \\lim_{h \\to 0}\\frac{f(h)}{h} = f'(0) = 2$ and $f(0) = 0$, so $f(x) = 2x$ and $f(5) = 10$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For a twice-differentiable $f$, $\\frac{d^2}{dx^2}\\left(x f(x)\\right)$ equals",
+    "options": [
+      "$xf''(x)$",
+      "$f'(x) + xf''(x)$",
+      "$2f(x) + xf'(x)$",
+      "$2f'(x) + xf''(x)$"
+    ],
+    "answer": 3,
+    "explanation": "The first derivative is $f(x) + xf'(x)$; differentiating again gives $f'(x) + f'(x) + xf''(x)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "If $g(1) = 2$, $g'(1) = 3$ and $f'(2) = 5$, then the derivative of $f(g(x))$ at $x = 1$ is",
+    "options": [
+      "$8$",
+      "$6$",
+      "$15$",
+      "$10$"
+    ],
+    "answer": 2,
+    "explanation": "By the chain rule, $f'(g(1))\\,g'(1) = f'(2) \\times 3 = 15$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The function $y = Ae^{2x} + Be^{-2x}$, for any constants $A$ and $B$, satisfies",
+    "options": [
+      "$y'' = 2y$",
+      "$y'' = 4y$",
+      "$y'' = -4y$",
+      "$y' = 2y$"
+    ],
+    "answer": 1,
+    "explanation": "$y'' = 4Ae^{2x} + 4Be^{-2x} = 4y$. The equation $y' = 2y$ holds only when $B = 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $f$ is differentiable at $a$, then $\\lim_{h \\to 0}\\frac{f(a + 2h) - f(a - h)}{h}$ equals",
+    "options": [
+      "$f'(a)$",
+      "$3f'(a)$",
+      "$-f'(a)$",
+      "$2f'(a)$"
+    ],
+    "answer": 1,
+    "explanation": "Write it as $2\\cdot\\frac{f(a + 2h) - f(a)}{2h} + \\frac{f(a - h) - f(a)}{-h} \\to 2f'(a) + f'(a) = 3f'(a)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For $x > 0$, $x \\ne 1$, the derivative of $\\log_x e$ with respect to $x$ is",
+    "options": [
+      "$\\frac{1}{x\\ln x}$",
+      "$-\\frac{1}{(\\ln x)^2}$",
+      "$\\frac{1}{x(\\ln x)^2}$",
+      "$-\\frac{1}{x(\\ln x)^2}$"
+    ],
+    "answer": 3,
+    "explanation": "$\\log_x e = \\frac{1}{\\ln x}$, so its derivative is $-\\frac{1}{(\\ln x)^2}\\cdot\\frac{1}{x}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The derivative of $f(x) = \\pi^e$ with respect to $x$ is",
+    "options": [
+      "$0$",
+      "$e\\pi^{e - 1}$",
+      "$1$",
+      "$\\pi^e\\ln\\pi$"
+    ],
+    "answer": 0,
+    "explanation": "$\\pi^e$ is a fixed number with no $x$ in it, so its derivative is $0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "If $f'(x) = \\frac{1}{1 + x^2}$ for every real $x$, then for $x \\ne 0$ the derivative of $f\\left(\\frac{1}{x}\\right)$ is",
+    "options": [
+      "$\\frac{1}{1 + x^2}$",
+      "$-\\frac{1}{x^2}$",
+      "$-\\frac{1}{1 + x^2}$",
+      "$\\frac{x^2}{1 + x^2}$"
+    ],
+    "answer": 2,
+    "explanation": "By the chain rule it is $f'\\left(\\frac{1}{x}\\right)\\cdot\\left(-\\frac{1}{x^2}\\right) = \\frac{x^2}{x^2 + 1}\\cdot\\left(-\\frac{1}{x^2}\\right) = -\\frac{1}{1 + x^2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Let $f(x) = x^p\\sin\\frac{1}{x}$ for $x > 0$ and $f(0) = 0$. The function is continuous at $0$ from the right but not differentiable there from the right exactly when",
+    "options": [
+      "$p > 1$",
+      "$0 < p \\le 1$",
+      "$p \\le 0$",
+      "$p > 2$"
+    ],
+    "answer": 1,
+    "explanation": "For $p > 0$, $|f(x)| \\le x^p \\to 0$, giving continuity. The difference quotient is $x^{p - 1}\\sin\\frac{1}{x}$, which tends to $0$ only when $p > 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Which statement about a real function $f$ and its modulus $|f|$ is always true?",
+    "options": [
+      "If $f$ is differentiable at $a$ and $f(a) \\ne 0$, then $|f|$ is differentiable at $a$",
+      "$|f|'(a) = |f'(a)|$ whenever both sides exist",
+      "If $|f|$ is differentiable at $a$, then $f$ is differentiable at $a$",
+      "$|f|$ is never differentiable at a zero of $f$"
+    ],
+    "answer": 0,
+    "explanation": "If $f(a) \\ne 0$, continuity keeps the sign of $f$ fixed near $a$, so $|f| = \\pm f$ there. The others fail: $x^2$ at $0$, a function equal to $1$ for $x \\ge 0$ and $-1$ for $x < 0$, and $f(x) = x$ at $a = -1$, where $|f|' = -1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For the greatest integer function $f(x) = \\lfloor x \\rfloor$, $f'(x)$ at every non-integer $x$ is",
+    "options": [
+      "$1$",
+      "$\\lfloor x \\rfloor$",
+      "not defined",
+      "$0$"
+    ],
+    "answer": 3,
+    "explanation": "Between consecutive integers $\\lfloor x \\rfloor$ is constant, so its derivative there is $0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The number of real points at which $f(x) = \\max(x, x^2)$ is not differentiable is",
+    "options": [
+      "$1$",
+      "$0$",
+      "$3$",
+      "$2$"
+    ],
+    "answer": 3,
+    "explanation": "$f = x^2$ for $x \\le 0$ and $x \\ge 1$, and $f = x$ on $[0, 1]$. The slopes jump from $0$ to $1$ at $x = 0$ and from $1$ to $2$ at $x = 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which function is continuous at every real number but not differentiable at exactly one point?",
+    "options": [
+      "$x|x|$",
+      "$|x - 1|$",
+      "$|x^2 + 1|$",
+      "$\\lfloor x \\rfloor$"
+    ],
+    "answer": 1,
+    "explanation": "$|x - 1|$ has a corner only at $x = 1$. $x|x|$ and $|x^2 + 1| = x^2 + 1$ are differentiable everywhere, and $\\lfloor x \\rfloor$ is not even continuous."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "At the origin, the curve $y = \\sqrt{|x|}$ has",
+    "options": [
+      "a corner, with one-sided slopes $-1$ and $1$",
+      "a horizontal tangent",
+      "a vertical tangent crossed smoothly, as for $y = x^{1/3}$",
+      "a cusp, with one-sided slopes tending to $-\\infty$ and $+\\infty$"
+    ],
+    "answer": 3,
+    "explanation": "For $x > 0$, $y' = \\frac{1}{2\\sqrt{x}} \\to +\\infty$; for $x < 0$, $y' = -\\frac{1}{2\\sqrt{-x}} \\to -\\infty$. Both branches rise vertically from the origin, forming a cusp."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "If $f'(c) = 0$ and $f''(c) < 0$, then at $x = c$ the function $f$ has",
+    "options": [
+      "a local maximum",
+      "a point of inflection",
+      "a local minimum",
+      "a vertical tangent"
+    ],
+    "answer": 0,
+    "explanation": "By the second derivative test, a stationary point where the curve is concave down is a local maximum."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Rolle's theorem applies on $[-1, 1]$ to which function?",
+    "options": [
+      "$\\frac{1}{x}$",
+      "$x^2$",
+      "$x^3$",
+      "$|x|$"
+    ],
+    "answer": 1,
+    "explanation": "$x^2$ is continuous, differentiable and has equal end values $1$. $|x|$ has a corner at $0$, $\\frac{1}{x}$ is undefined at $0$, and $x^3$ has unequal end values."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Geometrically, the mean value theorem says that on a smooth arc there is a point where the tangent is",
+    "options": [
+      "parallel to the $y$-axis",
+      "perpendicular to the chord joining the end points",
+      "parallel to the chord joining the end points",
+      "passing through the origin"
+    ],
+    "answer": 2,
+    "explanation": "$f'(c) = \\frac{f(b) - f(a)}{b - a}$ says the tangent slope at $c$ equals the chord's slope."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The mean value theorem cannot be applied to $f(x) = x^{2/3}$ on $[-1, 1]$ because",
+    "options": [
+      "$f(-1) \\ne f(1)$",
+      "$f$ is not differentiable at $x = 0$",
+      "$f$ has no maximum on $[-1, 1]$",
+      "$f$ is not continuous on $[-1, 1]$"
+    ],
+    "answer": 1,
+    "explanation": "$f$ is continuous, but $f'(x) = \\frac{2}{3}x^{-1/3}$ does not exist at $x = 0$, which lies inside the interval."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The number of real roots of $x^5 + 3x + 1 = 0$ is",
+    "options": [
+      "$5$",
+      "$1$",
+      "$3$",
+      "$0$"
+    ],
+    "answer": 1,
+    "explanation": "An odd-degree polynomial has at least one real root, and $f'(x) = 5x^4 + 3 > 0$ makes $f$ strictly increasing, so there is exactly one."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The function $f(x) = x^3 + kx$ is increasing on all of $\\mathbb{R}$ exactly when",
+    "options": [
+      "$k \\le 0$",
+      "$k \\ge 0$",
+      "$k$ is any real number",
+      "$k > 0$"
+    ],
+    "answer": 1,
+    "explanation": "$f'(x) = 3x^2 + k \\ge 0$ for all $x$ needs $k \\ge 0$. For $k = 0$, $f'$ vanishes only at $x = 0$, so $f$ is still increasing."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The function $f(x) = x - \\sin x$ is",
+    "options": [
+      "neither increasing nor decreasing",
+      "decreasing on all of $\\mathbb{R}$",
+      "increasing on all of $\\mathbb{R}$",
+      "increasing only on $(0, \\pi)$"
+    ],
+    "answer": 2,
+    "explanation": "$f'(x) = 1 - \\cos x \\ge 0$, with equality only at isolated points, so $f$ is increasing everywhere."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The range of $f(x) = xe^{-x}$ for $x \\ge 0$ is",
+    "options": [
+      "$[0, \\infty)$",
+      "$[0, 1]$",
+      "$\\left[0, \\frac{1}{e}\\right]$",
+      "$\\left(0, \\frac{1}{e}\\right)$"
+    ],
+    "answer": 2,
+    "explanation": "$f'(x) = (1 - x)e^{-x}$, so $f$ rises to $f(1) = \\frac{1}{e}$ then falls towards $0$. With $f(0) = 0$, the range is $\\left[0, \\frac{1}{e}\\right]$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The range of $f(x) = x + \\frac{1}{x}$ for $x > 0$ is",
+    "options": [
+      "$[1, \\infty)$",
+      "$(0, \\infty)$",
+      "$[2, \\infty)$",
+      "$(2, \\infty)$"
+    ],
+    "answer": 2,
+    "explanation": "$f'(x) = 1 - \\frac{1}{x^2}$ vanishes at $x = 1$, giving the minimum $f(1) = 2$; $f \\to \\infty$ at both ends."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The range of $f(x) = \\frac{\\ln x}{x}$ for $x > 0$ is",
+    "options": [
+      "$\\left(0, \\frac{1}{e}\\right]$",
+      "$\\left(-\\infty, \\frac{1}{e}\\right]$",
+      "$\\left[\\frac{1}{e}, \\infty\\right)$",
+      "$(-\\infty, e]$"
+    ],
+    "answer": 1,
+    "explanation": "$f'(x) = \\frac{1 - \\ln x}{x^2}$ vanishes at $x = e$, a maximum with value $\\frac{1}{e}$. As $x \\to 0^+$, $f \\to -\\infty$, and as $x \\to \\infty$, $f \\to 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "At $x = 0$, the curve $y = x^4$ has",
+    "options": [
+      "a point of inflection, since $y''(0) = 0$",
+      "no critical point, since $y'(0) \\ne 0$",
+      "a local maximum",
+      "a local minimum, though $y''(0) = 0$"
+    ],
+    "answer": 3,
+    "explanation": "$y' = 4x^3$ and $y'' = 12x^2$ both vanish at $0$, but $y'' \\ge 0$ never changes sign, so the curve stays concave up and $0$ is a minimum."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The number of critical points of $f(x) = x^4 - 2x^2$ is",
+    "options": [
+      "$1$",
+      "$2$",
+      "$4$",
+      "$3$"
+    ],
+    "answer": 3,
+    "explanation": "$f'(x) = 4x^3 - 4x = 4x(x - 1)(x + 1)$ vanishes at $x = -1, 0, 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The function $f(x) = x^3 + ax^2 + 3x$ has no local maximum or minimum exactly when",
+    "options": [
+      "$-3 \\le a \\le 3$",
+      "$a \\ge 3$ or $a \\le -3$",
+      "$-3 < a < 3$",
+      "$a \\le 9$"
+    ],
+    "answer": 0,
+    "explanation": "$f'(x) = 3x^2 + 2ax + 3$ must not change sign, so its discriminant $4a^2 - 36 \\le 0$, giving $|a| \\le 3$. At $|a| = 3$, $f'$ is a perfect square and does not change sign."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "If $f''(x) > 0$ on an interval, then on that interval the graph of $f$ is",
+    "options": [
+      "a straight line",
+      "concave down, lying below its tangents",
+      "concave up, lying above its tangents",
+      "decreasing"
+    ],
+    "answer": 2,
+    "explanation": "A positive second derivative means the slope is increasing, so the curve bends upward and stays above each tangent."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The tangent to $y = x^2$ that is parallel to the line $y = 4x - 1$ touches the curve at",
+    "options": [
+      "$(1, 1)$",
+      "$(2, 4)$",
+      "$(-2, 4)$",
+      "$(4, 16)$"
+    ],
+    "answer": 1,
+    "explanation": "Parallel means slope $4$: $2x = 4$ gives $x = 2$, and the point is $(2, 4)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The equation of the normal to $y = e^x$ at the point $(0, 1)$ is",
+    "options": [
+      "$y - x = 1$",
+      "$2x + y = 1$",
+      "$x + y = 1$",
+      "$x + 2y = 2$"
+    ],
+    "answer": 2,
+    "explanation": "The tangent slope at $x = 0$ is $e^0 = 1$, so the normal slope is $-1$: $y - 1 = -x$, that is $x + y = 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For the curve $y = e^{kx}$ with $k \\ne 0$, the length of the subtangent at any point",
+    "options": [
+      "is constant, equal to $\\frac{1}{|k|}$",
+      "is constant, equal to $|k|$",
+      "equals the ordinate $y$ of the point",
+      "grows as $x$ grows"
+    ],
+    "answer": 0,
+    "explanation": "The subtangent is $\\left|\\frac{y}{y'}\\right| = \\left|\\frac{e^{kx}}{ke^{kx}}\\right| = \\frac{1}{|k|}$, the same at every point."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The curves $x^2 - y^2 = 4$ and $xy = k$ cut each other at right angles",
+    "options": [
+      "only for $k = \\pm 2$",
+      "for no value of $k$",
+      "only for $k = 2$",
+      "for every nonzero $k$"
+    ],
+    "answer": 3,
+    "explanation": "The slopes are $\\frac{x}{y}$ and $-\\frac{y}{x}$, whose product is $-1$ at every common point, whatever nonzero $k$ is."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The side of a cube grows at a constant rate. The rate at which its volume grows is",
+    "options": [
+      "proportional to the cube of the side",
+      "proportional to the square of the side",
+      "proportional to the side",
+      "constant"
+    ],
+    "answer": 1,
+    "explanation": "$\\frac{dV}{dt} = 3a^2\\frac{da}{dt}$, and $\\frac{da}{dt}$ is constant, so $\\frac{dV}{dt}$ varies as $a^2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A polynomial $p(x)$ has $4$ distinct real roots. The least number of distinct real roots that $p'(x)$ must have is",
+    "options": [
+      "$3$",
+      "$4$",
+      "$2$",
+      "$1$"
+    ],
+    "answer": 0,
+    "explanation": "By Rolle's theorem, $p'$ has a root strictly between each pair of consecutive roots of $p$, giving at least $3$ distinct roots."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The number of real roots of $x^4 - 4x + 5 = 0$ is",
+    "options": [
+      "$0$",
+      "$4$",
+      "$1$",
+      "$2$"
+    ],
+    "answer": 0,
+    "explanation": "$f'(x) = 4x^3 - 4$ vanishes only at $x = 1$, which gives the least value $f(1) = 2 > 0$. So $f$ never reaches zero."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The number of real solutions of $\\ln x = x - 2$ is",
+    "options": [
+      "$0$",
+      "$2$",
+      "$3$",
+      "$1$"
+    ],
+    "answer": 1,
+    "explanation": "$g(x) = x - 2 - \\ln x$ has its minimum at $x = 1$, where $g(1) = -1 < 0$, and $g \\to \\infty$ as $x \\to 0^+$ and as $x \\to \\infty$. So $g$ crosses zero twice."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The equation $x^3 - 3x + a = 0$ has three distinct real roots exactly when",
+    "options": [
+      "$-2 < a < 2$",
+      "$a < -2$",
+      "$-2 \\le a \\le 2$",
+      "$a > 2$"
+    ],
+    "answer": 0,
+    "explanation": "$f(x) = x^3 - 3x + a$ has a local maximum $f(-1) = a + 2$ and a local minimum $f(1) = a - 2$. Three distinct roots need $a + 2 > 0 > a - 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "If $f'(x) = 0$ for every $x$ in an interval $(a, b)$, then on $(a, b)$ the function $f$ is",
+    "options": [
+      "linear with nonzero slope",
+      "zero",
+      "increasing",
+      "constant"
+    ],
+    "answer": 3,
+    "explanation": "By the mean value theorem, $f(x_2) - f(x_1) = f'(c)(x_2 - x_1) = 0$ for any two points, so $f$ is constant."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "If $f$ is differentiable at $a$ and $f'(a) > 0$, which statement must be true?",
+    "options": [
+      "$f(x) > f(a)$ for all $x$ slightly greater than $a$",
+      "$f$ is increasing on some interval around $a$",
+      "$f$ has a local minimum at $a$",
+      "$f'(x) > 0$ for all $x$ near $a$"
+    ],
+    "answer": 0,
+    "explanation": "Since $\\frac{f(x) - f(a)}{x - a} \\to f'(a) > 0$, the quotient is positive for $x$ close to $a$, so $f(x) > f(a)$ just to the right. Monotonicity near $a$ needs more, as $x + 2x^2\\sin\\frac{1}{x}$ shows."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Among all rectangles with a fixed perimeter, the one with the greatest area is",
+    "options": [
+      "the one with length three times its breadth",
+      "the longest and thinnest one",
+      "the one with length twice its breadth",
+      "a square"
+    ],
+    "answer": 3,
+    "explanation": "With perimeter $2p$, area $A = x(p - x)$ has $A'(x) = p - 2x = 0$ at $x = \\frac{p}{2}$, so both sides are equal."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "If $f$ is differentiable at $c$ and has a local maximum there, then",
+    "options": [
+      "$f'(c) < 0$",
+      "$f'(c) = 0$",
+      "$f''(c) < 0$",
+      "$f(c)$ is the greatest value of $f$ on its whole domain"
+    ],
+    "answer": 1,
+    "explanation": "By Fermat's theorem the difference quotient is $\\le 0$ on the right and $\\ge 0$ on the left, so $f'(c) = 0$. Nothing guarantees $f''(c)$ exists or is negative."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For $f(x) = x^3$, the point $x = 0$ is",
+    "options": [
+      "neither a maximum nor a minimum, but a point of inflection",
+      "a corner of the graph",
+      "a local minimum",
+      "a local maximum"
+    ],
+    "answer": 0,
+    "explanation": "$f'(0) = 0$, but $f'(x) = 3x^2 \\ge 0$ does not change sign, while $f''(x) = 6x$ does. So $0$ is an inflection point, not an extremum."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The points of inflection of $y = e^{-x^2}$ occur at",
+    "options": [
+      "$x = \\pm\\frac{1}{\\sqrt{2}}$",
+      "$x = 0$",
+      "$x = \\pm\\sqrt{2}$",
+      "$x = \\pm 1$"
+    ],
+    "answer": 0,
+    "explanation": "$y' = -2xe^{-x^2}$ and $y'' = (4x^2 - 2)e^{-x^2}$, which changes sign where $x^2 = \\frac{1}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The tangent to $y = x^3 - 3x$ is horizontal at the points",
+    "options": [
+      "$(1, 2)$ and $(-1, -2)$",
+      "$(1, -2)$ and $(-1, 2)$",
+      "$(\\sqrt{3}, 0)$ and $(-\\sqrt{3}, 0)$",
+      "$(0, 0)$ only"
+    ],
+    "answer": 1,
+    "explanation": "$y' = 3x^2 - 3 = 0$ at $x = \\pm 1$, giving $y = -2$ at $x = 1$ and $y = 2$ at $x = -1$."
+  }
+]

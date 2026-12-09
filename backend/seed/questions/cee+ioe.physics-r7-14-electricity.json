@@ -1,0 +1,1442 @@
+[
+  {
+    "subject": "physics",
+    "topic": "Electrostatics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Two small charged balls repel each other with a force $F$. If the charge on each ball is doubled and the distance between them is also doubled, the force becomes",
+    "options": [
+      "$F$",
+      "$2F$",
+      "$4F$",
+      "$\\frac{F}{2}$"
+    ],
+    "answer": 0,
+    "explanation": "$F \\propto \\frac{q_1 q_2}{r^2}$, so the force changes by $\\frac{2 \\times 2}{2^2} = 1$: it stays $F$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electrostatics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "At a distance $r$ from an isolated point charge, the electric field is $E$ and the potential is $V$. At a distance $2r$ from the same charge, the field and the potential are",
+    "options": [
+      "$\\frac{E}{2}$ and $\\frac{V}{4}$",
+      "$\\frac{E}{4}$ and $\\frac{V}{4}$",
+      "$\\frac{E}{2}$ and $\\frac{V}{2}$",
+      "$\\frac{E}{4}$ and $\\frac{V}{2}$"
+    ],
+    "answer": 3,
+    "explanation": "The field of a point charge falls as $\\frac{1}{r^2}$ but the potential only as $\\frac{1}{r}$, so doubling $r$ gives $\\frac{E}{4}$ and $\\frac{V}{2}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electrostatics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which of these is an SI unit of electric field strength?",
+    "options": [
+      "$\\mathrm{V\\,m}$",
+      "$\\mathrm{N\\,C}$",
+      "$\\mathrm{V\\,m^{-1}}$",
+      "$\\mathrm{J\\,C^{-1}}$"
+    ],
+    "answer": 2,
+    "explanation": "$E = \\frac{F}{q}$ in N/C and also $E = \\frac{V}{d}$, so N/C and V/m are the same unit. J/C is the volt, a unit of potential."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electrostatics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $q$ is a charge, $r$ a distance and $\\varepsilon_0$ the permittivity of free space, the quantity $\\frac{q^2}{\\varepsilon_0 r}$ has the dimensions of",
+    "options": [
+      "force",
+      "energy",
+      "power",
+      "electric field"
+    ],
+    "answer": 1,
+    "explanation": "The potential energy of two charges is $\\frac{q_1q_2}{4\\pi\\varepsilon_0 r}$, and $4\\pi$ has no dimensions, so $\\frac{q^2}{\\varepsilon_0 r}$ has the dimensions of energy, $[\\mathrm{ML^2T^{-2}}]$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electrostatics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about electric field lines is incorrect?",
+    "options": [
+      "Two field lines never cross each other",
+      "A small positive charge released from rest always moves along the field line passing through its starting point",
+      "Field lines begin on positive charges and end on negative charges",
+      "Field lines are drawn closer together where the field is stronger"
+    ],
+    "answer": 1,
+    "explanation": "A field line gives the direction of the force, hence of the acceleration, not of the velocity. On a curved line the charge picks up sideways velocity and drifts off the line, so the first statement is false."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electrostatics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A hollow metal sphere is given a positive charge. Inside the hollow space, the electric field and the potential are",
+    "options": [
+      "field zero, potential equal to that at the surface",
+      "field zero, potential zero",
+      "field largest at the centre, potential zero",
+      "field and potential both falling towards the centre"
+    ],
+    "answer": 0,
+    "explanation": "No charge is enclosed inside the shell, so $E = 0$ there. Since $E = -\\frac{dV}{dr} = 0$, the potential is constant and equal to its surface value."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electrostatics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A solid metal sphere and a solid insulating sphere with charge spread uniformly through its volume have the same radius $R$ and the same total charge. The electric field at a distance $\\frac{R}{2}$ from the centre is",
+    "options": [
+      "zero for both spheres",
+      "half the surface field for both spheres",
+      "zero for the metal sphere and one quarter of the surface field for the insulating sphere",
+      "zero for the metal sphere and half the surface field for the insulating sphere"
+    ],
+    "answer": 3,
+    "explanation": "In a conductor all charge sits on the surface, so the field inside is zero. Inside a uniformly charged insulating sphere $E = \\frac{kQr}{R^3}$ grows in proportion to $r$, so at $\\frac{R}{2}$ it is half the surface value."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electrostatics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A point charge placed at the centre of a closed cubical box gives a total flux $\\phi$ through the box. If the charge is shifted to another point still inside the box, then",
+    "options": [
+      "the total flux stays $\\phi$, and every face still carries $\\frac{\\phi}{6}$",
+      "the total flux becomes larger than $\\phi$",
+      "the total flux stays $\\phi$, but the flux through the separate faces changes",
+      "the total flux becomes smaller than $\\phi$"
+    ],
+    "answer": 2,
+    "explanation": "By Gauss's law the total flux is $\\frac{q}{\\varepsilon_0}$, which depends only on the enclosed charge. Off centre the faces are no longer equivalent, so the share through each face changes."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electrostatics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A point charge sits at the centre of an imaginary spherical surface. If the radius of the surface is doubled, the total electric flux through it and the field at its surface become",
+    "options": [
+      "flux unchanged, field half",
+      "flux four times, field one quarter",
+      "flux unchanged, field one quarter",
+      "flux one quarter, field one quarter"
+    ],
+    "answer": 2,
+    "explanation": "Flux $= \\frac{q}{\\varepsilon_0}$ does not depend on the size of the surface, while $E = \\frac{kq}{r^2}$ drops to one quarter when $r$ doubles."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electrostatics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "An experimenter reports the charge on a tiny oil drop. Which of these values cannot be a correct measurement? (Take $e = 1.6 \\times 10^{-19}$ C.)",
+    "options": [
+      "$3.2 \\times 10^{-19}$ C",
+      "$2.4 \\times 10^{-19}$ C",
+      "$4.8 \\times 10^{-19}$ C",
+      "$1.6 \\times 10^{-18}$ C"
+    ],
+    "answer": 1,
+    "explanation": "Charge is quantised: $q = ne$ with $n$ a whole number. $\\frac{2.4 \\times 10^{-19}}{1.6 \\times 10^{-19}} = 1.5$ is not a whole number, while the others give 2, 3 and 10."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electrostatics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A 5 μC charge is carried 20 cm along a path that lies entirely on an equipotential surface at 300 V. The work done by the electric field on the charge is",
+    "options": [
+      "zero",
+      "1.5 mJ",
+      "0.3 mJ",
+      "7.5 mJ"
+    ],
+    "answer": 0,
+    "explanation": "$W = q\\,\\Delta V$ and $\\Delta V = 0$ between any two points of an equipotential surface, so no work is done, whatever the path length."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electrostatics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "An electric dipole is placed in a uniform electric field with its axis at $60^\\circ$ to the field. Which statement is correct?",
+    "options": [
+      "A net force pushes it along the field, and there is no torque",
+      "Both the net force and the torque on it are zero",
+      "A net force pushes it against the field, and a torque turns it away from the field",
+      "The net force on it is zero, but a torque turns it towards the field direction"
+    ],
+    "answer": 3,
+    "explanation": "In a uniform field the forces $qE$ and $-qE$ on the two ends are equal and opposite, so the net force is zero. They act along different lines, giving a torque $pE\\sin\\theta$ that turns the dipole into line with the field."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electrostatics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A short electric dipole is held near a fixed positive point charge, with its dipole moment pointing straight away from the charge. The dipole experiences",
+    "options": [
+      "a net force away from the point charge and no torque",
+      "no net force but a torque",
+      "neither a net force nor a torque",
+      "a net force towards the point charge and no torque"
+    ],
+    "answer": 3,
+    "explanation": "The negative end is nearer the charge and is attracted more strongly than the farther positive end is repelled, so the net force is towards the charge. Both forces act along the axis, so there is no torque."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electrostatics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A dipole in a uniform electric field has the greatest potential energy when the angle between its dipole moment and the field is",
+    "options": [
+      "$0^\\circ$",
+      "$90^\\circ$",
+      "$180^\\circ$",
+      "$45^\\circ$"
+    ],
+    "answer": 2,
+    "explanation": "$U = -pE\\cos\\theta$, which is largest ($+pE$) at $\\theta = 180^\\circ$, the position of unstable equilibrium."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electrostatics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Two equal positive charges are fixed a short distance apart. At the midpoint of the line joining them,",
+    "options": [
+      "the potential is zero but the field is not zero",
+      "the field is zero but the potential is not zero",
+      "both the field and the potential are zero",
+      "neither the field nor the potential is zero"
+    ],
+    "answer": 1,
+    "explanation": "The two fields are equal and opposite at the midpoint and cancel. Potential is a scalar, so the two positive contributions add and do not cancel."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electrostatics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "At the midpoint between the charges $+q$ and $-q$ of an electric dipole,",
+    "options": [
+      "the potential is zero but the field is not zero",
+      "the field is zero but the potential is not zero",
+      "both the field and the potential are zero",
+      "the field is zero and the potential is the largest anywhere on the axis"
+    ],
+    "answer": 0,
+    "explanation": "The potentials $\\frac{kq}{r}$ and $-\\frac{kq}{r}$ cancel to zero. Both fields point from $+q$ towards $-q$ there, so they add."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electrostatics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A closed cube of side $a$ with no charge inside sits in a uniform electric field $E$ that is perpendicular to two of its faces. The net electric flux through the whole cube is",
+    "options": [
+      "zero",
+      "$Ea^2$",
+      "$6Ea^2$",
+      "$2Ea^2$"
+    ],
+    "answer": 0,
+    "explanation": "The flux $Ea^2$ entering through one face equals the flux leaving through the opposite face, and the other faces carry none. This agrees with Gauss's law, since no charge is enclosed."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electrostatics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A metal sphere of radius $R$ carries a positive charge. A graph is drawn of the electric potential $V$ against the distance $r$ from its centre. The graph is",
+    "options": [
+      "a straight line rising from zero at the centre to its peak at $r = R$, then falling as $\\frac{1}{r}$",
+      "zero from $r = 0$ to $r = R$, then a curve falling as $\\frac{1}{r}$",
+      "a horizontal line from $r = 0$ to $r = R$, then a curve falling as $\\frac{1}{r^2}$",
+      "a horizontal line from $r = 0$ to $r = R$, then a curve falling as $\\frac{1}{r}$"
+    ],
+    "answer": 3,
+    "explanation": "The field inside a conductor is zero, so the potential there is constant at its surface value $\\frac{kQ}{R}$. Outside, the sphere acts as a point charge and $V = \\frac{kQ}{r}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electrostatics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For a positively charged metal sphere of radius $R$, a graph is drawn of the electric field $E$ against the distance $r$ from the centre. Which description fits the graph?",
+    "options": [
+      "A steady rise from zero at the centre to a peak at the surface, then a fall as $\\frac{1}{r^2}$",
+      "A constant non-zero value up to $r = R$, then a fall as $\\frac{1}{r}$",
+      "Zero up to $r = R$, a sudden jump to its largest value at the surface, then a fall as $\\frac{1}{r^2}$",
+      "Largest at the centre and falling steadily as $r$ increases"
+    ],
+    "answer": 2,
+    "explanation": "Inside a conductor $E = 0$; just outside the surface $E = \\frac{kQ}{R^2}$, the largest value, and beyond it $E = \\frac{kQ}{r^2}$. The steady rise inside belongs to a uniformly charged insulating sphere."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electrostatics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "If the electric potential has the same value at every point of a region, the electric field in that region is",
+    "options": [
+      "uniform and not zero",
+      "zero",
+      "equal to the potential divided by the size of the region",
+      "impossible to tell without knowing the potential"
+    ],
+    "answer": 1,
+    "explanation": "The field is the negative rate of change of potential with distance, $E = -\\frac{dV}{dx}$. If $V$ does not change, $E = 0$, whatever the value of $V$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electrostatics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In a uniform electric field, the potential falls from 50 V to 30 V when one moves 2 cm along the $+x$ direction, and does not change when one moves along the $y$ direction. The electric field is",
+    "options": [
+      "1000 V/m along $-x$",
+      "1000 V/m along $+x$",
+      "400 V/m along $+x$",
+      "1000 V/m along $+y$"
+    ],
+    "answer": 1,
+    "explanation": "No change of potential along $y$ means no field component along $y$. Along $x$, $E = \\frac{50 - 30}{0.02} = 1000$ V/m, pointing the way the potential falls, which is $+x$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electrostatics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "An electron is released from rest in an electric field. It moves",
+    "options": [
+      "towards higher potential, and its potential energy decreases",
+      "towards lower potential, and its potential energy decreases",
+      "towards higher potential, and its potential energy increases",
+      "along an equipotential surface, and its potential energy stays the same"
+    ],
+    "answer": 0,
+    "explanation": "The force on a negative charge is opposite to the field, so the electron moves towards higher potential. Its potential energy $U = -eV$ then falls as it gains kinetic energy."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electrostatics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "An isolated pear-shaped metal body is charged. The surface charge density on it is greatest",
+    "options": [
+      "at the flattest part of the surface",
+      "equally at all points of the surface",
+      "on the inside of the metal, near its centre",
+      "at the most sharply curved, pointed end"
+    ],
+    "answer": 3,
+    "explanation": "The whole surface is at one potential, which forces more charge per unit area where the radius of curvature is smallest. This is why charge leaks away from sharp points."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electrostatics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "During a thunderstorm, a person sitting inside a closed car with a metal body is fairly safe. The correct reason is that",
+    "options": [
+      "the rubber tyres insulate the car from the ground",
+      "the glass windows reflect the lightning away",
+      "the metal body keeps the field inside nearly zero, and any charge flows over its outer surface",
+      "the car battery neutralises any charge that reaches the car"
+    ],
+    "answer": 2,
+    "explanation": "A closed conducting shell shields its inside: charges stay on its outer surface and the field within is almost zero. A lightning stroke that has crossed kilometres of air is not stopped by a few centimetres of rubber."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electrostatics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Two point charges in air, a distance $r$ apart, exert a force $F$ on each other. They are put into an oil of dielectric constant 4. To keep the force equal to $F$, their separation must be",
+    "options": [
+      "$\\frac{r}{4}$",
+      "$2r$",
+      "$\\frac{r}{2}$",
+      "$4r$"
+    ],
+    "answer": 2,
+    "explanation": "In the oil $F' = \\frac{kq_1q_2}{4r'^2}$. Setting this equal to $\\frac{kq_1q_2}{r^2}$ gives $r'^2 = \\frac{r^2}{4}$, so $r' = \\frac{r}{2}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electrostatics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Two identical small metal spheres carry charges $+6q$ and $-2q$ and attract each other with a force $F$. They are touched together and then put back at the same separation. The force between them is now",
+    "options": [
+      "$\\frac{F}{3}$, attractive",
+      "$\\frac{F}{3}$, repulsive",
+      "$\\frac{4F}{3}$, repulsive",
+      "$\\frac{F}{12}$, repulsive"
+    ],
+    "answer": 1,
+    "explanation": "On touching, the total charge $+4q$ is shared equally, $+2q$ each. The force becomes proportional to $2q \\times 2q = 4q^2$ instead of $6q \\times 2q = 12q^2$, so it is $\\frac{F}{3}$ and, with like charges, repulsive."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electrostatics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "At a point on the axis of a short electric dipole the field is $E$. At a point on the same axis twice as far from the centre of the dipole, the field is",
+    "options": [
+      "$\\frac{E}{8}$",
+      "$\\frac{E}{4}$",
+      "$\\frac{E}{2}$",
+      "$\\frac{E}{16}$"
+    ],
+    "answer": 0,
+    "explanation": "For a short dipole $E = \\frac{2kp}{r^3}$, so the field falls as $\\frac{1}{r^3}$ and doubling $r$ gives $\\frac{E}{8}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electrostatics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The electron-volt (eV) is a unit of",
+    "options": [
+      "potential difference",
+      "charge",
+      "electric field",
+      "energy"
+    ],
+    "answer": 3,
+    "explanation": "1 eV is the energy an electron gains when accelerated through 1 V: $1.6 \\times 10^{-19}\\ \\mathrm{C} \\times 1\\ \\mathrm{V} = 1.6 \\times 10^{-19}$ J. Despite the name, it is not a unit of voltage."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electrostatics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A point charge $q$ is placed at one corner of a closed cube. The electric flux through the whole cube is",
+    "options": [
+      "$\\frac{q}{\\varepsilon_0}$",
+      "$\\frac{q}{6\\varepsilon_0}$",
+      "$\\frac{q}{24\\varepsilon_0}$",
+      "$\\frac{q}{8\\varepsilon_0}$"
+    ],
+    "answer": 3,
+    "explanation": "Eight such cubes would surround the corner completely and together carry $\\frac{q}{\\varepsilon_0}$. By symmetry each cube gets one eighth, $\\frac{q}{8\\varepsilon_0}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electrostatics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A long straight wire carries a uniform charge per unit length. At a distance $r$ from the wire the field is $E$. At a distance $3r$, the field is",
+    "options": [
+      "$\\frac{E}{9}$",
+      "$\\frac{E}{\\sqrt{3}}$",
+      "$\\frac{E}{3}$",
+      "$\\frac{E}{27}$"
+    ],
+    "answer": 2,
+    "explanation": "For a long line charge $E = \\frac{\\lambda}{2\\pi\\varepsilon_0 r}$, which falls as $\\frac{1}{r}$, not $\\frac{1}{r^2}$. Tripling $r$ gives $\\frac{E}{3}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Capacitors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The plate area of a parallel-plate air capacitor of capacitance $C$ is doubled and the gap between the plates is halved. Its capacitance becomes",
+    "options": [
+      "$C$",
+      "$4C$",
+      "$2C$",
+      "$\\frac{C}{4}$"
+    ],
+    "answer": 1,
+    "explanation": "$C = \\frac{\\varepsilon_0 A}{d}$, so the capacitance changes by $\\frac{2}{1/2} = 4$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Capacitors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A parallel-plate capacitor is charged by a battery, the battery is removed, and the plates are then pulled apart to twice their separation. Which statement is correct?",
+    "options": [
+      "The charge stays the same and the stored energy doubles",
+      "The voltage stays the same and the stored energy halves",
+      "The field between the plates halves",
+      "The charge halves and the voltage stays the same"
+    ],
+    "answer": 0,
+    "explanation": "With the battery gone the charge $Q$ cannot change. $C$ halves, so $U = \\frac{Q^2}{2C}$ doubles; the field $\\frac{\\sigma}{\\varepsilon_0}$ is unchanged because $Q$ is unchanged."
+  },
+  {
+    "subject": "physics",
+    "topic": "Capacitors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A parallel-plate capacitor stays connected to a battery while its plates are moved to twice their original separation. The energy stored in it",
+    "options": [
+      "becomes half",
+      "becomes double",
+      "becomes one quarter",
+      "stays the same"
+    ],
+    "answer": 0,
+    "explanation": "The battery keeps $V$ fixed while $C$ halves, so $U = \\frac{1}{2}CV^2$ also halves."
+  },
+  {
+    "subject": "physics",
+    "topic": "Capacitors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "With a battery still connected, the gap of an air capacitor is completely filled with a dielectric of constant 3. The charge on the plates and the electric field between them become",
+    "options": [
+      "charge unchanged, field one third",
+      "charge three times, field three times",
+      "charge one third, field unchanged",
+      "charge three times, field unchanged"
+    ],
+    "answer": 3,
+    "explanation": "$C$ becomes $3C$ while $V$ stays fixed, so $Q = CV$ triples. The field is $\\frac{V}{d}$, and neither $V$ nor $d$ changes."
+  },
+  {
+    "subject": "physics",
+    "topic": "Capacitors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A charged capacitor is disconnected from its battery, and a dielectric slab is then slid into the gap. The stored energy falls. The lost energy",
+    "options": [
+      "is returned to the battery",
+      "is turned into heat in the connecting wires by the current",
+      "is the work done by the capacitor's field in pulling the slab into the gap",
+      "is stored as extra free charge on the surface of the slab"
+    ],
+    "answer": 2,
+    "explanation": "With $Q$ fixed, $U = \\frac{Q^2}{2C}$ falls as $C$ rises. The fringing field polarises the slab and draws it in, and the energy lost equals the work done on the slab. No battery or current is involved."
+  },
+  {
+    "subject": "physics",
+    "topic": "Capacitors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Expressed in SI base units, the farad is",
+    "options": [
+      "$\\mathrm{A^2\\,s^3\\,kg^{-1}\\,m^{-2}}$",
+      "$\\mathrm{A^2\\,s^4\\,kg^{-1}\\,m^{-2}}$",
+      "$\\mathrm{A\\,s\\,kg^{-1}\\,m^{-2}}$",
+      "$\\mathrm{A^2\\,s^4\\,kg\\,m^{2}}$"
+    ],
+    "answer": 1,
+    "explanation": "$1\\ \\mathrm{F} = \\frac{\\mathrm{C}}{\\mathrm{V}}$ with $\\mathrm{C} = \\mathrm{A\\,s}$ and $\\mathrm{V} = \\mathrm{kg\\,m^2\\,s^{-3}\\,A^{-1}}$, giving $\\mathrm{A^2\\,s^4\\,kg^{-1}\\,m^{-2}}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Capacitors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Two identical capacitors give 8 μF when joined in parallel. Joined in series, they give",
+    "options": [
+      "4 μF",
+      "2 μF",
+      "16 μF",
+      "1 μF"
+    ],
+    "answer": 1,
+    "explanation": "In parallel $2C = 8$ μF, so $C = 4$ μF. In series $\\frac{C}{2} = 2$ μF."
+  },
+  {
+    "subject": "physics",
+    "topic": "Capacitors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Capacitors of 2 μF and 6 μF are joined in series across a battery. Which statement is correct?",
+    "options": [
+      "Both carry the same charge, and the 2 μF capacitor has three times the voltage of the 6 μF one",
+      "Both have the same voltage, and the 6 μF capacitor holds three times the charge",
+      "Both carry the same charge, and the 6 μF capacitor has three times the voltage of the 2 μF one",
+      "The 6 μF capacitor carries three times the charge of the 2 μF one"
+    ],
+    "answer": 0,
+    "explanation": "In series the same charge $Q$ passes onto each capacitor, and $V = \\frac{Q}{C}$, so the smaller capacitance takes the larger voltage, three times as much here."
+  },
+  {
+    "subject": "physics",
+    "topic": "Capacitors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Capacitors of 3 μF and 6 μF are joined in series to a battery. The ratio of the energy stored in the 3 μF capacitor to that in the 6 μF capacitor is",
+    "options": [
+      "1 : 2",
+      "1 : 1",
+      "4 : 1",
+      "2 : 1"
+    ],
+    "answer": 3,
+    "explanation": "Both carry the same charge, so $U = \\frac{Q^2}{2C}$ is inversely proportional to $C$: $U_3 : U_6 = 6 : 3 = 2 : 1$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Capacitors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A camera-flash capacitor charged to 150 V stores energy $U$. If it is charged to 300 V instead, it stores",
+    "options": [
+      "$2U$",
+      "$\\frac{U}{2}$",
+      "$4U$",
+      "$8U$"
+    ],
+    "answer": 2,
+    "explanation": "$U = \\frac{1}{2}CV^2$, so doubling $V$ multiplies the energy by $2^2 = 4$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Capacitors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The quantity $\\frac{1}{2}\\varepsilon_0 E^2$, where $E$ is an electric field, has the SI unit",
+    "options": [
+      "$\\mathrm{J}$",
+      "$\\mathrm{J\\,m^{-2}}$",
+      "$\\mathrm{J\\,m^{-3}}$",
+      "$\\mathrm{W\\,m^{-3}}$"
+    ],
+    "answer": 2,
+    "explanation": "$\\frac{1}{2}\\varepsilon_0 E^2$ is the energy stored per unit volume of an electric field. For example, $\\frac{1}{2}CV^2$ divided by the volume $Ad$ of a parallel-plate capacitor gives exactly this, so its unit is J per cubic metre."
+  },
+  {
+    "subject": "physics",
+    "topic": "Capacitors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A capacitor charged to a voltage $V$ is joined by wires to an identical uncharged capacitor. Compared with the energy stored at the start, the total stored energy finally is",
+    "options": [
+      "the same, since energy is conserved",
+      "half, the rest lost as heat and radiation while charge flowed",
+      "half, the rest going back into the first capacitor's charge",
+      "one quarter, the rest lost as heat"
+    ],
+    "answer": 1,
+    "explanation": "The charge $CV$ is shared so each has $\\frac{V}{2}$: final energy $2 \\times \\frac{1}{2}C\\left(\\frac{V}{2}\\right)^2 = \\frac{1}{4}CV^2$, half the starting $\\frac{1}{2}CV^2$. The other half is dissipated in the wires and radiated."
+  },
+  {
+    "subject": "physics",
+    "topic": "Capacitors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "An uncharged capacitor is charged to charge $Q$ by a battery of emf $V$. The energy stored in the capacitor and the work done by the battery are",
+    "options": [
+      "$\\frac{1}{2}QV$ and $QV$",
+      "$QV$ and $QV$",
+      "$\\frac{1}{2}QV$ and $\\frac{1}{2}QV$",
+      "$QV$ and $\\frac{1}{2}QV$"
+    ],
+    "answer": 0,
+    "explanation": "The battery moves all the charge $Q$ through its full emf, doing work $QV$. The capacitor's voltage rises from 0 to $V$, so it stores only $\\frac{1}{2}QV$; the other half is lost as heat in the circuit."
+  },
+  {
+    "subject": "physics",
+    "topic": "Capacitors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The radius of an isolated metal sphere is doubled. Its capacitance",
+    "options": [
+      "becomes four times",
+      "halves",
+      "stays the same",
+      "doubles"
+    ],
+    "answer": 3,
+    "explanation": "For an isolated sphere $C = 4\\pi\\varepsilon_0 R$, which is directly proportional to the radius."
+  },
+  {
+    "subject": "physics",
+    "topic": "Capacitors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The charge on a given capacitor is doubled. Its capacitance",
+    "options": [
+      "doubles",
+      "halves",
+      "becomes four times",
+      "stays the same"
+    ],
+    "answer": 3,
+    "explanation": "Capacitance depends only on the size, shape, spacing and medium of the conductors. Doubling $Q$ doubles $V$, and $C = \\frac{Q}{V}$ is unchanged."
+  },
+  {
+    "subject": "physics",
+    "topic": "Capacitors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Treating the Earth as an isolated conducting sphere of radius $6.4 \\times 10^{6}$ m, with $\\varepsilon_0 = 8.85 \\times 10^{-12}\\ \\mathrm{F\\,m^{-1}}$, its capacitance is about",
+    "options": [
+      "1 F",
+      "711 F",
+      "711 μF",
+      "7 pF"
+    ],
+    "answer": 2,
+    "explanation": "$C = 4\\pi\\varepsilon_0 R = 4 \\times 3.14 \\times 8.85 \\times 10^{-12} \\times 6.4 \\times 10^6 \\approx 7.1 \\times 10^{-4}$ F $= 711$ μF. Even a planet has a small capacitance in farads."
+  },
+  {
+    "subject": "physics",
+    "topic": "Capacitors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A metal sheet of thickness half the plate gap is slid midway between the plates of a parallel-plate air capacitor of capacitance $C$, parallel to the plates and not touching them. The capacitance becomes",
+    "options": [
+      "$C$",
+      "$2C$",
+      "$\\frac{C}{2}$",
+      "$\\frac{3C}{2}$"
+    ],
+    "answer": 1,
+    "explanation": "No field exists inside the metal, so the effective air gap is $d - \\frac{d}{2} = \\frac{d}{2}$, and $C' = \\frac{\\varepsilon_0 A}{d/2} = 2C$, wherever the sheet sits between the plates."
+  },
+  {
+    "subject": "physics",
+    "topic": "Capacitors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Filling the gap of a capacitor with a dielectric raises its capacitance. The reason is that",
+    "options": [
+      "the dielectric becomes polarised, and its surface charges weaken the field, so less voltage is needed for the same charge",
+      "the dielectric conducts extra charge onto the plates",
+      "the dielectric pushes the plates closer together",
+      "the dielectric increases the effective area of the plates"
+    ],
+    "answer": 0,
+    "explanation": "Bound charges on the dielectric's faces oppose the plate charges and cut the field to $\\frac{E_0}{K}$. Then $V$ falls for the same $Q$, so $C = \\frac{Q}{V}$ grows by $K$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Capacitors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The product of a resistance and a capacitance, $RC$, has the SI unit",
+    "options": [
+      "second",
+      "ohm per farad",
+      "coulomb",
+      "hertz"
+    ],
+    "answer": 0,
+    "explanation": "$\\Omega \\times \\mathrm{F} = \\frac{\\mathrm{V}}{\\mathrm{A}} \\times \\frac{\\mathrm{C}}{\\mathrm{V}} = \\frac{\\mathrm{C}}{\\mathrm{A}} = \\mathrm{s}$, which is why $RC$ is called the time constant."
+  },
+  {
+    "subject": "physics",
+    "topic": "Capacitors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "An uncharged capacitor is charged by a battery through a resistor. A graph of the charge on the capacitor against time",
+    "options": [
+      "rises in a straight line until the capacitor is full, then stays flat",
+      "rises slowly at first, then faster and faster",
+      "rises to a peak and then falls back to zero",
+      "rises steeply at first, then more and more slowly, levelling off towards a final value"
+    ],
+    "answer": 3,
+    "explanation": "$q = Q_0\\left(1 - e^{-t/RC}\\right)$: the current is largest at the start and falls as the capacitor's voltage opposes the battery, so the charge approaches $Q_0$ ever more slowly."
+  },
+  {
+    "subject": "physics",
+    "topic": "Capacitors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A charged capacitor discharges through a resistor. After a time equal to one time constant $RC$, the fraction of the original charge still on it is about",
+    "options": [
+      "63%",
+      "50%",
+      "37%",
+      "0%"
+    ],
+    "answer": 2,
+    "explanation": "During discharge $q = Q_0 e^{-t/RC}$; at $t = RC$, $q = \\frac{Q_0}{e} \\approx 0.37\\,Q_0$. The 63% figure belongs to charging."
+  },
+  {
+    "subject": "physics",
+    "topic": "Capacitors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In a circuit that charges a capacitor from a battery through a resistor, the resistor is replaced by one of twice the resistance. Which statement is correct?",
+    "options": [
+      "Charging takes half as long, but the final charge is the same",
+      "Charging takes twice as long, but the final charge is the same",
+      "Charging takes the same time, but the final charge halves",
+      "Charging takes twice as long, and the final charge halves"
+    ],
+    "answer": 1,
+    "explanation": "The time constant $RC$ doubles, so charging is slower. The final charge $CV$ depends only on $C$ and the battery voltage, not on $R$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Capacitors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A battery of emf $V$ is switched on in series with a resistor $R$ and an uncharged capacitor. Just after the switch is closed, the current is",
+    "options": [
+      "zero, because a capacitor blocks current",
+      "$\\frac{V}{R}$, as if the capacitor were a plain wire",
+      "$\\frac{V}{2R}$",
+      "zero until the capacitor is fully charged"
+    ],
+    "answer": 1,
+    "explanation": "At that instant the capacitor has no charge, so there is no voltage across it and the whole emf is across $R$: $I = \\frac{V}{R}$. The current then falls as the capacitor charges."
+  },
+  {
+    "subject": "physics",
+    "topic": "Capacitors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A 12 V battery of negligible internal resistance is connected to a 4 Ω resistor in series with a 6 Ω resistor. A 2 μF capacitor is connected across the 6 Ω resistor. Once the circuit is steady, the charge on the capacitor is",
+    "options": [
+      "14.4 μC",
+      "24 μC",
+      "9.6 μC",
+      "zero"
+    ],
+    "answer": 0,
+    "explanation": "In the steady state no current flows into the capacitor, so $I = \\frac{12}{4 + 6} = 1.2$ A and the 6 Ω resistor has $7.2$ V across it. Then $Q = CV = 2 \\times 7.2 = 14.4$ μC."
+  },
+  {
+    "subject": "physics",
+    "topic": "Capacitors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Three identical capacitors, each safe up to 100 V, are joined in series. The largest voltage that can safely be applied across the combination is",
+    "options": [
+      "100 V",
+      "33.3 V",
+      "900 V",
+      "300 V"
+    ],
+    "answer": 3,
+    "explanation": "Identical capacitors in series share the applied voltage equally, so each gets one third of it. Each may take 100 V, so the combination can take $3 \\times 100 = 300$ V."
+  },
+  {
+    "subject": "physics",
+    "topic": "Capacitors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which statement about a capacitor in a steady DC circuit is correct?",
+    "options": [
+      "It lets a steady current through, like a resistor",
+      "It keeps charging for as long as the battery is connected",
+      "Once it is fully charged, no steady current flows through its branch",
+      "It acts as a short circuit at all times"
+    ],
+    "answer": 2,
+    "explanation": "Current flows only while the capacitor charges. When its voltage equals the applied voltage the current stops, so in the steady state the capacitor branch carries no current."
+  },
+  {
+    "subject": "physics",
+    "topic": "Capacitors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A capacitor whose gap is filled with a dielectric of constant $K$ is charged to a voltage $V$ by a battery. The battery is disconnected, and the dielectric is then pulled out. The voltage across the capacitor becomes",
+    "options": [
+      "$\\frac{V}{K}$",
+      "$V$",
+      "$KV$",
+      "$K^2V$"
+    ],
+    "answer": 2,
+    "explanation": "Once disconnected, the charge $Q$ stays fixed. Removing the dielectric divides the capacitance by $K$, so $V = \\frac{Q}{C}$ is multiplied by $K$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Capacitors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which of these does not affect the capacitance of a parallel-plate capacitor?",
+    "options": [
+      "The area of the plates",
+      "The metal from which the plates are made",
+      "The distance between the plates",
+      "The material filling the gap"
+    ],
+    "answer": 1,
+    "explanation": "$C = \\frac{K\\varepsilon_0 A}{d}$ contains only the area, the gap and the dielectric constant of the medium. Any metal serves equally well as a plate."
+  },
+  {
+    "subject": "physics",
+    "topic": "Capacitors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For a capacitor, potential difference $V$ is plotted on the $y$-axis against charge $Q$ on the $x$-axis. The slope of the graph and the area under it give",
+    "options": [
+      "the reciprocal of the capacitance, and the stored energy",
+      "the capacitance, and the stored energy",
+      "the reciprocal of the capacitance, and the charge",
+      "the capacitance, and the power"
+    ],
+    "answer": 0,
+    "explanation": "$V = \\frac{Q}{C}$ is a straight line through the origin with slope $\\frac{1}{C}$. The area under it is $\\int V\\,dQ = \\frac{1}{2}QV$, the energy stored."
+  },
+  {
+    "subject": "physics",
+    "topic": "Capacitors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A set of identical capacitors joined in parallel has 36 times the capacitance that the same set has when joined in series. The number of capacitors in the set is",
+    "options": [
+      "36",
+      "18",
+      "12",
+      "6"
+    ],
+    "answer": 3,
+    "explanation": "For $n$ capacitors of capacitance $C$, parallel gives $nC$ and series gives $\\frac{C}{n}$, so the ratio is $n^2 = 36$ and $n = 6$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Current Electricity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A uniform wire of resistance $R$ is cut into two equal halves, and the halves are joined side by side in parallel. The resistance of the combination is",
+    "options": [
+      "$\\frac{R}{2}$",
+      "$R$",
+      "$2R$",
+      "$\\frac{R}{4}$"
+    ],
+    "answer": 3,
+    "explanation": "Each half has resistance $\\frac{R}{2}$. Two of them in parallel give $\\frac{R/2}{2} = \\frac{R}{4}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Current Electricity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A copper wire is replaced by another copper wire with twice the length and twice the diameter, at the same temperature. Compared with the first wire, the second has",
+    "options": [
+      "twice the resistivity and the same resistance",
+      "the same resistivity and twice the resistance",
+      "the same resistivity and half the resistance",
+      "half the resistivity and half the resistance"
+    ],
+    "answer": 2,
+    "explanation": "Resistivity is a property of the material, so it does not change. $R = \\frac{\\rho L}{A}$ with $A \\propto d^2$, so $R$ changes by $\\frac{2}{4} = \\frac{1}{2}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Current Electricity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The SI unit of electrical resistivity is",
+    "options": [
+      "$\\Omega\\,\\mathrm{m^{-1}}$",
+      "$\\Omega\\,\\mathrm{m}$",
+      "$\\Omega\\,\\mathrm{m^{2}}$",
+      "$\\Omega^{-1}\\,\\mathrm{m}$"
+    ],
+    "answer": 1,
+    "explanation": "$\\rho = \\frac{RA}{L}$, which has the unit $\\frac{\\Omega\\,\\mathrm{m^2}}{\\mathrm{m}} = \\Omega\\,\\mathrm{m}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Current Electricity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two wires of the same metal carry the same current, but the second has twice the cross-sectional area of the first. The drift speed of electrons in the second wire is",
+    "options": [
+      "half that in the first",
+      "twice that in the first",
+      "the same as in the first",
+      "one quarter of that in the first"
+    ],
+    "answer": 0,
+    "explanation": "$I = neAv_d$. With $I$ and $n$ the same, doubling $A$ halves $v_d$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Current Electricity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Electrons drift along a wire at only about a millimetre per second, yet a lamp several metres away lights almost as soon as the switch is closed. This is because",
+    "options": [
+      "the electric field that drives the electrons is set up along the whole wire almost at once",
+      "electrons leave the switch at nearly the speed of light",
+      "the lamp contains its own store of free electrons that it uses up",
+      "current reaches the lamp before the electrons begin to move"
+    ],
+    "answer": 0,
+    "explanation": "Closing the switch sets up the field through the whole circuit at nearly the speed of light, so free electrons everywhere, including those already in the filament, start drifting at the same moment."
+  },
+  {
+    "subject": "physics",
+    "topic": "Current Electricity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The potential difference across a metal wire is doubled while its temperature is kept the same. The drift speed of the free electrons",
+    "options": [
+      "stays the same",
+      "halves",
+      "becomes four times",
+      "doubles"
+    ],
+    "answer": 3,
+    "explanation": "Doubling $V$ doubles the field $\\frac{V}{L}$ in the wire, and $v_d = \\frac{eE\\tau}{m}$ is proportional to the field."
+  },
+  {
+    "subject": "physics",
+    "topic": "Current Electricity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The current $I$ through a filament lamp is plotted on the $y$-axis against the voltage $V$ across it. The graph",
+    "options": [
+      "is a straight line through the origin, because the lamp obeys Ohm's law",
+      "curves, getting steeper as $V$ increases, because the resistance falls as the filament heats",
+      "curves, getting less steep as $V$ increases, because the hot filament has more resistance",
+      "is a horizontal line, because the lamp draws a fixed current"
+    ],
+    "answer": 2,
+    "explanation": "As the filament gets hotter its resistance rises, so each extra volt adds less current; the slope $\\frac{I}{V} = \\frac{1}{R}$ falls and the curve bends towards the $V$-axis."
+  },
+  {
+    "subject": "physics",
+    "topic": "Current Electricity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "On a graph of current (on the $y$-axis) against voltage (on the $x$-axis), the straight line for resistor A is steeper than that for resistor B. Then",
+    "options": [
+      "A has the larger resistance",
+      "A has the smaller resistance",
+      "both have the same resistance",
+      "the resistances cannot be compared without knowing the currents"
+    ],
+    "answer": 1,
+    "explanation": "The slope of an $I$-$V$ line is $\\frac{I}{V} = \\frac{1}{R}$, so the steeper line belongs to the smaller resistance."
+  },
+  {
+    "subject": "physics",
+    "topic": "Current Electricity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about the effect of temperature on resistance is incorrect?",
+    "options": [
+      "The resistance of a copper wire rises as it is heated",
+      "The resistance of a pure semiconductor rises as it is heated",
+      "Alloys such as manganin change their resistance very little with temperature",
+      "Some materials lose all resistance below a certain very low temperature"
+    ],
+    "answer": 1,
+    "explanation": "Heating a pure semiconductor frees more charge carriers, so its resistance falls: it has a negative temperature coefficient. The other three statements are true."
+  },
+  {
+    "subject": "physics",
+    "topic": "Current Electricity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Of two lamps rated for the same mains voltage, one is marked 40 W and the other 100 W. The resistance of the 100 W lamp's filament, at its working temperature, is",
+    "options": [
+      "smaller than that of the 40 W lamp",
+      "larger than that of the 40 W lamp",
+      "equal to that of the 40 W lamp",
+      "zero"
+    ],
+    "answer": 0,
+    "explanation": "$P = \\frac{V^2}{R}$ at the same rated $V$, so $R = \\frac{V^2}{P}$ is smaller for the larger power."
+  },
+  {
+    "subject": "physics",
+    "topic": "Current Electricity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Two lamps rated 220 V, 25 W and 220 V, 200 W are connected to a 220 V supply, first in series and then in parallel. Assuming their resistances stay fixed, the brighter lamp is",
+    "options": [
+      "the 200 W lamp in both cases",
+      "the 25 W lamp in both cases",
+      "the 200 W lamp in series, and the 25 W lamp in parallel",
+      "the 25 W lamp in series, and the 200 W lamp in parallel"
+    ],
+    "answer": 3,
+    "explanation": "The 25 W lamp has the larger resistance ($\\frac{V^2}{P}$). In series the current is common, so $I^2R$ is larger for it; in parallel the voltage is common, so $\\frac{V^2}{R}$ is larger for the 200 W lamp."
+  },
+  {
+    "subject": "physics",
+    "topic": "Current Electricity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A heater coil burns through at one point. Its owner removes a short burnt piece, joins the ends and uses the heater on the same mains. The heater now",
+    "options": [
+      "gives out less heat than before",
+      "gives out exactly the same heat as before",
+      "gives out more heat than before",
+      "cannot give out any heat"
+    ],
+    "answer": 2,
+    "explanation": "A shorter coil has less resistance, and at fixed mains voltage $P = \\frac{V^2}{R}$, so the power rises. The coil also runs hotter and may fail again sooner."
+  },
+  {
+    "subject": "physics",
+    "topic": "Current Electricity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A lamp is connected in a simple series circuit with a cell. Compared with the current flowing into the lamp, the current flowing out of it is",
+    "options": [
+      "smaller, because the lamp uses up some current",
+      "larger, because the lamp adds energy",
+      "the same",
+      "zero, because all of it is turned into light"
+    ],
+    "answer": 2,
+    "explanation": "Charge is not used up in a lamp; it is energy that is transferred. The same charge per second leaves as enters, so the current in a series circuit is the same everywhere."
+  },
+  {
+    "subject": "physics",
+    "topic": "Current Electricity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Kirchhoff's junction rule and loop rule are statements of the conservation of",
+    "options": [
+      "energy and charge respectively",
+      "charge and energy respectively",
+      "charge and momentum respectively",
+      "mass and energy respectively"
+    ],
+    "answer": 1,
+    "explanation": "The currents into a junction equal those out of it because charge does not pile up; the voltages round a closed loop add to zero because a charge returning to its start has gained no net energy."
+  },
+  {
+    "subject": "physics",
+    "topic": "Current Electricity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A thick copper strap of negligible resistance is connected straight across the terminals of a cell of emf $E$ and internal resistance $r$. The potential difference across the terminals and the current are",
+    "options": [
+      "zero and $\\frac{E}{r}$",
+      "$E$ and $\\frac{E}{r}$",
+      "zero and zero",
+      "$E$ and infinite"
+    ],
+    "answer": 0,
+    "explanation": "With no external resistance the current is limited only by the internal resistance, $I = \\frac{E}{r}$. The whole emf is then used up inside the cell, so the terminal voltage $E - Ir = 0$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Current Electricity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which statement about the emf of a cell is correct?",
+    "options": [
+      "It is the force with which the cell pushes electrons, measured in newtons",
+      "It is the potential difference across the terminals while the cell delivers current",
+      "It is the total charge the cell can deliver before it runs down",
+      "It is the energy the cell gives to each coulomb of charge passing round the complete circuit"
+    ],
+    "answer": 3,
+    "explanation": "Emf is work per unit charge, measured in volts, so despite its name it is not a force. The terminal voltage while current flows is less than the emf by $Ir$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Current Electricity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A cell of internal resistance $r$ is connected to a variable external resistor. When the power delivered to the external resistor is the largest possible, the efficiency of the circuit (useful power divided by total power) is",
+    "options": [
+      "100%",
+      "25%",
+      "75%",
+      "50%"
+    ],
+    "answer": 3,
+    "explanation": "Maximum power transfer happens when $R = r$. The same current flows through both, so the external resistor gets $\\frac{R}{R + r} = \\frac{1}{2}$ of the total power."
+  },
+  {
+    "subject": "physics",
+    "topic": "Current Electricity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For a cell, the terminal voltage $V$ is plotted on the $y$-axis against the current $I$ it delivers. The graph is a straight line whose",
+    "options": [
+      "intercept on the $V$-axis is zero and whose slope equals the emf",
+      "intercept on the $V$-axis is the internal resistance and whose slope is the emf",
+      "intercept on the $V$-axis is the emf and whose slope has magnitude equal to the internal resistance",
+      "slope is positive and equal to the external resistance"
+    ],
+    "answer": 2,
+    "explanation": "$V = E - Ir$: at $I = 0$, $V = E$, and $V$ falls by $r$ volts for each ampere, so the slope is $-r$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Current Electricity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The terminal-voltage against current graph of a cell is a straight line meeting the voltage axis at 1.5 V and the current axis at 3 A. The internal resistance of the cell is",
+    "options": [
+      "2 Ω",
+      "0.5 Ω",
+      "4.5 Ω",
+      "1.5 Ω"
+    ],
+    "answer": 1,
+    "explanation": "The voltage intercept is the emf, 1.5 V, and the current intercept is the short-circuit current $\\frac{E}{r} = 3$ A, so $r = \\frac{1.5}{3} = 0.5$ Ω."
+  },
+  {
+    "subject": "physics",
+    "topic": "Current Electricity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Four identical cells, each of emf $E$ and internal resistance $r$, are connected in parallel. The emf and internal resistance of the combination are",
+    "options": [
+      "$E$ and $\\frac{r}{4}$",
+      "$4E$ and $4r$",
+      "$4E$ and $\\frac{r}{4}$",
+      "$E$ and $4r$"
+    ],
+    "answer": 0,
+    "explanation": "Identical cells in parallel keep the emf of one cell, while their internal resistances combine in parallel to $\\frac{r}{4}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Current Electricity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Five identical cells, each of emf $E$ and internal resistance $r$, are meant to be joined in series, but one of them is connected the wrong way round. The emf and internal resistance of the battery are",
+    "options": [
+      "$3E$ and $5r$",
+      "$4E$ and $5r$",
+      "$3E$ and $3r$",
+      "$5E$ and $3r$"
+    ],
+    "answer": 0,
+    "explanation": "The reversed cell cancels one correct cell, leaving $4E - E = 3E$. Its internal resistance is still in the current path, so all five add: $5r$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Current Electricity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A Wheatstone bridge is balanced, so its galvanometer shows no deflection. If the positions of the cell and the galvanometer are interchanged, the galvanometer",
+    "options": [
+      "shows a deflection to one side",
+      "deflects first one way and then the other",
+      "shows a deflection whose size depends on the cell's emf",
+      "still shows no deflection"
+    ],
+    "answer": 3,
+    "explanation": "The balance condition $\\frac{P}{Q} = \\frac{R}{S}$ is unchanged when the cell and the galvanometer swap places, so the bridge stays balanced."
+  },
+  {
+    "subject": "physics",
+    "topic": "Current Electricity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In a metre bridge, an unknown resistor sits in the left gap and a 6 Ω resistor in the right gap, and the balance point is 40 cm from the left end. If the two resistors are swapped, the new balance point is at",
+    "options": [
+      "40 cm",
+      "50 cm",
+      "60 cm",
+      "24 cm"
+    ],
+    "answer": 2,
+    "explanation": "Balance first gives $\\frac{X}{6} = \\frac{40}{60}$, so $X = 4$ Ω. After swapping, $\\frac{6}{4} = \\frac{l}{100 - l}$, giving $l = 60$ cm: the balance point simply mirrors about the middle."
+  },
+  {
+    "subject": "physics",
+    "topic": "Current Electricity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In a potentiometer experiment, the resistance of the rheostat in series with the driver cell is increased. The balancing length for a given test cell",
+    "options": [
+      "decreases",
+      "increases",
+      "stays the same",
+      "becomes zero"
+    ],
+    "answer": 1,
+    "explanation": "A larger series resistance reduces the current in the potentiometer wire, so the potential drop per metre falls. A longer length is then needed to balance the same emf."
+  },
+  {
+    "subject": "physics",
+    "topic": "Current Electricity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which change makes a potentiometer able to detect smaller differences of potential?",
+    "options": [
+      "Using a shorter wire with the same driver cell",
+      "Using a longer wire with the same driver cell, so the potential gradient is smaller",
+      "Increasing the current in the wire",
+      "Using a driver cell of larger emf"
+    ],
+    "answer": 1,
+    "explanation": "A potentiometer is more sensitive when its potential gradient (volts per metre) is smaller, because a given small voltage then corresponds to a longer, more easily measured length."
+  },
+  {
+    "subject": "physics",
+    "topic": "Current Electricity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "An ideal ammeter and an ideal voltmeter have resistances respectively",
+    "options": [
+      "zero and infinite",
+      "infinite and zero",
+      "zero and zero",
+      "infinite and infinite"
+    ],
+    "answer": 0,
+    "explanation": "An ammeter goes in series and should add no resistance; a voltmeter goes in parallel and should draw no current."
+  },
+  {
+    "subject": "physics",
+    "topic": "Current Electricity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "By mistake a student connects a voltmeter in series with a lamp and a battery. Which result is expected?",
+    "options": [
+      "The lamp glows normally, and the voltmeter reads zero",
+      "The lamp glows normally, and the voltmeter reads the lamp's voltage",
+      "The voltmeter burns out at once because a large current flows through it",
+      "The lamp hardly glows, and the voltmeter reads nearly the battery voltage"
+    ],
+    "answer": 3,
+    "explanation": "The voltmeter's very high resistance makes the current tiny, so the lamp hardly glows and almost no voltage drops across it. Nearly all the battery voltage appears across the voltmeter itself."
+  },
+  {
+    "subject": "physics",
+    "topic": "Current Electricity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The dimensional formula of electrical resistance is",
+    "options": [
+      "$[\\mathrm{ML^{2}T^{-3}A^{-1}}]$",
+      "$[\\mathrm{ML^{2}T^{-2}A^{-2}}]$",
+      "$[\\mathrm{ML^{2}T^{-3}A^{-2}}]$",
+      "$[\\mathrm{M^{-1}L^{-2}T^{3}A^{2}}]$"
+    ],
+    "answer": 2,
+    "explanation": "$R = \\frac{V}{I}$ and $V = \\frac{P}{I}$ has dimensions $[\\mathrm{ML^2T^{-3}A^{-1}}]$, so $R$ has $[\\mathrm{ML^2T^{-3}A^{-2}}]$. The last option is that of conductance."
+  },
+  {
+    "subject": "physics",
+    "topic": "Current Electricity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In a house, appliances are connected in parallel. As more appliances are switched on,",
+    "options": [
+      "the total resistance rises and the current drawn falls",
+      "the total resistance rises and the current drawn rises",
+      "the total resistance falls and the current drawn from the mains rises",
+      "the voltage across each appliance falls to share the mains voltage"
+    ],
+    "answer": 2,
+    "explanation": "Each added parallel path lowers the combined resistance, so at the fixed mains voltage the total current $\\frac{V}{R}$ increases. Each appliance still gets the full mains voltage."
+  },
+  {
+    "subject": "physics",
+    "topic": "Current Electricity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two wires of the same metal and the same length, one with twice the diameter of the other, are connected in series to a battery. The heat produced per second in the thinner wire is",
+    "options": [
+      "twice that in the thicker wire",
+      "four times that in the thicker wire",
+      "one quarter of that in the thicker wire",
+      "equal to that in the thicker wire"
+    ],
+    "answer": 1,
+    "explanation": "$R \\propto \\frac{1}{d^2}$, so the thinner wire has four times the resistance. In series the current is the same, and $P = I^2R$ is four times larger in it."
+  }
+]

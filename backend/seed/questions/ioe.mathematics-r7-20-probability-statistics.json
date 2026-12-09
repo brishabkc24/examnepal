@@ -1,0 +1,1442 @@
+[
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Every observation of a data set with mean $\\bar{x}$ is first multiplied by $k$ and then increased by $c$. The mean of the new data is",
+    "options": [
+      "$k\\bar{x}$",
+      "$\\bar{x} + c$",
+      "$k(\\bar{x} + c)$",
+      "$k\\bar{x} + c$"
+    ],
+    "answer": 3,
+    "explanation": "The mean follows any linear change of the data: if $y_i = kx_i + c$, then $\\bar{y} = k\\bar{x} + c$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Every value in a data set is divided by $4$. The variance of the new values is what fraction of the original variance?",
+    "options": [
+      "$\\frac{1}{4}$",
+      "$\\frac{1}{2}$",
+      "$\\frac{1}{8}$",
+      "$\\frac{1}{16}$"
+    ],
+    "answer": 3,
+    "explanation": "Dividing by $4$ multiplies every deviation by $\\frac{1}{4}$, so each squared deviation, and the variance, is multiplied by $\\left(\\frac{1}{4}\\right)^2 = \\frac{1}{16}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The observations $x_1, x_2, \\ldots, x_n$ have standard deviation $s$. The standard deviation of $5 - 2x_1, 5 - 2x_2, \\ldots, 5 - 2x_n$ is",
+    "options": [
+      "$2s$",
+      "$-2s$",
+      "$4s$",
+      "$5 - 2s$"
+    ],
+    "answer": 0,
+    "explanation": "The shift $5$ has no effect and the factor $-2$ scales the standard deviation by $|-2| = 2$, giving $2s$. A standard deviation is never negative."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A set of $12$ readings turns out to have every reading equal to $7.5$. Its variance is",
+    "options": [
+      "$0$",
+      "$7.5$",
+      "$56.25$",
+      "$1$"
+    ],
+    "answer": 0,
+    "explanation": "Every deviation from the mean $7.5$ is zero, so the sum of squared deviations, and hence the variance, is $0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The mean of $20$ observations is $15$. A $21$st observation equal to $15$ is added to the set. The mean of the $21$ observations",
+    "options": [
+      "remains $15$",
+      "increases",
+      "decreases",
+      "becomes $15.75$"
+    ],
+    "answer": 0,
+    "explanation": "The new total is $20 \\times 15 + 15 = 315$, and $\\frac{315}{21} = 15$: a value equal to the mean leaves the mean unchanged."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Regarded as a function of the number $a$, the sum $\\sum_{i=1}^{n} (x_i - a)^2$ takes its least value when $a$ is the",
+    "options": [
+      "median of the $x_i$",
+      "mode of the $x_i$",
+      "arithmetic mean of the $x_i$",
+      "geometric mean of the $x_i$"
+    ],
+    "answer": 2,
+    "explanation": "The sum is a quadratic in $a$; its derivative $-2\\sum (x_i - a)$ vanishes at $a = \\frac{1}{n}\\sum x_i = \\bar{x}$, and that is a minimum."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Regarded as a function of the number $a$, the sum of absolute deviations $\\sum_{i=1}^{n} |x_i - a|$ is smallest when $a$ is the",
+    "options": [
+      "arithmetic mean of the $x_i$",
+      "mode of the $x_i$",
+      "average of the largest and smallest $x_i$",
+      "median of the $x_i$"
+    ],
+    "answer": 3,
+    "explanation": "Moving $a$ towards the side holding more observations always lowers the sum, so the least value occurs where half the data lie on each side, that is, at the median."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For two positive numbers, the geometric mean (GM) is related to their arithmetic mean (AM) and harmonic mean (HM) by",
+    "options": [
+      "$\\text{GM} = \\frac{\\text{AM} + \\text{HM}}{2}$",
+      "$\\text{GM} = \\text{AM} \\times \\text{HM}$",
+      "$\\text{GM} = \\sqrt{\\text{AM} \\times \\text{HM}}$",
+      "$\\text{GM} = \\frac{2\\,\\text{AM}\\,\\text{HM}}{\\text{AM} + \\text{HM}}$"
+    ],
+    "answer": 2,
+    "explanation": "For $a, b > 0$: $\\text{AM} \\times \\text{HM} = \\frac{a + b}{2} \\cdot \\frac{2ab}{a + b} = ab = \\text{GM}^2$, so $\\text{GM} = \\sqrt{\\text{AM} \\times \\text{HM}}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In a unimodal distribution with a long tail on the left (negatively skewed), the three averages usually stand in the order",
+    "options": [
+      "Mode $<$ Median $<$ Mean",
+      "Mean $<$ Median $<$ Mode",
+      "Median $<$ Mean $<$ Mode",
+      "Mean $=$ Median $=$ Mode"
+    ],
+    "answer": 1,
+    "explanation": "The few very small values in the left tail pull the mean down most, the median less, and the mode (at the peak) not at all, so Mean $<$ Median $<$ Mode."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In a moderately skewed frequency distribution the mean is $40$ and the median is $37$. The distribution is",
+    "options": [
+      "negatively skewed",
+      "positively skewed",
+      "symmetric",
+      "rectangular (uniform)"
+    ],
+    "answer": 1,
+    "explanation": "The mean lies to the right of the median, which happens when the long tail is on the right; so the distribution is positively skewed (mode $\\approx 3(37) - 2(40) = 31$)."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For a perfectly symmetric unimodal distribution, Karl Pearson's coefficient of skewness $\\frac{\\text{Mean} - \\text{Mode}}{\\sigma}$ equals",
+    "options": [
+      "$1$",
+      "$-1$",
+      "$0$",
+      "$3$"
+    ],
+    "answer": 2,
+    "explanation": "In a symmetric unimodal distribution the mean, median and mode coincide, so the numerator $\\text{Mean} - \\text{Mode}$ is $0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The coefficient of variation of a data set with mean $\\bar{x}$ and standard deviation $\\sigma$ is defined as",
+    "options": [
+      "$\\frac{\\sigma}{\\bar{x}} \\times 100\\%$",
+      "$\\frac{\\bar{x}}{\\sigma} \\times 100\\%$",
+      "$\\frac{\\sigma^2}{\\bar{x}} \\times 100\\%$",
+      "$\\frac{\\sigma}{\\bar{x}^2} \\times 100\\%$"
+    ],
+    "answer": 0,
+    "explanation": "The coefficient of variation compares spread with level: it is the standard deviation expressed as a percentage of the mean, $\\frac{\\sigma}{\\bar{x}} \\times 100\\%$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The daily outputs of two machines have coefficients of variation $12\\%$ (machine P) and $20\\%$ (machine Q). Which statement is correct?",
+    "options": [
+      "Machine Q is the more consistent",
+      "Both are equally consistent",
+      "Machine Q must have the larger mean output",
+      "Machine P is the more consistent"
+    ],
+    "answer": 3,
+    "explanation": "A smaller coefficient of variation means less relative spread, so the series with $12\\%$ (machine P) is the more consistent. The CV alone says nothing about which mean is larger."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For a bivariate data set the correlation coefficient is $r = -0.9$. The scatter diagram shows points that",
+    "options": [
+      "lie close to a straight line sloping upwards",
+      "are scattered with no pattern",
+      "lie exactly on a horizontal line",
+      "lie close to a straight line sloping downwards"
+    ],
+    "answer": 3,
+    "explanation": "A negative $r$ means $y$ tends to fall as $x$ rises, and $|r| = 0.9$ close to $1$ means the points cluster tightly about a line, so the line slopes downwards."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For two variables $X$ and $Y$, the correlation coefficient comes out as $r = 0$. What can be concluded?",
+    "options": [
+      "There is no linear relationship between $X$ and $Y$",
+      "$X$ and $Y$ must be independent",
+      "$Y$ is a decreasing function of $X$",
+      "The two regression lines coincide"
+    ],
+    "answer": 0,
+    "explanation": "$r$ measures only linear association, so $r = 0$ rules out a linear relation; the variables may still be related non-linearly (for example $Y = X^2$ with $X$ symmetric about $0$)."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The correlation coefficient between $x$ and $y$ is $0.7$. The fraction of the variance of $y$ that is accounted for by its linear regression on $x$ is",
+    "options": [
+      "$0.7$",
+      "$0.51$",
+      "$0.49$",
+      "$0.84$"
+    ],
+    "answer": 2,
+    "explanation": "The coefficient of determination is $r^2 = 0.7^2 = 0.49$: the linear regression on $x$ explains $49\\%$ of the variance of $y$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about the correlation coefficient $r$ is true?",
+    "options": [
+      "It changes when a constant is added to every value of one variable",
+      "It does not change under a change of origin, nor under a change of scale by positive factors",
+      "It is multiplied by $k$ when one variable is multiplied by $k > 0$",
+      "It has the same units as the product of the two variables"
+    ],
+    "answer": 1,
+    "explanation": "$r = \\frac{\\mathrm{Cov}(X, Y)}{\\sigma_X \\sigma_Y}$: shifts cancel in deviations, and positive scale factors cancel between numerator and denominator, so $r$ is a pure number unaffected by such changes."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The regression coefficients $b_{yx}$ (of $y$ on $x$) and $b_{xy}$ (of $x$ on $y$) are related to the correlation coefficient $r$ by",
+    "options": [
+      "$r^2 = b_{yx}\\,b_{xy}$",
+      "$r = b_{yx} + b_{xy}$",
+      "$r = \\frac{b_{yx}}{b_{xy}}$",
+      "$r^2 = \\frac{b_{yx}}{b_{xy}}$"
+    ],
+    "answer": 0,
+    "explanation": "$b_{yx} = r\\frac{\\sigma_y}{\\sigma_x}$ and $b_{xy} = r\\frac{\\sigma_x}{\\sigma_y}$; multiplying them cancels the $\\sigma$'s and leaves $r^2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For a bivariate data set, $b_{yx} = 1.6$ and $b_{xy} = 0.4$. The correlation coefficient is",
+    "options": [
+      "$0.8$",
+      "$0.64$",
+      "$-0.8$",
+      "$2$"
+    ],
+    "answer": 0,
+    "explanation": "$r^2 = b_{yx}b_{xy} = 1.6 \\times 0.4 = 0.64$, so $|r| = 0.8$; $r$ has the same sign as the (positive) regression coefficients, so $r = 0.8$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Which one of the following pairs can NOT be the two regression coefficients $(b_{yx}, b_{xy})$ of the same bivariate data?",
+    "options": [
+      "$0.5$ and $1.2$",
+      "$-0.4$ and $-1.5$",
+      "$2$ and $0.3$",
+      "$1.5$ and $0.8$"
+    ],
+    "answer": 3,
+    "explanation": "The product of the two regression coefficients is $r^2 \\le 1$. Here $1.5 \\times 0.8 = 1.2 > 1$, which is impossible; the other products are $0.6$ each."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The correlation coefficient $r$ and the two regression coefficients $b_{yx}$, $b_{xy}$ of a data set always",
+    "options": [
+      "have opposite signs",
+      "satisfy $r = b_{yx} + b_{xy}$",
+      "have the same sign",
+      "satisfy $|r| > |b_{yx}|$"
+    ],
+    "answer": 2,
+    "explanation": "All three equal $\\mathrm{Cov}(x, y)$ divided by a positive quantity ($\\sigma_x\\sigma_y$, $\\sigma_x^2$, $\\sigma_y^2$), so they share the sign of the covariance."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The regression line of $y$ on $x$ and the regression line of $x$ on $y$ always pass through the point",
+    "options": [
+      "$(0, 0)$",
+      "$(\\sigma_x, \\sigma_y)$",
+      "$(\\bar{x}, \\bar{y})$",
+      "$(b_{xy}, b_{yx})$"
+    ],
+    "answer": 2,
+    "explanation": "Both lines have the form $y - \\bar{y} = b(x - \\bar{x})$ or $x - \\bar{x} = b'(y - \\bar{y})$, so both are satisfied by $x = \\bar{x}$, $y = \\bar{y}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "When the correlation between two variables is perfect, that is $r = \\pm 1$, the two lines of regression",
+    "options": [
+      "are perpendicular",
+      "are parallel and distinct",
+      "always pass through the origin",
+      "coincide"
+    ],
+    "answer": 3,
+    "explanation": "With $r = \\pm 1$ all points lie on one straight line, and both regression lines are that line, so they coincide."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "As the absolute value $|r|$ of the correlation coefficient increases from $0$ to $1$, the acute angle between the two lines of regression",
+    "options": [
+      "increases from $0^\\circ$ to $90^\\circ$",
+      "decreases from $90^\\circ$ to $0^\\circ$",
+      "stays equal to $90^\\circ$",
+      "stays equal to $45^\\circ$"
+    ],
+    "answer": 1,
+    "explanation": "$\\tan\\theta = \\frac{1 - r^2}{|r|} \\cdot \\frac{\\sigma_x\\sigma_y}{\\sigma_x^2 + \\sigma_y^2}$ falls as $|r|$ grows: the lines are perpendicular at $r = 0$ and coincide at $|r| = 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two variables happen to have equal standard deviations, $\\sigma_x = \\sigma_y$. Then the regression coefficients $b_{yx}$ and $b_{xy}$",
+    "options": [
+      "are both equal to $r$",
+      "are $r$ and $\\frac{1}{r}$",
+      "are both equal to $r^2$",
+      "have product $1$"
+    ],
+    "answer": 0,
+    "explanation": "$b_{yx} = r\\frac{\\sigma_y}{\\sigma_x}$ and $b_{xy} = r\\frac{\\sigma_x}{\\sigma_y}$; with $\\sigma_x = \\sigma_y$ the ratios are $1$, so both coefficients equal $r$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For a data set the regression line of $y$ on $x$ is $y = 0.5x + 3$ and that of $x$ on $y$ is $x = 0.8y + 1$. The correlation coefficient is",
+    "options": [
+      "$0.4$",
+      "$-\\frac{\\sqrt{10}}{5}$",
+      "$\\frac{\\sqrt{10}}{5}$",
+      "$0.65$"
+    ],
+    "answer": 2,
+    "explanation": "$b_{yx} = 0.5$ and $b_{xy} = 0.8$, so $r^2 = 0.4$ and $r = \\sqrt{0.4} = \\frac{\\sqrt{10}}{5}$, positive because both coefficients are positive."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which of these averages is least disturbed when one observation in a data set is replaced by a very large outlier?",
+    "options": [
+      "The median",
+      "The arithmetic mean",
+      "The mid-range (average of the largest and smallest values)",
+      "The root mean square"
+    ],
+    "answer": 0,
+    "explanation": "The median depends only on the middle position of the ordered data, so one extreme value barely moves it, while the other three use the actual size of every (or the extreme) value."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The median of a grouped frequency distribution can be read off a graph as the $x$-coordinate of the point where",
+    "options": [
+      "the histogram is tallest",
+      "the frequency polygon meets the $x$-axis",
+      "the less-than ogive and the more-than ogive intersect",
+      "the less-than ogive reaches the total frequency $N$"
+    ],
+    "answer": 2,
+    "explanation": "At the intersection the number of observations below equals the number above, each being $\\frac{N}{2}$, which is exactly the median."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The mode of a grouped frequency distribution is usually located graphically by means of",
+    "options": [
+      "an ogive",
+      "a pie chart",
+      "a scatter diagram",
+      "a histogram"
+    ],
+    "answer": 3,
+    "explanation": "The modal class is the tallest rectangle of the histogram, and the mode is found by joining the corners of that rectangle with its neighbours."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Each observation in a data set is increased by $10$. Which of the following is left unchanged?",
+    "options": [
+      "The standard deviation",
+      "The mean",
+      "The median",
+      "The mode"
+    ],
+    "answer": 0,
+    "explanation": "Adding $10$ shifts every average by $10$, but all deviations $x_i - \\bar{x}$ stay the same, so the standard deviation does not change."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Each observation in a set of positive data is doubled. Which of the following is left unchanged?",
+    "options": [
+      "The standard deviation",
+      "The coefficient of variation",
+      "The variance",
+      "The mean deviation about the mean"
+    ],
+    "answer": 1,
+    "explanation": "Doubling multiplies both $\\sigma$ and $\\bar{x}$ by $2$, so $\\frac{\\sigma}{\\bar{x}}$ is unchanged, while $\\sigma$ and the mean deviation double and the variance becomes four times as large."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A data set has a positive mean and its values are not all equal. If the same positive constant is added to every value, the coefficient of variation",
+    "options": [
+      "increases",
+      "decreases",
+      "stays the same",
+      "becomes zero"
+    ],
+    "answer": 1,
+    "explanation": "$\\sigma$ is unchanged by the shift while the mean grows, so $\\frac{\\sigma}{\\bar{x}}$ becomes smaller but stays positive."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For $n$ observations with mean $\\bar{x}$, the variance can be computed as",
+    "options": [
+      "$\\frac{1}{n}\\sum x_i^2 + \\bar{x}^2$",
+      "$\\bar{x}^2 - \\frac{1}{n}\\sum x_i^2$",
+      "$\\frac{1}{n}\\sum x_i^2 - \\bar{x}^2$",
+      "$\\frac{1}{n}\\left(\\sum x_i\\right)^2 - \\bar{x}$"
+    ],
+    "answer": 2,
+    "explanation": "Expanding $\\frac{1}{n}\\sum (x_i - \\bar{x})^2 = \\frac{1}{n}\\sum x_i^2 - 2\\bar{x}^2 + \\bar{x}^2 = \\frac{1}{n}\\sum x_i^2 - \\bar{x}^2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which of the following can never be the value of the variance of a data set?",
+    "options": [
+      "$0$",
+      "$-0.5$",
+      "$0.5$",
+      "$500$"
+    ],
+    "answer": 1,
+    "explanation": "The variance is an average of squares, so it is never negative; it can be $0$ (all values equal) or any positive number."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The variance of the first $n$ natural numbers $1, 2, \\ldots, n$ is",
+    "options": [
+      "$\\frac{n^2 + 1}{12}$",
+      "$\\frac{(n + 1)(2n + 1)}{6}$",
+      "$\\frac{n^2 - 1}{12}$",
+      "$\\frac{n + 1}{2}$"
+    ],
+    "answer": 2,
+    "explanation": "$\\frac{1}{n}\\sum k^2 - \\left(\\frac{n + 1}{2}\\right)^2 = \\frac{(n + 1)(2n + 1)}{6} - \\frac{(n + 1)^2}{4} = \\frac{(n + 1)(n - 1)}{12} = \\frac{n^2 - 1}{12}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The standard deviation of the two numbers $a$ and $b$ (taken as a population) is",
+    "options": [
+      "$|a - b|$",
+      "$\\frac{|a - b|}{2}$",
+      "$\\frac{(a - b)^2}{2}$",
+      "$\\frac{a + b}{2}$"
+    ],
+    "answer": 1,
+    "explanation": "The mean is $\\frac{a + b}{2}$ and each number is $\\frac{|a - b|}{2}$ away from it, so the variance is $\\frac{(a - b)^2}{4}$ and the SD is $\\frac{|a - b|}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For every data set, the mean deviation about the mean (MD) and the standard deviation $\\sigma$ satisfy",
+    "options": [
+      "$\\text{MD} \\ge \\sigma$",
+      "$\\text{MD} = \\sigma$",
+      "$\\text{MD} \\le \\sigma$",
+      "$\\text{MD} = \\sigma^2$"
+    ],
+    "answer": 2,
+    "explanation": "$\\sigma$ is the root-mean-square of the absolute deviations and MD is their ordinary mean; a root-mean-square is never less than the mean, so $\\text{MD} \\le \\sigma$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two groups have means $\\bar{x}_1 < \\bar{x}_2$. When the groups are pooled, the mean of the combined group",
+    "options": [
+      "lies between $\\bar{x}_1$ and $\\bar{x}_2$",
+      "always equals $\\frac{\\bar{x}_1 + \\bar{x}_2}{2}$",
+      "is greater than $\\bar{x}_2$",
+      "is closer to the mean of the smaller group"
+    ],
+    "answer": 0,
+    "explanation": "The combined mean $\\frac{n_1\\bar{x}_1 + n_2\\bar{x}_2}{n_1 + n_2}$ is a weighted average of the two means, so it lies between them and is pulled towards the larger group."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "When a histogram is drawn for a frequency table whose classes have unequal widths, the height of each rectangle should be proportional to",
+    "options": [
+      "the frequency",
+      "the cumulative frequency",
+      "the frequency divided by the class width",
+      "the class width"
+    ],
+    "answer": 2,
+    "explanation": "In a histogram the area of a rectangle shows the frequency, so with unequal widths the height must be the frequency density, frequency $\\div$ class width."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If one of the observations of a data set of non-negative numbers is $0$, the geometric mean of the data set is",
+    "options": [
+      "equal to the arithmetic mean",
+      "equal to $1$",
+      "the smallest non-zero observation",
+      "$0$"
+    ],
+    "answer": 3,
+    "explanation": "The geometric mean is $\\left(x_1 x_2 \\cdots x_n\\right)^{1/n}$, and one zero factor makes the product, hence the GM, equal to $0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which of the following statements about the mode is true?",
+    "options": [
+      "A data set can have more than one mode",
+      "Every data set has exactly one mode",
+      "The mode always lies between the mean and the median",
+      "The mode is always one of the quartiles"
+    ],
+    "answer": 0,
+    "explanation": "The mode is the most frequent value; if two or more values tie for the highest frequency the data are bimodal or multimodal."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The values $y_i$ are obtained from $x_i$ by $y_i = ax_i + b$ where $a < 0$ and the $x_i$ are not all equal. The correlation coefficient between $x$ and $y$ is",
+    "options": [
+      "$1$",
+      "$a$",
+      "$0$",
+      "$-1$"
+    ],
+    "answer": 3,
+    "explanation": "All points $(x_i, y_i)$ lie on one straight line of negative slope, so the correlation is perfect and negative: $r = \\frac{a}{|a|} = -1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Spearman's rank correlation coefficient for $n$ pairs of ranks with rank differences $d_i$ (no tied ranks) is",
+    "options": [
+      "$1 - \\frac{6\\sum d_i}{n(n^2 - 1)}$",
+      "$1 + \\frac{6\\sum d_i^2}{n(n^2 - 1)}$",
+      "$1 - \\frac{6\\sum d_i^2}{n^2(n - 1)}$",
+      "$1 - \\frac{6\\sum d_i^2}{n(n^2 - 1)}$"
+    ],
+    "answer": 3,
+    "explanation": "Spearman's formula is $\\rho = 1 - \\frac{6\\sum d_i^2}{n(n^2 - 1)}$; it uses squared rank differences (the plain $\\sum d_i$ is always $0$)."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In terms of the correlation coefficient $r$ and the standard deviations $\\sigma_x$, $\\sigma_y$, the regression coefficient of $y$ on $x$ is",
+    "options": [
+      "$r\\frac{\\sigma_x}{\\sigma_y}$",
+      "$r\\frac{\\sigma_y}{\\sigma_x}$",
+      "$\\frac{\\sigma_y}{\\sigma_x}$",
+      "$\\frac{r}{\\sigma_x\\sigma_y}$"
+    ],
+    "answer": 1,
+    "explanation": "$b_{yx} = \\frac{\\mathrm{Cov}(x, y)}{\\sigma_x^2} = \\frac{r\\sigma_x\\sigma_y}{\\sigma_x^2} = r\\frac{\\sigma_y}{\\sigma_x}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For two variables, $\\mathrm{Var}(X) = 9$, $\\mathrm{Var}(Y) = 16$ and $\\mathrm{Var}(X + Y) = 37$. The correlation coefficient between $X$ and $Y$ is",
+    "options": [
+      "$0.5$",
+      "$0.25$",
+      "$0.75$",
+      "$0$"
+    ],
+    "answer": 0,
+    "explanation": "$\\mathrm{Var}(X + Y) = \\mathrm{Var}(X) + \\mathrm{Var}(Y) + 2\\,\\mathrm{Cov}(X, Y)$ gives $37 = 25 + 2\\,\\mathrm{Cov}$, so $\\mathrm{Cov} = 6$ and $r = \\frac{6}{3 \\times 4} = 0.5$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For every event $A$ of a sample space, the probability $P(A)$ satisfies",
+    "options": [
+      "$0 < P(A) < 1$",
+      "$0 \\le P(A) \\le 1$",
+      "$-1 \\le P(A) \\le 1$",
+      "$P(A) \\ge 1$"
+    ],
+    "answer": 1,
+    "explanation": "By the axioms of probability $P(A) \\ge 0$ and $P(A) \\le P(S) = 1$; the end values $0$ and $1$ are allowed (impossible and sure events)."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The odds against an event $A$ are $5 : 3$. Then $P(A)$ is",
+    "options": [
+      "$\\frac{5}{8}$",
+      "$\\frac{3}{8}$",
+      "$\\frac{3}{5}$",
+      "$\\frac{5}{3}$"
+    ],
+    "answer": 1,
+    "explanation": "Odds against $5 : 3$ mean $5$ unfavourable chances to $3$ favourable ones, so $P(A) = \\frac{3}{3 + 5} = \\frac{3}{8}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "$A$ and $B$ are mutually exclusive events with $P(A) > 0$ and $P(B) > 0$. Which statement is true?",
+    "options": [
+      "$A$ and $B$ must be independent",
+      "$A$ and $B$ cannot be independent",
+      "$P(A \\cap B) = P(A)P(B)$",
+      "$P(A \\cup B) = 1$"
+    ],
+    "answer": 1,
+    "explanation": "Mutually exclusive means $P(A \\cap B) = 0$, but $P(A)P(B) > 0$; so $P(A \\cap B) \\ne P(A)P(B)$ and the events are dependent."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "If $A$ and $B$ are independent events, then their complements $A'$ and $B'$ are",
+    "options": [
+      "mutually exclusive",
+      "also independent",
+      "exhaustive",
+      "dependent unless $P(A) = P(B)$"
+    ],
+    "answer": 1,
+    "explanation": "$P(A' \\cap B') = 1 - P(A \\cup B) = 1 - P(A) - P(B) + P(A)P(B) = (1 - P(A))(1 - P(B)) = P(A')P(B')$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "If $A$ and $B$ are mutually exclusive and exhaustive events, then $P(A \\cup B)$ and $P(A \\cap B)$ are respectively",
+    "options": [
+      "$1$ and $0$",
+      "$0$ and $1$",
+      "$1$ and $1$",
+      "$0$ and $0$"
+    ],
+    "answer": 0,
+    "explanation": "Exhaustive means $A \\cup B$ is the whole sample space, so its probability is $1$; mutually exclusive means $A \\cap B$ is empty, so its probability is $0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If event $A$ is a subset of event $B$ ($A \\subseteq B$), which of these must hold?",
+    "options": [
+      "$P(A) \\le P(B)$",
+      "$P(A) \\ge P(B)$",
+      "$P(A \\cap B) = P(B)$",
+      "$P(A \\cup B) = P(A)$"
+    ],
+    "answer": 0,
+    "explanation": "$B$ is the disjoint union of $A$ and $B \\cap A'$, so $P(B) = P(A) + P(B \\cap A') \\ge P(A)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Two events have $P(A) = 0.7$ and $P(B) = 0.6$. The smallest value that $P(A \\cap B)$ can possibly take is",
+    "options": [
+      "$0.42$",
+      "$0$",
+      "$0.6$",
+      "$0.3$"
+    ],
+    "answer": 3,
+    "explanation": "$P(A \\cap B) = P(A) + P(B) - P(A \\cup B) \\ge 0.7 + 0.6 - 1 = 0.3$, and this is reached when $A \\cup B$ is the whole sample space."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Two events have $P(A) = 0.3$ and $P(B) = 0.5$. The set of all possible values of $P(A \\cup B)$ is",
+    "options": [
+      "$[0.3, 0.8]$",
+      "$[0.5, 0.8]$",
+      "$[0.5, 1]$",
+      "$[0.15, 0.8]$"
+    ],
+    "answer": 1,
+    "explanation": "$P(A \\cup B) \\ge \\max(0.3, 0.5) = 0.5$ (when $A \\subseteq B$) and $P(A \\cup B) \\le 0.3 + 0.5 = 0.8$ (when they are disjoint); every value in between can occur."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For events $A$ and $B$ of positive probability, it is known that $P(A \\mid B) = P(A)$. Then it follows that",
+    "options": [
+      "$P(B \\mid A) = P(B)$",
+      "$A$ and $B$ are mutually exclusive",
+      "$P(A \\cap B) = 0$",
+      "$P(A) = P(B)$"
+    ],
+    "answer": 0,
+    "explanation": "$P(A \\mid B) = P(A)$ means $P(A \\cap B) = P(A)P(B)$, i.e. $A$ and $B$ are independent; dividing by $P(A)$ gives $P(B \\mid A) = P(B)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "$A$ and $B$ are mutually exclusive events and $P(B) > 0$. The conditional probability $P(A \\mid B)$ is",
+    "options": [
+      "$P(A)$",
+      "$1$",
+      "$0$",
+      "$\\frac{P(A)}{P(B)}$"
+    ],
+    "answer": 2,
+    "explanation": "$P(A \\mid B) = \\frac{P(A \\cap B)}{P(B)}$ and $A \\cap B$ is empty, so the value is $0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Events satisfy $B \\subseteq A$ and $P(B) > 0$. The conditional probability $P(A \\mid B)$ equals",
+    "options": [
+      "$P(A)$",
+      "$1$",
+      "$\\frac{P(B)}{P(A)}$",
+      "$0$"
+    ],
+    "answer": 1,
+    "explanation": "Since $B \\subseteq A$, $A \\cap B = B$, so $P(A \\mid B) = \\frac{P(B)}{P(B)} = 1$: once $B$ has happened, $A$ has certainly happened."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which one of the following numbers can NOT be the probability of an event?",
+    "options": [
+      "$0$",
+      "$\\frac{6}{7}$",
+      "$1$",
+      "$\\frac{7}{6}$"
+    ],
+    "answer": 3,
+    "explanation": "A probability must lie in $[0, 1]$; $\\frac{7}{6} > 1$, while $0$, $\\frac{6}{7}$ and $1$ are all allowed."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A sample space has exactly three outcomes $a$, $b$, $c$. Which assignment of probabilities $\\big(P(a), P(b), P(c)\\big)$ is valid?",
+    "options": [
+      "$(0.5, 0.3, 0.2)$",
+      "$(0.6, 0.5, -0.1)$",
+      "$(0.4, 0.4, 0.4)$",
+      "$(0.3, 0.3, 0.3)$"
+    ],
+    "answer": 0,
+    "explanation": "A valid assignment needs every value non-negative and the total $1$. Only $(0.5, 0.3, 0.2)$ does both; the others contain a negative value or add to $1.2$ or $0.9$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For three events $A$, $B$, $C$, the probability $P(A \\cup B \\cup C)$ equals",
+    "options": [
+      "$\\sum P(A) - \\sum P(A \\cap B) - P(A \\cap B \\cap C)$",
+      "$\\sum P(A) - P(A \\cap B \\cap C)$",
+      "$\\sum P(A) - \\sum P(A \\cap B) + P(A \\cap B \\cap C)$",
+      "$\\sum P(A) + \\sum P(A \\cap B) - P(A \\cap B \\cap C)$"
+    ],
+    "answer": 2,
+    "explanation": "By inclusion-exclusion the single probabilities are added, the pairwise overlaps (counted twice) subtracted, and the triple overlap (then counted zero times) added back."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For any two events $A$ and $B$, the probability $P(A \\cap B')$ that $A$ happens but $B$ does not is",
+    "options": [
+      "$P(A) - P(B)$",
+      "$P(A)\\,P(B')$",
+      "$P(A) - P(A \\cap B)$",
+      "$1 - P(A \\cap B)$"
+    ],
+    "answer": 2,
+    "explanation": "$A$ splits into the disjoint parts $A \\cap B$ and $A \\cap B'$, so $P(A \\cap B') = P(A) - P(A \\cap B)$. The product $P(A)P(B')$ is right only for independent events."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For two events $A$ and $B$, the probability that at most one of them occurs is",
+    "options": [
+      "$1 - P(A \\cup B)$",
+      "$P(A) + P(B) - 2P(A \\cap B)$",
+      "$P(A') P(B')$",
+      "$1 - P(A \\cap B)$"
+    ],
+    "answer": 3,
+    "explanation": "At most one fails only when both occur, so the event is the complement of $A \\cap B$ and has probability $1 - P(A \\cap B)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For any two events, the probability that neither $A$ nor $B$ occurs, $P(A' \\cap B')$, equals",
+    "options": [
+      "$1 - P(A \\cap B)$",
+      "$1 - P(A \\cup B)$",
+      "$1 - P(A) - P(B)$",
+      "$P(A') + P(B')$"
+    ],
+    "answer": 1,
+    "explanation": "By De Morgan's law $A' \\cap B' = (A \\cup B)'$, so its probability is $1 - P(A \\cup B)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In Bayes' theorem for $P(E_i \\mid A)$, the events $E_1, E_2, \\ldots, E_n$ are required to be",
+    "options": [
+      "independent of one another",
+      "equally likely",
+      "mutually exclusive and exhaustive, each with positive probability",
+      "independent of the event $A$"
+    ],
+    "answer": 2,
+    "explanation": "Bayes' theorem rests on the law of total probability, which needs $E_1, \\ldots, E_n$ to partition the sample space: disjoint, covering it, and each of positive probability."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $E_1, E_2, \\ldots, E_n$ partition the sample space and each $P(E_i) > 0$, then for any event $A$ the theorem of total probability gives $P(A) =$",
+    "options": [
+      "$\\sum_{i=1}^{n} P(A \\mid E_i)$",
+      "$\\sum_{i=1}^{n} P(E_i \\mid A)$",
+      "$\\sum_{i=1}^{n} P(E_i)\\,P(A \\mid E_i)$",
+      "$\\prod_{i=1}^{n} P(E_i)\\,P(A \\mid E_i)$"
+    ],
+    "answer": 2,
+    "explanation": "$A$ is the disjoint union of the pieces $A \\cap E_i$, and $P(A \\cap E_i) = P(E_i)P(A \\mid E_i)$; adding them gives the formula."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For a binomial distribution with $0 < p < 1$, which statement about its mean and variance is always true?",
+    "options": [
+      "The variance is less than the mean",
+      "The variance equals the mean",
+      "The variance is greater than the mean",
+      "The variance is twice the mean"
+    ],
+    "answer": 0,
+    "explanation": "Mean $= np$ and variance $= npq$ with $0 < q < 1$, so the variance is a proper fraction $q$ of the mean."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Which of the following can NOT be the mean and variance of a binomial distribution?",
+    "options": [
+      "mean $4$, variance $3$",
+      "mean $4$, variance $5$",
+      "mean $6$, variance $2$",
+      "mean $5$, variance $2.5$"
+    ],
+    "answer": 1,
+    "explanation": "Variance $\\div$ mean $= q$ must lie in $(0, 1)$. For mean $4$, variance $5$ we would need $q = 1.25$; the others give $q = \\frac{3}{4}$ ($n = 16$), $\\frac{1}{3}$ ($n = 9$) and $\\frac{1}{2}$ ($n = 10$)."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The binomial distribution $B(n, p)$ is symmetric about its mean exactly when",
+    "options": [
+      "$p = \\frac{1}{n}$",
+      "$n$ is even",
+      "$p < \\frac{1}{2}$",
+      "$p = \\frac{1}{2}$"
+    ],
+    "answer": 3,
+    "explanation": "$P(X = r) = \\binom{n}{r}p^r q^{n - r}$ equals $P(X = n - r) = \\binom{n}{r}p^{n - r}q^r$ for every $r$ only when $p = q$, that is $p = \\frac{1}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For a binomial variate $X$ with $n$ trials and success probability $p$, the probability $P(X = n)$ that every trial is a success is",
+    "options": [
+      "$np$",
+      "$1 - (1 - p)^n$",
+      "$p^n$",
+      "$(1 - p)^n$"
+    ],
+    "answer": 2,
+    "explanation": "All $n$ independent trials must succeed, each with probability $p$, so $P(X = n) = \\binom{n}{n}p^n q^0 = p^n$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In which situation is the number $X$ described NOT a binomial random variable?",
+    "options": [
+      "$X$ = number of hearts among $5$ cards drawn without replacement from a pack",
+      "$X$ = number of heads in $10$ tosses of a coin",
+      "$X$ = number of sixes in $8$ rolls of a die",
+      "$X$ = number of defectives among $20$ items drawn with replacement from a lot"
+    ],
+    "answer": 0,
+    "explanation": "Drawing without replacement changes the chance of a heart from draw to draw, so the trials are not independent with a constant $p$; the other three meet all binomial conditions."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A random variable $X$ has $P(X = x) = kx$ for $x = 1, 2, 3, 4$ and $0$ otherwise. The constant $k$ is",
+    "options": [
+      "$\\frac{1}{4}$",
+      "$\\frac{1}{10}$",
+      "$10$",
+      "$\\frac{1}{24}$"
+    ],
+    "answer": 1,
+    "explanation": "The probabilities must add to $1$: $k(1 + 2 + 3 + 4) = 10k = 1$, so $k = \\frac{1}{10}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A random variable $X$ has expectation $E(X) = 3$. The expectation of $2X - 5$ is",
+    "options": [
+      "$6$",
+      "$1$",
+      "$-5$",
+      "$11$"
+    ],
+    "answer": 1,
+    "explanation": "Expectation is linear: $E(2X - 5) = 2E(X) - 5 = 6 - 5 = 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A random variable $X$ has variance $2$. The variance of $3 - 2X$ is",
+    "options": [
+      "$-4$",
+      "$-1$",
+      "$4$",
+      "$8$"
+    ],
+    "answer": 3,
+    "explanation": "$\\mathrm{Var}(aX + b) = a^2\\,\\mathrm{Var}(X)$, so $\\mathrm{Var}(3 - 2X) = (-2)^2 \\times 2 = 8$; the constant $3$ has no effect."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A random variable has $E(X) = 2$ and $E(X^2) = 7$. Its standard deviation is",
+    "options": [
+      "$3$",
+      "$\\sqrt{5}$",
+      "$\\sqrt{11}$",
+      "$\\sqrt{3}$"
+    ],
+    "answer": 3,
+    "explanation": "$\\mathrm{Var}(X) = E(X^2) - [E(X)]^2 = 7 - 4 = 3$, so the standard deviation is $\\sqrt{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Independent events $A_1, A_2, \\ldots, A_n$ have probabilities $p_1, p_2, \\ldots, p_n$. The probability that at least one of them occurs is",
+    "options": [
+      "$p_1 + p_2 + \\cdots + p_n$",
+      "$p_1 p_2 \\cdots p_n$",
+      "$1 - p_1 p_2 \\cdots p_n$",
+      "$1 - (1 - p_1)(1 - p_2)\\cdots(1 - p_n)$"
+    ],
+    "answer": 3,
+    "explanation": "None occurring has probability $\\prod (1 - p_i)$ by independence, and at least one occurring is its complement."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Two events $A$ and $B$ of a sample space $S$ are called exhaustive when",
+    "options": [
+      "$A \\cup B = S$",
+      "$A \\cap B = \\emptyset$",
+      "$P(A) = P(B)$",
+      "$P(A \\cap B) = P(A)P(B)$"
+    ],
+    "answer": 0,
+    "explanation": "Exhaustive events together cover every outcome, so their union is the whole sample space; $A \\cap B = \\emptyset$ is the condition for mutually exclusive events instead."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Three events $A$, $B$, $C$ are known to be pairwise independent. Which statement is correct?",
+    "options": [
+      "They must be mutually independent",
+      "They must be mutually exclusive",
+      "They need not be mutually independent",
+      "$P(A \\cap B \\cap C)$ must be $0$"
+    ],
+    "answer": 2,
+    "explanation": "Mutual independence also needs $P(A \\cap B \\cap C) = P(A)P(B)P(C)$, which pairwise independence does not guarantee."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Two fair coins are tossed. Let $A$ = 'first coin shows head', $B$ = 'second coin shows head' and $C$ = 'both coins show the same face'. The events $A$, $B$, $C$ are",
+    "options": [
+      "mutually independent",
+      "pairwise mutually exclusive",
+      "pairwise independent but not mutually independent",
+      "dependent in every pair"
+    ],
+    "answer": 2,
+    "explanation": "Each event has probability $\\frac{1}{2}$ and each pair meets in one outcome (probability $\\frac{1}{4}$), so pairs are independent; but $P(A \\cap B \\cap C) = \\frac{1}{4} \\ne \\frac{1}{8}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Events $A$ and $B$ have $P(A) = 0.4$, $P(B) = 0.5$ and $P(A \\cap B) = 0.2$. Then $A$ and $B$ are",
+    "options": [
+      "mutually exclusive but not independent",
+      "both independent and mutually exclusive",
+      "independent but not mutually exclusive",
+      "neither independent nor mutually exclusive"
+    ],
+    "answer": 2,
+    "explanation": "$P(A)P(B) = 0.4 \\times 0.5 = 0.2 = P(A \\cap B)$, so they are independent; $P(A \\cap B) \\ne 0$, so they are not mutually exclusive."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "An event $A$ has $P(A) = 0$. Which statement is true?",
+    "options": [
+      "$A$ is independent of no event",
+      "$A$ is independent only of itself",
+      "$A$ is independent only of its complement",
+      "$A$ is independent of every event"
+    ],
+    "answer": 3,
+    "explanation": "For any $B$, $0 \\le P(A \\cap B) \\le P(A) = 0$, so $P(A \\cap B) = 0 = P(A)P(B)$ and the independence condition holds."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "An event $A$ is independent of itself exactly when",
+    "options": [
+      "$P(A)$ is $0$ or $1$",
+      "$P(A) = \\frac{1}{2}$",
+      "$A$ is any event",
+      "$A$ is never independent of itself"
+    ],
+    "answer": 0,
+    "explanation": "Independence of $A$ with itself needs $P(A \\cap A) = P(A)^2$, i.e. $P(A) = P(A)^2$, whose solutions are $P(A) = 0$ and $P(A) = 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $A$ and $B$ are independent, then $P(A \\cup B)$ can be written as",
+    "options": [
+      "$P(A) + P(B)$",
+      "$1 - P(A')P(B')$",
+      "$P(A)P(B)$",
+      "$1 - P(A)P(B)$"
+    ],
+    "answer": 1,
+    "explanation": "$A \\cup B$ is the complement of $A' \\cap B'$, and $A'$, $B'$ are independent too, so $P(A \\cup B) = 1 - P(A')P(B')$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A point is picked at random inside a square of side $2$. The probability that it lies inside the circle inscribed in the square is",
+    "options": [
+      "$\\frac{\\pi}{2}$",
+      "$\\frac{\\pi}{4}$",
+      "$\\frac{1}{4}$",
+      "$\\frac{\\pi}{8}$"
+    ],
+    "answer": 1,
+    "explanation": "Geometric probability is a ratio of areas: the circle has radius $1$ and area $\\pi$, the square has area $4$, so the probability is $\\frac{\\pi}{4}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A real number $x$ is chosen at random from the interval $[0, 3]$. The probability that $x^2 - 3x + 2 < 0$ is",
+    "options": [
+      "$\\frac{2}{3}$",
+      "$\\frac{1}{2}$",
+      "$\\frac{1}{6}$",
+      "$\\frac{1}{3}$"
+    ],
+    "answer": 3,
+    "explanation": "$x^2 - 3x + 2 = (x - 1)(x - 2) < 0$ for $1 < x < 2$, an interval of length $1$ inside $[0, 3]$ of length $3$; the probability is $\\frac{1}{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A point is chosen at random inside a circle of radius $R$. The probability that it is nearer to the centre than to the circumference is",
+    "options": [
+      "$\\frac{1}{4}$",
+      "$\\frac{1}{2}$",
+      "$\\frac{1}{\\sqrt{2}}$",
+      "$\\frac{3}{4}$"
+    ],
+    "answer": 0,
+    "explanation": "A point at distance $d$ from the centre is nearer the centre when $d < R - d$, i.e. $d < \\frac{R}{2}$; that disc has area $\\frac{\\pi R^2}{4}$, a quarter of the whole."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For events $A$ and $B$ with $P(B) > 0$, the conditional probability $P(A' \\mid B)$ equals",
+    "options": [
+      "$1 - P(A \\mid B)$",
+      "$1 - P(A)$",
+      "$P(A \\mid B')$",
+      "$1 - P(B \\mid A)$"
+    ],
+    "answer": 0,
+    "explanation": "Given $B$, the events $A$ and $A'$ split $B$ into two disjoint parts, so $P(A \\mid B) + P(A' \\mid B) = \\frac{P(B)}{P(B)} = 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For events $A$ and $B$ with $P(A) > 0$, the multiplication theorem states that $P(A \\cap B) =$",
+    "options": [
+      "$P(A)\\,P(A \\mid B)$",
+      "$P(B)\\,P(B \\mid A)$",
+      "$P(A) + P(B \\mid A)$",
+      "$P(A)\\,P(B \\mid A)$"
+    ],
+    "answer": 3,
+    "explanation": "From the definition $P(B \\mid A) = \\frac{P(A \\cap B)}{P(A)}$, multiplying by $P(A)$ gives $P(A \\cap B) = P(A)P(B \\mid A)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For an event $A$, the odds in favour of $A$ are equal to the odds against $A$. Then $P(A)$ is",
+    "options": [
+      "$1$",
+      "$\\frac{1}{2}$",
+      "$0$",
+      "$\\frac{1}{4}$"
+    ],
+    "answer": 1,
+    "explanation": "Equal odds mean $P(A) : P(A') = 1 : 1$, so $P(A) = P(A') = \\frac{1}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which of the following inequalities holds for every pair of events $A$ and $B$?",
+    "options": [
+      "$P(A \\cup B) \\ge P(A) + P(B)$",
+      "$P(A \\cap B) \\ge P(A) + P(B)$",
+      "$P(A \\cup B) \\le P(A) + P(B)$",
+      "$P(A \\cap B) \\ge P(A)P(B)$"
+    ],
+    "answer": 2,
+    "explanation": "$P(A \\cup B) = P(A) + P(B) - P(A \\cap B)$ and $P(A \\cap B) \\ge 0$, so the union never exceeds the sum (Boole's inequality)."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Three mutually exclusive and exhaustive events have probabilities $\\frac{1 + k}{4}$, $\\frac{1 - k}{4}$ and $\\frac{1}{2}$. The set of all possible values of $k$ is",
+    "options": [
+      "$0 \\le k \\le 1$",
+      "$-1 \\le k \\le 1$",
+      "$-1 \\le k \\le 3$",
+      "all real $k$"
+    ],
+    "answer": 1,
+    "explanation": "They already add to $1$, so each must just lie in $[0, 1]$: $\\frac{1 + k}{4} \\ge 0$ gives $k \\ge -1$ and $\\frac{1 - k}{4} \\ge 0$ gives $k \\le 1$; both are then at most $\\frac{1}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "$X$ is the number of heads in $6$ tosses of a fair coin. The value of $k$ for which $P(X = k)$ is largest is",
+    "options": [
+      "$6$",
+      "$2$",
+      "$0$",
+      "$3$"
+    ],
+    "answer": 3,
+    "explanation": "$P(X = k) = \\binom{6}{k}\\left(\\frac{1}{2}\\right)^6$ is largest where $\\binom{6}{k}$ is largest, at the middle value $k = 3$ ($\\binom{6}{3} = 20$)."
+  }
+]

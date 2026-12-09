@@ -1,0 +1,1442 @@
+[
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A block on a horizontal spring is pulled aside 2 cm and released, and then pulled aside 4 cm and released. Compared with the first run, the time period in the second run is",
+    "options": [
+      "the same",
+      "twice as long",
+      "$\\sqrt{2}$ times as long",
+      "half as long"
+    ],
+    "answer": 0,
+    "explanation": "For a spring oscillator $T = 2\\pi\\sqrt{\\frac{m}{k}}$, which contains no amplitude, so the period does not change when the amplitude is doubled."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The mass hung on a spring is doubled and the spring is replaced by one with half the spring constant. The new period of vertical oscillation is",
+    "options": [
+      "the same as the old period",
+      "$\\sqrt{2}$ times the old period",
+      "4 times the old period",
+      "2 times the old period"
+    ],
+    "answer": 3,
+    "explanation": "$T \\propto \\sqrt{\\frac{m}{k}}$, and $\\frac{m}{k}$ becomes $\\frac{2m}{k/2} = 4\\frac{m}{k}$, so $T$ becomes $\\sqrt{4} = 2$ times."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A pendulum clock that keeps correct time on the ground is placed in a lift that is moving upward at a constant speed. The clock",
+    "options": [
+      "keeps correct time",
+      "gains time",
+      "loses time",
+      "stops"
+    ],
+    "answer": 0,
+    "explanation": "At constant velocity the lift has no acceleration, so the effective $g$ is unchanged and $T = 2\\pi\\sqrt{\\frac{l}{g}}$ stays the same."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In a simple harmonic motion the amplitude is doubled and the frequency is halved. The maximum speed of the particle",
+    "options": [
+      "stays the same",
+      "is halved",
+      "is doubled",
+      "becomes four times"
+    ],
+    "answer": 0,
+    "explanation": "$v_{max} = A\\omega$; doubling $A$ and halving $\\omega$ leaves the product $A\\omega$ unchanged."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Particles P and Q oscillate in simple harmonic motion. P has twice the amplitude of Q, but Q swings with twice the frequency of P. The ratio of the greatest acceleration of P to that of Q is",
+    "options": [
+      "1 : 2",
+      "1 : 4",
+      "2 : 1",
+      "1 : 1"
+    ],
+    "answer": 0,
+    "explanation": "$a_{max} = A\\omega^2$: P gives $2A\\omega^2$ and Q gives $A(2\\omega)^2 = 4A\\omega^2$, so the ratio is $1 : 2$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which one of these statements about a body moving in simple harmonic motion is INCORRECT?",
+    "options": [
+      "Its acceleration is greatest where its speed is greatest",
+      "Its speed is greatest where the restoring force is zero",
+      "Its potential energy is greatest at the turning points",
+      "Its acceleration is greatest where its kinetic energy is zero"
+    ],
+    "answer": 0,
+    "explanation": "The acceleration $-\\omega^2 x$ is greatest at the turning points, where the speed is zero; at the centre the speed is greatest and the acceleration is zero."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The amplitude of a spring-block oscillator is doubled while the spring and the block stay the same. Its total mechanical energy becomes",
+    "options": [
+      "twice",
+      "eight times",
+      "four times",
+      "the same"
+    ],
+    "answer": 2,
+    "explanation": "$E = \\frac{1}{2}kA^2$, so doubling $A$ makes the energy $2^2 = 4$ times."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A body starts moving from the centre of its simple harmonic path at $t = 0$. If its period is $T$, the earliest moment at which its energy is shared equally between kinetic and potential forms is",
+    "options": [
+      "$\\frac{T}{4}$",
+      "$\\frac{T}{8}$",
+      "$\\frac{T}{6}$",
+      "$\\frac{T}{12}$"
+    ],
+    "answer": 1,
+    "explanation": "Equal shares need $x = \\frac{A}{\\sqrt{2}}$, so $\\sin\\omega t = \\frac{1}{\\sqrt{2}}$, $\\omega t = \\frac{\\pi}{4}$ and $t = \\frac{\\pi/4}{2\\pi/T} = \\frac{T}{8}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "An oscillator moves in simple harmonic motion of amplitude $A$. Its speed has dropped to half its top speed when its distance from the centre is",
+    "options": [
+      "$\\frac{A}{\\sqrt{2}}$",
+      "$\\frac{3}{4}A$",
+      "$\\frac{A}{2}$",
+      "$\\frac{\\sqrt{3}}{2}A$"
+    ],
+    "answer": 3,
+    "explanation": "$v = \\omega\\sqrt{A^2 - x^2} = \\frac{A\\omega}{2}$ gives $A^2 - x^2 = \\frac{A^2}{4}$, so $x = \\frac{\\sqrt{3}}{2}A$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For a block oscillating on a spring, which quantity reaches its greatest size at the same instants as the displacement does?",
+    "options": [
+      "The momentum",
+      "The kinetic energy",
+      "The speed",
+      "The restoring force"
+    ],
+    "answer": 3,
+    "explanation": "The restoring force $-kx$ is largest in size at the turning points, where the displacement is largest; speed, momentum and kinetic energy are all zero there."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For a particle with displacement $x = A\\sin\\omega t$, which statement about its velocity is correct?",
+    "options": [
+      "It is in phase with the displacement",
+      "It is opposite in phase to the displacement",
+      "It lags behind the displacement by $\\frac{\\pi}{2}$",
+      "It leads the displacement by $\\frac{\\pi}{2}$"
+    ],
+    "answer": 3,
+    "explanation": "$v = A\\omega\\cos\\omega t = A\\omega\\sin\\left(\\omega t + \\frac{\\pi}{2}\\right)$, so the velocity is ahead of the displacement by $\\frac{\\pi}{2}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student plots the acceleration of a body in simple harmonic motion against its displacement. The graph is",
+    "options": [
+      "an ellipse centred on the origin",
+      "a straight line through the origin with a positive slope",
+      "a parabola with its vertex at the origin",
+      "a straight line through the origin with a negative slope"
+    ],
+    "answer": 3,
+    "explanation": "$a = -\\omega^2 x$ is a linear relation with no constant term and slope $-\\omega^2$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For a simple harmonic oscillator, a graph of kinetic energy (vertical axis) against displacement (horizontal axis) is",
+    "options": [
+      "an inverted parabola, highest at the centre and zero at the turning points",
+      "a straight line falling from the centre to the turning points",
+      "an upright parabola, zero at the centre and highest at the turning points",
+      "a horizontal line, since total energy is constant"
+    ],
+    "answer": 0,
+    "explanation": "$K = \\frac{1}{2}k(A^2 - x^2)$ is a downward-opening parabola: $\\frac{1}{2}kA^2$ at $x = 0$ and zero at $x = \\pm A$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The graph of the potential energy of a simple harmonic oscillator against its displacement is",
+    "options": [
+      "a parabola with its highest point at the mean position",
+      "a horizontal straight line",
+      "a straight line rising from the mean position",
+      "a parabola with its lowest point at the mean position"
+    ],
+    "answer": 3,
+    "explanation": "$U = \\frac{1}{2}kx^2$ is a parabola that is zero at $x = 0$ and rises equally on both sides."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The dimensions of the force constant $k$ of a spring are",
+    "options": [
+      "$[\\mathrm{M\\,T^{-2}}]$",
+      "$[\\mathrm{M\\,L^{2}\\,T^{-2}}]$",
+      "$[\\mathrm{M\\,L\\,T^{-2}}]$",
+      "$[\\mathrm{M\\,L^{-1}\\,T^{-2}}]$"
+    ],
+    "answer": 0,
+    "explanation": "$k = \\frac{F}{x}$, so its dimensions are $\\frac{[\\mathrm{M\\,L\\,T^{-2}}]}{[\\mathrm{L}]} = [\\mathrm{M\\,T^{-2}}]$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A uniform spring of stiffness $k$ is divided into two parts whose lengths are in the ratio 1 : 2. The stiffness of the shorter part is",
+    "options": [
+      "$2k$",
+      "$\\frac{k}{3}$",
+      "$\\frac{3k}{2}$",
+      "$3k$"
+    ],
+    "answer": 3,
+    "explanation": "Stiffness is inversely proportional to the length of a uniform spring; the shorter part is $\\frac{1}{3}$ of the length, so its stiffness is $3k$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two identical springs carry the same block, first joined end to end (series) and then side by side (parallel). The ratio of the period in series to the period in parallel is",
+    "options": [
+      "$\\sqrt{2}$",
+      "2",
+      "4",
+      "$\\frac{1}{2}$"
+    ],
+    "answer": 1,
+    "explanation": "Series gives $\\frac{k}{2}$ and parallel gives $2k$; $\\frac{T_s}{T_p} = \\sqrt{\\frac{2k}{k/2}} = \\sqrt{4} = 2$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The length of a simple pendulum is increased by 21%. Its period increases by",
+    "options": [
+      "21%",
+      "10%",
+      "11%",
+      "42%"
+    ],
+    "answer": 1,
+    "explanation": "$T \\propto \\sqrt{l}$, so the new period is $\\sqrt{1.21} = 1.1$ times the old one, an increase of exactly 10%."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A small bead slides without friction to and fro near the bottom of a smooth spherical bowl. If a bowl with four times the radius is used, the period of these small oscillations",
+    "options": [
+      "becomes four times",
+      "doubles",
+      "is halved",
+      "does not change"
+    ],
+    "answer": 1,
+    "explanation": "The bead moves like a pendulum of length equal to the bowl's radius $R$, so $T = 2\\pi\\sqrt{\\frac{R}{g}}$ and four times $R$ gives twice $T$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which of these displacement-time relations does NOT describe simple harmonic motion?",
+    "options": [
+      "$y = \\sin\\omega t - \\cos\\omega t$",
+      "$y = \\sin\\omega t + \\cos 2\\omega t$",
+      "$y = 3\\sin\\omega t + 4\\cos\\omega t$",
+      "$y = 5\\cos 3\\omega t$"
+    ],
+    "answer": 1,
+    "explanation": "$\\sin\\omega t - \\cos\\omega t = \\sqrt{2}\\sin(\\omega t - \\frac{\\pi}{4})$ and $3\\sin\\omega t + 4\\cos\\omega t = 5\\sin(\\omega t + 37^\\circ)$ are single-frequency oscillations, as is $5\\cos 3\\omega t$, but $\\sin\\omega t + \\cos 2\\omega t$ mixes two frequencies and is not simple harmonic."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The bob of a simple pendulum is a hollow metal sphere full of water. Water slowly leaks out through a small hole at its bottom while it swings. As the sphere empties, the period",
+    "options": [
+      "keeps decreasing",
+      "keeps increasing",
+      "first increases and then decreases back to its first value",
+      "stays the same throughout"
+    ],
+    "answer": 2,
+    "explanation": "As water drains, the centre of mass of the bob first moves down, lengthening the effective pendulum, then moves back up to the centre of the sphere once it is empty, so $T$ rises and then returns."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The steel bob of a simple pendulum is replaced by a lead bob of the same size but twice the mass. The period of small oscillations",
+    "options": [
+      "is halved",
+      "becomes $\\sqrt{2}$ times",
+      "does not change",
+      "doubles"
+    ],
+    "answer": 2,
+    "explanation": "$T = 2\\pi\\sqrt{\\frac{l}{g}}$ contains no mass, so changing the mass of the bob has no effect."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The length of a simple pendulum is made four times its original value. Its frequency becomes",
+    "options": [
+      "half the original value",
+      "four times the original value",
+      "one quarter of the original value",
+      "twice the original value"
+    ],
+    "answer": 0,
+    "explanation": "$f = \\frac{1}{2\\pi}\\sqrt{\\frac{g}{l}}$, so $f \\propto \\frac{1}{\\sqrt{l}}$ and becomes $\\frac{1}{\\sqrt{4}} = \\frac{1}{2}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A particle in simple harmonic motion has period $T$. The shortest time it takes to go from the mean position to half the amplitude is",
+    "options": [
+      "$\\frac{T}{4}$",
+      "$\\frac{T}{12}$",
+      "$\\frac{T}{8}$",
+      "$\\frac{T}{6}$"
+    ],
+    "answer": 1,
+    "explanation": "$\\frac{A}{2} = A\\sin\\omega t$ gives $\\omega t = \\frac{\\pi}{6}$, so $t = \\frac{\\pi/6}{2\\pi/T} = \\frac{T}{12}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A pendulum swings in air and its swings slowly die out. Which statement about these damped oscillations is correct?",
+    "options": [
+      "The period falls with time while the amplitude stays the same",
+      "The frequency rises steadily until the motion stops",
+      "The total energy stays constant while the amplitude falls",
+      "The amplitude falls with time while the period stays nearly the same"
+    ],
+    "answer": 3,
+    "explanation": "Air resistance takes energy away, so the amplitude decays (roughly exponentially), but for light damping the period is almost the natural period."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A system with natural frequency $f_0$ is driven by a periodic force of adjustable frequency $f$. The amplitude of the forced oscillation is largest when",
+    "options": [
+      "$f$ is much smaller than $f_0$",
+      "$f$ equals $f_0$",
+      "$f$ equals $2f_0$",
+      "$f$ is much larger than $f_0$"
+    ],
+    "answer": 1,
+    "explanation": "This is resonance: energy is fed in most effectively when the driving frequency matches the natural frequency."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For a body to move in simple harmonic motion, the net force on it must be",
+    "options": [
+      "proportional to its displacement from the mean position and directed towards that position",
+      "proportional to its velocity and opposite to it",
+      "proportional to its displacement and directed away from the mean position",
+      "constant in size and directed towards the mean position"
+    ],
+    "answer": 0,
+    "explanation": "Simple harmonic motion needs a restoring force $F = -kx$: proportional to displacement and always pointing back to the mean position."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A block hung from a light spring stretches it by $x_0$ when it is at rest. If the block is pulled down a little and released, its period of vertical oscillation is",
+    "options": [
+      "$2\\pi\\sqrt{\\frac{g}{x_0}}$",
+      "$2\\pi\\sqrt{\\frac{2x_0}{g}}$",
+      "$\\pi\\sqrt{\\frac{x_0}{g}}$",
+      "$2\\pi\\sqrt{\\frac{x_0}{g}}$"
+    ],
+    "answer": 3,
+    "explanation": "At rest $kx_0 = mg$, so $\\frac{m}{k} = \\frac{x_0}{g}$ and $T = 2\\pi\\sqrt{\\frac{m}{k}} = 2\\pi\\sqrt{\\frac{x_0}{g}}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Water in a U-tube is pushed down on one side and released, so it oscillates. If the total length of the water column in the tube is doubled, the period becomes",
+    "options": [
+      "$\\sqrt{2}$ times",
+      "$\\frac{1}{\\sqrt{2}}$ times",
+      "2 times",
+      "unchanged"
+    ],
+    "answer": 0,
+    "explanation": "For a liquid column of total length $L$, $T = 2\\pi\\sqrt{\\frac{L}{2g}}$, so doubling $L$ multiplies $T$ by $\\sqrt{2}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A body in simple harmonic motion is at its positive extreme position. At this instant its velocity and acceleration are",
+    "options": [
+      "greatest, and zero",
+      "greatest, and greatest in size pointing away from the mean position",
+      "zero, and zero",
+      "zero, and greatest in size pointing towards the mean position"
+    ],
+    "answer": 3,
+    "explanation": "At $x = +A$ the body momentarily stops, while $a = -\\omega^2 A$ is at its largest size and points back towards $x = 0$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Young's modulus has the same dimensions as",
+    "options": [
+      "energy",
+      "force",
+      "pressure",
+      "surface tension"
+    ],
+    "answer": 2,
+    "explanation": "Young's modulus is stress divided by a dimensionless strain, so it has the dimensions of stress, $[\\mathrm{M\\,L^{-1}\\,T^{-2}}]$, the same as pressure."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A steel wire is replaced by another steel wire of the same thickness but twice the length, and the same load is hung on it. Its Young's modulus",
+    "options": [
+      "becomes four times",
+      "doubles",
+      "stays the same",
+      "is halved"
+    ],
+    "answer": 2,
+    "explanation": "The extension doubles, but Young's modulus is a property of the material, not of the wire's size, so it does not change."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A copper wire carries a load. It is replaced by a copper wire of the same length but twice the radius, carrying the same load. The extension becomes",
+    "options": [
+      "the same as before",
+      "one quarter of the old value",
+      "twice the old value",
+      "half the old value"
+    ],
+    "answer": 1,
+    "explanation": "$\\Delta l = \\frac{FL}{\\pi r^2 Y}$, so doubling $r$ makes the area four times and the extension $\\frac{1}{4}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Wire A has length $L$ and radius $r$; wire B, of the same metal, has length $2L$ and radius $2r$. When equal loads hang on them, the ratio of the extension of A to that of B is",
+    "options": [
+      "4 : 1",
+      "2 : 1",
+      "1 : 2",
+      "1 : 1"
+    ],
+    "answer": 1,
+    "explanation": "$\\Delta l \\propto \\frac{L}{r^2}$: A gives $\\frac{L}{r^2}$ and B gives $\\frac{2L}{4r^2} = \\frac{L}{2r^2}$, so the ratio is $2 : 1$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In physics, which of these is the more elastic and why?",
+    "options": [
+      "Steel, because it has the smaller Young's modulus",
+      "Rubber, because it has the larger Young's modulus",
+      "Steel, because it has the larger Young's modulus",
+      "Rubber, because it stretches more for the same force"
+    ],
+    "answer": 2,
+    "explanation": "Elasticity is measured by the modulus: steel needs far more stress for the same strain, so it has the larger $Y$ and is the more elastic."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Within the elastic limit, the stress in a stretched wire is doubled. The elastic energy stored per unit volume becomes",
+    "options": [
+      "the same",
+      "twice",
+      "four times",
+      "half"
+    ],
+    "answer": 2,
+    "explanation": "Energy per unit volume is $\\frac{1}{2} \\times \\text{stress} \\times \\text{strain} = \\frac{\\text{stress}^2}{2Y}$, so doubling the stress makes it four times."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "On the stress-strain graph of a metal wire, the slope of the straight-line part gives",
+    "options": [
+      "Poisson's ratio",
+      "Young's modulus",
+      "the breaking stress",
+      "the elastic energy per unit volume"
+    ],
+    "answer": 1,
+    "explanation": "In the region where Hooke's law holds, $\\frac{\\text{stress}}{\\text{strain}} = Y$, which is the slope of the line."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "On one stress-strain graph (stress on the vertical axis), the straight-line parts for wires P and Q pass through the origin, and the line for P makes a larger angle with the strain axis. It follows that",
+    "options": [
+      "P will break at a smaller stress",
+      "P has the larger Young's modulus",
+      "Q has the larger Young's modulus",
+      "both have the same Young's modulus"
+    ],
+    "answer": 1,
+    "explanation": "The slope stress/strain is Young's modulus; the steeper line for P means P needs more stress for the same strain, so $Y_P > Y_Q$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The SI unit of Poisson's ratio is",
+    "options": [
+      "$\\mathrm{N\\,m^{-1}}$",
+      "none, as it is a pure number",
+      "$\\mathrm{N\\,m^{-2}}$",
+      "$\\mathrm{m^{-1}}$"
+    ],
+    "answer": 1,
+    "explanation": "Poisson's ratio is lateral strain divided by longitudinal strain, a ratio of two dimensionless strains, so it has no unit."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "An ideal gas is compressed slowly at constant temperature while at pressure $P$. Its bulk modulus is",
+    "options": [
+      "$\\frac{P}{\\gamma}$",
+      "$\\frac{1}{P}$",
+      "$\\gamma P$",
+      "$P$"
+    ],
+    "answer": 3,
+    "explanation": "For $PV = $ constant, $dP = -\\frac{P}{V}dV$, so $B = -V\\frac{dP}{dV} = P$. ($\\gamma P$ is the adiabatic value.)"
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "When a long wire is twisted about its own axis, the elastic modulus that decides how much it twists is",
+    "options": [
+      "Young's modulus",
+      "the modulus of rigidity",
+      "Poisson's ratio",
+      "the bulk modulus"
+    ],
+    "answer": 1,
+    "explanation": "Twisting shears each thin layer of the wire relative to the next without changing its volume, so it is governed by the modulus of rigidity."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A wire breaks under a certain load. Another wire of the same material and length but twice the radius would break under a load",
+    "options": [
+      "twice as large",
+      "half as large",
+      "the same",
+      "four times as large"
+    ],
+    "answer": 3,
+    "explanation": "Breaking stress is fixed by the material, so the breaking load $=$ breaking stress $\\times \\pi r^2$ grows four times when $r$ doubles."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A uniform rod hangs vertically from a fixed support and stretches under its own weight. If a rod of the same material and thickness but twice the length is hung the same way, its extension is",
+    "options": [
+      "four times as large",
+      "twice as large",
+      "eight times as large",
+      "the same"
+    ],
+    "answer": 0,
+    "explanation": "The extension under self-weight is $\\frac{\\rho g L^2}{2Y}$, which depends on $L^2$, so doubling $L$ makes it four times."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Old railway bridges are declared unsafe after many years of use mainly because",
+    "options": [
+      "their metal loses strength after a very large number of repeated loadings (elastic fatigue)",
+      "the density of steel decreases with time",
+      "steel becomes perfectly plastic at normal temperatures",
+      "their Young's modulus becomes infinite"
+    ],
+    "answer": 0,
+    "explanation": "Countless cycles of loading and unloading weaken the metal; this elastic fatigue lowers the stress it can safely bear."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Hooke's law, that stress is proportional to strain, holds",
+    "options": [
+      "up to the proportional limit",
+      "only for liquids and gases",
+      "up to the breaking point",
+      "only beyond the yield point"
+    ],
+    "answer": 0,
+    "explanation": "Stress and strain stay in direct proportion only up to the proportional limit; beyond it the graph curves."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A rubber band is stretched lengthwise. Its thickness",
+    "options": [
+      "decreases",
+      "stays exactly the same",
+      "increases",
+      "first increases and then decreases"
+    ],
+    "answer": 0,
+    "explanation": "A stretched body narrows sideways; the ratio of this lateral strain to the lengthwise strain is Poisson's ratio."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Within the elastic limit, the load on a wire is doubled. The elastic potential energy stored in the wire becomes",
+    "options": [
+      "twice",
+      "eight times",
+      "the same",
+      "four times"
+    ],
+    "answer": 3,
+    "explanation": "Stored energy $= \\frac{1}{2}F\\Delta l$ and $\\Delta l \\propto F$, so the energy grows as $F^2$: four times."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A metal rod is fixed rigidly between two walls and heated so that it cannot expand. If a rod of the same metal and thickness but twice the length is used with the same temperature rise, the thermal stress in it",
+    "options": [
+      "doubles",
+      "is halved",
+      "is the same",
+      "becomes four times"
+    ],
+    "answer": 2,
+    "explanation": "Thermal stress $= Y\\alpha\\Delta\\theta$, which does not contain the length (or the area), so it does not change."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "When a wire of a certain material is stretched, its volume does not change at all. Its Poisson's ratio is",
+    "options": [
+      "0.5",
+      "1",
+      "0.25",
+      "0"
+    ],
+    "answer": 0,
+    "explanation": "For small strains $\\frac{\\Delta V}{V} = \\frac{\\Delta l}{l}(1 - 2\\sigma)$, which is zero only when $\\sigma = 0.5$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A wire behaves like a spring of force constant $k = \\frac{YA}{L}$. If a wire of the same material and thickness but twice the length is used, its force constant",
+    "options": [
+      "doubles",
+      "stays the same",
+      "is halved",
+      "becomes four times"
+    ],
+    "answer": 2,
+    "explanation": "$k = \\frac{YA}{L}$ falls as $L$ rises, so doubling $L$ halves $k$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A wire is cut into two equal halves. The load needed to break one half, compared with the load needed to break the whole wire, is",
+    "options": [
+      "twice",
+      "the same",
+      "four times",
+      "half"
+    ],
+    "answer": 1,
+    "explanation": "Breaking load $=$ breaking stress $\\times$ area; cutting the wire shortens it but keeps the same material and area, so the breaking load is unchanged."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Strain is",
+    "options": [
+      "measured in newtons per square metre",
+      "a pure number with no unit",
+      "measured in metres",
+      "measured in joules"
+    ],
+    "answer": 1,
+    "explanation": "Strain is a change in a length or volume divided by the original length or volume, so its units cancel."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which of these is NOT a unit of stress?",
+    "options": [
+      "$\\mathrm{Pa}$",
+      "$\\mathrm{J\\,m^{-3}}$",
+      "$\\mathrm{N\\,m^{-1}}$",
+      "$\\mathrm{dyne\\,cm^{-2}}$"
+    ],
+    "answer": 2,
+    "explanation": "Stress is force per unit area; $\\mathrm{J\\,m^{-3}} = \\mathrm{N\\,m\\,m^{-3}} = \\mathrm{N\\,m^{-2}}$ also qualifies, but $\\mathrm{N\\,m^{-1}}$ is force per unit length."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A hollow shaft and a solid shaft are made of the same metal and have the same length and the same mass. Which statement is correct?",
+    "options": [
+      "The solid shaft resists twisting more strongly",
+      "The hollow shaft resists twisting more strongly",
+      "Both resist twisting equally because their masses are equal",
+      "The hollow shaft has a smaller modulus of rigidity"
+    ],
+    "answer": 1,
+    "explanation": "For the same amount of metal, the hollow shaft places it farther from the axis, which gives a larger torque per unit twist; the modulus of rigidity itself is the same."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Equal stresses are applied to a rubber strip and a steel strip. The rubber stretches much more because",
+    "options": [
+      "rubber is less dense than steel",
+      "rubber has a larger density",
+      "rubber has a much larger Young's modulus",
+      "rubber has a much smaller Young's modulus"
+    ],
+    "answer": 3,
+    "explanation": "Strain $= \\frac{\\text{stress}}{Y}$; for the same stress the material with the smaller $Y$ (rubber) shows the larger strain."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For most metals, as the temperature rises the Young's modulus",
+    "options": [
+      "decreases",
+      "stays exactly the same",
+      "first decreases and then increases",
+      "increases"
+    ],
+    "answer": 0,
+    "explanation": "Heating weakens the interatomic bonds, so the same stress produces more strain and $Y$ falls."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Two wires of the same metal carry equal loads. Wire A is twice as long as wire B and has twice its diameter. The ratio of the elastic energy stored per unit volume in A to that in B is",
+    "options": [
+      "1 : 8",
+      "1 : 4",
+      "1 : 16",
+      "1 : 2"
+    ],
+    "answer": 2,
+    "explanation": "A has four times the area, so its stress is $\\frac{1}{4}$ of B's; energy per unit volume $= \\frac{\\text{stress}^2}{2Y}$ gives $\\left(\\frac{1}{4}\\right)^2 = \\frac{1}{16}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A solid rubber ball is lowered deeper and deeper into the sea. Its volume",
+    "options": [
+      "decreases, and its density decreases",
+      "stays the same, and its density increases",
+      "decreases, and its density increases",
+      "increases, and its density decreases"
+    ],
+    "answer": 2,
+    "explanation": "The water pressure rises with depth, so the ball is compressed ($\\Delta V = -\\frac{V\\Delta P}{B}$); the same mass in a smaller volume gives a larger density."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "On its stress-strain graph, a material shows a long region of plastic deformation between its elastic limit and its breaking point. The material is",
+    "options": [
+      "ductile",
+      "perfectly elastic",
+      "perfectly rigid",
+      "brittle"
+    ],
+    "answer": 0,
+    "explanation": "A long plastic region means it can be drawn out a lot before breaking, which is what ductile means; a brittle material breaks soon after its elastic limit."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A metal block hangs from a vertical wire. A beaker of water is then raised so that the block is completely under water, still hanging from the wire. The extension of the wire",
+    "options": [
+      "becomes zero",
+      "decreases",
+      "stays the same",
+      "increases"
+    ],
+    "answer": 1,
+    "explanation": "The upthrust of the water on the block reduces the tension in the wire, and a smaller tension gives a smaller extension."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Three vessels of different shapes, one wide, one narrow and one tapering, stand on a table and are filled with water to the same height. The pressure of the water at the base is",
+    "options": [
+      "largest in the tapering vessel",
+      "largest in the wide vessel",
+      "largest in the narrow vessel",
+      "the same in all three"
+    ],
+    "answer": 3,
+    "explanation": "Liquid pressure at a depth is $h\\rho g$, which depends only on the depth and the liquid, not on the shape of the vessel."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A diver goes from 5 m to 10 m below the surface of a lake. The absolute pressure on the diver",
+    "options": [
+      "stays the same",
+      "becomes exactly double",
+      "increases, but becomes less than double",
+      "becomes more than double"
+    ],
+    "answer": 2,
+    "explanation": "Absolute pressure is $P_0 + h\\rho g$; only the $h\\rho g$ part doubles, and the atmospheric part $P_0$ stays, so the total rises by less than a factor of two."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The buoyant force on a body fully under water depends on",
+    "options": [
+      "the density of the body only",
+      "the mass of the body only",
+      "the depth at which the body is held",
+      "the volume of the body and the density of the water"
+    ],
+    "answer": 3,
+    "explanation": "By Archimedes' principle the upthrust is the weight of fluid displaced, $V\\rho_{fluid}g$, whatever the body is made of or how deep it is."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A cube of ice floats in a glass of water filled to the brim. When the ice melts completely, the water",
+    "options": [
+      "first falls and then overflows",
+      "stays at the same level",
+      "falls below the brim",
+      "overflows"
+    ],
+    "answer": 1,
+    "explanation": "The floating ice displaces its own weight of water, and on melting it turns into exactly that volume of water, so the level does not change."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A block of ice with a small stone frozen inside it floats in a beaker of water. When the ice melts completely, the water level in the beaker",
+    "options": [
+      "rises and then returns to its first level",
+      "stays the same",
+      "rises",
+      "falls"
+    ],
+    "answer": 3,
+    "explanation": "While floating, the stone displaces water equal to its weight, which is more than its own volume; once it sinks it displaces only its volume, so the level falls."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A loaded boat sails from a freshwater river into the sea. Compared with the river, in the sea the boat",
+    "options": [
+      "floats a little higher",
+      "floats at the same level",
+      "sinks a little lower",
+      "sinks completely"
+    ],
+    "answer": 0,
+    "explanation": "The upthrust must still equal the boat's weight, and sea water is denser, so a smaller volume needs to be under water."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A wooden block floats in water with 60% of its volume submerged. If the same block and water were on a planet where gravity is twice as strong, the submerged fraction would be",
+    "options": [
+      "60%",
+      "40%",
+      "30%",
+      "100%"
+    ],
+    "answer": 0,
+    "explanation": "Floating needs $V_{sub}\\rho_w g = V\\rho_b g$; $g$ cancels, so the fraction $\\frac{\\rho_b}{\\rho_w}$ does not change."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A beaker of water with a floating block inside stands on the floor of a lift. When the lift starts accelerating upward, the fraction of the block under water",
+    "options": [
+      "decreases",
+      "becomes zero",
+      "stays the same",
+      "increases"
+    ],
+    "answer": 2,
+    "explanation": "Both the block's apparent weight and the upthrust are multiplied by the same factor $(g + a)$, so the floating fraction is unchanged."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about an ideal hydraulic lift is NOT correct?",
+    "options": [
+      "It gives out more work than is put in",
+      "It gives out a larger force than is put in",
+      "The pressure is passed on equally through the liquid",
+      "The large piston moves a smaller distance than the small piston"
+    ],
+    "answer": 0,
+    "explanation": "The force is multiplied by the area ratio, but the distance is divided by the same ratio, so the output work equals the input work at best."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Surface energy, the work done per unit area of new liquid surface, is measured in $\\mathrm{J\\,m^{-2}}$. This unit is the same as",
+    "options": [
+      "$\\mathrm{N\\,m^{-2}}$",
+      "$\\mathrm{N\\,m}$",
+      "$\\mathrm{N\\,m^{-1}}$",
+      "$\\mathrm{J\\,m^{-1}}$"
+    ],
+    "answer": 2,
+    "explanation": "$\\mathrm{J\\,m^{-2}} = \\mathrm{N\\,m\\,m^{-2}} = \\mathrm{N\\,m^{-1}}$, the unit of surface tension, so the two are numerically equal."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Water rises to a height $h$ in a clean glass capillary tube. In a similar tube of half the radius, it rises to",
+    "options": [
+      "$4h$",
+      "$h$",
+      "$2h$",
+      "$\\frac{h}{2}$"
+    ],
+    "answer": 2,
+    "explanation": "$h = \\frac{2T\\cos\\theta}{r\\rho g}$, so $h \\propto \\frac{1}{r}$ and halving $r$ doubles the rise."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Water would rise 8 cm in a certain capillary tube, but only 5 cm of the tube sticks out above the water. The water",
+    "options": [
+      "does not rise at all",
+      "flows out of the top as a small fountain",
+      "rises only 3 cm",
+      "rises to the top and stops there with a flatter meniscus, without overflowing"
+    ],
+    "answer": 3,
+    "explanation": "The water reaches the top and its meniscus becomes less curved (larger radius of curvature) so that $hR$ stays constant; it does not overflow, as that would be perpetual motion."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "When a glass capillary tube is dipped into mercury, the mercury in the tube",
+    "options": [
+      "stays at the outside level with a flat surface",
+      "is depressed below the outside level with a convex surface",
+      "rises above the outside level with a concave surface",
+      "rises above the outside level with a convex surface"
+    ],
+    "answer": 1,
+    "explanation": "Mercury does not wet glass, so its angle of contact is obtuse, $\\cos\\theta$ is negative, and the column is pushed down with a convex meniscus."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which change lowers the surface tension of water?",
+    "options": [
+      "Dissolving a little detergent in it",
+      "Cooling it from 40 °C to 20 °C",
+      "Using a wider container",
+      "Increasing the surface area of the water"
+    ],
+    "answer": 0,
+    "explanation": "Detergent molecules gather at the surface and weaken the pull between water molecules there; cooling actually raises surface tension, and the container's size has no effect."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The radius of a soap bubble is doubled. The excess pressure inside it becomes",
+    "options": [
+      "double",
+      "the same",
+      "one quarter",
+      "half"
+    ],
+    "answer": 3,
+    "explanation": "For a soap bubble $\\Delta P = \\frac{4T}{r}$, so doubling $r$ halves the excess pressure."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Two soap bubbles, one small and one large, are blown on the two ends of a tube and the tap between them is opened. What happens?",
+    "options": [
+      "Both settle at the same size",
+      "The small bubble shrinks and the large one grows",
+      "The large bubble shrinks and the small one grows",
+      "Nothing happens, as the air pressure is the same everywhere"
+    ],
+    "answer": 1,
+    "explanation": "Excess pressure $\\frac{4T}{r}$ is greater in the smaller bubble, so air flows from it into the larger one."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The work done in blowing a soap bubble of radius $r$ is $W$. The work done in blowing a bubble of radius $2r$ from the same solution is",
+    "options": [
+      "$4W$",
+      "$8W$",
+      "$16W$",
+      "$2W$"
+    ],
+    "answer": 0,
+    "explanation": "Work $= T \\times$ new area $= T \\times 2 \\times 4\\pi r^2$; doubling $r$ makes the area, and so the work, four times."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Water flows steadily through a pipe that narrows so that its diameter is halved. The speed of the water in the narrow part is",
+    "options": [
+      "twice that in the wide part",
+      "the same as in the wide part",
+      "half that in the wide part",
+      "four times that in the wide part"
+    ],
+    "answer": 3,
+    "explanation": "By continuity $A_1v_1 = A_2v_2$; halving the diameter makes the area $\\frac{1}{4}$, so the speed becomes four times."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two boats moving side by side close together in the same direction tend to be pushed towards each other. This is best explained by",
+    "options": [
+      "Pascal's law: pressure is passed on equally in all directions",
+      "Stokes' law: viscous drag pulls them together",
+      "Bernoulli's principle: the water between them moves faster and its pressure is lower",
+      "Archimedes' principle: the upthrust between them increases"
+    ],
+    "answer": 2,
+    "explanation": "The water between the boats is squeezed and speeds up, so its pressure falls below that on the outer sides, and the pressure difference pushes the boats together."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Water flows out of a small hole near the bottom of a wide open tank. If the depth of water above the hole is made four times, the speed of the outflowing water becomes",
+    "options": [
+      "four times as large",
+      "twice as large",
+      "sixteen times as large",
+      "the same"
+    ],
+    "answer": 1,
+    "explanation": "Torricelli's result $v = \\sqrt{2gh}$ gives $v \\propto \\sqrt{h}$, so four times the depth doubles the speed."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Two identical open tanks have a small hole at the same depth below the surface; one tank holds water and the other holds mercury. The speed with which the liquid comes out is",
+    "options": [
+      "greater for water, which is less dense",
+      "greater for mercury, which is denser",
+      "the same for both",
+      "zero for mercury, which is too heavy to flow"
+    ],
+    "answer": 2,
+    "explanation": "Speed of efflux is $\\sqrt{2gh}$, which does not contain the density; the larger pressure of mercury is used to speed up a larger mass."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The SI unit of the coefficient of viscosity is",
+    "options": [
+      "$\\mathrm{Pa\\,s}$",
+      "$\\mathrm{N\\,s\\,m^{-1}}$",
+      "$\\mathrm{N\\,m^{-1}}$",
+      "$\\mathrm{m^2\\,s^{-1}}$"
+    ],
+    "answer": 0,
+    "explanation": "From $F = \\eta A\\frac{dv}{dx}$, $\\eta = \\frac{F}{A}\\cdot\\frac{dx}{dv}$ has the unit $\\mathrm{N\\,m^{-2}\\,s} = \\mathrm{Pa\\,s}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A small steel ball falls through glycerine and reaches a terminal velocity. A ball of the same steel with twice the radius falling in the same glycerine has a terminal velocity",
+    "options": [
+      "half as large",
+      "twice as large",
+      "the same",
+      "four times as large"
+    ],
+    "answer": 3,
+    "explanation": "$v_t = \\frac{2r^2(\\rho - \\sigma)g}{9\\eta}$, so $v_t \\propto r^2$ and doubling $r$ makes it four times."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Eight identical small raindrops, each falling at the same terminal velocity, join to form one larger drop. The terminal velocity of the large drop is",
+    "options": [
+      "the same as that of a small drop",
+      "twice that of a small drop",
+      "eight times that of a small drop",
+      "four times that of a small drop"
+    ],
+    "answer": 3,
+    "explanation": "Volume is conserved, so $R^3 = 8r^3$ and $R = 2r$; with $v_t \\propto r^2$ the new speed is $2^2 = 4$ times."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Very fine dust raised by a vehicle hangs in still air for a long time, while sand grains raised with it settle almost at once. The main reason is that",
+    "options": [
+      "the dust grains carry an upthrust greater than their weight",
+      "the terminal velocity, which grows as the square of the radius, is tiny for the fine dust",
+      "the dust grains are lighter than air",
+      "air exerts no viscous force on the sand grains"
+    ],
+    "answer": 1,
+    "explanation": "By Stokes' law the terminal velocity is $\\frac{2r^2(\\rho - \\sigma)g}{9\\eta}$; for a very small $r$ it is so small that the dust takes a long time to settle."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Blood flows through an artery in streamline flow. If fat deposits reduce the inner radius to 0.8 of its normal value while the pressure difference and length stay the same, the volume of blood flowing per second becomes about",
+    "options": [
+      "64% of normal",
+      "41% of normal",
+      "80% of normal",
+      "51% of normal"
+    ],
+    "answer": 1,
+    "explanation": "By Poiseuille's formula $Q \\propto r^4$, so the flow becomes $0.8^4 = 0.41$, about 41% of normal."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about Reynolds number is correct?",
+    "options": [
+      "Its unit is the pascal, and flow is streamline when it is large",
+      "Its unit is the poiseuille, and it does not depend on the speed of flow",
+      "It has no unit, and flow tends to become turbulent when it is large",
+      "It has no unit, and flow tends to become turbulent when it is small"
+    ],
+    "answer": 2,
+    "explanation": "$R_e = \\frac{\\rho vD}{\\eta}$ is a dimensionless ratio; large values mean inertia beats viscosity and the flow tends to turn turbulent."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In the steady streamline flow of a liquid, two streamlines",
+    "options": [
+      "cross where the speed is greatest",
+      "always cross at right angles",
+      "can never cross each other",
+      "cross where the pressure is lowest"
+    ],
+    "answer": 2,
+    "explanation": "If two streamlines crossed, the liquid at that point would have two directions of velocity at once, which is impossible in steady flow."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A small sphere moves slowly through a viscous liquid. If its speed is doubled, the viscous force on it",
+    "options": [
+      "is halved",
+      "stays the same",
+      "doubles",
+      "becomes four times"
+    ],
+    "answer": 2,
+    "explanation": "By Stokes' law $F = 6\\pi\\eta rv$, the drag is proportional to the speed, so doubling $v$ doubles $F$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A small metal ball is released from rest in a tall jar of oil. A graph of its speed against time",
+    "options": [
+      "stays at zero for some time and then rises suddenly",
+      "rises to a peak and then falls back to zero",
+      "rises steeply at first and then levels off towards a constant value",
+      "rises in a straight line for as long as it falls"
+    ],
+    "answer": 2,
+    "explanation": "At first only gravity and upthrust act, so the speed rises quickly; the viscous drag grows with speed until the net force is zero and the ball moves at terminal velocity."
+  }
+]

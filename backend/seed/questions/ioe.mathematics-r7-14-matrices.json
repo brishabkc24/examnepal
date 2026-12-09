@@ -1,0 +1,1442 @@
+[
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "$A$ is a symmetric matrix of order $n$ and $P$ is any square matrix of order $n$. The matrix $P^T A P$ is always",
+    "options": [
+      "symmetric",
+      "skew-symmetric",
+      "diagonal",
+      "non-singular"
+    ],
+    "answer": 0,
+    "explanation": "$(P^T A P)^T = P^T A^T (P^T)^T = P^T A P$ because $A^T = A$, so the product is symmetric."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "An invertible matrix $A$ of order 4 has determinant $-3$. The determinant of its adjoint is",
+    "options": [
+      "$27$",
+      "$81$",
+      "$9$",
+      "$-27$"
+    ],
+    "answer": 3,
+    "explanation": "For order $n$, $|\\text{adj}\\,A| = |A|^{n-1}$. Here $(-3)^{3} = -27$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "$A$ is a singular square matrix. The product $A(\\text{adj}\\,A)$ is",
+    "options": [
+      "the unit matrix",
+      "the null matrix",
+      "the matrix $A$ itself",
+      "the matrix $\\text{adj}\\,A$"
+    ],
+    "answer": 1,
+    "explanation": "Always $A(\\text{adj}\\,A) = |A|\\,I$. A singular matrix has $|A| = 0$, so the product is the null matrix."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "$A$ is a singular square matrix of order 3. Then its adjoint $\\text{adj}\\,A$ is",
+    "options": [
+      "also singular",
+      "always non-singular",
+      "always the null matrix",
+      "always equal to $A$"
+    ],
+    "answer": 0,
+    "explanation": "$|\\text{adj}\\,A| = |A|^2 = 0$, so the adjoint is singular. It need not be the null matrix: a matrix of rank 2 has a non-zero adjoint."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For a non-singular square matrix $A$, the inverse of $\\text{adj}\\,A$ is",
+    "options": [
+      "$|A|\\,A$",
+      "$\\frac{\\text{adj}\\,A}{|A|}$",
+      "$A^{-1}$",
+      "$\\frac{A}{|A|}$"
+    ],
+    "answer": 3,
+    "explanation": "From $A(\\text{adj}\\,A) = |A|\\,I$ we get $\\frac{A}{|A|}\\,\\text{adj}\\,A = I$, so $(\\text{adj}\\,A)^{-1} = \\frac{A}{|A|}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "$A$ is a square matrix of order 3 with $|A| = 2$. The value of $|3A^{-1}|$ is",
+    "options": [
+      "$\\frac{3}{2}$",
+      "$\\frac{27}{2}$",
+      "$6$",
+      "$\\frac{2}{27}$"
+    ],
+    "answer": 1,
+    "explanation": "$|3A^{-1}| = 3^3\\,|A^{-1}| = 27 \\times \\frac{1}{2} = \\frac{27}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For a $2 \\times 2$ matrix whose columns are the vectors $u$ and $v$, the absolute value of its determinant equals",
+    "options": [
+      "the area of the triangle with sides $u$ and $v$",
+      "the length of $u + v$",
+      "the angle between $u$ and $v$",
+      "the area of the parallelogram with sides $u$ and $v$"
+    ],
+    "answer": 3,
+    "explanation": "For columns $(a, c)$ and $(b, d)$, $|ad - bc|$ is the area of the parallelogram spanned by the two vectors; the triangle would be half of it."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The map $(x, y) \\to (3x + y,\\ 2x + 4y)$ of the plane sends the unit square to a parallelogram. Its area is",
+    "options": [
+      "$14$",
+      "$7$",
+      "$10$",
+      "$5$"
+    ],
+    "answer": 2,
+    "explanation": "Areas are multiplied by the absolute value of the determinant of $\\begin{pmatrix} 3 & 1 \\\\ 2 & 4 \\end{pmatrix}$, which is $12 - 2 = 10$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The matrix $\\begin{pmatrix} 0 & -1 \\\\ 1 & 0 \\end{pmatrix}$, acting on column vectors $(x, y)$ of the plane, represents",
+    "options": [
+      "a rotation through $90^\\circ$ anticlockwise",
+      "a rotation through $90^\\circ$ clockwise",
+      "a reflection in the line $y = x$",
+      "a reflection in the $y$-axis"
+    ],
+    "answer": 0,
+    "explanation": "It sends $(x, y)$ to $(-y, x)$; for example $(1, 0) \\to (0, 1)$. This is the rotation matrix with $\\cos\\theta = 0$, $\\sin\\theta = 1$, i.e. $\\theta = 90^\\circ$ anticlockwise."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The matrix $\\begin{pmatrix} 0 & 1 \\\\ 1 & 0 \\end{pmatrix}$, acting on column vectors $(x, y)$ of the plane, represents",
+    "options": [
+      "a reflection in the line $y = -x$",
+      "a reflection in the line $y = x$",
+      "a reflection in the $x$-axis",
+      "a rotation through $90^\\circ$"
+    ],
+    "answer": 1,
+    "explanation": "It sends $(x, y)$ to $(y, x)$, which swaps the coordinates: that is the mirror image in $y = x$. Its determinant $-1$ also shows it is a reflection."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Under the map with matrix $\\begin{pmatrix} 2 & 0 \\\\ 0 & 3 \\end{pmatrix}$, the circle $x^2 + y^2 = 1$ is carried to",
+    "options": [
+      "the ellipse $4x^2 + 9y^2 = 1$",
+      "a circle of radius 6",
+      "the ellipse $\\frac{x^2}{4} + \\frac{y^2}{9} = 1$",
+      "a circle of radius 5"
+    ],
+    "answer": 2,
+    "explanation": "A point $(u, v)$ on the circle goes to $(x, y) = (2u, 3v)$, so $u = \\frac{x}{2}$, $v = \\frac{y}{3}$ and $\\frac{x^2}{4} + \\frac{y^2}{9} = 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Three points $(x_1, y_1)$, $(x_2, y_2)$, $(x_3, y_3)$ lie on one straight line exactly when",
+    "options": [
+      "$\\begin{vmatrix} x_1 & y_1 & 1 \\\\ x_2 & y_2 & 1 \\\\ x_3 & y_3 & 1 \\end{vmatrix} = 0$",
+      "$\\begin{vmatrix} x_1 & y_1 & 1 \\\\ x_2 & y_2 & 1 \\\\ x_3 & y_3 & 1 \\end{vmatrix} = 1$",
+      "$x_1 + x_2 + x_3 = y_1 + y_2 + y_3$",
+      "$\\begin{vmatrix} x_1 & y_1 \\\\ x_2 & y_2 \\end{vmatrix} = 0$"
+    ],
+    "answer": 0,
+    "explanation": "Half the absolute value of that determinant is the area of the triangle formed by the points; the points are collinear exactly when this area is zero."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The points $(a, 0)$, $(0, b)$ and $(1, 1)$, with $a$ and $b$ non-zero, are collinear. Then",
+    "options": [
+      "$\\frac{1}{a} + \\frac{1}{b} = 1$",
+      "$a + b = 1$",
+      "$ab = 1$",
+      "$\\frac{1}{a} - \\frac{1}{b} = 1$"
+    ],
+    "answer": 0,
+    "explanation": "$\\begin{vmatrix} a & 0 & 1 \\\\ 0 & b & 1 \\\\ 1 & 1 & 1 \\end{vmatrix} = a(b - 1) + (0 - b) = ab - a - b = 0$. Dividing by $ab$ gives $\\frac{1}{a} + \\frac{1}{b} = 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The four rows of a determinant of order 4 are written in reverse order (the first becomes the last, and so on). The value of the determinant",
+    "options": [
+      "changes sign",
+      "becomes zero",
+      "is multiplied by 4",
+      "is unchanged"
+    ],
+    "answer": 3,
+    "explanation": "Reversing four rows takes two interchanges ($R_1 \\leftrightarrow R_4$ and $R_2 \\leftrightarrow R_3$). Each changes the sign, so the value is multiplied by $(-1)^2 = 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Every element of a determinant $D$ of order 3 is replaced by its own cofactor. The new determinant equals",
+    "options": [
+      "$D$",
+      "$D^2$",
+      "$D^3$",
+      "$3D$"
+    ],
+    "answer": 1,
+    "explanation": "The cofactor determinant is $|\\text{adj}\\,A|$ (transposing does not change a determinant), and $|\\text{adj}\\,A| = D^{n-1} = D^2$ for order 3."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In a determinant of order 3, each element $a_{ij}$ is multiplied by $(-1)^{i+j}$. The value of the determinant",
+    "options": [
+      "changes sign",
+      "becomes zero",
+      "is unchanged",
+      "is squared"
+    ],
+    "answer": 2,
+    "explanation": "The new matrix is $SAS$ with $S = \\mathrm{diag}(1, -1, 1)$. Its determinant is $|S|^2|A| = (-1)^2|A| = |A|$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In a determinant of order 3, the three elements of every row add up to 0. The value of the determinant is",
+    "options": [
+      "$0$",
+      "$1$",
+      "the sum of its diagonal elements",
+      "impossible to tell without the elements"
+    ],
+    "answer": 0,
+    "explanation": "Applying $C_1 \\to C_1 + C_2 + C_3$ makes every element of the first column 0, so the determinant is 0."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For any two square matrices $A$ and $B$ of the same order, which statement is always true?",
+    "options": [
+      "$AB = BA$",
+      "$|AB| = |BA|$",
+      "$|A + B| = |A| + |B|$",
+      "$|kA| = k|A|$ for every order"
+    ],
+    "answer": 1,
+    "explanation": "$|AB| = |A||B| = |B||A| = |BA|$, even when $AB \\neq BA$. Determinants do not add, and $|kA| = k^n|A|$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A square matrix $A$ satisfies $A^3 = I$, where $I$ is the unit matrix. Then $A^{-1}$ equals",
+    "options": [
+      "$A^2$",
+      "$A$",
+      "$I$",
+      "$-A$"
+    ],
+    "answer": 0,
+    "explanation": "$A \\cdot A^2 = A^3 = I$, so $A$ is invertible and $A^{-1} = A^2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A square matrix $A$ satisfies $A^2 = I$. Then $(I - A)(I + A)$ equals",
+    "options": [
+      "$I$",
+      "the null matrix $O$",
+      "$2A$",
+      "$I - A$"
+    ],
+    "answer": 1,
+    "explanation": "$(I - A)(I + A) = I + A - A - A^2 = I - A^2 = I - I = O$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A square matrix $A$ satisfies $A^2 = A$. Then $(I - A)^2$ equals",
+    "options": [
+      "$I$",
+      "$I + A$",
+      "$I - 2A$",
+      "$I - A$"
+    ],
+    "answer": 3,
+    "explanation": "$(I - A)^2 = I - 2A + A^2 = I - 2A + A = I - A$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A square matrix $A$ satisfies $A^2 = O$, the null matrix. Then $(I + A)^{10}$ equals",
+    "options": [
+      "$I + 10A$",
+      "$I + A$",
+      "$I$",
+      "$I + 2^{10}A$"
+    ],
+    "answer": 0,
+    "explanation": "In the binomial expansion of $(I + A)^{10}$ ($I$ commutes with $A$), every term with $A^2$ or a higher power is $O$, leaving $I + 10A$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "$A$ is an invertible square matrix of order 3. The value of $|A^T A^{-1}|$ is",
+    "options": [
+      "$|A|^2$",
+      "$|A|$",
+      "$1$",
+      "$0$"
+    ],
+    "answer": 2,
+    "explanation": "$|A^T A^{-1}| = |A^T|\\,|A^{-1}| = |A| \\times \\frac{1}{|A|} = 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "$A$ is an upper triangular matrix of order 3 whose diagonal elements are $2$, $-1$ and $3$. The value of $|A^{-1}|$ is",
+    "options": [
+      "$\\frac{1}{6}$",
+      "$-6$",
+      "$-\\frac{1}{6}$",
+      "$\\frac{1}{4}$"
+    ],
+    "answer": 2,
+    "explanation": "The determinant of a triangular matrix is the product of its diagonal: $|A| = 2 \\times (-1) \\times 3 = -6$, so $|A^{-1}| = -\\frac{1}{6}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The product of two lower triangular matrices of the same order is always",
+    "options": [
+      "upper triangular",
+      "diagonal",
+      "symmetric",
+      "lower triangular"
+    ],
+    "answer": 3,
+    "explanation": "An element above the diagonal of the product, $\\sum_k a_{ik}b_{kj}$ with $i < j$, needs $k \\le i$ and $k \\ge j$ at once, so every term is zero."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A real square matrix $A$ is called orthogonal when $AA^T = I$. For such a matrix,",
+    "options": [
+      "$A^{-1} = A$",
+      "$A^T = -A$",
+      "$A^2 = I$",
+      "$A^{-1} = A^T$"
+    ],
+    "answer": 3,
+    "explanation": "$AA^T = I$ says exactly that $A^T$ is the inverse of $A$. The other relations hold only for special orthogonal matrices."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The matrix $\\begin{pmatrix} 1 & x & x^2 \\\\ 1 & y & y^2 \\\\ 1 & z & z^2 \\end{pmatrix}$ is invertible exactly when",
+    "options": [
+      "$x + y + z \\neq 0$",
+      "$xyz \\neq 0$",
+      "at least two of $x$, $y$, $z$ are equal",
+      "$x$, $y$, $z$ are all different"
+    ],
+    "answer": 3,
+    "explanation": "Its determinant is $(x - y)(y - z)(z - x)$, which is non-zero exactly when no two of the numbers are equal."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The matrix $\\begin{pmatrix} \\lambda & 1 \\\\ 1 & \\lambda \\end{pmatrix}$ has an inverse exactly when",
+    "options": [
+      "$\\lambda \\neq 0$",
+      "$\\lambda \\neq 1$ and $\\lambda \\neq -1$",
+      "$\\lambda \\neq 1$ only",
+      "$\\lambda$ is any real number"
+    ],
+    "answer": 1,
+    "explanation": "The determinant is $\\lambda^2 - 1$, which vanishes at $\\lambda = \\pm 1$; for every other $\\lambda$ the inverse exists."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "$A$ is a square matrix with integer elements, and $A^{-1}$ also has integer elements. Then $|A|$ must be",
+    "options": [
+      "any non-zero integer",
+      "$1$ or $-1$",
+      "$1$ only",
+      "any integer"
+    ],
+    "answer": 1,
+    "explanation": "$|A|$ and $|A^{-1}|$ are both integers (sums of products of integers) and $|A|\\,|A^{-1}| = |I| = 1$, so $|A| = \\pm 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "$A$ and $B$ are square matrices of order 3 with $|A| = 2$ and $|B| = 3$. The value of $|2A^T B^{-1}|$ is",
+    "options": [
+      "$\\frac{4}{3}$",
+      "$\\frac{16}{3}$",
+      "$\\frac{2}{3}$",
+      "$12$"
+    ],
+    "answer": 1,
+    "explanation": "$|2A^T B^{-1}| = 2^3\\,|A^T|\\,|B^{-1}| = 8 \\times 2 \\times \\frac{1}{3} = \\frac{16}{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "System of Linear Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The system $a_1x + b_1y = c_1$, $a_2x + b_2y = c_2$ satisfies $\\frac{a_1}{a_2} = \\frac{b_1}{b_2} \\neq \\frac{c_1}{c_2}$. The system has",
+    "options": [
+      "exactly one solution",
+      "infinitely many solutions",
+      "exactly two solutions",
+      "no solution"
+    ],
+    "answer": 3,
+    "explanation": "Equal ratios of the coefficients mean the two lines are parallel; the different third ratio means they are distinct, so they never meet."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "System of Linear Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Geometrically, a system of two linear equations in $x$ and $y$ with infinitely many solutions represents",
+    "options": [
+      "two parallel distinct lines",
+      "two lines meeting at one point",
+      "two perpendicular lines",
+      "two coincident lines"
+    ],
+    "answer": 3,
+    "explanation": "Every common point of the two lines is a solution; infinitely many common points happen only when the two lines are the same line."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "System of Linear Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which statement is true of every homogeneous system $AX = O$?",
+    "options": [
+      "It always has a unique solution",
+      "It always has infinitely many solutions",
+      "It can be inconsistent",
+      "It is always consistent"
+    ],
+    "answer": 3,
+    "explanation": "$X = O$ always satisfies $AX = O$, so at least the trivial solution exists; whether there are others depends on $|A|$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "System of Linear Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which of these can never be the number of solutions of a system of linear equations?",
+    "options": [
+      "0",
+      "exactly 1",
+      "exactly 2",
+      "infinitely many"
+    ],
+    "answer": 2,
+    "explanation": "If $X_1 \\neq X_2$ are solutions, then $X_1 + t(X_2 - X_1)$ is a solution for every real $t$, so a system with two solutions has infinitely many."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "System of Linear Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A homogeneous system of 2 linear equations in 3 unknowns has",
+    "options": [
+      "only the trivial solution",
+      "infinitely many solutions",
+      "no solution",
+      "exactly two solutions"
+    ],
+    "answer": 1,
+    "explanation": "The system is consistent (it has $X = O$), and with more unknowns than equations at least one unknown stays free, giving infinitely many solutions."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "System of Linear Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A system of three linear equations in $x$, $y$, $z$ gives $D = 0$ and also $D_x = D_y = D_z = 0$ in Cramer's rule. Then the system",
+    "options": [
+      "must have infinitely many solutions",
+      "may have no solution or may have infinitely many solutions",
+      "must have no solution",
+      "has the unique solution $x = y = z = 0$"
+    ],
+    "answer": 1,
+    "explanation": "When all four determinants vanish Cramer's rule decides nothing. For example $x + y + z = 1$, $x + y + z = 2$, $x + y + z = 3$ has none, while three copies of $x + y + z = 1$ have infinitely many."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "System of Linear Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The system $3x - ky = 2$, $6x + 4y = 5$ has exactly one solution when",
+    "options": [
+      "$k \\neq -2$",
+      "$k \\neq 2$",
+      "$k = -2$",
+      "$k \\neq 0$"
+    ],
+    "answer": 0,
+    "explanation": "A unique solution needs $D = 3 \\cdot 4 - (-k) \\cdot 6 = 12 + 6k \\neq 0$, that is $k \\neq -2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "System of Linear Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A system of three linear equations in $x$, $y$, $z$ has exactly one solution. Geometrically, the three planes",
+    "options": [
+      "meet along a common line",
+      "are parallel to one another",
+      "coincide",
+      "meet in exactly one point"
+    ],
+    "answer": 3,
+    "explanation": "Each equation is a plane, and a solution is a point lying on all three. Exactly one solution means exactly one common point."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "System of Linear Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The system $x + y + z = 1$, $x + y + z = 3$, $x - y = 0$ has",
+    "options": [
+      "exactly one solution",
+      "infinitely many solutions along a line",
+      "no solution",
+      "infinitely many solutions filling a plane"
+    ],
+    "answer": 2,
+    "explanation": "The first two planes have the same normal but different constants, so they are parallel and never meet; no point lies on all three."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "System of Linear Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The system $x + 2y + 3z = 6$, $2x + 4y + 6z = 12$, $3x + 6y + 9z = 18$ has",
+    "options": [
+      "infinitely many solutions along a line",
+      "exactly one solution",
+      "infinitely many solutions filling a plane",
+      "no solution"
+    ],
+    "answer": 2,
+    "explanation": "The second and third equations are 2 and 3 times the first, so all three are the same plane $x + 2y + 3z = 6$, and every point of it is a solution."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "System of Linear Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The homogeneous system $x + y = 0$, $y + z = 0$, $\\lambda x + z = 0$ has a non-trivial solution when $\\lambda$ equals",
+    "options": [
+      "$1$",
+      "$0$",
+      "$-1$",
+      "$2$"
+    ],
+    "answer": 2,
+    "explanation": "We need $\\begin{vmatrix} 1 & 1 & 0 \\\\ 0 & 1 & 1 \\\\ \\lambda & 0 & 1 \\end{vmatrix} = 1(1 - 0) - 1(0 - \\lambda) = 1 + \\lambda = 0$, so $\\lambda = -1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "System of Linear Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The system $x + ay = 1$, $ax + y = 1$ has infinitely many solutions when",
+    "options": [
+      "$a = 1$",
+      "$a = -1$",
+      "$a = \\pm 1$",
+      "$a = 0$"
+    ],
+    "answer": 0,
+    "explanation": "$D = 1 - a^2 = 0$ gives $a = \\pm 1$. For $a = 1$ both equations are $x + y = 1$ (infinitely many); for $a = -1$ they are $x - y = 1$ and $x - y = -1$ (no solution)."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "System of Linear Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Consider the system $x - y + z = 2$, $2x + y - z = 1$, $3x + \\lambda z = 3$. Which statement is true?",
+    "options": [
+      "It has a unique solution for $\\lambda \\neq 0$ and no solution for $\\lambda = 0$",
+      "It has infinitely many solutions for every $\\lambda$",
+      "It has no solution for $\\lambda = 3$ only",
+      "It has a unique solution for $\\lambda \\neq 0$ and infinitely many for $\\lambda = 0$"
+    ],
+    "answer": 3,
+    "explanation": "$D = \\begin{vmatrix} 1 & -1 & 1 \\\\ 2 & 1 & -1 \\\\ 3 & 0 & \\lambda \\end{vmatrix} = 3\\lambda$. For $\\lambda = 0$ the third equation $3x = 3$ is the sum of the first two, so it adds nothing and the solutions form a line."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "System of Linear Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Both $(x, y, z) = (1, 2, 0)$ and $(x, y, z) = (3, 5, 1)$ satisfy a certain system of linear equations. The system has",
+    "options": [
+      "infinitely many solutions",
+      "exactly two solutions",
+      "exactly one solution",
+      "no other solution"
+    ],
+    "answer": 0,
+    "explanation": "If $X_1$ and $X_2$ are solutions, so is $X_1 + t(X_2 - X_1)$ for every real $t$; all points of the line through the two given points are solutions."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "System of Linear Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "$X_1$ and $X_2$ are two solutions of the system $AX = B$, where $B \\neq O$. Then $X_1 - X_2$ is a solution of",
+    "options": [
+      "$AX = B$",
+      "$AX = 2B$",
+      "$AX = -B$",
+      "$AX = O$"
+    ],
+    "answer": 3,
+    "explanation": "$A(X_1 - X_2) = AX_1 - AX_2 = B - B = O$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "System of Linear Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Cramer's rule can be used to find the unique solution of $n$ linear equations in $n$ unknowns only when",
+    "options": [
+      "the determinant of the coefficients is non-zero",
+      "the constants on the right are all non-zero",
+      "the determinant of the coefficients is zero",
+      "all the coefficients are positive"
+    ],
+    "answer": 0,
+    "explanation": "Cramer's rule gives $x_i = \\frac{D_i}{D}$, which needs $D \\neq 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "System of Linear Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The system $AX = B$, where $A$ is a non-singular square matrix, has the solution",
+    "options": [
+      "$X = BA^{-1}$",
+      "$X = BA$",
+      "$X = A^{-1}B$",
+      "$X = AB^{-1}$"
+    ],
+    "answer": 2,
+    "explanation": "Pre-multiplying $AX = B$ by $A^{-1}$ gives $X = A^{-1}B$; the order matters, and $BA^{-1}$ is generally not even defined for a column $B$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "System of Linear Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The lines $2x - y = 3$ and $4x + ky = 1$ are parallel and do not meet when $k$ equals",
+    "options": [
+      "$2$",
+      "$-2$",
+      "$-\\frac{1}{2}$",
+      "$\\frac{1}{2}$"
+    ],
+    "answer": 1,
+    "explanation": "No solution needs $\\frac{2}{4} = \\frac{-1}{k} \\neq \\frac{3}{1}$. The first equality gives $k = -2$, and $\\frac{1}{2} \\neq 3$ holds."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "System of Linear Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For the system $x + 2y = 4$, $3x + 6y = c$, which statement is true?",
+    "options": [
+      "It has a unique solution for every $c$",
+      "It has a unique solution if $c \\neq 12$",
+      "It has no solution if $c \\neq 12$ and infinitely many if $c = 12$",
+      "It has infinitely many solutions for every $c$"
+    ],
+    "answer": 2,
+    "explanation": "The left side of the second equation is 3 times the first, so the lines are parallel. They coincide only when $c = 3 \\times 4 = 12$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "System of Linear Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A system of four linear equations in three unknowns",
+    "options": [
+      "must have no solution",
+      "must have infinitely many solutions",
+      "must have exactly one solution",
+      "may have no solution, one solution or infinitely many"
+    ],
+    "answer": 3,
+    "explanation": "Extra equations do not fix the outcome: four planes through one point give one solution, four copies of one plane give infinitely many, and two parallel planes give none."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "System of Linear Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A system $AX = B$ of $n$ equations in $n$ unknowns has $|A| \\neq 0$ and $B \\neq O$. The system has",
+    "options": [
+      "no solution",
+      "infinitely many solutions",
+      "only the solution $X = O$",
+      "exactly one solution"
+    ],
+    "answer": 3,
+    "explanation": "Since $A$ is invertible, $X = A^{-1}B$ is a solution and it is the only one. It is not $O$ because $AO = O \\neq B$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "System of Linear Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The homogeneous system $2x + y - z = 0$, $x - y + 2z = 0$, $3x + z = 0$ has",
+    "options": [
+      "only the trivial solution",
+      "infinitely many solutions filling a plane",
+      "infinitely many solutions lying on a line through the origin",
+      "no solution"
+    ],
+    "answer": 2,
+    "explanation": "The third equation is the sum of the first two, so $D = 0$. The first two planes are not parallel, so they meet in a line through the origin, and every point of it is a solution."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "System of Linear Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In Cramer's rule for two equations in $x$ and $y$, the determinant $D_x$ is formed by",
+    "options": [
+      "replacing the column of $y$-coefficients in $D$ by the constant terms",
+      "deleting the first column of $D$",
+      "multiplying the first column of $D$ by $x$",
+      "replacing the column of $x$-coefficients in $D$ by the constant terms"
+    ],
+    "answer": 3,
+    "explanation": "$D_x$ is the coefficient determinant with the $x$ column replaced by the right-hand constants, so that $x = \\frac{D_x}{D}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "System of Linear Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Row reduction of the augmented matrix of a system produces the row $\\begin{pmatrix} 0 & 0 & 0 & 5 \\end{pmatrix}$. The system",
+    "options": [
+      "has exactly one solution",
+      "has infinitely many solutions",
+      "has no solution",
+      "has the solution $x = y = z = 5$"
+    ],
+    "answer": 2,
+    "explanation": "That row stands for the equation $0x + 0y + 0z = 5$, which no values satisfy, so the system is inconsistent."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "System of Linear Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Gaussian elimination reduces a system in $x$, $y$, $z$ to $x + y + z = 4$ and $y - z = 1$, the third equation having become $0 = 0$. The system has",
+    "options": [
+      "exactly one solution",
+      "no solution",
+      "infinitely many solutions with one free unknown",
+      "infinitely many solutions with two free unknowns"
+    ],
+    "answer": 2,
+    "explanation": "Two independent equations in three unknowns leave one unknown free: put $z = t$, then $y = 1 + t$ and $x = 3 - 2t$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "System of Linear Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The system $AX = B$ has at least one solution if and only if",
+    "options": [
+      "the rank of $A$ equals the rank of the augmented matrix $(A \\mid B)$",
+      "$|A| \\neq 0$",
+      "the rank of $A$ is less than the rank of $(A \\mid B)$",
+      "$B = O$"
+    ],
+    "answer": 0,
+    "explanation": "This is the consistency test. $|A| \\neq 0$ is enough but not needed, and $B = O$ is only one special case."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "System of Linear Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For a system of three linear equations in three unknowns, the coefficient matrix and the augmented matrix both have rank 2. The system has",
+    "options": [
+      "exactly one solution",
+      "infinitely many solutions with one free unknown",
+      "no solution",
+      "infinitely many solutions with two free unknowns"
+    ],
+    "answer": 1,
+    "explanation": "Equal ranks make it consistent, and the number of free unknowns is $3 - 2 = 1$, so the solutions form a line."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "System of Linear Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A square system $AX = B$ has exactly one solution. The homogeneous system $AX = O$ then has",
+    "options": [
+      "only the trivial solution",
+      "infinitely many solutions",
+      "no solution",
+      "exactly two solutions"
+    ],
+    "answer": 0,
+    "explanation": "A unique solution of $AX = B$ means $|A| \\neq 0$, and then $AX = O$ gives $X = A^{-1}O = O$ only."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Linear Programming",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The feasible region of a linear programming problem is always",
+    "options": [
+      "a convex set",
+      "a circle or an ellipse",
+      "an unbounded set",
+      "a triangle"
+    ],
+    "answer": 0,
+    "explanation": "It is the common part of half-planes, and each half-plane is convex; an intersection of convex sets is convex."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Linear Programming",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "When a linear objective function has an optimal value over a bounded feasible region, that value is attained at",
+    "options": [
+      "the centre of the region",
+      "the origin only",
+      "a corner point of the region",
+      "a point inside the region but not on its boundary"
+    ],
+    "answer": 2,
+    "explanation": "By the corner point theorem, the optimum of a linear function over a bounded convex polygon is always reached at a vertex."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Linear Programming",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The inequality $2x + 3y \\le 6$ represents",
+    "options": [
+      "the half-plane not containing the origin",
+      "the line $2x + 3y = 6$ only",
+      "the half-plane containing the origin, together with the line $2x + 3y = 6$",
+      "only the triangle formed with the axes"
+    ],
+    "answer": 2,
+    "explanation": "At $(0, 0)$ the left side is $0 \\le 6$, so the origin's side of the line is shaded, and the sign $\\le$ includes the line itself."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Linear Programming",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which point lies in the feasible region of $x + y \\le 5$, $x - y \\ge 1$, $x \\ge 0$, $y \\ge 0$?",
+    "options": [
+      "$(1, 2)$",
+      "$(4, 2)$",
+      "$(3, 1)$",
+      "$(0, 0)$"
+    ],
+    "answer": 2,
+    "explanation": "$(3, 1)$: $4 \\le 5$ and $2 \\ge 1$. Then $(1, 2)$ and $(0, 0)$ fail $x - y \\ge 1$, and $(4, 2)$ fails $x + y \\le 5$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Linear Programming",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In a linear programming problem the maximum value of $Z$ is attained at two adjacent corner points $P$ and $Q$. Then",
+    "options": [
+      "only $P$ and $Q$ give the maximum",
+      "every point of the segment $PQ$ gives the same maximum",
+      "the problem has no maximum",
+      "the midpoint of $PQ$ gives a larger value"
+    ],
+    "answer": 1,
+    "explanation": "$Z$ is linear, so along $PQ$ it takes values between $Z(P)$ and $Z(Q)$; both equal the maximum, so the whole edge is optimal."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Linear Programming",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Over the region $x + y \\ge 4$, $x \\ge 0$, $y \\ge 0$, the objective $Z = 3x + 2y$",
+    "options": [
+      "has a maximum of 12 and no minimum",
+      "has a minimum of 8 and no maximum",
+      "has a minimum of 8 and a maximum of 12",
+      "has neither a minimum nor a maximum"
+    ],
+    "answer": 1,
+    "explanation": "The corners are $(4, 0)$ with $Z = 12$ and $(0, 4)$ with $Z = 8$. The region runs off to infinity where $Z$ grows without limit, so there is no maximum."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Linear Programming",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The constraints $x + y \\le 2$, $x + y \\ge 5$, $x \\ge 0$, $y \\ge 0$ give a feasible region that is",
+    "options": [
+      "a single point",
+      "empty",
+      "a triangle",
+      "unbounded"
+    ],
+    "answer": 1,
+    "explanation": "No point can have $x + y$ both at most 2 and at least 5, so no point is feasible."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Linear Programming",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The feasible region has corner points $(0, 0)$, $(6, 0)$, $(4, 3)$ and $(0, 5)$. The maximum of $Z = x + 2y$ is reached",
+    "options": [
+      "only at $(4, 3)$",
+      "only at $(0, 5)$",
+      "at every point of the segment joining $(4, 3)$ and $(0, 5)$",
+      "only at $(6, 0)$"
+    ],
+    "answer": 2,
+    "explanation": "$Z$ is $0$, $6$, $10$, $10$ at the corners. The maximum 10 occurs at two adjacent corners, so it holds along the whole edge between them."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Linear Programming",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A feasible region has corner points $(0, 0)$, $(4, 0)$, $(3, 2)$ and $(0, 4)$. The maximum of $Z = px + y$ occurs at $(3, 2)$ and nowhere else exactly when",
+    "options": [
+      "$\\frac{2}{3} < p < 2$",
+      "$p > 2$",
+      "$p < \\frac{2}{3}$",
+      "$0 < p < 1$"
+    ],
+    "answer": 0,
+    "explanation": "At the corners $Z$ is $0$, $4p$, $3p + 2$ and $4$. We need $3p + 2 > 4p$, so $p < 2$, and $3p + 2 > 4$, so $p > \\frac{2}{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Linear Programming",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Subject to $x + y \\le 4$, $x \\ge 0$, $y \\ge 0$, the minimum value of $Z = 3x - y$ is",
+    "options": [
+      "$-4$",
+      "$0$",
+      "$12$",
+      "$-12$"
+    ],
+    "answer": 0,
+    "explanation": "At the corners $(0, 0)$, $(4, 0)$, $(0, 4)$, $Z$ equals $0$, $12$, $-4$. The least is $-4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Linear Programming",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In a linear programming problem, the conditions $x \\ge 0$ and $y \\ge 0$ are called",
+    "options": [
+      "objective functions",
+      "non-negativity constraints",
+      "corner points",
+      "optimal solutions"
+    ],
+    "answer": 1,
+    "explanation": "They state that the decision variables, such as quantities produced, cannot be negative."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Linear Programming",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In a linear programming problem, the objective function is",
+    "options": [
+      "the set of all constraints",
+      "the feasible region",
+      "the list of corner points",
+      "the linear function to be maximised or minimised"
+    ],
+    "answer": 3,
+    "explanation": "The objective function, such as profit $Z = ax + by$, is the quantity whose best value is sought subject to the constraints."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Linear Programming",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which of the following is NOT a linear programming problem?",
+    "options": [
+      "Maximise $Z = xy$ subject to $x + y \\le 4$, $x, y \\ge 0$",
+      "Maximise $Z = 2x + 3y$ subject to $x + y \\le 4$, $x, y \\ge 0$",
+      "Minimise $Z = x - y$ subject to $x + 2y \\ge 2$, $x, y \\ge 0$",
+      "Maximise $Z = 5x$ subject to $3x + y \\le 6$, $x, y \\ge 0$"
+    ],
+    "answer": 0,
+    "explanation": "In a linear programming problem the objective and the constraints must all be linear; $xy$ is a product of variables, so it is not linear."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Linear Programming",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Subject to $2x + y \\ge 4$, $x + 2y \\ge 4$, $x \\ge 0$, $y \\ge 0$, the minimum value of $Z = x + y$ is",
+    "options": [
+      "$4$",
+      "$\\frac{8}{3}$",
+      "$2$",
+      "$3$"
+    ],
+    "answer": 1,
+    "explanation": "The corners are $(0, 4)$, $(4, 0)$ and the meeting point $\\left(\\frac{4}{3}, \\frac{4}{3}\\right)$ of the two lines. $Z$ is $4$, $4$ and $\\frac{8}{3}$, so the minimum is $\\frac{8}{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Linear Programming",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For different values of $c$, the lines $3x + 2y = c$ drawn for the objective $Z = 3x + 2y$ are",
+    "options": [
+      "all through the origin",
+      "perpendicular to one another",
+      "all through one corner point",
+      "parallel to one another"
+    ],
+    "answer": 3,
+    "explanation": "They all have slope $-\\frac{3}{2}$, so they are parallel; only $c$, their distance from the origin, changes."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Linear Programming",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "To maximise $Z = ax + by$ with $a, b > 0$ by the graphical (iso-profit) method, the line $ax + by = c$ is",
+    "options": [
+      "rotated about the origin until it touches a corner",
+      "moved parallel to itself away from the origin until it last touches the feasible region",
+      "moved towards the origin until it first touches the region",
+      "drawn through the centre of the feasible region"
+    ],
+    "answer": 1,
+    "explanation": "Larger $c$ means larger $Z$ and a line farther from the origin, so the last point of contact gives the maximum."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Linear Programming",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The region inside and on the triangle with vertices $(0, 0)$, $(3, 0)$ and $(0, 2)$ is described by $x \\ge 0$, $y \\ge 0$ and",
+    "options": [
+      "$2x + 3y \\le 6$",
+      "$3x + 2y \\le 6$",
+      "$2x + 3y \\ge 6$",
+      "$3x + 2y \\ge 6$"
+    ],
+    "answer": 0,
+    "explanation": "The line through $(3, 0)$ and $(0, 2)$ is $\\frac{x}{3} + \\frac{y}{2} = 1$, i.e. $2x + 3y = 6$, and the origin side gives $\\le$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Linear Programming",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Food P gives 2 units of protein per kg and food Q gives 1 unit per kg. A diet of $x$ kg of P and $y$ kg of Q must give at least 8 units of protein. The constraint is",
+    "options": [
+      "$2x + y \\le 8$",
+      "$2x + y \\ge 8$",
+      "$x + 2y \\ge 8$",
+      "$2x + y = 8$"
+    ],
+    "answer": 1,
+    "explanation": "Protein from the diet is $2x + 1 \\cdot y$, and at least 8 means $\\ge 8$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Linear Programming",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A carpenter makes chairs and tables. A chair uses 2 units of wood and 3 hours of labour; a table uses 4 units of wood and 2 hours. There are 40 units of wood and 36 hours of labour. The profit is Rs. 30 a chair and Rs. 50 a table. The greatest possible profit is",
+    "options": [
+      "Rs. 540",
+      "Rs. 500",
+      "Rs. 360",
+      "Rs. 600"
+    ],
+    "answer": 0,
+    "explanation": "Constraints $2x + 4y \\le 40$, $3x + 2y \\le 36$. The corners are $(12, 0)$, $(0, 10)$ and $(8, 6)$, giving Rs. 360, Rs. 500 and Rs. $240 + 300 = 540$; the maximum is Rs. 540."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Linear Programming",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about linear programming problems is true?",
+    "options": [
+      "A problem with an unbounded feasible region never has an optimal value",
+      "A non-empty bounded feasible region may have no maximum value",
+      "The optimal value is always reached only at an interior point",
+      "A problem with an unbounded feasible region may still have an optimal value"
+    ],
+    "answer": 3,
+    "explanation": "For example, $Z = x + y$ has a minimum of 0 over the unbounded region $x \\ge 0$, $y \\ge 0$. A bounded non-empty region always has both a maximum and a minimum, at corners."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Linear Programming",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Subject to $0 \\le x \\le 3$ and $0 \\le y \\le 2$, the maximum value of $Z = 4x + 3y$ is",
+    "options": [
+      "$12$",
+      "$17$",
+      "$18$",
+      "$6$"
+    ],
+    "answer": 2,
+    "explanation": "Both coefficients are positive, so $Z$ is largest at the corner $(3, 2)$: $12 + 6 = 18$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Linear Programming",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "With $x \\ge 0$, $y \\ge 0$ and $x + y \\le 6$, the extra constraint $x \\le k$ leaves the feasible region unchanged exactly when",
+    "options": [
+      "$k \\ge 6$",
+      "$k \\le 6$",
+      "$k \\ge 0$",
+      "$k = 6$ only"
+    ],
+    "answer": 0,
+    "explanation": "In the triangle, $x$ runs from 0 to 6. The constraint $x \\le k$ cuts nothing off only if $k$ is at least the largest value 6."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Linear Programming",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The region given by $x + y \\le 4$, $x \\ge k$, $y \\ge 0$ contains at least one point exactly when",
+    "options": [
+      "$k \\ge 4$",
+      "$0 \\le k \\le 4$",
+      "$k \\le 4$",
+      "$k < 0$"
+    ],
+    "answer": 2,
+    "explanation": "If $k \\le 4$, the point $(k, 0)$ satisfies all three. If $k > 4$, then $x + y \\ge x > 4$ for every point with $y \\ge 0$, so none fits."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Linear Programming",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "$P$ and $Q$ are two points of the feasible region of a linear programming problem. The midpoint of $PQ$",
+    "options": [
+      "never lies in the feasible region",
+      "lies in it only if $P$ and $Q$ are corner points",
+      "always lies in the feasible region",
+      "lies in it only if the region is unbounded"
+    ],
+    "answer": 2,
+    "explanation": "The feasible region is convex, so the whole segment $PQ$, including its midpoint, lies inside it."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "$A$ is a matrix of order $m \\times n$ with $m \\neq n$. The product $AA^T$ is",
+    "options": [
+      "a square matrix of order $m$",
+      "a square matrix of order $n$",
+      "a matrix of order $m \\times n$",
+      "not defined"
+    ],
+    "answer": 0,
+    "explanation": "$A^T$ has order $n \\times m$, so $AA^T$ is $(m \\times n)(n \\times m)$, giving order $m \\times m$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Every vertex $(x, y)$ of a triangle is moved to $(2x, y)$. The area of the triangle",
+    "options": [
+      "is multiplied by 4",
+      "is unchanged",
+      "is halved",
+      "is doubled"
+    ],
+    "answer": 3,
+    "explanation": "In the area determinant with rows $(x_i, y_i, 1)$, only the first column is multiplied by 2, so the determinant and hence the area are doubled."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "As $x$ takes all real values, the determinant $\\begin{vmatrix} x & 1 \\\\ -1 & x \\end{vmatrix}$ takes exactly the values in",
+    "options": [
+      "$[0, \\infty)$",
+      "$(-\\infty, \\infty)$",
+      "$[-1, 1]$",
+      "$[1, \\infty)$"
+    ],
+    "answer": 3,
+    "explanation": "The value is $x^2 + 1$, which is at least 1 (at $x = 0$) and grows without bound; so the matrix is invertible for every real $x$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "$A$ and $B$ are square matrices of order 3 with $|A| = 3$ and $AB = 2I$, where $I$ is the unit matrix. The value of $|B|$ is",
+    "options": [
+      "$\\frac{2}{3}$",
+      "$\\frac{8}{3}$",
+      "$6$",
+      "$2$"
+    ],
+    "answer": 1,
+    "explanation": "$|A||B| = |2I| = 2^3 = 8$, so $|B| = \\frac{8}{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Linear Programming",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Over the square $0 \\le x \\le 2$, $0 \\le y \\le 2$, the minimum value of $Z = 2x - 3y$ is",
+    "options": [
+      "$0$",
+      "$-6$",
+      "$-2$",
+      "$4$"
+    ],
+    "answer": 1,
+    "explanation": "$Z$ is least when $x$ is smallest and $y$ largest, at the corner $(0, 2)$: $Z = 0 - 6 = -6$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "$A$ is an invertible symmetric matrix. Its inverse $A^{-1}$ is",
+    "options": [
+      "skew-symmetric",
+      "always diagonal",
+      "symmetric",
+      "always equal to $A$"
+    ],
+    "answer": 2,
+    "explanation": "$(A^{-1})^T = (A^T)^{-1} = A^{-1}$, so the inverse is symmetric too."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Linear Programming",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Over the unbounded region $x \\ge 2$, $y \\ge 1$, the objective $Z = -x - y$",
+    "options": [
+      "has a minimum of $-3$ and no maximum",
+      "has a maximum of $-3$ and a minimum of $-6$",
+      "has neither a maximum nor a minimum",
+      "has a maximum of $-3$ and no minimum"
+    ],
+    "answer": 3,
+    "explanation": "The only corner is $(2, 1)$, where $Z = -3$. Moving away from it increases $x + y$, so $Z$ falls without limit: $-3$ is the maximum and there is no minimum."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Linear Programming",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The optimal solution of a linear programming problem is $x = 2$, $y = 3$. One constraint is $x + 2y \\le 10$, where $x + 2y$ is the amount of a resource used. How much of that resource is left unused at the optimum?",
+    "options": [
+      "0 units",
+      "2 units",
+      "8 units",
+      "10 units"
+    ],
+    "answer": 1,
+    "explanation": "At $(2, 3)$ the amount used is $2 + 2 \\times 3 = 8$, so $10 - 8 = 2$ units are left; this constraint is not binding."
+  }
+]

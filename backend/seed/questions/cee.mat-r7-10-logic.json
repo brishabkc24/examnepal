@@ -1,0 +1,1442 @@
+[
+ {
+  "subject": "mat",
+  "topic": "Syllogism",
+  "kind": "mcq",
+  "lang": "en",
+  "difficulty": 1,
+  "text": "Statements: All kettles are pots. No pot is a lid. Conclusions: I. No kettle is a lid. II. Some lids are kettles. Which conclusion(s) follow from the statements?",
+  "options": [
+   "Only conclusion II follows",
+   "Both conclusions follow",
+   "Neither conclusion follows",
+   "Only conclusion I follows"
+  ],
+  "answer": 3,
+  "explanation": "Every kettle is a pot and no pot is a lid, so no kettle is a lid. That makes II false, not merely unproved."
+ },
+ {
+  "subject": "mat",
+  "topic": "Syllogism",
+  "kind": "mcq",
+  "lang": "en",
+  "difficulty": 2,
+  "text": "Statements: Some drums are flutes. All flutes are sitars. Conclusions: I. Some drums are sitars. II. Some sitars are drums. Which conclusion(s) follow from the statements?",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Both conclusions follow",
+   "Neither conclusion follows"
+  ],
+  "answer": 2,
+  "explanation": "The drums that are flutes are also sitars, so some drums are sitars; that sentence reverses to give II as well."
+ },
+ {
+  "subject": "mat",
+  "topic": "Syllogism",
+  "kind": "mcq",
+  "lang": "en",
+  "difficulty": 2,
+  "text": "Statements: All mangoes are fruits. Some fruits are sour. Conclusions: I. Some mangoes are sour. II. All sour things are fruits. Which conclusion(s) follow from the statements?",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Neither conclusion follows",
+   "Both conclusions follow"
+  ],
+  "answer": 2,
+  "explanation": "The sour fruits may lie entirely outside the mangoes, so I is not certain. Some fruits are sour does not say every sour thing is a fruit, so II fails too."
+ },
+ {
+  "subject": "mat",
+  "topic": "Syllogism",
+  "kind": "mcq",
+  "lang": "en",
+  "difficulty": 2,
+  "text": "Statements: No cloud is a stone. All stones are hard. Conclusions: I. Some hard things are not clouds. II. No cloud is hard. Which conclusion(s) follow from the statements?",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Both conclusions follow",
+   "Neither conclusion follows"
+  ],
+  "answer": 0,
+  "explanation": "The stones are hard and none of them is a cloud, so some hard things are not clouds. Clouds might still overlap other hard things, so II does not follow."
+ },
+ {
+  "subject": "mat",
+  "topic": "Syllogism",
+  "kind": "mcq",
+  "lang": "en",
+  "difficulty": 3,
+  "text": "Statements: Some rivers are lakes. No lake is a pond. All ponds are wells. Conclusions: I. Some rivers are not ponds. II. Some wells are not lakes. Which conclusion(s) follow from the statements?",
+  "options": [
+   "Only conclusion I follows",
+   "Both conclusions follow",
+   "Only conclusion II follows",
+   "Neither conclusion follows"
+  ],
+  "answer": 1,
+  "explanation": "The rivers that are lakes cannot be ponds, giving I. Every pond is a well and no pond is a lake, so those wells are not lakes, giving II."
+ },
+ {
+  "subject": "mat",
+  "topic": "Syllogism",
+  "kind": "mcq",
+  "lang": "en",
+  "difficulty": 2,
+  "text": "Statements: All bells are rings. Some rings are chimes. Conclusions: I. Some bells are chimes. II. No bell is a chime. Which conclusion(s) follow from the statements?",
+  "options": [
+   "Either conclusion I or II follows",
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Neither conclusion follows"
+  ],
+  "answer": 0,
+  "explanation": "Neither conclusion is certain alone, but they are about the same two terms and one of them must be true, so it is a case of either I or II."
+ },
+ {
+  "subject": "mat",
+  "topic": "Syllogism",
+  "kind": "mcq",
+  "lang": "en",
+  "difficulty": 3,
+  "text": "Statements: All tigers are cats. Some cats are pets. No pet is wild. Conclusions: I. Some cats are not wild. II. Some tigers are not wild. Which conclusion(s) follow from the statements?",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Both conclusions follow",
+   "Neither conclusion follows"
+  ],
+  "answer": 0,
+  "explanation": "The cats that are pets are not wild, so I follows. The pet cats need not be tigers, so nothing is known about tigers and II does not follow."
+ },
+ {
+  "subject": "mat",
+  "topic": "Syllogism",
+  "kind": "mcq",
+  "lang": "en",
+  "difficulty": 3,
+  "text": "Statements: All coins are metals. Some metals are rare. All rare things are costly. Conclusions: I. Some metals are costly. II. Some coins are costly. Which conclusion(s) follow from the statements?",
+  "options": [
+   "Only conclusion II follows",
+   "Both conclusions follow",
+   "Only conclusion I follows",
+   "Neither conclusion follows"
+  ],
+  "answer": 2,
+  "explanation": "The rare metals are costly, so some metals are costly. Those rare metals need not include any coin, so II is not certain."
+ },
+ {
+  "subject": "mat",
+  "topic": "Syllogism",
+  "kind": "mcq",
+  "lang": "en",
+  "difficulty": 3,
+  "text": "Statements: All seats are chairs. No chair is a bench. Conclusions: I. All benches being seats is a possibility. II. Some benches being stools is a possibility. Which conclusion(s) follow from the statements?",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Both conclusions follow",
+   "Neither conclusion follows"
+  ],
+  "answer": 1,
+  "explanation": "Seats lie inside chairs and no chair is a bench, so no seat can be a bench and I is impossible. Stools are not mentioned at all, so an overlap with benches is possible."
+ },
+ {
+  "subject": "mat",
+  "topic": "Syllogism",
+  "kind": "mcq",
+  "lang": "en",
+  "difficulty": 2,
+  "text": "Statements: Some pens are pencils. Some pencils are erasers. Conclusions: I. Some pens are erasers. II. Some erasers are pencils. Which conclusion(s) follow from the statements?",
+  "options": [
+   "Only conclusion I follows",
+   "Both conclusions follow",
+   "Only conclusion II follows",
+   "Neither conclusion follows"
+  ],
+  "answer": 2,
+  "explanation": "Two 'some' statements give no link between pens and erasers, so I fails. Some pencils are erasers reverses directly to II."
+ },
+ {
+  "subject": "mat",
+  "topic": "Syllogism",
+  "kind": "mcq",
+  "lang": "en",
+  "difficulty": 3,
+  "text": "Statements: No glass is a plate. All plates are bowls. Some bowls are cups. Conclusions: I. Some cups are not glasses. II. Some bowls are not glasses. Which conclusion(s) follow from the statements?",
+  "options": [
+   "Only conclusion I follows",
+   "Both conclusions follow",
+   "Neither conclusion follows",
+   "Only conclusion II follows"
+  ],
+  "answer": 3,
+  "explanation": "The bowls that are plates cannot be glasses, so II follows. The cups among the bowls need not be plates, so I is not certain."
+ },
+ {
+  "subject": "mat",
+  "topic": "Syllogism",
+  "kind": "mcq",
+  "lang": "en",
+  "difficulty": 2,
+  "text": "Statements: All doctors are graduates. No graduate is illiterate. Conclusions: I. Some graduates are doctors. II. No doctor is illiterate. Which conclusion(s) follow from the statements?",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Both conclusions follow",
+   "Neither conclusion follows"
+  ],
+  "answer": 2,
+  "explanation": "All doctors are graduates converts to some graduates are doctors. Doctors lie inside graduates, none of whom is illiterate, so II follows too."
+ },
+ {
+  "subject": "mat",
+  "topic": "Syllogism",
+  "kind": "mcq",
+  "lang": "en",
+  "difficulty": 2,
+  "text": "Statements: All singers are dancers. Some dancers are actors. Conclusions: I. Some actors are singers. II. Some dancers are singers. Which conclusion(s) follow from the statements?",
+  "options": [
+   "Only conclusion I follows",
+   "Both conclusions follow",
+   "Only conclusion II follows",
+   "Neither conclusion follows"
+  ],
+  "answer": 2,
+  "explanation": "The actor-dancers may all be outside the singers, so I is not certain. All singers are dancers converts to some dancers are singers."
+ },
+ {
+  "subject": "mat",
+  "topic": "Syllogism",
+  "kind": "mcq",
+  "lang": "en",
+  "difficulty": 3,
+  "text": "Statements: Some stars are moons. All moons are planets. Conclusions: I. All stars being planets is a possibility. II. All planets being moons is a possibility. Which conclusion(s) follow from the statements?",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Neither conclusion follows",
+   "Both conclusions follow"
+  ],
+  "answer": 3,
+  "explanation": "Nothing stops the stars from lying wholly inside planets, and the moons may fill the whole planet circle, so both cases are possible."
+ },
+ {
+  "subject": "mat",
+  "topic": "Syllogism",
+  "kind": "mcq",
+  "lang": "en",
+  "difficulty": 1,
+  "text": "Statements: All pilots are trained. All trained people are calm. Which conclusion follows?",
+  "options": [
+   "All calm people are pilots",
+   "Some calm people are not pilots",
+   "All pilots are calm",
+   "No trained person is a pilot"
+  ],
+  "answer": 2,
+  "explanation": "Pilots lie inside the trained, who lie inside the calm, so all pilots are calm. The reverse, all calm people are pilots, is not given."
+ },
+ {
+  "subject": "mat",
+  "topic": "Syllogism",
+  "kind": "mcq",
+  "lang": "en",
+  "difficulty": 2,
+  "text": "Statements: No ink is a paint. Some paints are dyes. Which conclusion must be true?",
+  "options": [
+   "No dye is an ink",
+   "Some inks are dyes",
+   "Some dyes are not inks",
+   "All dyes are paints"
+  ],
+  "answer": 2,
+  "explanation": "The dyes that are paints cannot be inks, so some dyes are not inks. Dyes outside the paints might still be inks, so 'no dye is an ink' is not certain."
+ },
+ {
+  "subject": "mat",
+  "topic": "Syllogism",
+  "kind": "mcq",
+  "lang": "en",
+  "difficulty": 1,
+  "text": "Statements: No fish is a bird. All parrots are birds. Which conclusion follows?",
+  "options": [
+   "Some fish are parrots",
+   "All birds are parrots",
+   "No parrot is a fish",
+   "Some parrots are fish"
+  ],
+  "answer": 2,
+  "explanation": "Every parrot is a bird and no bird is a fish, so no parrot is a fish."
+ },
+ {
+  "subject": "mat",
+  "topic": "Syllogism",
+  "kind": "mcq",
+  "lang": "en",
+  "difficulty": 3,
+  "text": "Statements: Some keys are locks. All locks are doors. No door is a window. Which conclusion must be true?",
+  "options": [
+   "No key is a window",
+   "Some windows are locks",
+   "All doors are keys",
+   "Some keys are not windows"
+  ],
+  "answer": 3,
+  "explanation": "The keys that are locks are doors, and no door is a window, so those keys are not windows. Other keys could still be windows, so 'no key is a window' is not certain."
+ },
+ {
+  "subject": "mat",
+  "topic": "Venn Diagram Relations",
+  "kind": "mcq",
+  "lang": "en",
+  "difficulty": 1,
+  "text": "Which diagram best shows the relation between Nepal, Asia and Earth?",
+  "options": [
+   "Three separate circles",
+   "One circle inside a second, which is inside a third",
+   "Two separate circles, both inside a third",
+   "One circle inside another, and a third separate from both"
+  ],
+  "answer": 1,
+  "explanation": "Nepal lies within Asia, and Asia lies within the Earth, so the circles sit one inside another."
+ },
+ {
+  "subject": "mat",
+  "topic": "Venn Diagram Relations",
+  "kind": "mcq",
+  "lang": "en",
+  "difficulty": 2,
+  "text": "Which diagram best shows the relation between doctors, women and teachers?",
+  "options": [
+   "Three circles, each overlapping the other two",
+   "Two separate circles, each overlapping a third",
+   "Two overlapping circles, and a third separate from both",
+   "Two overlapping circles, both inside a third"
+  ],
+  "answer": 0,
+  "explanation": "A woman may be a doctor, a teacher or both, and a doctor may also teach, so every pair overlaps and all three can share a region."
+ },
+ {
+  "subject": "mat",
+  "topic": "Venn Diagram Relations",
+  "kind": "mcq",
+  "lang": "en",
+  "difficulty": 2,
+  "text": "Which diagram best shows the relation between mammals, whales and fish?",
+  "options": [
+   "Two separate circles, both inside a third",
+   "Two overlapping circles, and a third separate from both",
+   "One circle inside another, and a third separate from both",
+   "One circle inside a second, which is inside a third"
+  ],
+  "answer": 2,
+  "explanation": "Whales are mammals, so the whale circle lies inside the mammal circle. Fish are not mammals, so their circle stands apart."
+ },
+ {
+  "subject": "mat",
+  "topic": "Venn Diagram Relations",
+  "kind": "mcq",
+  "lang": "en",
+  "difficulty": 2,
+  "text": "Which diagram best shows the relation between players, cricketers and students?",
+  "options": [
+   "Three circles, each overlapping the other two",
+   "One circle inside another, and a third overlapping both",
+   "Two overlapping circles, both inside a third",
+   "Two separate circles, each overlapping a third"
+  ],
+  "answer": 1,
+  "explanation": "Every cricketer is a player, so that circle lies inside. Some students are players and some are cricketers, so the student circle overlaps both."
+ },
+ {
+  "subject": "mat",
+  "topic": "Venn Diagram Relations",
+  "kind": "mcq",
+  "lang": "en",
+  "difficulty": 3,
+  "text": "Which diagram best shows the relation between fathers, brothers and males?",
+  "options": [
+   "Two overlapping circles, both inside a third",
+   "Three circles, each overlapping the other two",
+   "Two separate circles, both inside a third",
+   "One circle inside another, and a third overlapping both"
+  ],
+  "answer": 0,
+  "explanation": "Some fathers are brothers and some are not, so those circles overlap; every father and every brother is male, so both lie inside the male circle."
+ },
+ {
+  "subject": "mat",
+  "topic": "Venn Diagram Relations",
+  "kind": "mcq",
+  "lang": "en",
+  "difficulty": 2,
+  "text": "Which diagram best shows the relation between odd numbers, even numbers and prime numbers?",
+  "options": [
+   "Three circles, each overlapping the other two",
+   "Two separate circles, both inside a third",
+   "Two overlapping circles, and a third separate from both",
+   "Two separate circles, each overlapping a third"
+  ],
+  "answer": 3,
+  "explanation": "No number is both odd and even, so those circles are separate. The prime 2 is even and primes such as 3 are odd, so the prime circle overlaps each."
+ },
+ {
+  "subject": "mat",
+  "topic": "Venn Diagram Relations",
+  "kind": "mcq",
+  "lang": "en",
+  "difficulty": 3,
+  "text": "Which diagram best shows the relation between integers, whole numbers and negative integers?",
+  "options": [
+   "Two overlapping circles, both inside a third",
+   "One circle inside a second, which is inside a third",
+   "One circle inside another, and a third separate from both",
+   "Two separate circles, both inside a third"
+  ],
+  "answer": 3,
+  "explanation": "Whole numbers (0, 1, 2, ...) and negative integers are both integers but share no member, zero being not negative. So two separate circles sit inside the integer circle."
+ },
+ {
+  "subject": "mat",
+  "topic": "Venn Diagram Relations",
+  "kind": "mcq",
+  "lang": "en",
+  "difficulty": 1,
+  "text": "Which diagram best shows the relation between shirts, trousers and clothes?",
+  "options": [
+   "Two separate circles, both inside a third",
+   "One circle inside a second, which is inside a third",
+   "Three separate circles",
+   "Two overlapping circles, both inside a third"
+  ],
+  "answer": 0,
+  "explanation": "Shirts and trousers are both clothes, and nothing is both a shirt and a pair of trousers."
+ },
+ {
+  "subject": "mat",
+  "topic": "Venn Diagram Relations",
+  "kind": "mcq",
+  "lang": "en",
+  "difficulty": 2,
+  "text": "Which diagram best shows the relation between insects, spiders and ants?",
+  "options": [
+   "One circle inside another, and a third separate from both",
+   "Two separate circles, both inside a third",
+   "One circle inside a second, which is inside a third",
+   "Two overlapping circles, and a third separate from both"
+  ],
+  "answer": 0,
+  "explanation": "Ants are insects, so their circle lies inside. Spiders have eight legs and are not insects, so their circle stands apart."
+ },
+ {
+  "subject": "mat",
+  "topic": "Venn Diagram Relations",
+  "kind": "mcq",
+  "lang": "en",
+  "difficulty": 3,
+  "text": "Which diagram best shows the relation between voters of Nepal, citizens of Nepal and children?",
+  "options": [
+   "One circle inside another, and a third overlapping both",
+   "One circle inside another, and a third separate from both",
+   "Two separate circles, both inside a third",
+   "One circle inside another, and a third overlapping only the outer one"
+  ],
+  "answer": 3,
+  "explanation": "Every voter of Nepal is a citizen, so that circle sits inside. Many children are citizens, but no child is old enough to vote, so the child circle overlaps only the citizen circle."
+ },
+ {
+  "subject": "mat",
+  "topic": "Venn Diagram Relations",
+  "kind": "mcq",
+  "lang": "en",
+  "difficulty": 2,
+  "text": "Which diagram best shows the relation between countries, Asian countries and island countries?",
+  "options": [
+   "Two separate circles, both inside a third",
+   "Two overlapping circles, both inside a third",
+   "Three circles, each overlapping the other two",
+   "One circle inside a second, which is inside a third"
+  ],
+  "answer": 1,
+  "explanation": "Asian countries and island countries are both countries, and some, such as Japan, are both, so two overlapping circles sit inside the third."
+ },
+ {
+  "subject": "mat",
+  "topic": "Venn Diagram Relations",
+  "kind": "mcq",
+  "lang": "en",
+  "difficulty": 2,
+  "text": "Which diagram best shows the relation between mothers, women and doctors?",
+  "options": [
+   "Three circles, each overlapping the other two",
+   "One circle inside another, and a third overlapping both",
+   "Two overlapping circles, both inside a third",
+   "One circle inside another, and a third overlapping only the outer one"
+  ],
+  "answer": 1,
+  "explanation": "Every mother is a woman, so that circle lies inside. Some doctors are women and some are mothers, so the doctor circle overlaps both."
+ },
+ {
+  "subject": "mat",
+  "topic": "Venn Diagram Relations",
+  "kind": "mcq",
+  "lang": "en",
+  "difficulty": 2,
+  "text": "Which set of three is shown by one circle inside another, and a third circle separate from both?",
+  "options": [
+   "Copper, metals, wood",
+   "Kings, queens, rulers",
+   "Boys, students, players",
+   "Rivers, lakes, ponds"
+  ],
+  "answer": 0,
+  "explanation": "Copper is a metal and wood is not a metal, giving one circle inside another and a separate third. Kings and queens sit separately inside rulers, and rivers, lakes and ponds are three separate classes."
+ },
+ {
+  "subject": "mat",
+  "topic": "Venn Diagram Relations",
+  "kind": "mcq",
+  "lang": "en",
+  "difficulty": 1,
+  "text": "Which set of three is shown by three separate circles?",
+  "options": [
+   "Squares, rectangles, polygons",
+   "Squares, triangles, circles",
+   "Engineers, women, singers",
+   "Triangles, polygons, circles"
+  ],
+  "answer": 1,
+  "explanation": "No figure is at once a square, a triangle or a circle, so the three classes share nothing. In each other set at least one class lies inside or overlaps another."
+ },
+ {
+  "subject": "mat",
+  "topic": "Venn Diagram Relations",
+  "kind": "mcq",
+  "lang": "en",
+  "difficulty": 3,
+  "text": "Which set of three is shown by two overlapping circles that both lie inside a third?",
+  "options": [
+   "Surgeons, doctors, women",
+   "Men, women, human beings",
+   "Sisters, brothers, females",
+   "Doctors, women, human beings"
+  ],
+  "answer": 3,
+  "explanation": "Some doctors are women, and both doctors and women are human beings. Men and women do not overlap, and brothers are not females."
+ },
+ {
+  "subject": "mat",
+  "topic": "Venn Diagram Relations",
+  "kind": "mcq",
+  "lang": "en",
+  "difficulty": 3,
+  "text": "Which set of three is shown by one circle inside a second, which is inside a third?",
+  "options": [
+   "Bats, birds, vertebrates",
+   "Sparrows, birds, vertebrates",
+   "Whales, fish, vertebrates",
+   "Frogs, reptiles, vertebrates"
+  ],
+  "answer": 1,
+  "explanation": "Sparrows are birds and birds are vertebrates. Bats are mammals, whales are not fish and frogs are amphibians, so in those sets the first circle is not inside the second."
+ },
+ {
+  "subject": "mat",
+  "topic": "Venn Diagram Relations",
+  "kind": "mcq",
+  "lang": "en",
+  "difficulty": 1,
+  "text": "Three circles are drawn so that each overlaps the other two and all three share a common part. Into how many separate regions do they divide the space inside the circles?",
+  "options": [
+   "6",
+   "8",
+   "3",
+   "7"
+  ],
+  "answer": 3,
+  "explanation": "There are 3 regions in one circle only, 3 in exactly two circles and 1 in all three: 3 + 3 + 1 = 7."
+ },
+ {
+  "subject": "mat",
+  "topic": "Venn Diagram Relations",
+  "kind": "mcq",
+  "lang": "en",
+  "difficulty": 2,
+  "text": "Two circles that do not touch each other are both overlapped by a third circle. Into how many separate regions do the three circles divide the space inside them?",
+  "options": [
+   "4",
+   "6",
+   "5",
+   "7"
+  ],
+  "answer": 2,
+  "explanation": "Each outer circle has a part of its own and a part shared with the middle circle (2 + 2), and the middle circle has one part of its own: 5 regions."
+ },
+ {
+  "subject": "mat",
+  "topic": "Venn Diagram Counts",
+  "kind": "mcq",
+  "lang": "en",
+  "difficulty": 1,
+  "text": "In a class of 60 students, 35 like tea, 30 like coffee and 12 like both. How many like neither?",
+  "options": [
+   "7",
+   "13",
+   "17",
+   "53"
+  ],
+  "answer": 0,
+  "explanation": "Those who like at least one = 35 + 30 - 12 = 53, so 60 - 53 = 7 like neither."
+ },
+ {
+  "subject": "mat",
+  "topic": "Venn Diagram Counts",
+  "kind": "mcq",
+  "lang": "en",
+  "difficulty": 2,
+  "text": "Of 80 students, 48 study Physics, 40 study Chemistry and 10 study neither. How many study Physics but not Chemistry?",
+  "options": [
+   "18",
+   "30",
+   "38",
+   "22"
+  ],
+  "answer": 1,
+  "explanation": "At least one subject: 80 - 10 = 70, so both = 48 + 40 - 70 = 18. Physics only = 48 - 18 = 30."
+ },
+ {
+  "subject": "mat",
+  "topic": "Venn Diagram Counts",
+  "kind": "mcq",
+  "lang": "en",
+  "difficulty": 3,
+  "text": "In a survey of 100 people, 50 read paper A, 40 read B and 30 read C. 15 read A and B, 10 read B and C, 12 read A and C, and 5 read all three. How many read none of the three?",
+  "options": [
+   "17",
+   "12",
+   "7",
+   "22"
+  ],
+  "answer": 1,
+  "explanation": "At least one = 50 + 40 + 30 - 15 - 10 - 12 + 5 = 88, so 100 - 88 = 12 read none. Forgetting to add back the 5 gives 17."
+ },
+ {
+  "subject": "mat",
+  "topic": "Venn Diagram Counts",
+  "kind": "mcq",
+  "lang": "en",
+  "difficulty": 1,
+  "text": "In a group, 25 people read only English, 18 read only Nepali, 10 read both and 7 read neither. How many people are in the group?",
+  "options": [
+   "53",
+   "50",
+   "70",
+   "60"
+  ],
+  "answer": 3,
+  "explanation": "25 + 18 + 10 + 7 = 60; the 'only' counts already leave out the 10 who read both."
+ },
+ {
+  "subject": "mat",
+  "topic": "Venn Diagram Counts",
+  "kind": "mcq",
+  "lang": "en",
+  "difficulty": 2,
+  "text": "All 70 members of a club voted for plan A, plan B or both. Plan A got 45 votes and plan B got 38. How many members voted for exactly one plan?",
+  "options": [
+   "13",
+   "83",
+   "32",
+   "57"
+  ],
+  "answer": 3,
+  "explanation": "Both = 45 + 38 - 70 = 13, so exactly one = 70 - 13 = 57."
+ },
+ {
+  "subject": "mat",
+  "topic": "Venn Diagram Counts",
+  "kind": "mcq",
+  "lang": "en",
+  "difficulty": 3,
+  "text": "Each of 90 students plays at least one of football, cricket and volleyball. 50 play football, 40 cricket and 30 volleyball, and 5 play all three. How many play exactly two of the games?",
+  "options": [
+   "30",
+   "20",
+   "25",
+   "10"
+  ],
+  "answer": 1,
+  "explanation": "Total entries 50 + 40 + 30 = 120, which exceeds 90 by 30. Each two-game player adds 1 extra and each three-game player 2, so exactly two = 30 - 2(5) = 20."
+ },
+ {
+  "subject": "mat",
+  "topic": "Venn Diagram Counts",
+  "kind": "mcq",
+  "lang": "en",
+  "difficulty": 2,
+  "text": "Of 50 students, 32 like music and 28 like dance. What is the least number who must like both?",
+  "options": [
+   "28",
+   "0",
+   "10",
+   "18"
+  ],
+  "answer": 2,
+  "explanation": "Even if everyone likes at least one, 32 + 28 - 50 = 10 must be counted twice, so at least 10 like both."
+ },
+ {
+  "subject": "mat",
+  "topic": "Venn Diagram Counts",
+  "kind": "mcq",
+  "lang": "en",
+  "difficulty": 3,
+  "text": "Of 75 commuters, 40 sometimes travel by bus and 33 sometimes travel by bike. What is the greatest possible number who use neither?",
+  "options": [
+   "2",
+   "42",
+   "33",
+   "35"
+  ],
+  "answer": 3,
+  "explanation": "Neither is largest when every bike user also uses the bus, so only 40 use at least one and 75 - 40 = 35 use neither."
+ },
+ {
+  "subject": "mat",
+  "topic": "Venn Diagram Counts",
+  "kind": "mcq",
+  "lang": "en",
+  "difficulty": 2,
+  "text": "In a town, 60% of homes take newspaper X, 45% take Y and 20% take both. What percentage take neither?",
+  "options": [
+   "35%",
+   "15%",
+   "5%",
+   "25%"
+  ],
+  "answer": 1,
+  "explanation": "At least one = 60 + 45 - 20 = 85%, so 100 - 85 = 15% take neither."
+ },
+ {
+  "subject": "mat",
+  "topic": "Venn Diagram Counts",
+  "kind": "mcq",
+  "lang": "en",
+  "difficulty": 3,
+  "text": "In an exam, 70% of candidates passed Maths, 65% passed English and 10% failed both. If 270 candidates passed both, how many candidates were there?",
+  "options": [
+   "540",
+   "450",
+   "600",
+   "675"
+  ],
+  "answer": 2,
+  "explanation": "Passed at least one = 90%, so passed both = 70 + 65 - 90 = 45%. Total = 270 / 0.45 = 600."
+ },
+ {
+  "subject": "mat",
+  "topic": "Venn Diagram Counts",
+  "kind": "mcq",
+  "lang": "en",
+  "difficulty": 1,
+  "text": "40 children like apples, 30 like oranges and 12 like both. How many like apples but not oranges?",
+  "options": [
+   "18",
+   "28",
+   "40",
+   "52"
+  ],
+  "answer": 1,
+  "explanation": "Apples only = 40 - 12 = 28."
+ },
+ {
+  "subject": "mat",
+  "topic": "Venn Diagram Counts",
+  "kind": "mcq",
+  "lang": "en",
+  "difficulty": 3,
+  "text": "Of 120 people, 65 watch Hindi films, 55 English and 50 Nepali. 25 watch Hindi and English, 20 English and Nepali, 22 Hindi and Nepali, and 8 watch all three. How many watch only Nepali films?",
+  "options": [
+   "8",
+   "16",
+   "24",
+   "28"
+  ],
+  "answer": 1,
+  "explanation": "Only Nepali = 50 - 20 - 22 + 8 = 16; the 8 who watch all three were taken away twice, so they are added back once."
+ },
+ {
+  "subject": "mat",
+  "topic": "Venn Diagram Counts",
+  "kind": "mcq",
+  "lang": "en",
+  "difficulty": 2,
+  "text": "Each of 40 people speaks Nepali, Maithili or both. 30 speak Nepali and 18 speak Maithili. How many speak only Maithili?",
+  "options": [
+   "8",
+   "18",
+   "10",
+   "22"
+  ],
+  "answer": 2,
+  "explanation": "Both = 30 + 18 - 40 = 8, so only Maithili = 18 - 8 = 10."
+ },
+ {
+  "subject": "mat",
+  "topic": "Venn Diagram Counts",
+  "kind": "mcq",
+  "lang": "en",
+  "difficulty": 3,
+  "text": "In a survey of 200 people, 110 own a phone, 90 a laptop and 60 a tablet. 40 own a phone and a laptop, 30 a laptop and a tablet, 25 a phone and a tablet, and 15 own all three. How many own exactly one of the three?",
+  "options": [
+   "115",
+   "180",
+   "130",
+   "85"
+  ],
+  "answer": 0,
+  "explanation": "Only phone = 110 - 40 - 25 + 15 = 60, only laptop = 90 - 40 - 30 + 15 = 35, only tablet = 60 - 30 - 25 + 15 = 20, total 115."
+ },
+ {
+  "subject": "mat",
+  "topic": "Venn Diagram Counts",
+  "kind": "mcq",
+  "lang": "en",
+  "difficulty": 2,
+  "text": "23 students play only cricket and 17 play only football. 50 students play cricket in all. How many students play at least one of the two games?",
+  "options": [
+   "67",
+   "40",
+   "90",
+   "57"
+  ],
+  "answer": 0,
+  "explanation": "Both = 50 - 23 = 27, so at least one = 23 + 17 + 27 = 67."
+ },
+ {
+  "subject": "mat",
+  "topic": "Venn Diagram Counts",
+  "kind": "mcq",
+  "lang": "en",
+  "difficulty": 3,
+  "text": "Among people who like tea or coffee, those who like only tea, only coffee and both are in the ratio 5 : 3 : 2. If 40 people like coffee, how many like tea?",
+  "options": [
+   "40",
+   "56",
+   "64",
+   "80"
+  ],
+  "answer": 1,
+  "explanation": "Coffee = 3 + 2 = 5 parts = 40, so one part is 8. Tea = 5 + 2 = 7 parts = 56."
+ },
+ {
+  "subject": "mat",
+  "topic": "Venn Diagram Counts",
+  "kind": "mcq",
+  "lang": "en",
+  "difficulty": 1,
+  "text": "In a class, 18 students have a pen, 15 have a pencil, 6 have both and every student has at least one. How many students are in the class?",
+  "options": [
+   "33",
+   "27",
+   "21",
+   "39"
+  ],
+  "answer": 1,
+  "explanation": "18 + 15 - 6 = 27."
+ },
+ {
+  "subject": "mat",
+  "topic": "Venn Diagram Counts",
+  "kind": "mcq",
+  "lang": "en",
+  "difficulty": 3,
+  "text": "Of 100 students, 80 like apples, 70 like bananas and 60 like cherries. What is the least number who must like all three?",
+  "options": [
+   "50",
+   "30",
+   "0",
+   "10"
+  ],
+  "answer": 3,
+  "explanation": "At most 20, 30 and 40 students dislike each fruit, 90 in all, so at least 100 - 90 = 10 like all three."
+ },
+ {
+  "subject": "mat",
+  "topic": "Data Sufficiency",
+  "kind": "mcq",
+  "lang": "en",
+  "difficulty": 1,
+  "text": "Question: What is the weight of one parcel? Statement I: Two such parcels weigh 9 kg together. Statement II: The parcel weighs more than 4 kg. Which is true?",
+  "options": [
+   "Statement II alone is enough, but I alone is not",
+   "Statement I alone is enough, but II alone is not",
+   "Each statement alone is enough",
+   "Both statements together are needed, but neither alone is enough"
+  ],
+  "answer": 1,
+  "explanation": "I gives one parcel = 9 / 2 = 4.5 kg. II gives only a lower limit."
+ },
+ {
+  "subject": "mat",
+  "topic": "Data Sufficiency",
+  "kind": "mcq",
+  "lang": "en",
+  "difficulty": 2,
+  "text": "Question: Is the integer n even? Statement I: 3n is even. Statement II: n + 4 is even. Which is true?",
+  "options": [
+   "Each statement alone is enough",
+   "Statement I alone is enough, but II alone is not",
+   "Statement II alone is enough, but I alone is not",
+   "Both statements together are needed, but neither alone is enough"
+  ],
+  "answer": 0,
+  "explanation": "If 3n is even, n must be even; if n + 4 is even, n must be even. Each statement settles it alone."
+ },
+ {
+  "subject": "mat",
+  "topic": "Data Sufficiency",
+  "kind": "mcq",
+  "lang": "en",
+  "difficulty": 1,
+  "text": "Question: How old is Ramila now? Statement I: Ramila is 4 years older than Sita. Statement II: In 3 years Sita will be 20. Which is true?",
+  "options": [
+   "Statement I alone is enough, but II alone is not",
+   "Statement II alone is enough, but I alone is not",
+   "Even both statements together are not enough",
+   "Both statements together are needed, but neither alone is enough"
+  ],
+  "answer": 3,
+  "explanation": "II gives Sita = 17 now, and I then gives Ramila = 21. Neither alone gives a number."
+ },
+ {
+  "subject": "mat",
+  "topic": "Data Sufficiency",
+  "kind": "mcq",
+  "lang": "en",
+  "difficulty": 3,
+  "text": "Question: Is x greater than y? Statement I: x > 2y. Statement II: y > 0. Which is true?",
+  "options": [
+   "Both statements together are needed, but neither alone is enough",
+   "Statement I alone is enough, but II alone is not",
+   "Statement II alone is enough, but I alone is not",
+   "Even both statements together are not enough"
+  ],
+  "answer": 0,
+  "explanation": "With y positive, x > 2y > y, so yes. I alone fails (x = -5, y = -3 fits but x < y), and II says nothing about x."
+ },
+ {
+  "subject": "mat",
+  "topic": "Data Sufficiency",
+  "kind": "mcq",
+  "lang": "en",
+  "difficulty": 1,
+  "text": "Question: Who is the tallest of P, Q and R? Statement I: P is taller than both Q and R. Statement II: R is taller than Q. Which is true?",
+  "options": [
+   "Statement II alone is enough, but I alone is not",
+   "Both statements together are needed, but neither alone is enough",
+   "Each statement alone is enough",
+   "Statement I alone is enough, but II alone is not"
+  ],
+  "answer": 3,
+  "explanation": "I alone shows P is the tallest. II compares only Q and R."
+ },
+ {
+  "subject": "mat",
+  "topic": "Data Sufficiency",
+  "kind": "mcq",
+  "lang": "en",
+  "difficulty": 2,
+  "text": "Question: What is the two-digit number? Statement I: The sum of its digits is 9. Statement II: It is a multiple of 9 between 60 and 70. Which is true?",
+  "options": [
+   "Statement II alone is enough, but I alone is not",
+   "Statement I alone is enough, but II alone is not",
+   "Both statements together are needed, but neither alone is enough",
+   "Each statement alone is enough"
+  ],
+  "answer": 0,
+  "explanation": "The only multiple of 9 between 60 and 70 is 63, so II settles it. I allows 18, 27, 36 and others."
+ },
+ {
+  "subject": "mat",
+  "topic": "Data Sufficiency",
+  "kind": "mcq",
+  "lang": "en",
+  "difficulty": 2,
+  "text": "Question: Is the integer n divisible by 6? Statement I: n is divisible by 12. Statement II: n is divisible by 9. Which is true?",
+  "options": [
+   "Statement II alone is enough, but I alone is not",
+   "Each statement alone is enough",
+   "Statement I alone is enough, but II alone is not",
+   "Both statements together are needed, but neither alone is enough"
+  ],
+  "answer": 2,
+  "explanation": "Every multiple of 12 is a multiple of 6. II allows 18 (yes) and 9 (no)."
+ },
+ {
+  "subject": "mat",
+  "topic": "Data Sufficiency",
+  "kind": "mcq",
+  "lang": "en",
+  "difficulty": 3,
+  "text": "Question: How many children stand in the queue? Statement I: Bimala is 7th from the front. Statement II: Bimala stands exactly in the middle of the queue. Which is true?",
+  "options": [
+   "Both statements together are needed, but neither alone is enough",
+   "Statement I alone is enough, but II alone is not",
+   "Statement II alone is enough, but I alone is not",
+   "Even both statements together are not enough"
+  ],
+  "answer": 0,
+  "explanation": "Together, 6 children stand ahead of her and so 6 behind her, making 13. I gives no length and II gives no position."
+ },
+ {
+  "subject": "mat",
+  "topic": "Data Sufficiency",
+  "kind": "mcq",
+  "lang": "en",
+  "difficulty": 3,
+  "text": "Question: For integers p and q, is p + q even? Statement I: p - q is even. Statement II: p is odd. Which is true?",
+  "options": [
+   "Statement II alone is enough, but I alone is not",
+   "Statement I alone is enough, but II alone is not",
+   "Both statements together are needed, but neither alone is enough",
+   "Each statement alone is enough"
+  ],
+  "answer": 1,
+  "explanation": "p + q = (p - q) + 2q, so if p - q is even then p + q is even. II alone says nothing about q."
+ },
+ {
+  "subject": "mat",
+  "topic": "Data Sufficiency",
+  "kind": "mcq",
+  "lang": "en",
+  "difficulty": 3,
+  "text": "Question: How many sisters does Hari, a boy, have? Statement I: Hari's father has four children. Statement II: Hari's sister Gita has exactly two brothers. Which is true?",
+  "options": [
+   "Statement II alone is enough, but I alone is not",
+   "Statement I alone is enough, but II alone is not",
+   "Even both statements together are not enough",
+   "Both statements together are needed, but neither alone is enough"
+  ],
+  "answer": 3,
+  "explanation": "II shows two boys, Hari and one more. With I, the remaining two children are Gita and another girl, so Hari has 2 sisters. II alone leaves the number of girls open."
+ },
+ {
+  "subject": "mat",
+  "topic": "Data Sufficiency",
+  "kind": "mcq",
+  "lang": "en",
+  "difficulty": 2,
+  "text": "Question: What is the value of x? Statement I: x is a prime number between 20 and 30. Statement II: x is odd. Which is true?",
+  "options": [
+   "Even both statements together are not enough",
+   "Statement I alone is enough, but II alone is not",
+   "Both statements together are needed, but neither alone is enough",
+   "Statement II alone is enough, but I alone is not"
+  ],
+  "answer": 0,
+  "explanation": "I leaves 23 or 29, and both are odd, so even together the value is not fixed."
+ },
+ {
+  "subject": "mat",
+  "topic": "Data Sufficiency",
+  "kind": "mcq",
+  "lang": "en",
+  "difficulty": 3,
+  "text": "Question: What is the speed of the train? Statement I: It passes a pole in 12 seconds. Statement II: It passes a 300 m long platform in 27 seconds. Which is true?",
+  "options": [
+   "Statement I alone is enough, but II alone is not",
+   "Statement II alone is enough, but I alone is not",
+   "Even both statements together are not enough",
+   "Both statements together are needed, but neither alone is enough"
+  ],
+  "answer": 3,
+  "explanation": "Together, L/12 = (L + 300)/27 gives L = 240 m, so the speed is 20 m/s. Either alone has two unknowns."
+ },
+ {
+  "subject": "mat",
+  "topic": "Data Sufficiency",
+  "kind": "mcq",
+  "lang": "en",
+  "difficulty": 2,
+  "text": "Question: Is the real number x positive? Statement I: $x^3 > 0$. Statement II: $x^2 > 0$. Which is true?",
+  "options": [
+   "Statement I alone is enough, but II alone is not",
+   "Statement II alone is enough, but I alone is not",
+   "Each statement alone is enough",
+   "Both statements together are needed, but neither alone is enough"
+  ],
+  "answer": 0,
+  "explanation": "A cube is positive only for positive x. A square is positive for any non-zero x, including negatives."
+ },
+ {
+  "subject": "mat",
+  "topic": "Data Sufficiency",
+  "kind": "mcq",
+  "lang": "en",
+  "difficulty": 2,
+  "text": "Question: In a class of 40 students, what is Ram's rank from the top? Statement I: Shyam is 5 ranks above Ram. Statement II: Ram is 16th from the bottom. Which is true?",
+  "options": [
+   "Statement II alone is enough, but I alone is not",
+   "Statement I alone is enough, but II alone is not",
+   "Both statements together are needed, but neither alone is enough",
+   "Each statement alone is enough"
+  ],
+  "answer": 0,
+  "explanation": "From II, rank from the top = 40 - 16 + 1 = 25. I gives only a gap between two unknown ranks."
+ },
+ {
+  "subject": "mat",
+  "topic": "Data Sufficiency",
+  "kind": "mcq",
+  "lang": "en",
+  "difficulty": 2,
+  "text": "Question: What is the average of a, b and c? Statement I: a + b = 14. Statement II: b + c = 18. Which is true?",
+  "options": [
+   "Both statements together are needed, but neither alone is enough",
+   "Statement I alone is enough, but II alone is not",
+   "Even both statements together are not enough",
+   "Statement II alone is enough, but I alone is not"
+  ],
+  "answer": 2,
+  "explanation": "Together the statements give a + 2b + c = 32, not a + b + c; a different b changes the sum, so the average stays unknown."
+ },
+ {
+  "subject": "mat",
+  "topic": "Data Sufficiency",
+  "kind": "mcq",
+  "lang": "en",
+  "difficulty": 3,
+  "text": "Question: What is the price of one pen? Statement I: 4 pens and 3 pencils cost Rs. 50. Statement II: 8 pens and 6 pencils cost Rs. 100. Which is true?",
+  "options": [
+   "Both statements together are needed, but neither alone is enough",
+   "Statement I alone is enough, but II alone is not",
+   "Each statement alone is enough",
+   "Even both statements together are not enough"
+  ],
+  "answer": 3,
+  "explanation": "II is just I doubled, so together they give only one equation in two unknowns."
+ },
+ {
+  "subject": "mat",
+  "topic": "Data Sufficiency",
+  "kind": "mcq",
+  "lang": "en",
+  "difficulty": 2,
+  "text": "Question: Which direction is Mina facing? Statement I: If she turns 90 degrees to her right, she will face south. Statement II: If she turns 90 degrees to her left, she will face north. Which is true?",
+  "options": [
+   "Statement I alone is enough, but II alone is not",
+   "Statement II alone is enough, but I alone is not",
+   "Both statements together are needed, but neither alone is enough",
+   "Each statement alone is enough"
+  ],
+  "answer": 3,
+  "explanation": "Turning right to face south means she faces east now; turning left to face north also means east. Each alone is enough."
+ },
+ {
+  "subject": "mat",
+  "topic": "Data Sufficiency",
+  "kind": "mcq",
+  "lang": "en",
+  "difficulty": 3,
+  "text": "Question: Is the integer m odd? Statement I: m(m + 1) is even. Statement II: m + 7 is even. Which is true?",
+  "options": [
+   "Statement I alone is enough, but II alone is not",
+   "Statement II alone is enough, but I alone is not",
+   "Each statement alone is enough",
+   "Even both statements together are not enough"
+  ],
+  "answer": 1,
+  "explanation": "The product of two consecutive integers is always even, so I tells nothing. If m + 7 is even, m must be odd."
+ },
+ {
+  "subject": "mat",
+  "topic": "Quantity Puzzles",
+  "kind": "mcq",
+  "lang": "en",
+  "difficulty": 2,
+  "text": "A tray of 48 eggs is shared among Pema, Ram and Sita. Pema gets 6 more than Ram, and Sita gets as many as Pema and Ram together. How many eggs does Ram get?",
+  "options": [
+   "15",
+   "12",
+   "9",
+   "24"
+  ],
+  "answer": 2,
+  "explanation": "Let Ram get r: Pema r + 6 and Sita 2r + 6, so 4r + 12 = 48 and r = 9 (Pema 15, Sita 24)."
+ },
+ {
+  "subject": "mat",
+  "topic": "Quantity Puzzles",
+  "kind": "mcq",
+  "lang": "en",
+  "difficulty": 3,
+  "text": "Six friends A, B, C, D, E and F hold different sums of money. A has more than B but less than C. D has more than C. E has less than B. F has more than D. Who has the fourth largest sum?",
+  "options": [
+   "C",
+   "B",
+   "A",
+   "D"
+  ],
+  "answer": 2,
+  "explanation": "From the conditions the order from most is F, D, C, A, B, E, so A is fourth."
+ },
+ {
+  "subject": "mat",
+  "topic": "Quantity Puzzles",
+  "kind": "mcq",
+  "lang": "en",
+  "difficulty": 2,
+  "text": "A basket holds 30 apples and oranges. Twice the number of apples is 6 more than the number of oranges. How many oranges are there?",
+  "options": [
+   "18",
+   "12",
+   "24",
+   "16"
+  ],
+  "answer": 0,
+  "explanation": "With a + o = 30 and 2a = o + 6, adding gives 3a = 36, so a = 12 and o = 18."
+ },
+ {
+  "subject": "mat",
+  "topic": "Quantity Puzzles",
+  "kind": "mcq",
+  "lang": "en",
+  "difficulty": 2,
+  "text": "A bag has 20 coins, all Rs. 5 or Rs. 2 coins, worth Rs. 76 in total. How many Rs. 5 coins are there?",
+  "options": [
+   "8",
+   "12",
+   "10",
+   "14"
+  ],
+  "answer": 1,
+  "explanation": "5x + 2(20 - x) = 76 gives 3x = 36, so x = 12. Check: 60 + 16 = 76."
+ },
+ {
+  "subject": "mat",
+  "topic": "Quantity Puzzles",
+  "kind": "mcq",
+  "lang": "en",
+  "difficulty": 2,
+  "text": "A farm has hens and goats with 40 heads and 112 legs. How many hens are there?",
+  "options": [
+   "16",
+   "24",
+   "28",
+   "20"
+  ],
+  "answer": 1,
+  "explanation": "If all 40 were hens there would be 80 legs; the extra 32 legs come from goats at 2 extra each, so 16 goats and 24 hens."
+ },
+ {
+  "subject": "mat",
+  "topic": "Quantity Puzzles",
+  "kind": "mcq",
+  "lang": "en",
+  "difficulty": 2,
+  "text": "Five students K, L, M, N and O own different numbers of books. K has more than L. M has fewer than N but more than K. O has fewer than L. Who owns the middle number of books?",
+  "options": [
+   "M",
+   "L",
+   "K",
+   "N"
+  ],
+  "answer": 2,
+  "explanation": "The order from most is N, M, K, L, O, so K is in the middle."
+ },
+ {
+  "subject": "mat",
+  "topic": "Quantity Puzzles",
+  "kind": "mcq",
+  "lang": "en",
+  "difficulty": 3,
+  "text": "Six students U, V, W, X, Y and Z scored different marks. U scored more than both V and W. X scored less than W but more than Z. Y scored more than U. V scored less than Z. Who scored the second lowest?",
+  "options": [
+   "X",
+   "V",
+   "Z",
+   "W"
+  ],
+  "answer": 2,
+  "explanation": "The order from the top is Y, U, W, X, Z, V, so Z is second from the bottom."
+ },
+ {
+  "subject": "mat",
+  "topic": "Quantity Puzzles",
+  "kind": "mcq",
+  "lang": "en",
+  "difficulty": 2,
+  "text": "Three bags A, B and C hold 60 kg of rice in all. A holds 8 kg more than B, and C holds twice as much as B. How much rice is in bag A?",
+  "options": [
+   "13 kg",
+   "26 kg",
+   "21 kg",
+   "19 kg"
+  ],
+  "answer": 2,
+  "explanation": "B + (B + 8) + 2B = 60 gives B = 13, so A = 21 kg and C = 26 kg."
+ },
+ {
+  "subject": "mat",
+  "topic": "Quantity Puzzles",
+  "kind": "mcq",
+  "lang": "en",
+  "difficulty": 3,
+  "text": "The ages of a father and his son add up to 56 years. Four years ago the father was three times as old as the son. How old will the father be four years from now?",
+  "options": [
+   "40 years",
+   "36 years",
+   "44 years",
+   "48 years"
+  ],
+  "answer": 2,
+  "explanation": "F + S = 56 and F - 4 = 3(S - 4) give S = 16 and F = 40, so in four years he will be 44."
+ },
+ {
+  "subject": "mat",
+  "topic": "Quantity Puzzles",
+  "kind": "mcq",
+  "lang": "en",
+  "difficulty": 3,
+  "text": "If Asha gives Bina Rs. 10, they will have equal amounts. If Bina gives Asha Rs. 10, Asha will have twice as much as Bina. How much does Asha have?",
+  "options": [
+   "Rs. 70",
+   "Rs. 50",
+   "Rs. 60",
+   "Rs. 80"
+  ],
+  "answer": 0,
+  "explanation": "The first condition gives A = B + 20. The second gives B + 30 = 2(B - 10), so B = 50 and A = 70."
+ },
+ {
+  "subject": "mat",
+  "topic": "Quantity Puzzles",
+  "kind": "mcq",
+  "lang": "en",
+  "difficulty": 2,
+  "text": "A jar holds 45 red, blue and green marbles. There are 5 more red than blue, and the number of green is 10 less than twice the number of red. How many green marbles are there?",
+  "options": [
+   "20",
+   "15",
+   "10",
+   "25"
+  ],
+  "answer": 0,
+  "explanation": "Let blue = b: red = b + 5 and green = 2(b + 5) - 10 = 2b. Then 4b + 5 = 45, so b = 10, red 15 and green 20."
+ },
+ {
+  "subject": "mat",
+  "topic": "Quantity Puzzles",
+  "kind": "mcq",
+  "lang": "en",
+  "difficulty": 3,
+  "text": "The first child takes half of a pile of sweets and one more. The second child takes half of what is left and one more. Four sweets are then left. How many sweets were in the pile at first?",
+  "options": [
+   "18",
+   "22",
+   "20",
+   "26"
+  ],
+  "answer": 1,
+  "explanation": "Work backwards: before the second child (4 + 1) x 2 = 10; before the first child (10 + 1) x 2 = 22."
+ },
+ {
+  "subject": "mat",
+  "topic": "Quantity Puzzles",
+  "kind": "mcq",
+  "lang": "en",
+  "difficulty": 2,
+  "text": "A and B together weigh 90 kg, B and C weigh 100 kg, and A and C weigh 110 kg. What is C's weight?",
+  "options": [
+   "60 kg",
+   "50 kg",
+   "55 kg",
+   "70 kg"
+  ],
+  "answer": 0,
+  "explanation": "Adding all three gives 2(A + B + C) = 300, so the total is 150 and C = 150 - 90 = 60 kg."
+ },
+ {
+  "subject": "mat",
+  "topic": "Quantity Puzzles",
+  "kind": "mcq",
+  "lang": "en",
+  "difficulty": 3,
+  "text": "Six bottles P, Q, R, S, T and U hold different volumes. Q holds more than R but less than T. U holds less than R. P holds more than T. S holds less than U. Which bottle holds the third smallest volume?",
+  "options": [
+   "U",
+   "Q",
+   "T",
+   "R"
+  ],
+  "answer": 3,
+  "explanation": "The order from largest is P, T, Q, R, U, S, so from the smallest it is S, U, R: R is third smallest."
+ },
+ {
+  "subject": "mat",
+  "topic": "Quantity Puzzles",
+  "kind": "mcq",
+  "lang": "en",
+  "difficulty": 3,
+  "text": "When 6 people sit on each bench in a hall, 4 people have to stand. When 8 sit on each bench, 2 benches stay empty. How many people are there?",
+  "options": [
+   "60",
+   "64",
+   "10",
+   "68"
+  ],
+  "answer": 1,
+  "explanation": "6b + 4 = 8(b - 2) gives b = 10 benches, so there are 6 x 10 + 4 = 64 people. Check: 64 / 8 = 8 benches used, 2 empty."
+ },
+ {
+  "subject": "mat",
+  "topic": "Quantity Puzzles",
+  "kind": "mcq",
+  "lang": "en",
+  "difficulty": 1,
+  "text": "Anu has twice as many marbles as Bijay. Bijay has 5 more than Chirag, who has 7. How many marbles does Anu have?",
+  "options": [
+   "14",
+   "12",
+   "19",
+   "24"
+  ],
+  "answer": 3,
+  "explanation": "Bijay has 7 + 5 = 12, so Anu has 2 x 12 = 24."
+ },
+ {
+  "subject": "mat",
+  "topic": "Quantity Puzzles",
+  "kind": "mcq",
+  "lang": "en",
+  "difficulty": 1,
+  "text": "Kiran has 3 more pens than Sunil, and together they have 21 pens. How many pens does Kiran have?",
+  "options": [
+   "9",
+   "18",
+   "11",
+   "12"
+  ],
+  "answer": 3,
+  "explanation": "Sunil has (21 - 3) / 2 = 9, so Kiran has 12."
+ },
+ {
+  "subject": "mat",
+  "topic": "Quantity Puzzles",
+  "kind": "mcq",
+  "lang": "en",
+  "difficulty": 2,
+  "text": "A show sold 30 tickets for Rs. 1020. Adult tickets cost Rs. 50 and child tickets Rs. 20. How many child tickets were sold?",
+  "options": [
+   "16",
+   "14",
+   "18",
+   "12"
+  ],
+  "answer": 0,
+  "explanation": "50a + 20(30 - a) = 1020 gives 30a = 420, so a = 14 adults and 16 children."
+ }
+]

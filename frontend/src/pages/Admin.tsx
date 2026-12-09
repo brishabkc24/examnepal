@@ -370,7 +370,7 @@ function Overview({ data }: { data: AdminOverview }) {
       {scored.length > 0 && (
         <section className="opens">
           <h2>Best scorers</h2>
-          <p>Only full mock tests count. The week’s best scorer in each exam is given free mock tests automatically when the week ends on Saturday night.</p>
+          <p>Only full mock tests count. The week’s best scorer in each exam is given free mock tests automatically when the week ends on Saturday night, if their paper reached the minimum score.</p>
           <div className="table-wrap">
             <table className="table">
               <thead>
@@ -387,7 +387,13 @@ function Overview({ data }: { data: AdminOverview }) {
                     <td>{leader(track.scorers.this_week)}</td>
                     <td>
                       {leader(track.scorers.last_week)}
-                      {track.scorers.last_week && <small className="winner__more">Free pass until {dayMonth(track.scorers.pass_until - 1)}</small>}
+                      {track.scorers.last_week && (
+                        <small className="winner__more">
+                          {track.scorers.last_week.prize
+                            ? `Free pass until ${dayMonth(track.scorers.pass_until - 1)}`
+                            : `Under ${track.scorers.prize_min_percent}%: no free pass`}
+                        </small>
+                      )}
                     </td>
                   </tr>
                 ))}

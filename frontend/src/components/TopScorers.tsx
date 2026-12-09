@@ -72,7 +72,7 @@ export function TopScorers({ track, exam }: { track: string; exam: string }) {
             </span>
             <span className="pass__title">The week’s best scorer wins {span(data.prize_days)} of free mock tests</span>
             <span className="pass__text">
-              Score the highest in the {papers} from Sunday to Saturday and every mock test is free for you for the next {span(data.prize_days)}. {left(data.week_ends_at)}
+              Score the highest in the {papers} from Sunday to Saturday, with at least {data.prize_min_percent}% of the marks, and every mock test is free for you for the next {span(data.prize_days)}. {left(data.week_ends_at)}
             </span>
           </p>
           <div className="seg" role="group" aria-label="Which scores to show">
@@ -93,7 +93,9 @@ export function TopScorers({ track, exam }: { track: string; exam: string }) {
           {won && (
             <p className="ui muted scorers__last">
               Last week’s best scorer: <strong>{won.name}</strong>, {percent(won.score, won.max)} in {won.test}.
-              {won.you && ` That is you: your mock tests are free until ${dayMonth(data.week_started_at + data.prize_days * DAY - 1)}.`}
+              {won.prize
+                ? won.you && ` That is you: your mock tests are free until ${dayMonth(data.week_started_at + data.prize_days * DAY - 1)}.`
+                : ` The prize needs ${data.prize_min_percent}%, so nobody won it last week.`}
             </p>
           )}
         </>

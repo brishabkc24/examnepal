@@ -111,13 +111,14 @@ export type Board = {
   week_started_at: number;
   week_ends_at: number;
   prize_days: number;
+  prize_min_percent: number; // the week's best paper must reach this share of the marks to win
   tests: string[]; // the full mock tests that count; an exam with none has no board
   all_time: BoardRow[];
   this_week: BoardRow[];
-  last_week: BoardRow | null;
+  last_week: (BoardRow & { prize: boolean }) | null; // prize: their paper was good enough to win
 };
 /** A leader as the admin sees them, with the email. */
-export type Winner = { name: string; email: string; test: string; score: number; max: number };
+export type Winner = { name: string; email: string; test: string; score: number; max: number; prize?: boolean };
 
 /** A request for an account, where the admin approves new accounts: see backend/app/approval.py. */
 export type AccountRequest = {
@@ -170,6 +171,6 @@ export type AdminOverview = {
     name: string;
     subjects: { slug: string; name: string; mcq: number; qa: number; hidden: number }[];
     tests: { slug: string; name: string; ready: boolean; short: { subject: string; have: number; need: number }[] }[];
-    scorers: { week_started_at: number; tests: string[]; this_week: Winner | null; last_week: Winner | null; pass_until: number };
+    scorers: { week_started_at: number; tests: string[]; this_week: Winner | null; last_week: Winner | null; pass_until: number; prize_min_percent: number };
   }[];
 };

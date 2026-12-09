@@ -9,6 +9,8 @@ sittings that scored above zero.
 
 A week runs from Sunday to Saturday in Nepal time. The best scorer of a week in each exam
 wins a free pass: for the two weeks after it, mock tests cost them nothing (billing.py).
+The prize has a floor: the week's best paper must reach PRIZE_MIN_SHARE of the marks, so
+one lucky mark in an empty week wins nothing. A week nobody reaches it has no winner.
 Nothing runs on a timer: the pass is given the first time anyone opens the board after
 the week has ended, and only once, which the (exam, week) pair in FreePass guarantees.
 The admin page shows who is leading and who won, with their email.
@@ -30,6 +32,7 @@ WEEK = 7 * DAY
 BOARD_SIZE = 5
 FULL_MOCK_QUESTIONS = 50  # a paper this long or longer is a full mock test, and counts
 PRIZE_DAYS = 14  # how long the week's best scorer sits mock tests free
+PRIZE_MIN_SHARE = 0.4  # the share of the marks the week's best paper must reach to win it
 
 
 def week_start(now: float) -> float:
@@ -110,13 +113,15 @@ def public_row(row: dict, viewer_id: int | None) -> dict:
 
 
 def give_prize(db: Session, track_id: int, now: float) -> dict | None:
-    """Last week's best scorer, who is given their free pass here if they do not hold it yet."""
+    """Last week's best scorer, with "prize": whether their paper was good enough to win.
+    A winner is given their free pass here if they do not hold it yet."""
     start = week_start(now)
     won = top_scorers(db, track_id, since=start - WEEK, until=start, size=1)
     if not won:
         return None
+    won[0]["prize"] = won[0]["score"] >= PRIZE_MIN_SHARE * won[0]["max"]
     given = select(FreePass.id).where(FreePass.track_id == track_id, FreePass.week_start == start - WEEK)
-    if db.scalar(given) is None:
+    if won[0]["prize"] and db.scalar(given) is None:
         db.add(
             FreePass(
                 user_id=won[0]["user_id"],
@@ -142,10 +147,11 @@ def board_json(db: Session, track_id: int, now: float, viewer_id: int | None = N
         "week_started_at": start,
         "week_ends_at": start + WEEK,
         "prize_days": PRIZE_DAYS,
+        "prize_min_percent": round(PRIZE_MIN_SHARE * 100),
         "tests": [test.name for test in full_mocks(db, track_id)],  # the papers that count; none, no board
         "all_time": [public_row(row, viewer_id) for row in top_scorers(db, track_id)],
         "this_week": [public_row(row, viewer_id) for row in top_scorers(db, track_id, since=start)],
-        "last_week": public_row(last[0], viewer_id) if last else None,
+        "last_week": {**public_row(last[0], viewer_id), "prize": last[0]["prize"]} if last else None,
     }
 
 
@@ -153,7 +159,7 @@ def winner_json(row: dict | None) -> dict | None:
     """A leader as the admin sees them: with the email, to give the prize to."""
     if row is None:
         return None
-    return {key: row[key] for key in ("name", "email", "test", "score", "max")}
+    return {key: row[key] for key in ("name", "email", "test", "score", "max", "prize") if key in row}
 
 
 def winners_json(db: Session, track_id: int, now: float) -> dict:
@@ -166,4 +172,5 @@ def winners_json(db: Session, track_id: int, now: float) -> dict:
         "this_week": winner_json(leading[0] if leading else None),
         "last_week": winner_json(give_prize(db, track_id, now)),
         "pass_until": start + PRIZE_DAYS * DAY,
+        "prize_min_percent": round(PRIZE_MIN_SHARE * 100),
     }

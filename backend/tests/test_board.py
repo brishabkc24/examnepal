@@ -149,6 +149,7 @@ def test_last_weeks_best_scorer_sits_tests_free_for_two_weeks(paid, boss):
     assert paid.get("/api/billing", headers=asha).json()["can_start"] is False
     board = paid.get("/api/tracks/demo/board", headers=asha).json()
     assert board["last_week"]["name"] == "Asha" and board["last_week"]["you"] is True
+    assert board["last_week"]["prize"] is True
     assert board["this_week"] == [] and names(board["all_time"]) == ["Asha", "Bina"]
 
     terms = paid.get("/api/billing", headers=asha).json()
@@ -168,6 +169,21 @@ def test_last_weeks_best_scorer_sits_tests_free_for_two_weeks(paid, boss):
     scorers = paid.get("/api/admin/overview", headers=boss).json()["tracks"][0]["scorers"]
     assert scorers["last_week"]["email"] == "asha@example.com" and scorers["pass_until"] == until
     assert scorers["this_week"]["name"] == "Asha"
+
+
+def test_a_weak_best_paper_wins_no_prize(paid, boss):
+    key = answer_key(paid, boss)
+    asha = join(paid, "Asha")
+    assert sit(paid, asha, key, 1) < 0.4 * 9  # one right answer: the best of the week, but under 40%
+    move_back(paid, "asha@example.com", WEEK)
+
+    board = paid.get("/api/tracks/demo/board", headers=asha).json()
+    assert board["prize_min_percent"] == 40
+    assert board["last_week"]["name"] == "Asha" and board["last_week"]["prize"] is False
+    assert paid.get("/api/billing", headers=asha).json()["pass_until"] is None
+    assert paid.post("/api/tests/demo-test/start", headers=asha).status_code == 402
+    scorers = paid.get("/api/admin/overview", headers=boss).json()["tracks"][0]["scorers"]
+    assert scorers["last_week"]["prize"] is False and scorers["prize_min_percent"] == 40
 
 
 def test_a_pass_runs_out(paid, boss):

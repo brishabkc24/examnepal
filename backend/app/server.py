@@ -9,6 +9,9 @@ Settings come from the environment:
                           nothing, means each new account waits for the admin. This is only where it
                           starts: the admin page has a switch, and once used it wins (see approval.py)
   EXAMAPP_STATIC          the folder of the built website, when this server should serve it
+  EXAMAPP_SEED_IN_BACKGROUND  "on" starts answering at once and loads the question files behind it,
+                          file by file. For a host that gives a server only a few minutes to start:
+                          the bank is too large to load in that time (the Dockerfile sets it)
   EXAMAPP_CORS_ORIGINS    extra web addresses allowed to call the API, comma separated
   EXAMAPP_FREE_TESTS      how many mock tests an account gets free (2)
   EXAMAPP_TEST_PRICE      rupees for each test after that (10); 0 opens mock tests to everyone, free
@@ -21,6 +24,7 @@ from __future__ import annotations
 
 import logging
 import os
+import threading
 from contextlib import asynccontextmanager
 from pathlib import Path
 
@@ -73,6 +77,7 @@ def create_app(
     pricing: Pricing | None = None,
     admin_user: str | None = None,
     approve_accounts: bool | None = None,
+    seed_in_background: bool | None = None,
 ) -> FastAPI:
     database = database if database is not None else os.environ.get("DATABASE_URL")
     if admin_password is None:
@@ -98,17 +103,35 @@ def create_app(
             providers=providers_from_settings(),
         )
 
+    if seed_in_background is None:
+        seed_in_background = os.environ.get("EXAMAPP_SEED_IN_BACKGROUND", "").strip().lower() in ("on", "yes", "true", "1")
+
     engine, sessions = open_database(database)
     if seed_dir is not None:
         with sessions() as db:
             sync_catalog(db, seed_dir)
-            added = load_questions(db, seed_dir)
             db.commit()
-            if added:
-                log.info("added %d starter questions", added)
+            if not seed_in_background:
+                added = load_questions(db, seed_dir)
+                db.commit()
+                if added:
+                    log.info("added %d starter questions", added)
+
+    def load_behind() -> None:
+        """The question files, loaded after the server has begun answering. Each file is
+        saved as it goes, so a restart part-way through loses nothing."""
+        try:
+            with sessions() as db:
+                added = load_questions(db, seed_dir, save_each_file=True)
+                db.commit()
+            log.info("added %d starter questions in the background", added)
+        except Exception:  # the server must keep answering whatever a file holds
+            log.exception("loading the starter questions stopped")
 
     @asynccontextmanager
     async def lifespan(_app: FastAPI):
+        if seed_in_background and seed_dir is not None:
+            threading.Thread(target=load_behind, name="seed", daemon=True).start()
         yield
         engine.dispose()
 

@@ -462,3 +462,19 @@ def test_an_exam_can_draw_on_another_exams_questions(tmp_path, seed_dir):
         paper = client.post("/api/tests/twin-demo-test/start", headers=guest)
         assert paper.status_code == 200 and len(paper.json()["questions"]) == 7
         assert client.get("/api/health").json()["questions"] == 38
+
+
+def test_questions_can_load_after_the_server_has_started(tmp_path, seed_dir):
+    """seed_in_background: the server answers at once and the question files arrive behind it."""
+    import time
+
+    app = create_app(database=f"sqlite:///{(tmp_path / 'behind.db').as_posix()}", seed_dir=seed_dir, seed_in_background=True)
+    with TestClient(app) as client:
+        assert client.get("/api/health").status_code == 200  # up before the questions are
+        for _ in range(100):
+            if client.get("/api/health").json()["questions"] == 19:
+                break
+            time.sleep(0.1)
+        assert client.get("/api/health").json()["questions"] == 19
+        tracks = client.get("/api/tracks", headers=as_guest(client)).json()["tracks"]
+        assert [track["slug"] for track in tracks] == ["demo"]

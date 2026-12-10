@@ -216,8 +216,10 @@ def exams_of_file(name: str, sharing: dict[str, list[str]]) -> list[str]:
     return named + [other for slug in named for other in sharing.get(slug, []) if other not in named]
 
 
-def load_questions(db: Session, seed_dir: Path = SEED_DIR) -> int:
-    """Adds the starter questions that are not in the database yet. Returns how many were added."""
+def load_questions(db: Session, seed_dir: Path = SEED_DIR, *, save_each_file: bool = False) -> int:
+    """Adds the starter questions that are not in the database yet. Returns how many were added.
+    With `save_each_file` every file is committed as it is loaded, so a load that is cut short
+    (the host restarting the server) carries on from where it stopped."""
     folder = seed_dir / "questions"
     if not folder.is_dir():
         return 0
@@ -238,5 +240,7 @@ def load_questions(db: Session, seed_dir: Path = SEED_DIR) -> int:
                     raise ValueError(f"{file.name}, question {index + 1}: {error}") from error
             added, _ = add_questions(db, track, items)
             total += added
+        if save_each_file:
+            db.commit()
     db.flush()
     return total

@@ -1,0 +1,1442 @@
+[
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For what value of $k$ are $k - 2$, $2k + 1$ and $4k + 2$ three consecutive terms of an arithmetic progression?",
+    "options": [
+      "$4$",
+      "$-2$",
+      "$1$",
+      "$2$"
+    ],
+    "answer": 3,
+    "explanation": "For an AP, $2(2k + 1) = (k - 2) + (4k + 2)$, so $4k + 2 = 5k$ and $k = 2$. The terms are $0, 5, 10$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The values of $k$ for which $k - 1$, $k + 1$ and $2k + 5$ are three consecutive terms of a geometric progression are",
+    "options": [
+      "$2$ only",
+      "$-2$ or $3$",
+      "$2$ or $-3$",
+      "$3$ only"
+    ],
+    "answer": 2,
+    "explanation": "$(k + 1)^2 = (k - 1)(2k + 5)$ gives $k^2 + k - 6 = 0$, so $k = 2$ (terms $1, 3, 9$) or $k = -3$ (terms $-4, -2, -1$)."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The $3$rd, $5$th and $9$th terms of an AP with nonzero common difference are in geometric progression. The common ratio of this GP is",
+    "options": [
+      "$4$",
+      "$3$",
+      "$2$",
+      "$\\frac{1}{2}$"
+    ],
+    "answer": 2,
+    "explanation": "$(a + 4d)^2 = (a + 2d)(a + 8d)$ gives $2ad = 0$, so $a = 0$. The terms are $2d, 4d, 8d$, with ratio $2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The geometric series $1 + (k - 1) + (k - 1)^2 + (k - 1)^3 + \\cdots$ has a finite sum exactly when",
+    "options": [
+      "$1 < k < 2$",
+      "$-1 < k < 1$",
+      "$0 < k < 2$",
+      "$k < 2$"
+    ],
+    "answer": 2,
+    "explanation": "An infinite GP converges when $|r| < 1$. Here $|k - 1| < 1$, which gives $0 < k < 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "An infinite geometric series has first term $3$ and a negative common ratio. Its sum $S$ can take exactly the values",
+    "options": [
+      "$0 < S < 3$",
+      "$\\frac{3}{2} < S < 3$",
+      "$S > \\frac{3}{2}$",
+      "$1 < S < 3$"
+    ],
+    "answer": 1,
+    "explanation": "$S = \\frac{3}{1 - r}$ with $-1 < r < 0$, so $1 < 1 - r < 2$ and $\\frac{3}{2} < S < 3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The greatest value of $k$ for which $4^x + 4^{1 - x} \\ge k$ holds for every real $x$ is",
+    "options": [
+      "$5$",
+      "$4$",
+      "$8$",
+      "$2$"
+    ],
+    "answer": 1,
+    "explanation": "$4^x + \\frac{4}{4^x} \\ge 2\\sqrt{4^x \\cdot \\frac{4}{4^x}} = 4$ by AM-GM, with equality when $4^x = 2$. So the least value of the sum, and the greatest $k$, is $4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "$n$ arithmetic means are inserted between $3$ and $45$, and their sum is $240$. The value of $n$ is",
+    "options": [
+      "$8$",
+      "$12$",
+      "$10$",
+      "$15$"
+    ],
+    "answer": 2,
+    "explanation": "The sum of $n$ arithmetic means between $a$ and $b$ is $\\frac{n(a + b)}{2} = 24n$. Setting $24n = 240$ gives $n = 10$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The sum of the first $n$ terms of an AP is $3n^2 + kn$. If its fourth term is $26$, then $k$ equals",
+    "options": [
+      "$5$",
+      "$2$",
+      "$7$",
+      "$3$"
+    ],
+    "answer": 0,
+    "explanation": "$t_4 = S_4 - S_3 = 3(16 - 9) + k(4 - 3) = 21 + k$. So $21 + k = 26$ and $k = 5$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The least number of terms of the AP $2 + 5 + 8 + \\cdots$ whose sum exceeds $200$ is",
+    "options": [
+      "$10$",
+      "$13$",
+      "$11$",
+      "$12$"
+    ],
+    "answer": 3,
+    "explanation": "$S_n = \\frac{n(3n + 1)}{2}$. $S_{11} = 187$ and $S_{12} = 222$, so the sum first exceeds $200$ at $n = 12$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "If the roots of $x^3 - 12x^2 + kx - 28 = 0$ are in arithmetic progression, then $k$ equals",
+    "options": [
+      "$39$",
+      "$36$",
+      "$41$",
+      "$32$"
+    ],
+    "answer": 0,
+    "explanation": "The roots sum to $12$, so the middle root is $4$. Putting $x = 4$: $64 - 192 + 4k - 28 = 0$, so $k = 39$ (roots $1, 4, 7$)."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "If the roots of $x^3 - 14x^2 + kx - 64 = 0$ are in geometric progression, then $k$ equals",
+    "options": [
+      "$48$",
+      "$64$",
+      "$56$",
+      "$52$"
+    ],
+    "answer": 2,
+    "explanation": "The product of the roots is $64$, so the middle root is $4$. Putting $x = 4$: $64 - 224 + 4k - 64 = 0$, so $k = 56$ (roots $2, 4, 8$)."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For $|k| < 1$, the series $1 + 2k + 3k^2 + 4k^3 + \\cdots$ has sum $\\frac{9}{4}$. The value of $k$ is",
+    "options": [
+      "$-\\frac{1}{3}$",
+      "$\\frac{1}{3}$",
+      "$\\frac{2}{3}$",
+      "$\\frac{1}{2}$"
+    ],
+    "answer": 1,
+    "explanation": "The sum is $\\frac{1}{(1 - k)^2} = \\frac{9}{4}$, so $1 - k = \\frac{2}{3}$ (positive since $|k| < 1$) and $k = \\frac{1}{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The fifth term of an AP is $0$ and its common difference is $k$. For every value of $k$, the sum of its first nine terms is",
+    "options": [
+      "$5k$",
+      "$45k$",
+      "$0$",
+      "$9k$"
+    ],
+    "answer": 2,
+    "explanation": "$S_9 = \\frac{9}{2}(t_1 + t_9) = 9t_5$ because $t_5$ is the middle term. With $t_5 = 0$, $S_9 = 0$ whatever $k$ is."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The value of $x$ for which $3$, $x$ and $6$ are in harmonic progression is",
+    "options": [
+      "$\\frac{9}{2}$",
+      "$5$",
+      "$3\\sqrt{2}$",
+      "$4$"
+    ],
+    "answer": 3,
+    "explanation": "The harmonic mean of $3$ and $6$ is $\\frac{2 \\cdot 3 \\cdot 6}{3 + 6} = 4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The number of terms of the AP $20 + 17 + 14 + \\cdots$ that must be taken for the sum to be $65$ is",
+    "options": [
+      "$5$",
+      "$10$",
+      "$13$",
+      "$8$"
+    ],
+    "answer": 1,
+    "explanation": "$S_n = \\frac{n}{2}[40 - 3(n - 1)] = 65$ gives $3n^2 - 43n + 130 = 0$, so $n = 10$ or $\\frac{13}{3}$. Only $n = 10$ is a whole number."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The least positive integer $n$ for which $1 + \\frac{1}{2} + \\frac{1}{4} + \\cdots + \\frac{1}{2^{n-1}} > 1.99$ is",
+    "options": [
+      "$8$",
+      "$10$",
+      "$7$",
+      "$9$"
+    ],
+    "answer": 0,
+    "explanation": "The sum is $2 - \\frac{1}{2^{n-1}}$. It exceeds $1.99$ when $2^{n-1} > 100$, so $n - 1 \\ge 7$ and $n = 8$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The geometric series $1 + \\frac{2x}{x + 1} + \\left(\\frac{2x}{x + 1}\\right)^2 + \\cdots$ converges exactly when",
+    "options": [
+      "$0 < x < 1$",
+      "$x < 1$",
+      "$-\\frac{1}{3} < x < 1$",
+      "$-1 < x < 1$"
+    ],
+    "answer": 2,
+    "explanation": "We need $|2x| < |x + 1|$, i.e. $4x^2 < (x + 1)^2$, so $3x^2 - 2x - 1 < 0$, i.e. $(3x + 1)(x - 1) < 0$, giving $-\\frac{1}{3} < x < 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The least positive integer $n$ for which $1^2 + 2^2 + \\cdots + n^2 > 500$ is",
+    "options": [
+      "$12$",
+      "$11$",
+      "$9$",
+      "$10$"
+    ],
+    "answer": 1,
+    "explanation": "$\\sum r^2 = \\frac{n(n + 1)(2n + 1)}{6}$. For $n = 10$ it is $385$ and for $n = 11$ it is $506$, so $n = 11$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The sum of the first $n$ odd natural numbers is $289$. Then $n$ equals",
+    "options": [
+      "$34$",
+      "$16$",
+      "$17$",
+      "$18$"
+    ],
+    "answer": 2,
+    "explanation": "The sum of the first $n$ odd numbers is $n^2$. So $n^2 = 289$ and $n = 17$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Three numbers in AP have sum $15$ and product $80$. If the common difference $d$ is positive, then $d$ equals",
+    "options": [
+      "$9$",
+      "$3$",
+      "$4$",
+      "$2$"
+    ],
+    "answer": 1,
+    "explanation": "Take the numbers as $5 - d, 5, 5 + d$. Then $5(25 - d^2) = 80$, so $d^2 = 9$ and $d = 3$ (numbers $2, 5, 8$)."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Three numbers in GP have sum $26$ and product $216$. The possible values of the common ratio are",
+    "options": [
+      "$2$ or $\\frac{1}{2}$",
+      "$3$ only",
+      "$3$ or $\\frac{1}{3}$",
+      "$4$ or $\\frac{1}{4}$"
+    ],
+    "answer": 2,
+    "explanation": "The middle number is $\\sqrt[3]{216} = 6$. Then $\\frac{6}{r} + 6 + 6r = 26$ gives $3r^2 - 10r + 3 = 0$, so $r = 3$ or $\\frac{1}{3}$ (numbers $2, 6, 18$)."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $a$ and $b$ are positive real numbers with $a + b = 10$, then the set of all possible values of $ab$ is",
+    "options": [
+      "$(0, 25]$",
+      "$(0, 10]$",
+      "$[25, \\infty)$",
+      "$(0, 25)$"
+    ],
+    "answer": 0,
+    "explanation": "By AM-GM, $\\sqrt{ab} \\le \\frac{a + b}{2} = 5$, so $ab \\le 25$ with equality at $a = b = 5$; $ab$ can be made as close to $0$ as we like."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For what value of $\\lambda$ does the series $\\lambda + \\frac{\\lambda}{3} + \\frac{\\lambda}{9} + \\cdots$ have sum $12$?",
+    "options": [
+      "$8$",
+      "$6$",
+      "$4$",
+      "$9$"
+    ],
+    "answer": 0,
+    "explanation": "The sum is $\\frac{\\lambda}{1 - \\frac{1}{3}} = \\frac{3\\lambda}{2} = 12$, so $\\lambda = 8$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The sum of the first $n$ terms of a series is $S_n = 2^n - 1 + k$. For what value of $k$ is the series a geometric progression?",
+    "options": [
+      "$0$",
+      "$2$",
+      "$1$",
+      "$-1$"
+    ],
+    "answer": 0,
+    "explanation": "For $n \\ge 2$, $t_n = S_n - S_{n-1} = 2^{n-1}$, a GP with ratio $2$. We need $t_1 = 1 + k$ to equal $t_2 / 2 = 1$, so $k = 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Logarithm and Exponential Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "If the coefficient of $x^3$ in the expansion of $e^{kx}$ is $\\frac{9}{2}$, then $k$ equals",
+    "options": [
+      "$2$",
+      "$3$",
+      "$27$",
+      "$9$"
+    ],
+    "answer": 1,
+    "explanation": "The coefficient of $x^3$ in $e^{kx}$ is $\\frac{k^3}{3!}$. So $\\frac{k^3}{6} = \\frac{9}{2}$, $k^3 = 27$ and $k = 3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Logarithm and Exponential Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The expansion of $\\ln(1 + 3x)$ in ascending powers of $x$ is valid for",
+    "options": [
+      "$-\\frac{1}{3} \\le x < \\frac{1}{3}$",
+      "$-1 < x \\le 1$",
+      "$-3 < x \\le 3$",
+      "$-\\frac{1}{3} < x \\le \\frac{1}{3}$"
+    ],
+    "answer": 3,
+    "explanation": "$\\ln(1 + y)$ expands for $-1 < y \\le 1$. With $y = 3x$ this is $-\\frac{1}{3} < x \\le \\frac{1}{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Logarithm and Exponential Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The coefficient of $x^2$ in the expansion of $e^x + \\ln(1 + kx)$ is zero for",
+    "options": [
+      "$k = 1$ only",
+      "$k = \\pm 1$",
+      "$k = \\pm 2$",
+      "$k = 0$"
+    ],
+    "answer": 1,
+    "explanation": "The $x^2$ coefficients are $\\frac{1}{2}$ from $e^x$ and $-\\frac{k^2}{2}$ from $\\ln(1 + kx)$. Their sum is zero when $k^2 = 1$, i.e. $k = \\pm 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Logarithm and Exponential Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For what value of $x$ does the series $x - \\frac{x^2}{2} + \\frac{x^3}{3} - \\frac{x^4}{4} + \\cdots$ equal $\\ln\\frac{3}{2}$?",
+    "options": [
+      "$\\frac{1}{2}$",
+      "$\\frac{3}{2}$",
+      "$-\\frac{1}{2}$",
+      "$\\frac{2}{3}$"
+    ],
+    "answer": 0,
+    "explanation": "The series is $\\ln(1 + x)$. Setting $\\ln(1 + x) = \\ln\\frac{3}{2}$ gives $x = \\frac{1}{2}$, which lies in the interval of convergence."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Logarithm and Exponential Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The series $x + \\frac{x^2}{2} + \\frac{x^3}{3} + \\cdots$ converges exactly for",
+    "options": [
+      "$-1 \\le x \\le 1$",
+      "$-1 < x < 1$",
+      "$-1 < x \\le 1$",
+      "$-1 \\le x < 1$"
+    ],
+    "answer": 3,
+    "explanation": "The series is $-\\ln(1 - x)$. At $x = -1$ it is the alternating harmonic series (converges); at $x = 1$ it is the harmonic series (diverges). So $-1 \\le x < 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Logarithm and Exponential Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The coefficient of $x^4$ in the expansion of $e^x \\cdot e^{kx}$ is $\\frac{2}{3}$. The possible values of $k$ are",
+    "options": [
+      "$1$ only",
+      "$-1$ or $3$",
+      "$2$ or $-2$",
+      "$1$ or $-3$"
+    ],
+    "answer": 3,
+    "explanation": "$e^x e^{kx} = e^{(1 + k)x}$, whose $x^4$ coefficient is $\\frac{(1 + k)^4}{24} = \\frac{2}{3}$. So $(1 + k)^4 = 16$, $1 + k = \\pm 2$, giving $k = 1$ or $-3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Logarithm and Exponential Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "If $\\log_{\\sqrt{k}} 27 = 6$, then $k$ equals",
+    "options": [
+      "$\\sqrt{3}$",
+      "$27$",
+      "$9$",
+      "$3$"
+    ],
+    "answer": 3,
+    "explanation": "$(\\sqrt{k})^6 = k^3 = 27$, so $k = 3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Logarithm and Exponential Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The set of all $x$ satisfying $\\log_{1/2}(x - 1) > -2$ is",
+    "options": [
+      "$x < 5$",
+      "$1 < x < 3$",
+      "$x > 5$",
+      "$1 < x < 5$"
+    ],
+    "answer": 3,
+    "explanation": "The base is less than $1$, so the inequality reverses: $0 < x - 1 < \\left(\\frac{1}{2}\\right)^{-2} = 4$. Hence $1 < x < 5$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Logarithm and Exponential Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The number of real values of $x$ satisfying $\\log_2 x + \\log_2(x - 3) = 2$ is",
+    "options": [
+      "$2$",
+      "$1$",
+      "$0$",
+      "$3$"
+    ],
+    "answer": 1,
+    "explanation": "$x(x - 3) = 4$ gives $x^2 - 3x - 4 = 0$, so $x = 4$ or $-1$. Only $x = 4$ satisfies $x > 3$, so there is one value."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Logarithm and Exponential Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For what base $k$ does $\\log_k 2 + \\log_k 4 + \\log_k 8 = 3$?",
+    "options": [
+      "$4$",
+      "$16$",
+      "$8$",
+      "$2$"
+    ],
+    "answer": 0,
+    "explanation": "The left side is $\\log_k 64$. So $k^3 = 64$ and $k = 4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Logarithm and Exponential Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The value of $\\log_{10}(x^2 - 5x + 7)$ is negative exactly when",
+    "options": [
+      "$2 < x < 3$",
+      "$x < 2$ or $x > 3$",
+      "$0 < x < 5$",
+      "$1 < x < 6$"
+    ],
+    "answer": 0,
+    "explanation": "We need $0 < x^2 - 5x + 7 < 1$. The left part always holds (discriminant $-3$); the right gives $x^2 - 5x + 6 < 0$, i.e. $2 < x < 3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Logarithm and Exponential Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The coefficient of $x^n$ in the expansion of $(1 + x)e^x$ is $\\frac{1}{20}$. The value of $n$ is",
+    "options": [
+      "$4$",
+      "$6$",
+      "$3$",
+      "$5$"
+    ],
+    "answer": 3,
+    "explanation": "The coefficient is $\\frac{1}{n!} + \\frac{1}{(n - 1)!} = \\frac{n + 1}{n!}$. For $n = 5$ it is $\\frac{6}{120} = \\frac{1}{20}$; for $n = 4$ it is $\\frac{5}{24}$ and for $n = 6$ it is $\\frac{7}{720}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Logarithm and Exponential Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For $|x| < 1$, the series $x + \\frac{x^3}{3} + \\frac{x^5}{5} + \\cdots$ equals $\\ln 2$ when $x$ is",
+    "options": [
+      "$\\frac{1}{2}$",
+      "$\\frac{3}{5}$",
+      "$\\frac{3}{4}$",
+      "$\\frac{1}{3}$"
+    ],
+    "answer": 1,
+    "explanation": "The series equals $\\frac{1}{2}\\ln\\frac{1 + x}{1 - x}$. Setting this to $\\ln 2$ gives $\\frac{1 + x}{1 - x} = 4$, so $x = \\frac{3}{5}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Logarithm and Exponential Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The equation $4^x - 4 \\cdot 2^x + k = 0$ has two distinct real roots exactly when",
+    "options": [
+      "$k < 4$",
+      "$0 < k \\le 4$",
+      "$k \\le 4$",
+      "$0 < k < 4$"
+    ],
+    "answer": 3,
+    "explanation": "With $y = 2^x > 0$, we need $y^2 - 4y + k = 0$ to have two distinct positive roots: discriminant $16 - 4k > 0$ and product $k > 0$. So $0 < k < 4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Logarithm and Exponential Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The equation $\\log_2(x^2 + k) = 3$ has at least one real solution exactly when",
+    "options": [
+      "$k < 8$",
+      "$k \\ge 8$",
+      "$k > 0$",
+      "$k \\le 8$"
+    ],
+    "answer": 3,
+    "explanation": "The equation means $x^2 = 8 - k$, which has a real solution when $8 - k \\ge 0$, i.e. $k \\le 8$ ($k = 8$ gives $x = 0$)."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Logarithm and Exponential Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For what base $b$ is $\\log_b 0.25 = -2$?",
+    "options": [
+      "$4$",
+      "$2$",
+      "$\\frac{1}{2}$",
+      "$16$"
+    ],
+    "answer": 1,
+    "explanation": "$b^{-2} = \\frac{1}{4}$, so $b^2 = 4$ and $b = 2$ (a base must be positive)."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Logarithm and Exponential Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The set of all $x$ satisfying $\\log_3 x > \\log_9(x + 6)$ is",
+    "options": [
+      "$x > 6$",
+      "$x > -2$",
+      "$0 < x < 3$",
+      "$x > 3$"
+    ],
+    "answer": 3,
+    "explanation": "$\\log_3 x = \\log_9 x^2$, so we need $x^2 > x + 6$ with $x > 0$. $(x - 3)(x + 2) > 0$ with $x > 0$ gives $x > 3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Logarithm and Exponential Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The coefficient of $x^2$ in the expansion of $\\frac{e^{ax}}{1 - x}$ is $5$. The positive value of $a$ is",
+    "options": [
+      "$2$",
+      "$3$",
+      "$4$",
+      "$1$"
+    ],
+    "answer": 0,
+    "explanation": "Multiplying $1 + ax + \\frac{a^2x^2}{2} + \\cdots$ by $1 + x + x^2 + \\cdots$, the $x^2$ coefficient is $1 + a + \\frac{a^2}{2} = 5$. So $a^2 + 2a - 8 = 0$ and $a = 2$ (or $-4$)."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Logarithm and Exponential Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Given $\\log_{10} 2 = 0.3010$, the least positive integer $n$ for which $2^n$ has $10$ digits is",
+    "options": [
+      "$30$",
+      "$29$",
+      "$33$",
+      "$31$"
+    ],
+    "answer": 0,
+    "explanation": "$2^n$ has $10$ digits when $9 \\le n \\log_{10} 2 < 10$. Since $\\frac{9}{0.3010} \\approx 29.9$, the least $n$ is $30$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Logarithm and Exponential Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The inequality $e^x \\ge 1 + kx$ holds for every real $x$ exactly when",
+    "options": [
+      "$k \\ge 1$",
+      "$0 \\le k \\le 1$",
+      "$k = 1$",
+      "$k = 0$"
+    ],
+    "answer": 2,
+    "explanation": "$f(x) = e^x - 1 - kx$ has $f(0) = 0$, so $x = 0$ must be a minimum: $f'(0) = 1 - k = 0$. For $k = 1$, $e^x = 1 + x + \\frac{x^2}{2!} + \\cdots \\ge 1 + x$ for all $x$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Logarithm and Exponential Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The function $\\log_2(\\log_3 x)$ is defined exactly for",
+    "options": [
+      "$x > 3$",
+      "$x > 0$",
+      "$x \\ge 1$",
+      "$x > 1$"
+    ],
+    "answer": 3,
+    "explanation": "We need $x > 0$ for $\\log_3 x$ and then $\\log_3 x > 0$ for the outer log, which gives $x > 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Binomial Theorem",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "If the coefficients of $x^3$ and $x^7$ in the expansion of $(1 + x)^n$ are equal, then $n$ equals",
+    "options": [
+      "$3$",
+      "$10$",
+      "$7$",
+      "$21$"
+    ],
+    "answer": 1,
+    "explanation": "$\\binom{n}{3} = \\binom{n}{7}$ with $3 \\ne 7$ requires $3 + 7 = n$, so $n = 10$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Binomial Theorem",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The coefficient of $x^2$ in $(1 + kx)^6$ is $135$. The positive value of $k$ is",
+    "options": [
+      "$9$",
+      "$15$",
+      "$1$",
+      "$3$"
+    ],
+    "answer": 3,
+    "explanation": "The coefficient is $\\binom{6}{2}k^2 = 15k^2 = 135$, so $k^2 = 9$ and $k = 3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Binomial Theorem",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In the expansion of $(1 + x)^n$, the $5$th term from the beginning and the $5$th term from the end are the same term. Then $n$ equals",
+    "options": [
+      "$8$",
+      "$9$",
+      "$4$",
+      "$10$"
+    ],
+    "answer": 0,
+    "explanation": "There are $n + 1$ terms, so the $5$th from the end is the $(n - 3)$th term. Setting $n - 3 = 5$ gives $n = 8$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Binomial Theorem",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The term independent of $x$ in $\\left(x^2 + \\frac{k}{x}\\right)^9$ is $5376$. The possible values of $k$ are",
+    "options": [
+      "$\\pm 2$",
+      "$\\pm 4$",
+      "$\\pm\\sqrt{2}$",
+      "$2$ only"
+    ],
+    "answer": 0,
+    "explanation": "$T_{r+1} = \\binom{9}{r}k^r x^{18 - 3r}$, independent of $x$ for $r = 6$. So $84k^6 = 5376$, $k^6 = 64$ and $k = \\pm 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Binomial Theorem",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For a nonzero $x$, the $4$th term of $(2 + x)^5$ is twice its $3$rd term. Then $x$ equals",
+    "options": [
+      "$8$",
+      "$4$",
+      "$2$",
+      "$1$"
+    ],
+    "answer": 1,
+    "explanation": "$T_4 = \\binom{5}{3}2^2x^3 = 40x^3$ and $T_3 = \\binom{5}{2}2^3x^2 = 80x^2$. $40x^3 = 160x^2$ gives $x = 4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Binomial Theorem",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Three consecutive terms in the expansion of $(1 + x)^n$ have coefficients $28$, $56$ and $70$. The value of $n$ is",
+    "options": [
+      "$8$",
+      "$10$",
+      "$9$",
+      "$7$"
+    ],
+    "answer": 0,
+    "explanation": "Ratios give $\\frac{n - r}{r + 1} = 2$ and $\\frac{n - r - 1}{r + 2} = \\frac{5}{4}$, so $r = 2$ and $n = 8$: $\\binom{8}{2}, \\binom{8}{3}, \\binom{8}{4} = 28, 56, 70$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Binomial Theorem",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The binomial expansion of $(3 + 2x)^{-2}$ in ascending powers of $x$ is valid for",
+    "options": [
+      "$|x| < \\frac{3}{2}$",
+      "$|x| < 1$",
+      "$|x| < 3$",
+      "$|x| < \\frac{2}{3}$"
+    ],
+    "answer": 0,
+    "explanation": "$(3 + 2x)^{-2} = \\frac{1}{9}\\left(1 + \\frac{2x}{3}\\right)^{-2}$, which expands when $\\left|\\frac{2x}{3}\\right| < 1$, i.e. $|x| < \\frac{3}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Binomial Theorem",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The coefficient of $x$ in $(1 + x)^4(1 + kx)^3$ is $10$. Then $k$ equals",
+    "options": [
+      "$6$",
+      "$3$",
+      "$2$",
+      "$1$"
+    ],
+    "answer": 2,
+    "explanation": "The $x$ coefficient is $4 + 3k$. Setting $4 + 3k = 10$ gives $k = 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Binomial Theorem",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The sum of the coefficients in the expansion of $(kx^2 - 2x + 1)^5$ is $32$. The value of $k$ is",
+    "options": [
+      "$5$",
+      "$3$",
+      "$2$",
+      "$1$"
+    ],
+    "answer": 1,
+    "explanation": "Put $x = 1$: $(k - 2 + 1)^5 = (k - 1)^5 = 32$, so $k - 1 = 2$ and $k = 3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Binomial Theorem",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The sum of the binomial coefficients in the expansion of $(1 + x)^n$ is $4096$. The value of $n$ is",
+    "options": [
+      "$11$",
+      "$12$",
+      "$13$",
+      "$64$"
+    ],
+    "answer": 1,
+    "explanation": "The sum of the coefficients is $2^n = 4096 = 2^{12}$, so $n = 12$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Binomial Theorem",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The greatest binomial coefficient in the expansion of $(1 + x)^n$ is $70$. Then $n$ equals",
+    "options": [
+      "$9$",
+      "$6$",
+      "$7$",
+      "$8$"
+    ],
+    "answer": 3,
+    "explanation": "The greatest coefficient is the middle one. $\\binom{8}{4} = 70$, while $n = 7$ gives $35$ and $n = 9$ gives $126$, so $n = 8$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Binomial Theorem",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In the expansion of $(1 + x)^{20}$, the coefficient of $x^r$ equals the coefficient of $x^{r+4}$. Then $r$ equals",
+    "options": [
+      "$4$",
+      "$10$",
+      "$8$",
+      "$6$"
+    ],
+    "answer": 2,
+    "explanation": "$\\binom{20}{r} = \\binom{20}{r + 4}$ with $r \\ne r + 4$ needs $r + (r + 4) = 20$, so $r = 8$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Binomial Theorem",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For a nonzero $a$, the coefficients of $x^2$ and $x^3$ in $(2 + ax)^6$ are equal. Then $a$ equals",
+    "options": [
+      "$\\frac{2}{3}$",
+      "$3$",
+      "$\\frac{3}{2}$",
+      "$\\frac{1}{2}$"
+    ],
+    "answer": 2,
+    "explanation": "The coefficients are $\\binom{6}{2}2^4a^2 = 240a^2$ and $\\binom{6}{3}2^3a^3 = 160a^3$. Equating gives $a = \\frac{240}{160} = \\frac{3}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Binomial Theorem",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In the expansion of $(1 + x)^n$, the coefficient of $x^4$ is three times the coefficient of $x^3$. Then $n$ equals",
+    "options": [
+      "$15$",
+      "$16$",
+      "$12$",
+      "$13$"
+    ],
+    "answer": 0,
+    "explanation": "$\\frac{\\binom{n}{4}}{\\binom{n}{3}} = \\frac{n - 3}{4} = 3$, so $n = 15$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Binomial Theorem",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The expansion of $(a + b + c)^n$ has $28$ terms. The value of $n$ is",
+    "options": [
+      "$8$",
+      "$7$",
+      "$6$",
+      "$5$"
+    ],
+    "answer": 2,
+    "explanation": "$(a + b + c)^n$ has $\\binom{n + 2}{2}$ terms. $\\frac{(n + 2)(n + 1)}{2} = 28$ gives $(n + 2)(n + 1) = 56$, so $n = 6$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Binomial Theorem",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The expansion of $(1 + 2x + x^2)^k$ has $21$ terms. The value of $k$ is",
+    "options": [
+      "$10$",
+      "$20$",
+      "$7$",
+      "$11$"
+    ],
+    "answer": 0,
+    "explanation": "$(1 + 2x + x^2)^k = (1 + x)^{2k}$, which has $2k + 1$ terms. So $2k + 1 = 21$ and $k = 10$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Binomial Theorem",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For a positive integer $k$, the coefficient of $x^2$ in the expansion of $(1 - x)^{-k}$ is $10$. Then $k$ equals",
+    "options": [
+      "$4$",
+      "$5$",
+      "$10$",
+      "$3$"
+    ],
+    "answer": 0,
+    "explanation": "The coefficient of $x^2$ in $(1 - x)^{-k}$ is $\\frac{k(k + 1)}{2}$. Setting this to $10$ gives $k = 4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Binomial Theorem",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For a positive constant $k$, the expansion of $\\sqrt{1 - kx}$ in powers of $x$ is valid exactly for $|x| < \\frac{1}{4}$. Then $k$ equals",
+    "options": [
+      "$\\frac{1}{4}$",
+      "$2$",
+      "$4$",
+      "$16$"
+    ],
+    "answer": 2,
+    "explanation": "The expansion is valid for $|kx| < 1$, i.e. $|x| < \\frac{1}{k}$. So $\\frac{1}{k} = \\frac{1}{4}$ and $k = 4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Binomial Theorem",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The expression $9^n - 8n - 1$ is divisible by $64$ for",
+    "options": [
+      "all positive integers $n$",
+      "even $n$ only",
+      "odd $n$ only",
+      "$n \\ge 2$ only"
+    ],
+    "answer": 0,
+    "explanation": "$9^n = (1 + 8)^n = 1 + 8n + \\binom{n}{2}8^2 + \\cdots$, so $9^n - 8n - 1$ is a sum of multiples of $64$ for every $n \\ge 1$ (it is $0$ when $n = 1$)."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Binomial Theorem",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For a positive integer $k$, the coefficient of $x^3$ in $(1 + x)^k$ equals the coefficient of $x$. Then $k$ equals",
+    "options": [
+      "$5$",
+      "$3$",
+      "$6$",
+      "$4$"
+    ],
+    "answer": 3,
+    "explanation": "$\\binom{k}{3} = k$ gives $(k - 1)(k - 2) = 6$, so $k^2 - 3k - 4 = 0$ and $k = 4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Binomial Theorem",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The term independent of $x$ in $\\left(x + \\frac{1}{x}\\right)^{2n}$ is $252$. Then $n$ equals",
+    "options": [
+      "$10$",
+      "$6$",
+      "$5$",
+      "$4$"
+    ],
+    "answer": 2,
+    "explanation": "The constant term is the middle term $\\binom{2n}{n}$. Since $\\binom{10}{5} = 252$, $2n = 10$ and $n = 5$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Binomial Theorem",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The expansion of $(1 + x)^n$ has two middle terms, each with coefficient $126$. Then $n$ equals",
+    "options": [
+      "$9$",
+      "$8$",
+      "$10$",
+      "$7$"
+    ],
+    "answer": 0,
+    "explanation": "Two middle terms mean $n$ is odd, with coefficients $\\binom{n}{\\frac{n-1}{2}}$. Since $\\binom{9}{4} = \\binom{9}{5} = 126$, $n = 9$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Binomial Theorem",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In the expansion of $(1 + x)^{29}$, the $(2r + 1)$th and $(r + 3)$th terms are different terms with equal coefficients. Then $r$ equals",
+    "options": [
+      "$7$",
+      "$10$",
+      "$9$",
+      "$2$"
+    ],
+    "answer": 2,
+    "explanation": "$\\binom{29}{2r} = \\binom{29}{r + 2}$ with $2r \\ne r + 2$ needs $2r + r + 2 = 29$, so $r = 9$ (the $19$th and $12$th terms)."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "If $^nP_2 = 90$, then $n$ equals",
+    "options": [
+      "$45$",
+      "$11$",
+      "$9$",
+      "$10$"
+    ],
+    "answer": 3,
+    "explanation": "$n(n - 1) = 90 = 10 \\times 9$, so $n = 10$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $^nC_5 = {^nC_9}$, then $^nP_2$ equals",
+    "options": [
+      "$182$",
+      "$210$",
+      "$91$",
+      "$196$"
+    ],
+    "answer": 0,
+    "explanation": "$^nC_5 = {^nC_9}$ gives $n = 5 + 9 = 14$. Then $^{14}P_2 = 14 \\times 13 = 182$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "If $^nP_r = 840$ and $^nC_r = 35$, then $r$ equals",
+    "options": [
+      "$24$",
+      "$5$",
+      "$3$",
+      "$4$"
+    ],
+    "answer": 3,
+    "explanation": "$^nP_r = r! \\cdot {^nC_r}$, so $r! = \\frac{840}{35} = 24$ and $r = 4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The values of $r$ for which $^{18}C_r = {^{18}C_{2r - 3}}$ are",
+    "options": [
+      "$5$ or $7$",
+      "$3$ or $7$",
+      "$7$ only",
+      "$3$ only"
+    ],
+    "answer": 1,
+    "explanation": "Either $r = 2r - 3$, giving $r = 3$, or $r + (2r - 3) = 18$, giving $r = 7$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The least value of $n$ for which $^nC_2 > 50$ is",
+    "options": [
+      "$12$",
+      "$11$",
+      "$51$",
+      "$10$"
+    ],
+    "answer": 1,
+    "explanation": "$\\frac{n(n - 1)}{2} > 50$ means $n(n - 1) > 100$. $n = 10$ gives $90$; $n = 11$ gives $110$, so $n = 11$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "$n$ distinct beads can be strung into a necklace in $60$ different ways. Then $n$ equals",
+    "options": [
+      "$5$",
+      "$7$",
+      "$6$",
+      "$8$"
+    ],
+    "answer": 2,
+    "explanation": "A necklace can be turned over, so the count is $\\frac{(n - 1)!}{2} = 60$. Then $(n - 1)! = 120$ and $n = 6$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "If $(n + 1)! = 12 \\cdot (n - 1)!$, then $n$ equals",
+    "options": [
+      "$3$",
+      "$2$",
+      "$4$",
+      "$6$"
+    ],
+    "answer": 0,
+    "explanation": "Dividing by $(n - 1)!$ gives $(n + 1)n = 12$, so $n = 3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "$n$ straight lines are drawn in a plane, no two parallel and no three through one point. They meet in $45$ points. Then $n$ equals",
+    "options": [
+      "$15$",
+      "$9$",
+      "$10$",
+      "$45$"
+    ],
+    "answer": 2,
+    "explanation": "Each pair of lines meets once, so $^nC_2 = 45$, $n(n - 1) = 90$ and $n = 10$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "$n$ points lie in a plane with no three collinear, and $56$ triangles can be formed with them as vertices. Then $n$ equals",
+    "options": [
+      "$7$",
+      "$8$",
+      "$9$",
+      "$6$"
+    ],
+    "answer": 1,
+    "explanation": "$^nC_3 = 56$. Since $^8C_3 = \\frac{8 \\cdot 7 \\cdot 6}{6} = 56$, $n = 8$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "If $^nC_{r-1} = 120$, $^nC_r = 210$ and $^nC_{r+1} = 252$, then $r$ equals",
+    "options": [
+      "$3$",
+      "$10$",
+      "$5$",
+      "$4$"
+    ],
+    "answer": 3,
+    "explanation": "$\\frac{n - r + 1}{r} = \\frac{210}{120} = \\frac{7}{4}$ and $\\frac{n - r}{r + 1} = \\frac{252}{210} = \\frac{6}{5}$. Solving gives $n = 10$, $r = 4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The value of $r$ for which $^{12}C_r$ is the greatest is",
+    "options": [
+      "$12$",
+      "$5$",
+      "$6$",
+      "$7$"
+    ],
+    "answer": 2,
+    "explanation": "For even $n$, $^nC_r$ is greatest at the middle, $r = \\frac{n}{2} = 6$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "If $^{2n}C_3 : {^nC_3} = 11 : 1$, then $n$ equals",
+    "options": [
+      "$5$",
+      "$6$",
+      "$12$",
+      "$7$"
+    ],
+    "answer": 1,
+    "explanation": "$\\frac{2n(2n - 1)(2n - 2)}{n(n - 1)(n - 2)} = \\frac{4(2n - 1)}{n - 2} = 11$ gives $8n - 4 = 11n - 22$, so $n = 6$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A word has $n$ different letters. The number of its arrangements in which two particular letters stay together is $240$. Then $n$ equals",
+    "options": [
+      "$6$",
+      "$5$",
+      "$7$",
+      "$8$"
+    ],
+    "answer": 0,
+    "explanation": "Treat the pair as one block: $2 \\cdot (n - 1)! = 240$, so $(n - 1)! = 120$ and $n = 6$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $^nP_3 : {^{n+1}P_3} = 5 : 6$, then $n$ equals",
+    "options": [
+      "$16$",
+      "$15$",
+      "$18$",
+      "$17$"
+    ],
+    "answer": 3,
+    "explanation": "$\\frac{n(n - 1)(n - 2)}{(n + 1)n(n - 1)} = \\frac{n - 2}{n + 1} = \\frac{5}{6}$ gives $6n - 12 = 5n + 5$, so $n = 17$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In a group of $n$ people, the number of committees of $3$ equals the number of committees of $5$. Then $n$ equals",
+    "options": [
+      "$8$",
+      "$5$",
+      "$15$",
+      "$9$"
+    ],
+    "answer": 0,
+    "explanation": "$^nC_3 = {^nC_5}$ with $3 \\ne 5$ needs $n = 3 + 5 = 8$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A set of $m$ parallel lines is cut by a set of $4$ parallel lines, forming $60$ parallelograms. Then $m$ equals",
+    "options": [
+      "$6$",
+      "$10$",
+      "$4$",
+      "$5$"
+    ],
+    "answer": 3,
+    "explanation": "Each parallelogram uses two lines from each set: $^mC_2 \\cdot {^4C_2} = 6 \\cdot {^mC_2} = 60$, so $^mC_2 = 10$ and $m = 5$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "$n$ people can be seated around a round table in $720$ ways. Then $n$ equals",
+    "options": [
+      "$6$",
+      "$8$",
+      "$7$",
+      "$5$"
+    ],
+    "answer": 2,
+    "explanation": "Circular arrangements number $(n - 1)!$. Since $6! = 720$, $n - 1 = 6$ and $n = 7$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $2 \\cdot {^nC_3} = {^nP_2}$, then $n$ equals",
+    "options": [
+      "$3$",
+      "$6$",
+      "$5$",
+      "$4$"
+    ],
+    "answer": 2,
+    "explanation": "$2 \\cdot \\frac{n(n - 1)(n - 2)}{6} = n(n - 1)$ gives $\\frac{n - 2}{3} = 1$, so $n = 5$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Using only the digits $3$ and $7$, with repetition allowed, exactly $128$ numbers of $n$ digits can be formed. Then $n$ equals",
+    "options": [
+      "$7$",
+      "$8$",
+      "$6$",
+      "$64$"
+    ],
+    "answer": 0,
+    "explanation": "Each of the $n$ places has $2$ choices, so $2^n = 128$ and $n = 7$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The number of all subsets of a set with $n$ elements exceeds the number of its $2$-element subsets by $49$. Then $n$ equals",
+    "options": [
+      "$7$",
+      "$6$",
+      "$5$",
+      "$8$"
+    ],
+    "answer": 1,
+    "explanation": "We need $2^n - {^nC_2} = 49$. For $n = 6$: $64 - 15 = 49$. For $n = 5$ it is $22$ and for $n = 7$ it is $107$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A person can invite one or more of his $n$ friends to dinner in $255$ ways. Then $n$ equals",
+    "options": [
+      "$8$",
+      "$7$",
+      "$9$",
+      "$16$"
+    ],
+    "answer": 0,
+    "explanation": "Each friend is invited or not, minus the empty choice: $2^n - 1 = 255$, so $n = 8$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The values of $r$ for which $^{10}C_r + {^{10}C_{r+1}} = {^{11}C_4}$ are",
+    "options": [
+      "$3$ only",
+      "$4$ or $7$",
+      "$4$ only",
+      "$3$ or $6$"
+    ],
+    "answer": 3,
+    "explanation": "By Pascal's rule the left side is $^{11}C_{r+1}$. So $r + 1 = 4$ or $r + 1 = 11 - 4 = 7$, giving $r = 3$ or $6$."
+  }
+]

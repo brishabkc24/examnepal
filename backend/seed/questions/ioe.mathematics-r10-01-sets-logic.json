@@ -1,0 +1,1442 @@
+[
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For constants $p$ and $q$ with $p^2 + q \\neq 0$, let $f(x) = \\frac{px + q}{x - p}$ for $x \\neq p$. The composite $f(f(x))$ equals",
+    "options": [
+      "$x$",
+      "$\\frac{x}{p^2 + q}$",
+      "$(p^2 + q)x$",
+      "$-x$"
+    ],
+    "answer": 0,
+    "explanation": "Solving $y = \\frac{px + q}{x - p}$ for $x$ gives $x = \\frac{py + q}{y - p} = f(y)$, so $f$ is its own inverse and $f(f(x)) = x$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The graph of $y = |x - 2| + |x + 2|$ and the horizontal line $y = 8$ enclose a region. Its area is",
+    "options": [
+      "$20$",
+      "$24$",
+      "$32$",
+      "$16$"
+    ],
+    "answer": 1,
+    "explanation": "The graph is $y = 4$ for $|x| \\le 2$ and $y = 2|x|$ outside, meeting $y = 8$ at $x = \\pm 4$. The region is a trapezium with parallel sides $8$ and $4$ and height $4$: area $\\frac{8 + 4}{2} \\times 4 = 24$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For positive constants $a$ and $b$, the area of the region $\\frac{|x|}{a} + \\frac{|y|}{b} \\le 1$ is",
+    "options": [
+      "$ab$",
+      "$\\frac{ab}{2}$",
+      "$4ab$",
+      "$2ab$"
+    ],
+    "answer": 3,
+    "explanation": "The region is a rhombus with vertices $(\\pm a, 0)$ and $(0, \\pm b)$; its diagonals are $2a$ and $2b$, so the area is $\\frac{1}{2}(2a)(2b) = 2ab$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The graphs of $y = |x|$ and $y = 4 - |x|$ enclose a region of area",
+    "options": [
+      "$8$",
+      "$12$",
+      "$16$",
+      "$4$"
+    ],
+    "answer": 0,
+    "explanation": "They meet where $|x| = 2$, at $(\\pm 2, 2)$. The region is a square with vertices $(0,0), (2,2), (0,4), (-2,2)$ and diagonals $4$ and $4$, so its area is $\\frac{4 \\times 4}{2} = 8$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The domain of $f(x) = \\sqrt{\\log_{1/2}\\left(\\frac{x - 1}{x + 2}\\right)}$ is",
+    "options": [
+      "$(1, \\infty)$",
+      "$(-\\infty, -2)$",
+      "$(-2, 1)$",
+      "$(-\\infty, -2) \\cup (1, \\infty)$"
+    ],
+    "answer": 0,
+    "explanation": "We need $0 < \\frac{x - 1}{x + 2} \\le 1$. Positivity gives $x < -2$ or $x > 1$; $\\frac{x-1}{x+2} - 1 = \\frac{-3}{x + 2} \\le 0$ gives $x > -2$. Together, $x > 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Over all real $x$, the ratio of the greatest value to the least value of $\\frac{x^2 + 2x + 4}{x^2 - 2x + 4}$ is",
+    "options": [
+      "$6$",
+      "$4$",
+      "$3$",
+      "$9$"
+    ],
+    "answer": 3,
+    "explanation": "Setting the fraction equal to $y$ gives $(y - 1)x^2 - 2(y + 1)x + 4(y - 1) = 0$; a real $x$ needs $(y + 1)^2 \\ge 4(y - 1)^2$, i.e. $\\frac{1}{3} \\le y \\le 3$. The ratio is $3 \\div \\frac{1}{3} = 9$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $f(x) = 2x + 3$ and $g(x) = x^2 - 1$, the sum of all real $x$ for which $f(g(x)) = g(f(x))$ is",
+    "options": [
+      "$-6$",
+      "$6$",
+      "$\\frac{7}{2}$",
+      "$-3$"
+    ],
+    "answer": 0,
+    "explanation": "$f(g(x)) = 2x^2 + 1$ and $g(f(x)) = 4x^2 + 12x + 8$. Equating gives $2x^2 + 12x + 7 = 0$, whose roots are real with sum $-\\frac{12}{2} = -6$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A function sends every real $t$ to $\\frac{1 - t^2}{1 + t^2}$. Its output at $t = \\tan\\phi$, written as one trigonometric function of $2\\phi$, is",
+    "options": [
+      "$\\cos 2\\phi$",
+      "$\\sin 2\\phi$",
+      "$\\sec 2\\phi$",
+      "$\\tan 2\\phi$"
+    ],
+    "answer": 0,
+    "explanation": "$\\frac{1 - \\tan^2\\phi}{1 + \\tan^2\\phi} = \\frac{\\cos^2\\phi - \\sin^2\\phi}{\\cos^2\\phi + \\sin^2\\phi} = \\cos 2\\phi$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Set $A$ has $m$ elements and set $B$ has $n$ elements. If $A$ has $112$ more subsets than $B$, then $m : n$ is",
+    "options": [
+      "$7 : 3$",
+      "$7 : 4$",
+      "$2 : 1$",
+      "$4 : 7$"
+    ],
+    "answer": 1,
+    "explanation": "$2^m - 2^n = 112$ gives $2^n(2^{m - n} - 1) = 16 \\times 7$, so $n = 4$ and $2^{m - n} = 8$, $m = 7$. The ratio is $7 : 4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "$A$ has $3$ elements and $B$ has $5$ elements. The ratio of the number of one-one functions from $A$ to $B$ to the number of all functions from $A$ to $B$ is",
+    "options": [
+      "$\\frac{1}{2}$",
+      "$\\frac{12}{25}$",
+      "$\\frac{2}{25}$",
+      "$\\frac{3}{5}$"
+    ],
+    "answer": 1,
+    "explanation": "One-one functions: $5 \\times 4 \\times 3 = 60$. All functions: $5^3 = 125$. The ratio is $\\frac{60}{125} = \\frac{12}{25}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "On a set with $n$ elements, the ratio of the number of reflexive relations to the number of all relations is",
+    "options": [
+      "$\\frac{1}{2^{n^2}}$",
+      "$\\frac{1}{2^n}$",
+      "$\\frac{n}{2^n}$",
+      "$\\frac{1}{n}$"
+    ],
+    "answer": 1,
+    "explanation": "There are $2^{n^2}$ relations. A reflexive one must contain the $n$ diagonal pairs, leaving $2^{n^2 - n}$ choices, so the ratio is $2^{-n}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "On a four-element set, how many times as many reflexive relations are there as symmetric relations?",
+    "options": [
+      "$4$",
+      "$16$",
+      "$\\frac{1}{4}$",
+      "$2$"
+    ],
+    "answer": 0,
+    "explanation": "Reflexive relations: the $4$ diagonal pairs are forced, leaving $2^{16 - 4} = 2^{12}$. Symmetric relations: $4$ diagonal pairs and $6$ unordered pairs are free, giving $2^{10}$. The ratio is $2^{2} = 4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In a survey, $65\\%$ of people like tea, $45\\%$ like coffee and $15\\%$ like neither. The ratio of those who like exactly one of the two drinks to those who like both is",
+    "options": [
+      "$17 : 5$",
+      "$12 : 5$",
+      "$8 : 5$",
+      "$5 : 12$"
+    ],
+    "answer": 1,
+    "explanation": "Those liking at least one are $85\\%$, so both $= 65 + 45 - 85 = 25\\%$. Exactly one $= 85 - 25 = 60\\%$, and $60 : 25 = 12 : 5$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "$A$ and $B$ are subsets of a universal set $U$ with $n(U) = u$, $n(A) = a$, $n(B) = b$ and $n(A \\cap B) = c$. Then $n(A' \\cap B')$ equals",
+    "options": [
+      "$u - a - b$",
+      "$u - a - b - c$",
+      "$a + b - c$",
+      "$u - a - b + c$"
+    ],
+    "answer": 3,
+    "explanation": "By De Morgan, $A' \\cap B' = (A \\cup B)'$, and $n(A \\cup B) = a + b - c$, so the count is $u - (a + b - c)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A set $A$ has $k$ elements. The number of ordered pairs $(X, Y)$ of subsets of $A$ with $X \\subseteq Y$ is",
+    "options": [
+      "$k \\cdot 2^{k-1}$",
+      "$4^k$",
+      "$2^k$",
+      "$3^k$"
+    ],
+    "answer": 3,
+    "explanation": "Each element independently lies in neither set, in $Y$ only, or in both $X$ and $Y$: three choices, so $3^k$ pairs."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "$A$ has $n$ elements and $p, q$ are two fixed elements of $A$. The number of subsets of $A$ containing $p$ but not $q$ is",
+    "options": [
+      "$2^n - 2$",
+      "$2^{n-2}$",
+      "$2^{n-1}$",
+      "$2^{n-2} - 1$"
+    ],
+    "answer": 1,
+    "explanation": "$p$ is forced in and $q$ forced out; each of the other $n - 2$ elements is free, giving $2^{n-2}$ subsets."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "On the interval $3 < x < 6$, the graph of $y = |x - 1| + |x - 3| + |x - 6|$ is a straight segment whose slope is",
+    "options": [
+      "$3$",
+      "$2$",
+      "$-1$",
+      "$1$"
+    ],
+    "answer": 3,
+    "explanation": "For $3 < x < 6$, $y = (x - 1) + (x - 3) + (6 - x) = x + 2$, a line of slope $1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Four houses stand beside a straight road at the points $-2$, $1$, $4$ and $5$ (in km). A well is to be dug on the road so that the total distance from the well to the four houses is least. That least total distance, in km, is",
+    "options": [
+      "$8$",
+      "$10$",
+      "$12$",
+      "$9$"
+    ],
+    "answer": 1,
+    "explanation": "The total $|x + 2| + |x - 1| + |x - 4| + |x - 5|$ is least anywhere between the two middle points $1$ and $4$. At $x = 1$ it is $3 + 0 + 3 + 4 = 10$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For a natural number $n$, the area of the region between the graphs of $y = x$ and $y = [x]$ (the greatest integer function) over $0 \\le x \\le n$ is",
+    "options": [
+      "$\\frac{n(n - 1)}{2}$",
+      "$\\frac{n}{2}$",
+      "$\\frac{n^2}{2}$",
+      "$n$"
+    ],
+    "answer": 1,
+    "explanation": "On each interval $[k, k + 1)$ the gap $x - [x]$ is $x - k$, which fills a right triangle of legs $1$ and $1$, area $\\frac{1}{2}$. With $n$ such intervals the area is $\\frac{n}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For a fixed $a > 0$, $a \\neq 1$, the function $f(x) = \\frac{x(a^x - 1)}{a^x + 1}$ is",
+    "options": [
+      "periodic with period $1$",
+      "even",
+      "neither even nor odd",
+      "odd"
+    ],
+    "answer": 1,
+    "explanation": "$f(-x) = \\frac{-x(a^{-x} - 1)}{a^{-x} + 1} = \\frac{-x(1 - a^x)}{1 + a^x} = f(x)$, so $f$ is even."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The map $f(x) = \\frac{2^x - 2^{-x}}{2^x + 2^{-x}}$ is a bijection from $\\mathbb{R}$ onto $(-1, 1)$. The rule of its inverse is",
+    "options": [
+      "$\\frac{1}{2}\\log_2\\frac{1 - x}{1 + x}$",
+      "$\\frac{1}{2}\\log_2\\frac{1 + x}{1 - x}$",
+      "$\\frac{1}{2}\\ln\\frac{1 + x}{1 - x}$",
+      "$\\log_2\\frac{1 + x}{1 - x}$"
+    ],
+    "answer": 1,
+    "explanation": "$y = \\frac{4^x - 1}{4^x + 1}$ gives $4^x = \\frac{1 + y}{1 - y}$, so $x = \\log_4\\frac{1 + y}{1 - y} = \\frac{1}{2}\\log_2\\frac{1 + y}{1 - y}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "If $f(x) = \\frac{9^x}{9^x + 3}$, then $\\sum_{k=1}^{2n} f\\left(\\frac{k}{2n + 1}\\right)$ equals",
+    "options": [
+      "$n$",
+      "$2n$",
+      "$\\frac{2n + 1}{2}$",
+      "$\\frac{n}{2}$"
+    ],
+    "answer": 0,
+    "explanation": "$f(1 - x) = \\frac{9}{9 + 3 \\cdot 9^x} = \\frac{3}{9^x + 3}$, so $f(x) + f(1 - x) = 1$. The $2n$ terms form $n$ pairs $k$ and $2n + 1 - k$, each summing to $1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The fundamental period of $\\tan 3x$ divided by the fundamental period of $\\sin^2 x$ gives",
+    "options": [
+      "$\\frac{2}{3}$",
+      "$\\frac{1}{6}$",
+      "$3$",
+      "$\\frac{1}{3}$"
+    ],
+    "answer": 3,
+    "explanation": "$\\tan 3x$ repeats every $\\frac{\\pi}{3}$, and $\\sin^2 x = \\frac{1 - \\cos 2x}{2}$ repeats every $\\pi$. The quotient is $\\frac{\\pi/3}{\\pi} = \\frac{1}{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "With $u(x) = \\sqrt{x - 1}$ and $v(x) = \\frac{1}{x - 3}$, the composite $u(v(x))$ is defined exactly for $x$ in",
+    "options": [
+      "$[4, \\infty)$",
+      "$(3, 4]$",
+      "$(3, \\infty)$",
+      "$[1, \\infty) \\setminus \\{3\\}$"
+    ],
+    "answer": 1,
+    "explanation": "We need $x \\neq 3$ and $\\frac{1}{x - 3} \\ge 1$. This forces $x - 3 > 0$ and then $x - 3 \\le 1$, so $3 < x \\le 4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A function satisfies $f(x + y) = f(x)f(y)$ for all real $x, y$ and $f(1) = 3$. Then $f(1) + f(2) + \\cdots + f(n)$ equals",
+    "options": [
+      "$\\frac{3^{n+1} - 1}{2}$",
+      "$\\frac{3(3^n - 1)}{2}$",
+      "$3^{n+1} - 1$",
+      "$\\frac{3^n - 1}{2}$"
+    ],
+    "answer": 1,
+    "explanation": "By induction $f(k) = 3^k$, so the sum is the geometric series $3 + 9 + \\cdots + 3^n = \\frac{3(3^n - 1)}{3 - 1}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "If $f(x) + 2f\\left(\\frac{1}{x}\\right) = 3x$ for every $x \\neq 0$, then $f(x)$ equals",
+    "options": [
+      "$x - \\frac{1}{x}$",
+      "$\\frac{x^2 - 2}{x}$",
+      "$\\frac{2 + x^2}{x}$",
+      "$\\frac{2 - x^2}{x}$"
+    ],
+    "answer": 3,
+    "explanation": "Replacing $x$ by $\\frac{1}{x}$ gives $f(\\frac{1}{x}) + 2f(x) = \\frac{3}{x}$. Doubling this and subtracting the original gives $3f(x) = \\frac{6}{x} - 3x$, so $f(x) = \\frac{2}{x} - x = \\frac{2 - x^2}{x}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A linear function $f$ has positive slope and $f(f(x)) = 4x + 9$ for all $x$. Then $f(2)$ equals",
+    "options": [
+      "$6$",
+      "$7$",
+      "$5$",
+      "$9$"
+    ],
+    "answer": 1,
+    "explanation": "With $f(x) = ax + b$, $f(f(x)) = a^2x + ab + b$. So $a^2 = 4$, $a = 2$, and $3b = 9$, $b = 3$. Hence $f(2) = 7$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For finite sets, $n(A \\cup B) = 40$, the symmetric difference $A \\,\\Delta\\, B$ has $28$ elements and $n(A) = 25$. Then $n(B)$ is",
+    "options": [
+      "$3$",
+      "$27$",
+      "$43$",
+      "$15$"
+    ],
+    "answer": 1,
+    "explanation": "$n(A \\cap B) = 40 - 28 = 12$, and $n(A \\cup B) = n(A) + n(B) - n(A \\cap B)$ gives $40 = 25 + n(B) - 12$, so $n(B) = 27$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "If $A = \\{x : x^2 - 5x + 6 = 0\\}$ and $B = \\{x : x^2 - 3x + 2 = 0\\}$, then $n\\big((A \\cup B) \\times (A \\cap B)\\big)$ is",
+    "options": [
+      "$3$",
+      "$2$",
+      "$6$",
+      "$4$"
+    ],
+    "answer": 0,
+    "explanation": "$A = \\{2, 3\\}$ and $B = \\{1, 2\\}$, so $A \\cup B = \\{1, 2, 3\\}$ and $A \\cap B = \\{2\\}$. The product has $3 \\times 1 = 3$ elements."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The graph of $y = 2 - |x - 1|$ and the $x$-axis enclose a region of area",
+    "options": [
+      "$2$",
+      "$6$",
+      "$4$",
+      "$8$"
+    ],
+    "answer": 2,
+    "explanation": "The graph is a tent with peak $(1, 2)$ meeting the $x$-axis at $x = -1$ and $x = 3$. The triangle has base $4$ and height $2$, area $4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The inverse of $f(x) = x^2 - 4x + 7$ restricted to $x \\ge 2$ is",
+    "options": [
+      "$\\sqrt{x - 3} - 2$",
+      "$2 - \\sqrt{x - 3}$",
+      "$2 + \\sqrt{x + 3}$",
+      "$2 + \\sqrt{x - 3}$"
+    ],
+    "answer": 3,
+    "explanation": "$y = (x - 2)^2 + 3$ with $x \\ge 2$ gives $x - 2 = \\sqrt{y - 3}$, so $f^{-1}(x) = 2 + \\sqrt{x - 3}$ for $x \\ge 3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The negation of $\\forall x\\, P(x)$ is",
+    "options": [
+      "$\\forall x\\, \\neg P(x)$",
+      "$\\exists x\\, P(x)$",
+      "$\\exists x\\, \\neg P(x)$",
+      "$\\neg \\exists x\\, P(x)$"
+    ],
+    "answer": 2,
+    "explanation": "The universal statement fails exactly when at least one $x$ makes $P(x)$ false, which is $\\exists x\\, \\neg P(x)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The compound statement $\\neg p \\to q$ is false in exactly the same rows of the truth table as",
+    "options": [
+      "$\\neg p \\wedge \\neg q$",
+      "$p \\wedge q$",
+      "$p \\vee q$",
+      "$\\neg p \\vee q$"
+    ],
+    "answer": 2,
+    "explanation": "$\\neg p \\to q$ fails only when $\\neg p$ is true and $q$ false, i.e. $p$ and $q$ both false, which is also the only row where $p \\vee q$ fails."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Take $p$ true and $q$ false. Among the four statements $p \\vee q$, $p \\wedge q$, $p \\to q$ and $q \\to p$, the number that are true is",
+    "options": [
+      "$1$",
+      "$3$",
+      "$4$",
+      "$2$"
+    ],
+    "answer": 3,
+    "explanation": "$p \\vee q$ is true, $p \\wedge q$ is false, $p \\to q$ is false (true to false), and $q \\to p$ is true (false hypothesis). Two are true."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Combine $(p \\to r) \\wedge (q \\to r)$ into a single conditional with the same truth table.",
+    "options": [
+      "$p \\to (q \\wedge r)$",
+      "$(p \\to q) \\to r$",
+      "$(p \\wedge q) \\to r$",
+      "$(p \\vee q) \\to r$"
+    ],
+    "answer": 3,
+    "explanation": "$(\\neg p \\vee r) \\wedge (\\neg q \\vee r) \\equiv (\\neg p \\wedge \\neg q) \\vee r \\equiv \\neg(p \\vee q) \\vee r$, which is $(p \\vee q) \\to r$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which compound statement is false in every row of its truth table?",
+    "options": [
+      "$(p \\to q) \\wedge (q \\to p)$",
+      "$(p \\wedge q) \\wedge \\neg(p \\vee q)$",
+      "$p \\wedge \\neg q$",
+      "$\\neg p \\wedge (p \\vee q)$"
+    ],
+    "answer": 1,
+    "explanation": "$p \\wedge q$ true forces $p \\vee q$ true, so $p \\wedge q$ and $\\neg(p \\vee q)$ can never hold together; the statement is a contradiction."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In the full truth table of $(p \\wedge q) \\to r$, the fraction of rows in which the statement is true is",
+    "options": [
+      "$\\frac{1}{8}$",
+      "$\\frac{5}{8}$",
+      "$\\frac{3}{4}$",
+      "$\\frac{7}{8}$"
+    ],
+    "answer": 3,
+    "explanation": "A conditional is false only when its hypothesis is true and conclusion false: $p, q$ true and $r$ false, one row of $8$. So $7$ of $8$ rows are true."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In the full truth table of $(p \\to q) \\wedge (q \\to r)$, the fraction of rows in which the statement is true is",
+    "options": [
+      "$\\frac{5}{8}$",
+      "$\\frac{1}{2}$",
+      "$\\frac{3}{8}$",
+      "$\\frac{3}{4}$"
+    ],
+    "answer": 1,
+    "explanation": "The statement holds when the true letters form a tail of $p, q, r$: $TTT$, $FTT$, $FFT$, $FFF$. That is $4$ of $8$ rows."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which of these numbers is rational?",
+    "options": [
+      "$\\sqrt{3} + \\sqrt{2}$",
+      "$(\\sqrt{3} + \\sqrt{2})^2$",
+      "$\\frac{\\sqrt{3}}{\\sqrt{2}}$",
+      "$(\\sqrt{3} + \\sqrt{2})(\\sqrt{3} - \\sqrt{2})$"
+    ],
+    "answer": 3,
+    "explanation": "$(\\sqrt{3} + \\sqrt{2})(\\sqrt{3} - \\sqrt{2}) = 3 - 2 = 1$, while the others equal $5 + 2\\sqrt{6}$, $\\sqrt3 + \\sqrt2$ and $\\frac{\\sqrt6}{2}$, all irrational."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "As a fraction in lowest terms, the recurring decimal $0.2\\overline{45}$ equals",
+    "options": [
+      "$\\frac{245}{999}$",
+      "$\\frac{243}{999}$",
+      "$\\frac{9}{37}$",
+      "$\\frac{27}{110}$"
+    ],
+    "answer": 3,
+    "explanation": "$0.2\\overline{45} = \\frac{245 - 2}{990} = \\frac{243}{990} = \\frac{27}{110}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The set of all real $x$ satisfying $|x + 3| + |x - 4| = 7$ is",
+    "options": [
+      "$[-3, 4]$",
+      "$(-3, 4)$",
+      "$(-\\infty, -3] \\cup [4, \\infty)$",
+      "$\\{-3, 4\\}$"
+    ],
+    "answer": 0,
+    "explanation": "The left side is the sum of distances from $x$ to $-3$ and $4$, which equals the gap $7$ exactly when $x$ lies between them, endpoints included."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The solution set of $|2x - 3| < x$ is",
+    "options": [
+      "$\\left(\\frac{3}{2}, 3\\right)$",
+      "$(0, 3)$",
+      "$(1, 3)$",
+      "$(1, \\infty)$"
+    ],
+    "answer": 2,
+    "explanation": "The inequality means $-x < 2x - 3 < x$: the left part gives $x > 1$ and the right part $x < 3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The number of integers $x$ satisfying $|x^2 - 5x| < 6$ is",
+    "options": [
+      "$5$",
+      "$6$",
+      "$3$",
+      "$4$"
+    ],
+    "answer": 3,
+    "explanation": "$x^2 - 5x < 6$ gives $-1 < x < 6$, and $x^2 - 5x > -6$ gives $x < 2$ or $x > 3$. The integers in $(-1, 2) \\cup (3, 6)$ are $0, 1, 4, 5$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Let $S = \\left\\{\\frac{1}{m} - \\frac{1}{n} : m, n \\in \\mathbb{N}\\right\\}$. The closed interval from the infimum of $S$ to its supremum is",
+    "options": [
+      "$\\left[-\\frac{1}{2}, \\frac{1}{2}\\right]$",
+      "$[-1, 0]$",
+      "$[0, 1]$",
+      "$[-1, 1]$"
+    ],
+    "answer": 3,
+    "explanation": "Each element lies strictly between $-1$ and $1$, and taking $m = 1$ with $n$ large (or the reverse) brings it as close to $1$ (or $-1$) as we like. So $\\sup S = 1$, $\\inf S = -1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Between any two distinct real numbers there lie",
+    "options": [
+      "infinitely many rational and infinitely many irrational numbers",
+      "infinitely many rational numbers but only finitely many irrational numbers",
+      "exactly one rational number",
+      "no irrational number when both given numbers are rational"
+    ],
+    "answer": 0,
+    "explanation": "By the density of $\\mathbb{Q}$ and of the irrationals in $\\mathbb{R}$, every interval of positive length contains infinitely many of each."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The converse of the contrapositive of $p \\to q$ is",
+    "options": [
+      "$q \\to p$",
+      "$\\neg q \\to \\neg p$",
+      "$\\neg p \\to \\neg q$",
+      "$p \\to q$"
+    ],
+    "answer": 2,
+    "explanation": "The contrapositive is $\\neg q \\to \\neg p$; swapping its hypothesis and conclusion gives $\\neg p \\to \\neg q$, the inverse of the original."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The negation of $p \\wedge (q \\vee \\neg r)$ is",
+    "options": [
+      "$\\neg p \\wedge (\\neg q \\vee r)$",
+      "$\\neg p \\vee (\\neg q \\vee r)$",
+      "$p \\vee (\\neg q \\wedge r)$",
+      "$\\neg p \\vee (\\neg q \\wedge r)$"
+    ],
+    "answer": 3,
+    "explanation": "By De Morgan, $\\neg(p \\wedge X) = \\neg p \\vee \\neg X$ and $\\neg(q \\vee \\neg r) = \\neg q \\wedge r$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The negation of $\\forall x \\in \\mathbb{R}\\ \\exists y \\in \\mathbb{R} : x + y = 0$ is",
+    "options": [
+      "$\\forall x \\in \\mathbb{R}\\ \\exists y \\in \\mathbb{R} : x + y \\neq 0$",
+      "$\\forall x \\in \\mathbb{R}\\ \\forall y \\in \\mathbb{R} : x + y \\neq 0$",
+      "$\\exists x \\in \\mathbb{R}\\ \\forall y \\in \\mathbb{R} : x + y \\neq 0$",
+      "$\\exists x \\in \\mathbb{R}\\ \\exists y \\in \\mathbb{R} : x + y \\neq 0$"
+    ],
+    "answer": 2,
+    "explanation": "Negation swaps each quantifier ($\\forall \\leftrightarrow \\exists$) and negates the inner statement."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Given that $p \\to q$ is false, the truth values of $q \\to p$ and of $\\neg p \\vee \\neg q$ are, in that order,",
+    "options": [
+      "true and true",
+      "false and true",
+      "false and false",
+      "true and false"
+    ],
+    "answer": 0,
+    "explanation": "$p \\to q$ false means $p$ true and $q$ false. Then $q \\to p$ has a false hypothesis, so it is true, and $\\neg q$ is true, so $\\neg p \\vee \\neg q$ is true."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Statements $p$ and $q$ correspond to sets $A$ and $B$ (truth to membership). The statement $p \\to q$ then corresponds to",
+    "options": [
+      "$A \\cup B'$",
+      "$A \\cap B'$",
+      "$A' \\cup B$",
+      "$A' \\cap B$"
+    ],
+    "answer": 2,
+    "explanation": "$p \\to q \\equiv \\neg p \\vee q$; negation corresponds to complement and $\\vee$ to union, giving $A' \\cup B$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "How many integers $x \\ge -3$ satisfy $\\sqrt{(x - 4)^2} = 4 - x$?",
+    "options": [
+      "$8$",
+      "$9$",
+      "$7$",
+      "$4$"
+    ],
+    "answer": 0,
+    "explanation": "$\\sqrt{(x - 4)^2} = |x - 4|$, which equals $4 - x$ exactly when $x \\le 4$. The integers from $-3$ to $4$ number $8$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The value of $\\sqrt{12 + \\sqrt{12 + \\sqrt{12 + \\cdots}}}$ is",
+    "options": [
+      "$2\\sqrt{3}$",
+      "$4$",
+      "$3$",
+      "$6$"
+    ],
+    "answer": 1,
+    "explanation": "Calling the value $x > 0$, $x = \\sqrt{12 + x}$, so $x^2 - x - 12 = 0$ and $x = 4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The number of integers $n$ satisfying $|n - 3| + |n + 2| \\le 9$ is",
+    "options": [
+      "$10$",
+      "$11$",
+      "$9$",
+      "$6$"
+    ],
+    "answer": 0,
+    "explanation": "For $-2 \\le n \\le 3$ the sum is $5$; for $n > 3$ it is $2n - 1 \\le 9$, so $n \\le 5$; for $n < -2$ it is $1 - 2n \\le 9$, so $n \\ge -4$. The integers $-4$ to $5$ number $10$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The inverse of the conditional 'If a triangle is equilateral, then it is isosceles' is",
+    "options": [
+      "If a triangle is isosceles, then it is equilateral.",
+      "A triangle is equilateral and not isosceles.",
+      "If a triangle is not equilateral, then it is not isosceles.",
+      "If a triangle is not isosceles, then it is not equilateral."
+    ],
+    "answer": 2,
+    "explanation": "The inverse of $p \\to q$ negates both parts in place: $\\neg p \\to \\neg q$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Over the integers, which quantified statement is true?",
+    "options": [
+      "$\\forall n \\in \\mathbb{Z}\\ \\exists m \\in \\mathbb{Z} : nm = 1$",
+      "$\\exists n \\in \\mathbb{Z} : 2n = 7$",
+      "$\\forall n \\in \\mathbb{Z} : n^2 > n$",
+      "$\\exists n \\in \\mathbb{Z}\\ \\forall m \\in \\mathbb{Z} : nm = m$"
+    ],
+    "answer": 3,
+    "explanation": "$n = 1$ satisfies $nm = m$ for every $m$. The others fail: $n = 2$ has no integer reciprocal, $n = 0$ gives $0 > 0$ false, and $\\frac{7}{2}$ is not an integer."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $x \\in [-1, 3]$, then $x^2$ takes every value in, and only in,",
+    "options": [
+      "$[0, 9]$",
+      "$[0, 3]$",
+      "$[1, 9]$",
+      "$[-1, 9]$"
+    ],
+    "answer": 0,
+    "explanation": "$x^2$ is $0$ at $x = 0$ and largest at the endpoint farthest from $0$, $x = 3$, giving $9$; by continuity it fills $[0, 9]$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "If $-3 < x < 2$ and $x \\neq 0$, then $\\frac{1}{x}$ lies in",
+    "options": [
+      "$\\left(-\\infty, -\\frac{1}{3}\\right) \\cup \\left(\\frac{1}{2}, \\infty\\right)$",
+      "$\\left(-\\frac{1}{3}, \\frac{1}{2}\\right)$",
+      "$\\left(-\\frac{1}{2}, \\frac{1}{3}\\right)$",
+      "$\\left(-\\infty, -\\frac{1}{3}\\right) \\cup \\left(\\frac{1}{2}, 1\\right)$"
+    ],
+    "answer": 0,
+    "explanation": "For $-3 < x < 0$, $\\frac{1}{x} < -\\frac{1}{3}$; for $0 < x < 2$, $\\frac{1}{x} > \\frac{1}{2}$, and both pieces are unbounded near $0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In the truth table of $p \\vee (q \\wedge r)$, the ratio of rows where it is true to rows where it is false is",
+    "options": [
+      "$5 : 3$",
+      "$3 : 5$",
+      "$1 : 1$",
+      "$7 : 1$"
+    ],
+    "answer": 0,
+    "explanation": "It is true in the $4$ rows with $p$ true, plus the $1$ row with $p$ false and $q, r$ true: $5$ true rows and $3$ false rows."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Exactly one of these numbers is rational. Which one?",
+    "options": [
+      "$\\log_2 6$",
+      "$\\log_5 10$",
+      "$\\log_6 2 + \\log_6 4$",
+      "$\\log_3 12 - \\log_3 4$"
+    ],
+    "answer": 3,
+    "explanation": "$\\log_3 12 - \\log_3 4 = \\log_3 3 = 1$. The others equal $1 + \\log_2 3$, $1 + \\log_5 2$ and $\\log_6 8$, each irrational since a power of one prime never equals a power of another."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $a < b < 0$, which of these is necessarily true?",
+    "options": [
+      "$|a| < |b|$",
+      "$\\frac{1}{a} < \\frac{1}{b}$",
+      "$a^2 > b^2$",
+      "$ab < 0$"
+    ],
+    "answer": 2,
+    "explanation": "Both are negative and $a$ is farther from $0$, so $|a| > |b|$ and $a^2 > b^2$; also $ab > 0$ and $\\frac{1}{a} > \\frac{1}{b}$ (e.g. $-\\frac{1}{3} > -\\frac{1}{2}$)."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Using the binomial expansion of $(1 + 5)^n$, the largest number that divides $6^n - 5n - 1$ for every natural $n$ is",
+    "options": [
+      "$125$",
+      "$36$",
+      "$25$",
+      "$30$"
+    ],
+    "answer": 2,
+    "explanation": "$6^n - 5n - 1 = \\binom{n}{2}5^2 + \\binom{n}{3}5^3 + \\cdots$, a multiple of $25$. At $n = 2$ the value is exactly $25$, so nothing larger works."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In the inductive proof of $1 + 3 + 5 + \\cdots + (2n - 1) = n^2$, passing from $n = k$ to $n = k + 1$ adds the term",
+    "options": [
+      "$2k + 3$",
+      "$2k - 1$",
+      "$2k + 1$",
+      "$k + 1$"
+    ],
+    "answer": 2,
+    "explanation": "The $(k + 1)$th odd number is $2(k + 1) - 1 = 2k + 1$, and $k^2 + 2k + 1 = (k + 1)^2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For every natural $n$, the weighted sum $\\frac{1}{2} + \\frac{2}{4} + \\frac{3}{8} + \\cdots + \\frac{n}{2^n}$ equals",
+    "options": [
+      "$2 - \\frac{n}{2^{n-1}}$",
+      "$2 - \\frac{n + 1}{2^n}$",
+      "$1 - \\frac{n}{2^{n+1}}$",
+      "$2 - \\frac{n + 2}{2^n}$"
+    ],
+    "answer": 3,
+    "explanation": "If the sum to $k$ is $2 - \\frac{k + 2}{2^k}$, adding $\\frac{k + 1}{2^{k+1}}$ gives $2 - \\frac{2k + 4 - k - 1}{2^{k+1}} = 2 - \\frac{k + 3}{2^{k+1}}$, the formula at $k + 1$. Check $n = 2$: $\\frac{1}{2} + \\frac{1}{2} = 1 = 2 - 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Let $T_n = \\frac{1}{1 \\cdot 2} + \\frac{1}{2 \\cdot 3} + \\cdots + \\frac{1}{n(n + 1)}$. The ratio $T_{2n} : T_n$ equals",
+    "options": [
+      "$\\frac{n + 1}{2n + 1}$",
+      "$\\frac{2n + 1}{2(n + 1)}$",
+      "$\\frac{2(n + 1)}{2n + 1}$",
+      "$2$"
+    ],
+    "answer": 2,
+    "explanation": "Telescoping gives $T_n = 1 - \\frac{1}{n + 1} = \\frac{n}{n + 1}$, so $\\frac{T_{2n}}{T_n} = \\frac{2n}{2n + 1} \\cdot \\frac{n + 1}{n} = \\frac{2(n + 1)}{2n + 1}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Over the half-line $x > 2$, the smallest output of $x + \\frac{4}{x - 2}$ is",
+    "options": [
+      "$8$",
+      "$2$",
+      "$6$",
+      "$4$"
+    ],
+    "answer": 2,
+    "explanation": "Write it as $(x - 2) + \\frac{4}{x - 2} + 2$. By AM-GM the first two terms total at least $2\\sqrt{4} = 4$, so the smallest output is $6$, at $x = 4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A rectangle has two sides along the positive coordinate axes and the opposite corner on the line $3x + 4y = 24$. Its greatest possible area is",
+    "options": [
+      "$24$",
+      "$48$",
+      "$36$",
+      "$12$"
+    ],
+    "answer": 3,
+    "explanation": "The area is $xy$ with $3x + 4y = 24$. By AM-GM $3x \\cdot 4y \\le \\left(\\frac{24}{2}\\right)^2 = 144$, so $xy \\le 12$, reached at $x = 4$, $y = 3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "If $3x + 4y = 10$, the least value of $x^2 + y^2$ is",
+    "options": [
+      "$4$",
+      "$10$",
+      "$\\frac{100}{7}$",
+      "$2$"
+    ],
+    "answer": 0,
+    "explanation": "$x^2 + y^2$ is the squared distance from the origin to a point of the line; the least distance is $\\frac{10}{\\sqrt{3^2 + 4^2}} = 2$, so the least value is $4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "As $P(x, y)$ runs over the ellipse $\\frac{x^2}{9} + \\frac{y^2}{4} = 1$, the greatest value of the sum of its coordinates is",
+    "options": [
+      "$\\sqrt{13}$",
+      "$\\sqrt{5}$",
+      "$13$",
+      "$5$"
+    ],
+    "answer": 0,
+    "explanation": "Write $x = 3\\cos t$, $y = 2\\sin t$. Then $x + y = 3\\cos t + 2\\sin t$, whose greatest value is $\\sqrt{3^2 + 2^2} = \\sqrt{13}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Positive numbers $a, b, c$ add up to $1$. The least value of $\\frac{1}{a} + \\frac{4}{b} + \\frac{9}{c}$ is",
+    "options": [
+      "$49$",
+      "$14$",
+      "$36$",
+      "$18$"
+    ],
+    "answer": 2,
+    "explanation": "By Cauchy-Schwarz, $(a + b + c)\\left(\\frac{1}{a} + \\frac{4}{b} + \\frac{9}{c}\\right) \\ge (1 + 2 + 3)^2 = 36$, with equality at $a : b : c = 1 : 2 : 3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The set of real $x$ for which $\\frac{x^2 - 4}{x^2 - 9}$ is zero or negative is",
+    "options": [
+      "$(-\\infty, -3) \\cup [-2, 2] \\cup (3, \\infty)$",
+      "$(-3, -2] \\cup [2, 3)$",
+      "$[-3, -2] \\cup [2, 3]$",
+      "$(-2, 2)$"
+    ],
+    "answer": 1,
+    "explanation": "The numerator is $\\le 0$ on $[-2, 2]$ and the denominator negative on $(-3, 3)$. The quotient is $\\le 0$ when they differ in sign or the top is zero: $(-3, -2] \\cup [2, 3)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The real numbers $x$ for which $9^x + 3$ is less than $4 \\cdot 3^x$ form the interval",
+    "options": [
+      "$(0, 1)$",
+      "$(1, 3)$",
+      "$(0, 3)$",
+      "$(-1, 1)$"
+    ],
+    "answer": 0,
+    "explanation": "With $t = 3^x$: $t^2 - 4t + 3 < 0$ gives $1 < t < 3$, i.e. $3^0 < 3^x < 3^1$, so $0 < x < 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For which real $x$ is $\\log_2 x + \\log_2(x - 2)$ less than $3$?",
+    "options": [
+      "$0 < x < 4$",
+      "$x > 4$",
+      "$2 < x < 4$",
+      "$-2 < x < 4$"
+    ],
+    "answer": 2,
+    "explanation": "Both logs need $x > 2$. Then $\\log_2[x(x - 2)] < 3$ means $x^2 - 2x - 8 < 0$, i.e. $-2 < x < 4$. Together, $2 < x < 4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For $x > -1$ and every natural number $n$, Bernoulli's inequality states that",
+    "options": [
+      "$(1 + x)^n \\ge 1 + x^n$",
+      "$(1 + x)^n \\le 1 + nx$",
+      "$(1 + x)^n \\ge 1 + nx$",
+      "$(1 + x)^n \\ge n(1 + x)$"
+    ],
+    "answer": 2,
+    "explanation": "Bernoulli's inequality, proved by induction, is $(1 + x)^n \\ge 1 + nx$ for $x > -1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about natural numbers $n$ is true for $n = 1, 2, 3$ but is not true for every $n$, showing why checking a few cases is no proof?",
+    "options": [
+      "$n^3 - n$ is divisible by $3$",
+      "$4^n - 1$ is divisible by $3$",
+      "$n^2 - n + 41$ is prime",
+      "$2^n \\ge n + 1$"
+    ],
+    "answer": 2,
+    "explanation": "$n^2 - n + 41$ is prime for $n = 1$ to $40$, but at $n = 41$ it equals $41^2$. The other three can be proved for every $n$ by induction."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For which natural numbers $n$ is $n^{n+1} > (n + 1)^n$?",
+    "options": [
+      "exactly those with $n \\ge 3$",
+      "exactly those with $n \\ge 4$",
+      "every natural number $n$",
+      "exactly those with $n \\ge 2$"
+    ],
+    "answer": 0,
+    "explanation": "At $n = 1$: $1 < 2$; at $n = 2$: $8 < 9$; at $n = 3$: $81 > 64$. For $n \\ge 3$ it holds since $\\left(1 + \\frac{1}{n}\\right)^n < 3 \\le n$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For which statement $P(n)$ does the step '$P(k)$ true implies $P(k + 1)$ true' hold for every natural $k$, while $P(n)$ is false for every natural $n$?",
+    "options": [
+      "$n^2 + n$ is even",
+      "$2^n > n$",
+      "$n^2 + n$ is odd",
+      "$n^3 - n$ is divisible by $6$"
+    ],
+    "answer": 2,
+    "explanation": "$(k + 1)^2 + (k + 1) = (k^2 + k) + 2(k + 1)$, so oddness would pass on, yet $n^2 + n = n(n + 1)$ is always even. The other three are true for all $n$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The sum of the first $n$ odd natural numbers divided by the sum of the first $n$ even natural numbers is",
+    "options": [
+      "$\\frac{n - 1}{n}$",
+      "$\\frac{1}{2}$",
+      "$\\frac{n + 1}{2n}$",
+      "$\\frac{n}{n + 1}$"
+    ],
+    "answer": 3,
+    "explanation": "The odd numbers sum to $n^2$ and the even numbers to $n(n + 1)$, so the quotient is $\\frac{n}{n + 1}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For every natural $n$, the ratio $\\frac{1^2 + 2^2 + \\cdots + n^2}{1 + 2 + \\cdots + n}$ equals",
+    "options": [
+      "$\\frac{2n + 1}{3}$",
+      "$\\frac{n}{3}$",
+      "$\\frac{n + 1}{2}$",
+      "$\\frac{2n + 1}{6}$"
+    ],
+    "answer": 0,
+    "explanation": "$\\frac{n(n + 1)(2n + 1)/6}{n(n + 1)/2} = \\frac{2n + 1}{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "An open-top box has a square base of side $x$ and height $h$, and its base plus four sides have total area $48$. Its greatest possible volume is",
+    "options": [
+      "$48$",
+      "$32$",
+      "$64$",
+      "$16$"
+    ],
+    "answer": 1,
+    "explanation": "$x^2 + 4xh = 48$ gives $V = x^2h = \\frac{x(48 - x^2)}{4}$. This is largest when $48 - 3x^2 = 0$, $x = 4$, $h = 2$, so $V = 32$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The least value of $4^x + 4^{1 - x}$ over real $x$ is",
+    "options": [
+      "$2$",
+      "$1$",
+      "$4$",
+      "$5$"
+    ],
+    "answer": 2,
+    "explanation": "By AM-GM, $4^x + 4^{1 - x} \\ge 2\\sqrt{4^x \\cdot 4^{1 - x}} = 2\\sqrt{4} = 4$, with equality at $x = \\frac{1}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Among rectangles of perimeter $2p$, the ratio of the greatest possible area to the area of the one whose sides are in the ratio $1 : 3$ is",
+    "options": [
+      "$\\frac{16}{9}$",
+      "$\\frac{3}{4}$",
+      "$\\frac{9}{16}$",
+      "$\\frac{4}{3}$"
+    ],
+    "answer": 3,
+    "explanation": "The sides add to $p$. The square (sides $\\frac{p}{2}$) has the greatest area, $\\frac{p^2}{4}$; sides $\\frac{p}{4}$ and $\\frac{3p}{4}$ give $\\frac{3p^2}{16}$. The ratio is $\\frac{4}{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The equation $|x + 3| + |x - 5| = |2x - 2|$ holds exactly for",
+    "options": [
+      "$[5, \\infty)$",
+      "$\\{-3, 5\\}$",
+      "$[-3, 5]$",
+      "$(-\\infty, -3] \\cup [5, \\infty)$"
+    ],
+    "answer": 3,
+    "explanation": "With $a = x + 3$ and $b = x - 5$, $a + b = 2x - 2$, and $|a| + |b| = |a + b|$ exactly when $ab \\ge 0$, i.e. $(x + 3)(x - 5) \\ge 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The number of points $(x, y)$ with integer coordinates satisfying $|x| + |y| \\le 2$ is",
+    "options": [
+      "$9$",
+      "$13$",
+      "$12$",
+      "$8$"
+    ],
+    "answer": 1,
+    "explanation": "Row by row: $y = 0$ gives $5$ points, $y = \\pm 1$ give $3$ each and $y = \\pm 2$ give $1$ each, total $5 + 6 + 2 = 13$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $a_1 = 1$ and $a_{n+1} = 2a_n + 1$, then for every natural $n$, $a_n$ equals",
+    "options": [
+      "$2^{n+1} - 1$",
+      "$2^{n-1}$",
+      "$2^n - 1$",
+      "$2n - 1$"
+    ],
+    "answer": 2,
+    "explanation": "The terms are $1, 3, 7, 15, \\dots$. If $a_k = 2^k - 1$ then $a_{k+1} = 2(2^k - 1) + 1 = 2^{k+1} - 1$, so induction gives $a_n = 2^n - 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "If $a_1 = 2$ and $a_{n+1} = a_n + 2n$, then for every natural $n$, $a_n$ equals",
+    "options": [
+      "$n^2 + 1$",
+      "$2n$",
+      "$n^2 - n + 2$",
+      "$n^2 + n$"
+    ],
+    "answer": 2,
+    "explanation": "$a_n = 2 + 2(1 + 2 + \\cdots + (n - 1)) = 2 + n(n - 1)$. Check: $2, 4, 8, 14$; the other forms already fail at $n = 2$ or $n = 3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Which bound on $1 + \\frac{1}{2^2} + \\frac{1}{3^2} + \\cdots + \\frac{1}{n^2}$ holds for every natural $n$ and can be proved by induction?",
+    "options": [
+      "$\\le 2 - \\frac{1}{n}$",
+      "$\\le 1 + \\frac{1}{n}$",
+      "$\\le \\frac{3}{2} - \\frac{1}{n}$",
+      "$\\ge 2 - \\frac{1}{n}$"
+    ],
+    "answer": 0,
+    "explanation": "If the sum to $k$ is at most $2 - \\frac{1}{k}$, adding $\\frac{1}{(k+1)^2}$ keeps it below $2 - \\frac{1}{k+1}$ since $\\frac{1}{(k+1)^2} < \\frac{1}{k} - \\frac{1}{k+1}$. The others fail at $n = 1$, $2$ or $3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "If $a, b, c > 0$ and $a + 2b + 4c = 12$, the greatest value of $abc$ is",
+    "options": [
+      "$16$",
+      "$8$",
+      "$4$",
+      "$64$"
+    ],
+    "answer": 1,
+    "explanation": "By AM-GM on $a, 2b, 4c$: $8abc \\le \\left(\\frac{12}{3}\\right)^3 = 64$, so $abc \\le 8$, reached at $a = 4$, $b = 2$, $c = 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "When $x$ is positive, the expression $x^3 + \\frac{3}{x}$ is never smaller than",
+    "options": [
+      "$2\\sqrt{3}$",
+      "$4$",
+      "$3$",
+      "$2$"
+    ],
+    "answer": 1,
+    "explanation": "Split it as $x^3 + \\frac{1}{x} + \\frac{1}{x} + \\frac{1}{x} \\ge 4\\sqrt[4]{1} = 4$, with equality at $x^3 = \\frac{1}{x}$, i.e. $x = 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The region given by $x \\ge 0$, $y \\ge 0$, $x + 2y \\le 8$ and $3x + y \\le 9$ has area",
+    "options": [
+      "$8$",
+      "$12$",
+      "$\\frac{17}{2}$",
+      "$9$"
+    ],
+    "answer": 2,
+    "explanation": "The corners are $(0, 0)$, $(3, 0)$, $(2, 3)$ and $(0, 4)$, the third where the two lines meet. By the shoelace formula the area is $\\frac{1}{2}(9 + 8) = \\frac{17}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Subject to $x \\ge 0$, $y \\ge 0$, $x + y \\le 5$ and $x + 3y \\le 9$, the greatest value of $3x + 5y$ is",
+    "options": [
+      "$18$",
+      "$19$",
+      "$25$",
+      "$15$"
+    ],
+    "answer": 1,
+    "explanation": "The corners are $(0,0)$, $(5, 0)$, $(3, 2)$ and $(0, 3)$, giving $0, 15, 19, 15$. The greatest is $19$ at $(3, 2)$."
+  }
+]

@@ -1,0 +1,1442 @@
+[
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For a body in simple harmonic motion, which quantity is zero as it passes through the mean position?",
+    "options": [
+      "Momentum",
+      "Speed",
+      "Acceleration",
+      "Kinetic energy"
+    ],
+    "answer": 2,
+    "explanation": "At the mean position the displacement is zero, and since $a = -\\omega^2 x$, the acceleration is zero there while the speed is greatest."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A particle moves in simple harmonic motion with amplitude $A$. At what distance from the mean position is its kinetic energy eight times its potential energy?",
+    "options": [
+      "$\\frac{A}{9}$",
+      "$\\frac{A}{2\\sqrt{2}}$",
+      "$\\frac{2A}{3}$",
+      "$\\frac{A}{3}$"
+    ],
+    "answer": 3,
+    "explanation": "If KE $= 8$ PE, then PE is $\\frac{1}{9}$ of the total, so $\\frac{x^2}{A^2} = \\frac{1}{9}$ and $x = \\frac{A}{3}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which statement is NOT true of simple harmonic motion?",
+    "options": [
+      "Its acceleration is proportional to the displacement",
+      "Its acceleration always points towards the mean position",
+      "Its period does not depend on its amplitude",
+      "Its acceleration has a constant magnitude"
+    ],
+    "answer": 3,
+    "explanation": "In SHM $a = -\\omega^2 x$, so the size of the acceleration changes with the displacement; it is not constant."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A simple pendulum hangs from the ceiling of a lift. If the lift cable snaps and the lift falls freely, the pendulum",
+    "options": [
+      "stops oscillating, as its period becomes infinite",
+      "oscillates with twice its period",
+      "oscillates with a period close to zero",
+      "keeps the same period"
+    ],
+    "answer": 0,
+    "explanation": "In free fall the effective gravity is $g - g = 0$, so $T = 2\\pi\\sqrt{\\frac{l}{0}}$ is infinite: there is no restoring force."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A simple pendulum has a period of 2 s in a lift at rest. When the lift accelerates upward at $\\frac{g}{3}$, its period becomes about",
+    "options": [
+      "2.31 s",
+      "2.00 s",
+      "1.50 s",
+      "1.73 s"
+    ],
+    "answer": 3,
+    "explanation": "$T' = T\\sqrt{\\frac{g}{g + g/3}} = 2\\sqrt{\\frac{3}{4}} = 1.73$ s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A simple pendulum has a period of 2 s. Its bob is then charged and placed in a uniform downward electric field that pushes it down with a force three times its weight. The new period is",
+    "options": [
+      "0.5 s",
+      "4 s",
+      "1 s",
+      "1.15 s"
+    ],
+    "answer": 2,
+    "explanation": "The effective gravity becomes $g + 3g = 4g$, so $T' = 2\\sqrt{\\frac{g}{4g}} = 1$ s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A pendulum clock with a brass rod ($\\alpha = 2 \\times 10^{-5}\\ \\mathrm{K^{-1}}$) keeps correct time at 15 °C. At 35 °C it will",
+    "options": [
+      "gain about 17 s a day",
+      "lose about 9 s a day",
+      "lose about 35 s a day",
+      "lose about 17 s a day"
+    ],
+    "answer": 3,
+    "explanation": "$\\frac{\\Delta T}{T} = \\frac{1}{2}\\alpha\\Delta\\theta = \\frac{1}{2} \\times 2 \\times 10^{-5} \\times 20 = 2 \\times 10^{-4}$, so it loses $2 \\times 10^{-4} \\times 86400 \\approx 17$ s a day."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A mass on a spring of force constant $k$ oscillates with period $T$. The spring is cut into three equal parts, the three parts are joined side by side (in parallel), and the same mass is hung from them. The new period is",
+    "options": [
+      "$3T$",
+      "$\\frac{T}{\\sqrt{3}}$",
+      "$\\frac{T}{3}$",
+      "$\\frac{T}{9}$"
+    ],
+    "answer": 2,
+    "explanation": "Each third has constant $3k$; three in parallel give $9k$, so $T' = T\\sqrt{\\frac{k}{9k}} = \\frac{T}{3}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Springs of force constant 200 N/m and 300 N/m are joined end to end (in series) and a 1.2 kg mass hangs from them. The period of vertical oscillation is about",
+    "options": [
+      "0.63 s",
+      "6.28 s",
+      "0.10 s",
+      "0.31 s"
+    ],
+    "answer": 0,
+    "explanation": "$k = \\frac{200 \\times 300}{500} = 120$ N/m, $\\omega = \\sqrt{\\frac{120}{1.2}} = 10$ rad/s, so $T = \\frac{2\\pi}{10} = 0.63$ s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A body makes 120 oscillations per minute. Its angular frequency is",
+    "options": [
+      "$2$ rad/s",
+      "$240\\pi$ rad/s",
+      "$2\\pi$ rad/s",
+      "$4\\pi$ rad/s"
+    ],
+    "answer": 3,
+    "explanation": "120 per minute is 2 Hz, and $\\omega = 2\\pi f = 4\\pi$ rad/s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The displacement of a particle is $x = 5\\sin\\left(3t + \\frac{\\pi}{3}\\right)$ cm, with $t$ in seconds. Its greatest acceleration is",
+    "options": [
+      "9 cm/s²",
+      "45 cm/s²",
+      "135 cm/s²",
+      "15 cm/s²"
+    ],
+    "answer": 1,
+    "explanation": "$a_{max} = A\\omega^2 = 5 \\times 3^2 = 45$ cm/s²."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A particle moves as $x = A\\cos\\omega t$. Its velocity at $t = \\frac{T}{4}$ is",
+    "options": [
+      "zero",
+      "$-A\\omega$",
+      "$-\\frac{A\\omega}{2}$",
+      "$+A\\omega$"
+    ],
+    "answer": 1,
+    "explanation": "$v = -A\\omega\\sin\\omega t$, and at $t = \\frac{T}{4}$, $\\omega t = \\frac{\\pi}{2}$, so $v = -A\\omega$: it crosses the mean position moving the negative way."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In simple harmonic motion, the phase of the acceleration compared with that of the velocity is",
+    "options": [
+      "ahead by $\\frac{\\pi}{2}$",
+      "ahead by $\\pi$",
+      "ahead by $\\frac{\\pi}{4}$",
+      "the same"
+    ],
+    "answer": 0,
+    "explanation": "With $x = A\\sin\\omega t$, $v = A\\omega\\sin(\\omega t + \\frac{\\pi}{2})$ and $a = A\\omega^2\\sin(\\omega t + \\pi)$, so the acceleration leads the velocity by $\\frac{\\pi}{2}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The amplitude of a harmonic oscillator is doubled and its frequency is halved, its mass staying the same. Its total energy",
+    "options": [
+      "stays the same",
+      "doubles",
+      "becomes four times",
+      "halves"
+    ],
+    "answer": 0,
+    "explanation": "$E = \\frac{1}{2}m\\omega^2A^2$; $A^2$ becomes 4 times and $\\omega^2$ becomes $\\frac{1}{4}$, so $E$ is unchanged."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "By what percentage must the length of a simple pendulum be shortened to make its period 20% smaller?",
+    "options": [
+      "40%",
+      "20%",
+      "64%",
+      "36%"
+    ],
+    "answer": 3,
+    "explanation": "$l \\propto T^2$, so $l' = 0.8^2\\,l = 0.64\\,l$, a reduction of 36%."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Water fills a U-tube of uniform bore, the total length of the water column being 40 cm. When disturbed it oscillates with a period of about ($g = 9.8\\ \\mathrm{m\\,s^{-2}}$)",
+    "options": [
+      "0.63 s",
+      "0.45 s",
+      "0.90 s",
+      "1.27 s"
+    ],
+    "answer": 2,
+    "explanation": "$T = 2\\pi\\sqrt{\\frac{L}{2g}} = 2\\pi\\sqrt{\\frac{0.40}{19.6}} = 2\\pi \\times 0.143 = 0.90$ s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A uniform wooden block floats upright in water with 9.8 cm of its height below the surface. Pushed down slightly and released, it bobs with a period of about ($g = 9.8\\ \\mathrm{m\\,s^{-2}}$)",
+    "options": [
+      "1.26 s",
+      "0.31 s",
+      "0.63 s",
+      "0.10 s"
+    ],
+    "answer": 2,
+    "explanation": "The restoring force is $\\rho Ag\\,y$ and the mass is $\\rho Ah$, so $T = 2\\pi\\sqrt{\\frac{h}{g}} = 2\\pi\\sqrt{\\frac{0.098}{9.8}} = 0.63$ s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A ball is released in a straight smooth tunnel dug along a chord of the Earth that does not pass through the centre. Compared with a tunnel through the centre, its period of oscillation is",
+    "options": [
+      "the same",
+      "longer",
+      "infinite, as it stays at rest",
+      "shorter"
+    ],
+    "answer": 0,
+    "explanation": "Inside the Earth the force is $\\frac{GMm}{R^3}r$ towards the centre; its part along the chord is $\\frac{GMm}{R^3}x$, where $x$ is the distance from the chord's midpoint, so $T = 2\\pi\\sqrt{\\frac{R^3}{GM}}$ for any chord."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For a simple pendulum whose length is very large compared with the Earth's radius, $T = 2\\pi\\sqrt{\\frac{1}{g\\left(\\frac{1}{l} + \\frac{1}{R}\\right)}}$. Taking $R = 6.4 \\times 10^6$ m and $g = 9.8\\ \\mathrm{m\\,s^{-2}}$, the period as $l$ becomes infinite is about",
+    "options": [
+      "42.3 min",
+      "infinitely long",
+      "24 h",
+      "84.6 min"
+    ],
+    "answer": 3,
+    "explanation": "As $l \\to \\infty$, $T \\to 2\\pi\\sqrt{\\frac{R}{g}} = 2\\pi\\sqrt{\\frac{6.4 \\times 10^6}{9.8}} \\approx 5077$ s $\\approx 84.6$ min."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A seconds pendulum on the Earth is 0.99 m long. On the Moon, where gravity is one-sixth of the Earth's, the length of a seconds pendulum is about",
+    "options": [
+      "6.0 m",
+      "0.99 m",
+      "0.17 m",
+      "0.41 m"
+    ],
+    "answer": 2,
+    "explanation": "For the same period $l \\propto g$, so $l = \\frac{0.99}{6} \\approx 0.17$ m."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A spring-mass system and a simple pendulum each have a period of 1 s on the Earth. On the Moon, where $g$ is one-sixth as large, their periods are",
+    "options": [
+      "spring 1 s, pendulum $\\frac{1}{\\sqrt{6}}$ s",
+      "spring 1 s, pendulum $\\sqrt{6}$ s",
+      "spring $\\sqrt{6}$ s, pendulum $\\sqrt{6}$ s",
+      "spring $\\sqrt{6}$ s, pendulum 1 s"
+    ],
+    "answer": 1,
+    "explanation": "$T = 2\\pi\\sqrt{\\frac{m}{k}}$ does not involve $g$, while $T = 2\\pi\\sqrt{\\frac{l}{g}}$ grows by $\\sqrt{6}$ when $g$ falls six times."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A mass hung on a light spring stretches it by 2.45 cm at rest. Pulled down a little and released, it oscillates with a period of about ($g = 9.8\\ \\mathrm{m\\,s^{-2}}$)",
+    "options": [
+      "3.14 s",
+      "0.05 s",
+      "0.31 s",
+      "0.99 s"
+    ],
+    "answer": 2,
+    "explanation": "$\\frac{m}{k} = \\frac{e}{g}$, so $T = 2\\pi\\sqrt{\\frac{0.0245}{9.8}} = 2\\pi \\times 0.05 = 0.31$ s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For a body in simple harmonic motion, the graph of velocity against displacement is",
+    "options": [
+      "an ellipse",
+      "a straight line through the origin",
+      "a parabola",
+      "a hyperbola"
+    ],
+    "answer": 0,
+    "explanation": "$v^2 = \\omega^2(A^2 - x^2)$ gives $\\frac{x^2}{A^2} + \\frac{v^2}{\\omega^2A^2} = 1$, an ellipse."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "At an extreme position of a body in simple harmonic motion, which pair of quantities are both at their greatest?",
+    "options": [
+      "Speed and kinetic energy",
+      "Acceleration and kinetic energy",
+      "Acceleration and potential energy",
+      "Speed and potential energy"
+    ],
+    "answer": 2,
+    "explanation": "At the extreme the displacement is largest, so $|a| = \\omega^2A$ and PE $= \\frac{1}{2}kA^2$ are greatest while the body is momentarily at rest."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about the energy of an undamped body in simple harmonic motion is NOT correct?",
+    "options": [
+      "Its kinetic and potential energies have equal averages over a cycle",
+      "Its kinetic energy varies with the same frequency as its displacement",
+      "Its total mechanical energy stays constant",
+      "Its potential energy is greatest at the extreme positions"
+    ],
+    "answer": 1,
+    "explanation": "KE $= \\frac{1}{2}m\\omega^2A^2\\cos^2\\omega t$, and $\\cos^2\\omega t$ repeats twice per cycle, so the energy varies at twice the frequency of the displacement."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about the steady state of a forced oscillation is NOT correct?",
+    "options": [
+      "The body oscillates at its own natural frequency, whatever the driving frequency",
+      "The body oscillates at the frequency of the driving force",
+      "Smaller damping gives a sharper resonance peak",
+      "The amplitude is largest when the driving frequency is close to the natural frequency"
+    ],
+    "answer": 0,
+    "explanation": "Once the transient dies out, a driven body follows the driver's frequency, not its own natural frequency."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A 0.2 kg body moves in simple harmonic motion with amplitude 0.1 m and angular frequency 10 rad/s. Its kinetic energy when 6 cm from the mean position is",
+    "options": [
+      "0.036 J",
+      "0.080 J",
+      "0.100 J",
+      "0.064 J"
+    ],
+    "answer": 3,
+    "explanation": "KE $= \\frac{1}{2}m\\omega^2(A^2 - x^2) = \\frac{1}{2} \\times 0.2 \\times 100 \\times (0.01 - 0.0036) = 0.064$ J."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The displacement of a particle is $x = 2\\sin\\omega t + 2\\sqrt{3}\\cos\\omega t$. Its amplitude and initial phase are",
+    "options": [
+      "4 and $\\frac{\\pi}{3}$",
+      "4 and $\\frac{2\\pi}{3}$",
+      "4 and $\\frac{\\pi}{6}$",
+      "$2 + 2\\sqrt{3}$ and 0"
+    ],
+    "answer": 0,
+    "explanation": "$x = 4\\left(\\frac{1}{2}\\sin\\omega t + \\frac{\\sqrt{3}}{2}\\cos\\omega t\\right) = 4\\sin\\left(\\omega t + \\frac{\\pi}{3}\\right)$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A particle in simple harmonic motion of period $T$ starts from an extreme position. The least time it takes to reach half the amplitude is",
+    "options": [
+      "$\\frac{T}{12}$",
+      "$\\frac{T}{8}$",
+      "$\\frac{T}{6}$",
+      "$\\frac{T}{4}$"
+    ],
+    "answer": 2,
+    "explanation": "$x = A\\cos\\omega t = \\frac{A}{2}$ gives $\\omega t = \\frac{\\pi}{3}$, so $t = \\frac{\\pi/3}{2\\pi}T = \\frac{T}{6}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The SI unit of the force constant of a spring can also be written as",
+    "options": [
+      "$\\mathrm{kg\\,m^{-1}\\,s^{-2}}$",
+      "$\\mathrm{kg\\,s^{-2}}$",
+      "$\\mathrm{kg\\,m\\,s^{-2}}$",
+      "$\\mathrm{kg\\,s^{-1}}$"
+    ],
+    "answer": 1,
+    "explanation": "$k$ is in N/m, and $\\frac{\\mathrm{kg\\,m\\,s^{-2}}}{\\mathrm{m}} = \\mathrm{kg\\,s^{-2}}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A wire is replaced by one of the same metal that is twice as long and half as thick. Its Young's modulus",
+    "options": [
+      "becomes 8 times",
+      "becomes one-eighth",
+      "stays the same",
+      "becomes 4 times"
+    ],
+    "answer": 2,
+    "explanation": "Young's modulus is a property of the material alone; changing the length or thickness changes the extension, not $Y$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which of these is a pure number, with no unit?",
+    "options": [
+      "Young's modulus",
+      "Poisson's ratio",
+      "Force constant of a spring",
+      "Compressibility"
+    ],
+    "answer": 1,
+    "explanation": "Poisson's ratio is lateral strain divided by longitudinal strain, a ratio of two pure numbers; the others carry Pa, $\\mathrm{Pa^{-1}}$ and N/m."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The Young's modulus of steel is $2 \\times 10^{11}\\ \\mathrm{N\\,m^{-2}}$. In dyne/cm² this is",
+    "options": [
+      "$2 \\times 10^{7}$",
+      "$2 \\times 10^{10}$",
+      "$2 \\times 10^{12}$",
+      "$2 \\times 10^{15}$"
+    ],
+    "answer": 2,
+    "explanation": "$1\\ \\mathrm{N\\,m^{-2}} = \\frac{10^5\\ \\text{dyne}}{10^4\\ \\text{cm}^2} = 10$ dyne/cm², so the value is $2 \\times 10^{12}$ dyne/cm²."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which value is NOT possible for the Poisson's ratio of an isotropic material?",
+    "options": [
+      "0.45",
+      "0.7",
+      "0.1",
+      "0.3"
+    ],
+    "answer": 1,
+    "explanation": "From $Y = 3K(1 - 2\\sigma)$ with $Y$ and $K$ positive, $\\sigma$ must be below 0.5, so 0.7 is impossible."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A wire is stretched without any change in its volume. Its Poisson's ratio is",
+    "options": [
+      "0.25",
+      "0.5",
+      "1",
+      "0"
+    ],
+    "answer": 1,
+    "explanation": "$\\frac{\\Delta V}{V} = \\varepsilon(1 - 2\\sigma)$ for a stretched wire, which is zero only when $\\sigma = 0.5$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A wire stretches by $e$ under a load. A second wire of the same material, twice as long and twice the radius, carries the same load. Its extension is",
+    "options": [
+      "$\\frac{e}{4}$",
+      "$e$",
+      "$2e$",
+      "$\\frac{e}{2}$"
+    ],
+    "answer": 3,
+    "explanation": "$e = \\frac{FL}{\\pi r^2Y}$ goes as $\\frac{L}{r^2}$, which becomes $\\frac{2}{4} = \\frac{1}{2}$ of before."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two wires of the same material and the same length, of radii $r$ and $2r$, carry equal loads. The elastic energies stored in them are in the ratio",
+    "options": [
+      "16 : 1",
+      "4 : 1",
+      "1 : 4",
+      "2 : 1"
+    ],
+    "answer": 1,
+    "explanation": "$U = \\frac{1}{2}Fe = \\frac{F^2L}{2AY}$, which goes as $\\frac{1}{r^2}$, giving $4 : 1$ for the thinner wire against the thicker."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A steel wire 2 m long with a cross-section of 1 mm² ($Y = 2 \\times 10^{11}$ Pa) carries a 10 kg load. Taking $g = 10\\ \\mathrm{m\\,s^{-2}}$, the elastic energy stored in it is",
+    "options": [
+      "5 J",
+      "0.025 J",
+      "0.10 J",
+      "0.05 J"
+    ],
+    "answer": 3,
+    "explanation": "$e = \\frac{FL}{AY} = \\frac{100 \\times 2}{10^{-6} \\times 2 \\times 10^{11}} = 1$ mm, and $U = \\frac{1}{2}Fe = \\frac{1}{2} \\times 100 \\times 10^{-3} = 0.05$ J."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The pressure of an ideal gas is doubled while its temperature is held constant. Its isothermal bulk modulus",
+    "options": [
+      "stays the same",
+      "doubles",
+      "becomes four times",
+      "halves"
+    ],
+    "answer": 1,
+    "explanation": "For an isothermal change $PV$ is constant, which gives $K = -V\\frac{dP}{dV} = P$, so $K$ doubles with $P$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which of these has the largest compressibility?",
+    "options": [
+      "Water",
+      "Glass",
+      "Steel",
+      "Air"
+    ],
+    "answer": 3,
+    "explanation": "Compressibility is $\\frac{1}{K}$, and a gas has by far the smallest bulk modulus, so air is the most compressible."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A liquid has a finite, non-zero value of",
+    "options": [
+      "Young's modulus only",
+      "all three elastic moduli",
+      "the modulus of rigidity only",
+      "the bulk modulus only"
+    ],
+    "answer": 3,
+    "explanation": "A liquid resists a change of volume but not a change of shape, so only its bulk modulus is non-zero."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The bulk modulus of water is $2.2 \\times 10^9$ Pa. The extra pressure needed to reduce a volume of water by 0.5% is",
+    "options": [
+      "$2.2 \\times 10^{7}$ Pa",
+      "$1.1 \\times 10^{7}$ Pa",
+      "$4.4 \\times 10^{11}$ Pa",
+      "$1.1 \\times 10^{9}$ Pa"
+    ],
+    "answer": 1,
+    "explanation": "$\\Delta P = K\\frac{\\Delta V}{V} = 2.2 \\times 10^9 \\times 0.005 = 1.1 \\times 10^7$ Pa."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The bulk modulus of water is $2.2 \\times 10^9$ Pa. Ignoring the change in its density ($1000\\ \\mathrm{kg\\,m^{-3}}$) and taking $g = 10\\ \\mathrm{m\\,s^{-2}}$, the depth below the surface of a lake at which water is compressed by 0.1% is",
+    "options": [
+      "22 m",
+      "220 m",
+      "22 km",
+      "2200 m"
+    ],
+    "answer": 1,
+    "explanation": "$\\Delta P = 2.2 \\times 10^9 \\times 10^{-3} = 2.2 \\times 10^6$ Pa, and $h = \\frac{\\Delta P}{\\rho g} = \\frac{2.2 \\times 10^6}{10^4} = 220$ m."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A load stretches a wire by $e$. The wire is then folded in half to make a double strand of half the length, and the same load hangs from it. The extension is now",
+    "options": [
+      "$e$",
+      "$2e$",
+      "$\\frac{e}{2}$",
+      "$\\frac{e}{4}$"
+    ],
+    "answer": 3,
+    "explanation": "$e = \\frac{FL}{AY}$; the length is halved and the area doubled, so $e' = \\frac{1/2}{2}e = \\frac{e}{4}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Steel has breaking stress $8 \\times 10^8$ Pa and density $8000\\ \\mathrm{kg\\,m^{-3}}$. Taking $g = 10\\ \\mathrm{m\\,s^{-2}}$, the longest steel wire that can hang vertically without breaking under its own weight is",
+    "options": [
+      "1 km",
+      "100 km",
+      "10 km",
+      "longer for a thicker wire"
+    ],
+    "answer": 2,
+    "explanation": "At the top, stress $= \\rho gL$, so $L = \\frac{8 \\times 10^8}{8000 \\times 10} = 10^4$ m, whatever the cross-section."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A steel rod ($Y = 2 \\times 10^{11}$ Pa, $\\alpha = 1.2 \\times 10^{-5}\\ \\mathrm{K^{-1}}$) is clamped between rigid walls and heated by 50 K. The stress in it is",
+    "options": [
+      "$1.2 \\times 10^{6}$ Pa",
+      "$1.2 \\times 10^{8}$ Pa",
+      "$2.4 \\times 10^{8}$ Pa",
+      "$6.0 \\times 10^{7}$ Pa"
+    ],
+    "answer": 1,
+    "explanation": "The walls stop an expansion strain of $\\alpha\\Delta\\theta$, so stress $= Y\\alpha\\Delta\\theta = 2 \\times 10^{11} \\times 1.2 \\times 10^{-5} \\times 50 = 1.2 \\times 10^8$ Pa."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "On the stress-strain graph of a metal wire, Hooke's law holds up to",
+    "options": [
+      "the limit of proportionality",
+      "the yield point",
+      "the point of greatest stress",
+      "the breaking point"
+    ],
+    "answer": 0,
+    "explanation": "Hooke's law (stress proportional to strain) holds only along the straight first part of the graph, which ends at the limit of proportionality."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which statement is NOT correct?",
+    "options": [
+      "A rubber band shows elastic hysteresis when stretched and released",
+      "Steel has a larger Young's modulus than rubber",
+      "Under the same load, a steel wire stretches less than a rubber cord of the same size",
+      "Rubber is more elastic than steel"
+    ],
+    "answer": 3,
+    "explanation": "In physics a material is more elastic if it needs more stress for a given strain; steel does, so steel is more elastic than rubber."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The extension of a wire, still within Hooke's law, is doubled. The work done in stretching it becomes",
+    "options": [
+      "$\\sqrt{2}$ times",
+      "4 times",
+      "2 times",
+      "8 times"
+    ],
+    "answer": 1,
+    "explanation": "$W = \\frac{1}{2}ke^2$ goes as $e^2$, so doubling $e$ makes it 4 times."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Wires A and B are of the same material. Their lengths are in the ratio 1 : 2 and their diameters in the ratio 2 : 1. Under equal loads their extensions are in the ratio",
+    "options": [
+      "1 : 2",
+      "8 : 1",
+      "1 : 4",
+      "1 : 8"
+    ],
+    "answer": 3,
+    "explanation": "$e \\propto \\frac{L}{d^2}$, giving $\\frac{1}{4} : \\frac{2}{1} = 1 : 8$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A metal cube of side 10 cm has its lower face fixed. A force of 1000 N acts along its top face. If the modulus of rigidity is $2.5 \\times 10^{10}$ Pa, the top face moves sideways by",
+    "options": [
+      "$4 \\times 10^{-6}$ m",
+      "$4 \\times 10^{-9}$ m",
+      "$4 \\times 10^{-7}$ m",
+      "$4 \\times 10^{-5}$ m"
+    ],
+    "answer": 2,
+    "explanation": "Shear strain $= \\frac{F}{A\\eta} = \\frac{1000}{0.01 \\times 2.5 \\times 10^{10}} = 4 \\times 10^{-6}$, and the shift is $4 \\times 10^{-6} \\times 0.1 = 4 \\times 10^{-7}$ m."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A material has Young's modulus $2.0 \\times 10^{11}$ Pa and Poisson's ratio 0.25. Its modulus of rigidity is",
+    "options": [
+      "$5.0 \\times 10^{10}$ Pa",
+      "$1.6 \\times 10^{11}$ Pa",
+      "$2.5 \\times 10^{11}$ Pa",
+      "$8.0 \\times 10^{10}$ Pa"
+    ],
+    "answer": 3,
+    "explanation": "$Y = 2\\eta(1 + \\sigma)$, so $\\eta = \\frac{2.0 \\times 10^{11}}{2 \\times 1.25} = 8.0 \\times 10^{10}$ Pa."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For a material whose Young's modulus equals three times its bulk modulus, the Poisson's ratio is",
+    "options": [
+      "0",
+      "0.5",
+      "0.25",
+      "1"
+    ],
+    "answer": 0,
+    "explanation": "$Y = 3K(1 - 2\\sigma)$; with $Y = 3K$, $1 - 2\\sigma = 1$, so $\\sigma = 0$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A rectangular beam rests on supports at its ends and carries a load at its middle. If only its depth (vertical thickness) is doubled, the sag at the middle becomes",
+    "options": [
+      "$\\frac{1}{16}$ as much",
+      "$\\frac{1}{2}$ as much",
+      "$\\frac{1}{8}$ as much",
+      "$\\frac{1}{4}$ as much"
+    ],
+    "answer": 2,
+    "explanation": "The sag is $\\delta = \\frac{WL^3}{4bd^3Y}$, which goes as $\\frac{1}{d^3}$, so it becomes $\\frac{1}{8}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The ropes of a crane are made of many thin wires twisted together rather than a single thick rod of the same total cross-section mainly because the rope",
+    "options": [
+      "is much stronger than the rod",
+      "is flexible while being just as strong",
+      "has a larger Young's modulus",
+      "stretches more under the same load"
+    ],
+    "answer": 1,
+    "explanation": "Breaking load depends on the total area, which is the same; twisting many thin wires gives that strength in a form that bends easily round pulleys."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A wire with Poisson's ratio 0.3 is given a longitudinal strain of 0.2%. Its diameter decreases by",
+    "options": [
+      "0.67%",
+      "0.2%",
+      "0.06%",
+      "0.6%"
+    ],
+    "answer": 2,
+    "explanation": "Lateral strain $= \\sigma \\times$ longitudinal strain $= 0.3 \\times 0.2\\% = 0.06\\%$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A steel wire ($Y = 2 \\times 10^{11}$ Pa) and a brass wire ($Y = 1 \\times 10^{11}$ Pa) of equal length and equal cross-section are joined end to end. The Young's modulus of a single wire of the same total length and cross-section that stretches as much under the same load is",
+    "options": [
+      "$1.33 \\times 10^{11}$ Pa",
+      "$0.67 \\times 10^{11}$ Pa",
+      "$3 \\times 10^{11}$ Pa",
+      "$1.5 \\times 10^{11}$ Pa"
+    ],
+    "answer": 0,
+    "explanation": "Total extension $\\frac{FL}{A}\\left(\\frac{1}{Y_1} + \\frac{1}{Y_2}\\right) = \\frac{F(2L)}{AY}$, so $Y = \\frac{2Y_1Y_2}{Y_1 + Y_2} = \\frac{2 \\times 2 \\times 1}{3} \\times 10^{11} = 1.33 \\times 10^{11}$ Pa."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A solid sphere is placed in a fluid and the pressure on it is raised by $1 \\times 10^7$ Pa. Its radius falls by 0.01%. Its bulk modulus is about",
+    "options": [
+      "$1.0 \\times 10^{11}$ Pa",
+      "$1.1 \\times 10^{10}$ Pa",
+      "$3.3 \\times 10^{9}$ Pa",
+      "$3.3 \\times 10^{10}$ Pa"
+    ],
+    "answer": 3,
+    "explanation": "$\\frac{\\Delta V}{V} = 3\\frac{\\Delta r}{r} = 3 \\times 10^{-4}$, so $K = \\frac{1 \\times 10^7}{3 \\times 10^{-4}} = 3.3 \\times 10^{10}$ Pa."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A pressure of 1 bar equals",
+    "options": [
+      "$1.013 \\times 10^{5}$ Pa",
+      "$10^{4}$ Pa",
+      "$10^{6}$ Pa",
+      "$10^{5}$ Pa"
+    ],
+    "answer": 3,
+    "explanation": "The bar is defined as exactly $10^5$ Pa; $1.013 \\times 10^5$ Pa is one atmosphere."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "One torr (1 mm of mercury) is about",
+    "options": [
+      "133 Pa",
+      "13.6 Pa",
+      "1013 Pa",
+      "1.33 Pa"
+    ],
+    "answer": 0,
+    "explanation": "$\\rho gh = 13600 \\times 9.8 \\times 0.001 \\approx 133$ Pa."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A tyre gauge reads $2.0 \\times 10^5$ Pa where the atmospheric pressure is $1.0 \\times 10^5$ Pa. The absolute pressure of the air in the tyre is",
+    "options": [
+      "$3.0 \\times 10^{5}$ Pa",
+      "$2.0 \\times 10^{5}$ Pa",
+      "$2.5 \\times 10^{5}$ Pa",
+      "$1.0 \\times 10^{5}$ Pa"
+    ],
+    "answer": 0,
+    "explanation": "A gauge reads pressure above atmospheric, so absolute $= 2.0 \\times 10^5 + 1.0 \\times 10^5 = 3.0 \\times 10^5$ Pa."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Taking atmospheric pressure as $1 \\times 10^5$ Pa and $g = 10\\ \\mathrm{m\\,s^{-2}}$, the absolute pressure in a freshwater lake is three times atmospheric at a depth of",
+    "options": [
+      "30 m",
+      "40 m",
+      "20 m",
+      "10 m"
+    ],
+    "answer": 2,
+    "explanation": "$P_0 + \\rho gh = 3P_0$ gives $h = \\frac{2P_0}{\\rho g} = \\frac{2 \\times 10^5}{10^4} = 20$ m."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Three open vessels of different shapes have equal base areas and are filled with water to the same height. Which quantity is NOT the same for all three?",
+    "options": [
+      "The force of the water on the base",
+      "The weight of water in the vessel",
+      "The pressure at a point halfway up the water",
+      "The pressure on the base"
+    ],
+    "answer": 1,
+    "explanation": "Pressure depends only on depth, so the base pressure and force are equal; the amount, and so the weight, of water differs with the shape."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A body is fully under water in a beaker inside a lift that is falling freely. The buoyant force on it is",
+    "options": [
+      "$\\rho Vg$",
+      "$2\\rho Vg$",
+      "zero",
+      "$\\frac{1}{2}\\rho Vg$"
+    ],
+    "answer": 2,
+    "explanation": "Buoyancy is $\\rho V g_{eff}$, and in free fall $g_{eff} = 0$, so there is no buoyant force."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A block floats in water in a beaker. If the beaker is placed in a lift accelerating upward, the fraction of the block's volume under water",
+    "options": [
+      "increases",
+      "decreases",
+      "stays the same",
+      "becomes one, and the block sinks"
+    ],
+    "answer": 2,
+    "explanation": "Both the weight and the buoyancy are multiplied by $(g + a)$, so the balance $\\rho_b V = \\rho_w V_{sub}$ is unchanged."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "An ice cube with a small stone frozen inside it floats in a glass of water. When all the ice melts, the water level in the glass",
+    "options": [
+      "rises, then returns to its first level",
+      "falls",
+      "stays the same",
+      "rises"
+    ],
+    "answer": 1,
+    "explanation": "While trapped in the ice, the stone displaces its own weight of water; once it sinks it displaces only its own volume, which is less, so the level falls."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Ice of density $920\\ \\mathrm{kg\\,m^{-3}}$ floats in sea water of density $1030\\ \\mathrm{kg\\,m^{-3}}$. The fraction of its volume above the surface is about",
+    "options": [
+      "12.0%",
+      "89.3%",
+      "10.7%",
+      "8.0%"
+    ],
+    "answer": 2,
+    "explanation": "The fraction under water is $\\frac{920}{1030} = 0.893$, so $1 - 0.893 = 0.107$, about 10.7%, is above."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A body weighs 50 N in air, 40 N in water and 42 N in a liquid. The relative density of the liquid is",
+    "options": [
+      "0.2",
+      "1.25",
+      "0.8",
+      "5.0"
+    ],
+    "answer": 2,
+    "explanation": "The losses of weight are 10 N in water and 8 N in the liquid for the same volume, so the relative density is $\\frac{8}{10} = 0.8$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Water flows steadily through a pipe whose radius narrows from 6 cm to 2 cm. Its speed in the narrow part is how many times that in the wide part?",
+    "options": [
+      "3",
+      "$\\frac{1}{9}$",
+      "81",
+      "9"
+    ],
+    "answer": 3,
+    "explanation": "By continuity $v \\propto \\frac{1}{A} \\propto \\frac{1}{r^2}$, so the speed rises by $\\left(\\frac{6}{2}\\right)^2 = 9$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "An open tank standing on the ground is full of water to a height of 12 m. A small hole is to be made in its side so that the jet lands as far as possible from the tank. The depth of the hole below the surface and the horizontal range are",
+    "options": [
+      "3 m and 10.4 m",
+      "6 m and 6 m",
+      "6 m and 24 m",
+      "6 m and 12 m"
+    ],
+    "answer": 3,
+    "explanation": "Range $= 2\\sqrt{h(H - h)}$, which is greatest at $h = \\frac{H}{2} = 6$ m, giving $2\\sqrt{6 \\times 6} = 12$ m."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Water flows at 2 m/s through the wide part of a horizontal venturi tube whose area is three times that of the throat. The pressure difference between the wide part and the throat is",
+    "options": [
+      "$3.2 \\times 10^{4}$ Pa",
+      "$8.0 \\times 10^{3}$ Pa",
+      "$1.8 \\times 10^{4}$ Pa",
+      "$1.6 \\times 10^{4}$ Pa"
+    ],
+    "answer": 3,
+    "explanation": "At the throat $v = 6$ m/s, and $\\Delta p = \\frac{1}{2}\\rho(v_2^2 - v_1^2) = 500 \\times (36 - 4) = 1.6 \\times 10^4$ Pa."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The viscosity of water at room temperature is about $1.0 \\times 10^{-3}$ Pa s. In poise this is",
+    "options": [
+      "$10^{-4}$ poise",
+      "0.1 poise",
+      "0.01 poise",
+      "10 poise"
+    ],
+    "answer": 2,
+    "explanation": "1 poise $= 0.1$ Pa s, so $1.0 \\times 10^{-3}$ Pa s $= 0.01$ poise."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Twenty-seven identical rain drops, each falling at terminal speed $v$, merge into one drop. The terminal speed of the big drop is",
+    "options": [
+      "$81v$",
+      "$27v$",
+      "$9v$",
+      "$3v$"
+    ],
+    "answer": 2,
+    "explanation": "The volume is 27 times, so the radius is 3 times; terminal speed goes as $r^2$, giving $9v$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "An air bubble of radius 0.1 mm rises through water ($\\eta = 1 \\times 10^{-3}$ Pa s, density $1000\\ \\mathrm{kg\\,m^{-3}}$). Neglecting the density of air and taking $g = 10\\ \\mathrm{m\\,s^{-2}}$, its terminal velocity by Stokes' law is",
+    "options": [
+      "22 cm/s upward",
+      "2.2 cm/s upward",
+      "0.22 cm/s upward",
+      "2.2 cm/s downward"
+    ],
+    "answer": 1,
+    "explanation": "$v = \\frac{2r^2(\\rho - \\sigma)g}{9\\eta} = \\frac{2 \\times 10^{-8} \\times (0 - 1000) \\times 10}{9 \\times 10^{-3}} = -0.022$ m/s; the minus sign means it moves upward."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Water (density $1000\\ \\mathrm{kg\\,m^{-3}}$, $\\eta = 1 \\times 10^{-3}$ Pa s) flows at 0.1 m/s in a pipe of diameter 2 cm. Its Reynolds number, based on the diameter, is",
+    "options": [
+      "20000",
+      "2000",
+      "200",
+      "1000"
+    ],
+    "answer": 1,
+    "explanation": "$Re = \\frac{\\rho vD}{\\eta} = \\frac{1000 \\times 0.1 \\times 0.02}{10^{-3}} = 2000$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In steady streamline flow through a narrow tube, the pressure difference and length are kept fixed while the radius is halved. The volume flowing per second becomes",
+    "options": [
+      "$\\frac{1}{4}$ as much",
+      "$\\frac{1}{8}$ as much",
+      "$\\frac{1}{2}$ as much",
+      "$\\frac{1}{16}$ as much"
+    ],
+    "answer": 3,
+    "explanation": "By Poiseuille's law $Q = \\frac{\\pi Pr^4}{8\\eta l} \\propto r^4$, so halving $r$ gives $\\frac{1}{16}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Two capillary tubes of the same length, of radii $r$ and $2r$, are joined in series, and a pressure difference $P$ drives a liquid through them. The pressure difference across the narrower tube is",
+    "options": [
+      "$\\frac{P}{2}$",
+      "$\\frac{16P}{17}$",
+      "$\\frac{P}{17}$",
+      "$\\frac{4P}{5}$"
+    ],
+    "answer": 1,
+    "explanation": "The same flow passes both, and resistance goes as $\\frac{1}{r^4}$, so the narrow tube has 16 times the resistance and takes $\\frac{16}{17}$ of $P$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which of these is NOT a unit of surface tension?",
+    "options": [
+      "N/m",
+      "$\\mathrm{kg\\,s^{-2}}$",
+      "$\\mathrm{J\\,m^{-2}}$",
+      "N m"
+    ],
+    "answer": 3,
+    "explanation": "Surface tension is force per length (N/m), the same as energy per area ($\\mathrm{J\\,m^{-2}}$) and $\\mathrm{kg\\,s^{-2}}$; N m is a unit of torque or energy."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A glass capillary tube is dipped in water inside a freely falling lift. The water",
+    "options": [
+      "rises to the top of the tube, however long it is",
+      "rises to half its height on the ground",
+      "rises to the same height as on the ground",
+      "does not rise at all"
+    ],
+    "answer": 0,
+    "explanation": "$h = \\frac{2T\\cos\\theta}{r\\rho g_{eff}}$ and $g_{eff} = 0$ in free fall, so nothing limits the rise and water fills the whole tube."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Water rises to a height of 6 cm in a capillary tube held upright. If the same tube is tilted to make 60° with the vertical, the length of the water column in the tube is",
+    "options": [
+      "12 cm",
+      "6 cm",
+      "6.9 cm",
+      "3 cm"
+    ],
+    "answer": 0,
+    "explanation": "The vertical height stays 6 cm, so the length along the tube is $\\frac{6}{\\cos 60°} = 12$ cm."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Two soap bubbles of radii 3 cm and 4 cm join in a vacuum to form one bubble at the same temperature. The radius of the new bubble is",
+    "options": [
+      "4.5 cm",
+      "7 cm",
+      "5 cm",
+      "3.5 cm"
+    ],
+    "answer": 2,
+    "explanation": "With no outside pressure, $p = \\frac{4T}{r}$, so $pV \\propto r^2$; conserving $pV$ gives $r^2 = 3^2 + 4^2$ and $r = 5$ cm."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Two soap bubbles of radii 2 cm and 3 cm stick together, sharing a common film between them. The radius of curvature of the common film is",
+    "options": [
+      "6 cm",
+      "5 cm",
+      "1.2 cm",
+      "1 cm"
+    ],
+    "answer": 0,
+    "explanation": "The film's excess pressure is the difference of the two, $\\frac{4T}{r} = \\frac{4T}{2} - \\frac{4T}{3}$, so $r = \\frac{2 \\times 3}{3 - 2} = 6$ cm."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which statement about capillary action is NOT correct?",
+    "options": [
+      "Water rises in a clean glass capillary tube",
+      "Mercury rises in a clean glass capillary tube",
+      "Water is pushed down in a capillary tube coated with wax",
+      "Mercury forms a convex meniscus in glass"
+    ],
+    "answer": 1,
+    "explanation": "The angle of contact of mercury with glass is obtuse, so $\\cos\\theta$ is negative and mercury is depressed, not raised."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "At the critical temperature of a liquid, its surface tension is",
+    "options": [
+      "infinite",
+      "equal to its value at 0 °C",
+      "zero",
+      "greatest"
+    ],
+    "answer": 2,
+    "explanation": "Surface tension falls as temperature rises and vanishes at the critical temperature, where liquid and vapour can no longer be told apart."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which is NOT an assumption of Bernoulli's equation in its simple form?",
+    "options": [
+      "The flow is steady",
+      "The pipe has a uniform cross-section",
+      "The fluid is incompressible",
+      "The fluid is non-viscous"
+    ],
+    "answer": 1,
+    "explanation": "Bernoulli's equation assumes steady, incompressible, non-viscous flow along a streamline; it is used precisely where the cross-section changes."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Air (density $1.2\\ \\mathrm{kg\\,m^{-3}}$) flows past the top of an aircraft wing of area 20 m² at 70 m/s and past the bottom at 60 m/s. The lift on the wing is about",
+    "options": [
+      "$7.8 \\times 10^{3}$ N",
+      "$3.12 \\times 10^{4}$ N",
+      "$1.56 \\times 10^{4}$ N",
+      "$7.8 \\times 10^{2}$ N"
+    ],
+    "answer": 2,
+    "explanation": "$\\Delta p = \\frac{1}{2}\\rho(v_1^2 - v_2^2) = 0.6 \\times (4900 - 3600) = 780$ Pa, and lift $= 780 \\times 20 = 1.56 \\times 10^4$ N."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A vessel holds a 10 cm layer of oil (relative density 0.8) floating on 20 cm of water. Taking $g = 10\\ \\mathrm{m\\,s^{-2}}$, the gauge pressure at the bottom is",
+    "options": [
+      "3000 Pa",
+      "2000 Pa",
+      "2400 Pa",
+      "2800 Pa"
+    ],
+    "answer": 3,
+    "explanation": "$p = 800 \\times 10 \\times 0.1 + 1000 \\times 10 \\times 0.2 = 800 + 2000 = 2800$ Pa."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A tank of water moves horizontally with a steady acceleration of $\\frac{g}{\\sqrt{3}}$. The water surface settles at an angle to the horizontal of",
+    "options": [
+      "30°",
+      "0°",
+      "45°",
+      "60°"
+    ],
+    "answer": 0,
+    "explanation": "The surface is normal to the effective gravity, so $\\tan\\theta = \\frac{a}{g} = \\frac{1}{\\sqrt{3}}$ and $\\theta = 30°$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which statement about streamline flow is NOT correct?",
+    "options": [
+      "Streamlines crowd together where the fluid moves faster",
+      "Two streamlines can cross each other",
+      "The tangent to a streamline gives the direction of the velocity there",
+      "The velocity at any fixed point does not change with time"
+    ],
+    "answer": 1,
+    "explanation": "If two streamlines crossed, a particle at that point would have two velocities at once, which is impossible."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Water flows at 1 litre per second through a pipe of cross-section 5 cm². Its speed is",
+    "options": [
+      "2 m/s",
+      "20 m/s",
+      "0.5 m/s",
+      "0.2 m/s"
+    ],
+    "answer": 0,
+    "explanation": "$v = \\frac{Q}{A} = \\frac{1 \\times 10^{-3}\\ \\mathrm{m^3\\,s^{-1}}}{5 \\times 10^{-4}\\ \\mathrm{m^2}} = 2$ m/s."
+  }
+]

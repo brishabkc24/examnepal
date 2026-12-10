@@ -1,0 +1,1442 @@
+[
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The length of a focal chord of the parabola $y^2 = 4ax$ that makes an angle $\\theta$ with the axis of the parabola is",
+    "options": [
+      "$2a\\csc^2\\theta$",
+      "$4a\\sec^2\\theta$",
+      "$4a\\sin^2\\theta$",
+      "$4a\\csc^2\\theta$"
+    ],
+    "answer": 3,
+    "explanation": "With ends $(at_1^2, 2at_1)$ and $(at_2^2, 2at_2)$, $t_1t_2 = -1$ and the slope is $\\frac{2}{t_1 + t_2} = \\tan\\theta$. The length is $a(t_1 - t_2)^2 = a[(t_1 + t_2)^2 + 4] = a(4\\cot^2\\theta + 4) = 4a\\csc^2\\theta$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Tangents are drawn to $y^2 = 4ax$ at the two ends of any focal chord. Their point of intersection, and the angle between them, are",
+    "options": [
+      "on the line $x = -a$, at right angles",
+      "on the line $x = -a$, at $45^\\circ$",
+      "on the line $x = a$, at right angles",
+      "on the $y$-axis, at right angles"
+    ],
+    "answer": 0,
+    "explanation": "Tangents at $t_1, t_2$ meet at $(at_1t_2, a(t_1 + t_2))$ and have slopes $\\frac{1}{t_1}, \\frac{1}{t_2}$. For a focal chord $t_1t_2 = -1$, so the point has $x = -a$ (the directrix) and the product of slopes is $-1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The area of the region bounded by the parabola $y^2 = 4ax$ and its latus rectum is",
+    "options": [
+      "$\\frac{4a^2}{3}$",
+      "$2a^2$",
+      "$\\frac{16a^2}{3}$",
+      "$\\frac{8a^2}{3}$"
+    ],
+    "answer": 3,
+    "explanation": "Area $= 2\\int_0^a 2\\sqrt{ax}\\,dx = 4\\sqrt{a}\\cdot\\frac{2}{3}a^{3/2} = \\frac{8a^2}{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Let $A_1$ be the area enclosed by $y^2 = 4ax$ and the line $y = x$, and $A_2$ the area enclosed by $y^2 = 4ax$ and $y = 2x$. The ratio $A_1 : A_2$ is",
+    "options": [
+      "$4 : 1$",
+      "$8 : 1$",
+      "$2 : 1$",
+      "$16 : 1$"
+    ],
+    "answer": 1,
+    "explanation": "The area between $y^2 = 4ax$ and $y = mx$ is $\\frac{8a^2}{3m^3}$, which varies as $\\frac{1}{m^3}$. So $A_1 : A_2 = \\frac{1}{1} : \\frac{1}{8} = 8 : 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The normal to $y^2 = 4ax$ at the point with parameter $t$ meets the parabola again at the point with parameter",
+    "options": [
+      "$t + \\frac{2}{t}$",
+      "$-\\frac{1}{t}$",
+      "$-t - \\frac{2}{t}$",
+      "$-t + \\frac{2}{t}$"
+    ],
+    "answer": 2,
+    "explanation": "The normal at $t$ has slope $-t$; the chord joining $t$ and $t'$ has slope $\\frac{2}{t + t'}$. Setting $\\frac{2}{t + t'} = -t$ gives $t' = -t - \\frac{2}{t}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A chord $PQ$ of $y^2 = 4ax$ subtends a right angle at the vertex. Every such chord passes through the fixed point",
+    "options": [
+      "$(a, 0)$",
+      "$(8a, 0)$",
+      "$(2a, 0)$",
+      "$(4a, 0)$"
+    ],
+    "answer": 3,
+    "explanation": "$OP \\perp OQ$ gives $\\frac{2}{t_1}\\cdot\\frac{2}{t_2} = -1$, so $t_1t_2 = -4$. The chord is $2x - (t_1 + t_2)y + 2at_1t_2 = 0$, i.e. $2x - (t_1 + t_2)y - 8a = 0$, which always contains $(4a, 0)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The point of the parabola $y^2 = 4ax$ at which the tangent is inclined at $30^\\circ$ to the axis of the parabola is",
+    "options": [
+      "$(3a, \\sqrt{3}a)$",
+      "$\\left(\\frac{a}{3}, \\frac{2a}{\\sqrt{3}}\\right)$",
+      "$(3a, 2\\sqrt{3}a)$",
+      "$(\\sqrt{3}a, 2a)$"
+    ],
+    "answer": 2,
+    "explanation": "The tangent with slope $m$ touches at $\\left(\\frac{a}{m^2}, \\frac{2a}{m}\\right)$. With $m = \\frac{1}{\\sqrt{3}}$ this is $(3a, 2\\sqrt{3}a)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The line $lx + my + n = 0$ (with $l, m \\ne 0$) touches the parabola $y^2 = 4ax$ if and only if",
+    "options": [
+      "$lm = an^2$",
+      "$mn = al^2$",
+      "$ln = am^2$",
+      "$ln = -am^2$"
+    ],
+    "answer": 2,
+    "explanation": "Write the line as $y = -\\frac{l}{m}x - \\frac{n}{m}$. Tangency needs $c = \\frac{a}{\\text{slope}}$: $-\\frac{n}{m} = -\\frac{am}{l}$, which gives $ln = am^2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The line $lx + my + n = 0$ touches the ellipse $\\frac{x^2}{a^2} + \\frac{y^2}{b^2} = 1$ if and only if",
+    "options": [
+      "$a^2l^2 + b^2m^2 = n^2$",
+      "$a^2l^2 - b^2m^2 = n^2$",
+      "$a^2m^2 + b^2l^2 = n^2$",
+      "$\\frac{l^2}{a^2} + \\frac{m^2}{b^2} = n^2$"
+    ],
+    "answer": 0,
+    "explanation": "With $y = -\\frac{l}{m}x - \\frac{n}{m}$, the condition $c^2 = a^2k^2 + b^2$ (slope $k$) becomes $\\frac{n^2}{m^2} = \\frac{a^2l^2}{m^2} + b^2$, i.e. $a^2l^2 + b^2m^2 = n^2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The latus rectum of an ellipse is exactly half as long as its minor axis. The eccentricity of the ellipse is",
+    "options": [
+      "$\\frac{\\sqrt{3}}{2}$",
+      "$\\frac{1}{\\sqrt{2}}$",
+      "$\\frac{1}{2}$",
+      "$\\frac{2}{3}$"
+    ],
+    "answer": 0,
+    "explanation": "$\\frac{2b^2}{a} = b$ gives $b = \\frac{a}{2}$, so $e^2 = 1 - \\frac{b^2}{a^2} = \\frac{3}{4}$ and $e = \\frac{\\sqrt{3}}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For an ellipse, the length $SB$ from a focus $S$ to an end $B$ of the minor axis is twice the length $SC$ from $S$ to the centre $C$. The ratio of the minor axis to the major axis is",
+    "options": [
+      "$1 : \\sqrt{3}$",
+      "$1 : 2$",
+      "$\\sqrt{3} : 2$",
+      "$\\sqrt{3} : 4$"
+    ],
+    "answer": 2,
+    "explanation": "$SB = \\sqrt{a^2e^2 + b^2} = a$ and $SC = ae$, so $a = 2ae$ and $e = \\frac{1}{2}$. Then $\\frac{b}{a} = \\sqrt{1 - e^2} = \\frac{\\sqrt{3}}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The ratio of the area of the ellipse $\\frac{x^2}{16} + \\frac{y^2}{9} = 1$ to the area of its auxiliary circle is",
+    "options": [
+      "$\\pi : 4$",
+      "$3 : 4$",
+      "$4 : 3$",
+      "$9 : 16$"
+    ],
+    "answer": 1,
+    "explanation": "The ellipse has area $\\pi ab = 12\\pi$ and the auxiliary circle $x^2 + y^2 = 16$ has area $16\\pi$, so the ratio is $12 : 16 = 3 : 4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "$S$ and $S'$ are the foci of $\\frac{x^2}{a^2} + \\frac{y^2}{b^2} = 1$ and $P$ is the point with eccentric angle $\\theta$. The product $SP \\cdot S'P$ equals",
+    "options": [
+      "$b^2$",
+      "$a^2 - b^2\\cos^2\\theta$",
+      "$a^2\\cos^2\\theta + b^2\\sin^2\\theta$",
+      "$a^2\\sin^2\\theta + b^2\\cos^2\\theta$"
+    ],
+    "answer": 3,
+    "explanation": "$SP = a - ae\\cos\\theta$ and $S'P = a + ae\\cos\\theta$, so the product is $a^2 - a^2e^2\\cos^2\\theta = a^2 - (a^2 - b^2)\\cos^2\\theta = a^2\\sin^2\\theta + b^2\\cos^2\\theta$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The product of the perpendiculars drawn from the two foci of $\\frac{x^2}{a^2} + \\frac{y^2}{b^2} = 1$ to any tangent of the ellipse is",
+    "options": [
+      "$ab$",
+      "$a^2$",
+      "$b^2$",
+      "$a^2 - b^2$"
+    ],
+    "answer": 2,
+    "explanation": "For the tangent $y = mx + \\sqrt{a^2m^2 + b^2}$, the product is $\\frac{(a^2m^2 + b^2) - a^2e^2m^2}{1 + m^2} = \\frac{b^2m^2 + b^2}{1 + m^2} = b^2$, since $a^2e^2 = a^2 - b^2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Through a point $P$ of the hyperbola $\\frac{x^2}{a^2} - \\frac{y^2}{b^2} = 1$, lines are drawn parallel to the two asymptotes. With the asymptotes they enclose a parallelogram whose area is",
+    "options": [
+      "$ab$, whatever the position of $P$",
+      "$\\frac{ab}{2}$, whatever the position of $P$",
+      "$2ab$, whatever the position of $P$",
+      "$\\frac{ab}{4}$, whatever the position of $P$"
+    ],
+    "answer": 1,
+    "explanation": "Put $u = \\frac{x}{a} + \\frac{y}{b}$, $v = \\frac{x}{a} - \\frac{y}{b}$; the asymptotes are $u = 0$, $v = 0$ and $P$ has $uv = 1$, so the figure has area $1$ in the $uv$-plane. The change back to $x, y$ multiplies areas by $\\frac{ab}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The eccentricity of the conjugate of a certain hyperbola is $\\frac{2}{\\sqrt{3}}$ times the eccentricity of the hyperbola itself. The hyperbola's own eccentricity is",
+    "options": [
+      "$\\sqrt{\\frac{7}{3}}$",
+      "$\\frac{2}{\\sqrt{3}}$",
+      "$\\frac{\\sqrt{7}}{2}$",
+      "$\\sqrt{2}$"
+    ],
+    "answer": 2,
+    "explanation": "With $e' = \\frac{2e}{\\sqrt{3}}$, the rule $\\frac{1}{e^2} + \\frac{1}{e'^2} = 1$ gives $\\frac{1}{e^2} + \\frac{3}{4e^2} = 1$, so $e^2 = \\frac{7}{4}$ and $e = \\frac{\\sqrt{7}}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The two ends of one latus rectum of a hyperbola, together with its centre, form a triangle with a right angle at the centre. The eccentricity of the hyperbola is",
+    "options": [
+      "$\\sqrt{3}$",
+      "$\\sqrt{2}$",
+      "$\\frac{1 + \\sqrt{5}}{2}$",
+      "$\\frac{\\sqrt{5} - 1}{2}$"
+    ],
+    "answer": 2,
+    "explanation": "The ends are $\\left(ae, \\pm\\frac{b^2}{a}\\right)$; a right angle at the centre needs $\\frac{b^2}{a} = ae$, so $e^2 - 1 = e$. The root greater than $1$ is $e = \\frac{1 + \\sqrt{5}}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A straight line of slope $m$ can be a tangent to the hyperbola $\\frac{x^2}{9} - \\frac{y^2}{4} = 1$ only when",
+    "options": [
+      "$m$ is any real number",
+      "$|m| < \\frac{2}{3}$",
+      "$|m| > \\frac{3}{2}$",
+      "$|m| > \\frac{2}{3}$"
+    ],
+    "answer": 3,
+    "explanation": "Tangency needs $c^2 = 9m^2 - 4$. This needs $9m^2 \\ge 4$, and $|m| = \\frac{2}{3}$ gives $c = 0$, which is an asymptote, so $|m| > \\frac{2}{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The tangent at any point of the rectangular hyperbola $xy = c^2$ cuts off a triangle with the coordinate axes. The area of this triangle is",
+    "options": [
+      "$c^2$, the same for every point",
+      "$2c^2$, the same for every point",
+      "$4c^2$, the same for every point",
+      "$2c^2t^2$, depending on the point"
+    ],
+    "answer": 1,
+    "explanation": "The tangent at $\\left(ct, \\frac{c}{t}\\right)$ is $x + t^2y = 2ct$, with intercepts $2ct$ and $\\frac{2c}{t}$. The area is $\\frac{1}{2}\\cdot 2ct\\cdot\\frac{2c}{t} = 2c^2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The normal to $xy = c^2$ at the point $\\left(ct, \\frac{c}{t}\\right)$ meets the curve again at the point with parameter",
+    "options": [
+      "$\\frac{1}{t^3}$",
+      "$-\\frac{1}{t}$",
+      "$-t^3$",
+      "$-\\frac{1}{t^3}$"
+    ],
+    "answer": 3,
+    "explanation": "The normal at $t$ has slope $t^2$; the chord joining $t$ and $t'$ has slope $-\\frac{1}{tt'}$. So $-\\frac{1}{tt'} = t^2$, giving $t' = -\\frac{1}{t^3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "$CP$ and $CD$ are conjugate semi-diameters of the ellipse $\\frac{x^2}{a^2} + \\frac{y^2}{b^2} = 1$ with centre $C$. The value of $CP^2 + CD^2$ is",
+    "options": [
+      "$2ab$",
+      "$a^2 - b^2$",
+      "$\\frac{a^2 + b^2}{2}$",
+      "$a^2 + b^2$"
+    ],
+    "answer": 3,
+    "explanation": "If $P$ has eccentric angle $\\theta$, $D$ has $\\theta + \\frac{\\pi}{2}$. Then $CP^2 + CD^2 = (a^2\\cos^2\\theta + b^2\\sin^2\\theta) + (a^2\\sin^2\\theta + b^2\\cos^2\\theta) = a^2 + b^2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Two perpendicular tangents to the hyperbola $\\frac{x^2}{16} - \\frac{y^2}{7} = 1$ always meet on a circle of radius",
+    "options": [
+      "$\\sqrt{7}$",
+      "$3$",
+      "$\\sqrt{23}$",
+      "$4$"
+    ],
+    "answer": 1,
+    "explanation": "The director circle of $\\frac{x^2}{a^2} - \\frac{y^2}{b^2} = 1$ is $x^2 + y^2 = a^2 - b^2 = 16 - 7 = 9$, of radius $3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The locus of the midpoints of the focal chords of the parabola $y^2 = 4ax$ is",
+    "options": [
+      "$y^2 = a(x - a)$",
+      "$y^2 = 2a(x - a)$",
+      "$y^2 = 2a(x + a)$",
+      "$y^2 = 4a(x - 2a)$"
+    ],
+    "answer": 1,
+    "explanation": "With $t_1t_2 = -1$, the midpoint is $h = \\frac{a[(t_1 + t_2)^2 + 2]}{2}$, $k = a(t_1 + t_2)$. Eliminating gives $2ah = k^2 + 2a^2$, i.e. $y^2 = 2a(x - a)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A point moves so that its distance from $(2, 3)$ is always twice its distance from the line $x + y = 1$. The path of the point is",
+    "options": [
+      "a parabola",
+      "a hyperbola",
+      "an ellipse",
+      "a pair of straight lines"
+    ],
+    "answer": 1,
+    "explanation": "Distance from a focus $= e \\times$ distance from a directrix with $e = 2 > 1$, and the point $(2, 3)$ is not on the line, so the locus is a hyperbola."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The tangent to $\\frac{x^2}{25} + \\frac{y^2}{16} = 1$ at the end of a latus rectum lying in the first quadrant, together with the two coordinate axes, encloses a triangle of area",
+    "options": [
+      "$\\frac{125}{6}$",
+      "$\\frac{250}{3}$",
+      "$\\frac{125}{3}$",
+      "$\\frac{25}{2}$"
+    ],
+    "answer": 0,
+    "explanation": "$e = \\frac{3}{5}$, so the point is $\\left(3, \\frac{16}{5}\\right)$ and the tangent is $\\frac{3x}{25} + \\frac{y}{5} = 1$, with intercepts $\\frac{25}{3}$ and $5$. Area $= \\frac{1}{2}\\cdot\\frac{25}{3}\\cdot 5 = \\frac{125}{6}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The focus $S$ of $y^2 = 4ax$ divides the focal chord through $P(at^2, 2at)$ into two parts $SP$ and $SQ$. The ratio $SP : SQ$ is",
+    "options": [
+      "$t : 1$",
+      "$1 : t$",
+      "$t^2 : 1$",
+      "$1 : t^2$"
+    ],
+    "answer": 2,
+    "explanation": "$SP = a(1 + t^2)$. The other end has parameter $-\\frac{1}{t}$, so $SQ = a\\left(1 + \\frac{1}{t^2}\\right) = \\frac{a(1 + t^2)}{t^2}$. The ratio is $t^2 : 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The focus of $y^2 = 16x$ divides one of its focal chords into two pieces. One piece is $5$ units long. The other piece is",
+    "options": [
+      "$16$",
+      "$20$",
+      "$\\frac{20}{9}$",
+      "$11$"
+    ],
+    "answer": 1,
+    "explanation": "The semi-latus rectum $a = 4$ is the harmonic mean of the two pieces: $\\frac{1}{5} + \\frac{1}{p} = \\frac{1}{4}$, so $p = 20$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A rod of length $12$ slides with one end on the $x$-axis and the other on the $y$-axis. The point of the rod that is $4$ units from the end on the $x$-axis traces an ellipse whose eccentricity is",
+    "options": [
+      "$\\frac{1}{\\sqrt{2}}$",
+      "$\\frac{\\sqrt{3}}{2}$",
+      "$\\frac{2\\sqrt{2}}{3}$",
+      "$\\frac{1}{2}$"
+    ],
+    "answer": 1,
+    "explanation": "With ends $(p, 0)$ and $(0, q)$, $p^2 + q^2 = 144$, the point is $\\left(\\frac{2p}{3}, \\frac{q}{3}\\right)$. Substituting gives $\\frac{x^2}{64} + \\frac{y^2}{16} = 1$, so $e = \\sqrt{1 - \\frac{16}{64}} = \\frac{\\sqrt{3}}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The curve $x = 2t + 1$, $y = t^2 - 3$ is a parabola. Its focus is",
+    "options": [
+      "$(1, -4)$",
+      "$(1, -2)$",
+      "$(1, -3)$",
+      "$(2, -3)$"
+    ],
+    "answer": 1,
+    "explanation": "Eliminating $t = \\frac{x - 1}{2}$ gives $(x - 1)^2 = 4(y + 3)$: vertex $(1, -3)$ and $a = 1$, so the focus is $(1, -2)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The normal to $\\frac{x^2}{a^2} + \\frac{y^2}{b^2} = 1$ (eccentricity $e$) at an end of a latus rectum cuts the major axis at a distance from the centre equal to",
+    "options": [
+      "$ae(1 - e^2)$",
+      "$ae^2$",
+      "$\\frac{a}{e}$",
+      "$ae^3$"
+    ],
+    "answer": 3,
+    "explanation": "At $\\left(ae, \\frac{b^2}{a}\\right)$ the normal is $\\frac{a^2x}{ae} - \\frac{b^2y}{b^2/a} = a^2 - b^2$, i.e. $\\frac{ax}{e} - ay = a^2e^2$. Putting $y = 0$ gives $x = ae^3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The area of the smaller region cut off from the ellipse $\\frac{x^2}{a^2} + \\frac{y^2}{b^2} = 1$ by the chord $\\frac{x}{a} + \\frac{y}{b} = 1$ is",
+    "options": [
+      "$\\frac{(\\pi - 2)ab}{4}$",
+      "$\\frac{\\pi ab}{4}$",
+      "$\\frac{(\\pi - 1)ab}{4}$",
+      "$\\frac{(\\pi - 2)ab}{2}$"
+    ],
+    "answer": 0,
+    "explanation": "The quarter ellipse in the first quadrant has area $\\frac{\\pi ab}{4}$; the triangle under the chord has area $\\frac{ab}{2}$. The difference is $\\frac{(\\pi - 2)ab}{4}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "3D Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The segment from the origin to the point $(1, 2, k)$, with $k > 0$, makes an angle of $60^\\circ$ with the positive $z$-axis. Then $k$ is",
+    "options": [
+      "$\\sqrt{15}$",
+      "$\\sqrt{5}$",
+      "$\\frac{5}{3}$",
+      "$\\frac{\\sqrt{15}}{3}$"
+    ],
+    "answer": 3,
+    "explanation": "$\\cos 60^\\circ = \\frac{k}{\\sqrt{5 + k^2}} = \\frac{1}{2}$ gives $4k^2 = 5 + k^2$, so $k^2 = \\frac{5}{3}$ and $k = \\frac{\\sqrt{15}}{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "3D Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A line is inclined at the same acute angle to the $x$-axis and to the $y$-axis, and at $45^\\circ$ to the $z$-axis. That common angle is",
+    "options": [
+      "$75^\\circ$",
+      "$45^\\circ$",
+      "$30^\\circ$",
+      "$60^\\circ$"
+    ],
+    "answer": 3,
+    "explanation": "$2\\cos^2\\theta + \\frac{1}{2} = 1$ gives $\\cos^2\\theta = \\frac{1}{4}$, so $\\theta = 60^\\circ$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "3D Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "From one corner of a cube, a diagonal is drawn on each of two adjacent faces. The angle between these two face diagonals is",
+    "options": [
+      "$\\cos^{-1}\\frac{1}{3}$",
+      "$90^\\circ$",
+      "$45^\\circ$",
+      "$60^\\circ$"
+    ],
+    "answer": 3,
+    "explanation": "Along $(1, 1, 0)$ and $(1, 0, 1)$: $\\cos\\theta = \\frac{1}{\\sqrt{2}\\sqrt{2}} = \\frac{1}{2}$. (The three ends form an equilateral triangle of face diagonals.)"
+  },
+  {
+    "subject": "mathematics",
+    "topic": "3D Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The straight segment from $(1, 4, -2)$ to $(7, -2, 4)$ crosses the plane $x + y + z = 5$ at the point",
+    "options": [
+      "$(3, 2, 0)$",
+      "$(5, 0, 2)$",
+      "$(4, 1, 1)$",
+      "$(2, 3, -1)$"
+    ],
+    "answer": 0,
+    "explanation": "$x + y + z - 5$ is $-2$ at the first end and $4$ at the second, so the crossing is one-third of the way: $(1, 4, -2) + \\frac{1}{3}(6, -6, 6) = (3, 2, 0)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "3D Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A variable plane stays at a fixed distance $p$ from the origin and meets the axes at $A$, $B$, $C$. The centroid of triangle $ABC$ always lies on",
+    "options": [
+      "$\\frac{1}{x^2} + \\frac{1}{y^2} + \\frac{1}{z^2} = \\frac{9}{p^2}$",
+      "$\\frac{1}{x^2} + \\frac{1}{y^2} + \\frac{1}{z^2} = \\frac{3}{p^2}$",
+      "$\\frac{1}{x^2} + \\frac{1}{y^2} + \\frac{1}{z^2} = \\frac{1}{p^2}$",
+      "$x^2 + y^2 + z^2 = 9p^2$"
+    ],
+    "answer": 0,
+    "explanation": "With intercepts $a, b, c$: $\\frac{1}{a^2} + \\frac{1}{b^2} + \\frac{1}{c^2} = \\frac{1}{p^2}$. The centroid is $\\left(\\frac{a}{3}, \\frac{b}{3}, \\frac{c}{3}\\right)$, so $a = 3x$ etc., giving $\\frac{1}{x^2} + \\frac{1}{y^2} + \\frac{1}{z^2} = \\frac{9}{p^2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "3D Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A plane cuts the axes at $A$, $B$, $C$, and the centroid of triangle $ABC$ is $(\\alpha, \\beta, \\gamma)$. The equation of the plane is",
+    "options": [
+      "$\\frac{x}{\\alpha} + \\frac{y}{\\beta} + \\frac{z}{\\gamma} = \\frac{1}{3}$",
+      "$\\frac{x}{\\alpha} + \\frac{y}{\\beta} + \\frac{z}{\\gamma} = 1$",
+      "$\\frac{x}{\\alpha} + \\frac{y}{\\beta} + \\frac{z}{\\gamma} = 3$",
+      "$\\alpha x + \\beta y + \\gamma z = 3$"
+    ],
+    "answer": 2,
+    "explanation": "The intercepts are $3\\alpha$, $3\\beta$, $3\\gamma$, so the plane is $\\frac{x}{3\\alpha} + \\frac{y}{3\\beta} + \\frac{z}{3\\gamma} = 1$, i.e. $\\frac{x}{\\alpha} + \\frac{y}{\\beta} + \\frac{z}{\\gamma} = 3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "3D Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The plane $2x + 3y + 6z = 12$ and the three coordinate planes enclose a tetrahedron. Its volume is",
+    "options": [
+      "$16$",
+      "$24$",
+      "$48$",
+      "$8$"
+    ],
+    "answer": 3,
+    "explanation": "The intercepts are $6$, $4$, $2$, so the volume is $\\frac{1}{6}\\times 6\\times 4\\times 2 = 8$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "3D Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "How is the line $\\frac{x - 1}{2} = \\frac{y + 1}{1} = \\frac{z}{-2}$ placed with respect to the plane $x + 2y + 2z = 5$?",
+    "options": [
+      "Perpendicular to the plane",
+      "Lying in the plane",
+      "Meeting the plane at $45^\\circ$",
+      "Parallel to the plane but not on it"
+    ],
+    "answer": 3,
+    "explanation": "$(2, 1, -2)\\cdot(1, 2, 2) = 2 + 2 - 4 = 0$, so the line is parallel to the plane. Its point $(1, -1, 0)$ gives $1 - 2 + 0 = -1 \\ne 5$, so it is not in the plane."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "3D Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two planes parallel to $2x - y + 2z = 3$ lie at a distance $2$ from it, one on each side. Their equations are",
+    "options": [
+      "$2x - y + 2z = 5$ and $2x - y + 2z = 1$",
+      "$2x - y + 2z = 9$ and $2x - y + 2z = 3$",
+      "$2x - y + 2z = 6$ and $2x - y + 2z = 0$",
+      "$2x - y + 2z = 9$ and $2x - y + 2z = -3$"
+    ],
+    "answer": 3,
+    "explanation": "Parallel planes $2x - y + 2z = d$ are at distance $\\frac{|d - 3|}{3}$. Setting this to $2$ gives $d = 9$ or $d = -3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "3D Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A perpendicular dropped from $(2, 3, -4)$ meets the plane $2x + y - 2z = 3$ at the point",
+    "options": [
+      "$\\left(-\\frac{2}{3}, \\frac{5}{3}, -\\frac{4}{3}\\right)$",
+      "$\\left(-\\frac{10}{3}, \\frac{1}{3}, \\frac{4}{3}\\right)$",
+      "$\\left(\\frac{2}{3}, \\frac{7}{3}, -\\frac{8}{3}\\right)$",
+      "$\\left(-\\frac{2}{3}, \\frac{5}{3}, \\frac{4}{3}\\right)$"
+    ],
+    "answer": 0,
+    "explanation": "$2(2) + 3 - 2(-4) - 3 = 12$ and $|n|^2 = 9$, so the foot is $(2, 3, -4) - \\frac{12}{9}(2, 1, -2) = \\left(-\\frac{2}{3}, \\frac{5}{3}, -\\frac{4}{3}\\right)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "3D Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In a cube of edge $a$, the shortest distance between a body diagonal and an edge that does not meet it is",
+    "options": [
+      "$\\frac{a}{\\sqrt{2}}$",
+      "$\\frac{a}{\\sqrt{6}}$",
+      "$\\frac{a}{\\sqrt{3}}$",
+      "$a$"
+    ],
+    "answer": 0,
+    "explanation": "Take the diagonal through the origin along $(1, 1, 1)$ and the edge through $(a, 0, 0)$ along $(0, 0, 1)$. The cross product is $(1, -1, 0)$, and the distance is $\\frac{|(a, 0, 0)\\cdot(1, -1, 0)|}{\\sqrt{2}} = \\frac{a}{\\sqrt{2}}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "3D Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The lines $\\frac{x - 1}{2} = \\frac{y - 2}{3} = \\frac{z - 3}{4}$ and $\\frac{x - 2}{3} = \\frac{y - 3}{4} = \\frac{z - 4}{k}$ lie in one plane when $k$ equals",
+    "options": [
+      "$4$",
+      "$6$",
+      "$5$",
+      "$-5$"
+    ],
+    "answer": 2,
+    "explanation": "Coplanar means $\\begin{vmatrix} 1 & 1 & 1 \\\\ 2 & 3 & 4 \\\\ 3 & 4 & k \\end{vmatrix} = 0$, which works out to $k - 5 = 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "3D Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The angle between the planes $x + y = 0$ and $y + z = 0$ is",
+    "options": [
+      "$30^\\circ$",
+      "$45^\\circ$",
+      "$90^\\circ$",
+      "$60^\\circ$"
+    ],
+    "answer": 3,
+    "explanation": "The normals $(1, 1, 0)$ and $(0, 1, 1)$ give $\\cos\\theta = \\frac{1}{\\sqrt{2}\\sqrt{2}} = \\frac{1}{2}$, so $\\theta = 60^\\circ$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "3D Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A straight rod runs from $(1, 2, 0)$ to $(4, 6, 12)$. The ratio of the length of its projection on the $xy$-plane to the length of the rod is",
+    "options": [
+      "$12 : 13$",
+      "$5 : 13$",
+      "$5 : 12$",
+      "$7 : 13$"
+    ],
+    "answer": 1,
+    "explanation": "The rod is $(3, 4, 12)$ with length $13$. Its projection on the $xy$-plane is $(3, 4, 0)$ with length $5$, so the ratio is $5 : 13$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "3D Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $l, m, n$ are direction cosines and $p > 0$, the foot of the perpendicular from the origin to the plane $lx + my + nz = p$ is",
+    "options": [
+      "$(l, m, n)$",
+      "$\\left(\\frac{p}{l}, \\frac{p}{m}, \\frac{p}{n}\\right)$",
+      "$\\left(\\frac{l}{p}, \\frac{m}{p}, \\frac{n}{p}\\right)$",
+      "$(lp, mp, np)$"
+    ],
+    "answer": 3,
+    "explanation": "The foot lies along the unit normal $(l, m, n)$ at distance $p$ from the origin, so it is $(lp, mp, np)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "3D Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A point moves so that the sum of the squares of its distances from the three coordinate axes is $18$. It moves on a sphere of radius",
+    "options": [
+      "$\\sqrt{6}$",
+      "$3\\sqrt{2}$",
+      "$9$",
+      "$3$"
+    ],
+    "answer": 3,
+    "explanation": "The sum is $(y^2 + z^2) + (z^2 + x^2) + (x^2 + y^2) = 2(x^2 + y^2 + z^2) = 18$, so $x^2 + y^2 + z^2 = 9$ and the radius is $3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "3D Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The radius of the sphere $x^2 + y^2 + z^2 - 4x + 6y - 2z - 2 = 0$ is",
+    "options": [
+      "$4$",
+      "$\\sqrt{14}$",
+      "$2\\sqrt{3}$",
+      "$16$"
+    ],
+    "answer": 0,
+    "explanation": "The centre is $(2, -3, 1)$ and $r^2 = 4 + 9 + 1 + 2 = 16$, so $r = 4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "3D Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A particle starts at $A(2, 1, 3)$ and moves straight towards $B(-1, 4, 0)$. When it crosses the plane $x - 2y + 3z = 6$, the fraction of the distance $AB$ it has covered is",
+    "options": [
+      "$\\frac{5}{6}$",
+      "$\\frac{1}{6}$",
+      "$\\frac{1}{5}$",
+      "$\\frac{1}{4}$"
+    ],
+    "answer": 1,
+    "explanation": "$x - 2y + 3z - 6$ is $3$ at $A$ and $-15$ at $B$. It falls to zero after $\\frac{3}{3 + 15} = \\frac{1}{6}$ of the way."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "3D Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The perpendicular distance of the point $P(2, -1, 3)$ from the line through $A(1, 1, 1)$ with direction ratios $2, 1, -2$ is",
+    "options": [
+      "$3$",
+      "$\\frac{\\sqrt{65}}{3}$",
+      "$\\frac{4}{3}$",
+      "$\\frac{\\sqrt{97}}{3}$"
+    ],
+    "answer": 1,
+    "explanation": "$AP = (1, -2, 2)$ with $|AP| = 3$; its projection on the line is $\\frac{|2 - 2 - 4|}{3} = \\frac{4}{3}$. So the distance is $\\sqrt{9 - \\frac{16}{9}} = \\frac{\\sqrt{65}}{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "3D Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The angle between the line with direction ratios $1, 2, 2$ and the plane $2x - y + 2z = 7$ is",
+    "options": [
+      "$\\cos^{-1}\\frac{4}{9}$",
+      "$\\tan^{-1}\\frac{4}{9}$",
+      "$\\sin^{-1}\\frac{4}{9}$",
+      "$\\sin^{-1}\\frac{4}{3}$"
+    ],
+    "answer": 2,
+    "explanation": "The angle with a plane uses sine: $\\sin\\theta = \\frac{|2 - 2 + 4|}{3 \\times 3} = \\frac{4}{9}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "3D Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "$P$ is the point $(x_1, y_1, z_1)$ and $O$ is the origin. The plane through $P$ perpendicular to $OP$ is",
+    "options": [
+      "$\\frac{x}{x_1} + \\frac{y}{y_1} + \\frac{z}{z_1} = 3$",
+      "$x_1x + y_1y + z_1z = 0$",
+      "$x_1x + y_1y + z_1z = x_1^2 + y_1^2 + z_1^2$",
+      "$x_1x + y_1y + z_1z = 1$"
+    ],
+    "answer": 2,
+    "explanation": "The normal is $(x_1, y_1, z_1)$, so the plane is $x_1x + y_1y + z_1z = d$; putting in $P$ gives $d = x_1^2 + y_1^2 + z_1^2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "3D Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The line common to the planes $2x + y - z = 3$ and $x - y + 2z = 1$ is parallel to which plane?",
+    "options": [
+      "$x + 2y - 3z = 7$",
+      "$x + y + z = 7$",
+      "$x - 5y - 3z = 7$",
+      "$3x + y - z = 7$"
+    ],
+    "answer": 0,
+    "explanation": "The line runs along $(2, 1, -1)\\times(1, -1, 2) = (1, -5, -3)$. It is parallel to a plane whose normal is perpendicular to this: $(1, 2, -3)\\cdot(1, -5, -3) = 1 - 10 + 9 = 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "3D Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The projections of a segment on the $x$, $y$ and $z$ axes are $2$, $3$ and $6$. The length of the segment and the angle it makes with the $z$-axis are",
+    "options": [
+      "$7$ and $\\cos^{-1}\\frac{2}{7}$",
+      "$11$ and $\\cos^{-1}\\frac{6}{11}$",
+      "$7$ and $\\cos^{-1}\\frac{6}{7}$",
+      "$\\sqrt{11}$ and $\\cos^{-1}\\frac{6}{\\sqrt{11}}$"
+    ],
+    "answer": 2,
+    "explanation": "Length $= \\sqrt{4 + 9 + 36} = 7$, and the projection on the $z$-axis is length times $\\cos\\gamma$, so $\\cos\\gamma = \\frac{6}{7}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "3D Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The line through $A(1, -2, 3)$ and $B(4, 1, -3)$ crosses the $zx$-plane at",
+    "options": [
+      "$(3, 0, 1)$",
+      "$(2, 0, 1)$",
+      "$(3, 0, -1)$",
+      "$(5, 0, -5)$"
+    ],
+    "answer": 2,
+    "explanation": "On the $zx$-plane $y = 0$: $-2 + 3t = 0$ gives $t = \\frac{2}{3}$, and $A + \\frac{2}{3}(3, 3, -6) = (3, 0, -1)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "3D Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A line makes angles $\\alpha$, $\\beta$, $\\gamma$ with the coordinate axes. The cosine of the angle it makes with the line $x = y = z$ is",
+    "options": [
+      "$\\frac{\\cos\\alpha + \\cos\\beta + \\cos\\gamma}{\\sqrt{3}}$",
+      "$\\cos\\alpha + \\cos\\beta + \\cos\\gamma$",
+      "$\\sqrt{3}(\\cos\\alpha + \\cos\\beta + \\cos\\gamma)$",
+      "$\\frac{\\cos\\alpha + \\cos\\beta + \\cos\\gamma}{3}$"
+    ],
+    "answer": 0,
+    "explanation": "The line $x = y = z$ has direction cosines $\\frac{1}{\\sqrt{3}}, \\frac{1}{\\sqrt{3}}, \\frac{1}{\\sqrt{3}}$, so $\\cos\\theta = \\frac{\\cos\\alpha + \\cos\\beta + \\cos\\gamma}{\\sqrt{3}}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "3D Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The plane that contains the $x$-axis and passes through the point $(a, b, c)$, with $b$ and $c$ not both zero, is",
+    "options": [
+      "$cy - bz = 0$",
+      "$by - cz = 0$",
+      "$cy + bz = 0$",
+      "$bx - ay = 0$"
+    ],
+    "answer": 0,
+    "explanation": "A plane through the $x$-axis has the form $By + Cz = 0$. Putting in $(a, b, c)$ gives $Bb + Cc = 0$; take $B = c$, $C = -b$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "3D Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A laser at the origin points along $\\hat i + 2\\hat j + 2\\hat k$ towards a wall lying in the plane $2x + y + 2z = 24$. How far does the beam travel before it hits the wall?",
+    "options": [
+      "$3$",
+      "$9$",
+      "$12$",
+      "$8$"
+    ],
+    "answer": 1,
+    "explanation": "The beam is at $t(1, 2, 2)$; the wall gives $2t + 2t + 4t = 24$, so $t = 3$. The distance is $3|(1, 2, 2)| = 3 \\times 3 = 9$ (the perpendicular distance $8$ is shorter because the beam is slanted)."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "3D Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A drone hovers so that it is always equally far from two beacons at $(2, -1, 0)$ and $(0, 3, 4)$. All its possible positions lie on the plane",
+    "options": [
+      "$2x - 4y - 4z + 5 = 0$",
+      "$x - 2y - 2z - 5 = 0$",
+      "$x + 2y + 2z - 7 = 0$",
+      "$x - 2y - 2z + 5 = 0$"
+    ],
+    "answer": 3,
+    "explanation": "The set is the plane through the midpoint $(1, 1, 2)$ perpendicular to $(-2, 4, 4)$, i.e. normal $(1, -2, -2)$: $x - 2y - 2z = 1 - 2 - 4 = -5$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "3D Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For non-zero distinct $a$, $b$, $c$, the angle between lines with direction ratios $a, b, c$ and $b - c, c - a, a - b$ is",
+    "options": [
+      "$0^\\circ$",
+      "$90^\\circ$",
+      "$60^\\circ$",
+      "$45^\\circ$"
+    ],
+    "answer": 1,
+    "explanation": "$a(b - c) + b(c - a) + c(a - b) = 0$, so the lines are perpendicular."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Vectors $\\vec a$ and $\\vec b$ of lengths $5$ and $12$ are such that $\\vec a + \\vec b$ and $\\vec a - \\vec b$ have the same length. The length of $2\\vec a + \\vec b$ is",
+    "options": [
+      "$22$",
+      "$2\\sqrt{61}$",
+      "$\\sqrt{194}$",
+      "$13$"
+    ],
+    "answer": 1,
+    "explanation": "Equal lengths of $\\vec a \\pm \\vec b$ force $\\vec a\\cdot\\vec b = 0$. Then $|2\\vec a + \\vec b|^2 = 100 + 144 = 244$, so the length is $2\\sqrt{61}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Two unit vectors are such that their sum is $\\sqrt{3}$ times as long as their difference. The angle between them is",
+    "options": [
+      "$30^\\circ$",
+      "$45^\\circ$",
+      "$60^\\circ$",
+      "$120^\\circ$"
+    ],
+    "answer": 2,
+    "explanation": "$|\\hat a + \\hat b|^2 = 2 + 2\\cos\\theta$ and $|\\hat a - \\hat b|^2 = 2 - 2\\cos\\theta$. So $2 + 2\\cos\\theta = 3(2 - 2\\cos\\theta)$, giving $\\cos\\theta = \\frac{1}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For $\\vec a = 2\\hat i - \\hat j + \\hat k$ and $\\vec b = \\hat i + x\\hat j - 2\\hat k$, the vectors $\\vec a + \\vec b$ and $\\vec a - \\vec b$ are at right angles when $x$ is",
+    "options": [
+      "$\\pm 1$",
+      "$0$",
+      "$\\pm\\sqrt{6}$",
+      "$\\pm 2$"
+    ],
+    "answer": 0,
+    "explanation": "$(\\vec a + \\vec b)\\cdot(\\vec a - \\vec b) = |\\vec a|^2 - |\\vec b|^2 = 6 - (5 + x^2)$, which is zero when $x^2 = 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A parallelogram with sides $\\vec a$ and $\\vec b$ has area $A$. The parallelogram with sides $2\\vec a + 3\\vec b$ and $\\vec a - \\vec b$ has area",
+    "options": [
+      "$5A$",
+      "$7A$",
+      "$6A$",
+      "$A$"
+    ],
+    "answer": 0,
+    "explanation": "$(2\\vec a + 3\\vec b)\\times(\\vec a - \\vec b) = -2\\,\\vec a\\times\\vec b + 3\\,\\vec b\\times\\vec a = -5\\,\\vec a\\times\\vec b$, so the area is $5A$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For any three vectors, the box product $[\\vec{a} + \\vec{b}\\;\\; \\vec{b} + \\vec{c}\\;\\; \\vec{c} + \\vec{a}]$ equals",
+    "options": [
+      "$2[\\vec{a}\\;\\vec{b}\\;\\vec{c}]$",
+      "$3[\\vec{a}\\;\\vec{b}\\;\\vec{c}]$",
+      "$0$",
+      "$[\\vec{a}\\;\\vec{b}\\;\\vec{c}]$"
+    ],
+    "answer": 0,
+    "explanation": "Expanding, only $[\\vec{a}\\;\\vec{b}\\;\\vec{c}]$ and $[\\vec{b}\\;\\vec{c}\\;\\vec{a}]$ survive; each equals $[\\vec{a}\\;\\vec{b}\\;\\vec{c}]$, giving $2[\\vec{a}\\;\\vec{b}\\;\\vec{c}]$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The box product $[\\vec{a}\\times\\vec{b}\\;\\; \\vec{b}\\times\\vec{c}\\;\\; \\vec{c}\\times\\vec{a}]$ equals",
+    "options": [
+      "$[\\vec{a}\\;\\vec{b}\\;\\vec{c}]$",
+      "$[\\vec{a}\\;\\vec{b}\\;\\vec{c}]^2$",
+      "$2[\\vec{a}\\;\\vec{b}\\;\\vec{c}]$",
+      "$[\\vec{a}\\;\\vec{b}\\;\\vec{c}]^3$"
+    ],
+    "answer": 1,
+    "explanation": "$(\\vec{b}\\times\\vec{c})\\times(\\vec{c}\\times\\vec{a}) = [\\vec{a}\\;\\vec{b}\\;\\vec{c}]\\,\\vec{c}$, so the box product is $(\\vec{a}\\times\\vec{b})\\cdot[\\vec{a}\\;\\vec{b}\\;\\vec{c}]\\,\\vec{c} = [\\vec{a}\\;\\vec{b}\\;\\vec{c}]^2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The vector triple product $\\vec{a}\\times(\\vec{b}\\times\\vec{c})$ equals",
+    "options": [
+      "$(\\vec{a}\\cdot\\vec{b})\\vec{c} - (\\vec{a}\\cdot\\vec{c})\\vec{b}$",
+      "$(\\vec{b}\\cdot\\vec{c})\\vec{a} - (\\vec{a}\\cdot\\vec{b})\\vec{c}$",
+      "$(\\vec{a}\\cdot\\vec{c})\\vec{b} - (\\vec{b}\\cdot\\vec{c})\\vec{a}$",
+      "$(\\vec{a}\\cdot\\vec{c})\\vec{b} - (\\vec{a}\\cdot\\vec{b})\\vec{c}$"
+    ],
+    "answer": 3,
+    "explanation": "The result lies in the plane of $\\vec{b}$ and $\\vec{c}$, and the expansion is $(\\vec{a}\\cdot\\vec{c})\\vec{b} - (\\vec{a}\\cdot\\vec{b})\\vec{c}$; a check with $\\vec{a} = \\vec{b} = \\hat{i}$, $\\vec{c} = \\hat{j}$ gives $-\\hat{j}$ on both sides."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The plane that cuts the axes at $x = 1$, $y = 2$ and $z = 3$ has the unit normal vector",
+    "options": [
+      "$\\frac{1}{7}(2\\hat i + 3\\hat j + 6\\hat k)$",
+      "$\\frac{1}{7}(3\\hat i + 2\\hat j + 6\\hat k)$",
+      "$\\frac{1}{\\sqrt{14}}(\\hat i + 2\\hat j + 3\\hat k)$",
+      "$\\frac{1}{7}(6\\hat i + 3\\hat j + 2\\hat k)$"
+    ],
+    "answer": 3,
+    "explanation": "$(-1, 2, 0)\\times(-1, 0, 3) = (6, 3, 2)$, of length $7$. (The plane is $6x + 3y + 2z = 6$.)"
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A parallelepiped and a tetrahedron are both built on the same three edges $\\vec a$, $\\vec b$, $\\vec c$ drawn from one corner. The ratio of the volume of the parallelepiped to that of the tetrahedron is",
+    "options": [
+      "$4 : 1$",
+      "$3 : 1$",
+      "$6 : 1$",
+      "$2 : 1$"
+    ],
+    "answer": 2,
+    "explanation": "The parallelepiped has volume $|[\\vec a\\;\\vec b\\;\\vec c]|$ and the tetrahedron $\\frac{1}{6}|[\\vec a\\;\\vec b\\;\\vec c]|$, so the ratio is $6 : 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The points $A(1, 1, 1)$, $B(2, 1, 3)$, $C(3, 2, 2)$ and $D(3, 3, 4)$ are the corners of a solid with four triangular faces. Its volume is",
+    "options": [
+      "$\\frac{5}{3}$",
+      "$5$",
+      "$\\frac{5}{6}$",
+      "$\\frac{5}{2}$"
+    ],
+    "answer": 2,
+    "explanation": "$\\vec{AB} = (1, 0, 2)$, $\\vec{AC} = (2, 1, 1)$, $\\vec{AD} = (2, 2, 3)$. Their box product is $1(3 - 2) - 0 + 2(4 - 2) = 5$, and the volume is $\\frac{5}{6}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A constant force of magnitude $6$, acting along $2\\hat{i} - \\hat{j} + 2\\hat{k}$, moves a bead in a straight line from $(1, 0, 2)$ to $(4, 2, 1)$. The work done is",
+    "options": [
+      "$12$",
+      "$4$",
+      "$2$",
+      "$8$"
+    ],
+    "answer": 1,
+    "explanation": "The force is $\\frac{6}{3}(2, -1, 2) = (4, -2, 4)$ and the displacement is $(3, 2, -1)$. Work $= 12 - 4 - 4 = 4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A force $\\hat{i} + 2\\hat{j} - \\hat{k}$ acts at the point $(2, 0, 1)$. The magnitude of its moment about the origin is",
+    "options": [
+      "$\\sqrt{29}$",
+      "$\\sqrt{21}$",
+      "$5$",
+      "$\\sqrt{30}$"
+    ],
+    "answer": 0,
+    "explanation": "$\\vec{r}\\times\\vec{F} = (2, 0, 1)\\times(1, 2, -1) = (-2, 3, 4)$, of magnitude $\\sqrt{4 + 9 + 16} = \\sqrt{29}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "$\\hat{a}$ is a unit vector and $(\\vec{x} - \\hat{a})\\cdot(\\vec{x} + \\hat{a}) = 15$. Then $|\\vec{x}|$ is",
+    "options": [
+      "$16$",
+      "$\\sqrt{14}$",
+      "$4$",
+      "$\\sqrt{15}$"
+    ],
+    "answer": 2,
+    "explanation": "$|\\vec{x}|^2 - |\\hat{a}|^2 = 15$, so $|\\vec{x}|^2 = 16$ and $|\\vec{x}| = 4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For vectors with $|\\vec a| = 2$, $|\\vec b| = 5$ and $|\\vec a\\times\\vec b| = \\sqrt{3}\\,(\\vec a\\cdot\\vec b)$, the length of $\\vec a - \\vec b$ is",
+    "options": [
+      "$\\sqrt{19}$",
+      "$\\sqrt{39}$",
+      "$3$",
+      "$\\sqrt{29}$"
+    ],
+    "answer": 0,
+    "explanation": "$\\tan\\theta = \\sqrt{3}$ gives $\\theta = 60^\\circ$, so $\\vec a\\cdot\\vec b = 5$. Then $|\\vec a - \\vec b|^2 = 4 + 25 - 10 = 19$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "$A$ and $B$ have position vectors $\\vec{a}$ and $\\vec{b}$. The point dividing $AB$ externally in the ratio $3 : 2$ has position vector",
+    "options": [
+      "$3\\vec{b} - 2\\vec{a}$",
+      "$3\\vec{a} - 2\\vec{b}$",
+      "$\\frac{3\\vec{b} - 2\\vec{a}}{5}$",
+      "$\\frac{3\\vec{b} + 2\\vec{a}}{5}$"
+    ],
+    "answer": 0,
+    "explanation": "External division in $m : n$ gives $\\frac{m\\vec{b} - n\\vec{a}}{m - n} = \\frac{3\\vec{b} - 2\\vec{a}}{1}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The points with position vectors $\\hat{i} + 2\\hat{j} + 3\\hat{k}$, $2\\hat{i} + \\lambda\\hat{j} + 5\\hat{k}$ and $4\\hat{i} + 8\\hat{j} + 9\\hat{k}$ are collinear when $\\lambda$ equals",
+    "options": [
+      "$3$",
+      "$4$",
+      "$6$",
+      "$2$"
+    ],
+    "answer": 1,
+    "explanation": "The steps are $(1, \\lambda - 2, 2)$ and $(3, 6, 6) = 3(1, 2, 2)$. They must be parallel, so $\\lambda - 2 = 2$ and $\\lambda = 4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In triangle $OAB$, $\\vec{OA} = 4\\hat i + 3\\hat k$ and $\\vec{OB} = 12\\hat j + 5\\hat k$. The bisector of angle $O$ meets $AB$ at $D$. The ratio $AD : DB$ is",
+    "options": [
+      "$5 : 13$",
+      "$13 : 5$",
+      "$25 : 169$",
+      "$1 : 1$"
+    ],
+    "answer": 0,
+    "explanation": "$|\\vec{OA}| = 5$ and $|\\vec{OB}| = 13$. The angle bisector divides the opposite side in the ratio of the adjacent sides, so $AD : DB = 5 : 13$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Using $|\\vec{AB}\\times\\vec{AC}|$, the distance of $C(0, 0, 1)$ from the line through $A(1, 0, 0)$ and $B(0, 1, 0)$ is",
+    "options": [
+      "$\\frac{1}{\\sqrt{2}}$",
+      "$\\frac{\\sqrt{3}}{2}$",
+      "$\\frac{\\sqrt{6}}{2}$",
+      "$\\sqrt{3}$"
+    ],
+    "answer": 2,
+    "explanation": "$\\vec{AB}\\times\\vec{AC} = (-1, 1, 0)\\times(-1, 0, 1) = (1, 1, 1)$, of length $\\sqrt{3}$. Distance $= \\frac{\\sqrt{3}}{|\\vec{AB}|} = \\frac{\\sqrt{3}}{\\sqrt{2}} = \\frac{\\sqrt{6}}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Two unit vectors make an angle $\\theta$ with each other. Their difference is shorter than $1$ exactly when",
+    "options": [
+      "$\\frac{\\pi}{3} < \\theta \\le \\pi$",
+      "$0 \\le \\theta < \\frac{\\pi}{2}$",
+      "$0 \\le \\theta < \\frac{2\\pi}{3}$",
+      "$0 \\le \\theta < \\frac{\\pi}{3}$"
+    ],
+    "answer": 3,
+    "explanation": "$|\\hat a - \\hat b|^2 = 2 - 2\\cos\\theta < 1$ needs $\\cos\\theta > \\frac{1}{2}$, i.e. $0 \\le \\theta < \\frac{\\pi}{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Given vectors $\\vec a$, $\\vec b$, $\\vec c$ with $\\vec a\\cdot\\vec b \\ne 0$, the vector $\\vec r$ satisfying both $\\vec r\\times\\vec b = \\vec c\\times\\vec b$ and $\\vec r\\cdot\\vec a = 0$ is",
+    "options": [
+      "$\\vec c + \\frac{\\vec a\\cdot\\vec c}{\\vec a\\cdot\\vec b}\\,\\vec b$",
+      "$\\vec c - \\frac{\\vec b\\cdot\\vec c}{\\vec a\\cdot\\vec b}\\,\\vec a$",
+      "$\\vec b - \\frac{\\vec a\\cdot\\vec b}{\\vec a\\cdot\\vec c}\\,\\vec c$",
+      "$\\vec c - \\frac{\\vec a\\cdot\\vec c}{\\vec a\\cdot\\vec b}\\,\\vec b$"
+    ],
+    "answer": 3,
+    "explanation": "$(\\vec r - \\vec c)\\times\\vec b = \\vec 0$ gives $\\vec r = \\vec c + t\\vec b$. Then $\\vec r\\cdot\\vec a = 0$ gives $t = -\\frac{\\vec a\\cdot\\vec c}{\\vec a\\cdot\\vec b}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Non-zero vectors satisfy $\\vec a\\times\\vec b = \\vec c$ and $\\vec b\\times\\vec c = \\vec a$. Then",
+    "options": [
+      "the three are mutually perpendicular, $|\\vec a| = 1$ and $|\\vec b| = |\\vec c|$",
+      "the three are mutually perpendicular and $|\\vec a| = |\\vec b| = |\\vec c| = 1$ is forced",
+      "the three are mutually perpendicular, $|\\vec b| = 1$ and $|\\vec c| = |\\vec a|$",
+      "$\\vec a$ and $\\vec c$ are parallel"
+    ],
+    "answer": 2,
+    "explanation": "$\\vec c$ is perpendicular to $\\vec a, \\vec b$ and $\\vec a$ to $\\vec b, \\vec c$, so all three are mutually perpendicular. Then $|\\vec c| = |\\vec a||\\vec b|$ and $|\\vec a| = |\\vec b||\\vec c|$ give $|\\vec b| = 1$ and $|\\vec c| = |\\vec a|$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Forces of $5$ N, $12$ N and $13$ N acting at one point keep it in equilibrium. The angle between the $5$ N and $12$ N forces is",
+    "options": [
+      "$60^\\circ$",
+      "$90^\\circ$",
+      "$120^\\circ$",
+      "$\\cos^{-1}\\frac{5}{13}$"
+    ],
+    "answer": 1,
+    "explanation": "The $5$ N and $12$ N forces must add to a $13$ N vector: $169 = 25 + 144 + 120\\cos\\theta$, so $\\cos\\theta = 0$ and $\\theta = 90^\\circ$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The vector $3\\hat i - \\hat j + 2\\hat k$ is split into a part along $\\hat i + \\hat j + \\hat k$ and a part at right angles to it. The part at right angles is",
+    "options": [
+      "$\\frac{1}{3}(-5\\hat i + 7\\hat j - 2\\hat k)$",
+      "$\\frac{4}{3}(\\hat i + \\hat j + \\hat k)$",
+      "$\\frac{1}{3}(5\\hat i - 7\\hat j + 2\\hat k)$",
+      "$\\frac{1}{3}(13\\hat i + \\hat j + 10\\hat k)$"
+    ],
+    "answer": 2,
+    "explanation": "The part along is $\\frac{3 - 1 + 2}{3}(1, 1, 1) = \\frac{4}{3}(1, 1, 1)$. The rest is $\\left(3 - \\frac{4}{3}, -1 - \\frac{4}{3}, 2 - \\frac{4}{3}\\right) = \\frac{1}{3}(5, -7, 2)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A plane passes through the point with position vector $\\hat i - \\hat j + 2\\hat k$ and is perpendicular to $2\\hat i + 3\\hat j - 6\\hat k$. Its distance from the origin is",
+    "options": [
+      "$13$",
+      "$\\frac{13}{7}$",
+      "$\\frac{11}{7}$",
+      "$\\frac{1}{7}$"
+    ],
+    "answer": 1,
+    "explanation": "The plane is $\\vec r\\cdot(2, 3, -6) = 2 - 3 - 12 = -13$, and $|(2, 3, -6)| = 7$, so the distance is $\\frac{13}{7}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two sides of a triangle are the vectors $\\vec p$ and $\\vec q$ from a common corner, with $|\\vec p| = 4$, $|\\vec q| = 5$ and $\\vec p\\cdot\\vec q = 10$. The area of the triangle is",
+    "options": [
+      "$10\\sqrt{3}$",
+      "$5\\sqrt{3}$",
+      "$10$",
+      "$5$"
+    ],
+    "answer": 1,
+    "explanation": "$|\\vec p\\times\\vec q| = \\sqrt{400 - 100} = 10\\sqrt{3}$, and the triangle has half of that, $5\\sqrt{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For any four vectors, $(\\vec a\\times\\vec b)\\times(\\vec c\\times\\vec d)$ equals",
+    "options": [
+      "$[\\vec a\\;\\vec b\\;\\vec d]\\,\\vec c - [\\vec a\\;\\vec b\\;\\vec c]\\,\\vec d$",
+      "$[\\vec a\\;\\vec b\\;\\vec c]\\,\\vec d - [\\vec a\\;\\vec b\\;\\vec d]\\,\\vec c$",
+      "$[\\vec a\\;\\vec b\\;\\vec c]\\,\\vec d + [\\vec a\\;\\vec b\\;\\vec d]\\,\\vec c$",
+      "$(\\vec a\\cdot\\vec c)(\\vec b\\cdot\\vec d) - (\\vec a\\cdot\\vec d)(\\vec b\\cdot\\vec c)$"
+    ],
+    "answer": 0,
+    "explanation": "With $\\vec u = \\vec a\\times\\vec b$, $\\vec u\\times(\\vec c\\times\\vec d) = (\\vec u\\cdot\\vec d)\\vec c - (\\vec u\\cdot\\vec c)\\vec d = [\\vec a\\;\\vec b\\;\\vec d]\\,\\vec c - [\\vec a\\;\\vec b\\;\\vec c]\\,\\vec d$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "$\\vec a$ is non-zero and $\\vec b$ is perpendicular to it. The vector $\\vec x$ that is perpendicular to $\\vec a$ and satisfies $\\vec x\\times\\vec a = \\vec b$ is",
+    "options": [
+      "$\\frac{\\vec b\\times\\vec a}{|\\vec a|^2}$",
+      "$\\vec a\\times\\vec b$",
+      "$\\frac{\\vec a\\times\\vec b}{|\\vec a|^2}$",
+      "$\\frac{\\vec a\\times\\vec b}{|\\vec b|^2}$"
+    ],
+    "answer": 2,
+    "explanation": "Check: $(\\vec a\\times\\vec b)\\times\\vec a = |\\vec a|^2\\vec b - (\\vec a\\cdot\\vec b)\\vec a = |\\vec a|^2\\vec b$, so dividing by $|\\vec a|^2$ gives exactly $\\vec b$; it is also perpendicular to $\\vec a$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A vector $\\vec v$ of length $7$ is parallel to $3\\hat i - 6\\hat j + 2\\hat k$ and makes an obtuse angle with the $x$-axis. Then $\\vec v$ is",
+    "options": [
+      "$\\frac{1}{7}(-3\\hat i + 6\\hat j - 2\\hat k)$",
+      "$3\\hat i - 6\\hat j + 2\\hat k$",
+      "$-21\\hat i + 42\\hat j - 14\\hat k$",
+      "$-3\\hat i + 6\\hat j - 2\\hat k$"
+    ],
+    "answer": 3,
+    "explanation": "$|3\\hat i - 6\\hat j + 2\\hat k| = 7$ already. An obtuse angle with the $x$-axis needs a negative $x$-part, so $\\vec v = -3\\hat i + 6\\hat j - 2\\hat k$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "$\\vec{a}$, $\\vec{b}$, $\\vec{c}$ are non-coplanar and $\\vec{p} = \\frac{\\vec{b}\\times\\vec{c}}{[\\vec{a}\\;\\vec{b}\\;\\vec{c}]}$, $\\vec{q} = \\frac{\\vec{c}\\times\\vec{a}}{[\\vec{a}\\;\\vec{b}\\;\\vec{c}]}$, $\\vec{r} = \\frac{\\vec{a}\\times\\vec{b}}{[\\vec{a}\\;\\vec{b}\\;\\vec{c}]}$. Then $(\\vec{a} + \\vec{b})\\cdot\\vec{p} + (\\vec{b} + \\vec{c})\\cdot\\vec{q} + (\\vec{c} + \\vec{a})\\cdot\\vec{r}$ is",
+    "options": [
+      "$6$",
+      "$3$",
+      "$0$",
+      "$1$"
+    ],
+    "answer": 1,
+    "explanation": "$\\vec{a}\\cdot\\vec{p} = \\vec{b}\\cdot\\vec{q} = \\vec{c}\\cdot\\vec{r} = 1$, while $\\vec{b}\\cdot\\vec{p} = \\vec{c}\\cdot\\vec{q} = \\vec{a}\\cdot\\vec{r} = 0$ (a box product with a repeated vector). The sum is $3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A vector normal to the plane through the three points with position vectors $\\vec a$, $\\vec b$, $\\vec c$ is",
+    "options": [
+      "$\\vec a\\times\\vec b + \\vec b\\times\\vec c + \\vec c\\times\\vec a$",
+      "$\\vec a\\times\\vec b + \\vec b\\times\\vec c - \\vec c\\times\\vec a$",
+      "$\\vec a + \\vec b + \\vec c$",
+      "$\\vec a\\times(\\vec b\\times\\vec c)$"
+    ],
+    "answer": 0,
+    "explanation": "$(\\vec b - \\vec a)\\times(\\vec c - \\vec a) = \\vec b\\times\\vec c - \\vec b\\times\\vec a - \\vec a\\times\\vec c = \\vec a\\times\\vec b + \\vec b\\times\\vec c + \\vec c\\times\\vec a$."
+  }
+]

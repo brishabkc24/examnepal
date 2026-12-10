@@ -1,0 +1,1442 @@
+[
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A bank pays 8% yearly interest on Rs. 10,000, compounded $n$ times a year, so the balance after one year is $10000\\left(1 + \\frac{0.08}{n}\\right)^n$ rupees. As $n$ grows without bound (continuous compounding), this balance tends to",
+    "options": [
+      "Rs. 10,800",
+      "no finite value; it grows without bound",
+      "Rs. $10000e^{8}$",
+      "Rs. $10000e^{0.08}$"
+    ],
+    "answer": 3,
+    "explanation": "Since $\\left(1 + \\frac{r}{n}\\right)^n \\to e^r$, the balance tends to $10000e^{0.08} \\approx$ Rs. 10,833, only a little more than the Rs. 10,800 of yearly compounding."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A ball's height is $s(t) = 20t - 5t^2$ metres after $t$ seconds. Its average velocity over the time from $t = 1$ to $t = 1 + h$ tends, as $h \\to 0$, to",
+    "options": [
+      "20 m/s",
+      "15 m/s",
+      "5 m/s",
+      "10 m/s"
+    ],
+    "answer": 3,
+    "explanation": "$s(1 + h) - s(1) = 20h - 5(2h + h^2) = 10h - 5h^2$, so the average velocity is $10 - 5h \\to 10$ m/s."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The concentration of a pollutant in a lake is modelled as $C(t) = \\frac{30t + 5}{2t + 1}$ g/m$^3$, where $t$ is in years. In the long run the concentration settles at",
+    "options": [
+      "0 g/m$^3$",
+      "5 g/m$^3$",
+      "30 g/m$^3$",
+      "15 g/m$^3$"
+    ],
+    "answer": 3,
+    "explanation": "Dividing top and bottom by $t$: $C = \\frac{30 + 5/t}{2 + 1/t} \\to \\frac{30}{2} = 15$. The value 5 is only the starting level $C(0)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A car park charges Rs. 50 for the first hour or part of it and Rs. 30 for each further hour or part of an hour. As a function of the parking time $t$ hours, at how many values of $t$ in the open interval $(0, 4)$ is the charge discontinuous?",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "0"
+    ],
+    "answer": 1,
+    "explanation": "The charge is constant on $(0, 1]$, $(1, 2]$, $(2, 3]$ and $(3, 4)$ and jumps by Rs. 30 just after $t = 1$, $2$ and $3$, giving 3 discontinuities."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A courier charges $C(w) = 40w$ rupees for a parcel of $w \\le 5$ kg and $C(w) = 25w + k$ rupees for $w > 5$ kg. For the charge to have no sudden jump at 5 kg, $k$ must be",
+    "options": [
+      "200",
+      "125",
+      "15",
+      "75"
+    ],
+    "answer": 3,
+    "explanation": "Continuity at $w = 5$ needs $40 \\times 5 = 25 \\times 5 + k$, that is $200 = 125 + k$, so $k = 75$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A town's population is modelled by $P(t) = \\frac{12000}{1 + 5e^{-0.3t}}$, where $t$ is in years. As $t \\to \\infty$ the population approaches",
+    "options": [
+      "2400",
+      "12000",
+      "2000",
+      "60000"
+    ],
+    "answer": 1,
+    "explanation": "As $t \\to \\infty$, $e^{-0.3t} \\to 0$, so $P \\to \\frac{12000}{1} = 12000$. The value 2000 is the starting population $P(0)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A body of mass $m$ falling from rest against air resistance $kv$ has speed $v = \\frac{mg}{k}\\left(1 - e^{-kt/m}\\right)$ at time $t$. Keeping $t$ fixed and letting $k \\to 0$ (the resistance vanishing), $v$ tends to",
+    "options": [
+      "$mgt$",
+      "$0$",
+      "$\\frac{mg}{k}$",
+      "$gt$"
+    ],
+    "answer": 3,
+    "explanation": "For small $u$, $1 - e^{-u} \\approx u$; with $u = \\frac{kt}{m}$ this gives $v \\approx \\frac{mg}{k} \\cdot \\frac{kt}{m} = gt$, the free-fall speed."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A road follows a circular arc of radius 40 m. For a central angle $\\theta$ (in radians), the greatest gap between the arc and its chord is $s(\\theta) = 40\\left(1 - \\cos\\frac{\\theta}{2}\\right)$ m. As $\\theta \\to 0$, the ratio $\\frac{s(\\theta)}{\\theta^2}$ tends to",
+    "options": [
+      "10",
+      "2.5",
+      "20",
+      "5"
+    ],
+    "answer": 3,
+    "explanation": "$1 - \\cos u \\approx \\frac{u^2}{2}$ with $u = \\frac{\\theta}{2}$, so $s \\approx 40 \\cdot \\frac{\\theta^2}{8} = 5\\theta^2$ and the ratio tends to 5."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In relativity a body's mass at speed $v$ is $m = \\frac{m_0}{\\sqrt{1 - v^2/c^2}}$. The limit of $\\frac{m - m_0}{v^2}$ as $v \\to 0$ is",
+    "options": [
+      "$\\frac{2m_0}{c^2}$",
+      "$0$",
+      "$\\frac{m_0}{c^2}$",
+      "$\\frac{m_0}{2c^2}$"
+    ],
+    "answer": 3,
+    "explanation": "With $x = \\frac{v^2}{c^2}$, $(1 - x)^{-1/2} \\approx 1 + \\frac{x}{2}$, so $m - m_0 \\approx \\frac{m_0v^2}{2c^2}$ and the ratio tends to $\\frac{m_0}{2c^2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For a convex lens of focal length $f$, an object at distance $u$ (with $u > f$) forms an image at distance $v = \\frac{uf}{u - f}$. As the object is moved very far away ($u \\to \\infty$), the image distance tends to",
+    "options": [
+      "$f$",
+      "$2f$",
+      "$\\infty$",
+      "$0$"
+    ],
+    "answer": 0,
+    "explanation": "$v = \\frac{f}{1 - f/u}$ and $\\frac{f}{u} \\to 0$, so $v \\to f$: rays from a very distant object meet at the focus."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A 6 $\\Omega$ resistor is joined in parallel with a variable resistor of $x$ $\\Omega$, giving a combined resistance $R(x) = \\frac{6x}{6 + x}$. As $x$ is made larger and larger, $R(x)$ approaches",
+    "options": [
+      "0 $\\Omega$",
+      "6 $\\Omega$",
+      "3 $\\Omega$",
+      "an infinitely large value"
+    ],
+    "answer": 1,
+    "explanation": "$R(x) = \\frac{6}{6/x + 1} \\to 6$ as $x \\to \\infty$; a huge parallel resistor carries almost no current."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A workshop's total cost for making $x$ chairs is $C(x) = 5000 + 40x$ rupees. As production grows without bound, the average cost per chair $\\frac{C(x)}{x}$ approaches",
+    "options": [
+      "Rs. 125",
+      "Rs. 5040",
+      "Rs. 0",
+      "Rs. 40"
+    ],
+    "answer": 3,
+    "explanation": "$\\frac{C(x)}{x} = \\frac{5000}{x} + 40 \\to 40$: the fixed Rs. 5000 is spread over more and more chairs."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "On a certain day the air temperature, which changes continuously, was 12°C at 6 am and 28°C at 2 pm. Which statement must be true?",
+    "options": [
+      "The temperature never went above 28°C between those times",
+      "The temperature rose at a steady 2°C per hour",
+      "At some moment between 6 am and 2 pm the temperature was exactly 20°C",
+      "The highest temperature of that day was reached at 2 pm"
+    ],
+    "answer": 2,
+    "explanation": "By the intermediate value theorem a continuous function takes every value between 12 and 28 somewhere in between, including 20. Nothing forces a steady rise or a particular maximum."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A trekker walks up a trail from 6 am to 6 pm one day and walks down the same trail from 6 am to 6 pm the next day, at changing speeds and with stops. Which statement is always true?",
+    "options": [
+      "The trekker's speed going down was greater at every moment",
+      "There is a point on the trail that the trekker passes at the same time of day on both days",
+      "The trekker was at the midpoint of the trail at noon on both days",
+      "Such a common point exists only if the trekker kept a steady speed"
+    ],
+    "answer": 1,
+    "explanation": "Let $d(t)$ be (distance from the bottom on day 1) minus (distance from the bottom on day 2). It is continuous, negative at 6 am and positive at 6 pm, so by the intermediate value theorem it is zero at some time."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The volume of water in a tank is $V(t) = 200 + 15t - 0.5t^2$ litres after $t$ minutes. The limit $\\lim_{h \\to 0} \\frac{V(4 + h) - V(4)}{h}$, the rate of flow at $t = 4$, equals",
+    "options": [
+      "252 L/min",
+      "11 L/min",
+      "15 L/min",
+      "13 L/min"
+    ],
+    "answer": 1,
+    "explanation": "$V(4 + h) - V(4) = 15h - 0.5(8h + h^2) = 11h - 0.5h^2$; dividing by $h$ and letting $h \\to 0$ gives 11 L/min."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A circular pond has radius 7 m. A path of width $h$ m laid around it has area $A(h) = \\pi(7 + h)^2 - 49\\pi$ m$^2$. As $h \\to 0$, the ratio $\\frac{A(h)}{h}$ tends to",
+    "options": [
+      "$49\\pi$",
+      "$7\\pi$",
+      "$14\\pi$",
+      "$0$"
+    ],
+    "answer": 2,
+    "explanation": "$A(h) = 14\\pi h + \\pi h^2$, so $\\frac{A(h)}{h} = 14\\pi + \\pi h \\to 14\\pi$, the circumference of the pond."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A tank drains so that the water depth is $h(t) = (3 - 0.1t)^2$ m for $0 \\le t \\le 30$ minutes and $h(t) = 0$ for $t > 30$. At $t = 30$, the function $h$ is",
+    "options": [
+      "discontinuous, because the formula changes there",
+      "discontinuous, with a jump of 9 m",
+      "continuous, with rate of change 0 from both sides",
+      "continuous, but its rate of change jumps from $-0.6$ to 0 m/min"
+    ],
+    "answer": 2,
+    "explanation": "$h(30) = 0$ matches the right side, so $h$ is continuous. From the left $h'(t) = -0.2(3 - 0.1t) \\to 0$ at $t = 30$, which matches the right-hand rate 0."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Every 8 hours a patient takes a dose that raises the drug level in the blood by 10 mg/L, and between doses half of the drug is cleared. Just after the $n$th dose the level is $10\\left(1 + \\frac{1}{2} + \\frac{1}{4} + \\dots + \\frac{1}{2^{n-1}}\\right)$ mg/L. As $n \\to \\infty$ this level approaches",
+    "options": [
+      "20 mg/L",
+      "15 mg/L",
+      "an infinitely large value",
+      "10 mg/L"
+    ],
+    "answer": 0,
+    "explanation": "The sum is $10 \\cdot \\frac{1 - 2^{-n}}{1 - \\frac{1}{2}} = 20\\left(1 - 2^{-n}\\right) \\to 20$ mg/L."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Inside a uniform planet of radius $R$ the gravity is $g(r) = \\frac{GMr}{R^3}$, and outside it is $g(r) = \\frac{GM}{r^2}$. At the surface $r = R$, the function $g$ is",
+    "options": [
+      "discontinuous, with a jump",
+      "differentiable",
+      "continuous but not differentiable",
+      "discontinuous, because it is undefined at $r = R$"
+    ],
+    "answer": 2,
+    "explanation": "Both formulas give $\\frac{GM}{R^2}$ at $r = R$, so $g$ is continuous. The slopes there are $\\frac{GM}{R^3}$ from inside and $-\\frac{2GM}{R^3}$ from outside, which differ."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A cyclist rides on a circular track of radius 50 m. When the radius to the cyclist has turned through an angle $\\theta$, the distance ridden is $50\\theta$ and the straight-line distance from the start is $100\\sin\\frac{\\theta}{2}$. As $\\theta \\to 0$, the ratio of the straight-line distance to the distance ridden tends to",
+    "options": [
+      "2",
+      "0",
+      "1",
+      "$\\frac{1}{2}$"
+    ],
+    "answer": 2,
+    "explanation": "$\\frac{100\\sin(\\theta/2)}{50\\theta} = \\frac{\\sin(\\theta/2)}{\\theta/2} \\to 1$: a very short arc is almost straight."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A particle moves along a line with position $x(t) = 4t^3 - 2t^2 + t$ metres at time $t$ seconds. Its velocity at $t = 2$ s is",
+    "options": [
+      "41 m/s",
+      "26 m/s",
+      "40 m/s",
+      "48 m/s"
+    ],
+    "answer": 0,
+    "explanation": "$v = x'(t) = 12t^2 - 4t + 1$, so $v(2) = 48 - 8 + 1 = 41$ m/s."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A mass on a spring has displacement $x = 5\\sin 2t$ cm at time $t$ s. Its acceleration at $t = \\frac{\\pi}{4}$ s is",
+    "options": [
+      "$0$ cm/s$^2$",
+      "$-10$ cm/s$^2$",
+      "$20$ cm/s$^2$",
+      "$-20$ cm/s$^2$"
+    ],
+    "answer": 3,
+    "explanation": "$x' = 10\\cos 2t$ and $x'' = -20\\sin 2t$; at $t = \\frac{\\pi}{4}$, $\\sin\\frac{\\pi}{2} = 1$, giving $-20$ cm/s$^2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The cost of making $x$ bags is $C(x) = 0.02x^3 - 3x^2 + 200x + 5000$ rupees. The marginal cost $C'(x)$ at $x = 50$ is",
+    "options": [
+      "Rs. 150",
+      "Rs. 50",
+      "Rs. 200",
+      "Rs. 350"
+    ],
+    "answer": 1,
+    "explanation": "$C'(x) = 0.06x^2 - 6x + 200$, so $C'(50) = 150 - 300 + 200 = 50$ rupees per bag."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A shop sells $x$ phone covers a day at a price of $p = 120 - 0.5x$ rupees each. The marginal revenue when $x = 80$ is",
+    "options": [
+      "Rs. 0",
+      "Rs. 80",
+      "Rs. 6400",
+      "Rs. 40"
+    ],
+    "answer": 3,
+    "explanation": "Revenue $R = px = 120x - 0.5x^2$, so $R'(x) = 120 - x$ and $R'(80) = 40$. The price at $x = 80$ is Rs. 80, which is not the marginal revenue."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The daily demand for a product is $x = 500 - 4p$ units at a price of Rs. $p$. The price elasticity of demand, $E = -\\frac{p}{x}\\frac{dx}{dp}$, at $p = 50$ is",
+    "options": [
+      "$\\frac{3}{2}$",
+      "$\\frac{1}{6}$",
+      "$\\frac{2}{3}$",
+      "4"
+    ],
+    "answer": 2,
+    "explanation": "At $p = 50$, $x = 300$ and $\\frac{dx}{dp} = -4$, so $E = \\frac{50}{300} \\times 4 = \\frac{2}{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The charge that has passed through a wire is $q(t) = 3t^2 + 2t$ coulombs after $t$ seconds. The current $I = \\frac{dq}{dt}$ at $t = 5$ s is",
+    "options": [
+      "30 A",
+      "17 A",
+      "85 A",
+      "32 A"
+    ],
+    "answer": 3,
+    "explanation": "$I = 6t + 2$, so at $t = 5$ the current is $30 + 2 = 32$ A."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The mass of the first $x$ metres of a thin rod is $m(x) = 3x^2 + x$ kg. The linear density $\\frac{dm}{dx}$ at $x = 2$ m is",
+    "options": [
+      "12 kg/m",
+      "13 kg/m",
+      "14 kg/m",
+      "7 kg/m"
+    ],
+    "answer": 1,
+    "explanation": "$\\frac{dm}{dx} = 6x + 1$, which is $13$ kg/m at $x = 2$. The 14 kg is the mass up to that point, not the density."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A cup of tea cools so that its temperature is $T(t) = 20 + 60e^{-0.05t}$ °C after $t$ minutes. At $t = 0$ it is cooling at",
+    "options": [
+      "4°C per minute",
+      "1°C per minute",
+      "60°C per minute",
+      "3°C per minute"
+    ],
+    "answer": 3,
+    "explanation": "$T'(t) = -3e^{-0.05t}$, so $T'(0) = -3$: the tea is cooling at 3°C per minute."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A radioactive sample has $N = N_0e^{-\\lambda t}$ atoms, with a half-life of 10 days, so $\\lambda = \\frac{\\ln 2}{10}$ per day. At the moment the sample holds 4000 atoms, $\\frac{dN}{dt}$ is",
+    "options": [
+      "$-4000\\ln 2$ per day",
+      "$-400\\ln 2$ per day",
+      "$-200$ per day",
+      "$-\\frac{400}{\\ln 2}$ per day"
+    ],
+    "answer": 1,
+    "explanation": "$\\frac{dN}{dt} = -\\lambda N = -\\frac{\\ln 2}{10} \\times 4000 = -400\\ln 2 \\approx -277$ atoms per day."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A particle in simple harmonic motion has $x = 0.3\\cos 5t$ m. Its acceleration at an instant when $x = 0.1$ m is",
+    "options": [
+      "$-2.5$ m/s$^2$",
+      "$-0.5$ m/s$^2$",
+      "$-7.5$ m/s$^2$",
+      "$2.5$ m/s$^2$"
+    ],
+    "answer": 0,
+    "explanation": "$\\frac{d^2x}{dt^2} = -25 \\times 0.3\\cos 5t = -25x$, so at $x = 0.1$ the acceleration is $-2.5$ m/s$^2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The electric potential along a line is $V(x) = 4x^2 - 3x$ volts at $x$ metres. The field $E = -\\frac{dV}{dx}$ at $x = 2$ m is",
+    "options": [
+      "$-10$ V/m",
+      "$13$ V/m",
+      "$-5$ V/m",
+      "$-13$ V/m"
+    ],
+    "answer": 3,
+    "explanation": "$\\frac{dV}{dx} = 8x - 3 = 13$ at $x = 2$, so $E = -13$ V/m."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A town's population is $P(t) = 2000(1.05)^t$, with $t$ in years. The instantaneous growth rate at $t = 0$ is",
+    "options": [
+      "$2100$ people per year",
+      "$\\frac{2000}{\\ln 1.05}$ people per year",
+      "$2000\\ln 1.05$ people per year",
+      "100 people per year"
+    ],
+    "answer": 2,
+    "explanation": "$P'(t) = 2000(1.05)^t\\ln 1.05$, so $P'(0) = 2000\\ln 1.05 \\approx 97.6$, a little less than the 100 gained over the whole first year."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A company's revenue is modelled as $R(t) = 500(1 + t)e^{0.03t}$ thousand rupees, with $t$ in years. Its relative growth rate $\\frac{R'(t)}{R(t)}$ at $t = 4$ is",
+    "options": [
+      "0.23 per year",
+      "0.2 per year",
+      "0.25 per year",
+      "0.03 per year"
+    ],
+    "answer": 0,
+    "explanation": "$\\ln R = \\ln 500 + \\ln(1 + t) + 0.03t$, so $\\frac{R'}{R} = \\frac{1}{1 + t} + 0.03 = 0.2 + 0.03 = 0.23$ at $t = 4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A square floor tile has diagonal $d$ cm, so its area is $A = \\frac{d^2}{2}$. The rate of change of the area with respect to the diagonal, when the diagonal is 6 cm, is",
+    "options": [
+      "18 cm$^2$ per cm",
+      "6 cm$^2$ per cm",
+      "12 cm$^2$ per cm",
+      "3 cm$^2$ per cm"
+    ],
+    "answer": 1,
+    "explanation": "$\\frac{dA}{dd} = d$, which equals 6 cm$^2$ per cm when $d = 6$. The 18 cm$^2$ is the area itself."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A water tank is a cube of edge $a$ m. The rate of change of its volume with respect to the area of its base, when the edge is 3 m, is",
+    "options": [
+      "3 m$^3$ per m$^2$",
+      "9 m$^3$ per m$^2$",
+      "4.5 m$^3$ per m$^2$",
+      "27 m$^3$ per m$^2$"
+    ],
+    "answer": 2,
+    "explanation": "$\\frac{dV}{dB} = \\frac{dV/da}{dB/da} = \\frac{3a^2}{2a} = \\frac{3a}{2} = 4.5$ at $a = 3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "An oil spill spreads as a circle whose radius is $r = 2\\sqrt{t}$ m after $t$ minutes. The rate at which the area of the spill grows at $t = 9$ min is",
+    "options": [
+      "$\\frac{2\\pi}{3}$ m$^2$/min",
+      "$12\\pi$ m$^2$/min",
+      "$4\\pi$ m$^2$/min",
+      "$36\\pi$ m$^2$/min"
+    ],
+    "answer": 2,
+    "explanation": "$A = \\pi r^2 = 4\\pi t$, so $\\frac{dA}{dt} = 4\\pi$ m$^2$/min at every moment, including $t = 9$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A ball is thrown so that its position is $x = 20t$, $y = 15t - 5t^2$ (metres, seconds). The slope $\\frac{dy}{dx}$ of its path at $t = 1$ s is",
+    "options": [
+      "$\\frac{1}{4}$",
+      "$\\frac{1}{2}$",
+      "$4$",
+      "$\\frac{3}{4}$"
+    ],
+    "answer": 0,
+    "explanation": "$\\frac{dy}{dx} = \\frac{dy/dt}{dx/dt} = \\frac{15 - 10t}{20} = \\frac{5}{20} = \\frac{1}{4}$ at $t = 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A drone's position is $x = 2t^2$, $y = t^3$ metres after $t$ seconds. Its speed at $t = 2$ s is",
+    "options": [
+      "$8\\sqrt{2}$ m/s",
+      "$\\frac{3}{2}$ m/s",
+      "$4\\sqrt{13}$ m/s",
+      "20 m/s"
+    ],
+    "answer": 2,
+    "explanation": "$\\frac{dx}{dt} = 4t = 8$ and $\\frac{dy}{dt} = 3t^2 = 12$, so the speed is $\\sqrt{64 + 144} = \\sqrt{208} = 4\\sqrt{13}$ m/s."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A convex lens of focal length 10 cm obeys $\\frac{1}{u} + \\frac{1}{v} = \\frac{1}{10}$, where $u$ and $v$ are the object and image distances in cm. When $u = 30$ cm, the rate $\\frac{dv}{du}$ is",
+    "options": [
+      "$-\\frac{1}{2}$",
+      "$-4$",
+      "$\\frac{1}{4}$",
+      "$-\\frac{1}{4}$"
+    ],
+    "answer": 3,
+    "explanation": "At $u = 30$, $v = 15$. Differentiating, $-\\frac{1}{u^2} - \\frac{1}{v^2}\\frac{dv}{du} = 0$, so $\\frac{dv}{du} = -\\frac{v^2}{u^2} = -\\frac{225}{900} = -\\frac{1}{4}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Rs. 5000 is invested at 6% compounded continuously, so the balance is $A = 5000e^{0.06t}$ rupees after $t$ years. At the moment the balance reaches Rs. 8000, it is growing at",
+    "options": [
+      "Rs. 480 per year",
+      "Rs. 180 per year",
+      "Rs. 300 per year",
+      "Rs. 8480 per year"
+    ],
+    "answer": 0,
+    "explanation": "$\\frac{dA}{dt} = 0.06 \\times 5000e^{0.06t} = 0.06A$, so at $A = 8000$ the rate is Rs. 480 per year."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A car's position is $x = t^4 - 2t^3$ metres at $t$ seconds. Its jerk, the rate of change of acceleration $\\frac{d^3x}{dt^3}$, at $t = 1$ s is",
+    "options": [
+      "12 m/s$^3$",
+      "24 m/s$^3$",
+      "0 m/s$^3$",
+      "$-2$ m/s$^3$"
+    ],
+    "answer": 0,
+    "explanation": "$x' = 4t^3 - 6t^2$, $x'' = 12t^2 - 12t$ and $x''' = 24t - 12$, which is 12 m/s$^3$ at $t = 1$ (the acceleration itself is 0 then)."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two atoms at separation $x$ (in suitable units) have potential energy $U(x) = \\frac{8}{x^2} - \\frac{4}{x}$. The force $F = -\\frac{dU}{dx}$ at $x = 2$ is",
+    "options": [
+      "0",
+      "3",
+      "1",
+      "$-1$"
+    ],
+    "answer": 2,
+    "explanation": "$\\frac{dU}{dx} = -\\frac{16}{x^3} + \\frac{4}{x^2} = -2 + 1 = -1$ at $x = 2$, so $F = 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Sound level in decibels is $\\beta = 10\\log_{10}\\frac{I}{I_0}$, where $I$ is the intensity in W/m$^2$. The rate $\\frac{d\\beta}{dI}$ when $I = 10^{-6}$ W/m$^2$ is",
+    "options": [
+      "$10^7$ dB per W/m$^2$",
+      "$10^7\\ln 10$ dB per W/m$^2$",
+      "$\\frac{10^7}{\\ln 10}$ dB per W/m$^2$",
+      "$\\frac{10^{-5}}{\\ln 10}$ dB per W/m$^2$"
+    ],
+    "answer": 2,
+    "explanation": "$\\beta = \\frac{10}{\\ln 10}(\\ln I - \\ln I_0)$, so $\\frac{d\\beta}{dI} = \\frac{10}{I\\ln 10} = \\frac{10}{10^{-6}\\ln 10} = \\frac{10^7}{\\ln 10}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The rate of change of the area of an equilateral triangular plate with respect to its side, when the side is 4 cm, is",
+    "options": [
+      "$4\\sqrt{3}$ cm$^2$ per cm",
+      "$8\\sqrt{3}$ cm$^2$ per cm",
+      "$2\\sqrt{3}$ cm$^2$ per cm",
+      "$\\sqrt{3}$ cm$^2$ per cm"
+    ],
+    "answer": 2,
+    "explanation": "$A = \\frac{\\sqrt{3}}{4}a^2$, so $\\frac{dA}{da} = \\frac{\\sqrt{3}}{2}a = 2\\sqrt{3}$ at $a = 4$. The $4\\sqrt{3}$ cm$^2$ is the area itself."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Temperature in Fahrenheit is $F = \\frac{9}{5}C + 32$, where $C$ is in Celsius. The rate of change of $C$ with respect to $F$ is",
+    "options": [
+      "$32$",
+      "$\\frac{5}{9}$",
+      "$\\frac{9}{5}$",
+      "$-\\frac{5}{9}$"
+    ],
+    "answer": 1,
+    "explanation": "$\\frac{dF}{dC} = \\frac{9}{5}$, so $\\frac{dC}{dF} = \\frac{1}{9/5} = \\frac{5}{9}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For a circular disc, the rate of change of its circumference with respect to its area, when the radius is 5 cm, is",
+    "options": [
+      "$5$ cm",
+      "$\\frac{1}{5}$ per cm",
+      "$\\frac{2}{5}$ per cm",
+      "$10\\pi$ cm"
+    ],
+    "answer": 1,
+    "explanation": "$\\frac{dC}{dA} = \\frac{dC/dr}{dA/dr} = \\frac{2\\pi}{2\\pi r} = \\frac{1}{r} = \\frac{1}{5}$ per cm."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Water is pumped into an upright cylindrical tank of radius 2 m at 6 m$^3$/min. The water level rises at",
+    "options": [
+      "$\\frac{6}{\\pi}$ m/min",
+      "$24\\pi$ m/min",
+      "$\\frac{3}{2\\pi}$ m/min",
+      "$\\frac{3}{\\pi}$ m/min"
+    ],
+    "answer": 2,
+    "explanation": "$V = \\pi r^2h = 4\\pi h$, so $\\frac{dV}{dt} = 4\\pi\\frac{dh}{dt}$ and $\\frac{dh}{dt} = \\frac{6}{4\\pi} = \\frac{3}{2\\pi}$ m/min."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A trough 4 m long has a cross-section that is an upside-down isosceles triangle, 1 m wide across the top and 0.5 m deep. Water flows in at 0.2 m$^3$/min. How fast is the water level rising when the water is 0.25 m deep?",
+    "options": [
+      "0.2 m/min",
+      "0.05 m/min",
+      "0.1 m/min",
+      "0.4 m/min"
+    ],
+    "answer": 2,
+    "explanation": "At depth $h$ the water surface is $2h$ wide, so $V = 4 \\cdot \\frac{1}{2} \\cdot 2h \\cdot h = 4h^2$. Then $0.2 = 8h\\frac{dh}{dt} = 2\\frac{dh}{dt}$ at $h = 0.25$, giving 0.1 m/min."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Car A is 30 km north of a junction, driving towards it at 60 km/h. Car B is 40 km east of the junction, driving away from it at 40 km/h. At that moment the distance between the cars is",
+    "options": [
+      "decreasing at 100 km/h",
+      "increasing at 4 km/h",
+      "increasing at 68 km/h",
+      "decreasing at 4 km/h"
+    ],
+    "answer": 3,
+    "explanation": "$D^2 = x^2 + y^2$ gives $D\\frac{dD}{dt} = x\\frac{dx}{dt} + y\\frac{dy}{dt}$. With $D = 50$: $\\frac{dD}{dt} = \\frac{40(40) + 30(-60)}{50} = \\frac{-200}{50} = -4$ km/h."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "An aeroplane flies horizontally at a height of 3 km and a speed of 600 km/h, passing directly over a radar station. When its straight-line distance from the station is 5 km, that distance is increasing at",
+    "options": [
+      "600 km/h",
+      "750 km/h",
+      "360 km/h",
+      "480 km/h"
+    ],
+    "answer": 3,
+    "explanation": "The horizontal distance is then $x = 4$ km. From $D^2 = x^2 + 9$, $\\frac{dD}{dt} = \\frac{x}{D}\\frac{dx}{dt} = \\frac{4}{5} \\times 600 = 480$ km/h."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A rocket rises straight up from its launch pad, watched by an observer on level ground 4 km from the pad. When the rocket is 3 km high and rising at 0.5 km/s, its angle of elevation from the observer is increasing at",
+    "options": [
+      "0.08 rad/s",
+      "0.045 rad/s",
+      "0.125 rad/s",
+      "0.1 rad/s"
+    ],
+    "answer": 0,
+    "explanation": "$\\tan\\theta = \\frac{h}{4}$, so $\\sec^2\\theta\\frac{d\\theta}{dt} = \\frac{1}{4}\\frac{dh}{dt}$. Here $\\cos^2\\theta = \\frac{16}{25}$, so $\\frac{d\\theta}{dt} = \\frac{16}{25} \\times \\frac{0.5}{4} = 0.08$ rad/s."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A lighthouse stands 1 km from a straight shore, and its beam turns at 2 revolutions per minute. How fast does the spot of light move along the shore when it is 1 km from the point of the shore nearest the lighthouse?",
+    "options": [
+      "$16\\pi$ km/min",
+      "$4\\pi$ km/min",
+      "$8\\pi$ km/min",
+      "4 km/min"
+    ],
+    "answer": 2,
+    "explanation": "With $x = \\tan\\theta$ and $\\frac{d\\theta}{dt} = 4\\pi$ rad/min, $\\frac{dx}{dt} = \\sec^2\\theta \\cdot 4\\pi$. At $x = 1$, $\\sec^2\\theta = 1 + x^2 = 2$, giving $8\\pi$ km/min."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "An ice cube melts so that its edge shrinks at 0.1 cm/min. When the edge is 5 cm, its volume is decreasing at",
+    "options": [
+      "12.5 cm$^3$/min",
+      "1.5 cm$^3$/min",
+      "7.5 cm$^3$/min",
+      "2.5 cm$^3$/min"
+    ],
+    "answer": 2,
+    "explanation": "$V = a^3$, so $\\frac{dV}{dt} = 3a^2\\frac{da}{dt} = 3 \\times 25 \\times (-0.1) = -7.5$ cm$^3$/min."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A fixed 2 m$^3$ of oil spreads on water as a thin circular disc, so that $\\pi r^2h = 2$. At the moment the radius is 10 m and growing at 0.5 m/min, the thickness $h$ is decreasing at",
+    "options": [
+      "$\\frac{1}{50\\pi}$ m/min",
+      "$\\frac{1}{500\\pi}$ m/min",
+      "$\\frac{1}{1000\\pi}$ m/min",
+      "$\\frac{1}{250\\pi}$ m/min"
+    ],
+    "answer": 1,
+    "explanation": "$h = \\frac{2}{\\pi r^2}$, so $\\frac{dh}{dt} = -\\frac{4}{\\pi r^3}\\frac{dr}{dt} = -\\frac{4}{1000\\pi} \\times 0.5 = -\\frac{1}{500\\pi}$ m/min."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A boat is pulled towards a jetty by a rope passing over a pulley 6 m above the water, and the rope is pulled in at 2 m/s. When the boat is 8 m from the foot of the jetty (horizontally), the boat is moving at",
+    "options": [
+      "2.5 m/s",
+      "1.6 m/s",
+      "2 m/s",
+      "$\\frac{10}{3}$ m/s"
+    ],
+    "answer": 0,
+    "explanation": "The rope length is $L = \\sqrt{x^2 + 36} = 10$. From $L\\frac{dL}{dt} = x\\frac{dx}{dt}$, $\\left|\\frac{dx}{dt}\\right| = \\frac{10 \\times 2}{8} = 2.5$ m/s."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A circuit has a fixed 12 V supply, so the current is $I = \\frac{12}{R}$. The resistance $R$ is increased at 0.5 $\\Omega$/s. When $R = 4$ $\\Omega$, the current is changing at",
+    "options": [
+      "$-0.375$ A/s",
+      "$-1.5$ A/s",
+      "$0.375$ A/s",
+      "$-3$ A/s"
+    ],
+    "answer": 0,
+    "explanation": "$\\frac{dI}{dt} = -\\frac{12}{R^2}\\frac{dR}{dt} = -\\frac{12}{16} \\times 0.5 = -0.375$ A/s."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A gas is kept at fixed temperature, so the product $PV$ stays constant. When the volume is 600 cm$^3$, the pressure is 150 kPa and rising at 20 kPa/min. The volume is then changing at",
+    "options": [
+      "$-60$ cm$^3$/min",
+      "$80$ cm$^3$/min",
+      "$-5$ cm$^3$/min",
+      "$-80$ cm$^3$/min"
+    ],
+    "answer": 3,
+    "explanation": "$P\\frac{dV}{dt} + V\\frac{dP}{dt} = 0$, so $\\frac{dV}{dt} = -\\frac{V}{P}\\frac{dP}{dt} = -\\frac{600}{150} \\times 20 = -80$ cm$^3$/min."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A hall sells all of its 100 seats at Rs. 400 each. For every Rs. 20 added to the price, 4 fewer seats are sold. Treating the number of Rs. 20 steps as a continuous quantity, which seat price gives the greatest income?",
+    "options": [
+      "Rs. 650",
+      "Rs. 400",
+      "Rs. 450",
+      "Rs. 500"
+    ],
+    "answer": 2,
+    "explanation": "With $n$ steps, income $= (400 + 20n)(100 - 4n)$, whose derivative is $400 - 160n$. This is zero at $n = 2.5$, so the best price is $400 + 50 =$ Rs. 450."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A farmer has 800 m of fencing for a rectangular enclosure, fenced on all four sides and divided into three pens by two more fences parallel to the shorter sides. The greatest total area he can enclose is",
+    "options": [
+      "20000 m$^2$",
+      "16000 m$^2$",
+      "26667 m$^2$",
+      "40000 m$^2$"
+    ],
+    "answer": 0,
+    "explanation": "With length $L$ and width $W$, $2L + 4W = 800$, so the area is $W(400 - 2W)$. Its derivative $400 - 4W$ is zero at $W = 100$, giving $L = 200$ and area $20000$ m$^2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "An open-topped cylindrical water tank must hold $8\\pi$ m$^3$. To use the least sheet metal (base plus curved side), its radius should be",
+    "options": [
+      "4 m",
+      "1 m",
+      "2 m",
+      "$\\sqrt[3]{4}$ m"
+    ],
+    "answer": 2,
+    "explanation": "$h = \\frac{8}{r^2}$ and the area is $S = \\pi r^2 + \\frac{16\\pi}{r}$. Setting $S' = 2\\pi r - \\frac{16\\pi}{r^2} = 0$ gives $r^3 = 8$, so $r = 2$ m."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A truck makes a 400 km trip at a steady speed of $v$ km/h. Fuel costs $\\frac{v^2}{50}$ rupees per hour and the driver is paid Rs. 200 per hour. The speed that makes the total cost of the trip least is",
+    "options": [
+      "50 km/h",
+      "100 km/h",
+      "200 km/h",
+      "80 km/h"
+    ],
+    "answer": 1,
+    "explanation": "The trip takes $\\frac{400}{v}$ hours, so the cost is $\\frac{400}{v}\\left(200 + \\frac{v^2}{50}\\right) = \\frac{80000}{v} + 8v$. Setting $-\\frac{80000}{v^2} + 8 = 0$ gives $v = 100$ km/h."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A shop sells 1800 units of an item a year. Each order costs Rs. 50 to place, and keeping one unit in stock costs Rs. 2 a year. With orders of size $q$, the yearly cost is $\\frac{1800 \\times 50}{q} + \\frac{2q}{2}$ rupees. The order size that makes this least is",
+    "options": [
+      "300 units",
+      "150 units",
+      "600 units",
+      "450 units"
+    ],
+    "answer": 0,
+    "explanation": "The cost is $\\frac{90000}{q} + q$, with derivative $-\\frac{90000}{q^2} + 1$, which is zero at $q = 300$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The cost of producing $x$ units is $C(x) = 0.5x^2 + 30x + 800$ rupees. The least possible average cost per unit is",
+    "options": [
+      "Rs. 40",
+      "Rs. 70",
+      "Rs. 2800",
+      "Rs. 50"
+    ],
+    "answer": 1,
+    "explanation": "Average cost $= 0.5x + 30 + \\frac{800}{x}$; its derivative $0.5 - \\frac{800}{x^2}$ is zero at $x = 40$, where the average is $20 + 30 + 20 = 70$ rupees."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A stone is thrown upwards so that its height is $h = 30t - 5t^2$ m after $t$ s. The greatest height it reaches is",
+    "options": [
+      "3 m",
+      "45 m",
+      "90 m",
+      "30 m"
+    ],
+    "answer": 1,
+    "explanation": "$h' = 30 - 10t = 0$ at $t = 3$ s, and $h(3) = 90 - 45 = 45$ m."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A battery of emf 12 V and internal resistance 2 $\\Omega$ drives a load $R$, which receives power $P = \\frac{144R}{(R + 2)^2}$ watts. The greatest power the load can receive is",
+    "options": [
+      "72 W",
+      "36 W",
+      "18 W",
+      "12 W"
+    ],
+    "answer": 2,
+    "explanation": "$P'(R) = \\frac{144(2 - R)}{(R + 2)^3}$, which is zero at $R = 2$ $\\Omega$. Then $P = \\frac{288}{16} = 18$ W."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A ball is launched from the ground at a fixed speed $u$ and angle $\\theta$, landing at a range $R = \\frac{u^2\\sin 2\\theta}{g}$. The angle that gives the greatest range is",
+    "options": [
+      "$90^\\circ$",
+      "$30^\\circ$",
+      "$60^\\circ$",
+      "$45^\\circ$"
+    ],
+    "answer": 3,
+    "explanation": "$\\frac{dR}{d\\theta} = \\frac{2u^2\\cos 2\\theta}{g} = 0$ when $2\\theta = 90^\\circ$, so $\\theta = 45^\\circ$, where $\\sin 2\\theta$ reaches its greatest value 1."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The strength of a rectangular wooden beam is proportional to its width times the square of its depth. For the strongest beam that can be cut from a round log of diameter 60 cm, the ratio of depth to width is",
+    "options": [
+      "$\\sqrt{3}$",
+      "2",
+      "1",
+      "$\\sqrt{2}$"
+    ],
+    "answer": 3,
+    "explanation": "With width $w$ and depth $d$, $w^2 + d^2 = 3600$, so strength $\\propto w(3600 - w^2)$. Its derivative $3600 - 3w^2 = 0$ gives $w^2 = 1200$, $d^2 = 2400$, so $\\frac{d}{w} = \\sqrt{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A cylindrical can stands inside a cone-shaped cover of height 12 cm and base radius 6 cm, on the same base and with the same axis. The largest possible volume of the can is",
+    "options": [
+      "$54\\pi$ cm$^3$",
+      "$96\\pi$ cm$^3$",
+      "$48\\pi$ cm$^3$",
+      "$64\\pi$ cm$^3$"
+    ],
+    "answer": 3,
+    "explanation": "A can of radius $r$ can be $h = 12 - 2r$ tall, so $V = \\pi(12r^2 - 2r^3)$. $V' = \\pi(24r - 6r^2) = 0$ at $r = 4$, giving $h = 4$ and $V = 64\\pi$ cm$^3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A poster must carry 384 cm$^2$ of printed matter, with margins of 3 cm at the top and bottom and 2 cm at each side. The total area of the smallest such poster is",
+    "options": [
+      "576 cm$^2$",
+      "408 cm$^2$",
+      "600 cm$^2$",
+      "616 cm$^2$"
+    ],
+    "answer": 2,
+    "explanation": "With print width $x$, the poster area is $(x + 4)\\left(\\frac{384}{x} + 6\\right) = 408 + 6x + \\frac{1536}{x}$. This is least when $x^2 = 256$, so $x = 16$ and the poster is $20 \\times 30 = 600$ cm$^2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The brightness of a lamp at distance $d$ is $I = \\frac{k}{d^2}$. If a reader moves the book so that $d$ increases by 1.5%, the brightness on the page falls by about",
+    "options": [
+      "1.5%",
+      "2.25%",
+      "3%",
+      "0.75%"
+    ],
+    "answer": 2,
+    "explanation": "$\\ln I = \\ln k - 2\\ln d$, so $\\frac{dI}{I} = -2\\frac{dd}{d} = -2 \\times 1.5\\% = -3\\%$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A steel ball's radius is measured as 10 cm with a possible error of 0.02 cm. The approximate possible error in its calculated volume is",
+    "options": [
+      "$8\\pi$ cm$^3$",
+      "$0.8\\pi$ cm$^3$",
+      "$24\\pi$ cm$^3$",
+      "$\\frac{8\\pi}{3}$ cm$^3$"
+    ],
+    "answer": 0,
+    "explanation": "$dV = 4\\pi r^2\\,dr = 4\\pi \\times 100 \\times 0.02 = 8\\pi$ cm$^3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Rs. 10,000 grows at 2% a year compounded yearly, so after 10 years it is $10000(1 + x)^{10}$ rupees with $x = 0.02$. Using the linear approximation of $(1 + x)^{10}$ near $x = 0$, the balance is about",
+    "options": [
+      "Rs. 10,200",
+      "Rs. 10,020",
+      "Rs. 14,000",
+      "Rs. 12,000"
+    ],
+    "answer": 3,
+    "explanation": "Near $x = 0$, $(1 + x)^{10} \\approx 1 + 10x = 1.2$, so the balance is about $10000 \\times 1.2 =$ Rs. 12,000."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A square metal tile of side 20 cm expands when heated, its side growing by 0.01 cm. Using differentials, its area grows by about",
+    "options": [
+      "0.01 cm$^2$",
+      "0.2 cm$^2$",
+      "4 cm$^2$",
+      "0.4 cm$^2$"
+    ],
+    "answer": 3,
+    "explanation": "$A = a^2$, so $dA = 2a\\,da = 2 \\times 20 \\times 0.01 = 0.4$ cm$^2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A road follows the curve $y = \\frac{x^2}{100}$ (in metres). A car skids at the point where $x = 50$ and slides straight along the tangent there. Its path crosses the $x$-axis at",
+    "options": [
+      "$x = 25$ m",
+      "$x = 50$ m",
+      "$x = 0$ m",
+      "$x = 75$ m"
+    ],
+    "answer": 0,
+    "explanation": "At $x = 50$, $y = 25$ and the slope is $\\frac{2x}{100} = 1$. The tangent $y - 25 = x - 50$ meets $y = 0$ at $x = 25$ m."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A satellite dish has cross-section $y = \\frac{x^2}{8}$. The normal to the dish at the point $(4, 2)$ meets the dish's axis ($x = 0$) at",
+    "options": [
+      "$(0, 4)$",
+      "$(0, 6)$",
+      "$(0, 2)$",
+      "$(0, -2)$"
+    ],
+    "answer": 1,
+    "explanation": "The slope of the tangent at $x = 4$ is $\\frac{x}{4} = 1$, so the normal has slope $-1$: $y - 2 = -(x - 4)$, which gives $y = 6$ at $x = 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A company's profit over 8 years is modelled as $P(t) = t^3 - 12t^2 + 36t$ lakh rupees for $0 \\le t \\le 8$. During which period was the profit falling?",
+    "options": [
+      "$2 < t < 6$",
+      "$0 < t < 2$",
+      "$4 < t < 8$",
+      "$6 < t < 8$"
+    ],
+    "answer": 0,
+    "explanation": "$P'(t) = 3t^2 - 24t + 36 = 3(t - 2)(t - 6)$, which is negative exactly when $2 < t < 6$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A factory's output with $x$ workers is $Q = -x^3 + 9x^2 + 15x$ units. The point of diminishing returns, where the output curve changes from concave up to concave down, is at",
+    "options": [
+      "$x = 9$",
+      "$x = 5$",
+      "$x = 6$",
+      "$x = 3$"
+    ],
+    "answer": 3,
+    "explanation": "$Q'' = -6x + 18$, which changes sign from positive to negative at $x = 3$: output then keeps rising, but each extra worker adds less."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A particle moves so that $s = t^3 - 9t^2 + 24t$ m at time $t \\ge 0$ s. Its speed is increasing exactly when",
+    "options": [
+      "$t > 4$ only",
+      "$2 < t < 4$",
+      "$2 < t < 3$ or $t > 4$",
+      "$t > 3$"
+    ],
+    "answer": 2,
+    "explanation": "$v = 3(t - 2)(t - 4)$ and $a = 6t - 18$. Speed increases when $v$ and $a$ have the same sign: both negative for $2 < t < 3$, both positive for $t > 4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A bus covers 180 km in exactly 2 hours, its position changing smoothly. By the mean value theorem, which statement must be true?",
+    "options": [
+      "At some instant its speed was exactly 180 km/h",
+      "At some instant its speed was exactly 90 km/h",
+      "Its speed never went above 90 km/h",
+      "Its speed was 90 km/h throughout"
+    ],
+    "answer": 1,
+    "explanation": "The average speed is $\\frac{180}{2} = 90$ km/h, and the mean value theorem gives an instant where the speed equals this average."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A closed cylindrical tin must hold a fixed volume. Metal for the top and bottom costs twice as much per cm$^2$ as metal for the curved side. For the least cost, the height $h$ and radius $r$ satisfy",
+    "options": [
+      "$h = 4r$",
+      "$h = r$",
+      "$h = 8r$",
+      "$h = 2r$"
+    ],
+    "answer": 0,
+    "explanation": "Cost $\\propto 2(2\\pi r^2) + 2\\pi rh = 4\\pi r^2 + \\frac{2V}{r}$. Setting $8\\pi r - \\frac{2V}{r^2} = 0$ gives $V = 4\\pi r^3$, so $h = \\frac{V}{\\pi r^2} = 4r$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A rectangular glass pane is to be cut from a semicircular window of radius 1.5 m, with one side of the pane along the diameter. The largest possible area of the pane is",
+    "options": [
+      "2.25 m$^2$",
+      "4.5 m$^2$",
+      "3 m$^2$",
+      "1.125 m$^2$"
+    ],
+    "answer": 0,
+    "explanation": "A pane $2x$ wide reaches height $\\sqrt{r^2 - x^2}$, so $A = 2x\\sqrt{r^2 - x^2}$, which is greatest at $x = \\frac{r}{\\sqrt{2}}$ with $A = r^2 = 2.25$ m$^2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A spotlight on the ground shines on a wall 12 m away. A man 2 m tall walks from the spotlight straight towards the wall at 1.6 m/s. When he is 4 m from the wall, his shadow on the wall is getting shorter at",
+    "options": [
+      "0.3 m/s",
+      "1.2 m/s",
+      "0.4 m/s",
+      "0.6 m/s"
+    ],
+    "answer": 3,
+    "explanation": "With $x$ his distance from the light, similar triangles give the shadow height $H = \\frac{2 \\times 12}{x} = \\frac{24}{x}$. Then $\\frac{dH}{dt} = -\\frac{24}{x^2}\\frac{dx}{dt} = -\\frac{24}{64} \\times 1.6 = -0.6$ m/s at $x = 8$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A Ferris wheel seat's height is $h(t) = 20 - 18\\cos\\frac{\\pi t}{10}$ m after $t$ minutes. How fast is the seat rising at $t = 5$ min?",
+    "options": [
+      "$3.6\\pi$ m/min",
+      "$1.8\\pi$ m/min",
+      "0 m/min",
+      "18 m/min"
+    ],
+    "answer": 1,
+    "explanation": "$h'(t) = 18 \\cdot \\frac{\\pi}{10}\\sin\\frac{\\pi t}{10}$, and at $t = 5$, $\\sin\\frac{\\pi}{2} = 1$, giving $1.8\\pi$ m/min."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A mains voltage varies as $V = 220\\sqrt{2}\\sin(100\\pi t)$ volts. The greatest rate of change of the voltage is",
+    "options": [
+      "$100\\pi$ V/s",
+      "$220\\sqrt{2}$ V/s",
+      "$22000\\pi$ V/s",
+      "$22000\\sqrt{2}\\pi$ V/s"
+    ],
+    "answer": 3,
+    "explanation": "$\\frac{dV}{dt} = 220\\sqrt{2} \\times 100\\pi\\cos(100\\pi t)$, whose greatest value (when the cosine is 1) is $22000\\sqrt{2}\\pi$ V/s."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Five measurements of a length are 3, 7, 8, 12 and 15 cm. The value $m$ that makes $\\sum (x_i - m)^2$ as small as possible is",
+    "options": [
+      "12 cm",
+      "9 cm",
+      "10 cm",
+      "8 cm"
+    ],
+    "answer": 1,
+    "explanation": "The derivative $-2\\sum(x_i - m)$ is zero when $m$ is the mean, $\\frac{45}{5} = 9$ cm. The median 8 does not minimise squared deviations."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A line through the origin, $y = kx$, is fitted to the data points $(1, 2)$, $(2, 3)$ and $(3, 7)$ by making $\\sum (y_i - kx_i)^2$ as small as possible. The best value of $k$ is",
+    "options": [
+      "$\\frac{35}{18}$",
+      "$\\frac{29}{6}$",
+      "$2$",
+      "$\\frac{29}{14}$"
+    ],
+    "answer": 3,
+    "explanation": "Setting the derivative $-2\\sum x_i(y_i - kx_i)$ to zero gives $k = \\frac{\\sum x_iy_i}{\\sum x_i^2} = \\frac{2 + 6 + 21}{1 + 4 + 9} = \\frac{29}{14}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Two villages lie on the same side of a straight river, taken as the $x$-axis: A at $(0, 3)$ and B at $(8, 5)$, in km. A pump at $(x, 0)$ on the bank sends straight pipes to both villages. The total pipe length is least when $x$ equals",
+    "options": [
+      "3 km",
+      "4 km",
+      "$\\frac{8}{3}$ km",
+      "5 km"
+    ],
+    "answer": 0,
+    "explanation": "Setting the derivative of $\\sqrt{x^2 + 9} + \\sqrt{(8 - x)^2 + 25}$ to zero gives $\\frac{x}{\\sqrt{x^2 + 9}} = \\frac{8 - x}{\\sqrt{(8 - x)^2 + 25}}$, so $\\frac{x}{3} = \\frac{8 - x}{5}$ and $x = 3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Gravity at height $h$ above the Earth is $g(h) = \\frac{gR^2}{(R + h)^2}$, where $R = 6400$ km. Using differentials, at a height of 32 km gravity is less than its surface value by about",
+    "options": [
+      "0.25%",
+      "2%",
+      "1%",
+      "0.5%"
+    ],
+    "answer": 2,
+    "explanation": "$\\frac{dg}{g} = -\\frac{2\\,dh}{R} = -\\frac{2 \\times 32}{6400} = -0.01$, a decrease of about 1%."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "After a tablet is taken, the drug concentration in the blood is $C(t) = 5te^{-0.5t}$ mg/L, with $t$ in hours. The concentration is highest at",
+    "options": [
+      "1 hour",
+      "0.5 hours",
+      "2 hours",
+      "5 hours"
+    ],
+    "answer": 2,
+    "explanation": "$C'(t) = 5e^{-0.5t}(1 - 0.5t)$, which is zero at $t = 2$ and changes from positive to negative there."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Equal squares of side $x$ cm are cut from the corners of a 16 cm by 10 cm sheet of tin, and the sides are folded up to make an open tray. The largest possible volume of the tray is",
+    "options": [
+      "128 cm$^3$",
+      "144 cm$^3$",
+      "160 cm$^3$",
+      "200 cm$^3$"
+    ],
+    "answer": 1,
+    "explanation": "$V = x(16 - 2x)(10 - 2x)$ and $V' = 12x^2 - 104x + 160 = 4(3x - 20)(x - 2)$. Only $x = 2$ fits the sheet, giving $V = 2 \\times 12 \\times 6 = 144$ cm$^3$."
+  }
+]

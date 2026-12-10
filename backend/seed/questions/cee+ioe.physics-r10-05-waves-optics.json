@@ -1,0 +1,1442 @@
+[
+  {
+    "subject": "physics",
+    "topic": "Wave Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which statement about a progressive mechanical wave travelling through a medium is correct?",
+    "options": [
+      "The particles of the medium travel along with the wave from the source to the receiver.",
+      "The speed of the wave equals the greatest speed reached by the particles of the medium.",
+      "The particles of the medium oscillate about fixed mean positions while energy travels onward.",
+      "The frequency of the wave changes whenever it passes from one medium into another."
+    ],
+    "answer": 2,
+    "explanation": "A wave carries energy and momentum, not matter: each particle only vibrates about its own mean position. The wave speed and particle speed are different, and the frequency is fixed by the source."
+  },
+  {
+    "subject": "physics",
+    "topic": "Wave Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about a transverse wave on a stretched string is correct?",
+    "options": [
+      "Making the tension four times larger doubles the wave speed, the string being unchanged.",
+      "Raising the frequency of the source raises the speed of the wave along the string.",
+      "Doubling the amplitude of a pulse doubles the speed at which it runs along the string.",
+      "A string with four times the mass per unit length carries waves at double the speed."
+    ],
+    "answer": 0,
+    "explanation": "$v = \\sqrt{\\frac{T}{\\mu}}$, so $4T$ gives $2v$, while $4\\mu$ halves the speed. The speed depends on neither the amplitude nor the frequency."
+  },
+  {
+    "subject": "physics",
+    "topic": "Wave Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about the speed of sound in air is correct?",
+    "options": [
+      "Newton's formula $v = \\sqrt{\\frac{P}{\\rho}}$ gives the correct speed of sound in air, about 332 m/s.",
+      "Sound travels faster in air at higher pressure, because the compressed air is denser.",
+      "At a fixed temperature, changing the pressure of the air does not change the speed of sound.",
+      "Sound travels more slowly in moist air than in dry air at the same temperature and pressure."
+    ],
+    "answer": 2,
+    "explanation": "$v = \\sqrt{\\frac{\\gamma P}{\\rho}}$ and $\\frac{P}{\\rho}$ stays constant at a fixed temperature, so pressure has no effect. Moist air is less dense and carries sound faster, and Newton's formula gives only about 280 m/s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Wave Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about two points on the path of a progressive wave is correct?",
+    "options": [
+      "Two points one wavelength apart have a phase difference of $\\pi$.",
+      "Two points half a wavelength apart have a phase difference of $\\frac{\\pi}{2}$.",
+      "Two points half a wavelength apart always have equal and opposite displacements.",
+      "The phase difference between two fixed points grows when the amplitude of the wave grows."
+    ],
+    "answer": 2,
+    "explanation": "Phase difference $= \\frac{2\\pi}{\\lambda} \\times$ path difference, so $\\frac{\\lambda}{2}$ gives $\\pi$ (opposite phase) and $\\lambda$ gives $2\\pi$ (same phase). The amplitude plays no part."
+  },
+  {
+    "subject": "physics",
+    "topic": "Wave Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A wave on a rope is described by $y = 0.02 \\sin(4\\pi t - 0.5\\pi x)$, with $y$ and $x$ in metres and $t$ in seconds. Which statement is correct?",
+    "options": [
+      "The wave travels in the $-x$ direction at 8 m/s.",
+      "The greatest speed of a particle of the rope is 8 m/s.",
+      "The wave travels in the $+x$ direction at 8 m/s.",
+      "The wavelength is 0.5 m and the frequency is 4 Hz."
+    ],
+    "answer": 2,
+    "explanation": "$\\omega = 4\\pi$ gives $f = 2$ Hz and $k = 0.5\\pi$ gives $\\lambda = 4$ m, so $v = f\\lambda = 8$ m/s; the form $(\\omega t - kx)$ means travel towards $+x$. The greatest particle speed is $A\\omega = 0.02 \\times 4\\pi \\approx 0.25$ m/s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Wave Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about the intensity of a wave is correct?",
+    "options": [
+      "At a fixed frequency, the intensity of a wave is proportional to the square of its amplitude.",
+      "Doubling the amplitude of a wave doubles its intensity, the frequency being unchanged.",
+      "For a point source in open space, the intensity falls in inverse proportion to the distance.",
+      "For a fixed amplitude, the intensity of a wave does not depend on its frequency."
+    ],
+    "answer": 0,
+    "explanation": "Intensity is proportional to $\\omega^2 A^2$, so doubling $A$ makes it four times larger, and it rises with frequency too. From a point source the energy spreads over $4\\pi r^2$, so $I \\propto \\frac{1}{r^2}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Wave Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which statement about longitudinal and transverse waves is correct?",
+    "options": [
+      "Transverse mechanical waves can travel through gases just as well as through solids.",
+      "Light is a longitudinal wave, as its polarisation shows.",
+      "Sound in air is longitudinal, because air cannot resist the shearing needed for a transverse wave.",
+      "Longitudinal waves cannot travel through solids."
+    ],
+    "answer": 2,
+    "explanation": "Transverse mechanical waves need a medium with rigidity, which gases lack, so sound in air is longitudinal. Solids carry both kinds, and polarisation shows light is transverse."
+  },
+  {
+    "subject": "physics",
+    "topic": "Wave Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A sound wave passes from air into water. Which statement about it is NOT correct?",
+    "options": [
+      "Its wavelength becomes longer than it was in air.",
+      "Its speed becomes greater than it was in air.",
+      "Its frequency rises in water, because it travels faster there.",
+      "Its frequency stays the same as it was in air."
+    ],
+    "answer": 2,
+    "explanation": "The frequency is set by the source and does not change at a boundary. Sound is faster in water, so with $f$ fixed, $\\lambda = \\frac{v}{f}$ becomes longer."
+  },
+  {
+    "subject": "physics",
+    "topic": "Wave Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The air in a hall is heated from 27 °C to 327 °C at constant pressure. Which statement about the speed of sound in it is correct?",
+    "options": [
+      "The speed of sound stays the same, since the pressure is unchanged.",
+      "The speed of sound rises by a factor of about 3.5.",
+      "The speed of sound rises by a factor of $\\sqrt{2}$.",
+      "The speed of sound doubles."
+    ],
+    "answer": 2,
+    "explanation": "$v \\propto \\sqrt{T}$ with $T$ in kelvin: $\\sqrt{\\frac{600}{300}} = \\sqrt{2}$. Using Celsius gives the wrong factor $\\sqrt{\\frac{327}{27}} \\approx 3.5$, and forgetting the root gives 2."
+  },
+  {
+    "subject": "physics",
+    "topic": "Wave Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about the reflection of a pulse sent along a stretched string is correct?",
+    "options": [
+      "A pulse passing from a light string into a joined heavier string speeds up.",
+      "A pulse reflected from a free end comes back inverted.",
+      "A pulse reflected from a fixed end comes back inverted.",
+      "A pulse reflected from a fixed end comes back at half its original speed."
+    ],
+    "answer": 2,
+    "explanation": "At a fixed end the reflected pulse has a phase change of $\\pi$, so it is inverted; at a free end it is not. The speed depends only on tension and mass per unit length, so it is lower in the heavier string and unchanged after reflection."
+  },
+  {
+    "subject": "physics",
+    "topic": "Wave Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Which statement about longitudinal waves in a metal rod is correct?",
+    "options": [
+      "In a rod of Young's modulus $2 \\times 10^{11}$ Pa and density 8000 kg/m³, they travel at $2.5 \\times 10^{7}$ m/s.",
+      "In a rod of Young's modulus $2 \\times 10^{11}$ Pa and density 8000 kg/m³, they travel at 5000 m/s.",
+      "They travel more slowly in steel than in air, because steel is far denser than air.",
+      "Their speed is given by $\\sqrt{\\frac{\\gamma P}{\\rho}}$, the same formula as for a gas."
+    ],
+    "answer": 1,
+    "explanation": "$v = \\sqrt{\\frac{Y}{\\rho}} = \\sqrt{\\frac{2 \\times 10^{11}}{8000}} = \\sqrt{2.5 \\times 10^{7}} = 5000$ m/s. The huge elasticity of a solid outweighs its density, so sound is faster in steel than in air."
+  },
+  {
+    "subject": "physics",
+    "topic": "Wave Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Waves are sent along a string kept at a fixed tension. Which statement is correct?",
+    "options": [
+      "Doubling the frequency of the source halves the wavelength.",
+      "Doubling the frequency of the source doubles the wave speed.",
+      "The wavelength does not depend on the frequency of the source.",
+      "Doubling the frequency of the source doubles the wavelength."
+    ],
+    "answer": 0,
+    "explanation": "The speed is fixed by the tension and the string, so in $v = f\\lambda$ a doubled $f$ means a halved $\\lambda$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Stationary Waves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A student sets up a stationary wave on a long spring stretched across the laboratory floor. Which statement about the pattern is correct?",
+    "options": [
+      "A node and the next antinode are half a wavelength apart.",
+      "Neighbouring nodes are one wavelength apart.",
+      "Neighbouring nodes are half a wavelength apart.",
+      "Energy flows along the wave from node to node at the wave speed."
+    ],
+    "answer": 2,
+    "explanation": "Nodes repeat every $\\frac{\\lambda}{2}$, and a node is $\\frac{\\lambda}{4}$ from the next antinode. A stationary wave carries no net energy along the medium."
+  },
+  {
+    "subject": "physics",
+    "topic": "Stationary Waves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about the particles of a medium carrying a stationary wave is correct?",
+    "options": [
+      "All the particles between two neighbouring nodes vibrate with the same amplitude.",
+      "The particles at the nodes vibrate with the largest amplitude.",
+      "All the particles between two neighbouring nodes vibrate in phase with one another.",
+      "Particles just either side of a node vibrate in phase with each other."
+    ],
+    "answer": 2,
+    "explanation": "Within one loop every particle moves the same way at the same time, but the amplitude grows from zero at the nodes to a maximum at the antinode. Particles in neighbouring loops are in opposite phase."
+  },
+  {
+    "subject": "physics",
+    "topic": "Stationary Waves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about an air column in a pipe closed at one end is correct?",
+    "options": [
+      "It gives all the harmonics, both odd and even.",
+      "It gives only the odd harmonics of its fundamental.",
+      "It has a node at its open end.",
+      "It has twice the fundamental frequency of an open pipe of the same length."
+    ],
+    "answer": 1,
+    "explanation": "With a node at the closed end and an antinode at the open end, $L$ must be an odd number of quarter wavelengths, so only odd harmonics occur. Its fundamental $\\frac{v}{4L}$ is half that of an open pipe, $\\frac{v}{2L}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Stationary Waves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A pipe is 50 cm long and the speed of sound is 340 m/s. Ignoring end corrections, which statement is correct?",
+    "options": [
+      "Open at both ends, its fundamental is 170 Hz.",
+      "Closed at one end, its second overtone is 340 Hz.",
+      "Closed at one end, its third harmonic is 510 Hz.",
+      "Open at both ends, its first overtone is 510 Hz."
+    ],
+    "answer": 2,
+    "explanation": "Closed: $f_1 = \\frac{340}{4 \\times 0.5} = 170$ Hz, so the third harmonic is 510 Hz and the second overtone (fifth harmonic) is 850 Hz. Open: $f_1 = \\frac{340}{2 \\times 0.5} = 340$ Hz and the first overtone is 680 Hz."
+  },
+  {
+    "subject": "physics",
+    "topic": "Stationary Waves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about the fundamental frequency of a sonometer wire is correct?",
+    "options": [
+      "A thicker wire of the same material under the same tension gives a higher frequency.",
+      "Halving the vibrating length doubles the fundamental frequency.",
+      "With the tension fixed, the fundamental frequency does not depend on the vibrating length.",
+      "Doubling the tension doubles the fundamental frequency."
+    ],
+    "answer": 1,
+    "explanation": "$f = \\frac{1}{2L}\\sqrt{\\frac{T}{\\mu}}$, so $f \\propto \\frac{1}{L}$; doubling $T$ raises $f$ only by $\\sqrt{2}$, and a thicker wire has larger $\\mu$ and a lower $f$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Stationary Waves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A string 1.2 m long is fixed at both ends, and waves travel along it at 240 m/s. Which statement is correct?",
+    "options": [
+      "Its third harmonic, at 300 Hz, has four nodes, counting the two ends.",
+      "Its first overtone is at 300 Hz.",
+      "In its fundamental mode the wavelength equals the string's length, 1.2 m.",
+      "Its third harmonic, at 300 Hz, has three nodes, counting the two ends."
+    ],
+    "answer": 0,
+    "explanation": "$f_1 = \\frac{v}{2L} = \\frac{240}{2.4} = 100$ Hz with $\\lambda = 2.4$ m. The third harmonic (300 Hz) has three loops and so four nodes; the first overtone is the second harmonic, 200 Hz."
+  },
+  {
+    "subject": "physics",
+    "topic": "Stationary Waves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement comparing stationary and progressive waves is NOT correct?",
+    "options": [
+      "In an undamped progressive wave, every particle vibrates with the same amplitude.",
+      "A stationary wave can be formed by two identical waves travelling in opposite directions.",
+      "A stationary wave carries energy along the medium just as a progressive wave does.",
+      "In a stationary wave, the amplitude of vibration changes from point to point."
+    ],
+    "answer": 2,
+    "explanation": "The two opposite waves in a stationary wave carry equal energy in opposite directions, so there is no net flow of energy. The other three statements are true."
+  },
+  {
+    "subject": "physics",
+    "topic": "Stationary Waves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A tuning fork is held over a resonance tube, and resonance is heard at two lengths of the air column. Which statement is correct?",
+    "options": [
+      "The first resonance length equals half a wavelength.",
+      "Because of the end correction, the first resonance length is longer than a quarter wavelength.",
+      "The second resonance length minus the first equals half a wavelength.",
+      "Resonance happens when the natural frequency of the air column is twice that of the fork."
+    ],
+    "answer": 2,
+    "explanation": "$l_1 + e = \\frac{\\lambda}{4}$ and $l_2 + e = \\frac{3\\lambda}{4}$, so $l_2 - l_1 = \\frac{\\lambda}{2}$ and the end correction makes $l_1$ shorter than $\\frac{\\lambda}{4}$. At resonance the two frequencies are equal."
+  },
+  {
+    "subject": "physics",
+    "topic": "Stationary Waves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Ignoring end corrections, which statement comparing open and closed pipes is correct?",
+    "options": [
+      "An open pipe 20 cm long has the same fundamental frequency as a closed pipe 20 cm long.",
+      "An open pipe 10 cm long has the same fundamental frequency as a closed pipe 20 cm long.",
+      "The first overtone of a closed pipe 20 cm long equals the fundamental of an open pipe 20 cm long.",
+      "An open pipe 40 cm long has the same fundamental frequency as a closed pipe 20 cm long."
+    ],
+    "answer": 3,
+    "explanation": "$\\frac{v}{2L_o} = \\frac{v}{4L_c}$ gives $L_o = 2L_c = 40$ cm. The first overtone of a closed pipe is three times its fundamental, $\\frac{3v}{4L}$, not $\\frac{v}{2L}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Stationary Waves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A guitar string, fixed at both ends, is plucked and settles into a steady standing pattern. Which statement about the string is correct?",
+    "options": [
+      "The nodes move along the string at the wave speed.",
+      "The string can hold a stationary wave of any frequency, whatever its length.",
+      "At a node, the string is never displaced.",
+      "At an antinode, the string is never displaced."
+    ],
+    "answer": 2,
+    "explanation": "Nodes are points of zero displacement at all times and stay fixed in place. Only frequencies that fit a whole number of loops on the string can set up a stationary wave."
+  },
+  {
+    "subject": "physics",
+    "topic": "Stationary Waves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about the air column in a pipe open at both ends is correct?",
+    "options": [
+      "It has nodes at both ends.",
+      "It has antinodes at both ends and can give every harmonic of its fundamental.",
+      "Warming the air in it lowers its fundamental frequency.",
+      "It can give only the odd harmonics of its fundamental."
+    ],
+    "answer": 1,
+    "explanation": "Both open ends are displacement antinodes, so $L = \\frac{n\\lambda}{2}$ and all harmonics $\\frac{nv}{2L}$ occur. Warmer air carries sound faster, which raises the frequency."
+  },
+  {
+    "subject": "physics",
+    "topic": "Sound",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Two tuning forks of frequencies 256 Hz and 260 Hz are sounded together. Which statement is correct?",
+    "options": [
+      "They produce 516 beats per second, the sum of the two frequencies.",
+      "They produce 2 beats per second, half the difference of the frequencies.",
+      "They produce 4 beats per second.",
+      "They produce 258 beats per second, the average of the two frequencies."
+    ],
+    "answer": 2,
+    "explanation": "The beat frequency is the difference of the two frequencies: $260 - 256 = 4$ beats per second."
+  },
+  {
+    "subject": "physics",
+    "topic": "Sound",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about loading a tuning fork with wax is correct?",
+    "options": [
+      "Loading a prong of a tuning fork with wax lowers its frequency.",
+      "Loading a fork with wax changes its amplitude but not its frequency.",
+      "If fork A gives fewer beats with a 300 Hz fork after A is loaded with wax, A's frequency was below 300 Hz.",
+      "Loading a prong with wax raises its frequency, because the fork becomes heavier."
+    ],
+    "answer": 0,
+    "explanation": "Added mass lowers the frequency of the prongs. If A was below 300 Hz, lowering it further would give more beats, so fewer beats show that A was above 300 Hz."
+  },
+  {
+    "subject": "physics",
+    "topic": "Sound",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about the Doppler effect in sound is correct?",
+    "options": [
+      "A listener moving towards a still source hears a higher pitch because the wavelength becomes shorter.",
+      "The pitch heard changes only if the source moves, not if the listener moves.",
+      "When a source moves towards a listener, the speed of the sound reaching the listener rises.",
+      "When a source moves towards a still listener, the wavelength in front of the source is shortened."
+    ],
+    "answer": 3,
+    "explanation": "A moving source crowds its waves together ahead of it, shortening the wavelength. A moving listener meets the unchanged waves more often; in still air the speed of sound is fixed by the medium."
+  },
+  {
+    "subject": "physics",
+    "topic": "Sound",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Take the speed of sound as 340 m/s in still air. Which statement is correct?",
+    "options": [
+      "A listener approaching a still 680 Hz source at 20 m/s hears 722.5 Hz.",
+      "A 680 Hz source approaching a still listener at 20 m/s is heard at 722.5 Hz.",
+      "A 680 Hz source approaching a still listener at 20 m/s is heard at 640 Hz.",
+      "A 680 Hz source moving away from a still listener at 20 m/s is heard at 722.5 Hz."
+    ],
+    "answer": 1,
+    "explanation": "Moving source: $f' = 680 \\times \\frac{340}{340 - 20} = 722.5$ Hz. A moving listener hears $680 \\times \\frac{360}{340} = 720$ Hz, and a receding source gives $680 \\times \\frac{340}{360} \\approx 642$ Hz."
+  },
+  {
+    "subject": "physics",
+    "topic": "Sound",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about sound intensity level in decibels is correct?",
+    "options": [
+      "Doubling the intensity of a sound doubles its level in decibels.",
+      "A sound whose level is 0 dB has zero intensity.",
+      "Raising the level by 20 dB makes the intensity 20 times larger.",
+      "Making the intensity of a sound ten times larger raises its level by 10 dB."
+    ],
+    "answer": 3,
+    "explanation": "$L = 10\\log_{10}\\frac{I}{I_0}$, so a factor of 10 adds 10 dB and a factor of 100 adds 20 dB; doubling adds only about 3 dB. 0 dB means $I = I_0$, the threshold of hearing, not zero."
+  },
+  {
+    "subject": "physics",
+    "topic": "Sound",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which statement about the characteristics of a musical sound is correct?",
+    "options": [
+      "The quality of a note depends on which overtones are present and how strong they are.",
+      "The loudness of a note depends only on its frequency.",
+      "Two instruments playing the same note equally loudly produce identical waveforms.",
+      "The pitch of a note depends mainly on the amplitude of the sound wave."
+    ],
+    "answer": 0,
+    "explanation": "Pitch is set by frequency and loudness mainly by amplitude. Different instruments add different overtones to the same fundamental, giving different waveforms and so a different quality."
+  },
+  {
+    "subject": "physics",
+    "topic": "Sound",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which statement about how sound travels is NOT correct?",
+    "options": [
+      "Sound can travel through a vacuum, though more slowly than through air.",
+      "Sound travels faster in water than in air.",
+      "Sound needs a material medium in order to travel.",
+      "Sound travels faster in steel than in water."
+    ],
+    "answer": 0,
+    "explanation": "Sound is a mechanical wave and needs particles to pass on the vibration, so it cannot cross a vacuum at all. The other three statements are true."
+  },
+  {
+    "subject": "physics",
+    "topic": "Sound",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Take the speed of sound as 340 m/s and the persistence of hearing as 0.1 s. Which statement about echoes is correct?",
+    "options": [
+      "A distinct echo needs the reflecting surface to be at least 17 m away.",
+      "A distinct echo needs the reflecting surface to be at least 34 m away.",
+      "An echo has a higher frequency than the original sound, because it has been reflected.",
+      "Echoes are heard more clearly from soft curtains than from hard walls."
+    ],
+    "answer": 0,
+    "explanation": "The sound must take at least 0.1 s to go and return: $2d = 340 \\times 0.1$, so $d = 17$ m. Reflection does not change frequency, and soft materials absorb sound rather than reflect it."
+  },
+  {
+    "subject": "physics",
+    "topic": "Sound",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A tuning fork X gives 5 beats per second with a 400 Hz fork, and 3 beats per second after a little wax is put on X. Which statement is correct?",
+    "options": [
+      "X had a frequency of 395 Hz before it was loaded, since wax lowers the frequency.",
+      "X had a frequency of 405 Hz before it was loaded.",
+      "The frequency of X cannot be found without knowing the mass of wax used.",
+      "The beats would have dropped from 5 to 3 even if X had been 395 Hz, as wax always reduces beats."
+    ],
+    "answer": 1,
+    "explanation": "X is 405 Hz or 395 Hz. Wax lowers X's frequency; from 395 Hz this would give more than 5 beats, but from 405 Hz it moves towards 400 Hz and the beats fall to 3, so X was 405 Hz."
+  },
+  {
+    "subject": "physics",
+    "topic": "Sound",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which statement about notes of different pitch is correct?",
+    "options": [
+      "Doubling the frequency of a note in air doubles its wavelength.",
+      "In air, a high-pitched note and a low-pitched note travel at the same speed.",
+      "A loud note travels faster in air than a faint one.",
+      "A high-pitched note travels faster in air, because its frequency is larger."
+    ],
+    "answer": 1,
+    "explanation": "The speed of sound depends on the medium, not on frequency or loudness. With speed fixed, $\\lambda = \\frac{v}{f}$, so doubling the frequency halves the wavelength."
+  },
+  {
+    "subject": "physics",
+    "topic": "Sound",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A car moves at 10 m/s straight towards a tall wall, sounding a 500 Hz horn. The speed of sound is 340 m/s. Which statement about the echo heard by the driver is correct?",
+    "options": [
+      "The driver hears the echo at 500 Hz, because the wall is at rest.",
+      "The driver hears the echo at about 530 Hz.",
+      "The driver hears the echo at about 515 Hz, as the Doppler shift happens only once.",
+      "The driver hears the echo at about 471 Hz, lower than the horn, since the sound comes back."
+    ],
+    "answer": 1,
+    "explanation": "The wall receives $500 \\times \\frac{340}{330}$ and re-sends it; the approaching driver then hears $500 \\times \\frac{340 + 10}{340 - 10} = 500 \\times \\frac{350}{330} \\approx 530$ Hz."
+  },
+  {
+    "subject": "physics",
+    "topic": "Sound",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which statement about ultrasound is correct?",
+    "options": [
+      "Ultrasound is an electromagnetic wave and so can cross a vacuum.",
+      "Ultrasound travels faster than ordinary sound in air, because its frequency is higher.",
+      "Ultrasound has frequencies above about 20 kHz, beyond the range of human hearing.",
+      "Infrasound is the name for sound above 20 kHz."
+    ],
+    "answer": 2,
+    "explanation": "Ultrasound is ordinary sound of frequency above about 20 kHz; it is a mechanical wave with the same speed in air as audible sound. Infrasound lies below about 20 Hz."
+  },
+  {
+    "subject": "physics",
+    "topic": "Reflection and Mirrors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which statement about the image formed by a plane mirror is correct?",
+    "options": [
+      "The image is as far behind the mirror as the object is in front of it.",
+      "The image is real and can be caught on a screen.",
+      "To see your whole height, the mirror must be at least as tall as you are.",
+      "The image becomes smaller in size as you walk away from the mirror."
+    ],
+    "answer": 0,
+    "explanation": "A plane mirror forms a virtual, same-size image at the same distance behind it. A mirror half your height is enough to see your full length."
+  },
+  {
+    "subject": "physics",
+    "topic": "Reflection and Mirrors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A ray of light falls on a plane mirror, and the ray is kept fixed. Which statement is correct?",
+    "options": [
+      "Turning the mirror through 15° turns the reflected ray through 30°.",
+      "Turning the mirror through 15° turns the reflected ray through 7.5°.",
+      "Turning the mirror through 15° turns the reflected ray through 15°.",
+      "Turning the mirror leaves the reflected ray unchanged, since the angles of incidence and reflection stay equal."
+    ],
+    "answer": 0,
+    "explanation": "Turning the mirror by $\\theta$ changes the angle of incidence by $\\theta$ and the angle of reflection by $\\theta$, so the reflected ray turns through $2\\theta = 30°$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Reflection and Mirrors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about images formed by a concave mirror is correct?",
+    "options": [
+      "With the object at the centre of curvature, the image is formed at infinity.",
+      "With the object between the pole and the focus, the image is virtual, upright and enlarged.",
+      "A concave mirror always forms a real image.",
+      "With the object beyond the centre of curvature, the image is virtual."
+    ],
+    "answer": 1,
+    "explanation": "An object inside $F$ gives a virtual, upright, magnified image behind the mirror. An object beyond $C$ gives a real image between $F$ and $C$, and an object at $C$ gives a real image at $C$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Reflection and Mirrors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A shop fixes a convex mirror high in a corner so that the staff can watch the aisles. Which statement about the images it gives is correct?",
+    "options": [
+      "It always forms a virtual, upright and diminished image of a real object.",
+      "It forms a real image when the object is beyond its focus.",
+      "It gives a narrower field of view than a plane mirror of the same size.",
+      "It forms an enlarged image when the object is very close to it."
+    ],
+    "answer": 0,
+    "explanation": "For a convex mirror the image of any real object lies between the pole and the focus, behind the mirror, upright and smaller. This wide field of view is why it is used as a rear-view mirror."
+  },
+  {
+    "subject": "physics",
+    "topic": "Reflection and Mirrors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A candle stands 18 cm in front of a concave mirror whose radius of curvature is 24 cm. Which statement about the candle's image is correct?",
+    "options": [
+      "It is real, inverted, twice the size of the candle and 36 cm in front of the mirror.",
+      "It is virtual and upright, 36 cm behind the mirror.",
+      "It is real and inverted, 36 cm in front of the mirror and half the size of the candle.",
+      "It is real and inverted, 7.2 cm in front of the mirror."
+    ],
+    "answer": 0,
+    "explanation": "$f = \\frac{24}{2} = 12$ cm and $\\frac{1}{v} = \\frac{1}{12} - \\frac{1}{18} = \\frac{1}{36}$, so $v = 36$ cm in front of the mirror; $m = -\\frac{36}{18} = -2$, an inverted image twice as large."
+  },
+  {
+    "subject": "physics",
+    "topic": "Reflection and Mirrors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about the focal length of a spherical mirror is NOT correct?",
+    "options": [
+      "Rays close and parallel to the axis meet at, or seem to spread from, the focus.",
+      "For a mirror of small aperture, it equals half the radius of curvature.",
+      "It does not change when the mirror is put under water.",
+      "It depends on the colour of the light used."
+    ],
+    "answer": 3,
+    "explanation": "Reflection does not involve the refractive index, so a mirror's focal length $f = \\frac{R}{2}$ is the same for all colours and in any medium. The other three statements are true."
+  },
+  {
+    "subject": "physics",
+    "topic": "Reflection and Mirrors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A lorry's side mirror is convex with a radius of curvature of 40 cm, and a cyclist is 60 cm from it. Which statement about the cyclist's image is correct?",
+    "options": [
+      "It is 60 cm behind the mirror and the same height as the cyclist.",
+      "It is 15 cm behind the mirror and four times the cyclist's height.",
+      "It is 30 cm in front of the mirror, real and inverted.",
+      "It is 15 cm behind the mirror and one quarter of the cyclist's height."
+    ],
+    "answer": 3,
+    "explanation": "With $u = -60$ cm and $f = +20$ cm, $\\frac{1}{v} = \\frac{1}{20} + \\frac{1}{60} = \\frac{1}{15}$, so $v = +15$ cm (behind); $m = -\\frac{v}{u} = \\frac{1}{4}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Reflection and Mirrors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which statement about the reflection of light is correct?",
+    "options": [
+      "The incident ray, the reflected ray and the normal at the point of incidence lie in one plane.",
+      "Rough surfaces do not obey the laws of reflection, which is why they scatter light.",
+      "The angle of reflection is half the angle of incidence.",
+      "The angle of incidence is measured between the incident ray and the surface of the mirror."
+    ],
+    "answer": 0,
+    "explanation": "This is the first law of reflection. Angles are measured from the normal and are equal; rough surfaces obey the laws at each point but have normals in many directions, so light is scattered."
+  },
+  {
+    "subject": "physics",
+    "topic": "Reflection and Mirrors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "An object is placed between two plane mirrors. Which statement about the number of images is correct?",
+    "options": [
+      "Two parallel mirrors facing each other form exactly two images.",
+      "Mirrors at 60° to each other form 6 images.",
+      "Mirrors at 90° to each other form 4 images.",
+      "Mirrors at 60° to each other form 5 images."
+    ],
+    "answer": 3,
+    "explanation": "For an angle that divides 360° into an even number, $n = \\frac{360°}{\\theta} - 1$: 5 images at 60° and 3 images at 90°. Parallel mirrors give an endless row of images."
+  },
+  {
+    "subject": "physics",
+    "topic": "Reflection and Mirrors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A shaving mirror gives an upright image three times the size of a face held 10 cm from it. Which statement is correct?",
+    "options": [
+      "The mirror is convex with a focal length of 15 cm.",
+      "The mirror is concave with a focal length of 30 cm.",
+      "The mirror is concave with a focal length of 15 cm.",
+      "The mirror is concave with a focal length of 7.5 cm."
+    ],
+    "answer": 2,
+    "explanation": "An upright, enlarged image means a virtual image in a concave mirror: $v = +30$ cm for $u = -10$ cm, so $\\frac{1}{f} = \\frac{1}{30} - \\frac{1}{10} = -\\frac{1}{15}$, $|f| = 15$ cm. Taking the image as real gives the wrong 7.5 cm."
+  },
+  {
+    "subject": "physics",
+    "topic": "Reflection and Mirrors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about the uses of curved mirrors is correct?",
+    "options": [
+      "A torch uses a convex mirror behind its bulb to make a parallel beam.",
+      "A car headlight has its bulb at the centre of curvature of a concave mirror, giving a parallel beam.",
+      "Concave mirrors are used as rear-view mirrors because they give a wide field of view.",
+      "A car headlight has its bulb at the focus of a concave mirror, giving a parallel beam."
+    ],
+    "answer": 3,
+    "explanation": "Light from a source at the focus of a concave mirror reflects parallel to the axis. A source at the centre of curvature sends light back through itself, and it is convex mirrors that give a wide view."
+  },
+  {
+    "subject": "physics",
+    "topic": "Refraction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which statement about light passing from air into glass is correct?",
+    "options": [
+      "It speeds up on entering the glass.",
+      "A ray travelling along the normal bends away from it on entering the glass.",
+      "Its frequency falls on entering the glass.",
+      "It bends towards the normal."
+    ],
+    "answer": 3,
+    "explanation": "Glass is optically denser, so light slows down and bends towards the normal; its frequency stays the same. A ray along the normal passes straight through."
+  },
+  {
+    "subject": "physics",
+    "topic": "Refraction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Light inside a block of glass meets the glass-air surface. Which statement about whether it is totally reflected there is correct?",
+    "options": [
+      "At the critical angle, the refracted ray carries straight on without bending.",
+      "A larger refractive index gives a larger critical angle.",
+      "It happens when light goes from air into glass at a large angle of incidence.",
+      "It can happen only when light travels from a denser medium towards a rarer one."
+    ],
+    "answer": 3,
+    "explanation": "Only on going from denser to rarer can the refraction angle reach 90°; at the critical angle the refracted ray grazes the surface. Since $\\sin C = \\frac{1}{n}$, a larger $n$ gives a smaller $C$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Refraction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A glass block of refractive index 1.5 is placed in water of refractive index 1.33. Which statement about light going from the glass into the water is correct?",
+    "options": [
+      "The critical angle at the glass-water boundary is about 62°.",
+      "The critical angle at the glass-water boundary is about 42°, the same as at a glass-air boundary.",
+      "The critical angle at the glass-water boundary is smaller than at a glass-air boundary.",
+      "Total internal reflection cannot happen at a glass-water boundary, since both are denser than air."
+    ],
+    "answer": 0,
+    "explanation": "$\\sin C = \\frac{1.33}{1.5} \\approx 0.887$, so $C \\approx 62°$, larger than the 42° for glass and air. Glass is still denser than water, so total internal reflection can occur."
+  },
+  {
+    "subject": "physics",
+    "topic": "Refraction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which statement about objects seen through a water surface is correct?",
+    "options": [
+      "The apparent rise of the coin does not depend on the refractive index of the water.",
+      "A fish under water sees a bird above the water as lower than it really is.",
+      "A coin on the bottom of a pool, seen from straight above, looks deeper than it is.",
+      "A coin on the bottom of a pool, seen from straight above, looks nearer the surface than it is."
+    ],
+    "answer": 3,
+    "explanation": "Light from the coin bends away from the normal as it leaves the water, so the coin seems raised to depth $\\frac{d}{n}$, which depends on $n$. For the fish, light bends towards the normal and the bird seems higher."
+  },
+  {
+    "subject": "physics",
+    "topic": "Refraction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A glass slab 6 cm thick, of refractive index 1.5, is laid over an ink mark. Which statement is correct when the mark is viewed from straight above?",
+    "options": [
+      "The mark appears raised by 9 cm.",
+      "The mark appears raised by 4 cm.",
+      "The mark appears raised by 2 cm.",
+      "The apparent rise depends on how far above the mark the slab is held."
+    ],
+    "answer": 2,
+    "explanation": "The shift is $t\\left(1 - \\frac{1}{n}\\right) = 6\\left(1 - \\frac{1}{1.5}\\right) = 2$ cm. The 4 cm figure is the apparent thickness of the slab, not the shift, and the shift does not depend on where the slab is held."
+  },
+  {
+    "subject": "physics",
+    "topic": "Refraction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about the deviation of light by a prism is correct?",
+    "options": [
+      "Red light is deviated more than violet light by a glass prism.",
+      "At minimum deviation, the angle of incidence is zero.",
+      "At minimum deviation, the ray inside an equilateral prism travels parallel to its base.",
+      "The deviation keeps falling for as long as the angle of incidence is increased."
+    ],
+    "answer": 2,
+    "explanation": "At minimum deviation the ray passes symmetrically, so inside an equilateral prism it runs parallel to the base. Deviation first falls and then rises as incidence increases, and violet, with the larger index, is deviated most."
+  },
+  {
+    "subject": "physics",
+    "topic": "Refraction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A prism of angle 60° gives a minimum deviation of 30°. Which statement is correct?",
+    "options": [
+      "The refractive index of the prism is 1.5, the ratio of the angles $(60° + 30°)$ and 60°.",
+      "The refractive index of the prism is $\\sqrt{2}$.",
+      "At minimum deviation, the angle of incidence is 30°.",
+      "The refractive index of the prism is $\\sqrt{3}$."
+    ],
+    "answer": 1,
+    "explanation": "$n = \\frac{\\sin\\frac{A + \\delta_m}{2}}{\\sin\\frac{A}{2}} = \\frac{\\sin 45°}{\\sin 30°} = \\sqrt{2}$. The angle of incidence is $\\frac{A + \\delta_m}{2} = 45°$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Refraction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about the dispersion of white light is correct?",
+    "options": [
+      "In glass, violet light travels faster than red light.",
+      "It happens because the refractive index of glass is different for different colours.",
+      "A prism adds colours to white light; the colours are not present in the white light itself.",
+      "A glass slab with parallel faces spreads white light into a lasting spectrum, just as a prism does."
+    ],
+    "answer": 1,
+    "explanation": "White light already contains all the colours, and glass has a larger index for violet, which therefore travels more slowly and bends more. In a parallel slab the second face undoes the spreading, so the colours come out parallel and overlapping."
+  },
+  {
+    "subject": "physics",
+    "topic": "Refraction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which statement about an optical fibre is correct?",
+    "options": [
+      "Its cladding has a higher refractive index than its core.",
+      "Light in it must travel exactly along the axis, or else it escapes.",
+      "It works by reflection from a silver coating on its outer surface.",
+      "It carries light along its length by repeated total internal reflection at the core-cladding boundary."
+    ],
+    "answer": 3,
+    "explanation": "The core has the higher index, so light striking the boundary beyond the critical angle is totally reflected again and again. Rays at many angles are guided, as long as they meet the boundary beyond the critical angle."
+  },
+  {
+    "subject": "physics",
+    "topic": "Refraction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about refraction in the atmosphere is correct?",
+    "options": [
+      "A mirage is caused by water vapour lying on the road and reflecting the sky.",
+      "Stars twinkle because their own brightness keeps changing rapidly.",
+      "The Sun can be seen after it has truly set because clouds reflect its light to us.",
+      "A mirage over a hot road comes from refraction through air layers of changing density, ending in total internal reflection."
+    ],
+    "answer": 3,
+    "explanation": "Hot air near the road is rarer, so light from the sky bends more and more until it is totally reflected upwards. Twinkling and the delayed sunset are also due to refraction in the atmosphere."
+  },
+  {
+    "subject": "physics",
+    "topic": "Refraction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A ray of light in air strikes a glass surface at 60° to the normal. The glass has refractive index $\\sqrt{3}$. Which statement is correct?",
+    "options": [
+      "The refracted ray makes about 35° with the normal, since $\\frac{60°}{\\sqrt{3}} \\approx 35°$.",
+      "The refracted ray makes 60° with the normal, as the angle does not change.",
+      "The refracted ray makes 30° with the glass surface.",
+      "The refracted ray makes 30° with the normal."
+    ],
+    "answer": 3,
+    "explanation": "$\\sin r = \\frac{\\sin 60°}{\\sqrt{3}} = \\frac{\\sqrt{3}/2}{\\sqrt{3}} = \\frac{1}{2}$, so $r = 30°$ from the normal, which is 60° from the surface. Snell's law relates the sines, not the angles."
+  },
+  {
+    "subject": "physics",
+    "topic": "Refraction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Glass has refractive index 1.5 and water has refractive index $\\frac{4}{3}$. Which statement is correct?",
+    "options": [
+      "The refractive index of glass relative to water is $\\frac{17}{6}$, the sum of the two indices.",
+      "The refractive index of glass relative to water is $\\frac{9}{8}$.",
+      "Light travels faster in the glass than in the water.",
+      "Light that travels at $3 \\times 10^8$ m/s in air travels at $4.5 \\times 10^8$ m/s in the glass."
+    ],
+    "answer": 1,
+    "explanation": "$_w n_g = \\frac{n_g}{n_w} = \\frac{1.5}{4/3} = \\frac{9}{8}$. The speed in glass is $\\frac{3 \\times 10^8}{1.5} = 2 \\times 10^8$ m/s, less than $2.25 \\times 10^8$ m/s in water."
+  },
+  {
+    "subject": "physics",
+    "topic": "Lenses",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which statement about images formed by lenses is correct?",
+    "options": [
+      "A convex lens always forms a real image.",
+      "A convex lens forms a virtual, upright, enlarged image of an object placed within its focal length.",
+      "A convex lens forms an image the same size as the object when the object is at its focus.",
+      "A concave lens forms a real image of a real object placed beyond its focus."
+    ],
+    "answer": 1,
+    "explanation": "Inside the focal length a convex lens acts as a magnifier, giving a virtual, upright image. A concave lens always gives a virtual image, and an object at the focus of a convex lens gives an image at infinity."
+  },
+  {
+    "subject": "physics",
+    "topic": "Lenses",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about a lens of power $-2.5$ D is correct?",
+    "options": [
+      "It is a diverging lens of focal length 40 cm.",
+      "It is a diverging lens of focal length 25 cm.",
+      "It is a converging lens of focal length 40 cm.",
+      "It is a diverging lens of focal length 2.5 m."
+    ],
+    "answer": 0,
+    "explanation": "$f = \\frac{1}{P} = \\frac{1}{-2.5} = -0.4$ m, so it is a diverging lens of focal length 40 cm."
+  },
+  {
+    "subject": "physics",
+    "topic": "Lenses",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A thin glass lens of refractive index 1.5, of focal length 12 cm in air, is dipped in a clear liquid of refractive index 1.25. Which statement is correct?",
+    "options": [
+      "Its focal length stays 12 cm, because the focal length is fixed by the lens's shape alone.",
+      "It becomes a diverging lens.",
+      "Its focal length becomes 9.6 cm, as the liquid makes it more strongly converging.",
+      "Its focal length becomes 30 cm."
+    ],
+    "answer": 3,
+    "explanation": "$\\frac{f_l}{f_a} = \\frac{n_g - 1}{\\frac{n_g}{n_l} - 1} = \\frac{0.5}{1.2 - 1} = 2.5$, so $f_l = 30$ cm. It stays converging because the glass is still optically denser than the liquid."
+  },
+  {
+    "subject": "physics",
+    "topic": "Lenses",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two thin lenses of powers $+5$ D and $-3$ D are placed in contact. Which statement about the combination is correct?",
+    "options": [
+      "It acts as a diverging lens, because the concave lens comes second.",
+      "It acts as a lens of power $+8$ D and focal length 12.5 cm.",
+      "It acts as a converging lens of focal length 50 cm.",
+      "Its focal length is $20 + (-33.3) = -13.3$ cm, since focal lengths add."
+    ],
+    "answer": 2,
+    "explanation": "Powers in contact add: $P = 5 - 3 = +2$ D, so $f = \\frac{1}{2}$ m $= 50$ cm, converging. The order of thin lenses in contact does not matter, and it is powers, not focal lengths, that add."
+  },
+  {
+    "subject": "physics",
+    "topic": "Lenses",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "An object is placed 10 cm from a convex lens of focal length 15 cm. Which statement about the image is correct?",
+    "options": [
+      "It is real and inverted, 6 cm from the lens on the far side.",
+      "It is virtual, upright, three times as large, and 30 cm from the lens on the object's side.",
+      "It is virtual and upright, one third the size of the object.",
+      "It is real and inverted, 30 cm from the lens on the far side."
+    ],
+    "answer": 1,
+    "explanation": "$\\frac{1}{v} = \\frac{1}{f} + \\frac{1}{u} = \\frac{1}{15} - \\frac{1}{10} = -\\frac{1}{30}$, so $v = -30$ cm (same side) and $m = \\frac{v}{u} = 3$, upright and enlarged."
+  },
+  {
+    "subject": "physics",
+    "topic": "Lenses",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The lower half of a convex lens forming a sharp image on a screen is covered with black paper. Which statement is correct?",
+    "options": [
+      "The lower half of the image disappears.",
+      "The focal length of the lens is halved.",
+      "The upper half of the image disappears.",
+      "The whole image is still formed, but it is dimmer."
+    ],
+    "answer": 3,
+    "explanation": "Every part of the lens receives light from every point of the object, so the uncovered half still forms the complete image, with half the light."
+  },
+  {
+    "subject": "physics",
+    "topic": "Lenses",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about the focal length of a thin lens is NOT correct?",
+    "options": [
+      "Each half of an equiconvex lens cut through a plane at right angles to its axis has twice the focal length of the whole lens.",
+      "It is the same for red light and violet light.",
+      "It is shorter when the lens surfaces are more strongly curved.",
+      "It is shorter for glass of higher refractive index, the curvatures being the same."
+    ],
+    "answer": 1,
+    "explanation": "Glass has a larger refractive index for violet, so by $\\frac{1}{f} = (n - 1)\\left(\\frac{1}{R_1} - \\frac{1}{R_2}\\right)$ the focal length is shorter for violet than for red. The other three statements follow from the same formula."
+  },
+  {
+    "subject": "physics",
+    "topic": "Lenses",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "With a lamp and a screen fixed 90 cm apart, a convex lens slid along the bench between them gives a sharp image at two places 30 cm apart. Which statement is correct?",
+    "options": [
+      "The focal length of the lens is 22.5 cm, a quarter of the lamp-screen distance.",
+      "The focal length of the lens is 20 cm.",
+      "The images at the two positions are the same size.",
+      "A sharp image could be found for any lens, however short the object-screen distance."
+    ],
+    "answer": 1,
+    "explanation": "$f = \\frac{D^2 - d^2}{4D} = \\frac{8100 - 900}{360} = 20$ cm. Two positions exist only if $D > 4f$, and the two images have reciprocal magnifications, so they differ in size."
+  },
+  {
+    "subject": "physics",
+    "topic": "Lenses",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which statement about a concave lens is correct?",
+    "options": [
+      "It always forms a virtual, upright and diminished image of a real object.",
+      "It brings a parallel beam of light to a real focus.",
+      "It is thicker at its middle than at its edges.",
+      "It forms an enlarged image when the object is close to it."
+    ],
+    "answer": 0,
+    "explanation": "A concave lens is thinner at the middle and spreads a parallel beam so it seems to come from a virtual focus. For any real object the image is virtual, upright and smaller, lying between the lens and the focus."
+  },
+  {
+    "subject": "physics",
+    "topic": "Lenses",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about a convex lens forming an image the same size as the object is correct?",
+    "options": [
+      "The object is at a distance of twice the focal length from the lens.",
+      "The object is very far from the lens.",
+      "The object is at the focus of the lens.",
+      "A convex lens can never form an image the same size as the object."
+    ],
+    "answer": 0,
+    "explanation": "With $u = 2f$, the lens formula gives $v = 2f$ and the magnification is $-1$, a real, inverted image of the same size."
+  },
+  {
+    "subject": "physics",
+    "topic": "Lenses",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about thin glass lenses of refractive index 1.5 is correct?",
+    "options": [
+      "An equiconvex lens with both radii 20 cm has a focal length of 10 cm, half the radius, as for a mirror.",
+      "A plano-convex lens whose curved face has radius 20 cm has a focal length of 20 cm.",
+      "An equiconvex lens with both radii 20 cm has a focal length of 40 cm.",
+      "An equiconvex lens with both radii 20 cm has a focal length of 20 cm."
+    ],
+    "answer": 3,
+    "explanation": "$\\frac{1}{f} = (1.5 - 1)\\left(\\frac{1}{20} + \\frac{1}{20}\\right) = \\frac{1}{20}$, so $f = 20$ cm. A plano-convex lens of the same radius has only one curved face: $\\frac{1}{f} = 0.5 \\times \\frac{1}{20}$, giving 40 cm."
+  },
+  {
+    "subject": "physics",
+    "topic": "Lenses",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about chromatic aberration is correct?",
+    "options": [
+      "It arises because the lens surfaces are spherical rather than flat.",
+      "It arises because a lens brings violet light to a focus nearer to it than red light.",
+      "It can be removed by using a lens of larger aperture.",
+      "Mirrors suffer from it just as lenses do."
+    ],
+    "answer": 1,
+    "explanation": "Glass has a larger index for violet, so a lens has a shorter focal length for violet than for red. Spherical surfaces cause spherical aberration instead, and mirrors, which do not refract, are free of chromatic aberration."
+  },
+  {
+    "subject": "physics",
+    "topic": "Optical Instruments",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which statement about a simple microscope is correct?",
+    "options": [
+      "It uses a concave lens of short focal length.",
+      "It forms a real, inverted image of the object.",
+      "Its magnifying power rises as the focal length of its lens rises.",
+      "It gives its largest magnification when the image is formed at the near point."
+    ],
+    "answer": 3,
+    "explanation": "A simple microscope is a convex lens with the object inside its focus, giving a virtual, upright image. Its magnifying power $1 + \\frac{D}{f}$ is largest with the image at the near point and rises as $f$ falls."
+  },
+  {
+    "subject": "physics",
+    "topic": "Optical Instruments",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about a compound microscope is correct?",
+    "options": [
+      "Its objective and eyepiece are both convex lenses, the objective having the shorter focal length.",
+      "Its final image is upright compared with the object.",
+      "Its eyepiece has a shorter focal length and a larger aperture than its objective.",
+      "Its objective forms a virtual image, which the eyepiece then views."
+    ],
+    "answer": 0,
+    "explanation": "The short-focus objective forms a real, inverted, enlarged image, which the eyepiece magnifies further. The final image is therefore inverted."
+  },
+  {
+    "subject": "physics",
+    "topic": "Optical Instruments",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about an astronomical telescope is correct?",
+    "options": [
+      "It forms an upright final image.",
+      "Its magnifying power is the product of the focal lengths of its two lenses.",
+      "Its objective has a short focal length and its eyepiece a long one.",
+      "In normal adjustment its length is the sum of the focal lengths of its objective and eyepiece."
+    ],
+    "answer": 3,
+    "explanation": "The objective's focus coincides with the eyepiece's focus, so $L = f_o + f_e$. The objective has the long focal length, $M = \\frac{f_o}{f_e}$, and the final image is inverted."
+  },
+  {
+    "subject": "physics",
+    "topic": "Optical Instruments",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "An astronomical telescope has an objective of focal length 100 cm and an eyepiece of focal length 5 cm. Take the least distance of distinct vision as 25 cm. Which statement is correct?",
+    "options": [
+      "In normal adjustment, its tube length is 95 cm.",
+      "With the final image at the near point, its magnifying power is 20, as in normal adjustment.",
+      "With the final image at the near point, its magnifying power is 24.",
+      "In normal adjustment, its magnifying power is 500."
+    ],
+    "answer": 2,
+    "explanation": "Normal adjustment: $M = \\frac{100}{5} = 20$ and $L = 105$ cm. Image at the near point: $M = \\frac{f_o}{f_e}\\left(1 + \\frac{f_e}{D}\\right) = 20 \\times 1.2 = 24$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Optical Instruments",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A convex lens is used as a magnifying glass, and the least distance of distinct vision is 25 cm. Which statement is correct?",
+    "options": [
+      "A lens of focal length 5 cm gives a magnifying power of 6 when the image is at 25 cm.",
+      "A lens of focal length 10 cm magnifies more than a lens of focal length 5 cm.",
+      "A lens of focal length 5 cm gives a magnifying power of 4 when the image is at 25 cm.",
+      "A lens of focal length 5 cm gives a magnifying power of 6 when the image is at infinity."
+    ],
+    "answer": 0,
+    "explanation": "With the image at the near point, $M = 1 + \\frac{D}{f} = 1 + \\frac{25}{5} = 6$; with the image at infinity, $M = \\frac{D}{f} = 5$. A shorter focal length magnifies more."
+  },
+  {
+    "subject": "physics",
+    "topic": "Optical Instruments",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about defects of vision is correct?",
+    "options": [
+      "Presbyopia is corrected with a concave lens.",
+      "A short-sighted eye cannot see near objects clearly.",
+      "Long sight happens because the eyeball is too long.",
+      "A short-sighted eye is corrected with a concave lens."
+    ],
+    "answer": 3,
+    "explanation": "A myopic eye sees near things clearly but focuses distant objects in front of the retina, so a diverging lens is needed. Long sight comes from an eyeball that is too short, and presbyopia needs a convex (reading) lens."
+  },
+  {
+    "subject": "physics",
+    "topic": "Optical Instruments",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Which statement about spectacles is correct?",
+    "options": [
+      "A person whose far point is 50 cm needs lenses of power $+2$ D to see distant objects.",
+      "A person whose far point is 50 cm needs lenses of power $-2$ D to see distant objects.",
+      "A person whose near point is 50 cm needs lenses of power $-2$ D to read at 25 cm.",
+      "A person whose far point is 50 cm needs lenses of power $-0.5$ D to see distant objects."
+    ],
+    "answer": 1,
+    "explanation": "For distant objects the lens must form images at the far point: $f = -50$ cm, so $P = \\frac{1}{-0.5} = -2$ D. For a near point of 50 cm, $\\frac{1}{f} = \\frac{1}{-0.5} - \\frac{1}{-0.25} = +2$ D, a convex lens."
+  },
+  {
+    "subject": "physics",
+    "topic": "Optical Instruments",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about the resolving power of an optical instrument is correct?",
+    "options": [
+      "The resolving power of a telescope depends only on its magnifying power.",
+      "The resolving power of a telescope rises as the wavelength of the light rises.",
+      "A stronger eyepiece always lets a telescope separate stars that are closer together.",
+      "A telescope with a wider objective can separate two stars that are closer together in angle."
+    ],
+    "answer": 3,
+    "explanation": "The smallest angle a telescope can resolve is about $\\frac{1.22\\lambda}{D}$, so a wider aperture $D$ or a shorter wavelength resolves better. Extra magnification only enlarges blurred detail."
+  },
+  {
+    "subject": "physics",
+    "topic": "Optical Instruments",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which statement about the human eye is correct?",
+    "options": [
+      "The eye focuses on objects at different distances by changing the focal length of its lens.",
+      "The near point of a normal adult eye is about 2.5 m.",
+      "The eye focuses by moving its lens towards or away from the retina, as a camera does.",
+      "The image formed on the retina is upright."
+    ],
+    "answer": 0,
+    "explanation": "The ciliary muscles change the curvature, and so the focal length, of the eye lens; this is accommodation. The retinal image is real and inverted, and the normal near point is about 25 cm."
+  },
+  {
+    "subject": "physics",
+    "topic": "Optical Instruments",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about a compound microscope is NOT correct?",
+    "options": [
+      "Its magnifying power is roughly the product of the magnifications of its objective and its eyepiece.",
+      "Using an objective of longer focal length raises its magnifying power.",
+      "Its objective forms a real, inverted and enlarged image.",
+      "Its final image is inverted with respect to the object."
+    ],
+    "answer": 1,
+    "explanation": "The magnification of the objective is about $\\frac{L}{f_o}$, so a longer $f_o$ lowers the magnifying power. The other three statements are true."
+  },
+  {
+    "subject": "physics",
+    "topic": "Wave Optics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which statement about wavefronts is correct?",
+    "options": [
+      "A wavefront is a surface on which the vibrations are all in different phases.",
+      "Every point on a wavefront acts as a source of secondary wavelets.",
+      "Rays are drawn parallel to the wavefront.",
+      "A point source very far away gives spherical wavefronts of small radius."
+    ],
+    "answer": 1,
+    "explanation": "This is Huygens' principle. A wavefront joins points in the same phase, rays are at right angles to it, and a distant source gives almost plane wavefronts."
+  },
+  {
+    "subject": "physics",
+    "topic": "Wave Optics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about the fringes in Young's double-slit experiment is correct?",
+    "options": [
+      "The central fringe is dark, because the two paths to it are equal.",
+      "Using blue light in place of red light gives wider fringes.",
+      "Halving the distance from the slits to the screen doubles the fringe width.",
+      "Halving the distance between the slits doubles the fringe width."
+    ],
+    "answer": 3,
+    "explanation": "$\\beta = \\frac{\\lambda D}{d}$, so halving $d$ doubles $\\beta$ while halving $D$ halves it, and blue light with smaller $\\lambda$ gives narrower fringes. Equal paths give a bright central fringe."
+  },
+  {
+    "subject": "physics",
+    "topic": "Wave Optics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In a double-slit experiment, light of wavelength 600 nm falls on slits 0.3 mm apart, and the screen is 1.5 m away. Which statement is correct?",
+    "options": [
+      "The fringe width is 3 mm, and the third bright fringe lies 7.5 mm from the centre.",
+      "The fringe width is 3 mm, and it becomes 4 mm when the apparatus is put in water of index $\\frac{4}{3}$.",
+      "The fringe width is 3 mm, and it does not change in water, because the slits are unchanged.",
+      "The fringe width is 3 mm, and it becomes 2.25 mm when the apparatus is put in water of index $\\frac{4}{3}$."
+    ],
+    "answer": 3,
+    "explanation": "$\\beta = \\frac{\\lambda D}{d} = \\frac{600 \\times 10^{-9} \\times 1.5}{0.3 \\times 10^{-3}} = 3$ mm. In water $\\lambda$ becomes $\\frac{\\lambda}{n}$, so $\\beta = \\frac{3}{4/3} = 2.25$ mm; the third bright fringe is at $3\\beta = 9$ mm."
+  },
+  {
+    "subject": "physics",
+    "topic": "Wave Optics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about coherent sources of light is correct?",
+    "options": [
+      "Two separate sodium lamps of the same frequency are coherent sources.",
+      "Coherent sources must have the same amplitude.",
+      "Two sources are coherent if they keep a constant phase difference.",
+      "Interference fringes can be seen with incoherent sources if the screen is far enough away."
+    ],
+    "answer": 2,
+    "explanation": "Coherence means a fixed phase relation; independent lamps change phase randomly, so their fringes shift too fast to see whatever the screen distance. Equal amplitudes only make the dark fringes darker."
+  },
+  {
+    "subject": "physics",
+    "topic": "Wave Optics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about diffraction at a single slit is correct?",
+    "options": [
+      "Narrowing the slit makes the central bright band wider.",
+      "The central bright band is as wide as each of the side bands.",
+      "The side bright bands are as bright as the central band.",
+      "Narrowing the slit makes the central bright band narrower."
+    ],
+    "answer": 0,
+    "explanation": "The first minima are at $\\sin\\theta = \\frac{\\lambda}{a}$, so a smaller $a$ spreads the pattern. The central band is twice as wide as the side bands and much brighter than them."
+  },
+  {
+    "subject": "physics",
+    "topic": "Wave Optics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Light of wavelength 500 nm falls normally on a slit 0.1 mm wide, and the diffraction pattern is seen on a screen 2 m away. Which statement is correct?",
+    "options": [
+      "The central bright band is 20 mm wide.",
+      "The first minimum lies 5 mm from the centre of the pattern.",
+      "The central bright band is 10 mm wide.",
+      "A slit 0.2 mm wide would make the central bright band 40 mm wide."
+    ],
+    "answer": 0,
+    "explanation": "The first minimum is at $\\frac{\\lambda D}{a} = \\frac{500 \\times 10^{-9} \\times 2}{0.1 \\times 10^{-3}} = 10$ mm from the centre, so the central band is 20 mm wide. A wider slit narrows the band, to 10 mm for 0.2 mm."
+  },
+  {
+    "subject": "physics",
+    "topic": "Wave Optics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about polarisation of light is correct?",
+    "options": [
+      "Unpolarised light passing through one ideal polaroid keeps its full intensity.",
+      "Two polaroids with their axes parallel block all the light.",
+      "Sound waves in air can be polarised.",
+      "Polarisation shows that light is a transverse wave."
+    ],
+    "answer": 3,
+    "explanation": "Only transverse waves have a direction of vibration to select, so sound in air cannot be polarised. One polaroid passes half the intensity of unpolarised light, and parallel polaroids then pass that half on."
+  },
+  {
+    "subject": "physics",
+    "topic": "Wave Optics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Which statement about polarised light is correct?",
+    "options": [
+      "Light reflected from glass of index $\\sqrt{3}$ is completely polarised when the angle of incidence is 30°.",
+      "Light reflected from glass of index $\\sqrt{3}$ is completely polarised when the angle of incidence is 60°.",
+      "At the polarising angle, the reflected and refracted rays travel parallel to each other.",
+      "Unpolarised light of intensity $I$ passing through two polaroids with axes at 60° comes out with intensity $\\frac{I}{4}$."
+    ],
+    "answer": 1,
+    "explanation": "Brewster's law: $\\tan i_p = \\sqrt{3}$ gives $i_p = 60°$, and the reflected and refracted rays are then at right angles. Through two polaroids, $\\frac{I}{2}\\cos^2 60° = \\frac{I}{8}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Wave Optics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about interference of waves is correct?",
+    "options": [
+      "Two waves of intensity $I$ each meeting in phase give an intensity of $2I$.",
+      "Energy is shared out again: less reaches the dark fringes and more the bright ones, the total being conserved.",
+      "Interference happens only with light, not with sound.",
+      "Energy is destroyed at the dark fringes."
+    ],
+    "answer": 1,
+    "explanation": "Interference only redistributes energy. Amplitudes add, so two in-phase waves of amplitude $A$ give $2A$ and intensity $4I$, balanced by zero at the dark fringes; sound waves interfere too."
+  },
+  {
+    "subject": "physics",
+    "topic": "Wave Optics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which statement about diffraction is NOT correct?",
+    "options": [
+      "Sound bends round buildings far more easily than light, because its wavelength is much longer.",
+      "Diffraction is noticeable only when the obstacle is much larger than the wavelength.",
+      "Diffraction of light can be seen by looking at a lamp through a narrow slit.",
+      "Diffraction is the spreading of waves round obstacles and edges."
+    ],
+    "answer": 1,
+    "explanation": "Diffraction is marked when the opening or obstacle is comparable with the wavelength, and becomes slight when it is much larger. The other three statements are true."
+  }
+]

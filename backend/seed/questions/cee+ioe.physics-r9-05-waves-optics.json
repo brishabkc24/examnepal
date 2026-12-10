@@ -1,0 +1,1442 @@
+[
+  {
+    "subject": "physics",
+    "topic": "Wave Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A string of linear mass density 5 g/m runs horizontally over a smooth pulley, and a 2 kg block hangs at rest from its end. A vibrator drives the horizontal part at 100 Hz. Taking $g = 10$ m/s², the wavelength of the transverse waves on the string is about",
+    "options": [
+      "0.02 m",
+      "6.3 m",
+      "0.20 m",
+      "0.63 m"
+    ],
+    "answer": 3,
+    "explanation": "The tension equals the block's weight, $T = mg = 20$ N, so $v = \\sqrt{\\frac{T}{\\mu}} = \\sqrt{\\frac{20}{0.005}} = 63.2$ m/s and $\\lambda = \\frac{v}{f} = 0.63$ m."
+  },
+  {
+    "subject": "physics",
+    "topic": "Wave Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A uniform rope 10 m long hangs freely from a hook. A small transverse jerk is given at its lower end. Taking $g = 10$ m/s², the time the pulse takes to reach the hook is",
+    "options": [
+      "1 s",
+      "2 s",
+      "4 s",
+      "1.41 s"
+    ],
+    "answer": 1,
+    "explanation": "At height $y$ above the free end the tension supports the rope below it, $T = \\mu g y$, so $v = \\sqrt{gy}$. Then $t = \\int_0^L \\frac{dy}{\\sqrt{gy}} = 2\\sqrt{\\frac{L}{g}} = 2\\sqrt{1} = 2$ s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Wave Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A steel wire is fixed just taut, with no tension, between two rigid walls. The wire is then cooled by 20 °C while the walls do not move. Taking $Y = 2 \\times 10^{11}$ Pa, $\\alpha = 1.2 \\times 10^{-5}$ per °C and density 8000 kg/m³ for steel, the speed of transverse waves on the cooled wire is about",
+    "options": [
+      "77 m/s",
+      "5000 m/s",
+      "55 m/s",
+      "155 m/s"
+    ],
+    "answer": 0,
+    "explanation": "The wire cannot shrink, so a thermal stress $Y\\alpha\\Delta\\theta = 2 \\times 10^{11} \\times 1.2 \\times 10^{-5} \\times 20 = 4.8 \\times 10^7$ Pa appears. With $\\frac{T}{\\mu} = \\frac{\\text{stress}}{\\rho}$, $v = \\sqrt{\\frac{4.8 \\times 10^7}{8000}} = \\sqrt{6000} \\approx 77$ m/s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Wave Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A sinusoidal wave of frequency 50 Hz and amplitude 2 mm travels at 20 m/s along a string of linear mass density 0.01 kg/m. The average power carried along the string is about",
+    "options": [
+      "20 mW",
+      "39 mW",
+      "79 mW",
+      "3.9 mW"
+    ],
+    "answer": 1,
+    "explanation": "$P = 2\\pi^2 f^2 A^2 \\mu v = 2\\pi^2 \\times 50^2 \\times (2 \\times 10^{-3})^2 \\times 0.01 \\times 20 \\approx 0.039$ W, i.e. about 39 mW."
+  },
+  {
+    "subject": "physics",
+    "topic": "Wave Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A wave on a string is $y = 0.05 \\sin(20\\pi t - 0.5\\pi x)$, with $x$ and $y$ in metres and $t$ in seconds. The ratio of the greatest speed of a particle of the string to the speed of the wave is about",
+    "options": [
+      "0.025",
+      "12.7",
+      "0.079",
+      "0.785"
+    ],
+    "answer": 2,
+    "explanation": "Greatest particle speed $A\\omega = 0.05 \\times 20\\pi = \\pi$ m/s and wave speed $\\frac{\\omega}{k} = \\frac{20\\pi}{0.5\\pi} = 40$ m/s, so the ratio is $\\frac{\\pi}{40} = kA \\approx 0.079$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Wave Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A bead of mass 2 g is fixed to a string along which the wave $y = 0.02 \\sin(100t - 5x)$ travels, with $x$ and $y$ in metres and $t$ in seconds. The greatest net force acting on the bead is",
+    "options": [
+      "0.4 N",
+      "0.04 N",
+      "400 N",
+      "0.004 N"
+    ],
+    "answer": 0,
+    "explanation": "Each point of the string moves in SHM, so the greatest acceleration is $A\\omega^2 = 0.02 \\times 100^2 = 200$ m/s² and the greatest force is $ma = 0.002 \\times 200 = 0.4$ N."
+  },
+  {
+    "subject": "physics",
+    "topic": "Wave Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A 4 kg block rests on a smooth plane inclined at 30° to the horizontal, held by a string parallel to the plane and tied at the top. The string has a linear mass density of 0.02 kg/m. Taking $g = 10$ m/s², a transverse pulse travels along the string at about",
+    "options": [
+      "41.6 m/s",
+      "44.7 m/s",
+      "31.6 m/s",
+      "22.4 m/s"
+    ],
+    "answer": 2,
+    "explanation": "Along the smooth plane the string must balance $mg\\sin 30° = 4 \\times 10 \\times 0.5 = 20$ N, so $v = \\sqrt{\\frac{20}{0.02}} = \\sqrt{1000} \\approx 31.6$ m/s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Wave Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A heavy ball hangs by a light string from the ceiling of a lift. With the lift at rest, a transverse pulse takes 0.100 s to run from the ball up to the ceiling. When the lift accelerates upwards at 2 m/s² ($g = 10$ m/s²), the same pulse takes about",
+    "options": [
+      "0.100 s",
+      "0.110 s",
+      "0.083 s",
+      "0.091 s"
+    ],
+    "answer": 3,
+    "explanation": "The tension becomes $m(g + a) = 1.2\\,mg$, so the wave speed rises by $\\sqrt{1.2}$ and the time becomes $\\frac{0.100}{\\sqrt{1.2}} \\approx 0.091$ s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Wave Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "An aluminium rod 1.5 m long is struck sharply at one end along its length. Taking Young's modulus $7 \times 10^{10}$ Pa and density 2800 kg/m³ for aluminium, the compression pulse returns to the struck end after reflecting from the far end in",
+    "options": [
+      "1.2 ms",
+      "0.6 ms",
+      "8.8 ms",
+      "0.3 ms"
+    ],
+    "answer": 1,
+    "explanation": "$v = \\sqrt{\\frac{Y}{\\rho}} = \\sqrt{\\frac{7 \\times 10^{10}}{2800}} = 5000$ m/s, and the pulse travels $2 \\times 1.5 = 3$ m, taking $\\frac{3}{5000} = 6 \\times 10^{-4}$ s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Wave Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Two waves of the same frequency and the same amplitude $A$ travel together along a string with a phase difference of 120°. Adding them like two vectors, the amplitude of the resultant wave is",
+    "options": [
+      "$\\frac{A}{2}$",
+      "$2A$",
+      "$A$",
+      "$\\sqrt{3}A$"
+    ],
+    "answer": 2,
+    "explanation": "$A_R = \\sqrt{A^2 + A^2 + 2A^2\\cos 120°} = \\sqrt{2A^2 - A^2} = A$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Wave Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A 3 kg stone of volume $1 \\times 10^{-3}$ m³ hangs from a vertical wire that a vibrator drives at a fixed frequency. The stone is then lowered so that it hangs fully under water (density 1000 kg/m³). The wavelength of the transverse waves on the wire becomes about what fraction of its earlier value?",
+    "options": [
+      "0.82",
+      "1.22",
+      "0.67",
+      "0.33"
+    ],
+    "answer": 0,
+    "explanation": "The upthrust equals the weight of 1 kg of water, so the tension falls from $3g$ to $2g$. For a fixed frequency $\\lambda \\propto v \\propto \\sqrt{T}$, giving $\\sqrt{\\frac{2}{3}} \\approx 0.82$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Stationary Waves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A sonometer wire, stretched by a solid load hanging from it, vibrates in its fundamental mode at 300 Hz. When the load hangs fully immersed in water, the fundamental falls to 260 Hz. The relative density of the load is about",
+    "options": [
+      "4.0",
+      "1.3",
+      "7.5",
+      "3.0"
+    ],
+    "answer": 0,
+    "explanation": "$f \\propto \\sqrt{T}$, so $\\frac{T_w}{T_a} = \\left(\\frac{260}{300}\\right)^2 = 0.751$. The loss $1 - 0.751 = 0.249$ of the weight is the upthrust, so the relative density is $\\frac{1}{0.249} \\approx 4.0$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Stationary Waves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A steel wire 0.5 m long between two clamps is stretched so that its strain is 0.1 %. Taking $Y = 2 \\times 10^{11}$ Pa and density 8000 kg/m³, its fundamental frequency is about",
+    "options": [
+      "5000 Hz",
+      "158 Hz",
+      "316 Hz",
+      "79 Hz"
+    ],
+    "answer": 1,
+    "explanation": "Stress $= Y \\times \\text{strain} = 2 \\times 10^8$ Pa and $v = \\sqrt{\\frac{\\text{stress}}{\\rho}} = \\sqrt{25000} = 158$ m/s, so $f = \\frac{v}{2L} = \\frac{158}{1} \\approx 158$ Hz."
+  },
+  {
+    "subject": "physics",
+    "topic": "Stationary Waves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A sonometer wire 0.6 m long, of linear mass density $1 \\times 10^{-3}$ kg/m, carries a 50 Hz alternating current and passes between the poles of a horseshoe magnet placed at its middle. The wire vibrates strongly in its fundamental mode. The tension in the wire is",
+    "options": [
+      "7.2 N",
+      "3.6 N",
+      "0.9 N",
+      "14.4 N"
+    ],
+    "answer": 1,
+    "explanation": "The force $BIl$ on the wire reverses with the current, so the wire is driven at 50 Hz. In the fundamental $v = 2Lf = 2 \\times 0.6 \\times 50 = 60$ m/s, and $T = \\mu v^2 = 10^{-3} \\times 3600 = 3.6$ N."
+  },
+  {
+    "subject": "physics",
+    "topic": "Stationary Waves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A pipe closed at one end has a fundamental frequency of 250 Hz when the air in it is at 27 °C. Neglecting the expansion of the pipe, its fundamental when the air is heated to 127 °C is about",
+    "options": [
+      "289 Hz",
+      "542 Hz",
+      "333 Hz",
+      "217 Hz"
+    ],
+    "answer": 0,
+    "explanation": "$v \\propto \\sqrt{T}$ in kelvin, so $f = 250\\sqrt{\\frac{400}{300}} \\approx 289$ Hz."
+  },
+  {
+    "subject": "physics",
+    "topic": "Stationary Waves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "An open organ pipe has a fundamental of 300 Hz when filled with air (molar mass 29 g/mol). It is filled instead with hydrogen (molar mass 2 g/mol) at the same temperature and pressure. Treating both as diatomic gases, its fundamental becomes about",
+    "options": [
+      "600 Hz",
+      "1142 Hz",
+      "79 Hz",
+      "4350 Hz"
+    ],
+    "answer": 1,
+    "explanation": "$v = \\sqrt{\\frac{\\gamma RT}{M}}$ with the same $\\gamma$ and $T$, so $f \\propto \\frac{1}{\\sqrt{M}}$ and $f = 300\\sqrt{\\frac{29}{2}} \\approx 1142$ Hz."
+  },
+  {
+    "subject": "physics",
+    "topic": "Stationary Waves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Two wires of the same metal and the same length are stretched with equal tension. The radius of the first is half that of the second. The ratio of the fundamental frequency of the first to that of the second is",
+    "options": [
+      "2 : 1",
+      "4 : 1",
+      "1 : 4",
+      "1 : 2"
+    ],
+    "answer": 0,
+    "explanation": "$\\mu = \\rho\\pi r^2$, so $f = \\frac{1}{2L}\\sqrt{\\frac{T}{\\rho\\pi r^2}} \\propto \\frac{1}{r}$; halving the radius doubles the frequency."
+  },
+  {
+    "subject": "physics",
+    "topic": "Stationary Waves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In a resonance-tube experiment with a 500 Hz tuning fork, the first two resonances occur at air-column lengths of 16.0 cm and 50.0 cm. If sound travels at 331 m/s in air at 0 °C, the temperature of the air in the tube is about",
+    "options": [
+      "30 °C",
+      "5 °C",
+      "27 °C",
+      "15 °C"
+    ],
+    "answer": 3,
+    "explanation": "$v = 2f(l_2 - l_1) = 2 \\times 500 \\times 0.34 = 340$ m/s. Since $v \\propto \\sqrt{T}$, $T = 273\\left(\\frac{340}{331}\\right)^2 \\approx 288$ K, about 15 °C."
+  },
+  {
+    "subject": "physics",
+    "topic": "Stationary Waves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In a Kundt's tube, an aluminium rod 0.8 m long clamped at its middle is set into longitudinal vibration in its fundamental mode, and the dust heaps in the air column are 5.0 cm apart. Taking the speed of sound in air as 340 m/s and the density of aluminium as 2700 kg/m³, Young's modulus of aluminium comes out as about",
+    "options": [
+      "$2.0 \\times 10^{10}$ Pa",
+      "$1.5 \\times 10^{7}$ Pa",
+      "$8.0 \\times 10^{10}$ Pa",
+      "$3.2 \\times 10^{11}$ Pa"
+    ],
+    "answer": 2,
+    "explanation": "Heaps are $\\frac{\\lambda}{2}$ apart, so $f = \\frac{340}{0.10} = 3400$ Hz. The rod has free ends and a middle node, so $\\lambda_{rod} = 2L = 1.6$ m, $v = 5440$ m/s and $Y = \\rho v^2 = 2700 \\times 5440^2 \\approx 8.0 \\times 10^{10}$ Pa."
+  },
+  {
+    "subject": "physics",
+    "topic": "Stationary Waves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Two identical steel wires are each fixed between rigid supports under a stress of $1.2 \\times 10^8$ Pa, and both have a fundamental of 400 Hz. One wire is warmed by 5 °C while its supports stay fixed. Taking $Y = 2 \\times 10^{11}$ Pa and $\\alpha = 1.2 \\times 10^{-5}$ per °C, the two wires sounded together now give about",
+    "options": [
+      "2 beats per second",
+      "10 beats per second",
+      "21 beats per second",
+      "40 beats per second"
+    ],
+    "answer": 2,
+    "explanation": "Warming lowers the stress by $Y\\alpha\\Delta\\theta = 1.2 \\times 10^7$ Pa, i.e. to 0.9 of its value. Then $f = 400\\sqrt{0.9} \\approx 379.5$ Hz, so the beat frequency is about 21 per second."
+  },
+  {
+    "subject": "physics",
+    "topic": "Stationary Waves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A stationary wave on a string is $y = 0.04 \\sin(5\\pi x) \\cos(200\\pi t)$, with $x$ and $y$ in metres and $t$ in seconds. A bead of mass 1 g is fixed to the string at an antinode. The greatest kinetic energy of the bead is about",
+    "options": [
+      "0.32 J",
+      "0.63 J",
+      "0.16 J",
+      "0.079 J"
+    ],
+    "answer": 0,
+    "explanation": "At an antinode the bead moves in SHM of amplitude 0.04 m, so its greatest speed is $0.04 \\times 200\\pi \\approx 25.1$ m/s and $K = \\frac{1}{2} \\times 0.001 \\times 25.1^2 \\approx 0.32$ J."
+  },
+  {
+    "subject": "physics",
+    "topic": "Stationary Waves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A load hanging from a sonometer wire stretches the wire by 1 mm. Ignoring the small changes in the wire's length and thickness, to double the wire's fundamental frequency the load must be changed so that the extension becomes",
+    "options": [
+      "4 mm",
+      "2 mm",
+      "8 mm",
+      "1.41 mm"
+    ],
+    "answer": 0,
+    "explanation": "$f \\propto \\sqrt{T}$, so doubling $f$ needs four times the tension; by Hooke's law the extension is also four times, 4 mm."
+  },
+  {
+    "subject": "physics",
+    "topic": "Sound",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A police car starts from rest beside a straight road and accelerates uniformly at 4 m/s² towards a person standing on the road. Its siren emits 680 Hz. Taking the speed of sound as 340 m/s, the frequency the person hears from sound emitted 5 s after the start is",
+    "options": [
+      "722.5 Hz",
+      "680 Hz",
+      "640 Hz",
+      "720 Hz"
+    ],
+    "answer": 0,
+    "explanation": "After 5 s the car's speed is $4 \\times 5 = 20$ m/s. For a source approaching a still listener, $f' = 680 \\times \\frac{340}{340 - 20} = 722.5$ Hz."
+  },
+  {
+    "subject": "physics",
+    "topic": "Sound",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A small whistle of frequency 640 Hz is fixed on the rim of a disc of radius 0.5 m spinning at 40 rad/s. A listener stands far away in the plane of the disc. Taking the speed of sound as 340 m/s, the highest frequency the listener hears is",
+    "options": [
+      "678 Hz",
+      "680 Hz",
+      "604 Hz",
+      "640 Hz"
+    ],
+    "answer": 1,
+    "explanation": "The rim speed is $\\omega r = 40 \\times 0.5 = 20$ m/s. When the whistle moves straight towards the listener, $f = 640 \\times \\frac{340}{340 - 20} = 680$ Hz."
+  },
+  {
+    "subject": "physics",
+    "topic": "Sound",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A car moves at 20 m/s straight towards a large wall, sounding a 500 Hz horn. Taking the speed of sound as 340 m/s, the driver hears the horn directly and also its echo from the wall. The number of beats per second the driver hears is",
+    "options": [
+      "62.5",
+      "29.4",
+      "58.8",
+      "31.3"
+    ],
+    "answer": 0,
+    "explanation": "The echo reaching the moving driver has $f = 500 \\times \\frac{340 + 20}{340 - 20} = 562.5$ Hz, while the horn itself is heard at 500 Hz, so there are $62.5$ beats per second."
+  },
+  {
+    "subject": "physics",
+    "topic": "Sound",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The speed of sound in air at 27 °C is 347 m/s. If the pressure of the air is doubled while its temperature stays 27 °C, the speed of sound becomes",
+    "options": [
+      "245 m/s",
+      "694 m/s",
+      "491 m/s",
+      "347 m/s"
+    ],
+    "answer": 3,
+    "explanation": "$v = \\sqrt{\\frac{\\gamma P}{\\rho}}$; at fixed temperature $\\frac{P}{\\rho}$ stays the same by Boyle's law, so the speed is unchanged."
+  },
+  {
+    "subject": "physics",
+    "topic": "Sound",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For a diatomic ideal gas ($\\gamma = 1.4$) at a given temperature, the ratio of the speed of sound in it to the root-mean-square speed of its molecules is about",
+    "options": [
+      "0.68",
+      "1.46",
+      "0.84",
+      "0.47"
+    ],
+    "answer": 0,
+    "explanation": "$v_s = \\sqrt{\\frac{\\gamma RT}{M}}$ and $v_{rms} = \\sqrt{\\frac{3RT}{M}}$, so the ratio is $\\sqrt{\\frac{\\gamma}{3}} = \\sqrt{0.467} \\approx 0.68$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Sound",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A small source radiates sound uniformly in all directions with a power of $0.04\\pi$ W. Taking the threshold intensity as $10^{-12}$ W/m², the sound level 10 m from the source is",
+    "options": [
+      "40 dB",
+      "90 dB",
+      "80 dB",
+      "160 dB"
+    ],
+    "answer": 2,
+    "explanation": "$I = \\frac{P}{4\\pi r^2} = \\frac{0.04\\pi}{4\\pi \\times 100} = 10^{-4}$ W/m², so $L = 10\\log\\frac{10^{-4}}{10^{-12}} = 80$ dB."
+  },
+  {
+    "subject": "physics",
+    "topic": "Sound",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Sound of level 60 dB falls normally on an eardrum of area 0.5 cm² for one minute. Taking the threshold intensity as $10^{-12}$ W/m², the sound energy received by the eardrum is",
+    "options": [
+      "$5.0 \\times 10^{-11}$ J",
+      "$3.0 \\times 10^{-6}$ J",
+      "$3.0 \\times 10^{-7}$ J",
+      "$3.0 \\times 10^{-9}$ J"
+    ],
+    "answer": 3,
+    "explanation": "60 dB means $I = 10^{-12} \\times 10^6 = 10^{-6}$ W/m², so $E = IAt = 10^{-6} \\times 0.5 \\times 10^{-4} \\times 60 = 3.0 \\times 10^{-9}$ J."
+  },
+  {
+    "subject": "physics",
+    "topic": "Sound",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A car moving at 20 m/s straight towards a cliff sounds its horn and the driver hears the echo 4 s later. Taking the speed of sound as 340 m/s, the car's distance from the cliff when the horn was sounded was",
+    "options": [
+      "720 m",
+      "760 m",
+      "640 m",
+      "680 m"
+    ],
+    "answer": 0,
+    "explanation": "In 4 s the sound travels $340 \\times 4 = 1360$ m and the car $20 \\times 4 = 80$ m; together they cover twice the starting distance, so $d = \\frac{1360 + 80}{2} = 720$ m."
+  },
+  {
+    "subject": "physics",
+    "topic": "Sound",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A steel rail 1000 m long is struck at one end. A listener at the other end hears the sound through the rail and then through the air. Taking $Y = 2 \\times 10^{11}$ Pa and density 8000 kg/m³ for steel and 340 m/s for air, the time between the two sounds is about",
+    "options": [
+      "3.14 s",
+      "2.94 s",
+      "0.20 s",
+      "2.74 s"
+    ],
+    "answer": 3,
+    "explanation": "In steel $v = \\sqrt{\\frac{2 \\times 10^{11}}{8000}} = 5000$ m/s, taking 0.20 s; in air $\\frac{1000}{340} = 2.94$ s. The gap is $2.94 - 0.20 \\approx 2.74$ s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Sound",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A buzzer sounding 400 Hz is released from rest at the top of a tall tower and falls freely, while a listener stays at the top. Taking $g = 10$ m/s² and the speed of sound as 340 m/s, the sound emitted 1 s after release reaches the listener with a frequency of about",
+    "options": [
+      "378 Hz",
+      "389 Hz",
+      "412 Hz",
+      "400 Hz"
+    ],
+    "answer": 1,
+    "explanation": "After 1 s the buzzer moves away at $gt = 10$ m/s, so $f' = 400 \\times \\frac{340}{340 + 10} \\approx 389$ Hz."
+  },
+  {
+    "subject": "physics",
+    "topic": "Sound",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The bulk modulus of water is $2.25 \\times 10^9$ Pa and its density 1000 kg/m³. The wavelength in water of a 3 kHz sound is",
+    "options": [
+      "2.0 m",
+      "0.5 m",
+      "0.11 m",
+      "15.8 m"
+    ],
+    "answer": 1,
+    "explanation": "$v = \\sqrt{\\frac{B}{\\rho}} = \\sqrt{2.25 \\times 10^6} = 1500$ m/s, so $\\lambda = \\frac{1500}{3000} = 0.5$ m."
+  },
+  {
+    "subject": "physics",
+    "topic": "Sound",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A source of 500 Hz and a listener are both at rest, and a steady wind of 20 m/s blows from the source towards the listener. Taking the speed of sound in still air as 340 m/s, the frequency heard is",
+    "options": [
+      "529 Hz",
+      "471 Hz",
+      "531 Hz",
+      "500 Hz"
+    ],
+    "answer": 3,
+    "explanation": "The wind adds 20 m/s to the speed of the sound and also to every term of the Doppler formula: $f' = 500 \\times \\frac{340 + 20}{340 + 20} = 500$ Hz. With no relative motion, no change in frequency occurs."
+  },
+  {
+    "subject": "physics",
+    "topic": "Reflection and Mirrors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A plane mirror turns about a vertical axis at 2 rad/s. A narrow horizontal beam reflected from it sweeps across a wall 3 m away. At the instant the reflected beam meets the wall at right angles, the light spot moves along the wall at",
+    "options": [
+      "24 m/s",
+      "6 m/s",
+      "3 m/s",
+      "12 m/s"
+    ],
+    "answer": 3,
+    "explanation": "When the mirror turns through $\\theta$ the reflected ray turns through $2\\theta$, so the beam turns at 4 rad/s and the spot moves at $4 \\times 3 = 12$ m/s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Reflection and Mirrors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A small object on the axis of a concave mirror of focal length 20 cm is 30 cm from the mirror and moving towards it at 2 cm/s. At that instant its image moves",
+    "options": [
+      "8 cm/s, away from the mirror",
+      "8 cm/s, towards the mirror",
+      "4 cm/s, away from the mirror",
+      "0.5 cm/s, away from the mirror"
+    ],
+    "answer": 0,
+    "explanation": "$\\frac{1}{v} = -\\frac{1}{20} + \\frac{1}{30}$ gives $v = -60$ cm. Differentiating the mirror formula, image speed $= \\frac{v^2}{u^2} \\times 2 = 4 \\times 2 = 8$ cm/s; as the object nears F the image runs out towards infinity, away from the mirror."
+  },
+  {
+    "subject": "physics",
+    "topic": "Reflection and Mirrors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A concave solar cooker has an aperture of area 0.5 m² facing sunlight of intensity 1000 W/m². If all this energy is absorbed by 1 kg of water at its focus (specific heat 4200 J kg⁻¹ K⁻¹), the water's temperature rises in one minute by about",
+    "options": [
+      "14.3 K",
+      "7.1 K",
+      "3.6 K",
+      "0.12 K"
+    ],
+    "answer": 1,
+    "explanation": "Power collected $= 1000 \\times 0.5 = 500$ W, so in 60 s the water gets 30000 J and $\\Delta T = \\frac{30000}{1 \\times 4200} \\approx 7.1$ K."
+  },
+  {
+    "subject": "physics",
+    "topic": "Reflection and Mirrors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A plane mirror moves at 3 m/s straight towards a person standing still in front of it. The speed of the person's image relative to the person is",
+    "options": [
+      "1.5 m/s",
+      "0",
+      "3 m/s",
+      "6 m/s"
+    ],
+    "answer": 3,
+    "explanation": "The image is as far behind the mirror as the person is in front, so the person-to-image distance is twice the person-to-mirror distance and shrinks at $2 \\times 3 = 6$ m/s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Reflection and Mirrors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A concave mirror of radius of curvature 40 cm, lying face up, is filled with a thin layer of water of refractive index $\\frac{4}{3}$. The water-filled mirror behaves as a concave mirror of focal length",
+    "options": [
+      "30 cm",
+      "26.7 cm",
+      "20 cm",
+      "15 cm"
+    ],
+    "answer": 3,
+    "explanation": "Light passes through the thin water lens, reflects and passes back, so the focal length becomes $\\frac{R}{2n} = \\frac{40}{2 \\times \\frac{4}{3}} = 15$ cm."
+  },
+  {
+    "subject": "physics",
+    "topic": "Reflection and Mirrors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A small object performs simple harmonic motion of amplitude 2 cm and angular frequency 5 rad/s along a line at right angles to a plane mirror. The greatest speed of its image relative to the object is",
+    "options": [
+      "0",
+      "10 cm/s",
+      "20 cm/s",
+      "40 cm/s"
+    ],
+    "answer": 2,
+    "explanation": "The image moves with the same speed in the opposite direction, so the relative speed is twice the object's speed; the greatest value is $2A\\omega = 2 \\times 2 \\times 5 = 20$ cm/s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Reflection and Mirrors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A small bead slides along the axis of a concave mirror of focal length 10 cm, from 40 cm to 20 cm in front of the mirror, in 2 s. The average speed of its image over this time is about",
+    "options": [
+      "1.7 cm/s",
+      "10 cm/s",
+      "3.3 cm/s",
+      "6.7 cm/s"
+    ],
+    "answer": 2,
+    "explanation": "At $u = -40$ cm, $\\frac{1}{v} = -\\frac{1}{10} + \\frac{1}{40}$ gives $v = -13.3$ cm; at $u = -20$ cm the image is at $-20$ cm. The image moves $6.7$ cm in 2 s, about 3.3 cm/s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Reflection and Mirrors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A concave mirror of radius of curvature 40 cm is made of a metal of linear expansivity $2 \\times 10^{-5}$ per K. If the whole mirror is heated uniformly by 100 K, its focal length increases by about",
+    "options": [
+      "0.2 mm",
+      "0.8 mm",
+      "4 mm",
+      "0.4 mm"
+    ],
+    "answer": 3,
+    "explanation": "Uniform expansion scales every length, so $\\Delta R = 40 \\times 2 \\times 10^{-5} \\times 100 = 0.08$ cm $= 0.8$ mm, and $\\Delta f = \\frac{\\Delta R}{2} = 0.4$ mm."
+  },
+  {
+    "subject": "physics",
+    "topic": "Reflection and Mirrors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A person 1.80 m tall, whose eyes are 10 cm below the top of the head, wants to see the full body in a vertical plane mirror. The shortest mirror that works, and the height of its top edge above the floor, are",
+    "options": [
+      "0.85 m, with its top edge 1.75 m above the floor",
+      "1.80 m, with its top edge 1.80 m above the floor",
+      "0.90 m, with its top edge 1.80 m above the floor",
+      "0.90 m, with its top edge 1.75 m above the floor"
+    ],
+    "answer": 3,
+    "explanation": "By the law of reflection the top edge must be halfway between the eyes (1.70 m) and the head top (1.80 m), at 1.75 m, and the bottom edge halfway between eyes and feet, at 0.85 m; the length is 0.90 m."
+  },
+  {
+    "subject": "physics",
+    "topic": "Reflection and Mirrors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A concave mirror has a focal length of 20 cm in air. When the mirror is placed under water of refractive index $\\frac{4}{3}$, its focal length becomes",
+    "options": [
+      "20 cm",
+      "26.7 cm",
+      "80 cm",
+      "15 cm"
+    ],
+    "answer": 0,
+    "explanation": "Reflection does not depend on the medium, and $f = \\frac{R}{2}$ depends only on the mirror's shape, so it stays 20 cm."
+  },
+  {
+    "subject": "physics",
+    "topic": "Reflection and Mirrors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A particle 30 cm in front of a concave mirror of focal length 20 cm moves at 3 cm/s round a small circle centred on the principal axis, in a plane at right angles to the axis. The image of the particle moves round a circle with a speed of",
+    "options": [
+      "3 cm/s",
+      "1.5 cm/s",
+      "12 cm/s",
+      "6 cm/s"
+    ],
+    "answer": 3,
+    "explanation": "$\\frac{1}{v} = -\\frac{1}{20} + \\frac{1}{30}$ gives $v = -60$ cm, so the transverse magnification is $-\\frac{v}{u} = -2$. Sideways distances and speeds are doubled: $2 \\times 3 = 6$ cm/s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Refraction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A kingfisher dives vertically towards a pond at 9 m/s. A fish at rest directly below it, under the water surface, looks up at the bird. Taking the refractive index of water as $\\frac{4}{3}$, the bird appears to the fish to approach at",
+    "options": [
+      "6.75 m/s",
+      "21 m/s",
+      "12 m/s",
+      "9 m/s"
+    ],
+    "answer": 2,
+    "explanation": "Seen from water, a height $h$ above the surface appears as $nh$. The apparent height changes at $n \\times 9 = \\frac{4}{3} \\times 9 = 12$ m/s; the fish's own depth is fixed."
+  },
+  {
+    "subject": "physics",
+    "topic": "Refraction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Light crosses a glass slab 3 cm thick, of refractive index 1.5, at normal incidence. Taking $c = 3 \\times 10^8$ m/s, the extra time it takes compared with crossing the same thickness of vacuum is",
+    "options": [
+      "$1.5 \\times 10^{-10}$ s",
+      "$1 \\times 10^{-10}$ s",
+      "$5 \\times 10^{-11}$ s",
+      "$2.5 \\times 10^{-11}$ s"
+    ],
+    "answer": 2,
+    "explanation": "Extra time $= \\frac{(n - 1)t}{c} = \\frac{0.5 \\times 0.03}{3 \\times 10^8} = 5 \\times 10^{-11}$ s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Refraction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A small lamp lies at the bottom of a tank that is being filled with water (refractive index $\\frac{4}{3}$) so that the depth rises at 2 cm/s. The radius of the bright circle through which light leaves the water surface grows at about",
+    "options": [
+      "1.76 cm/s",
+      "2.27 cm/s",
+      "2.67 cm/s",
+      "1.50 cm/s"
+    ],
+    "answer": 1,
+    "explanation": "$r = h\\tan C$ with $\\sin C = \\frac{3}{4}$, so $\\tan C = \\frac{3}{\\sqrt{7}} = 1.134$ and $\\frac{dr}{dt} = 1.134 \\times 2 \\approx 2.27$ cm/s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Refraction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A non-magnetic transparent medium has a relative permittivity of 2.25 at optical frequencies. Taking $c = 3 \\times 10^8$ m/s, the speed of light in it is",
+    "options": [
+      "$6.75 \\times 10^8$ m/s",
+      "$1.33 \\times 10^8$ m/s",
+      "$2 \\times 10^8$ m/s",
+      "$3 \\times 10^8$ m/s"
+    ],
+    "answer": 2,
+    "explanation": "$n = \\sqrt{\\varepsilon_r\\mu_r} = \\sqrt{2.25 \\times 1} = 1.5$, so $v = \\frac{c}{n} = 2 \\times 10^8$ m/s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Refraction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A photon of wavelength 600 nm in vacuum enters glass of refractive index 1.5. Taking $hc = 1240$ eV nm, the energy of the photon inside the glass is about",
+    "options": [
+      "4.13 eV",
+      "2.07 eV",
+      "1.38 eV",
+      "3.10 eV"
+    ],
+    "answer": 1,
+    "explanation": "The frequency, and so the energy $E = hf$, does not change on refraction: $E = \\frac{1240}{600} \\approx 2.07$ eV, even though the wavelength in glass is 400 nm."
+  },
+  {
+    "subject": "physics",
+    "topic": "Refraction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A ray strikes a parallel-sided glass slab 6 cm thick, of refractive index $\\sqrt{3}$, at an angle of incidence of 60°. The sideways shift of the emerging ray is about",
+    "options": [
+      "1.73 cm",
+      "3.46 cm",
+      "3.00 cm",
+      "5.20 cm"
+    ],
+    "answer": 1,
+    "explanation": "$\\sin r = \\frac{\\sin 60°}{\\sqrt{3}} = \\frac{1}{2}$, so $r = 30°$. Shift $= \\frac{t\\sin(i - r)}{\\cos r} = \\frac{6 \\times 0.5}{0.866} \\approx 3.46$ cm."
+  },
+  {
+    "subject": "physics",
+    "topic": "Refraction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A ray passes symmetrically through an equilateral glass prism with a minimum deviation of 30°. Taking $c = 3 \\times 10^8$ m/s, the speed of light in the glass is about",
+    "options": [
+      "$2.45 \\times 10^8$ m/s",
+      "$4.24 \\times 10^8$ m/s",
+      "$2.12 \\times 10^8$ m/s",
+      "$1.50 \\times 10^8$ m/s"
+    ],
+    "answer": 2,
+    "explanation": "$n = \\frac{\\sin\\frac{A + \\delta}{2}}{\\sin\\frac{A}{2}} = \\frac{\\sin 45°}{\\sin 30°} = \\sqrt{2}$, so $v = \\frac{3 \\times 10^8}{\\sqrt{2}} \\approx 2.12 \\times 10^8$ m/s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Refraction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "An optical fibre 1 km long has a core of refractive index 1.50 and cladding of 1.44. Taking $c = 3 \\times 10^8$ m/s, the difference in travel time between a ray along the axis and a ray that just meets the critical angle at every reflection is about",
+    "options": [
+      "200 ns",
+      "208 ns",
+      "83 ns",
+      "5.0 μs"
+    ],
+    "answer": 1,
+    "explanation": "The axial ray takes $\\frac{n_1L}{c} = 5 \\times 10^{-6}$ s; the zig-zag ray's path is longer by the factor $\\frac{n_1}{n_2}$, so the difference is $5 \\times 10^{-6}\\left(\\frac{1.50}{1.44} - 1\\right) \\approx 2.08 \\times 10^{-7}$ s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Refraction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For a gas, $n - 1$ is proportional to its density. Air at 0 °C and 1 atm has a refractive index of 1.00029. At 0 °C and 2 atm its refractive index is about",
+    "options": [
+      "1.00116",
+      "1.00015",
+      "1.00058",
+      "1.00029"
+    ],
+    "answer": 2,
+    "explanation": "At fixed temperature the density is proportional to the pressure (Boyle's law), so $n - 1$ doubles to $0.00058$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Refraction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Looking straight down, a tank full of water (refractive index $\\frac{4}{3}$) appears to be 30 cm deep. Taking $g = 10$ m/s² and the density of water as 1000 kg/m³, the gauge pressure at the bottom of the tank is",
+    "options": [
+      "5333 Pa",
+      "3000 Pa",
+      "2250 Pa",
+      "4000 Pa"
+    ],
+    "answer": 3,
+    "explanation": "Real depth $= n \\times$ apparent depth $= \\frac{4}{3} \\times 30 = 40$ cm, so $p = \\rho g h = 1000 \\times 10 \\times 0.40 = 4000$ Pa."
+  },
+  {
+    "subject": "physics",
+    "topic": "Refraction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A small bead under water performs vertical simple harmonic motion of amplitude 3 cm and frequency 2 Hz. Seen from directly above, with the refractive index of water $\\frac{4}{3}$, its motion appears to have",
+    "options": [
+      "amplitude 3 cm and frequency 2 Hz",
+      "amplitude 4 cm and frequency 2 Hz",
+      "amplitude 2.25 cm and frequency 2 Hz",
+      "amplitude 2.25 cm and frequency 1.5 Hz"
+    ],
+    "answer": 2,
+    "explanation": "Near-normal viewing shrinks every depth by the factor $\\frac{1}{n} = \\frac{3}{4}$, so the amplitude looks like $\\frac{3}{4} \\times 3 = 2.25$ cm; the timing of the motion is unchanged."
+  },
+  {
+    "subject": "physics",
+    "topic": "Refraction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Light enters one short face of a right-angled isosceles glass prism at right angles and meets the long face at 45°. The least refractive index the glass must have for total internal reflection there is about",
+    "options": [
+      "1.41",
+      "1.73",
+      "2.00",
+      "1.15"
+    ],
+    "answer": 0,
+    "explanation": "Total reflection needs $45° \\ge C$, i.e. $\\sin C = \\frac{1}{n} \\le \\sin 45°$, so $n \\ge \\sqrt{2} \\approx 1.41$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Lenses",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A convex lens with a circular aperture of diameter 5 cm focuses sunlight of intensity 1000 W/m² onto 1 g of water. If all the energy is absorbed (specific heat 4200 J kg⁻¹ K⁻¹), the time to warm the water by 10 K is about",
+    "options": [
+      "84 s",
+      "21 s",
+      "5.3 s",
+      "0.021 s"
+    ],
+    "answer": 1,
+    "explanation": "Power $= 1000 \\times \\pi(0.025)^2 \\approx 1.96$ W; energy needed $= 0.001 \\times 4200 \\times 10 = 42$ J, so $t = \\frac{42}{1.96} \\approx 21$ s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Lenses",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A thin biconvex glass lens (refractive index 1.5) has both radii of curvature 20 cm. When it is dipped in a liquid of refractive index 1.6, it behaves as a",
+    "options": [
+      "converging lens of focal length 160 cm",
+      "diverging lens of focal length 160 cm",
+      "converging lens of focal length 80 cm",
+      "diverging lens of focal length 20 cm"
+    ],
+    "answer": 1,
+    "explanation": "$\\frac{1}{f} = \\left(\\frac{1.5}{1.6} - 1\\right)\\left(\\frac{1}{20} + \\frac{1}{20}\\right) = -0.0625 \\times 0.1$, so $f = -160$ cm: a diverging lens."
+  },
+  {
+    "subject": "physics",
+    "topic": "Lenses",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A small object 15 cm in front of a convex lens of focal length 10 cm moves at 1 cm/s at right angles to the principal axis. Its image moves at",
+    "options": [
+      "2 cm/s, in the same direction as the object",
+      "2 cm/s, opposite to the object's motion",
+      "4 cm/s, opposite to the object's motion",
+      "0.5 cm/s, opposite to the object's motion"
+    ],
+    "answer": 1,
+    "explanation": "$\\frac{1}{v} = \\frac{1}{10} - \\frac{1}{15}$ gives $v = 30$ cm, so $m = \\frac{v}{u} = -2$. The real image is inverted, so it moves twice as fast in the opposite direction."
+  },
+  {
+    "subject": "physics",
+    "topic": "Lenses",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A small, evenly lit square card of side 1 cm stands at right angles to the axis of a convex lens of focal length 20 cm, 30 cm from the lens. The area of its real image on a screen is",
+    "options": [
+      "4 cm²",
+      "16 cm²",
+      "1 cm²",
+      "2 cm²"
+    ],
+    "answer": 0,
+    "explanation": "$\\frac{1}{v} = \\frac{1}{20} - \\frac{1}{30}$ gives $v = 60$ cm, so the linear magnification is 2 and every area is magnified $2^2 = 4$ times."
+  },
+  {
+    "subject": "physics",
+    "topic": "Lenses",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The Moon has a diameter of $3.5 \\times 10^6$ m and is $3.8 \\times 10^8$ m away. A convex lens of focal length 1.2 m forms an image of the Moon of diameter about",
+    "options": [
+      "1.1 cm",
+      "2.2 cm",
+      "0.55 cm",
+      "11 cm"
+    ],
+    "answer": 0,
+    "explanation": "The Moon subtends $\\frac{3.5 \\times 10^6}{3.8 \\times 10^8} = 9.2 \\times 10^{-3}$ rad, and its image lies at the focus, so its size is $1.2 \\times 9.2 \\times 10^{-3} \\approx 0.011$ m."
+  },
+  {
+    "subject": "physics",
+    "topic": "Lenses",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "An object is fixed on the axis of a convex lens of focal length 10 cm, 30 cm from it. The lens moves towards the object at 2 cm/s. At that instant the real image, measured from the ground, moves at",
+    "options": [
+      "0.5 cm/s, opposite to the lens",
+      "1.5 cm/s, opposite to the lens",
+      "2.5 cm/s, in the same direction as the lens",
+      "1.5 cm/s, in the same direction as the lens"
+    ],
+    "answer": 3,
+    "explanation": "The image is 15 cm behind the lens and $\\frac{dv}{du}$ gives $\\frac{v^2}{u^2} = \\frac{1}{4}$, so relative to the lens the image moves away from it at $\\frac{2}{4} = 0.5$ cm/s. Adding the lens's 2 cm/s in the opposite sense, the image moves $2 - 0.5 = 1.5$ cm/s with the lens."
+  },
+  {
+    "subject": "physics",
+    "topic": "Lenses",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A thin convex lens of focal length 40 cm for mean light is made of glass of dispersive power 0.03. The distance between its foci for violet and red light is about",
+    "options": [
+      "12 cm",
+      "2.4 cm",
+      "1.2 cm",
+      "0.6 cm"
+    ],
+    "answer": 2,
+    "explanation": "Longitudinal chromatic aberration $f_R - f_V = \\omega f = 0.03 \\times 40 = 1.2$ cm."
+  },
+  {
+    "subject": "physics",
+    "topic": "Lenses",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A projector throws an image 2.0 m wide of a slide 35 mm wide onto a screen 10 m from the lens. The focal length of the projection lens is about",
+    "options": [
+      "17.2 cm",
+      "5.7 cm",
+      "17.5 cm",
+      "10.0 cm"
+    ],
+    "answer": 0,
+    "explanation": "$m = \\frac{2.0}{0.035} = 57.1$, so the slide is $\\frac{10}{57.1} = 0.175$ m from the lens. Then $f = \\frac{uv}{u + v} = \\frac{0.175 \\times 10}{10.175} \\approx 0.172$ m."
+  },
+  {
+    "subject": "physics",
+    "topic": "Lenses",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A drop of water (refractive index $\\frac{4}{3}$) resting on a glass sheet forms a thin plano-convex lens whose curved surface has a radius of 2 cm. Its focal length is about",
+    "options": [
+      "8 cm",
+      "3 cm",
+      "1.5 cm",
+      "6 cm"
+    ],
+    "answer": 3,
+    "explanation": "$\\frac{1}{f} = (n - 1)\\frac{1}{R} = \\frac{1}{3} \\times \\frac{1}{2}$, so $f = 6$ cm."
+  },
+  {
+    "subject": "physics",
+    "topic": "Lenses",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two thin lenses of power +5 D and −2 D are kept in contact. Parallel light falling on the pair comes to a focus at a distance of about",
+    "options": [
+      "14.3 cm, behind the pair",
+      "33.3 cm, in front of the pair, as a virtual focus",
+      "33.3 cm, behind the pair",
+      "50 cm, behind the pair"
+    ],
+    "answer": 2,
+    "explanation": "$P = 5 - 2 = +3$ D, a converging combination, so $f = \\frac{100}{3} \\approx 33.3$ cm and the focus is real."
+  },
+  {
+    "subject": "physics",
+    "topic": "Optical Instruments",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "An astronomical telescope with an objective of focal length 100 cm and an eyepiece of focal length 5 cm, in normal adjustment, is pointed at the Moon, which subtends 0.5° at the naked eye. The final image subtends an angle of about",
+    "options": [
+      "20°",
+      "0.025°",
+      "10°",
+      "5°"
+    ],
+    "answer": 2,
+    "explanation": "Angular magnification $= \\frac{f_o}{f_e} = 20$, so the image subtends $20 \\times 0.5° = 10°$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Optical Instruments",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Electrons accelerated from rest through 100 V are used in a microscope instead of light of wavelength 500 nm. The electron wavelength is smaller than the light's by a factor of about",
+    "options": [
+      "40000",
+      "63",
+      "4000",
+      "400"
+    ],
+    "answer": 2,
+    "explanation": "$\\lambda = \\frac{1.227}{\\sqrt{V}}$ nm $= \\frac{1.227}{10} = 0.123$ nm, and $\\frac{500}{0.123} \\approx 4000$, so finer detail can be resolved."
+  },
+  {
+    "subject": "physics",
+    "topic": "Optical Instruments",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A short-sighted person's far point is 2.5 m. The correcting spectacle lens is to be ground as a thin biconcave lens of glass of refractive index 1.5 with both faces of equal curvature. The radius of curvature of each face should be",
+    "options": [
+      "125 cm",
+      "250 cm",
+      "500 cm",
+      "62.5 cm"
+    ],
+    "answer": 1,
+    "explanation": "The lens needs $f = -250$ cm. From the lens maker's formula $\\frac{1}{f} = (1.5 - 1)\\left(-\\frac{2}{R}\\right) = -\\frac{1}{R}$, so $R = 250$ cm."
+  },
+  {
+    "subject": "physics",
+    "topic": "Optical Instruments",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A telescope objective has a diameter of 10 cm. For light of wavelength 550 nm, the least separation of two points on the Moon's surface ($3.8 \\times 10^8$ m away) that it can resolve is about",
+    "options": [
+      "2.5 km",
+      "250 m",
+      "25 km",
+      "2.1 km"
+    ],
+    "answer": 0,
+    "explanation": "Limit of resolution $\\theta = \\frac{1.22\\lambda}{D} = \\frac{1.22 \\times 550 \\times 10^{-9}}{0.1} = 6.7 \\times 10^{-6}$ rad, so $s = 3.8 \\times 10^8 \\times 6.7 \\times 10^{-6} \\approx 2.5 \\times 10^3$ m."
+  },
+  {
+    "subject": "physics",
+    "topic": "Optical Instruments",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A 2 mm mark on a ruler is viewed through a +40 D lens held close to the eye, with the final image at infinity. Taking the least distance of distinct vision as 25 cm, the angle the mark's image subtends at the eye is",
+    "options": [
+      "0.088 rad",
+      "0.8 rad",
+      "0.008 rad",
+      "0.08 rad"
+    ],
+    "answer": 3,
+    "explanation": "$f = \\frac{1}{40}$ m $= 2.5$ cm, and with the image at infinity the angle is $\\frac{h}{f} = \\frac{0.2}{2.5} = 0.08$ rad, ten times the $\\frac{0.2}{25} = 0.008$ rad seen at 25 cm by the naked eye."
+  },
+  {
+    "subject": "physics",
+    "topic": "Optical Instruments",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A camera gives a correct exposure at f/4 with a shutter time of $\\frac{1}{200}$ s. If the lens is stopped down to f/8 for the same scene, the shutter time for the same exposure is",
+    "options": [
+      "$\\frac{1}{800}$ s",
+      "$\\frac{1}{50}$ s",
+      "$\\frac{1}{100}$ s",
+      "$\\frac{1}{400}$ s"
+    ],
+    "answer": 1,
+    "explanation": "Light energy per second through the aperture $\\propto$ its area $\\propto \\frac{1}{(\\text{f-number})^2}$. Going from f/4 to f/8 cuts it to $\\frac{1}{4}$, so the time must be 4 times as long: $\\frac{1}{50}$ s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Optical Instruments",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The objective of a telescope is a thin plano-convex lens of refractive index 1.5 whose curved face has a radius of 50 cm, and the eyepiece has a focal length of 4 cm. In normal adjustment its magnifying power and tube length are",
+    "options": [
+      "25 and 104 cm",
+      "25 and 96 cm",
+      "12.5 and 54 cm",
+      "50 and 204 cm"
+    ],
+    "answer": 0,
+    "explanation": "$f_o = \\frac{R}{n - 1} = \\frac{50}{0.5} = 100$ cm, so $M = \\frac{100}{4} = 25$ and $L = f_o + f_e = 104$ cm."
+  },
+  {
+    "subject": "physics",
+    "topic": "Optical Instruments",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The human eye can just separate two points that subtend 1 minute of arc. At night, a car's two headlights 1.5 m apart can just be seen as separate from a distance of about",
+    "options": [
+      "5.2 km",
+      "1.5 km",
+      "52 km",
+      "90 m"
+    ],
+    "answer": 0,
+    "explanation": "1 minute of arc $= \\frac{\\pi}{180 \\times 60} = 2.91 \\times 10^{-4}$ rad, so $d = \\frac{1.5}{2.91 \\times 10^{-4}} \\approx 5.2 \\times 10^3$ m."
+  },
+  {
+    "subject": "physics",
+    "topic": "Optical Instruments",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A tower 30 m tall stands 3 km away. It is viewed through a telescope with lenses of focal lengths 150 cm and 5 cm in normal adjustment. The angle the final image of the tower subtends at the eye is about",
+    "options": [
+      "0.15 rad",
+      "0.3 rad",
+      "0.01 rad",
+      "3 rad"
+    ],
+    "answer": 1,
+    "explanation": "The tower subtends $\\frac{30}{3000} = 0.01$ rad to the naked eye, and the telescope magnifies angles by $\\frac{150}{5} = 30$, giving 0.3 rad."
+  },
+  {
+    "subject": "physics",
+    "topic": "Optical Instruments",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A compound microscope has an objective of focal length 1 cm and an eyepiece of focal length 5 cm, with the lenses 20 cm apart. When the final image is at infinity, the magnifying power (with $D = 25$ cm) is",
+    "options": [
+      "100",
+      "14",
+      "84",
+      "70"
+    ],
+    "answer": 3,
+    "explanation": "The objective's image must lie at the eyepiece focus, $20 - 5 = 15$ cm from the objective. $\\frac{1}{u} = \\frac{1}{15} - 1$ gives $|u| = \\frac{15}{14}$ cm, so $m_o = 14$ and $M = 14 \\times \\frac{25}{5} = 70$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Optical Instruments",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "An elderly person sees clearly only between 1 m and 2 m from the eye. The powers of the two halves of bifocal glasses, one for distant objects and one for reading at 25 cm, are",
+    "options": [
+      "−0.5 D and +3.0 D",
+      "−2.0 D and +3.0 D",
+      "+0.5 D and +3.0 D",
+      "−0.5 D and +5.0 D"
+    ],
+    "answer": 0,
+    "explanation": "For distance the lens must image infinity at 2 m: $P = -\\frac{1}{2} = -0.5$ D. For reading it must image 25 cm at 1 m: $P = \\frac{1}{0.25} - \\frac{1}{1} = +3.0$ D."
+  },
+  {
+    "subject": "physics",
+    "topic": "Optical Instruments",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Treat the eye as a single thin lens 2.0 cm in front of the retina. For a normal eye that sees clearly from 25 cm to infinity, the power of the eye lens ranges over",
+    "options": [
+      "46 D to 50 D",
+      "50 D to 54 D",
+      "50 D to 52 D",
+      "4 D to 50 D"
+    ],
+    "answer": 1,
+    "explanation": "For a distant object $P = \\frac{1}{0.02} = 50$ D; for an object at 25 cm $P = \\frac{1}{0.02} + \\frac{1}{0.25} = 54$ D, so the eye accommodates by 4 D."
+  },
+  {
+    "subject": "physics",
+    "topic": "Wave Optics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Electrons accelerated from rest through 150 V fall on two slits 1 μm apart, and the interference pattern is recorded 1 m away. Taking the electron wavelength as $\\frac{1.227}{\\sqrt{V}}$ nm, the fringe width is about",
+    "options": [
+      "10 mm",
+      "1 mm",
+      "0.1 mm",
+      "0.01 mm"
+    ],
+    "answer": 2,
+    "explanation": "$\\lambda = \\frac{1.227}{\\sqrt{150}} \\approx 0.100$ nm, so $\\beta = \\frac{\\lambda D}{d} = \\frac{1.0 \\times 10^{-10} \\times 1}{10^{-6}} = 1.0 \\times 10^{-4}$ m."
+  },
+  {
+    "subject": "physics",
+    "topic": "Wave Optics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A double-slit arrangement gives fringes 1.2 mm wide with sodium light of wavelength 589 nm. Without changing anything else, the source is replaced by one whose photons each carry 2.5 eV. Taking $hc = 1240$ eV nm, the new fringe width is about",
+    "options": [
+      "1.42 mm",
+      "1.01 mm",
+      "0.85 mm",
+      "1.20 mm"
+    ],
+    "answer": 1,
+    "explanation": "The new wavelength is $\\frac{1240}{2.5} = 496$ nm. Since $\\beta \\propto \\lambda$, $\\beta = 1.2 \\times \\frac{496}{589} \\approx 1.01$ mm."
+  },
+  {
+    "subject": "physics",
+    "topic": "Wave Optics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In a Young's double-slit experiment with light of wavelength 600 nm, a mica sheet of refractive index 1.6 and thickness 5 μm covers one slit. The fringe pattern shifts by",
+    "options": [
+      "13 fringes, towards the covered slit",
+      "5 fringes, away from the covered slit",
+      "5 fringes, towards the covered slit",
+      "3 fringes, towards the covered slit"
+    ],
+    "answer": 2,
+    "explanation": "The sheet adds an optical path $(n - 1)t = 0.6 \\times 5 \\times 10^{-6} = 3 \\times 10^{-6}$ m $= 5\\lambda$, so the pattern moves 5 fringes towards the slow, covered side."
+  },
+  {
+    "subject": "physics",
+    "topic": "Wave Optics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Unpolarised light falls on glass of refractive index $\\sqrt{3}$ so that the reflected light is completely plane polarised. The angles of incidence and of refraction are",
+    "options": [
+      "30° and 60°",
+      "45° and 45°",
+      "60° and 30°",
+      "60° and 60°"
+    ],
+    "answer": 2,
+    "explanation": "Brewster's law gives $\\tan i_p = \\sqrt{3}$, so $i_p = 60°$; the reflected and refracted rays are then at right angles, so $r = 90° - 60° = 30°$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Wave Optics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Unpolarised light of intensity 40 W/m² passes through two polaroids whose transmission axes are at 60° to each other, and the emerging light falls normally on a detector of area 2 cm². The power reaching the detector is",
+    "options": [
+      "2.0 mW",
+      "4.0 mW",
+      "3.0 mW",
+      "1.0 mW"
+    ],
+    "answer": 3,
+    "explanation": "The first polaroid passes half, 20 W/m²; the second passes $20\\cos^2 60° = 5$ W/m². Power $= 5 \\times 2 \\times 10^{-4} = 1.0 \\times 10^{-3}$ W."
+  },
+  {
+    "subject": "physics",
+    "topic": "Wave Optics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A spectral line of wavelength 600 nm from a galaxy receding from the Earth at $3 \\times 10^6$ m/s is observed at a wavelength of about",
+    "options": [
+      "594 nm",
+      "600.6 nm",
+      "660 nm",
+      "606 nm"
+    ],
+    "answer": 3,
+    "explanation": "For $v \\ll c$, $\\Delta\\lambda = \\lambda\\frac{v}{c} = 600 \\times \\frac{3 \\times 10^6}{3 \\times 10^8} = 6$ nm, and recession lengthens the wavelength (red shift)."
+  },
+  {
+    "subject": "physics",
+    "topic": "Wave Optics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In a Young's double-slit experiment the widths of the two slits are in the ratio 4 : 1, so the intensities of light from them are in the same ratio. The ratio of the greatest to the least intensity in the fringe pattern is",
+    "options": [
+      "25 : 9",
+      "16 : 1",
+      "9 : 1",
+      "4 : 1"
+    ],
+    "answer": 2,
+    "explanation": "Amplitudes go as the square root of intensity, 2 : 1, so $\\frac{I_{max}}{I_{min}} = \\left(\\frac{2 + 1}{2 - 1}\\right)^2 = 9$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Wave Optics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Light falling normally on a grating with 8000 lines per cm gives its first-order maximum at 30° from the normal. Taking $hc = 1240$ eV nm, the energy of each photon of this light is about",
+    "options": [
+      "3.97 eV",
+      "0.99 eV",
+      "2.48 eV",
+      "1.98 eV"
+    ],
+    "answer": 3,
+    "explanation": "$d = \\frac{1}{8000}$ cm $= 1.25 \\times 10^{-6}$ m, so $\\lambda = d\\sin 30° = 625$ nm and $E = \\frac{1240}{625} \\approx 1.98$ eV."
+  },
+  {
+    "subject": "physics",
+    "topic": "Wave Optics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A thin film of oil of refractive index 1.25 floats on water of refractive index 1.33. Seen at normal incidence it strongly reflects light of wavelength 500 nm. The least possible thickness of the film is",
+    "options": [
+      "200 nm",
+      "250 nm",
+      "100 nm",
+      "400 nm"
+    ],
+    "answer": 0,
+    "explanation": "Both reflections (air to oil and oil to water) are from a denser medium, so both gain the same half-wave shift. Strong reflection then needs $2nt = \\lambda$, giving $t = \\frac{500}{2 \\times 1.25} = 200$ nm."
+  },
+  {
+    "subject": "physics",
+    "topic": "Wave Optics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In a Young's double-slit experiment the slits are 1 mm apart and light of wavelength 500 nm is used. The screen is moved away from the slits at a steady 2 cm/s. The fringe width grows at",
+    "options": [
+      "1 μm/s",
+      "20 μm/s",
+      "10 μm/s",
+      "100 μm/s"
+    ],
+    "answer": 2,
+    "explanation": "$\\beta = \\frac{\\lambda D}{d}$, so $\\frac{d\\beta}{dt} = \\frac{\\lambda}{d}\\frac{dD}{dt} = \\frac{5 \\times 10^{-7}}{10^{-3}} \\times 0.02 = 1 \\times 10^{-5}$ m/s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Wave Optics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Light of wavelength 600 nm falls normally on a slit 0.2 mm wide, and a convex lens of focal length 1 m just behind the slit focuses the diffraction pattern on a screen. The width of the central bright band is",
+    "options": [
+      "3 mm",
+      "12 mm",
+      "0.6 mm",
+      "6 mm"
+    ],
+    "answer": 3,
+    "explanation": "The first minima are at $\\sin\\theta = \\frac{\\lambda}{a}$, so on the focal plane the central band is $\\frac{2f\\lambda}{a} = \\frac{2 \\times 1 \\times 6 \\times 10^{-7}}{2 \\times 10^{-4}} = 6 \\times 10^{-3}$ m wide."
+  }
+]

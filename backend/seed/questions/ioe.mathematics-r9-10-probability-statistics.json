@@ -1,0 +1,1442 @@
+[
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In a factory test, $18$ of $600$ bolts taken from a batch were found faulty. Using this relative frequency as the probability, the chance that a bolt picked at random from the batch is not faulty is",
+    "options": [
+      "$0.97$",
+      "$0.82$",
+      "$0.03$",
+      "$0.982$"
+    ],
+    "answer": 0,
+    "explanation": "The estimated probability of a fault is $\\frac{18}{600} = 0.03$, so the probability of no fault is $1 - 0.03 = 0.97$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A dart lands at a random point of a square board of side $40$ cm. The bullseye is a circle of radius $10$ cm at the centre of the board. The probability that the dart lands in the bullseye is",
+    "options": [
+      "$\\frac{1}{4}$",
+      "$\\frac{\\pi}{16}$",
+      "$\\frac{\\pi}{4}$",
+      "$\\frac{1}{16}$"
+    ],
+    "answer": 1,
+    "explanation": "Probability = favourable area / total area $= \\frac{\\pi \\cdot 10^2}{40^2} = \\frac{100\\pi}{1600} = \\frac{\\pi}{16}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A raindrop hits a circular manhole cover of radius $6$ dm at a random point. The probability that the drop lands more than $3$ dm from the centre of the cover is",
+    "options": [
+      "$\\frac{3}{4}$",
+      "$\\frac{1}{2}$",
+      "$\\frac{1}{4}$",
+      "$\\frac{\\pi}{4}$"
+    ],
+    "answer": 0,
+    "explanation": "The inner disc of radius $3$ has area $\\frac{9\\pi}{36\\pi} = \\frac14$ of the cover, so the probability of landing outside it is $1 - \\frac14 = \\frac34$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A city bus leaves a stop exactly every $15$ minutes. A commuter reaches the stop at a random moment. The probability that she waits less than $4$ minutes is",
+    "options": [
+      "$\\frac{4}{15}$",
+      "$\\frac{11}{15}$",
+      "$\\frac{1}{4}$",
+      "$\\frac{4}{11}$"
+    ],
+    "answer": 0,
+    "explanation": "Her arrival time is uniform over a $15$-minute gap, and she waits under $4$ minutes only if she arrives in the last $4$ minutes of it: probability $\\frac{4}{15}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Two friends agree to meet at a tea shop between 5:00 pm and 6:00 pm. Each arrives at a random time in that hour, independently, waits $20$ minutes for the other and then leaves. The probability that they meet is",
+    "options": [
+      "$\\frac{1}{3}$",
+      "$\\frac{4}{9}$",
+      "$\\frac{2}{3}$",
+      "$\\frac{5}{9}$"
+    ],
+    "answer": 3,
+    "explanation": "With arrival times $x, y$ in $[0, 60]$ they meet when $|x - y| \\le 20$. The two corner triangles where they miss have total area $40^2 = 1600$ out of $3600$, so $P = 1 - \\frac{4}{9} = \\frac{5}{9}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A circuit has two switches in series. They are closed independently with probabilities $0.9$ and $0.8$. Current flows only when both are closed. The probability that current flows is",
+    "options": [
+      "$0.98$",
+      "$0.85$",
+      "$0.28$",
+      "$0.72$"
+    ],
+    "answer": 3,
+    "explanation": "For a series connection both switches must be closed: $0.9 \\times 0.8 = 0.72$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two pumps are connected in parallel, so the water supply works if at least one pump works. They work independently with probabilities $0.7$ and $0.6$. The probability that the supply works is",
+    "options": [
+      "$0.42$",
+      "$0.65$",
+      "$0.88$",
+      "$0.12$"
+    ],
+    "answer": 2,
+    "explanation": "The supply fails only if both pumps fail: $0.3 \\times 0.4 = 0.12$. So it works with probability $1 - 0.12 = 0.88$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A machine has a motor of reliability $0.9$ in series with a pair of identical fans connected in parallel, each of reliability $0.8$. All parts fail independently. The reliability of the machine is",
+    "options": [
+      "$0.576$",
+      "$0.72$",
+      "$0.96$",
+      "$0.864$"
+    ],
+    "answer": 3,
+    "explanation": "The parallel fan pair works with probability $1 - 0.2^2 = 0.96$. In series with the motor: $0.9 \\times 0.96 = 0.864$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A club sells $500$ raffle tickets at Rs. $20$ each. There is one prize of Rs. $5000$ and two prizes of Rs. $1000$ each. For a person who buys one ticket, the expected loss is",
+    "options": [
+      "Rs. $8$",
+      "Rs. $14$",
+      "Rs. $20$",
+      "Rs. $6$"
+    ],
+    "answer": 3,
+    "explanation": "Expected winnings $= \\frac{5000 + 2 \\times 1000}{500} = $ Rs. $14$. Net expectation $= 14 - 20 = -6$, an expected loss of Rs. $6$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "An insurer charges a yearly premium of Rs. $1500$ for a policy that pays Rs. $2{,}00{,}000$ if a certain accident happens during the year. The probability of that accident is $0.005$. Ignoring costs, the insurer's expected profit per policy per year is",
+    "options": [
+      "Rs. $1500$",
+      "Rs. $1000$",
+      "Rs. $500$",
+      "Rs. $2500$"
+    ],
+    "answer": 2,
+    "explanation": "Expected payout $= 0.005 \\times 200000 = $ Rs. $1000$. Expected profit $= 1500 - 1000 = $ Rs. $500$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A machine produces $4\\%$ defective washers, independently of one another. Three washers are picked from its output. The probability that none of them is defective is",
+    "options": [
+      "$1 - 3(0.04)$",
+      "$3(0.04)(0.96)^2$",
+      "$(0.96)^3$",
+      "$1 - (0.04)^3$"
+    ],
+    "answer": 2,
+    "explanation": "Each washer is good with probability $0.96$ and they are independent, so all three are good with probability $(0.96)^3 \\approx 0.885$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In an entrance test a student guesses all $4$ questions, each having $4$ options with one correct. The probability that exactly $2$ answers are correct is",
+    "options": [
+      "$\\frac{9}{256}$",
+      "$\\frac{1}{8}$",
+      "$\\frac{27}{128}$",
+      "$\\frac{27}{64}$"
+    ],
+    "answer": 2,
+    "explanation": "Binomial with $n = 4$, $p = \\frac14$: $\\binom42 \\left(\\frac14\\right)^2\\left(\\frac34\\right)^2 = 6 \\times \\frac{9}{256} = \\frac{27}{128}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A disease affects $2\\%$ of a town. A screening test is positive for $90\\%$ of people who have the disease and also for $10\\%$ of people who do not. A person picked at random tests positive. The probability that this person has the disease is",
+    "options": [
+      "$\\frac{9}{49}$",
+      "$\\frac{9}{10}$",
+      "$\\frac{9}{58}$",
+      "$\\frac{1}{50}$"
+    ],
+    "answer": 2,
+    "explanation": "$P(\\text{positive}) = 0.02(0.9) + 0.98(0.1) = 0.018 + 0.098 = 0.116$. By Bayes' theorem, $P(\\text{disease} \\mid \\text{positive}) = \\frac{0.018}{0.116} = \\frac{9}{58}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A bakery's morning, day and night shifts bake $50\\%$, $30\\%$ and $20\\%$ of its loaves. The fractions of burnt loaves in these shifts are $1\\%$, $2\\%$ and $3\\%$. The probability that a loaf picked at random is burnt is",
+    "options": [
+      "$0.02$",
+      "$0.06$",
+      "$0.017$",
+      "$0.0017$"
+    ],
+    "answer": 2,
+    "explanation": "By total probability: $0.5(0.01) + 0.3(0.02) + 0.2(0.03) = 0.005 + 0.006 + 0.006 = 0.017$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A shop buys $70\\%$ of its phone chargers from supplier A and $30\\%$ from supplier B. $3\\%$ of A's chargers and $6\\%$ of B's chargers are faulty. A charger sold by the shop turns out faulty. The probability that it came from supplier B is",
+    "options": [
+      "$\\frac{3}{10}$",
+      "$\\frac{7}{13}$",
+      "$\\frac{6}{13}$",
+      "$\\frac{1}{2}$"
+    ],
+    "answer": 2,
+    "explanation": "$P(\\text{faulty}) = 0.7(0.03) + 0.3(0.06) = 0.021 + 0.018 = 0.039$. So $P(B \\mid \\text{faulty}) = \\frac{0.018}{0.039} = \\frac{6}{13}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The chance of rain on any given day of a trekking season is $0.3$, independently from day to day. The probability that it stays dry on both days of a weekend trek is",
+    "options": [
+      "$0.4$",
+      "$0.49$",
+      "$0.51$",
+      "$0.09$"
+    ],
+    "answer": 1,
+    "explanation": "Each day is dry with probability $0.7$, so both are dry with probability $0.7 \\times 0.7 = 0.49$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "An archer hits the bullseye with probability $0.4$ on each shot, independently. The probability that she hits the bullseye at least once in $3$ shots is",
+    "options": [
+      "$0.936$",
+      "$0.216$",
+      "$0.784$",
+      "$0.432$"
+    ],
+    "answer": 2,
+    "explanation": "She misses all three with probability $0.6^3 = 0.216$, so she hits at least once with probability $1 - 0.216 = 0.784$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A player scores from a penalty kick with probability $0.4$, independently on each kick. The least number of kicks needed to make the probability of scoring at least once greater than $0.95$ is",
+    "options": [
+      "$3$",
+      "$6$",
+      "$8$",
+      "$5$"
+    ],
+    "answer": 1,
+    "explanation": "We need $1 - 0.6^n > 0.95$, that is $0.6^n < 0.05$. Since $0.6^5 \\approx 0.078$ and $0.6^6 \\approx 0.047$, the least $n$ is $6$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A four-digit PIN for a bank card is generated at random, each digit being any of $0$ to $9$. The probability that no digit appears twice in the PIN is",
+    "options": [
+      "$0.496$",
+      "$0.0504$",
+      "$0.504$",
+      "$0.729$"
+    ],
+    "answer": 2,
+    "explanation": "Favourable PINs: $10 \\times 9 \\times 8 \\times 7 = 5040$ out of $10^4 = 10000$, so the probability is $0.504$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Three people enter a lift on the ground floor of a building with $5$ upper floors. Each gets off at one of the upper floors chosen at random, independently. The probability that they all get off at different floors is",
+    "options": [
+      "$\\frac{3}{5}$",
+      "$\\frac{13}{25}$",
+      "$\\frac{12}{25}$",
+      "$\\frac{1}{25}$"
+    ],
+    "answer": 2,
+    "explanation": "There are $5^3 = 125$ equally likely outcomes, of which $5 \\times 4 \\times 3 = 60$ use different floors: $\\frac{60}{125} = \\frac{12}{25}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A traffic light runs a repeating cycle of $30$ s green, $5$ s amber and $25$ s red. A driver arrives at the light at a random moment. The probability that the light is red is",
+    "options": [
+      "$\\frac{7}{12}$",
+      "$\\frac{1}{2}$",
+      "$\\frac{5}{12}$",
+      "$\\frac{1}{3}$"
+    ],
+    "answer": 2,
+    "explanation": "The cycle lasts $30 + 5 + 25 = 60$ s and red covers $25$ s of it, so the probability is $\\frac{25}{60} = \\frac{5}{12}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "At a fair, a player pays Rs. $40$ to roll a fair die once and then receives Rs. $10$ times the number shown. In the long run, the player's expected result per game is",
+    "options": [
+      "a gain of Rs. $5$",
+      "a loss of Rs. $10$",
+      "a loss of Rs. $5$",
+      "neither gain nor loss"
+    ],
+    "answer": 2,
+    "explanation": "The expected number shown is $3.5$, so the expected receipt is Rs. $35$. Net expectation $= 35 - 40 = -5$, a loss of Rs. $5$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Each bit of a $5$-bit code word is received wrongly with probability $0.1$, independently. The receiver can correct at most one wrong bit. The probability that the word is decoded correctly is",
+    "options": [
+      "$0.59049$",
+      "$0.91854$",
+      "$0.32805$",
+      "$0.08146$"
+    ],
+    "answer": 1,
+    "explanation": "The word is decoded correctly when $0$ or $1$ bit is wrong: $0.9^5 + 5(0.1)(0.9)^4 = 0.59049 + 0.32805 = 0.91854$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A farmer plants $200$ seeds, each germinating with probability $0.85$, independently. The variance of the number of seeds that germinate is",
+    "options": [
+      "$170$",
+      "$30$",
+      "$25.5$",
+      "$5.05$"
+    ],
+    "answer": 2,
+    "explanation": "The count is binomial with $n = 200$, $p = 0.85$, so its variance is $npq = 200 \\times 0.85 \\times 0.15 = 25.5$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In a hostel of $60$ students, $36$ play football, $24$ play cricket and $12$ play both. A student picked at random plays neither game with probability",
+    "options": [
+      "$\\frac{1}{5}$",
+      "$0$",
+      "$\\frac{2}{5}$",
+      "$\\frac{1}{10}$"
+    ],
+    "answer": 0,
+    "explanation": "Students playing at least one game $= 36 + 24 - 12 = 48$, so $12$ play neither: probability $\\frac{12}{60} = \\frac{1}{5}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Of $200$ applicants to an engineering college, $120$ are male and $80$ female. $45$ of the males and $35$ of the females pass the entrance test. An applicant chosen at random is female. The probability that she passed is",
+    "options": [
+      "$\\frac{2}{5}$",
+      "$\\frac{7}{40}$",
+      "$\\frac{7}{16}$",
+      "$\\frac{3}{8}$"
+    ],
+    "answer": 2,
+    "explanation": "Given female, the sample space shrinks to the $80$ females, of whom $35$ passed: $\\frac{35}{80} = \\frac{7}{16}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two machines in a workshop break down during a week independently, with probabilities $0.1$ and $0.15$. The probability that exactly one of them breaks down in a given week is",
+    "options": [
+      "$0.235$",
+      "$0.22$",
+      "$0.25$",
+      "$0.015$"
+    ],
+    "answer": 1,
+    "explanation": "$P = 0.1(0.85) + 0.9(0.15) = 0.085 + 0.135 = 0.22$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A $1$ m long bamboo pole is cut at a point chosen at random along its length. The probability that the longer piece is at least three times as long as the shorter piece is",
+    "options": [
+      "$\\frac{1}{2}$",
+      "$\\frac{1}{3}$",
+      "$\\frac{3}{4}$",
+      "$\\frac{1}{4}$"
+    ],
+    "answer": 0,
+    "explanation": "The longer piece is at least $3$ times the shorter when the shorter is at most $0.25$ m, i.e. the cut lies in $[0, 0.25]$ or $[0.75, 1]$: total length $0.5$, so $P = \\frac12$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A point is chosen at random inside an equilateral triangular garden of side $6$ m. The probability that it lies within $1$ m of some corner of the garden is",
+    "options": [
+      "$\\frac{\\pi}{9\\sqrt{3}}$",
+      "$\\frac{\\pi}{18\\sqrt{3}}$",
+      "$\\frac{\\pi}{36\\sqrt{3}}$",
+      "$\\frac{\\pi}{6\\sqrt{3}}$"
+    ],
+    "answer": 1,
+    "explanation": "Near each corner lies a $60^\\circ$ sector of radius $1$, so the three sectors make a half-disc of area $\\frac{\\pi}{2}$. The triangle's area is $\\frac{\\sqrt3}{4} \\times 36 = 9\\sqrt3$, so $P = \\frac{\\pi/2}{9\\sqrt3} = \\frac{\\pi}{18\\sqrt3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A coin of diameter $2$ cm is tossed onto a floor of square tiles of side $10$ cm and lands at a random position. The probability that it lies entirely inside one tile, touching no joint, is",
+    "options": [
+      "$\\frac{81}{100}$",
+      "$\\frac{9}{25}$",
+      "$\\frac{4}{5}$",
+      "$\\frac{16}{25}$"
+    ],
+    "answer": 3,
+    "explanation": "The centre of the coin must stay at least $1$ cm from every edge, so it must fall in a square of side $10 - 2 = 8$ cm: $P = \\frac{64}{100} = \\frac{16}{25}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The daily demand for wedding cakes at a bakery is $0, 1, 2$ or $3$ with probabilities $0.1, 0.3, 0.4$ and $0.2$. The expected daily demand is",
+    "options": [
+      "$1.7$",
+      "$1.5$",
+      "$2$",
+      "$1.6$"
+    ],
+    "answer": 0,
+    "explanation": "$E(X) = 0(0.1) + 1(0.3) + 2(0.4) + 3(0.2) = 0.3 + 0.8 + 0.6 = 1.7$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The number of calls a help desk receives in a minute is $0, 1$ or $2$ with probabilities $0.5, 0.3$ and $0.2$. The variance of the number of calls in a minute is",
+    "options": [
+      "$0.7$",
+      "$0.61$",
+      "$0.49$",
+      "$1.1$"
+    ],
+    "answer": 1,
+    "explanation": "$E(X) = 0.3 + 0.4 = 0.7$ and $E(X^2) = 0.3 + 4(0.2) = 1.1$, so $\\mathrm{Var}(X) = 1.1 - 0.49 = 0.61$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In a lottery, $6$ different numbers are drawn at random from $1$ to $40$; the order does not matter. A player's ticket carries $6$ different numbers. The probability that the ticket matches all six drawn numbers is",
+    "options": [
+      "$\\frac{1}{40^6}$",
+      "$\\frac{1}{3838380}$",
+      "$\\frac{3}{20}$",
+      "$\\frac{1}{240}$"
+    ],
+    "answer": 1,
+    "explanation": "The number of equally likely draws is $\\binom{40}{6} = 3838380$, and only one of them matches the ticket."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A project team of $5$ is chosen at random from $6$ engineers and $4$ accountants. The probability that the team has exactly $3$ engineers is",
+    "options": [
+      "$\\frac{5}{21}$",
+      "$\\frac{10}{21}$",
+      "$\\frac{3}{5}$",
+      "$\\frac{11}{21}$"
+    ],
+    "answer": 1,
+    "explanation": "$\\frac{\\binom63\\binom42}{\\binom{10}{5}} = \\frac{20 \\times 6}{252} = \\frac{120}{252} = \\frac{10}{21}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A lot of $20$ bulbs contains $4$ defective ones. An inspector tests $3$ bulbs taken at random without replacement and accepts the lot only if all three are good. The probability that the lot is accepted is",
+    "options": [
+      "$\\frac{64}{125}$",
+      "$\\frac{29}{57}$",
+      "$\\frac{4}{5}$",
+      "$\\frac{28}{57}$"
+    ],
+    "answer": 3,
+    "explanation": "$P = \\frac{\\binom{16}{3}}{\\binom{20}{3}} = \\frac{560}{1140} = \\frac{28}{57}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Four colleagues are each equally likely to have been born in any of the $12$ months, independently. The probability that at least two of them were born in the same month is",
+    "options": [
+      "$\\frac{55}{96}$",
+      "$\\frac{1}{2}$",
+      "$\\frac{1}{4}$",
+      "$\\frac{41}{96}$"
+    ],
+    "answer": 3,
+    "explanation": "All four months differ with probability $\\frac{12 \\cdot 11 \\cdot 10 \\cdot 9}{12^4} = \\frac{55}{96}$, so at least two share a month with probability $1 - \\frac{55}{96} = \\frac{41}{96}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A die is loaded so that the probability of each face is proportional to the number on it. The probability of getting a six in one throw is",
+    "options": [
+      "$\\frac{1}{7}$",
+      "$\\frac{3}{7}$",
+      "$\\frac{1}{6}$",
+      "$\\frac{2}{7}$"
+    ],
+    "answer": 3,
+    "explanation": "$P(k) = ck$ with $c(1 + 2 + \\cdots + 6) = 21c = 1$, so $P(6) = \\frac{6}{21} = \\frac{2}{7}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "An LED lamp lasts beyond $1000$ hours with probability $0.8$ and beyond $2000$ hours with probability $0.5$. A lamp is still working after $1000$ hours. The probability that it lasts beyond $2000$ hours is",
+    "options": [
+      "$\\frac{2}{5}$",
+      "$\\frac{5}{8}$",
+      "$\\frac{1}{2}$",
+      "$\\frac{3}{8}$"
+    ],
+    "answer": 1,
+    "explanation": "Lasting beyond $2000$ hours implies lasting beyond $1000$, so $P = \\frac{0.5}{0.8} = \\frac{5}{8}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A signal passes through $3$ relay stations one after another. Each station passes it on correctly with probability $0.95$, independently. The probability that the signal arrives correctly is",
+    "options": [
+      "$(0.95)^3$",
+      "$1 - (0.05)^3$",
+      "$(0.05)^3$",
+      "$3(0.95)^2(0.05)$"
+    ],
+    "answer": 0,
+    "explanation": "The signal arrives correctly only if all three stations work: $(0.95)^3 \\approx 0.857$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Two players A and B toss a fair coin in turn, A first. The first to get a head wins a prize of Rs. $900$. The expected amount that A wins is",
+    "options": [
+      "Rs. $450$",
+      "Rs. $600$",
+      "Rs. $675$",
+      "Rs. $300$"
+    ],
+    "answer": 1,
+    "explanation": "$P(A \\text{ wins}) = \\frac12 + \\frac18 + \\frac1{32} + \\cdots = \\frac{1/2}{1 - 1/4} = \\frac23$, so A's expected winnings are $\\frac23 \\times 900 = $ Rs. $600$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "An airline finds that $10\\%$ of passengers holding bookings do not turn up, independently of one another. It sells $11$ tickets for a flight with $10$ seats. The probability that more passengers turn up than there are seats is",
+    "options": [
+      "$(0.9)^{11}$",
+      "$1 - (0.9)^{11}$",
+      "$(0.1)^{11}$",
+      "$11(0.1)(0.9)^{10}$"
+    ],
+    "answer": 0,
+    "explanation": "More passengers than seats means all $11$ turn up, which happens with probability $(0.9)^{11} \\approx 0.314$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A $2$ kg trolley is released with speed $2$, $4$ or $6$ m/s with probabilities $0.2$, $0.5$ and $0.3$. The expected kinetic energy of the trolley is",
+    "options": [
+      "$17.64$ J",
+      "$19.6$ J",
+      "$39.2$ J",
+      "$8.4$ J"
+    ],
+    "answer": 1,
+    "explanation": "$KE = \\frac12 (2) v^2 = v^2$, so $E(KE) = 0.2(4) + 0.5(16) + 0.3(36) = 0.8 + 8 + 10.8 = 19.6$ J. (Squaring the mean speed $4.2$ gives $17.64$ J, which is not the expected energy.)"
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A particle starts at the origin of a number line and makes $4$ steps; each step is $1$ unit to the right or to the left with equal probability, independently. The probability that it is back at the origin after the $4$ steps is",
+    "options": [
+      "$\\frac{1}{4}$",
+      "$\\frac{1}{2}$",
+      "$\\frac{3}{8}$",
+      "$\\frac{1}{16}$"
+    ],
+    "answer": 2,
+    "explanation": "It must take $2$ right and $2$ left steps: $\\binom42 \\left(\\frac12\\right)^4 = \\frac{6}{16} = \\frac38$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A robot on a straight track moves one metre forward with probability $\\frac23$ or one metre back with probability $\\frac13$ each second, independently. The probability that after $6$ seconds it is exactly $2$ m ahead of its start is",
+    "options": [
+      "$\\frac{16}{729}$",
+      "$\\frac{40}{243}$",
+      "$\\frac{64}{243}$",
+      "$\\frac{80}{243}$"
+    ],
+    "answer": 3,
+    "explanation": "It needs $4$ forward and $2$ back moves: $\\binom64 \\left(\\frac23\\right)^4\\left(\\frac13\\right)^2 = 15 \\times \\frac{16}{729} = \\frac{80}{243}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A game spinner is divided into three sectors of $90^\\circ$, $120^\\circ$ and $150^\\circ$, and the pointer is equally likely to stop at any angle. It is spun twice. The probability that it stops in the $150^\\circ$ sector both times is",
+    "options": [
+      "$\\frac{25}{144}$",
+      "$\\frac{1}{9}$",
+      "$\\frac{5}{12}$",
+      "$\\frac{25}{72}$"
+    ],
+    "answer": 0,
+    "explanation": "One spin lands in the $150^\\circ$ sector with probability $\\frac{150}{360} = \\frac{5}{12}$; two independent spins give $\\left(\\frac{5}{12}\\right)^2 = \\frac{25}{144}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The noon temperatures (in $^\\circ$C) of a town over one week were $18, 21, 17, 23, 20, 19, 22$. The mean noon temperature of the week is",
+    "options": [
+      "$19.5^\\circ$C",
+      "$21^\\circ$C",
+      "$20^\\circ$C",
+      "$22^\\circ$C"
+    ],
+    "answer": 2,
+    "explanation": "Sum $= 18 + 21 + 17 + 23 + 20 + 19 + 22 = 140$, so the mean is $\\frac{140}{7} = 20^\\circ$C."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A shoe shop wants to know which single size to stock most heavily. The most useful average of past sales for this purpose is the",
+    "options": [
+      "median",
+      "mode",
+      "mean",
+      "range"
+    ],
+    "answer": 1,
+    "explanation": "The mode is the size sold most often, which is exactly what decides the heaviest stock; a mean size may not even be a real size."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A cyclist rides $12$ km uphill at $8$ km/h and comes back the same way downhill at $24$ km/h. The average speed for the whole ride is",
+    "options": [
+      "$16$ km/h",
+      "$15$ km/h",
+      "$10$ km/h",
+      "$12$ km/h"
+    ],
+    "answer": 3,
+    "explanation": "Time $= \\frac{12}{8} + \\frac{12}{24} = 1.5 + 0.5 = 2$ h for $24$ km, so the average speed is $12$ km/h (the harmonic mean of $8$ and $24$)."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In a small factory, $15$ workers earn a mean monthly salary of Rs. $18000$ and $5$ supervisors earn a mean of Rs. $30000$. The mean monthly salary of all $20$ employees is",
+    "options": [
+      "Rs. $21000$",
+      "Rs. $24000$",
+      "Rs. $22000$",
+      "Rs. $20000$"
+    ],
+    "answer": 0,
+    "explanation": "Total $= 15(18000) + 5(30000) = 270000 + 150000 = 420000$, and $\\frac{420000}{20} = 21000$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A shopkeeper found the mean of $30$ days' takings to be Rs. $4200$. Later he noticed that one day's takings of Rs. $3800$ had been entered as Rs. $8300$. The correct mean is",
+    "options": [
+      "Rs. $4350$",
+      "Rs. $4050$",
+      "Rs. $4125$",
+      "Rs. $4000$"
+    ],
+    "answer": 1,
+    "explanation": "The total was too large by $8300 - 3800 = 4500$, so the mean drops by $\\frac{4500}{30} = 150$: $4200 - 150 = $ Rs. $4050$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Daily maximum temperatures in a month have mean $25^\\circ$C and standard deviation $5^\\circ$C. Using $F = \\frac95 C + 32$, the mean and standard deviation in degrees Fahrenheit are",
+    "options": [
+      "$77$ and $5$",
+      "$45$ and $9$",
+      "$77$ and $41$",
+      "$77$ and $9$"
+    ],
+    "answer": 3,
+    "explanation": "Mean $= \\frac95(25) + 32 = 77$. Adding $32$ does not change spread, so SD $= \\frac95 \\times 5 = 9$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Over a month, the price of share A has mean Rs. $250$ and standard deviation Rs. $20$; the price of share B has mean Rs. $80$ and standard deviation Rs. $8$. Comparing coefficients of variation, the more stable share is",
+    "options": [
+      "B, with CV $10\\%$",
+      "A, with CV $8\\%$",
+      "A, with CV $12.5\\%$",
+      "B, because its standard deviation is smaller"
+    ],
+    "answer": 1,
+    "explanation": "CV of A $= \\frac{20}{250} \\times 100\\% = 8\\%$ and CV of B $= \\frac{8}{80} \\times 100\\% = 10\\%$. The smaller CV means A is more stable."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student's four courses carry $3, 4, 2$ and $3$ credit hours, and her grade points in them are $3.6, 3.2, 4.0$ and $2.8$. Her credit-weighted grade point average is",
+    "options": [
+      "$3.33$",
+      "$3.40$",
+      "$3.25$",
+      "$3.20$"
+    ],
+    "answer": 0,
+    "explanation": "$\\frac{3(3.6) + 4(3.2) + 2(4.0) + 3(2.8)}{12} = \\frac{10.8 + 12.8 + 8 + 8.4}{12} = \\frac{40}{12} \\approx 3.33$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Five pendulum readings of $g$ (in m/s$^2$) are $9.78, 9.82, 9.80, 9.79$ and $9.81$. The variance of these readings is",
+    "options": [
+      "$0.0002$",
+      "$0.001$",
+      "$0.00025$",
+      "$0.014$"
+    ],
+    "answer": 0,
+    "explanation": "The mean is $9.80$; the deviations are $-0.02, 0.02, 0, -0.01, 0.01$ with squares adding to $0.001$. Variance $= \\frac{0.001}{5} = 0.0002$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The monthly salaries (in thousand rupees) of the seven people in an office are $22, 25, 25, 28, 30, 31$ and $250$. The median salary is",
+    "options": [
+      "$28$ thousand",
+      "$58.7$ thousand",
+      "$25$ thousand",
+      "$30$ thousand"
+    ],
+    "answer": 0,
+    "explanation": "The values are already in order and the middle (4th) one is $28$; the single very large salary pulls the mean up to about $58.7$ but leaves the median unchanged."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The daily wages of $40$ workers are grouped as Rs. $400$–$600$: $5$, Rs. $600$–$800$: $10$, Rs. $800$–$1000$: $15$, Rs. $1000$–$1200$: $10$. The mean daily wage is",
+    "options": [
+      "Rs. $900$",
+      "Rs. $875$",
+      "Rs. $850$",
+      "Rs. $800$"
+    ],
+    "answer": 2,
+    "explanation": "Using mid-values $500, 700, 900, 1100$: $\\frac{2500 + 7000 + 13500 + 11000}{40} = \\frac{34000}{40} = 850$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The heights of $40$ seedlings are grouped as $10$–$20$ cm: $4$, $20$–$30$ cm: $10$, $30$–$40$ cm: $16$, $40$–$50$ cm: $10$. The median height is",
+    "options": [
+      "$35$ cm",
+      "$32.5$ cm",
+      "$33.5$ cm",
+      "$33.75$ cm"
+    ],
+    "answer": 3,
+    "explanation": "$\\frac N2 = 20$ and the cumulative frequencies are $4, 14, 30$, so the median class is $30$–$40$: median $= 30 + \\frac{20 - 14}{16} \\times 10 = 33.75$ cm."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The weights of parcels at a courier office are grouped as $0$–$5$ kg: $6$, $5$–$10$ kg: $14$, $10$–$15$ kg: $20$, $15$–$20$ kg: $10$. The mode of the weights is",
+    "options": [
+      "$11.875$ kg",
+      "$11.5$ kg",
+      "$12.5$ kg",
+      "$13.125$ kg"
+    ],
+    "answer": 0,
+    "explanation": "The modal class is $10$–$15$: mode $= 10 + \\frac{20 - 14}{2(20) - 14 - 10} \\times 5 = 10 + \\frac{6}{16} \\times 5 = 11.875$ kg."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The ages of the $11$ employees of a start-up are $22, 24, 25, 27, 28, 30, 32, 35, 38, 40, 45$. Taking the quartiles as the $\\frac{n+1}{4}$th and $\\frac{3(n+1)}{4}$th values, the quartile deviation of the ages is",
+    "options": [
+      "$6.5$ years",
+      "$13$ years",
+      "$7$ years",
+      "$6$ years"
+    ],
+    "answer": 0,
+    "explanation": "$Q_1$ is the $3$rd value, $25$, and $Q_3$ the $9$th value, $38$. Quartile deviation $= \\frac{38 - 25}{2} = 6.5$ years."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Salaries in an office have mean Rs. $20000$ and standard deviation Rs. $3000$. Every salary is raised by $10\\%$ and then a bonus of Rs. $500$ is added. The new standard deviation is",
+    "options": [
+      "Rs. $3300$",
+      "Rs. $3800$",
+      "Rs. $3000$",
+      "Rs. $3500$"
+    ],
+    "answer": 0,
+    "explanation": "Each new salary is $1.1x + 500$. The added Rs. $500$ shifts but does not spread the data, so the new SD is $1.1 \\times 3000 = $ Rs. $3300$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In a lab, every pair of readings of the length $L$ (cm) of a spring and the load $W$ (N) on it satisfies $L = 12 + 0.5W$ exactly. The correlation coefficient between $L$ and $W$ is",
+    "options": [
+      "$1$",
+      "$0.5$",
+      "$-1$",
+      "$0$"
+    ],
+    "answer": 0,
+    "explanation": "All points lie on a straight line with positive slope, so the correlation is perfect and positive: $r = 1$. The slope $0.5$ is the regression coefficient, not $r$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For a company, the regression line of monthly sales $y$ (thousand rupees) on advertising spend $x$ (thousand rupees) is $y = 4x + 30$. The estimated sales for an advertising spend of Rs. $15$ thousand are",
+    "options": [
+      "Rs. $120$ thousand",
+      "Rs. $90$ thousand",
+      "Rs. $75$ thousand",
+      "Rs. $60$ thousand"
+    ],
+    "answer": 1,
+    "explanation": "Substituting $x = 15$: $y = 4(15) + 30 = 90$, that is Rs. $90$ thousand."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For a class, weekly study hours $x$ have mean $20$ and SD $4$, test marks $y$ have mean $50$ and SD $10$, and $r = 0.6$. Using the regression of $y$ on $x$, the estimated mark of a student who studies $24$ hours a week is",
+    "options": [
+      "$50.96$",
+      "$52.4$",
+      "$60$",
+      "$56$"
+    ],
+    "answer": 3,
+    "explanation": "$b_{yx} = r\\frac{\\sigma_y}{\\sigma_x} = 0.6 \\times \\frac{10}{4} = 1.5$, so $y = 50 + 1.5(24 - 20) = 56$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two judges rank $6$ dancers in a competition. The squares of the differences between the two ranks of each dancer add up to $14$. Spearman's rank correlation coefficient between the judges is",
+    "options": [
+      "$0.6$",
+      "$0.4$",
+      "$0.8$",
+      "$0.9$"
+    ],
+    "answer": 0,
+    "explanation": "$\\rho = 1 - \\frac{6\\sum d^2}{n(n^2 - 1)} = 1 - \\frac{6 \\times 14}{6 \\times 35} = 1 - 0.4 = 0.6$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Hours of practice $x$ and typing speeds $y$ (words per minute) of five trainees are $(1, 50), (2, 55), (3, 65), (4, 70), (5, 85)$. The regression coefficient of $y$ on $x$ is",
+    "options": [
+      "$10$",
+      "$8.5$",
+      "$7$",
+      "$0.113$"
+    ],
+    "answer": 1,
+    "explanation": "$\\bar x = 3$, $\\bar y = 65$; $\\sum (x - \\bar x)(y - \\bar y) = 30 + 10 + 0 + 5 + 40 = 85$ and $\\sum (x - \\bar x)^2 = 10$, so $b_{yx} = \\frac{85}{10} = 8.5$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In a market study, the covariance between the price of an item and the quantity demanded is $-24$; the standard deviations of price and quantity are $4$ and $10$. The correlation coefficient between price and quantity is",
+    "options": [
+      "$-0.6$",
+      "$0.6$",
+      "$-2.4$",
+      "$-0.24$"
+    ],
+    "answer": 0,
+    "explanation": "$r = \\frac{\\mathrm{Cov}}{\\sigma_x\\sigma_y} = \\frac{-24}{4 \\times 10} = -0.6$: as price rises, demand tends to fall."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A commuter's travel times to work on five days were $12, 15, 18, 20$ and $25$ minutes. The mean deviation of these times about their mean is",
+    "options": [
+      "$4.5$ min",
+      "$2.8$ min",
+      "$18$ min",
+      "$3.6$ min"
+    ],
+    "answer": 3,
+    "explanation": "The mean is $\\frac{90}{5} = 18$. Absolute deviations $6, 3, 0, 2, 7$ add to $18$, so the mean deviation is $\\frac{18}{5} = 3.6$ min."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The rainfall (in mm) at a station over five months was $40, 60, 50, 70$ and $30$. The standard deviation of the monthly rainfall is",
+    "options": [
+      "$10\\sqrt{2}$ mm",
+      "$200$ mm",
+      "$20$ mm",
+      "$5\\sqrt{10}$ mm"
+    ],
+    "answer": 0,
+    "explanation": "The mean is $50$; squared deviations $100, 100, 0, 400, 400$ add to $1000$. Variance $= \\frac{1000}{5} = 200$, so SD $= \\sqrt{200} = 10\\sqrt2$ mm."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "During a year the retail price of a kilogram of rice in a market ranged from Rs. $60$ to Rs. $90$. The coefficient of range of the price is",
+    "options": [
+      "$30$",
+      "$0.2$",
+      "$0.5$",
+      "$0.33$"
+    ],
+    "answer": 1,
+    "explanation": "Coefficient of range $= \\frac{L - S}{L + S} = \\frac{90 - 60}{90 + 60} = \\frac{30}{150} = 0.2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In a village survey, the numbers of families having $0, 1, 2, 3, 4$ children are $4, 6, f, 10, 5$. The mean number of children per family is $2.2$. The value of $f$ is",
+    "options": [
+      "$5$",
+      "$6$",
+      "$4$",
+      "$10$"
+    ],
+    "answer": 0,
+    "explanation": "$\\frac{6 + 2f + 30 + 20}{25 + f} = 2.2$ gives $56 + 2f = 55 + 2.2f$, so $0.2f = 1$ and $f = 5$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Lab group A made $20$ readings with mean $50$ and standard deviation $3$; group B made $30$ readings of the same quantity with mean $55$ and standard deviation $4$. The variance of all $50$ readings taken together is",
+    "options": [
+      "$12.5$",
+      "$19.2$",
+      "$13.2$",
+      "$25$"
+    ],
+    "answer": 1,
+    "explanation": "The combined mean is $\\frac{1000 + 1650}{50} = 53$. Variance $= \\frac{20(9 + 3^2) + 30(16 + 2^2)}{50} = \\frac{360 + 600}{50} = 19.2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In a histogram of ages, the class $0$–$10$ years has frequency $20$ and is drawn as a bar $2$ cm tall. The class $10$–$30$ years has frequency $60$. For a correct histogram, the bar for $10$–$30$ years must be",
+    "options": [
+      "$6$ cm tall",
+      "$12$ cm tall",
+      "$2$ cm tall",
+      "$3$ cm tall"
+    ],
+    "answer": 3,
+    "explanation": "Bar heights show frequency per unit width: $\\frac{20}{10} = 2$ per year gives $2$ cm, and $\\frac{60}{20} = 3$ per year gives $3$ cm."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A family's monthly budget of Rs. $40000$ includes Rs. $12000$ for food. In a pie chart of the budget, the angle of the food sector is",
+    "options": [
+      "$108^\\circ$",
+      "$120^\\circ$",
+      "$30^\\circ$",
+      "$72^\\circ$"
+    ],
+    "answer": 0,
+    "explanation": "Angle $= \\frac{12000}{40000} \\times 360^\\circ = 0.3 \\times 360^\\circ = 108^\\circ$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In a pie chart of a household's monthly spending of Rs. $32000$, the sector for rent has an angle of $81^\\circ$. The monthly rent is",
+    "options": [
+      "Rs. $7200$",
+      "Rs. $8000$",
+      "Rs. $8100$",
+      "Rs. $6400$"
+    ],
+    "answer": 0,
+    "explanation": "Rent $= \\frac{81}{360} \\times 32000 = 0.225 \\times 32000 = $ Rs. $7200$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "An investment grows by $25\\%$ in the first year and by $80\\%$ in the second year. The constant yearly growth rate that would give the same value after two years is",
+    "options": [
+      "$52.5\\%$",
+      "$55\\%$",
+      "$50\\%$",
+      "$45\\%$"
+    ],
+    "answer": 2,
+    "explanation": "The growth factors are $1.25$ and $1.8$; their geometric mean is $\\sqrt{1.25 \\times 1.8} = \\sqrt{2.25} = 1.5$, a steady growth of $50\\%$ a year."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A shopper spends Rs. $600$ on apples at Rs. $100$ per kg and another Rs. $600$ on apples at Rs. $150$ per kg. The average price per kg she paid is",
+    "options": [
+      "Rs. $125$",
+      "Rs. $122.5$",
+      "Rs. $120$",
+      "Rs. $130$"
+    ],
+    "answer": 2,
+    "explanation": "She buys $6$ kg and $4$ kg, i.e. $10$ kg for Rs. $1200$: average price Rs. $120$ per kg (the harmonic mean of $100$ and $150$)."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A survey records the household incomes of a town that has a few extremely rich families. The average that best represents a typical household's income is the",
+    "options": [
+      "arithmetic mean",
+      "range",
+      "median",
+      "coefficient of variation"
+    ],
+    "answer": 2,
+    "explanation": "The median depends only on the middle of the ordered data, so a few extreme incomes do not drag it, unlike the mean."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A tailor sold shirts of collar sizes $38, 40, 42$ and $44$ in numbers $12, 25, 31$ and $18$. The modal collar size is",
+    "options": [
+      "$40$",
+      "$31$",
+      "$42$",
+      "$41$"
+    ],
+    "answer": 2,
+    "explanation": "The size sold most often (frequency $31$) is $42$, so the mode is $42$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In a quiz, the marks $10, 20, 30, 40, 50$ were scored by $3, 7, 10, 6, 4$ contestants. The median mark is",
+    "options": [
+      "$30$",
+      "$40$",
+      "$20$",
+      "$25$"
+    ],
+    "answer": 0,
+    "explanation": "$N = 30$; the cumulative frequencies are $3, 10, 20, 26, 30$. The $15$th and $16$th values both fall in the group with cumulative frequency $20$, so the median is $30$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For a moderately skewed distribution of daily wages, the mean is Rs. $520$ and the mode is Rs. $490$. Using the empirical relation between mean, median and mode, the median is",
+    "options": [
+      "Rs. $505$",
+      "Rs. $510$",
+      "Rs. $500$",
+      "Rs. $515$"
+    ],
+    "answer": 1,
+    "explanation": "Mode $= 3\\,$Median $- 2\\,$Mean gives Median $= \\frac{2(520) + 490}{3} = \\frac{1530}{3} = $ Rs. $510$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The lifetimes of a batch of bulbs have mean $820$ hours, median $800$ hours and standard deviation $60$ hours. Karl Pearson's coefficient of skewness $\\frac{3(\\text{Mean} - \\text{Median})}{\\sigma}$ is",
+    "options": [
+      "$3$",
+      "$\\frac{1}{3}$",
+      "$-1$",
+      "$1$"
+    ],
+    "answer": 3,
+    "explanation": "$S_k = \\frac{3(820 - 800)}{60} = \\frac{60}{60} = 1$, a positive skew."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For rainfall $x$ (cm) and wheat yield $y$ (quintals per hectare) on a set of farms, the two regression lines are $4x - 5y + 180 = 0$ and $20x - 9y - 60 = 0$. The mean rainfall and the mean yield are",
+    "options": [
+      "$30$ cm and $60$ quintals",
+      "$60$ cm and $30$ quintals",
+      "$45$ cm and $72$ quintals",
+      "$24$ cm and $55.2$ quintals"
+    ],
+    "answer": 0,
+    "explanation": "Both regression lines pass through $(\\bar x, \\bar y)$. From the first, $4x = 5y - 180$; putting $x = \\frac{5y - 180}{4}$ in the second gives $25y - 900 - 9y - 60 = 0$, so $\\bar y = 60$ and $\\bar x = 30$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In a market study, the regression coefficient of demand on price is $-1.8$ and that of price on demand is $-0.2$. The correlation coefficient between price and demand is",
+    "options": [
+      "$-0.6$",
+      "$0.6$",
+      "$-0.36$",
+      "$-1$"
+    ],
+    "answer": 0,
+    "explanation": "$r^2 = b_{yx}b_{xy} = (-1.8)(-0.2) = 0.36$, so $|r| = 0.6$; $r$ takes the common negative sign of the coefficients, $r = -0.6$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For the marks of $50$ students, the less-than cumulative frequencies are: below $20$: $8$, below $40$: $22$, below $60$: $41$, below $80$: $50$. The number of students who scored from $40$ to below $60$ is",
+    "options": [
+      "$19$",
+      "$22$",
+      "$14$",
+      "$41$"
+    ],
+    "answer": 0,
+    "explanation": "Students below $60$ minus students below $40$: $41 - 22 = 19$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Ten stopwatch timings of one swing of a pendulum give $\\sum x = 20.0$ s and $\\sum x^2 = 40.4$ s$^2$. The standard deviation of the timings is",
+    "options": [
+      "$0.04$ s",
+      "$0.2$ s",
+      "$0.02$ s",
+      "$0.4$ s"
+    ],
+    "answer": 1,
+    "explanation": "Mean $= 2.0$ s; variance $= \\frac{40.4}{10} - 2.0^2 = 4.04 - 4 = 0.04$ s$^2$, so SD $= 0.2$ s."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For a group of adults, the correlation between height in centimetres and weight in kilograms is $0.72$. If every height is converted to inches and every weight to pounds, the correlation coefficient becomes",
+    "options": [
+      "$0.72 \\times 2.2$",
+      "$-0.72$",
+      "$0.72 \\times 2.54$",
+      "$0.72$"
+    ],
+    "answer": 3,
+    "explanation": "Changing units multiplies each variable by a positive constant, and $r$ does not change under a change of origin or of positive scale, so it stays $0.72$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A person saves Rs. $500$ in the first month and increases the saving by Rs. $100$ every month, for $12$ months. The mean monthly saving over the year is",
+    "options": [
+      "Rs. $1000$",
+      "Rs. $1150$",
+      "Rs. $1100$",
+      "Rs. $1050$"
+    ],
+    "answer": 3,
+    "explanation": "The savings form an arithmetic progression from Rs. $500$ to Rs. $1600$, whose mean is $\\frac{500 + 1600}{2} = $ Rs. $1050$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A thermometer in a greenhouse is read every hour and the readings rise steadily: $20, 22, 24, \\ldots, 36$ ($^\\circ$C), nine readings in all. The variance of the nine readings is",
+    "options": [
+      "$\\frac{20}{3}$",
+      "$\\frac{80}{3}$",
+      "$\\frac{82}{3}$",
+      "$30$"
+    ],
+    "answer": 1,
+    "explanation": "The readings are $2k$ for $k = 10, \\ldots, 18$, nine consecutive integers with variance $\\frac{9^2 - 1}{12} = \\frac{20}{3}$. Doubling multiplies the variance by $4$: $\\frac{80}{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "$21$ items on a shop shelf have a mean price of Rs. $150$. When the most expensive item, priced Rs. $270$, is sold, the mean price of the remaining items is",
+    "options": [
+      "Rs. $138$",
+      "Rs. $140$",
+      "Rs. $144$",
+      "Rs. $147$"
+    ],
+    "answer": 2,
+    "explanation": "Total $= 21 \\times 150 = 3150$; after removing Rs. $270$ the remaining $20$ items total $2880$, mean $\\frac{2880}{20} = $ Rs. $144$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The heights (in cm) of the eight players of a basketball squad are $182, 175, 190, 178, 186, 180, 194, 184$. The median height of the squad is",
+    "options": [
+      "$183$ cm",
+      "$186$ cm",
+      "$184$ cm",
+      "$183.625$ cm"
+    ],
+    "answer": 0,
+    "explanation": "In order: $175, 178, 180, 182, 184, 186, 190, 194$. With eight values the median is the mean of the 4th and 5th: $\\frac{182 + 184}{2} = 183$ cm."
+  }
+]

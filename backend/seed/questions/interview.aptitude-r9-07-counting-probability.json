@@ -1,0 +1,1442 @@
+[
+  {
+    "subject": "aptitude",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A hotel cook makes a thali by choosing 2 of the 5 vegetable curries on the menu and 1 of the 3 pickles. How many different thalis can be made?",
+    "options": [
+      "60",
+      "30",
+      "45",
+      "15"
+    ],
+    "answer": 1,
+    "explanation": "Curries: ${}^{5}C_{2} = 10$ ways; pickle: 3 ways. Total $10 \\times 3 = 30$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In how many different ways can all the letters of the word KATHMANDU be arranged?",
+    "options": [
+      "90,720",
+      "40,320",
+      "181,440",
+      "362,880"
+    ],
+    "answer": 2,
+    "explanation": "KATHMANDU has 9 letters with A appearing twice, so the count is $\\frac{9!}{2!} = 181440$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A five-digit number is called a palindrome if it reads the same from left to right and from right to left, like 47374. How many five-digit palindromes are there?",
+    "options": [
+      "1,000",
+      "900",
+      "9,000",
+      "810"
+    ],
+    "answer": 1,
+    "explanation": "The first digit has 9 choices (1 to 9), the second and third have 10 each, and the last two copy the first two: $9 \\times 10 \\times 10 = 900$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Seven friends, including Anil and Bina, sit in a row of seven seats. In how many arrangements are there exactly two people sitting between Anil and Bina?",
+    "options": [
+      "720",
+      "1,200",
+      "960",
+      "480"
+    ],
+    "answer": 2,
+    "explanation": "Their seats can be (1,4), (2,5), (3,6) or (4,7): 4 pairs, 2 orders each, and the other 5 friends in $5! = 120$ ways: $4 \\times 2 \\times 120 = 960$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A rectangular board is ruled into 5 columns and 3 rows of equal small squares. How many rectangles (squares included) can be traced along the ruled lines?",
+    "options": [
+      "105",
+      "60",
+      "90",
+      "45"
+    ],
+    "answer": 2,
+    "explanation": "There are 6 vertical and 4 horizontal lines; a rectangle needs 2 of each: ${}^{6}C_{2} \\times {}^{4}C_{2} = 15 \\times 6 = 90$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "At the end of a workshop every participant shook hands once with every other participant, and 78 handshakes were made in all. How many participants were there?",
+    "options": [
+      "39",
+      "12",
+      "13",
+      "14"
+    ],
+    "answer": 2,
+    "explanation": "$\\frac{n(n-1)}{2} = 78$ gives $n(n-1) = 156 = 13 \\times 12$, so $n = 13$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The fence of a garden is shaped like a polygon that has 35 diagonals. How many sides does the polygon have?",
+    "options": [
+      "12",
+      "7",
+      "10",
+      "9"
+    ],
+    "answer": 2,
+    "explanation": "A polygon with $n$ sides has $\\frac{n(n-3)}{2}$ diagonals; $\\frac{n(n-3)}{2} = 35$ gives $n(n-3) = 70$, so $n = 10$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A path 8 tiles long and 1 tile wide is to be paved with 1 by 1 tiles and 1 by 2 tiles (all tiles of the same size look alike). In how many ways can it be paved?",
+    "options": [
+      "21",
+      "34",
+      "55",
+      "64"
+    ],
+    "answer": 1,
+    "explanation": "If $t(n)$ is the number of ways for length $n$, the last tile is short or long, so $t(n) = t(n-1) + t(n-2)$ with $t(1) = 1$, $t(2) = 2$: 1, 2, 3, 5, 8, 13, 21, 34."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A courier in a city of square blocks must travel 5 blocks east and 3 blocks north, moving only east or north at every crossing. How many different routes can the courier take?",
+    "options": [
+      "28",
+      "70",
+      "15",
+      "56"
+    ],
+    "answer": 3,
+    "explanation": "A route is a row of 8 moves of which 3 are north: ${}^{8}C_{3} = 56$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "On a grid of streets a cyclist goes 4 blocks east and 4 blocks north, moving only east or north. The crossing reached after 2 blocks east and 2 blocks north is closed. How many routes avoid it?",
+    "options": [
+      "36",
+      "40",
+      "34",
+      "70"
+    ],
+    "answer": 2,
+    "explanation": "All routes: ${}^{8}C_{4} = 70$. Routes through the closed crossing: ${}^{4}C_{2} \\times {}^{4}C_{2} = 36$. So $70 - 36 = 34$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "How many positive whole numbers divide 720 exactly?",
+    "options": [
+      "28",
+      "24",
+      "30",
+      "36"
+    ],
+    "answer": 2,
+    "explanation": "$720 = 2^4 \\times 3^2 \\times 5$, so it has $(4+1)(2+1)(1+1) = 30$ divisors."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Six guests, including Hari and Sita, sit at a round table with six equally spaced chairs. In how many seatings (rotations counted as the same) do Hari and Sita sit directly opposite each other?",
+    "options": [
+      "12",
+      "48",
+      "24",
+      "120"
+    ],
+    "answer": 2,
+    "explanation": "Seat Hari anywhere; Sita's chair is then fixed opposite him, and the other 4 guests fill the remaining chairs in $4! = 24$ ways."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Eight different beads are threaded on a bracelet that can be turned over. How many different bracelets can be made?",
+    "options": [
+      "1,260",
+      "2,520",
+      "5,040",
+      "40,320"
+    ],
+    "answer": 1,
+    "explanation": "Circular arrangements: $(8-1)! = 5040$; turning over makes each look like its mirror, so divide by 2: $2520$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A trekking team of 4 is picked from 6 porters and 5 guides. The team must include at least 2 guides. How many teams are possible?",
+    "options": [
+      "215",
+      "150",
+      "200",
+      "265"
+    ],
+    "answer": 0,
+    "explanation": "Teams with 2, 3 or 4 guides: ${}^{5}C_{2}{}^{6}C_{2} + {}^{5}C_{3}{}^{6}C_{1} + {}^{5}C_{4} = 150 + 60 + 5 = 215$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In how many ways can three numbers be chosen from 1 to 15 so that no two of the chosen numbers are consecutive?",
+    "options": [
+      "286",
+      "364",
+      "455",
+      "220"
+    ],
+    "answer": 0,
+    "explanation": "For chosen $a < b < c$, the numbers $a$, $b-1$, $c-2$ are any 3 different numbers from 1 to 13, so the count is ${}^{13}C_{3} = 286$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "How many arrangements of the letters of ROTATOR read the same from left to right and from right to left?",
+    "options": [
+      "630",
+      "12",
+      "3",
+      "6"
+    ],
+    "answer": 3,
+    "explanation": "A appears once, so it must stand in the middle. The first three places hold R, O and T in any order ($3! = 6$), and the last three mirror them."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A four-digit mobile PIN (digits 0 to 9, a leading 0 allowed) uses exactly two different digits, each of them twice, such as 3773. How many such PINs are there?",
+    "options": [
+      "270",
+      "135",
+      "540",
+      "1,080"
+    ],
+    "answer": 0,
+    "explanation": "Choose the two digits: ${}^{10}C_{2} = 45$; arrange them as two pairs: $\\frac{4!}{2!\\,2!} = 6$. Total $45 \\times 6 = 270$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A bus route has 12 stops. A ticket shows the stop where a passenger boards and the stop where he gets off, and buses run in both directions. How many different tickets are needed?",
+    "options": [
+      "144",
+      "121",
+      "66",
+      "132"
+    ],
+    "answer": 3,
+    "explanation": "The boarding stop has 12 choices and the getting-off stop 11: $12 \\times 11 = 132$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A flag has three horizontal stripes. Each stripe is coloured with one of 6 colours, and stripes that touch must have different colours; the top and bottom stripes may match. How many flags are possible?",
+    "options": [
+      "150",
+      "216",
+      "120",
+      "180"
+    ],
+    "answer": 0,
+    "explanation": "Top stripe: 6 ways; middle: 5 (not the top's colour); bottom: 5 (not the middle's colour): $6 \\times 5 \\times 5 = 150$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A round plate is split into four fixed sectors named North, East, South and West, in that order around it. Each sector is painted red, green or blue, and sectors that share a border must differ. How many paintings are possible?",
+    "options": [
+      "24",
+      "18",
+      "12",
+      "6"
+    ],
+    "answer": 1,
+    "explanation": "If North and South match: 3 ways for them, then 2 each for East and West, giving 12. If they differ: $3 \\times 2 = 6$ ways, then East and West each have 1 choice, giving 6. Total 18."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Five students put their tiffin boxes on a table and each picks one up at random. In how many ways can it happen that no student picks up his own box?",
+    "options": [
+      "44",
+      "60",
+      "24",
+      "119"
+    ],
+    "answer": 0,
+    "explanation": "This is the derangement number $5!\\left(1 - 1 + \\frac{1}{2} - \\frac{1}{6} + \\frac{1}{24} - \\frac{1}{120}\\right) = 60 - 20 + 5 - 1 = 44$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Five letters are put into five addressed envelopes, one in each. In how many ways do exactly two letters reach the right envelope?",
+    "options": [
+      "20",
+      "60",
+      "40",
+      "10"
+    ],
+    "answer": 0,
+    "explanation": "Choose the 2 correct letters: ${}^{5}C_{2} = 10$; the other 3 must all be wrong, which happens in 2 ways: $10 \\times 2 = 20$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Six different books are given to three students, Raj, Kiran and Puja, so that each receives exactly two. In how many ways can this be done?",
+    "options": [
+      "720",
+      "15",
+      "90",
+      "30"
+    ],
+    "answer": 2,
+    "explanation": "Raj gets ${}^{6}C_{2} = 15$ choices, Kiran ${}^{4}C_{2} = 6$, Puja the last 2: $15 \\times 6 = 90$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Six different books are to be tied into three bundles of two books each. The bundles are not labelled. In how many ways can this be done?",
+    "options": [
+      "30",
+      "90",
+      "45",
+      "15"
+    ],
+    "answer": 3,
+    "explanation": "Labelled bundles would give $\\frac{6!}{2!\\,2!\\,2!} = 90$; the 3 bundles can be ordered in $3! = 6$ ways, so $90 \\div 6 = 15$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Ten points lie in a plane and exactly 4 of them are on one straight line; no other three are on a line. How many triangles have their corners at these points?",
+    "options": [
+      "104",
+      "116",
+      "120",
+      "112"
+    ],
+    "answer": 1,
+    "explanation": "${}^{10}C_{3} = 120$ sets of three points, minus the ${}^{4}C_{3} = 4$ sets lying on the line: 116."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "What is the greatest number of points where 4 straight lines and 3 circles drawn on a page can meet one another?",
+    "options": [
+      "30",
+      "33",
+      "24",
+      "36"
+    ],
+    "answer": 3,
+    "explanation": "Line with line: ${}^{4}C_{2} = 6$; circle with circle: $2 \\times {}^{3}C_{2} = 6$; line with circle: $2 \\times 4 \\times 3 = 24$. Total 36."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A survey has 8 questions, each answered yes or no. How many different answer sheets have exactly 5 yes answers?",
+    "options": [
+      "40",
+      "56",
+      "256",
+      "28"
+    ],
+    "answer": 1,
+    "explanation": "Choose which 5 of the 8 answers are yes: ${}^{8}C_{5} = 56$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "How many three-digit numbers have every digit odd?",
+    "options": [
+      "150",
+      "125",
+      "60",
+      "100"
+    ],
+    "answer": 1,
+    "explanation": "Each of the three places can take 1, 3, 5, 7 or 9: $5^3 = 125$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In how many arrangements of the letters of NEPAL do the vowels occupy only odd-numbered places (1st, 3rd, 5th)?",
+    "options": [
+      "12",
+      "6",
+      "36",
+      "72"
+    ],
+    "answer": 2,
+    "explanation": "Place E and A in 2 of the 3 odd places: $3 \\times 2 = 6$ ways; the consonants N, P, L fill the rest in $3! = 6$ ways: 36."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "All arrangements of the letters of MATH are listed in dictionary order. In which position does MATH itself appear?",
+    "options": [
+      "12th",
+      "13th",
+      "14th",
+      "15th"
+    ],
+    "answer": 2,
+    "explanation": "Words starting with A or H: $2 \\times 3! = 12$. Then MAHT is 13th and MATH is 14th."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In how many ways can two squares that share a side be chosen on an 8 by 8 chessboard?",
+    "options": [
+      "112",
+      "56",
+      "224",
+      "128"
+    ],
+    "answer": 0,
+    "explanation": "Each row has 7 side-by-side pairs, giving $8 \\times 7 = 56$; each column also gives 56: total 112."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A board is ruled into 6 by 6 small squares. How many squares of all sizes can be seen on it?",
+    "options": [
+      "55",
+      "36",
+      "91",
+      "140"
+    ],
+    "answer": 2,
+    "explanation": "Squares of side $k$ number $(7-k)^2$, so the total is $1^2 + 2^2 + \\dots + 6^2 = 91$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A basket holds 3 identical apples, 4 identical oranges and 2 identical mangoes. In how many ways can at least one fruit be chosen?",
+    "options": [
+      "24",
+      "59",
+      "511",
+      "60"
+    ],
+    "answer": 1,
+    "explanation": "Apples can be taken 0 to 3 (4 ways), oranges 0 to 4 (5 ways), mangoes 0 to 2 (3 ways): $4 \\times 5 \\times 3 - 1 = 59$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A hostel compound has 4 gates. In how many ways can a student enter by one gate and leave by a different gate?",
+    "options": [
+      "12",
+      "16",
+      "6",
+      "8"
+    ],
+    "answer": 0,
+    "explanation": "Entry gate: 4 choices; exit gate: 3 remaining choices: $4 \\times 3 = 12$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Four boys and three girls stand in a row so that boys and girls alternate. How many such rows are there?",
+    "options": [
+      "72",
+      "144",
+      "5,040",
+      "288"
+    ],
+    "answer": 1,
+    "explanation": "The pattern must be B G B G B G B, so the boys go in $4! = 24$ ways and the girls in $3! = 6$ ways: 144."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Five friends, including Ram and Shyam, sit around a round table. In how many seatings (rotations counted as the same) are Ram and Shyam not next to each other?",
+    "options": [
+      "6",
+      "12",
+      "72",
+      "24"
+    ],
+    "answer": 1,
+    "explanation": "All seatings: $4! = 24$. With Ram and Shyam together: $3! \\times 2 = 12$. So $24 - 12 = 12$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Nine volunteers are split into three teams of 2, 3 and 4 people. In how many ways can this be done?",
+    "options": [
+      "2,520",
+      "630",
+      "288",
+      "1,260"
+    ],
+    "answer": 3,
+    "explanation": "The team sizes differ, so the count is $\\frac{9!}{2!\\,3!\\,4!} = 1260$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Five students are each assigned to one of three projects, and every project must get at least one student. In how many ways can this be done?",
+    "options": [
+      "150",
+      "60",
+      "243",
+      "125"
+    ],
+    "answer": 0,
+    "explanation": "All assignments: $3^5 = 243$. Subtract those missing a project: $3 \\times 2^5 - 3 \\times 1^5 = 93$. So $243 - 93 = 150$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "All six three-digit numbers that use the digits 1, 2 and 3 once each are added together. What is the sum?",
+    "options": [
+      "1,332",
+      "1,998",
+      "666",
+      "1,221"
+    ],
+    "answer": 0,
+    "explanation": "Each digit appears twice in each place, so the sum is $2 \\times (1+2+3) \\times 111 = 1332$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Ten people stand in a circle. In how many ways can two of them be chosen who are not standing next to each other?",
+    "options": [
+      "45",
+      "40",
+      "35",
+      "25"
+    ],
+    "answer": 2,
+    "explanation": "All pairs: ${}^{10}C_{2} = 45$; neighbouring pairs: 10. So $45 - 10 = 35$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "How many triangles can be formed with corners at the vertices of a regular 10-sided polygon so that no side of the triangle is a side of the polygon?",
+    "options": [
+      "120",
+      "70",
+      "60",
+      "50"
+    ],
+    "answer": 3,
+    "explanation": "All triangles: 120. With exactly one shared side: $10 \\times 6 = 60$; with two shared sides: 10. So $120 - 60 - 10 = 50$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A number is picked at random from 1 to 100. What is the probability that it is a perfect square or a perfect cube?",
+    "options": [
+      "$\\frac{7}{50}$",
+      "$\\frac{3}{25}$",
+      "$\\frac{13}{100}$",
+      "$\\frac{1}{10}$"
+    ],
+    "answer": 1,
+    "explanation": "Squares: 10; cubes: 1, 8, 27, 64 (4); both: 1 and 64. $10 + 4 - 2 = 12$, so $\\frac{12}{100} = \\frac{3}{25}$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A bag has 4 red, 5 blue and 3 green marbles. Two marbles are taken out together. What is the probability that they are the same colour?",
+    "options": [
+      "$\\frac{5}{22}$",
+      "$\\frac{19}{66}$",
+      "$\\frac{1}{3}$",
+      "$\\frac{25}{72}$"
+    ],
+    "answer": 1,
+    "explanation": "Same-colour pairs: ${}^{4}C_{2} + {}^{5}C_{2} + {}^{3}C_{2} = 6 + 10 + 3 = 19$ out of ${}^{12}C_{2} = 66$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A bag has 4 red, 5 blue and 3 green marbles. Three marbles are taken out together. What is the probability of getting one of each colour?",
+    "options": [
+      "$\\frac{2}{11}$",
+      "$\\frac{5}{22}$",
+      "$\\frac{1}{6}$",
+      "$\\frac{3}{11}$"
+    ],
+    "answer": 3,
+    "explanation": "Favourable: $4 \\times 5 \\times 3 = 60$; total ${}^{12}C_{3} = 220$. $\\frac{60}{220} = \\frac{3}{11}$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The letters of GORKHA are arranged in a random order. What is the probability that O and A stand next to each other?",
+    "options": [
+      "$\\frac{1}{6}$",
+      "$\\frac{1}{15}$",
+      "$\\frac{1}{3}$",
+      "$\\frac{2}{5}$"
+    ],
+    "answer": 2,
+    "explanation": "Together: $5! \\times 2 = 240$ of $6! = 720$ arrangements, so $\\frac{1}{3}$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Five people, including Gita and Mina, stand in a row in random order. What is the probability that Gita and Mina stand at the two ends?",
+    "options": [
+      "$\\frac{2}{5}$",
+      "$\\frac{1}{20}$",
+      "$\\frac{1}{5}$",
+      "$\\frac{1}{10}$"
+    ],
+    "answer": 3,
+    "explanation": "Gita and Mina at the ends in 2 ways, the others in $3! = 6$: $\\frac{12}{120} = \\frac{1}{10}$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "One card is drawn from a well-shuffled pack of 52. What is the probability that it is a red face card or an ace?",
+    "options": [
+      "$\\frac{2}{13}$",
+      "$\\frac{3}{13}$",
+      "$\\frac{5}{26}$",
+      "$\\frac{9}{52}$"
+    ],
+    "answer": 2,
+    "explanation": "Red face cards: 6; aces: 4; no overlap. $\\frac{10}{52} = \\frac{5}{26}$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Two cards are drawn one after another without replacement from a pack of 52. What is the probability that both are kings?",
+    "options": [
+      "$\\frac{1}{169}$",
+      "$\\frac{2}{221}$",
+      "$\\frac{1}{26}$",
+      "$\\frac{1}{221}$"
+    ],
+    "answer": 3,
+    "explanation": "$\\frac{4}{52} \\times \\frac{3}{51} = \\frac{12}{2652} = \\frac{1}{221}$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two fair dice are thrown and the sum is 8. Given this, what is the probability that one of the dice shows 3?",
+    "options": [
+      "$\\frac{2}{5}$",
+      "$\\frac{1}{5}$",
+      "$\\frac{1}{18}$",
+      "$\\frac{1}{3}$"
+    ],
+    "answer": 0,
+    "explanation": "Sum 8 comes from (2,6), (3,5), (4,4), (5,3), (6,2); two of these five contain a 3: $\\frac{2}{5}$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Three students try a puzzle on their own. Their chances of solving it are $\\frac{1}{3}$, $\\frac{1}{4}$ and $\\frac{1}{5}$. What is the probability that the puzzle gets solved?",
+    "options": [
+      "$\\frac{1}{60}$",
+      "$\\frac{2}{5}$",
+      "$\\frac{3}{5}$",
+      "$\\frac{47}{60}$"
+    ],
+    "answer": 2,
+    "explanation": "Nobody solves it with probability $\\frac{2}{3} \\times \\frac{3}{4} \\times \\frac{4}{5} = \\frac{2}{5}$, so it is solved with probability $\\frac{3}{5}$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "An archer hits the target with probability 0.7 on each shot, independently. What is the probability of at least one hit in three shots?",
+    "options": [
+      "0.657",
+      "0.973",
+      "0.9",
+      "0.343"
+    ],
+    "answer": 1,
+    "explanation": "All three miss with probability $0.3^3 = 0.027$, so at least one hit has probability $1 - 0.027 = 0.973$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In a fair-ground game you roll a die. You win Rs. 12 if it shows 6 and lose Rs. 3 otherwise. What is your expected result per game?",
+    "options": [
+      "a gain of Rs. 1.50",
+      "a gain of Rs. 9",
+      "a gain of Rs. 0.50",
+      "a loss of Rs. 0.50"
+    ],
+    "answer": 3,
+    "explanation": "$\\frac{1}{6} \\times 12 - \\frac{5}{6} \\times 3 = 2 - 2.5 = -0.5$, a loss of Rs. 0.50 per game."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A point is chosen at random inside a square of side 2 cm. What is the probability that it lies within 1 cm of the centre of the square?",
+    "options": [
+      "$\\frac{\\pi}{4}$",
+      "$\\frac{3}{4}$",
+      "$\\frac{1}{2}$",
+      "$\\frac{\\pi}{2}$"
+    ],
+    "answer": 0,
+    "explanation": "The favourable region is a circle of radius 1 with area $\\pi$, inside a square of area 4: $\\frac{\\pi}{4}$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A whole number from 1 to 30 is chosen at random. What is the probability that it has no common factor with 30 other than 1?",
+    "options": [
+      "$\\frac{11}{30}$",
+      "$\\frac{1}{3}$",
+      "$\\frac{4}{15}$",
+      "$\\frac{7}{15}$"
+    ],
+    "answer": 2,
+    "explanation": "The numbers prime to 30 are 1, 7, 11, 13, 17, 19, 23, 29: 8 of 30, so $\\frac{4}{15}$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The letters of LEVEL are arranged at random. What is the probability that the arrangement reads the same from both ends?",
+    "options": [
+      "$\\frac{1}{10}$",
+      "$\\frac{1}{30}$",
+      "$\\frac{1}{60}$",
+      "$\\frac{1}{15}$"
+    ],
+    "answer": 3,
+    "explanation": "There are $\\frac{5!}{2!\\,2!} = 30$ arrangements. V must be in the middle, and the first two places hold L and E in 2 ways: $\\frac{2}{30} = \\frac{1}{15}$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Three people are picked at random. Taking every day of the week as equally likely for a birthday, what is the probability that all three were born on different days of the week?",
+    "options": [
+      "$\\frac{6}{7}$",
+      "$\\frac{5}{7}$",
+      "$\\frac{30}{49}$",
+      "$\\frac{1}{49}$"
+    ],
+    "answer": 2,
+    "explanation": "$\\frac{7 \\times 6 \\times 5}{7^3} = \\frac{210}{343} = \\frac{30}{49}$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Four people are picked at random. Taking every day of the week as equally likely for a birthday, what is the probability that at least two of them were born on the same day of the week?",
+    "options": [
+      "$\\frac{1561}{2401}$",
+      "$\\frac{840}{2401}$",
+      "$\\frac{6}{7}$",
+      "$\\frac{4}{7}$"
+    ],
+    "answer": 0,
+    "explanation": "All different: $\\frac{7 \\times 6 \\times 5 \\times 4}{7^4} = \\frac{840}{2401}$. So at least two share a day: $1 - \\frac{840}{2401} = \\frac{1561}{2401}$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Four people get into a lift on the ground floor of a building with 5 floors above. Each gets off at one of these 5 floors, every floor equally likely. What is the probability that they all get off at different floors?",
+    "options": [
+      "$\\frac{12}{125}$",
+      "$\\frac{24}{125}$",
+      "$\\frac{1}{5}$",
+      "$\\frac{4}{5}$"
+    ],
+    "answer": 1,
+    "explanation": "$\\frac{5 \\times 4 \\times 3 \\times 2}{5^4} = \\frac{120}{625} = \\frac{24}{125}$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A red die and a blue die are thrown. What is the probability that the red die shows a larger number than the blue die?",
+    "options": [
+      "$\\frac{5}{12}$",
+      "$\\frac{1}{2}$",
+      "$\\frac{7}{12}$",
+      "$\\frac{1}{3}$"
+    ],
+    "answer": 0,
+    "explanation": "The dice differ in 30 of 36 outcomes, and half of those favour red: $\\frac{15}{36} = \\frac{5}{12}$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A bag has 3 white and 2 black balls. A ball is drawn, put back, and a second ball is drawn. What is the probability that the two balls have different colours?",
+    "options": [
+      "$\\frac{13}{25}$",
+      "$\\frac{12}{25}$",
+      "$\\frac{6}{25}$",
+      "$\\frac{3}{5}$"
+    ],
+    "answer": 1,
+    "explanation": "White then black or black then white: $2 \\times \\frac{3}{5} \\times \\frac{2}{5} = \\frac{12}{25}$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A two-digit number is chosen at random. What is the probability that it is divisible by both 4 and 6?",
+    "options": [
+      "$\\frac{1}{12}$",
+      "$\\frac{4}{45}$",
+      "$\\frac{2}{45}$",
+      "$\\frac{1}{24}$"
+    ],
+    "answer": 1,
+    "explanation": "Divisible by both means divisible by 12: 12, 24, ..., 96 gives 8 of the 90 two-digit numbers: $\\frac{8}{90} = \\frac{4}{45}$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A fair coin is tossed until the first head appears. What is the probability that this happens on exactly the third toss?",
+    "options": [
+      "$\\frac{1}{4}$",
+      "$\\frac{1}{3}$",
+      "$\\frac{1}{8}$",
+      "$\\frac{3}{8}$"
+    ],
+    "answer": 2,
+    "explanation": "Tail, tail, then head: $\\frac{1}{2} \\times \\frac{1}{2} \\times \\frac{1}{2} = \\frac{1}{8}$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Asha and Bikash roll a fair die in turns, Asha first. The first to roll a 6 wins. What is the probability that Asha wins?",
+    "options": [
+      "$\\frac{6}{11}$",
+      "$\\frac{1}{2}$",
+      "$\\frac{5}{11}$",
+      "$\\frac{1}{6}$"
+    ],
+    "answer": 0,
+    "explanation": "Asha wins on her 1st, 2nd, ... turn: $\\frac{1}{6}\\left(1 + \\frac{25}{36} + \\dots\\right) = \\frac{1/6}{1 - 25/36} = \\frac{6}{11}$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two numbers are picked from 1 to 5, one after the other, and the same number may be picked twice. What is the probability that their product is greater than 10?",
+    "options": [
+      "$\\frac{2}{5}$",
+      "$\\frac{7}{25}$",
+      "$\\frac{9}{25}$",
+      "$\\frac{8}{25}$"
+    ],
+    "answer": 3,
+    "explanation": "Products above 10: (3,4), (3,5), (4,3), (4,4), (4,5), (5,3), (5,4), (5,5): 8 of 25 pairs."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A spinner shows the numbers 1 to 8, each equally likely. It is spun twice. What is the probability that the two results add up to 9?",
+    "options": [
+      "$\\frac{1}{8}$",
+      "$\\frac{1}{9}$",
+      "$\\frac{7}{64}$",
+      "$\\frac{1}{16}$"
+    ],
+    "answer": 0,
+    "explanation": "Every first result from 1 to 8 has exactly one partner making 9: 8 of 64 outcomes, $\\frac{1}{8}$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A four-digit PIN is set at random, each digit 0 to 9 and repeats allowed. What is the probability that its digits are strictly increasing from left to right?",
+    "options": [
+      "$\\frac{21}{1000}$",
+      "$\\frac{63}{5000}$",
+      "$\\frac{1}{10}$",
+      "$\\frac{1}{24}$"
+    ],
+    "answer": 0,
+    "explanation": "Each set of 4 different digits gives one increasing PIN: ${}^{10}C_{4} = 210$ of $10^4$, so $\\frac{210}{10000} = \\frac{21}{1000}$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For two events, $P(A) = 0.5$, $P(B) = 0.4$ and $P(A \\cup B) = 0.7$. What is $P(A \\mid B)$?",
+    "options": [
+      "0.2",
+      "0.8",
+      "0.5",
+      "0.4"
+    ],
+    "answer": 2,
+    "explanation": "$P(A \\cap B) = 0.5 + 0.4 - 0.7 = 0.2$, so $P(A \\mid B) = \\frac{0.2}{0.4} = 0.5$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "How many four-digit numbers have digits that add up to exactly 5, such as 2021 or 5000?",
+    "options": [
+      "56",
+      "35",
+      "70",
+      "20"
+    ],
+    "answer": 1,
+    "explanation": "Write the first digit as $1 + a$; then $a + b + c + d = 4$ in whole numbers, which has ${}^{7}C_{3} = 35$ solutions (no digit can exceed 5, so all are valid)."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A child climbs a staircase of 12 steps, taking either 2 steps or 3 steps at a time. In how many different ways can the child reach the top?",
+    "options": [
+      "7",
+      "9",
+      "12",
+      "16"
+    ],
+    "answer": 2,
+    "explanation": "Six 2-steps: 1 way; three 2-steps and two 3-steps: ${}^{5}C_{2} = 10$ orders; four 3-steps: 1 way. Total 12."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "When all the whole numbers from 1 to 199 are written down, how many times is the digit 1 written?",
+    "options": [
+      "120",
+      "100",
+      "160",
+      "140"
+    ],
+    "answer": 3,
+    "explanation": "Units place: 1, 11, ..., 191 gives 20; tens place: 10 to 19 and 110 to 119 gives 20; hundreds place: 100 to 199 gives 100. Total 140."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Four of the twelve hour marks on a clock face are joined to form a quadrilateral. How many of these quadrilaterals are rectangles?",
+    "options": [
+      "30",
+      "6",
+      "15",
+      "45"
+    ],
+    "answer": 2,
+    "explanation": "A rectangle drawn in a circle has both diagonals as diameters. The 12 marks give 6 diameters, and any 2 of them make a rectangle: ${}^{6}C_{2} = 15$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A ship sends signals by hanging 6 flags in a column: 3 identical red, 2 identical blue and 1 white, all used every time. How many different signals are possible?",
+    "options": [
+      "720",
+      "60",
+      "120",
+      "30"
+    ],
+    "answer": 1,
+    "explanation": "$\\frac{6!}{3!\\,2!\\,1!} = \\frac{720}{12} = 60$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "How many four-digit numbers have digits whose product is 12, such as 1262?",
+    "options": [
+      "12",
+      "30",
+      "36",
+      "24"
+    ],
+    "answer": 2,
+    "explanation": "The digit sets are {1, 1, 2, 6}, {1, 1, 3, 4} and {1, 2, 2, 3}; each can be arranged in $\\frac{4!}{2!} = 12$ ways: $3 \\times 12 = 36$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A die is rolled twice. What is the probability that the second number is at least double the first?",
+    "options": [
+      "$\\frac{5}{36}$",
+      "$\\frac{1}{3}$",
+      "$\\frac{1}{4}$",
+      "$\\frac{1}{6}$"
+    ],
+    "answer": 2,
+    "explanation": "First 1: second 2 to 6 (5 ways); first 2: 4 to 6 (3 ways); first 3: 6 (1 way). $\\frac{9}{36} = \\frac{1}{4}$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A date is picked at random from a month of 31 days. What is the probability that the digit 2 appears in the date?",
+    "options": [
+      "$\\frac{3}{31}$",
+      "$\\frac{11}{31}$",
+      "$\\frac{12}{31}$",
+      "$\\frac{13}{31}$"
+    ],
+    "answer": 2,
+    "explanation": "The dates are 2, 12 and 20 to 29: $1 + 1 + 10 = 12$ of 31."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A two-digit number is chosen at random. What is the probability that its tens digit is larger than its units digit?",
+    "options": [
+      "$\\frac{9}{20}$",
+      "$\\frac{5}{9}$",
+      "$\\frac{4}{9}$",
+      "$\\frac{1}{2}$"
+    ],
+    "answer": 3,
+    "explanation": "With tens digit $t$ there are $t$ smaller units digits, so $1 + 2 + \\dots + 9 = 45$ of the 90 numbers qualify: $\\frac{1}{2}$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A tray of 10 eggs has 3 cracked ones. Two eggs are taken at random. What is the probability that exactly one of them is cracked?",
+    "options": [
+      "$\\frac{21}{50}$",
+      "$\\frac{1}{15}$",
+      "$\\frac{7}{30}$",
+      "$\\frac{7}{15}$"
+    ],
+    "answer": 3,
+    "explanation": "One cracked and one good: $3 \\times 7 = 21$ of ${}^{10}C_{2} = 45$ pairs, so $\\frac{21}{45} = \\frac{7}{15}$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student guesses all 4 questions of a quiz, each with 4 options and one right answer. What is the probability of getting at least one right?",
+    "options": [
+      "$\\frac{1}{4}$",
+      "$\\frac{175}{256}$",
+      "$\\frac{81}{256}$",
+      "$\\frac{255}{256}$"
+    ],
+    "answer": 1,
+    "explanation": "All four wrong: $\\left(\\frac{3}{4}\\right)^4 = \\frac{81}{256}$, so at least one right: $1 - \\frac{81}{256} = \\frac{175}{256}$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A stick 12 cm long is cut at a point chosen at random. What is the probability that the longer piece is at least twice as long as the shorter piece?",
+    "options": [
+      "$\\frac{1}{3}$",
+      "$\\frac{3}{4}$",
+      "$\\frac{2}{3}$",
+      "$\\frac{1}{2}$"
+    ],
+    "answer": 2,
+    "explanation": "This needs the shorter piece to be at most 4 cm, so the cut must fall within 4 cm of either end: $\\frac{4 + 4}{12} = \\frac{2}{3}$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Two vertices of a regular octagon are chosen at random and joined. What is the probability that the segment is a diagonal and not a side?",
+    "options": [
+      "$\\frac{5}{8}$",
+      "$\\frac{5}{7}$",
+      "$\\frac{2}{7}$",
+      "$\\frac{3}{4}$"
+    ],
+    "answer": 1,
+    "explanation": "${}^{8}C_{2} = 28$ segments, 8 of them sides, so 20 diagonals: $\\frac{20}{28} = \\frac{5}{7}$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Raffle tickets are numbered 1 to 40 and one is drawn at random. What is the probability that the digits of its number add up to 5?",
+    "options": [
+      "$\\frac{3}{40}$",
+      "$\\frac{1}{10}$",
+      "$\\frac{1}{20}$",
+      "$\\frac{1}{8}$"
+    ],
+    "answer": 1,
+    "explanation": "The numbers are 5, 14, 23 and 32: $\\frac{4}{40} = \\frac{1}{10}$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A coin lands heads with probability 0.3. It is tossed 10 times. What is the expected number of heads?",
+    "options": [
+      "5",
+      "7",
+      "0.3",
+      "3"
+    ],
+    "answer": 3,
+    "explanation": "Expected heads $= np = 10 \\times 0.3 = 3$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The digits 1, 2, 3 and 4 are arranged in a random order to make a four-digit number. What is the probability that the number is divisible by 4?",
+    "options": [
+      "$\\frac{1}{3}$",
+      "$\\frac{1}{6}$",
+      "$\\frac{1}{4}$",
+      "$\\frac{1}{2}$"
+    ],
+    "answer": 2,
+    "explanation": "The last two digits must be 12, 24 or 32, each with 2 orders of the other digits: $\\frac{6}{24} = \\frac{1}{4}$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two friends each pick a whole number from 1 to 10 at random, on their own. What is the probability that their numbers differ by at most 1?",
+    "options": [
+      "$\\frac{1}{10}$",
+      "$\\frac{7}{25}$",
+      "$\\frac{9}{50}$",
+      "$\\frac{3}{10}$"
+    ],
+    "answer": 1,
+    "explanation": "Same number: 10 pairs; numbers differing by 1: $9 \\times 2 = 18$ pairs. $\\frac{28}{100} = \\frac{7}{25}$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Events A and B cannot happen together. $P(A) = 0.35$ and $P(B) = 0.25$. What is the probability that neither happens?",
+    "options": [
+      "0.3",
+      "0.6",
+      "0.5",
+      "0.4"
+    ],
+    "answer": 3,
+    "explanation": "$P(A \\cup B) = 0.35 + 0.25 = 0.6$ since they cannot both happen, so neither has probability $1 - 0.6 = 0.4$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In how many three-digit numbers is the middle digit larger than both the first and the last digit, as in 172 or 390?",
+    "options": [
+      "120",
+      "204",
+      "240",
+      "285"
+    ],
+    "answer": 2,
+    "explanation": "With middle digit $m$, the first digit has $m - 1$ choices (1 to $m-1$) and the last has $m$ (0 to $m-1$): $\\sum_{m=2}^{9} m(m-1) = 2 + 6 + 12 + 20 + 30 + 42 + 56 + 72 = 240$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A pizza shop offers 3 sizes and 2 crusts, and a customer may add any selection of 4 different toppings, including no topping at all. How many different pizzas can be ordered?",
+    "options": [
+      "48",
+      "90",
+      "24",
+      "96"
+    ],
+    "answer": 3,
+    "explanation": "Each topping is either added or not, giving $2^4 = 16$ choices; with sizes and crusts: $3 \\times 2 \\times 16 = 96$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two fair dice are thrown. What is the probability that both show prime numbers and the two numbers are different?",
+    "options": [
+      "$\\frac{1}{12}$",
+      "$\\frac{1}{9}$",
+      "$\\frac{1}{4}$",
+      "$\\frac{1}{6}$"
+    ],
+    "answer": 3,
+    "explanation": "The primes on a die are 2, 3 and 5; ordered pairs of two different primes: $3 \\times 2 = 6$ of 36, so $\\frac{1}{6}$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Three friends each choose one of 3 restaurants at random for lunch, on their own. What is the probability that they all end up in different restaurants?",
+    "options": [
+      "$\\frac{1}{3}$",
+      "$\\frac{1}{9}$",
+      "$\\frac{1}{27}$",
+      "$\\frac{2}{9}$"
+    ],
+    "answer": 3,
+    "explanation": "Different restaurants in $3! = 6$ of the $3^3 = 27$ equally likely choices: $\\frac{6}{27} = \\frac{2}{9}$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two of the nine small squares of a 3 by 3 board are picked at random. What is the probability that they share a side?",
+    "options": [
+      "$\\frac{1}{3}$",
+      "$\\frac{4}{9}$",
+      "$\\frac{1}{6}$",
+      "$\\frac{1}{4}$"
+    ],
+    "answer": 0,
+    "explanation": "There are ${}^{9}C_{2} = 36$ pairs; side-sharing pairs are 6 in the rows and 6 in the columns: $\\frac{12}{36} = \\frac{1}{3}$."
+  }
+]

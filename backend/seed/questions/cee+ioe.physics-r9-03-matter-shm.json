@@ -1,0 +1,1442 @@
+[
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "When the charge oscillations of an LC circuit are compared with a block oscillating on a spring, the inductance $L$ corresponds to",
+    "options": [
+      "the mass of the block",
+      "the spring constant",
+      "the reciprocal of the spring constant",
+      "the amplitude of the block"
+    ],
+    "answer": 0,
+    "explanation": "The magnetic energy $\\frac{1}{2}LI^2$ has the same form as the kinetic energy $\\frac{1}{2}mv^2$ with current in place of velocity, so $L$ plays the part of mass (and $\\frac{1}{C}$ that of the spring constant)."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A capacitor of 50 μF carrying a charge of 100 μC is connected across an ideal 20 mH inductor. The largest current in the resulting oscillations is",
+    "options": [
+      "0.016 A",
+      "1 A",
+      "0.01 A",
+      "0.1 A"
+    ],
+    "answer": 3,
+    "explanation": "$\\omega = \\frac{1}{\\sqrt{LC}} = \\frac{1}{\\sqrt{0.02 \\times 50 \\times 10^{-6}}} = 1000$ rad/s, and as in SHM the peak 'velocity' is $I_0 = \\omega Q_0 = 1000 \\times 10^{-4} = 0.1$ A."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "An ideal LC circuit has $L = 0.5$ H and $C = 8$ μF, and the largest charge on the capacitor is 40 μC. At the instant the charge on the capacitor is 20 μC, the energy stored in the inductor is",
+    "options": [
+      "100 μJ",
+      "50 μJ",
+      "75 μJ",
+      "25 μJ"
+    ],
+    "answer": 2,
+    "explanation": "Total energy $= \\frac{Q_0^2}{2C} = \\frac{(40 \\times 10^{-6})^2}{16 \\times 10^{-6}} = 100$ μJ; the capacitor then holds $\\frac{(20 \\times 10^{-6})^2}{16 \\times 10^{-6}} = 25$ μJ, so the inductor holds 75 μJ."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A simple pendulum of length 1.2 m has a bob of mass 10 g carrying a charge of $+5$ μC. It swings in a uniform electric field of 4000 N/C pointing vertically downward. Taking $g = 10\\ \\mathrm{m\\,s^{-2}}$, its period for small swings is about",
+    "options": [
+      "1.99 s",
+      "1.40 s",
+      "2.43 s",
+      "2.18 s"
+    ],
+    "answer": 0,
+    "explanation": "The electric force adds $\\frac{qE}{m} = \\frac{5 \\times 10^{-6} \\times 4000}{0.01} = 2\\ \\mathrm{m\\,s^{-2}}$ to $g$, so $T = 2\\pi\\sqrt{\\frac{1.2}{12}} \\approx 1.99$ s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A pendulum bob of mass 20 g carries a charge of 10 μC. With no electric field its period is $T_0$. A uniform horizontal electric field of $2 \\times 10^{4}$ N/C is then applied. Taking $g = 10\\ \\mathrm{m\\,s^{-2}}$, the new period of small oscillations about the new mean position is",
+    "options": [
+      "$\\frac{T_0}{\\sqrt{2}}$",
+      "$\\frac{T_0}{2^{1/4}}$",
+      "$T_0$",
+      "$2^{1/4}\\,T_0$"
+    ],
+    "answer": 1,
+    "explanation": "The electric force $qE = 0.2$ N equals the weight $mg = 0.2$ N and acts at right angles to it, so $g_{\\mathrm{eff}} = \\sqrt{2}\\,g$ and $T = \\frac{T_0}{(\\sqrt{2})^{1/2}} = \\frac{T_0}{2^{1/4}}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "An alternating current varies as $i = 5\\sin(100\\pi t)$ A, in the same way as the displacement in SHM. Starting from $t = 0$, the current first reaches 2.5 A after",
+    "options": [
+      "$\\frac{1}{200}$ s",
+      "$\\frac{1}{300}$ s",
+      "$\\frac{1}{1200}$ s",
+      "$\\frac{1}{600}$ s"
+    ],
+    "answer": 3,
+    "explanation": "$\\sin(100\\pi t) = \\frac{1}{2}$ first when $100\\pi t = \\frac{\\pi}{6}$, so $t = \\frac{1}{600}$ s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A straight tunnel is bored through the centre of the Earth (radius $6.4 \\times 10^{6}$ m, $g = 10\\ \\mathrm{m\\,s^{-2}}$ at the surface, uniform density). A stone dropped into it from the surface reaches the centre after about",
+    "options": [
+      "10 min",
+      "42 min",
+      "84 min",
+      "21 min"
+    ],
+    "answer": 3,
+    "explanation": "Inside the Earth the pull is proportional to the distance from the centre, so the motion is SHM with $T = 2\\pi\\sqrt{\\frac{R}{g}} = 2\\pi \\times 800 \\approx 5027$ s; the centre is reached after $\\frac{T}{4} \\approx 1257$ s $\\approx 21$ min."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A planet has twice the mass and twice the radius of the Earth. A pendulum that beats seconds on the Earth (period 2 s) will have a period there of about",
+    "options": [
+      "2 s",
+      "4 s",
+      "2.83 s",
+      "1.41 s"
+    ],
+    "answer": 2,
+    "explanation": "$g \\propto \\frac{M}{R^2}$, so on the planet $g' = \\frac{2}{4}g = \\frac{g}{2}$ and $T' = 2\\sqrt{2} \\approx 2.83$ s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A seconds pendulum (period 2 s at the Earth's surface) is carried to a height equal to half the Earth's radius. Its period there is",
+    "options": [
+      "3 s",
+      "2.45 s",
+      "4.5 s",
+      "2 s"
+    ],
+    "answer": 0,
+    "explanation": "$g' = g\\left(\\frac{R}{1.5R}\\right)^2 = \\frac{4g}{9}$, so $T' = 2\\sqrt{\\frac{9}{4}} = 3$ s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A small bar magnet oscillates in a uniform magnetic field with a period of 4 s. If the field is made four times stronger, the period becomes",
+    "options": [
+      "1 s",
+      "8 s",
+      "2 s",
+      "16 s"
+    ],
+    "answer": 2,
+    "explanation": "$T = 2\\pi\\sqrt{\\frac{I}{MB}}$, so $T \\propto \\frac{1}{\\sqrt{B}}$ and four times the field halves the period to 2 s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A compass needle at the centre of a vertical circular coil, placed in the magnetic meridian, makes 20 small oscillations a minute under the Earth's horizontal field alone. A current is sent through the coil so that it adds a field of three times the Earth's horizontal field at the centre, in the same direction. The needle now makes",
+    "options": [
+      "40 oscillations a minute",
+      "35 oscillations a minute",
+      "60 oscillations a minute",
+      "80 oscillations a minute"
+    ],
+    "answer": 0,
+    "explanation": "The frequency varies as $\\sqrt{B}$; the field becomes $B_H + 3B_H = 4B_H$, so the frequency doubles to 40 a minute."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A gas is held in a cylinder by a smooth piston of mass 2 kg and area 10 cm². In equilibrium the gas column is 20 cm long and its pressure is $1.2 \\times 10^{5}$ Pa. If the piston is pushed in slightly and released, and the gas stays at constant temperature, the period of its oscillations is about",
+    "options": [
+      "0.36 s",
+      "0.40 s",
+      "0.31 s",
+      "0.058 s"
+    ],
+    "answer": 0,
+    "explanation": "For an isothermal change $\\Delta P = -\\frac{P}{L}\\Delta x$, so the restoring force constant is $k = \\frac{PA}{L} = \\frac{1.2 \\times 10^5 \\times 10^{-3}}{0.2} = 600$ N/m and $T = 2\\pi\\sqrt{\\frac{2}{600}} \\approx 0.36$ s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Water fills a U-tube of uniform bore so that the total length of the liquid column is 40 cm. If the level in one arm is pushed down slightly and released, the period of the oscillations is about ($g = 10\\ \\mathrm{m\\,s^{-2}}$)",
+    "options": [
+      "1.26 s",
+      "0.89 s",
+      "0.63 s",
+      "0.14 s"
+    ],
+    "answer": 1,
+    "explanation": "A displacement $x$ gives a height difference $2x$, so the restoring force is $2A\\rho g x$ on mass $A\\rho L$ and $T = 2\\pi\\sqrt{\\frac{L}{2g}} = 2\\pi\\sqrt{0.02} \\approx 0.89$ s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A uniform wooden cylinder floats upright in water with 12 cm of its length below the surface. It is pressed down slightly and released. Ignoring the drag of the water, its period of vertical oscillation is about ($g = 10\\ \\mathrm{m\\,s^{-2}}$)",
+    "options": [
+      "0.49 s",
+      "0.69 s",
+      "0.97 s",
+      "0.11 s"
+    ],
+    "answer": 1,
+    "explanation": "Floating gives $mg = A\\rho g h$, and an extra depth $x$ adds an upthrust $A\\rho g x$, so $k = \\frac{mg}{h}$ and $T = 2\\pi\\sqrt{\\frac{h}{g}} = 2\\pi\\sqrt{0.012} \\approx 0.69$ s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A box rests on a horizontal plank that is moved back and forth in SHM with an amplitude of 10 cm. The coefficient of static friction between box and plank is 0.4. Taking $g = 10\\ \\mathrm{m\\,s^{-2}}$, the highest frequency at which the box does not slip is about",
+    "options": [
+      "2.0 Hz",
+      "0.16 Hz",
+      "1.0 Hz",
+      "6.3 Hz"
+    ],
+    "answer": 2,
+    "explanation": "Friction must supply the largest acceleration $\\omega^2 A$, so $\\omega^2 \\times 0.1 \\le 0.4 \\times 10$, giving $\\omega \\le \\sqrt{40} \\approx 6.3$ rad/s and $f = \\frac{6.3}{2\\pi} \\approx 1.0$ Hz."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A bullet of mass 20 g moving at 200 m/s embeds itself in a 1.98 kg block resting on a smooth table and attached to a wall by a spring of force constant 800 N/m. The amplitude of the resulting oscillation is",
+    "options": [
+      "20 cm",
+      "1 m",
+      "10 cm",
+      "5 cm"
+    ],
+    "answer": 2,
+    "explanation": "Momentum gives the common speed $v = \\frac{0.02 \\times 200}{2} = 2$ m/s; with $\\omega = \\sqrt{\\frac{800}{2}} = 20$ rad/s the amplitude is $A = \\frac{v}{\\omega} = 0.1$ m."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In a lift at rest, a simple pendulum and a block hanging on a spring each have a period of 1.0 s. When the lift accelerates upward at $\\frac{g}{3}$, their periods are respectively about",
+    "options": [
+      "0.87 s and 0.87 s",
+      "1.0 s and 0.87 s",
+      "1.15 s and 1.0 s",
+      "0.87 s and 1.0 s"
+    ],
+    "answer": 3,
+    "explanation": "The pendulum feels $g_{\\mathrm{eff}} = \\frac{4g}{3}$, so its period becomes $\\sqrt{\\frac{3}{4}} \\approx 0.87$ s; the spring's period $2\\pi\\sqrt{\\frac{m}{k}}$ does not depend on $g$ and stays 1.0 s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A thin fixed ring of radius 10 cm carries a charge of $+10$ μC spread uniformly. A particle of mass 9 g and charge $-1$ μC, placed on the axis close to the centre, is released. Taking $\\frac{1}{4\\pi\\varepsilon_0} = 9 \\times 10^{9}\\ \\mathrm{N\\,m^2\\,C^{-2}}$, the angular frequency of its oscillation along the axis is",
+    "options": [
+      "10 rad/s",
+      "1000 rad/s",
+      "100 rad/s",
+      "31.6 rad/s"
+    ],
+    "answer": 2,
+    "explanation": "Near the centre the axial field is $E \\approx \\frac{kQx}{R^3}$, so $\\omega^2 = \\frac{kQq}{mR^3} = \\frac{9 \\times 10^9 \\times 10^{-5} \\times 10^{-6}}{9 \\times 10^{-3} \\times 10^{-3}} = 10^4$ and $\\omega = 100$ rad/s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A block of mass 0.5 kg carrying a charge of 20 μC rests on a smooth horizontal table, attached to a wall by an unstretched spring of force constant 50 N/m. A uniform electric field of $5 \\times 10^{4}$ N/C along the spring, away from the wall, is suddenly switched on. The greatest stretch of the spring is",
+    "options": [
+      "4 cm",
+      "2 cm",
+      "8 cm",
+      "1 cm"
+    ],
+    "answer": 0,
+    "explanation": "The constant force $qE = 1$ N shifts the equilibrium by $\\frac{1}{50} = 2$ cm; the block starts at rest 2 cm from this new centre, so it swings 2 cm beyond it, a greatest stretch of 4 cm."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A simple pendulum has a small soft-iron bob. A strong magnet is placed on the floor just below the lowest point of its swing. The period of small oscillations",
+    "options": [
+      "decreases",
+      "stays the same",
+      "becomes infinite",
+      "increases"
+    ],
+    "answer": 0,
+    "explanation": "The magnet's pull on the bob acts downward like extra gravity, raising $g_{\\mathrm{eff}}$, and $T = 2\\pi\\sqrt{\\frac{l}{g_{\\mathrm{eff}}}}$ falls."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A simple pendulum with a solid bob of density 8000 kg/m³ has a period of 2 s in air. If it swings with the bob fully inside water (density 1000 kg/m³) and the water's drag is ignored, its period is about",
+    "options": [
+      "2.14 s",
+      "2.29 s",
+      "2 s",
+      "1.87 s"
+    ],
+    "answer": 0,
+    "explanation": "Upthrust reduces the effective weight, so $g_{\\mathrm{eff}} = g\\left(1 - \\frac{1000}{8000}\\right) = \\frac{7g}{8}$ and $T = 2\\sqrt{\\frac{8}{7}} \\approx 2.14$ s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A particle moves round a circle of radius 0.2 m at 120 revolutions per minute. The foot of the perpendicular from it to a diameter moves in SHM with a greatest speed of about",
+    "options": [
+      "0.4 m/s",
+      "2.5 m/s",
+      "0.8 m/s",
+      "24 m/s"
+    ],
+    "answer": 1,
+    "explanation": "$\\omega = \\frac{120 \\times 2\\pi}{60} = 4\\pi$ rad/s, and the projection's greatest speed equals the particle's speed $\\omega r = 4\\pi \\times 0.2 \\approx 2.5$ m/s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The prong tips of a tuning fork sounding at 256 Hz vibrate with an amplitude of 1 mm. The greatest acceleration of a prong tip is about",
+    "options": [
+      "$2.6 \\times 10^{3}\\ \\mathrm{m\\,s^{-2}}$",
+      "$1.6\\ \\mathrm{m\\,s^{-2}}$",
+      "$2.6 \\times 10^{6}\\ \\mathrm{m\\,s^{-2}}$",
+      "$66\\ \\mathrm{m\\,s^{-2}}$"
+    ],
+    "answer": 0,
+    "explanation": "$a_{\\max} = \\omega^2 A = (2\\pi \\times 256)^2 \\times 10^{-3} \\approx 2.6 \\times 10^{3}\\ \\mathrm{m\\,s^{-2}}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A spring of force constant $k$ carrying a mass $m$ oscillates with period $T$. The spring is cut into two pieces whose lengths are in the ratio 1 : 2, and the same mass is hung from the shorter piece. The new period is",
+    "options": [
+      "$\\sqrt{\\frac{2}{3}}\\,T$",
+      "$\\frac{T}{3}$",
+      "$\\sqrt{3}\\,T$",
+      "$\\frac{T}{\\sqrt{3}}$"
+    ],
+    "answer": 3,
+    "explanation": "The force constant varies inversely as length, so the piece of one-third length has constant $3k$ and $T' = 2\\pi\\sqrt{\\frac{m}{3k}} = \\frac{T}{\\sqrt{3}}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A small bar magnet hangs from a spring and bobs up and down in SHM along the axis of a fixed coil, its mean position being just inside one end of the coil. The emf induced in the coil is largest when the magnet",
+    "options": [
+      "is momentarily at rest at either end of its swing",
+      "is at its highest point",
+      "is at its lowest point",
+      "passes through its mean position"
+    ],
+    "answer": 3,
+    "explanation": "The induced emf depends on the rate of change of flux, which is greatest when the magnet moves fastest; in SHM that happens at the mean position, while at the turning points the magnet is at rest and the emf is zero."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A horizontal copper rod of mass 0.1 kg and length 0.4 m hangs from a light spring of force constant 40 N/m in a horizontal magnetic field of 0.5 T at right angles to the rod. A current of 2 A is suddenly switched on so that the magnetic force on the rod is downward. The rod then oscillates about a new mean position",
+    "options": [
+      "2 cm lower, with period about 0.31 s",
+      "1 cm lower, with period about 0.31 s",
+      "1 cm lower, with period about 0.63 s",
+      "at the old position, with period about 0.31 s"
+    ],
+    "answer": 1,
+    "explanation": "The force $BIl = 0.5 \\times 2 \\times 0.4 = 0.4$ N lowers the equilibrium by $\\frac{0.4}{40} = 1$ cm; a constant force does not change the period $2\\pi\\sqrt{\\frac{0.1}{40}} \\approx 0.31$ s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A pendulum made of a flat copper plate swinging between the poles of a strong magnet comes to rest much sooner than when the magnet is removed. This is mainly because",
+    "options": [
+      "air resistance increases in a magnetic field",
+      "the magnet adds to the weight of the plate",
+      "eddy currents induced in the plate oppose its motion",
+      "the plate becomes magnetised and sticks to a pole"
+    ],
+    "answer": 2,
+    "explanation": "As the plate moves through the field, the changing flux induces eddy currents in it, and by Lenz's law their force opposes the motion, damping the oscillation."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A thin iron strip is held near an electromagnet fed from 50 Hz alternating mains. The strip vibrates with the largest amplitude when its natural frequency is",
+    "options": [
+      "100 Hz",
+      "25 Hz",
+      "50 Hz",
+      "200 Hz"
+    ],
+    "answer": 0,
+    "explanation": "The iron is attracted whatever the direction of the current, so it is pulled twice in each cycle of the mains; the driving frequency is 100 Hz and resonance occurs when the natural frequency matches it."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Taking the Earth's radius as $6.4 \\times 10^{6}$ m and $g = 10\\ \\mathrm{m\\,s^{-2}}$, the period of small oscillations of a simple pendulum whose length equals the Earth's radius is about",
+    "options": [
+      "84 min",
+      "42 min",
+      "infinite",
+      "59 min"
+    ],
+    "answer": 3,
+    "explanation": "For a very long pendulum $T = 2\\pi\\sqrt{\\frac{1}{g\\left(\\frac{1}{l} + \\frac{1}{R}\\right)}}$; with $l = R$ this is $2\\pi\\sqrt{\\frac{R}{2g}} = 2\\pi \\times 566 \\approx 3554$ s $\\approx 59$ min."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A simple pendulum has a period of 2 s when a car is at rest. The car then moves on a straight level road with a steady acceleration of $7.5\\ \\mathrm{m\\,s^{-2}}$. Taking $g = 10\\ \\mathrm{m\\,s^{-2}}$, the period becomes about",
+    "options": [
+      "1.60 s",
+      "1.79 s",
+      "2.24 s",
+      "2 s"
+    ],
+    "answer": 1,
+    "explanation": "In the car's frame $g_{\\mathrm{eff}} = \\sqrt{10^2 + 7.5^2} = 12.5\\ \\mathrm{m\\,s^{-2}}$, so $T = 2\\sqrt{\\frac{10}{12.5}} \\approx 1.79$ s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A steel rod is fixed rigidly between two walls at 30 °C with no stress in it. It is then cooled to $-10$ °C. With $Y = 2 \\times 10^{11}$ Pa and $\\alpha = 1.2 \\times 10^{-5}\\ \\mathrm{^\\circ C^{-1}}$, the stress in the rod is",
+    "options": [
+      "$4.8 \\times 10^{7}$ Pa, tensile",
+      "$9.6 \\times 10^{7}$ Pa, tensile",
+      "$9.6 \\times 10^{7}$ Pa, compressive",
+      "$9.6 \\times 10^{5}$ Pa, tensile"
+    ],
+    "answer": 1,
+    "explanation": "The walls stop the rod from shrinking, so it is stretched by the strain it would have lost: stress $= Y\\alpha\\,\\Delta\\theta = 2 \\times 10^{11} \\times 1.2 \\times 10^{-5} \\times 40 = 9.6 \\times 10^{7}$ Pa, tensile."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A brass rod 1 m long with a cross-section of 2 cm² lies between two rigid walls with a total gap of 0.2 mm. It is heated through 25 °C. With $\\alpha = 1.8 \\times 10^{-5}\\ \\mathrm{^\\circ C^{-1}}$ and $Y = 1 \\times 10^{11}$ Pa, the force the rod then exerts on each wall is",
+    "options": [
+      "2500 N",
+      "9000 N",
+      "5000 N",
+      "4000 N"
+    ],
+    "answer": 2,
+    "explanation": "Free expansion would be $1 \\times 1.8 \\times 10^{-5} \\times 25 = 0.45$ mm; after closing the 0.2 mm gap, 0.25 mm is prevented, a strain of $2.5 \\times 10^{-4}$, so $F = YA\\varepsilon = 10^{11} \\times 2 \\times 10^{-4} \\times 2.5 \\times 10^{-4} = 5000$ N."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A metal wire is stretched elastically so that its length increases by 0.2%. Assuming its volume and resistivity stay the same, its electrical resistance increases by about",
+    "options": [
+      "0.1%",
+      "0.4%",
+      "0.8%",
+      "0.2%"
+    ],
+    "answer": 1,
+    "explanation": "At constant volume $A \\propto \\frac{1}{l}$, so $R = \\frac{\\rho l}{A} \\propto l^2$ and a small 0.2% rise in length gives about $2 \\times 0.2\\% = 0.4\\%$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A wire with Poisson's ratio 0.3 is given a longitudinal strain of 0.1%. If its resistivity does not change, its resistance increases by about",
+    "options": [
+      "0.1%",
+      "0.16%",
+      "0.2%",
+      "0.04%"
+    ],
+    "answer": 1,
+    "explanation": "$\\frac{\\Delta R}{R} = \\frac{\\Delta l}{l} - \\frac{\\Delta A}{A} = \\varepsilon + 2\\sigma\\varepsilon = 0.1\\% \\times (1 + 0.6) = 0.16\\%$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A steel wire ($Y = 2 \\times 10^{11}$ Pa, density 8000 kg/m³) is stretched between two clamps so that its strain is $1 \\times 10^{-3}$. The speed of transverse waves on it is about",
+    "options": [
+      "158 m/s",
+      "5000 m/s",
+      "16 m/s",
+      "500 m/s"
+    ],
+    "answer": 0,
+    "explanation": "Tension per unit area is $Y\\varepsilon = 2 \\times 10^{8}$ Pa, and $v = \\sqrt{\\frac{T}{\\mu}} = \\sqrt{\\frac{Y\\varepsilon}{\\rho}} = \\sqrt{\\frac{2 \\times 10^8}{8000}} \\approx 158$ m/s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The speed of longitudinal sound waves along a thin steel rod with $Y = 2 \\times 10^{11}$ Pa and density 8000 kg/m³ is",
+    "options": [
+      "500 m/s",
+      "$2.5 \\times 10^{7}$ m/s",
+      "158 m/s",
+      "5000 m/s"
+    ],
+    "answer": 3,
+    "explanation": "$v = \\sqrt{\\frac{Y}{\\rho}} = \\sqrt{\\frac{2 \\times 10^{11}}{8000}} = \\sqrt{2.5 \\times 10^{7}} = 5000$ m/s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Sound travels through a sample of water (density 1000 kg/m³) at 1500 m/s. The bulk modulus of the water is",
+    "options": [
+      "$2.25 \\times 10^{9}$ Pa",
+      "$2.25 \\times 10^{6}$ Pa",
+      "$1.5 \\times 10^{9}$ Pa",
+      "$1.5 \\times 10^{6}$ Pa"
+    ],
+    "answer": 0,
+    "explanation": "$v = \\sqrt{\\frac{B}{\\rho}}$ gives $B = \\rho v^2 = 1000 \\times 1500^2 = 2.25 \\times 10^{9}$ Pa."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Blocks of 2 kg and 3 kg on a smooth floor are joined by a light wire 0.5 m long with a cross-section of 1 mm² ($Y = 1 \\times 10^{11}$ Pa). A horizontal force of 20 N pulls the 3 kg block away from the other. The extension of the wire is",
+    "options": [
+      "0.06 mm",
+      "0.4 mm",
+      "0.04 mm",
+      "0.1 mm"
+    ],
+    "answer": 2,
+    "explanation": "Both blocks accelerate at $\\frac{20}{5} = 4\\ \\mathrm{m\\,s^{-2}}$, so the wire pulls the 2 kg block with 8 N and $\\Delta l = \\frac{FL}{YA} = \\frac{8 \\times 0.5}{10^{11} \\times 10^{-6}} = 4 \\times 10^{-5}$ m."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Sea water at the surface has density 1000 kg/m³ and bulk modulus $2 \\times 10^{9}$ Pa. Taking $g = 10\\ \\mathrm{m\\,s^{-2}}$ and neglecting the small change of density with depth when finding the pressure, its density at a depth of 2 km is about",
+    "options": [
+      "1001 kg/m³",
+      "990 kg/m³",
+      "1100 kg/m³",
+      "1010 kg/m³"
+    ],
+    "answer": 3,
+    "explanation": "Extra pressure $\\rho g h = 1000 \\times 10 \\times 2000 = 2 \\times 10^{7}$ Pa compresses the water by $\\frac{2 \\times 10^7}{2 \\times 10^9} = 1\\%$, so the density rises about 1% to 1010 kg/m³."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A solid steel ball (bulk modulus $1.6 \\times 10^{11}$ Pa) is lowered to a depth of 4000 m in water of density 1000 kg/m³. Taking $g = 10\\ \\mathrm{m\\,s^{-2}}$, its radius decreases by about",
+    "options": [
+      "0.025%",
+      "0.075%",
+      "0.0028%",
+      "0.0083%"
+    ],
+    "answer": 3,
+    "explanation": "$\\frac{\\Delta V}{V} = \\frac{\\rho g h}{B} = \\frac{4 \\times 10^7}{1.6 \\times 10^{11}} = 2.5 \\times 10^{-4}$, and since $V \\propto r^3$, $\\frac{\\Delta r}{r} = \\frac{1}{3} \\times 2.5 \\times 10^{-4} \\approx 8.3 \\times 10^{-5}$, i.e. 0.0083%."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A steel wire 10 m long (density 8000 kg/m³, $Y = 2 \\times 10^{11}$ Pa) hangs vertically from its top end. Taking $g = 10\\ \\mathrm{m\\,s^{-2}}$, the extension produced by its own weight is",
+    "options": [
+      "0.04 mm",
+      "0.02 mm",
+      "0.01 mm",
+      "0.2 mm"
+    ],
+    "answer": 1,
+    "explanation": "The weight acts on average at the middle, giving $\\Delta l = \\frac{\\rho g L^2}{2Y} = \\frac{8000 \\times 10 \\times 100}{4 \\times 10^{11}} = 2 \\times 10^{-5}$ m."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A 0.5 kg stone is tied to a steel wire 1 m long with a cross-section of 1 mm² ($Y = 2 \\times 10^{11}$ Pa) and whirled in a horizontal circle at 4 revolutions per second. Ignoring gravity and the wire's own mass, the extension of the wire is about",
+    "options": [
+      "1.58 mm",
+      "0.04 mm",
+      "0.16 mm",
+      "3.16 mm"
+    ],
+    "answer": 0,
+    "explanation": "$\\omega = 8\\pi$ rad/s, so the tension is $m\\omega^2 L = 0.5 \\times 64\\pi^2 \\approx 316$ N and $\\Delta l = \\frac{TL}{YA} = \\frac{316}{2 \\times 10^{5}} \\approx 1.58 \\times 10^{-3}$ m."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A lift cage of mass 1000 kg hangs from a steel cable of cross-section 4 cm². Taking $g = 10\\ \\mathrm{m\\,s^{-2}}$, the stress in the cable while the cage accelerates upward at $2\\ \\mathrm{m\\,s^{-2}}$ is",
+    "options": [
+      "$3 \\times 10^{5}$ Pa",
+      "$2 \\times 10^{7}$ Pa",
+      "$2.5 \\times 10^{7}$ Pa",
+      "$3 \\times 10^{7}$ Pa"
+    ],
+    "answer": 3,
+    "explanation": "Tension $= m(g + a) = 1000 \\times 12 = 12000$ N, so stress $= \\frac{12000}{4 \\times 10^{-4}} = 3 \\times 10^{7}$ Pa."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The rubber cord of a catapult is 20 cm long with a cross-section of 2 mm², and its Young's modulus is $5 \\times 10^{8}$ Pa. It is stretched by 5 cm and releases a 20 g stone. If all the stored elastic energy goes to the stone, its launch speed is",
+    "options": [
+      "25 m/s",
+      "17.7 m/s",
+      "35.4 m/s",
+      "12.5 m/s"
+    ],
+    "answer": 0,
+    "explanation": "$k = \\frac{YA}{L} = \\frac{5 \\times 10^8 \\times 2 \\times 10^{-6}}{0.2} = 5000$ N/m, so the energy is $\\frac{1}{2} \\times 5000 \\times 0.05^2 = 6.25$ J and $v = \\sqrt{\\frac{2 \\times 6.25}{0.02}} = 25$ m/s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A steel wire ($Y = 2 \\times 10^{11}$ Pa, density 8000 kg/m³, specific heat 500 J/kg K) is held at a strain of $1 \\times 10^{-3}$ and then suddenly released. If all its stored elastic energy becomes heat in the wire, its temperature rises by about",
+    "options": [
+      "0.05 °C",
+      "0.0125 °C",
+      "25 °C",
+      "0.025 °C"
+    ],
+    "answer": 3,
+    "explanation": "Energy per unit volume $= \\frac{1}{2}Y\\varepsilon^2 = \\frac{1}{2} \\times 2 \\times 10^{11} \\times 10^{-6} = 10^{5}\\ \\mathrm{J\\,m^{-3}}$, and $\\Delta\\theta = \\frac{10^5}{8000 \\times 500} = 0.025$ °C."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A steel wire and a copper wire of the same length and cross-section each carry the same hanging load within the elastic limit. Which stores more elastic energy?",
+    "options": [
+      "The steel wire, because it stretches more",
+      "Both store the same energy, as the loads are equal",
+      "The copper wire, because its Young's modulus is smaller",
+      "The steel wire, because its Young's modulus is larger"
+    ],
+    "answer": 2,
+    "explanation": "The stored energy is $\\frac{1}{2}F\\,\\Delta l = \\frac{F^2 L}{2AY}$; with $F$, $L$ and $A$ equal it varies as $\\frac{1}{Y}$, so copper, being easier to stretch, stores more."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A rubber cord keeps the same volume when it is stretched slightly. Its Poisson's ratio is",
+    "options": [
+      "0",
+      "1",
+      "0.5",
+      "0.25"
+    ],
+    "answer": 2,
+    "explanation": "For a small strain, $\\frac{\\Delta V}{V} = \\varepsilon(1 - 2\\sigma)$; for no change in volume, $\\sigma = 0.5$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A torsion pendulum consists of a disc hung from a wire and has a period $T$. The wire is replaced by one of the same material with twice the radius and twice the length. The new period is about",
+    "options": [
+      "0.71T",
+      "0.35T",
+      "2.83T",
+      "0.25T"
+    ],
+    "answer": 1,
+    "explanation": "The torsion constant $C = \\frac{\\pi\\eta r^4}{2L}$ becomes $\\frac{16}{2} = 8$ times larger, and $T \\propto \\frac{1}{\\sqrt{C}}$, so $T' = \\frac{T}{\\sqrt{8}} \\approx 0.35T$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Rubber used for the mounts that absorb vibration in machines is chosen to have a large elastic hysteresis loop because",
+    "options": [
+      "it then stores all the energy and returns it",
+      "much of the energy of each cycle is turned into heat",
+      "it then never reaches its elastic limit",
+      "it then has a very large Young's modulus"
+    ],
+    "answer": 1,
+    "explanation": "The area of the loop is the energy lost as heat in one cycle of loading and unloading, so a large loop takes energy out of the vibration instead of returning it."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A uniform rod of mass $M$ and cross-section $A$ lies on a smooth floor. A horizontal force $F$ pulls one end along the rod's length. The tensile stress at the middle of the rod is",
+    "options": [
+      "$\\frac{F}{2A}$",
+      "$\\frac{2F}{A}$",
+      "zero",
+      "$\\frac{F}{A}$"
+    ],
+    "answer": 0,
+    "explanation": "The whole rod accelerates at $\\frac{F}{M}$; the far half (mass $\\frac{M}{2}$) is pulled by the middle section with force $\\frac{M}{2} \\cdot \\frac{F}{M} = \\frac{F}{2}$, so the stress there is $\\frac{F}{2A}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A solid block of density 5000 kg/m³ hangs from a wire and stretches it by 5 mm. The block is then fully immersed in water (density 1000 kg/m³) while still hanging. The extension of the wire becomes",
+    "options": [
+      "1 mm",
+      "5 mm",
+      "4 mm",
+      "6 mm"
+    ],
+    "answer": 2,
+    "explanation": "Upthrust removes $\\frac{1000}{5000} = \\frac{1}{5}$ of the weight, so the tension and hence the extension fall to $\\frac{4}{5} \\times 5 = 4$ mm."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In a simple model, the atoms of a solid are joined by springs. If the solid has Young's modulus $2 \\times 10^{11}$ Pa and the spacing between atoms is $3 \\times 10^{-10}$ m, the force constant of each interatomic 'spring' is about",
+    "options": [
+      "60 N/m",
+      "6 N/m",
+      "$6.7 \\times 10^{20}$ N/m",
+      "600 N/m"
+    ],
+    "answer": 0,
+    "explanation": "In this model $Y = \\frac{k}{r_0}$, so $k = Y r_0 = 2 \\times 10^{11} \\times 3 \\times 10^{-10} = 60$ N/m."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A 2 kg load is hung on a vertical wire and lowered gently by hand until it hangs at rest, the extension then being 1 mm. Taking $g = 10\\ \\mathrm{m\\,s^{-2}}$, the gravitational potential energy lost by the load and the elastic energy stored in the wire are",
+    "options": [
+      "0.02 J and 0.01 J",
+      "0.01 J and 0.02 J",
+      "0.02 J and 0.02 J",
+      "0.01 J and 0.01 J"
+    ],
+    "answer": 0,
+    "explanation": "The load falls 1 mm, losing $mgx = 20 \\times 10^{-3} = 0.02$ J, but the wire stores only $\\frac{1}{2}Fx = 0.01$ J; the rest is taken by the hand."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A steel wire (cross-section 0.5 mm², $Y = 2 \\times 10^{11}$ Pa, $\\alpha = 1.2 \\times 10^{-5}\\ \\mathrm{^\\circ C^{-1}}$) is clamped between two fixed supports with a tension of 100 N. If its temperature rises by 10 °C, the frequency of its fundamental note falls by about",
+    "options": [
+      "6.2%",
+      "12%",
+      "3%",
+      "1.2%"
+    ],
+    "answer": 0,
+    "explanation": "Expansion is prevented, so the tension falls by $YA\\alpha\\,\\Delta\\theta = 2 \\times 10^{11} \\times 5 \\times 10^{-7} \\times 1.2 \\times 10^{-5} \\times 10 = 12$ N to 88 N; since $f \\propto \\sqrt{T}$, $f$ becomes $\\sqrt{0.88} \\approx 0.938$ of its value, a fall of about 6.2%."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A rubber pad 2 cm thick with a top face of 10 cm × 10 cm has a shear modulus of $2 \\times 10^{6}$ Pa. Its bottom face is fixed and a horizontal force of 400 N acts on its top face. The top face moves sideways by",
+    "options": [
+      "0.8 mm",
+      "4 mm",
+      "0.4 mm",
+      "0.1 mm"
+    ],
+    "answer": 2,
+    "explanation": "Shear stress $= \\frac{400}{0.01} = 4 \\times 10^{4}$ Pa, strain $= \\frac{4 \\times 10^4}{2 \\times 10^6} = 0.02$, so the shift is $0.02 \\times 2$ cm $= 0.4$ mm."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For an ideal gas, the ratio of its adiabatic bulk modulus to its isothermal bulk modulus at the same pressure is",
+    "options": [
+      "$\\gamma$",
+      "$\\gamma - 1$",
+      "1",
+      "$\\frac{1}{\\gamma}$"
+    ],
+    "answer": 0,
+    "explanation": "For $PV = $ constant the bulk modulus is $P$, and for $PV^\\gamma = $ constant it is $\\gamma P$, so the ratio is $\\gamma$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A strain gauge is a wire whose fractional change of resistance is 2 times its strain. A gauge of resistance 120 Ω is fixed to a beam that is strained by $5 \\times 10^{-4}$. Its resistance changes by",
+    "options": [
+      "12 Ω",
+      "0.24 Ω",
+      "0.12 Ω",
+      "0.06 Ω"
+    ],
+    "answer": 2,
+    "explanation": "$\\frac{\\Delta R}{R} = 2 \\times 5 \\times 10^{-4} = 10^{-3}$, so $\\Delta R = 120 \\times 10^{-3} = 0.12$ Ω."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A mass hangs from a rubber cord and bobs up and down with frequency $f$. The cord is replaced by one of the same rubber that is twice as long and has twice the cross-section. The frequency becomes",
+    "options": [
+      "$\\frac{f}{2}$",
+      "$\\sqrt{2}\\,f$",
+      "$f$",
+      "$2f$"
+    ],
+    "answer": 2,
+    "explanation": "The cord's force constant is $\\frac{YA}{L}$, which is unchanged when both $A$ and $L$ are doubled, so $f = \\frac{1}{2\\pi}\\sqrt{\\frac{k}{m}}$ is unchanged."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A uniform heavy rod hangs vertically from a support at its top end. The tensile stress due to its own weight is",
+    "options": [
+      "greatest at the top and zero at the bottom",
+      "greatest at the middle",
+      "greatest at the bottom and zero at the top",
+      "the same all along the rod"
+    ],
+    "answer": 0,
+    "explanation": "The cross-section at a height $x$ above the bottom carries the weight of the rod below it, $\\rho A g x$, so the stress $\\rho g x$ rises from zero at the bottom to its largest at the top."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A wire of length $L$, cross-section $A$ and Young's modulus $Y$ is loaded within its proportional limit. On a graph of load against extension, the slope of the straight line is",
+    "options": [
+      "$\\frac{YL}{A}$",
+      "$\\frac{YA}{L}$",
+      "$\\frac{AL}{Y}$",
+      "$\\frac{Y}{AL}$"
+    ],
+    "answer": 1,
+    "explanation": "From $Y = \\frac{F/A}{\\Delta l/L}$, $F = \\frac{YA}{L}\\,\\Delta l$, so the wire behaves as a spring of force constant $\\frac{YA}{L}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "With no electric field, an oil drop (density 900 kg/m³) falls through air (viscosity $1.8 \\times 10^{-5}$ Pa s) at a steady speed of $1.0 \\times 10^{-4}$ m/s. Ignoring the upthrust of air and taking $g = 10\\ \\mathrm{m\\,s^{-2}}$, the radius of the drop is about",
+    "options": [
+      "9.5 μm",
+      "1.34 μm",
+      "0.67 μm",
+      "0.95 μm"
+    ],
+    "answer": 3,
+    "explanation": "Stokes' law at terminal speed gives $v = \\frac{2r^2\\rho g}{9\\eta}$, so $r = \\sqrt{\\frac{9\\eta v}{2\\rho g}} = \\sqrt{\\frac{9 \\times 1.8 \\times 10^{-5} \\times 10^{-4}}{2 \\times 900 \\times 10}} = \\sqrt{9 \\times 10^{-13}} \\approx 0.95$ μm."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A charged oil drop is held at rest in air by a vertical electric field. When the field is switched off, the drop falls at a terminal speed $v$. If the field is instead reversed in direction with the same strength, the new terminal speed is (ignore the upthrust of air)",
+    "options": [
+      "$2v$",
+      "$v$",
+      "$\\sqrt{2}\\,v$",
+      "$3v$"
+    ],
+    "answer": 0,
+    "explanation": "At rest $qE = mg$; reversed, the electric force adds to the weight, giving a downward force $2mg$, and since the viscous drag is proportional to speed the terminal speed doubles."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A sealed flask of gas at 27 °C is joined to an open mercury manometer, and the mercury in the open arm stands 15 cm higher than in the arm on the flask side. Atmospheric pressure is 75 cm of mercury. The gas is heated to 87 °C, and the open arm is raised so that the mercury on the flask side returns to its old mark. The open-arm level now stands higher by",
+    "options": [
+      "108 cm",
+      "18 cm",
+      "33 cm",
+      "15 cm"
+    ],
+    "answer": 2,
+    "explanation": "The gas pressure is $75 + 15 = 90$ cm of mercury; at constant volume it becomes $90 \\times \\frac{360}{300} = 108$ cm, so the difference in levels is $108 - 75 = 33$ cm."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A very large number of water droplets, each of radius $1 \\times 10^{-6}$ m, merge into one big drop. All the surface energy released heats the water. With surface tension 0.072 N/m, density 1000 kg/m³ and specific heat 4200 J/kg K, the temperature rises by about",
+    "options": [
+      "$5.1 \\times 10^{-5}$ K",
+      "0.051 K",
+      "0.10 K",
+      "0.017 K"
+    ],
+    "answer": 1,
+    "explanation": "Each droplet's surface energy per unit volume is $\\frac{4\\pi r^2 T}{\\frac{4}{3}\\pi r^3} = \\frac{3T}{r}$, and the big drop's share is negligible, so $\\Delta\\theta = \\frac{3T}{r\\rho c} = \\frac{0.216}{10^{-6} \\times 4.2 \\times 10^{6}} \\approx 0.051$ K."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A hot-air balloon has an envelope of volume 500 m³. Outside air is at 27 °C with density 1.2 kg/m³, and the air inside is heated to 127 °C at the same pressure. Ignoring the mass of the envelope, the greatest load it can lift is",
+    "options": [
+      "150 kg",
+      "600 kg",
+      "200 kg",
+      "450 kg"
+    ],
+    "answer": 0,
+    "explanation": "At constant pressure $\\rho \\propto \\frac{1}{T}$, so the inside air has density $1.2 \\times \\frac{300}{400} = 0.9$ kg/m³; the net lift is $500 \\times (1.2 - 0.9) = 150$ kg."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Water rises 4 cm in a capillary tube kept in a lift at rest. If the lift moves upward with an acceleration of $\\frac{g}{4}$, the water rises to a height of",
+    "options": [
+      "4 cm",
+      "5 cm",
+      "3.2 cm",
+      "5.33 cm"
+    ],
+    "answer": 2,
+    "explanation": "$h = \\frac{2T\\cos\\theta}{r\\rho g_{\\mathrm{eff}}}$ with $g_{\\mathrm{eff}} = \\frac{5g}{4}$, so $h = \\frac{4}{1.25} = 3.2$ cm."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A capillary tube dipped in water on board an orbiting satellite has a shorter length than the height water would rise in it on the Earth. The water",
+    "options": [
+      "rises to the top of the tube but does not overflow",
+      "overflows from the top as a fountain",
+      "does not rise at all",
+      "rises to the same height as on the Earth"
+    ],
+    "answer": 0,
+    "explanation": "In free fall $g_{\\mathrm{eff}} = 0$, so nothing limits the rise; the water climbs to the top, where the meniscus adjusts its curvature, and it cannot overflow."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "An open tank 40 cm long, partly filled with water, is carried on a truck moving with a steady acceleration of $2.5\\ \\mathrm{m\\,s^{-2}}$ along its length. Taking $g = 10\\ \\mathrm{m\\,s^{-2}}$, the water at the rear wall stands higher than at the front wall by",
+    "options": [
+      "4 cm",
+      "10 cm",
+      "2.5 cm",
+      "20 cm"
+    ],
+    "answer": 1,
+    "explanation": "The free surface sets perpendicular to the effective gravity, so its slope is $\\tan\\theta = \\frac{a}{g} = 0.25$ and the difference is $0.4 \\times 0.25 = 0.1$ m."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A cylindrical vessel of radius 10 cm containing water is spun about its vertical axis at 10 rad/s. Taking $g = 10\\ \\mathrm{m\\,s^{-2}}$, the water at the wall stands higher than at the axis by",
+    "options": [
+      "50 cm",
+      "2.5 cm",
+      "5 cm",
+      "10 cm"
+    ],
+    "answer": 2,
+    "explanation": "The surface of a rotating liquid is a paraboloid with height $\\frac{\\omega^2 r^2}{2g}$, giving $\\frac{100 \\times 0.01}{20} = 0.05$ m."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "An open water tank stands on the floor of a lift that accelerates upward at $2.5\\ \\mathrm{m\\,s^{-2}}$. Water flows out of a small hole 1.6 m below the water surface. Taking $g = 10\\ \\mathrm{m\\,s^{-2}}$, the speed of efflux relative to the tank is about",
+    "options": [
+      "5.7 m/s",
+      "4.9 m/s",
+      "6.3 m/s",
+      "8.9 m/s"
+    ],
+    "answer": 2,
+    "explanation": "In the lift's frame the effective gravity is $g + a = 12.5\\ \\mathrm{m\\,s^{-2}}$, so Torricelli's result becomes $v = \\sqrt{2 \\times 12.5 \\times 1.6} = \\sqrt{40} \\approx 6.3$ m/s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A tank standing on the ground holds water to a depth of 4 m. A small hole is to be made in its side so that the jet lands as far from the tank as possible. The hole should be made at a height of",
+    "options": [
+      "3 m, giving a range of 3.5 m",
+      "1 m, giving a range of 4 m",
+      "2 m, giving a range of 4 m",
+      "2 m, giving a range of 2 m"
+    ],
+    "answer": 2,
+    "explanation": "For a hole at height $h$ the range is $2\\sqrt{h(4 - h)}$, which is greatest at $h = 2$ m, where it equals $2\\sqrt{4} = 4$ m."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A pump raises water through a height of 10 m and delivers it from a pipe of cross-section 20 cm² at a speed of 5 m/s. Taking $g = 10\\ \\mathrm{m\\,s^{-2}}$ and ignoring losses, the power of the pump is",
+    "options": [
+      "125 W",
+      "1125 W",
+      "1250 W",
+      "1000 W"
+    ],
+    "answer": 1,
+    "explanation": "Mass delivered per second $= 1000 \\times 2 \\times 10^{-3} \\times 5 = 10$ kg; each kilogram gains $gh + \\frac{v^2}{2} = 100 + 12.5$ J, so the power is $10 \\times 112.5 = 1125$ W."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In a hydraulic lift the small piston has an area of 2 cm² and the large piston 200 cm². To raise a car on the large piston by 10 cm, the small piston must be pushed down through",
+    "options": [
+      "10 m",
+      "100 m",
+      "1 m",
+      "0.1 cm"
+    ],
+    "answer": 0,
+    "explanation": "The liquid is incompressible, so the volumes match: $2 \\times d = 200 \\times 10$, giving $d = 1000$ cm $= 10$ m; the work done on each side is the same."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A steel ball of volume 1 cm³ (density 8000 kg/m³) falls through glycerine (density 1260 kg/m³) at its terminal speed of 0.2 m/s. Taking $g = 10\\ \\mathrm{m\\,s^{-2}}$, the rate at which heat is produced by viscous drag is about",
+    "options": [
+      "13.5 mW",
+      "6.7 mW",
+      "2.5 mW",
+      "16 mW"
+    ],
+    "answer": 0,
+    "explanation": "At terminal speed the drag equals weight minus upthrust, $(8000 - 1260) \\times 10^{-6} \\times 10 = 0.0674$ N, and the heating rate is drag $\\times$ speed $= 0.0674 \\times 0.2 \\approx 0.0135$ W."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Eight identical charged raindrops, each falling at a terminal speed of 5 cm/s and each at an electric potential $V$, merge into one drop. The terminal speed and the potential of the new drop are",
+    "options": [
+      "20 cm/s and $8V$",
+      "40 cm/s and $4V$",
+      "20 cm/s and $4V$",
+      "10 cm/s and $2V$"
+    ],
+    "answer": 2,
+    "explanation": "The radius doubles; terminal speed $\\propto r^2$ becomes $4 \\times 5 = 20$ cm/s, and $V = \\frac{kq}{r}$ becomes $\\frac{8q}{2r}$, i.e. $4V$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Two tubes of the same length, of radii $r$ and $2r$, are joined end to end and carry a steady streamline flow of a liquid. The fraction of the total pressure difference that occurs across the narrower tube is",
+    "options": [
+      "$\\frac{1}{17}$",
+      "$\\frac{4}{5}$",
+      "$\\frac{16}{17}$",
+      "$\\frac{2}{3}$"
+    ],
+    "answer": 2,
+    "explanation": "By Poiseuille's law the flow resistance $\\frac{8\\eta l}{\\pi r^4}$ is 16 times larger for the narrow tube; like resistors in series carrying one current, it takes $\\frac{16}{16 + 1}$ of the pressure drop."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Liquid is driven through a narrow tube by a pressure difference of $2 \\times 10^{4}$ Pa at $5 \\times 10^{-4}\\ \\mathrm{m^3\\,s^{-1}}$ in streamline flow. If the tube is replaced by one of the same length and twice the radius, with the same pressure difference, the power needed to keep the flow going is",
+    "options": [
+      "40 W",
+      "160 W",
+      "20 W",
+      "10 W"
+    ],
+    "answer": 1,
+    "explanation": "Power $= \\Delta P \\times Q$, like $VI$ in a circuit; doubling the radius multiplies $Q$ by $2^4 = 16$, so the power rises from $2 \\times 10^4 \\times 5 \\times 10^{-4} = 10$ W to 160 W."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Water flows through a horizontal Venturi tube at 2 m/s in the wide part and 4 m/s in the throat. The difference in height between the water columns in two vertical tubes attached at these points is ($g = 10\\ \\mathrm{m\\,s^{-2}}$)",
+    "options": [
+      "60 cm",
+      "20 cm",
+      "6 cm",
+      "120 cm"
+    ],
+    "answer": 0,
+    "explanation": "Bernoulli: $\\Delta P = \\frac{1}{2}\\rho(v_2^2 - v_1^2) = 500 \\times 12 = 6000$ Pa, which supports a water column of $\\frac{6000}{1000 \\times 10} = 0.6$ m."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "During a strong wind storm, flat roofs are sometimes lifted off houses. This happens because",
+    "options": [
+      "fast-moving air above the roof lowers the pressure there",
+      "the air inside the house is heated by friction",
+      "the weight of the roof decreases in a wind",
+      "the wind blows the roof up from below"
+    ],
+    "answer": 0,
+    "explanation": "By Bernoulli's principle, the high air speed over the roof lowers the pressure above it, while still air inside keeps a higher pressure below, giving an upward net force."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A solid ball floats in a liquid with part of it above the surface. The liquid and the ball are heated together; the liquid expands much more than the ball. The ball will",
+    "options": [
+      "float with exactly the same fraction submerged",
+      "sink a little deeper",
+      "rise and float with its whole volume above the surface",
+      "rise a little higher"
+    ],
+    "answer": 1,
+    "explanation": "The liquid's density falls faster than the ball's, so a larger volume of liquid must be displaced to balance the same weight and the ball sinks deeper."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A block floats in a liquid with 90.0% of its volume submerged. The liquid has a coefficient of volume expansion of $1 \\times 10^{-3}\\ \\mathrm{K^{-1}}$, and the block's expansion is negligible. If both are heated through 50 K, the fraction submerged becomes about",
+    "options": [
+      "90.0%",
+      "94.5%",
+      "99.0%",
+      "85.5%"
+    ],
+    "answer": 1,
+    "explanation": "The liquid's density falls by the factor $\\frac{1}{1 + 0.05}$, and the fraction submerged is $\\frac{\\rho_{\\mathrm{block}}}{\\rho_{\\mathrm{liquid}}}$, so it becomes $90\\% \\times 1.05 = 94.5\\%$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "An open-bottomed diving bell is lowered slowly into a lake. Taking atmospheric pressure as $1 \\times 10^{5}$ Pa, $g = 10\\ \\mathrm{m\\,s^{-2}}$ and the temperature constant, water fills half the bell when the water level inside it is at a depth of",
+    "options": [
+      "20 m",
+      "5 m",
+      "10 m",
+      "1 m"
+    ],
+    "answer": 2,
+    "explanation": "By Boyle's law the trapped air is at twice atmospheric pressure, $2 \\times 10^5$ Pa, so the extra $\\rho g h = 10^5$ Pa gives $h = 10$ m."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Water leaves a hose of cross-section 2 cm² at 10 m/s. A nozzle narrows the outlet to 0.5 cm², and the jet strikes a wall at right angles and does not bounce back. The force on the wall is",
+    "options": [
+      "20 N",
+      "40 N",
+      "160 N",
+      "80 N"
+    ],
+    "answer": 3,
+    "explanation": "By continuity the jet speed is $10 \\times \\frac{2}{0.5} = 40$ m/s; the momentum stopped each second is $\\rho A v^2 = 1000 \\times 0.5 \\times 10^{-4} \\times 40^2 = 80$ N."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "An electromagnetic flowmeter places a pipe of internal diameter 6 cm in a magnetic field of 0.05 T at right angles to the flow, and measures an emf of 1.2 mV across the pipe. The volume of water flowing each second is about",
+    "options": [
+      "0.40 L",
+      "2.26 L",
+      "1.13 L",
+      "4.52 L"
+    ],
+    "answer": 2,
+    "explanation": "The moving water acts as a conductor, $\\varepsilon = Bdv$, so $v = \\frac{1.2 \\times 10^{-3}}{0.05 \\times 0.06} = 0.4$ m/s and $Q = \\pi (0.03)^2 \\times 0.4 \\approx 1.13 \\times 10^{-3}\\ \\mathrm{m^3\\,s^{-1}}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "When temperature rises, the viscosity of a liquid and the viscosity of a gas respectively",
+    "options": [
+      "both increase",
+      "decrease and increase",
+      "both decrease",
+      "increase and decrease"
+    ],
+    "answer": 1,
+    "explanation": "In a liquid, heat weakens the cohesive forces between molecules, lowering viscosity; in a gas, faster molecules carry more momentum between layers, raising it."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A soap bubble floating in air is given an electric charge. Compared with its radius before charging, its radius",
+    "options": [
+      "increases, whatever the sign of the charge",
+      "stays the same",
+      "increases for a positive charge and decreases for a negative one",
+      "decreases, whatever the sign of the charge"
+    ],
+    "answer": 0,
+    "explanation": "The charge spreads over the surface and its parts repel, giving an outward electric pressure $\\frac{\\sigma^2}{2\\varepsilon_0}$ that does not depend on the sign; this adds to the inside pressure, so the bubble swells."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A flat plate of area 0.5 m² slides at a steady 0.1 m/s over a fixed floor, separated from it by a layer of oil 2 mm thick with viscosity 0.8 Pa s. The power needed to keep the plate moving is",
+    "options": [
+      "0.2 W",
+      "0.5 W",
+      "2 W",
+      "20 W"
+    ],
+    "answer": 2,
+    "explanation": "The viscous force is $F = \\eta A\\frac{v}{d} = 0.8 \\times 0.5 \\times \\frac{0.1}{0.002} = 20$ N, so the power is $Fv = 20 \\times 0.1 = 2$ W."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A dam 20 m wide holds water 10 m deep against its vertical face. Taking $g = 10\\ \\mathrm{m\\,s^{-2}}$ and the density of water 1000 kg/m³, the turning moment of the water pressure about the bottom edge of the face is about",
+    "options": [
+      "$1.0 \\times 10^{8}$ N m",
+      "$3.3 \\times 10^{7}$ N m",
+      "$5.0 \\times 10^{7}$ N m",
+      "$6.7 \\times 10^{7}$ N m"
+    ],
+    "answer": 1,
+    "explanation": "The total force is $\\frac{1}{2}\\rho g w H^2 = \\frac{1}{2} \\times 10^4 \\times 20 \\times 100 = 10^7$ N, acting $\\frac{H}{3}$ above the bottom, so the moment is $10^7 \\times \\frac{10}{3} \\approx 3.3 \\times 10^7$ N m."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A body of volume 500 cm³ is held fully under water inside a lift that accelerates upward at $2\\ \\mathrm{m\\,s^{-2}}$. Taking $g = 10\\ \\mathrm{m\\,s^{-2}}$, the upthrust on it is",
+    "options": [
+      "1 N",
+      "5 N",
+      "4 N",
+      "6 N"
+    ],
+    "answer": 3,
+    "explanation": "In the lift the water behaves as if $g_{\\mathrm{eff}} = g + a = 12\\ \\mathrm{m\\,s^{-2}}$, so the upthrust is $V\\rho g_{\\mathrm{eff}} = 5 \\times 10^{-4} \\times 1000 \\times 12 = 6$ N."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In a standing person the feet are 1.3 m below the heart. Taking the density of blood as 1060 kg/m³, $g = 10\\ \\mathrm{m\\,s^{-2}}$ and 1 mm of mercury $= 133$ Pa, the blood pressure in the feet exceeds that at the heart by about",
+    "options": [
+      "10 mm of mercury",
+      "1.3 mm of mercury",
+      "14 mm of mercury",
+      "104 mm of mercury"
+    ],
+    "answer": 3,
+    "explanation": "$\\Delta P = \\rho g h = 1060 \\times 10 \\times 1.3 = 13780$ Pa, and $\\frac{13780}{133} \\approx 104$ mm of mercury."
+  }
+]

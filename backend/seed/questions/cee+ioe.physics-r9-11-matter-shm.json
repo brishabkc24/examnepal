@@ -1,0 +1,1442 @@
+[
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A pendulum clock with a brass rod keeps correct time in winter. On hot summer days the same clock",
+    "options": [
+      "loses time, because the longer rod gives a longer period",
+      "keeps correct time, because the period of a pendulum does not depend on its length",
+      "gains time, because warm air offers less resistance to the bob",
+      "gains time, because the longer rod gives a shorter period"
+    ],
+    "answer": 0,
+    "explanation": "The rod expands in the heat, and since $T = 2\\pi\\sqrt{l/g}$ a longer pendulum swings more slowly, so the clock falls behind."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The force constant $k$ of a spring, defined by $F = -kx$, has the dimensions",
+    "options": [
+      "$[\\mathrm{M\\,T^{-2}}]$",
+      "$[\\mathrm{M\\,L^{-1}\\,T^{-2}}]$",
+      "$[\\mathrm{M\\,L\\,T^{-2}}]$",
+      "$[\\mathrm{M\\,L^{2}\\,T^{-2}}]$"
+    ],
+    "answer": 0,
+    "explanation": "$k = F/x$, so its dimensions are $[\\mathrm{M\\,L\\,T^{-2}}]/[\\mathrm{L}] = [\\mathrm{M\\,T^{-2}}]$, which is why its unit is N/m."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A pendulum that beats seconds on Earth (period 2 s) is carried to the Moon, where the acceleration due to gravity is one-sixth of that on Earth. Its period there is about",
+    "options": [
+      "12 s",
+      "2 s",
+      "4.9 s",
+      "0.82 s"
+    ],
+    "answer": 2,
+    "explanation": "$T \\propto \\frac{1}{\\sqrt{g}}$, so $T_{\\mathrm{Moon}} = 2\\sqrt{6} \\approx 4.9$ s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A child sitting on a swing stands up on the seat while it keeps swinging with a small amplitude. The period of the swing",
+    "options": [
+      "becomes zero, because the swing stops being a pendulum",
+      "decreases, because the centre of mass rises and the effective length becomes shorter",
+      "stays the same, because the period of a pendulum does not depend on mass",
+      "increases, because the child's weight now acts higher up"
+    ],
+    "answer": 1,
+    "explanation": "The effective length of a pendulum is measured from the support to the centre of mass. Standing raises the centre of mass, shortening the effective length, so $T = 2\\pi\\sqrt{l/g}$ falls."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A hollow metal sphere filled with water is used as the bob of a simple pendulum. A small hole at the bottom lets the water drain out slowly while it swings. As the water drains, the period",
+    "options": [
+      "keeps decreasing until the sphere is empty",
+      "stays constant, because the period does not depend on the mass of the bob",
+      "first increases and then decreases back to its original value",
+      "first decreases and then increases back to its original value"
+    ],
+    "answer": 2,
+    "explanation": "As water leaves from the bottom, the centre of mass of the bob first moves down (longer effective length, longer period); once most water is gone it moves back up to the centre of the sphere, so the period returns to its first value."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "When four passengers of total mass 240 kg get into a car of mass 1000 kg, its body sinks 2.4 cm on its springs. Treating the loaded car as a mass on a single spring and taking g = 9.8 m/s², the period of its vertical oscillation after it goes over a bump is about",
+    "options": [
+      "1.41 s",
+      "0.71 s",
+      "0.31 s",
+      "0.63 s"
+    ],
+    "answer": 1,
+    "explanation": "$k = \\frac{240 \\times 9.8}{0.024} = 9.8 \\times 10^4$ N/m. The whole mass 1240 kg oscillates, so $T = 2\\pi\\sqrt{\\frac{1240}{9.8 \\times 10^4}} \\approx 0.71$ s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Astronauts in an orbiting station measure their mass by sitting on a chair fixed to a spring of force constant 600 N/m and timing its oscillation. If an astronaut oscillates with a period of 2.0 s (mass of the chair neglected), the astronaut's mass is about",
+    "options": [
+      "30 kg",
+      "122 kg",
+      "61 kg",
+      "243 kg"
+    ],
+    "answer": 2,
+    "explanation": "$T = 2\\pi\\sqrt{m/k}$ gives $m = \\frac{kT^2}{4\\pi^2} = \\frac{600 \\times 4}{39.5} \\approx 61$ kg."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Why is a spring-oscillation device, and not an ordinary weighing scale, used to find the mass of an astronaut in an orbiting spacecraft?",
+    "options": [
+      "The weighing scale would read the mass six times too large in orbit",
+      "In free fall a scale reads zero, but the period of a mass on a spring depends only on the mass and the spring constant",
+      "Springs do not obey Hooke's law on Earth, only in space",
+      "The period of a mass on a spring depends on the acceleration due to gravity, which is known exactly in orbit"
+    ],
+    "answer": 1,
+    "explanation": "Everything in orbit is in free fall, so nothing presses on a scale. The period $T = 2\\pi\\sqrt{m/k}$ contains no $g$, so timing the oscillation gives the mass."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Each prong tip of a tuning fork marked 256 Hz vibrates in simple harmonic motion with an amplitude of 1.0 mm. The greatest speed of a prong tip is about",
+    "options": [
+      "1.6 m/s",
+      "0.26 m/s",
+      "16 m/s",
+      "0.80 m/s"
+    ],
+    "answer": 0,
+    "explanation": "$v_{\\max} = \\omega A = 2\\pi \\times 256 \\times 1.0 \\times 10^{-3} \\approx 1.6$ m/s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The cone of a loudspeaker playing a steady 1000 Hz note moves in simple harmonic motion with an amplitude of 0.10 mm. Its greatest acceleration is roughly how many times the acceleration due to gravity (9.8 m/s²)?",
+    "options": [
+      "4000 times",
+      "0.6 times",
+      "400 times",
+      "40 times"
+    ],
+    "answer": 2,
+    "explanation": "$a_{\\max} = \\omega^2 A = (2\\pi \\times 1000)^2 \\times 1.0 \\times 10^{-4} \\approx 3.9 \\times 10^3$ m/s², which is about 400 times $g$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A block on a horizontal spring oscillates with an amplitude of 9 cm. When it is 3 cm from its mean position, what fraction of its total energy is kinetic?",
+    "options": [
+      "$\\frac{1}{3}$",
+      "$\\frac{8}{9}$",
+      "$\\frac{1}{9}$",
+      "$\\frac{2}{3}$"
+    ],
+    "answer": 1,
+    "explanation": "Potential energy is $\\frac{1}{2}kx^2$, so its share is $\\left(\\frac{3}{9}\\right)^2 = \\frac{1}{9}$; the kinetic share is $1 - \\frac{1}{9} = \\frac{8}{9}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For a mass $m$ oscillating on a spring of force constant $k$ with angular frequency $\\omega$, which combination is dimensionless?",
+    "options": [
+      "$\\omega\\sqrt{k/m}$",
+      "$k/(m\\omega)$",
+      "$\\omega\\sqrt{m/k}$",
+      "$\\omega m/k$"
+    ],
+    "answer": 2,
+    "explanation": "$\\sqrt{m/k}$ has the dimension of time and $\\omega$ has $[\\mathrm{T^{-1}}]$, so their product has none; indeed $\\omega = \\sqrt{k/m}$ makes it equal to 1."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A pendulum clock keeps correct time at sea level. It is taken to a hill station where the acceleration due to gravity is 0.10% smaller. In one day (86 400 s) the clock will",
+    "options": [
+      "lose about 4.3 s",
+      "lose about 86 s",
+      "lose about 43 s",
+      "gain about 43 s"
+    ],
+    "answer": 2,
+    "explanation": "$T \\propto g^{-1/2}$, so a 0.10% drop in $g$ makes the period 0.05% longer; the clock runs slow by $0.0005 \\times 86\\,400 \\approx 43$ s a day."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A simple pendulum hangs inside a lift whose cable snaps, so that the lift falls freely. While it falls, the pendulum",
+    "options": [
+      "oscillates with half its normal period",
+      "does not oscillate at all, since its effective gravity is zero",
+      "oscillates with its normal period",
+      "oscillates with a period of zero"
+    ],
+    "answer": 1,
+    "explanation": "In free fall the effective $g$ is zero, so there is no restoring force and $T = 2\\pi\\sqrt{l/g_{\\mathrm{eff}}}$ becomes infinite: the bob just stays where it is relative to the lift."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A simple pendulum hung from the roof of a bus has a period of 2.0 s when the bus is at rest. When the bus accelerates uniformly along a straight level road at three-quarters of g, the period becomes about",
+    "options": [
+      "1.51 s",
+      "2.24 s",
+      "1.79 s",
+      "2.0 s"
+    ],
+    "answer": 2,
+    "explanation": "Effective gravity is $\\sqrt{g^2 + (0.75g)^2} = 1.25g$, so $T' = \\frac{2.0}{\\sqrt{1.25}} \\approx 1.79$ s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A toy weight bounces on a spring with a period of 1.2 s. The spring is cut into three equal pieces and the same weight is hung from one piece. The new period is about",
+    "options": [
+      "0.69 s",
+      "2.08 s",
+      "0.40 s",
+      "3.6 s"
+    ],
+    "answer": 0,
+    "explanation": "A spring one-third as long is three times as stiff, so $T' = \\frac{1.2}{\\sqrt{3}} \\approx 0.69$ s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The main job of the shock absorbers fitted beside the springs of a motorcycle is to",
+    "options": [
+      "increase the natural frequency of the springs to match the road bumps",
+      "make the springs stiffer so that the vehicle does not sink",
+      "store energy from the bumps and return it to the wheels",
+      "damp the oscillations of the springs so that the bouncing dies out quickly"
+    ],
+    "answer": 3,
+    "explanation": "Without damping the body would keep bouncing after every bump. The shock absorber turns the oscillation energy into heat in a viscous fluid, so the motion stops within about one cycle."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A singer can sometimes shatter a thin wine glass by holding one loud note. This happens because",
+    "options": [
+      "the sound wave carries enough heat to crack the glass",
+      "the note is ultrasonic and the glass absorbs all of it",
+      "the note matches the natural frequency of the glass, so resonance builds up a very large amplitude",
+      "the air pressure of the voice pushes the glass over"
+    ],
+    "answer": 2,
+    "explanation": "When a driving frequency equals an object's natural frequency, energy is absorbed every cycle and the amplitude grows until the glass cannot bear the strain."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A swing left to itself has its amplitude reduced from 40 cm to 20 cm in one minute, the amplitude falling by the same fraction in every equal interval. Its amplitude two minutes after that will be",
+    "options": [
+      "0 cm",
+      "5 cm",
+      "10 cm",
+      "6.7 cm"
+    ],
+    "answer": 1,
+    "explanation": "Each minute halves the amplitude, so after two more minutes it is $20 \\times \\frac{1}{2} \\times \\frac{1}{2} = 5$ cm."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Water in a U-tube of uniform bore is pushed down in one arm and released. The total length of the water column, measured along the tube, is 40 cm. Taking g = 9.8 m/s², the period of the oscillation of the water is about",
+    "options": [
+      "0.90 s",
+      "1.27 s",
+      "0.63 s",
+      "0.45 s"
+    ],
+    "answer": 0,
+    "explanation": "A displacement $y$ leaves a height difference $2y$, so the restoring force is $2\\rho A g y$ acting on mass $\\rho A L$, giving $T = 2\\pi\\sqrt{\\frac{L}{2g}} = 2\\pi\\sqrt{\\frac{0.40}{19.6}} \\approx 0.90$ s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A wooden block with vertical sides floats upright in water with 5.0 cm of its height under the surface. It is pushed down a little and released. Neglecting viscosity and the motion of the water, its period of vertical oscillation is about (g = 9.8 m/s²)",
+    "options": [
+      "0.071 s",
+      "0.45 s",
+      "0.22 s",
+      "0.90 s"
+    ],
+    "answer": 1,
+    "explanation": "Extra depth $y$ gives an extra upthrust $\\rho_w A g y$, and the block's mass equals $\\rho_w A h$, so $T = 2\\pi\\sqrt{h/g} = 2\\pi\\sqrt{0.05/9.8} \\approx 0.45$ s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which of these everyday motions is NOT simple harmonic?",
+    "options": [
+      "A mass bobbing up and down on a light spring",
+      "The prong of a struck tuning fork",
+      "A pendulum swinging through a small angle",
+      "A ball bouncing up and down on a hard floor without losing energy"
+    ],
+    "answer": 3,
+    "explanation": "Between bounces the ball's acceleration is a constant g directed downward, not proportional to its distance from a mean position, so its motion is periodic but not simple harmonic."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For a body in simple harmonic motion with total energy E, the kinetic energy averaged over one full cycle is",
+    "options": [
+      "$E$",
+      "$\\frac{E}{4}$",
+      "$\\frac{E}{2}$",
+      "zero"
+    ],
+    "answer": 2,
+    "explanation": "$K = E\\cos^2\\omega t$, and the average of $\\cos^2$ over a cycle is $\\frac{1}{2}$, so the average kinetic energy is $\\frac{E}{2}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "If a straight tunnel were bored through the centre of the Earth and a ball dropped into it, the ball would move in simple harmonic motion (air resistance neglected). Taking the Earth's radius as 6400 km and g = 9.8 m/s² at its surface, the time for one full trip there and back is about",
+    "options": [
+      "8.4 minutes",
+      "84 minutes",
+      "42 minutes",
+      "24 hours"
+    ],
+    "answer": 1,
+    "explanation": "Inside a uniform Earth the pull is $\\frac{g}{R}x$, so $T = 2\\pi\\sqrt{R/g} = 2\\pi\\sqrt{\\frac{6.4 \\times 10^6}{9.8}} \\approx 5.1 \\times 10^3$ s, about 84 minutes."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In a laboratory, a student plots $T^2$ against length $l$ for a simple pendulum and gets a straight line through the origin with a slope of 4.0 s²/m. The value of g obtained is about",
+    "options": [
+      "9.9 m/s²",
+      "4.0 m/s²",
+      "0.10 m/s²",
+      "39 m/s²"
+    ],
+    "answer": 0,
+    "explanation": "$T^2 = \\frac{4\\pi^2}{g}l$, so the slope is $\\frac{4\\pi^2}{g}$ and $g = \\frac{4\\pi^2}{4.0} \\approx 9.9$ m/s²."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In the simple pendulum experiment, students time 20 oscillations instead of a single one because",
+    "options": [
+      "a single oscillation is always slower than the rest",
+      "the period becomes steadier after the first few swings",
+      "the amplitude has to fall to zero before the period is correct",
+      "the error in starting and stopping the watch is then shared over many oscillations"
+    ],
+    "answer": 3,
+    "explanation": "Human reaction time adds roughly the same error to any timing, so dividing the time of 20 swings by 20 cuts that error in each period by a factor of 20."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Why should the bob of a simple pendulum be given only a small angular displacement when it is used to measure g?",
+    "options": [
+      "Air pressure changes during a large swing",
+      "A large swing makes the string stretch so much that it breaks",
+      "The bob loses its mass at large angles",
+      "The motion is simple harmonic only when $\\sin\\theta \\approx \\theta$, which needs small angles"
+    ],
+    "answer": 3,
+    "explanation": "The restoring torque is proportional to $\\sin\\theta$. Only for small angles is this close to $\\theta$, so that the motion is simple harmonic and $T = 2\\pi\\sqrt{l/g}$ holds."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A light spring stretches by 4.9 cm when a load is hung from it and left at rest. If the load is now pulled down a little and released, its period of oscillation is about (g = 9.8 m/s²)",
+    "options": [
+      "0.070 s",
+      "0.22 s",
+      "0.44 s",
+      "1.4 s"
+    ],
+    "answer": 2,
+    "explanation": "At rest $kx = mg$, so $\\frac{m}{k} = \\frac{x}{g}$ and $T = 2\\pi\\sqrt{\\frac{0.049}{9.8}} \\approx 0.44$ s; the mass need not be known."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In a strong wind the top of a tall tower sways to and fro in simple harmonic motion with a period of 6.0 s and an amplitude of 30 cm. The greatest acceleration felt by people at the top is about",
+    "options": [
+      "0.31 m/s²",
+      "1.97 m/s²",
+      "0.33 m/s²",
+      "3.3 m/s²"
+    ],
+    "answer": 2,
+    "explanation": "$a_{\\max} = \\omega^2 A = \\left(\\frac{2\\pi}{6.0}\\right)^2 \\times 0.30 \\approx 0.33$ m/s²."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A load is hung from two identical light springs, first joined end to end (in series) and then side by side (in parallel). The ratio of the period with the springs in series to the period with them in parallel is",
+    "options": [
+      "2 : 1",
+      "1 : 2",
+      "4 : 1",
+      "$\\sqrt{2}$ : 1"
+    ],
+    "answer": 0,
+    "explanation": "In series $k_s = \\frac{k}{2}$ and in parallel $k_p = 2k$; since $T \\propto \\frac{1}{\\sqrt{k}}$, the ratio is $\\sqrt{\\frac{2k}{k/2}} = 2$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Physicists call steel more elastic than rubber because",
+    "options": [
+      "rubber never returns to its original shape after being stretched",
+      "for the same stress, steel shows far less strain, so its Young's modulus is much larger",
+      "steel is denser than rubber",
+      "a steel wire can be stretched to a greater length than a rubber band"
+    ],
+    "answer": 1,
+    "explanation": "Elasticity is measured by the modulus: the stress needed per unit strain. Steel needs a huge stress for a tiny strain, so its Young's modulus is about a hundred thousand times that of rubber."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In Searle's apparatus, the tiny extension of the test wire is read with",
+    "options": [
+      "a metre rule held against the wire",
+      "a travelling microscope focused on the support",
+      "a micrometer screw that is turned until the spirit level between the two wires is horizontal again",
+      "a spring balance hung from the lower end of the wire"
+    ],
+    "answer": 2,
+    "explanation": "The extension is a fraction of a millimetre, so it is read with a micrometer screw; the screw is turned to bring the bubble of the spirit level back to the centre after each load."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The Young's modulus of steel is of the order of",
+    "options": [
+      "$10^{15}$ Pa",
+      "$10^{8}$ Pa",
+      "$10^{11}$ Pa",
+      "$10^{5}$ Pa"
+    ],
+    "answer": 2,
+    "explanation": "Steel has $Y \\approx 2 \\times 10^{11}$ Pa (about 200 GPa), so its order of magnitude is $10^{11}$ Pa."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In Searle's apparatus for finding Young's modulus, an identical reference wire hangs beside the test wire from the same support. The reference wire is there to",
+    "options": [
+      "double the load the test wire can carry",
+      "act as a spare in case the test wire breaks",
+      "cancel the effects of temperature changes and of any sagging of the support",
+      "measure the diameter of the test wire"
+    ],
+    "answer": 2,
+    "explanation": "The spirit level joins the two wires, so it measures only the extra stretch of the loaded wire; expansion with temperature or yielding of the support affects both equally and cancels."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In a Young's modulus experiment, extension readings are taken both while the load is being added and while it is being removed. This is done mainly to",
+    "options": [
+      "check that the wire has not gone past its elastic limit and to average out any lag in the readings",
+      "make the wire thinner so that it stretches more",
+      "find the breaking stress of the wire",
+      "measure the Poisson's ratio of the wire"
+    ],
+    "answer": 0,
+    "explanation": "If the unloading readings match the loading ones, the wire has stayed within its elastic limit; their mean also cancels the small delay with which the wire settles."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The steel ropes of cranes and lifts are made of many thin wires twisted together rather than one solid rod of the same total cross-section, mainly because",
+    "options": [
+      "a stranded rope has a larger cross-sectional area for the same mass",
+      "a stranded rope is far more flexible, and a crack in one strand does not run through the whole rope",
+      "thin wires do not obey Hooke's law",
+      "thin wires have a larger Young's modulus than thick ones"
+    ],
+    "answer": 1,
+    "explanation": "The load a rope can bear depends on its total area, which is the same; but many thin strands bend easily round pulleys, and a flaw in one strand cannot spread across the whole rope."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Steel beams used in bridges and buildings are often made with an I-shaped cross-section because",
+    "options": [
+      "most of the stress in a bent beam falls on its top and bottom layers, so material is placed there and saved near the middle",
+      "an I-section expands less when heated",
+      "an I-section weighs more and so is more stable",
+      "an I-section has a larger Young's modulus than a solid square section"
+    ],
+    "answer": 0,
+    "explanation": "When a beam bends, its upper layers are compressed and its lower layers stretched while the middle bears little stress. Putting metal in wide flanges at the top and bottom gives great stiffness with less weight."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For a spring obeying Hooke's law, the area under its force-extension graph gives",
+    "options": [
+      "the extension per unit force",
+      "the breaking stress of the spring",
+      "the force constant of the spring",
+      "the elastic potential energy stored in the spring"
+    ],
+    "answer": 3,
+    "explanation": "The work done in stretching is $\\int F\\,dx$, the area under the graph; for a straight line through the origin it is $\\frac{1}{2}Fe$, the stored energy."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A wire hanging from a ceiling stretches by 1.0 mm when a steady load of 100 N is hung from it, within the elastic limit. The elastic energy stored in the wire is",
+    "options": [
+      "50 J",
+      "0.1 J",
+      "0.025 J",
+      "0.05 J"
+    ],
+    "answer": 3,
+    "explanation": "$U = \\frac{1}{2}Fe = \\frac{1}{2} \\times 100 \\times 1.0 \\times 10^{-3} = 0.05$ J."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Water at the bottom of a sea 2.0 km deep is under an extra pressure from the water above it. Taking the density of sea water as 1000 kg/m³, g = 10 m/s² and the bulk modulus of water as $2.0 \\times 10^{9}$ Pa, the fractional decrease in the volume of water there is about",
+    "options": [
+      "0.1%",
+      "0.01%",
+      "1%",
+      "10%"
+    ],
+    "answer": 2,
+    "explanation": "$p = \\rho g h = 1000 \\times 10 \\times 2000 = 2 \\times 10^7$ Pa, so $\\frac{\\Delta V}{V} = \\frac{p}{B} = \\frac{2 \\times 10^7}{2 \\times 10^9} = 0.01$, that is 1%."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Compressibility, the reciprocal of bulk modulus, has the SI unit",
+    "options": [
+      "$\\mathrm{Pa}$",
+      "$\\mathrm{N\\,m^{-1}}$",
+      "no unit, since it is a ratio",
+      "$\\mathrm{Pa^{-1}}$"
+    ],
+    "answer": 3,
+    "explanation": "Bulk modulus is measured in pascal, so its reciprocal is measured in $\\mathrm{Pa^{-1}}$, that is $\\mathrm{m^2\\,N^{-1}}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "When a rubber band is stretched, its volume stays almost unchanged. This means that the Poisson's ratio of rubber is close to",
+    "options": [
+      "0.25",
+      "0.5",
+      "1",
+      "0"
+    ],
+    "answer": 1,
+    "explanation": "For small strains the change in volume is proportional to $1 - 2\\sigma$, which is zero only when $\\sigma = 0.5$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "When a metal wire is stretched, its length increases by 0.20% and its diameter decreases by 0.06%. The Poisson's ratio of the metal is",
+    "options": [
+      "0.6",
+      "0.3",
+      "0.12",
+      "3.3"
+    ],
+    "answer": 1,
+    "explanation": "Poisson's ratio = lateral strain / longitudinal strain $= \\frac{0.06}{0.20} = 0.3$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A steel rail of cross-section 60 cm² is clamped at both ends so that it cannot expand, and its temperature then rises by 25 °C. Taking Young's modulus of steel as $2 \\times 10^{11}$ Pa and its linear expansivity as $1.2 \\times 10^{-5}$ per °C, the force the rail exerts on its clamps is about",
+    "options": [
+      "$3.6 \\times 10^{3}$ N",
+      "$6.0 \\times 10^{7}$ N",
+      "$1.8 \\times 10^{5}$ N",
+      "$3.6 \\times 10^{5}$ N"
+    ],
+    "answer": 3,
+    "explanation": "Thermal stress $= Y\\alpha\\Delta T = 2 \\times 10^{11} \\times 1.2 \\times 10^{-5} \\times 25 = 6 \\times 10^7$ Pa, and force $= 6 \\times 10^7 \\times 60 \\times 10^{-4} = 3.6 \\times 10^5$ N. This is why gaps are left between rails."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A rubber pad 2.0 cm thick, whose top face is a 10 cm × 10 cm square, is glued to the floor. A sideways force of 500 N on the top face shifts it by 2.0 mm relative to the bottom. The modulus of rigidity of the rubber is",
+    "options": [
+      "$5 \\times 10^{6}$ Pa",
+      "$2.5 \\times 10^{5}$ Pa",
+      "$5 \\times 10^{4}$ Pa",
+      "$5 \\times 10^{5}$ Pa"
+    ],
+    "answer": 3,
+    "explanation": "Shear stress $= \\frac{500}{0.01} = 5 \\times 10^4$ Pa and shear strain $= \\frac{2.0}{20} = 0.1$, so $\\eta = \\frac{5 \\times 10^4}{0.1} = 5 \\times 10^5$ Pa."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A uniform steel wire hangs vertically from a support. Taking the breaking stress of the steel as $7.8 \\times 10^{8}$ Pa, its density as 7800 kg/m³ and g = 10 m/s², the greatest length the wire can have before it breaks under its own weight is",
+    "options": [
+      "100 km, whatever its thickness",
+      "1 km, whatever its thickness",
+      "10 km, whatever its thickness",
+      "larger for a thicker wire, so it cannot be found"
+    ],
+    "answer": 2,
+    "explanation": "The top of the wire bears a stress $\\frac{\\rho A L g}{A} = \\rho L g$, independent of area. Setting $\\rho L g = 7.8 \\times 10^8$ gives $L = \\frac{7.8 \\times 10^8}{7800 \\times 10} = 10^4$ m."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Rubber is used in the mounts that hold machines and car engines because",
+    "options": [
+      "it has no elastic limit",
+      "it returns all the energy given to it during each vibration",
+      "it has a very large Young's modulus",
+      "its large elastic hysteresis loop means it turns much of the vibration energy into heat"
+    ],
+    "answer": 3,
+    "explanation": "The area of the stress-strain loop is the energy lost per cycle. Rubber's loop is large, so vibration energy is absorbed as heat instead of being passed on."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "An old bridge is declared unsafe after many years of use even though its load has not changed. This is because of",
+    "options": [
+      "an increase in the Young's modulus of the steel with age",
+      "the steel becoming perfectly elastic",
+      "elastic fatigue: repeated loading and unloading weakens the material",
+      "the Poisson's ratio of the steel becoming zero"
+    ],
+    "answer": 2,
+    "explanation": "Countless cycles of stress from passing traffic make the material lose its strength and elastic behaviour, so it can fail at loads it once carried easily."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Two wires of the same metal carry equal loads. Wire P is twice as long as wire Q, but has half its diameter. The ratio of the extension of P to that of Q is",
+    "options": [
+      "8 : 1",
+      "2 : 1",
+      "1 : 1",
+      "4 : 1"
+    ],
+    "answer": 0,
+    "explanation": "$e = \\frac{FL}{AY}$ and $A \\propto d^2$, so $\\frac{e_P}{e_Q} = \\frac{L_P}{L_Q} \\times \\frac{d_Q^2}{d_P^2} = 2 \\times 4 = 8$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which material is ductile, that is, can be drawn into a long thin wire because it has a large plastic region between its elastic limit and its breaking point?",
+    "options": [
+      "Glass",
+      "Copper",
+      "Porcelain",
+      "Cast iron"
+    ],
+    "answer": 1,
+    "explanation": "Copper undergoes a large plastic deformation before it breaks, so it can be drawn into wires; glass, cast iron and porcelain are brittle and break soon after the elastic limit."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A lump of wet clay keeps whatever new shape it is pressed into and shows no tendency to recover. In the language of elasticity, the clay behaves as",
+    "options": [
+      "a plastic body",
+      "a perfectly elastic body",
+      "a perfectly rigid body",
+      "a brittle body"
+    ],
+    "answer": 0,
+    "explanation": "A body that does not regain its original shape at all when the deforming force is removed is called plastic; wet clay and putty are close to perfectly plastic."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A wire used in a Young's modulus experiment is replaced by another wire of the same steel that is twice as long and twice as thick (double the radius). The Young's modulus found with the new wire is",
+    "options": [
+      "four times as large",
+      "the same as before",
+      "half as large",
+      "twice as large"
+    ],
+    "answer": 1,
+    "explanation": "Young's modulus is a property of the material, not of the sample's size; doubling the length and radius changes the extension for a given load, but stress divided by strain stays the same."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A spring balance has a scale from 0 to 10 kg marked over a length of 20 cm. Taking g = 9.8 m/s², the force constant of its spring is",
+    "options": [
+      "490 N/m",
+      "50 N/m",
+      "980 N/m",
+      "4.9 N/m"
+    ],
+    "answer": 0,
+    "explanation": "A load of 10 kg weighs 98 N and stretches the spring 0.20 m, so $k = \\frac{98}{0.20} = 490$ N/m."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Sound waves compress air so quickly that no heat flows in or out. Taking atmospheric pressure as $1.0 \\times 10^{5}$ Pa and the ratio of specific heats of air as 1.4, the bulk modulus of air for these changes is",
+    "options": [
+      "$1.0 \\times 10^{5}$ Pa",
+      "$0.71 \\times 10^{5}$ Pa",
+      "$1.4 \\times 10^{5}$ Pa",
+      "1.4 Pa"
+    ],
+    "answer": 2,
+    "explanation": "For adiabatic changes $B = \\gamma p = 1.4 \\times 1.0 \\times 10^5 = 1.4 \\times 10^5$ Pa; the isothermal value would be just $p$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A person of weight 800 N stands on one leg. Treat the thigh bone as a column 40 cm long with a cross-section of 6.0 cm², and take its Young's modulus in compression as $1.6 \\times 10^{10}$ Pa. The thigh bone is shortened by about",
+    "options": [
+      "0.0033 mm",
+      "3.3 mm",
+      "0.033 mm",
+      "0.33 mm"
+    ],
+    "answer": 2,
+    "explanation": "$\\Delta L = \\frac{FL}{AY} = \\frac{800 \\times 0.40}{6.0 \\times 10^{-4} \\times 1.6 \\times 10^{10}} \\approx 3.3 \\times 10^{-5}$ m, which is 0.033 mm."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Concrete beams are cast with steel rods inside them, placed near the side that will be stretched, because",
+    "options": [
+      "steel is weak under compression and needs the concrete to hold it straight",
+      "concrete conducts heat badly and the steel carries the heat away",
+      "concrete is strong under compression but weak under tension, while steel bears tension well",
+      "the steel makes the beam lighter"
+    ],
+    "answer": 2,
+    "explanation": "A loaded beam is stretched on one side. Concrete cracks easily when stretched, so the steel rods take the tensile stress while the concrete takes the compression."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A steel wire 20 m long hangs vertically from one end with no load. Taking the density of steel as 8000 kg/m³, its Young's modulus as $2 \\times 10^{11}$ Pa and g = 10 m/s², the wire is stretched by its own weight by",
+    "options": [
+      "0.04 mm",
+      "0.08 mm",
+      "8 mm",
+      "0.16 mm"
+    ],
+    "answer": 1,
+    "explanation": "The tension grows from zero at the bottom to the full weight at the top, so the extension is $\\frac{\\rho g L^2}{2Y} = \\frac{8000 \\times 10 \\times 400}{2 \\times 2 \\times 10^{11}} = 8 \\times 10^{-5}$ m."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A steel wire with Young's modulus $2 \\times 10^{11}$ Pa is under a tensile stress of $2 \\times 10^{8}$ Pa. The elastic energy stored per cubic metre of the wire is",
+    "options": [
+      "$2 \\times 10^{5}$ J",
+      "$4 \\times 10^{5}$ J",
+      "$1 \\times 10^{-3}$ J",
+      "$1 \\times 10^{5}$ J"
+    ],
+    "answer": 3,
+    "explanation": "Energy density $= \\frac{\\text{stress}^2}{2Y} = \\frac{(2 \\times 10^8)^2}{2 \\times 2 \\times 10^{11}} = 1 \\times 10^5\\ \\mathrm{J\\,m^{-3}}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In a Searle's apparatus experiment, a load of 4.0 kg stretches a wire 2.0 m long and 0.50 mm in diameter by 2.0 mm. Taking g = 9.8 m/s², the Young's modulus of the wire is about",
+    "options": [
+      "$8.0 \\times 10^{11}$ Pa",
+      "$2.0 \\times 10^{10}$ Pa",
+      "$2.0 \\times 10^{11}$ Pa",
+      "$5.0 \\times 10^{10}$ Pa"
+    ],
+    "answer": 2,
+    "explanation": "$A = \\pi(0.25 \\times 10^{-3})^2 \\approx 1.96 \\times 10^{-7}$ m², so $Y = \\frac{FL}{Ae} = \\frac{39.2 \\times 2.0}{1.96 \\times 10^{-7} \\times 2.0 \\times 10^{-3}} \\approx 2.0 \\times 10^{11}$ Pa."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "As a steel wire is heated, its Young's modulus",
+    "options": [
+      "decreases, because the forces between its atoms weaken as they move further apart",
+      "increases, because the atoms vibrate faster",
+      "stays exactly the same, because it depends only on the material",
+      "first falls to zero and then rises again"
+    ],
+    "answer": 0,
+    "explanation": "Heating increases the mean spacing of the atoms, so the restoring force for a given extra stretch is smaller and the wire becomes easier to stretch."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In a garage car lift, the small piston has an area of 5 cm² and the large piston an area of 500 cm². Taking g = 10 m/s², the least force on the small piston that can hold up a car of mass 1500 kg is",
+    "options": [
+      "150 N",
+      "15 000 N",
+      "$1.5 \\times 10^{6}$ N",
+      "1500 N"
+    ],
+    "answer": 0,
+    "explanation": "By Pascal's law $\\frac{F_1}{A_1} = \\frac{F_2}{A_2}$, so $F_1 = 15\\,000 \\times \\frac{5}{500} = 150$ N."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In a hydraulic jack, the small piston has a diameter of 1.0 cm and the large piston a diameter of 5.0 cm. If the small piston is pushed down 10 cm in one stroke, the load on the large piston rises by",
+    "options": [
+      "4 mm",
+      "8 mm",
+      "0.4 mm",
+      "2 cm"
+    ],
+    "answer": 0,
+    "explanation": "The volume of liquid moved is the same, so $h_2 = h_1\\frac{d_1^2}{d_2^2} = 10 \\times \\frac{1}{25} = 0.4$ cm $= 4$ mm."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Mercury rather than water is used in a barometer mainly because",
+    "options": [
+      "it wets the glass and so gives a clear reading",
+      "its high density gives a column of convenient height, whereas a water barometer would need a tube over 10 m tall",
+      "it evaporates easily and so fills the space above the column",
+      "it is cheaper than water"
+    ],
+    "answer": 1,
+    "explanation": "$h = \\frac{p}{\\rho g}$; mercury is 13.6 times as dense as water, so the column is about 76 cm instead of about 10.3 m."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A barometer is made using an oil of density 850 kg/m³ instead of mercury. Taking atmospheric pressure as $1.013 \\times 10^{5}$ Pa and g = 9.8 m/s², the height of the oil column would be about",
+    "options": [
+      "8.9 m",
+      "0.76 m",
+      "12.2 m",
+      "10.3 m"
+    ],
+    "answer": 2,
+    "explanation": "$h = \\frac{p}{\\rho g} = \\frac{1.013 \\times 10^5}{850 \\times 9.8} \\approx 12.2$ m."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The altimeter in an aircraft that shows its height above sea level usually works by",
+    "options": [
+      "measuring the temperature of the air outside",
+      "measuring the air pressure, which falls in a known way with height",
+      "measuring the density of the fuel",
+      "timing radio signals sent from the ground"
+    ],
+    "answer": 1,
+    "explanation": "Air pressure falls steadily as one goes up, so a pressure gauge calibrated in metres serves as an altimeter."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Atmospheric air presses down on the top of a table of area 1 m² with a force of about 100 000 N, yet the table does not collapse. This is because",
+    "options": [
+      "air also presses up on the underside of the table with almost the same force",
+      "the force of air pressure is balanced by the weight of the table",
+      "air pressure becomes zero on solid surfaces",
+      "air pressure acts only on vertical surfaces"
+    ],
+    "answer": 0,
+    "explanation": "Pressure in a fluid acts equally in all directions, so the air below the table top pushes up with nearly the same force and the net force is almost zero."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "When you sip a cold drink through a straw, the liquid rises in the straw because",
+    "options": [
+      "the liquid becomes lighter inside the straw",
+      "you lower the air pressure inside the straw and the atmosphere pushes the liquid up",
+      "your mouth pulls the liquid up by suction force acting directly on it",
+      "surface tension lifts the liquid into the narrow straw"
+    ],
+    "answer": 1,
+    "explanation": "Sucking removes air and lowers the pressure inside the straw; the greater atmospheric pressure on the open surface of the drink then pushes it up."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A siphon is used to empty water from a tank over a wall. At sea level the highest point of the siphon tube can be at most about how high above the water surface in the tank?",
+    "options": [
+      "76 cm",
+      "1 m",
+      "100 m",
+      "10 m"
+    ],
+    "answer": 3,
+    "explanation": "Atmospheric pressure pushes the water up to the top of the tube; it can support a water column of only $\\frac{1.0 \\times 10^5}{1000 \\times 9.8} \\approx 10$ m."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A blood pressure of 120 mm of mercury, expressed in pascal, is about (density of mercury 13 600 kg/m³, g = 9.8 m/s²)",
+    "options": [
+      "$1.6 \\times 10^{3}$ Pa",
+      "$1.6 \\times 10^{5}$ Pa",
+      "$1.6 \\times 10^{4}$ Pa",
+      "$1.2 \\times 10^{2}$ Pa"
+    ],
+    "answer": 2,
+    "explanation": "$p = h\\rho g = 0.120 \\times 13\\,600 \\times 9.8 \\approx 1.6 \\times 10^4$ Pa."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Blood pressure is normally measured with the cuff on the upper arm. This position is chosen because",
+    "options": [
+      "blood flows fastest in the upper arm",
+      "the arteries of the upper arm are the widest in the body",
+      "the upper arm is where the blood is at atmospheric pressure",
+      "the upper arm is at about the level of the heart, so the reading is not changed by the weight of a column of blood"
+    ],
+    "answer": 3,
+    "explanation": "Pressure in a fluid changes with height by $\\rho g h$. At heart level this extra term is zero; a cuff at the ankle of a standing person would read much higher."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Ice of density 917 kg/m³ floats in sea water of density 1025 kg/m³. The fraction of an iceberg's volume that lies below the surface is about",
+    "options": [
+      "92%",
+      "89%",
+      "11%",
+      "50%"
+    ],
+    "answer": 1,
+    "explanation": "For a floating body, fraction submerged = $\\frac{\\rho_{\\mathrm{ice}}}{\\rho_{\\mathrm{sea}}} = \\frac{917}{1025} \\approx 0.89$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A uniform wooden rod weighted at its lower end floats upright with 12 cm of its length under water. In another liquid it floats upright with only 10 cm under the surface. The density of that liquid is",
+    "options": [
+      "$1440\\ \\mathrm{kg\\,m^{-3}}$",
+      "$1000\\ \\mathrm{kg\\,m^{-3}}$",
+      "$833\\ \\mathrm{kg\\,m^{-3}}$",
+      "$1200\\ \\mathrm{kg\\,m^{-3}}$"
+    ],
+    "answer": 3,
+    "explanation": "The upthrust equals the same weight in both liquids, so $\\rho_1 h_1 = \\rho_2 h_2$ and $\\rho_2 = 1000 \\times \\frac{12}{10} = 1200\\ \\mathrm{kg\\,m^{-3}}$. This is how a hydrometer works."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A hot-air balloon has a volume of 500 m³. The outside air has a density of 1.2 kg/m³, and heating reduces the density of the air inside to 0.9 kg/m³. If the envelope and basket together have a mass of 80 kg, the greatest mass of passengers it can lift is",
+    "options": [
+      "150 kg",
+      "70 kg",
+      "520 kg",
+      "370 kg"
+    ],
+    "answer": 1,
+    "explanation": "Upthrust minus the weight of the hot air supports $500 \\times (1.2 - 0.9) = 150$ kg in all; taking away 80 kg for the balloon leaves 70 kg."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Air flows over the top surface of an aircraft wing at 70 m/s and under its lower surface at 60 m/s. Taking the density of air as 1.2 kg/m³ and the wing area as 20 m², the lift on the wing from this pressure difference is",
+    "options": [
+      "780 N",
+      "31 200 N",
+      "15 600 N",
+      "1200 N"
+    ],
+    "answer": 2,
+    "explanation": "By Bernoulli, $\\Delta p = \\frac{1}{2}\\rho(v_1^2 - v_2^2) = 0.6 \\times (4900 - 3600) = 780$ Pa, and lift $= 780 \\times 20 = 15\\,600$ N."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "During a violent storm, the light tin roof of a house is sometimes lifted off. This happens because",
+    "options": [
+      "the fast wind above the roof lowers the pressure there, while the still air inside keeps its pressure",
+      "rain fills the roof and makes it float",
+      "the air inside the house heats up and expands",
+      "the wind pushes down on the roof and it bounces off"
+    ],
+    "answer": 0,
+    "explanation": "By Bernoulli's principle, faster-moving air has lower pressure. The pressure inside is now larger than that above, and the net upward force lifts the roof."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In a paint sprayer or perfume atomiser, liquid rises up a thin tube into the air stream because",
+    "options": [
+      "the moving air heats the liquid so that it boils up the tube",
+      "capillary action alone lifts the liquid to the nozzle",
+      "the air stream increases the pressure at the top of the tube",
+      "the fast-moving air across the top of the tube has lower pressure than the air pushing on the liquid in the bottle"
+    ],
+    "answer": 3,
+    "explanation": "A jet of air blown across the tube mouth has low pressure by Bernoulli's principle, so the higher pressure on the liquid surface in the bottle drives the liquid up into the jet."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Water flows through a horizontal venturimeter whose main pipe has a cross-section of 20 cm² and whose throat has a cross-section of 10 cm². If the water moves at 2.0 m/s in the main pipe, the pressure in the main pipe exceeds that in the throat by",
+    "options": [
+      "6000 Pa",
+      "8000 Pa",
+      "2000 Pa",
+      "12 000 Pa"
+    ],
+    "answer": 0,
+    "explanation": "By continuity the throat speed is $2.0 \\times \\frac{20}{10} = 4.0$ m/s, and $\\Delta p = \\frac{1}{2}\\rho(v_2^2 - v_1^2) = 500 \\times (16 - 4) = 6000$ Pa."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Water leaves a garden hose of internal diameter 2.0 cm at 1.0 m/s. When a nozzle of internal diameter 0.50 cm is fitted, keeping the flow rate the same, the water comes out at",
+    "options": [
+      "8.0 m/s",
+      "0.063 m/s",
+      "4.0 m/s",
+      "16 m/s"
+    ],
+    "answer": 3,
+    "explanation": "By continuity $A_1v_1 = A_2v_2$, so $v_2 = 1.0 \\times \\left(\\frac{2.0}{0.50}\\right)^2 = 16$ m/s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A tank stands on a level floor with its water surface 1.8 m above the floor. A small hole in its side, 0.80 m above the floor, lets out a horizontal jet. The jet strikes the floor at a horizontal distance from the tank of about",
+    "options": [
+      "1.3 m",
+      "2.0 m",
+      "1.8 m",
+      "0.89 m"
+    ],
+    "answer": 2,
+    "explanation": "The jet leaves at $v = \\sqrt{2g(1.0)}$ and falls for $t = \\sqrt{\\frac{2(0.80)}{g}}$, so the range is $vt = 2\\sqrt{1.0 \\times 0.80} \\approx 1.8$ m."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A Pitot tube fitted to the nose or wing of an aircraft is used to measure",
+    "options": [
+      "its height, from the fall in air pressure",
+      "the viscosity of the air around it",
+      "its airspeed, from the extra pressure of the air brought to rest in the tube",
+      "the density of the fuel in its tanks"
+    ],
+    "answer": 2,
+    "explanation": "Air rammed into the open tube is brought to rest, so its pressure rises by $\\frac{1}{2}\\rho v^2$ above the static pressure; measuring this gives the speed through the air."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The dimensions of the coefficient of viscosity are",
+    "options": [
+      "$[\\mathrm{M\\,L\\,T^{-1}}]$",
+      "$[\\mathrm{M\\,L^{-1}\\,T^{-1}}]$",
+      "$[\\mathrm{M\\,L^{-1}\\,T^{-2}}]$",
+      "$[\\mathrm{M\\,L^{2}\\,T^{-1}}]$"
+    ],
+    "answer": 1,
+    "explanation": "From $F = \\eta A\\frac{dv}{dx}$, $\\eta = \\frac{F}{A}\\cdot\\frac{dx}{dv}$ has the dimensions $[\\mathrm{M\\,L^{-1}\\,T^{-2}}] \\times [\\mathrm{T}] = [\\mathrm{M\\,L^{-1}\\,T^{-1}}]$; its unit is Pa s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A sample of honey has a viscosity of 8.0 Pa s. In the CGS unit, the poise, this is",
+    "options": [
+      "0.80 poise",
+      "800 poise",
+      "80 poise",
+      "8000 poise"
+    ],
+    "answer": 2,
+    "explanation": "1 Pa s = 10 poise, since $1\\ \\mathrm{kg\\,m^{-1}\\,s^{-1}} = \\frac{1000\\ \\mathrm{g}}{100\\ \\mathrm{cm} \\times 1\\ \\mathrm{s}} = 10\\ \\mathrm{g\\,cm^{-1}\\,s^{-1}}$. So 8.0 Pa s = 80 poise."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A drizzle drop of water has a radius of 0.10 mm. Taking the viscosity of air as $1.8 \\times 10^{-5}$ Pa s, g = 9.8 m/s², and neglecting the density of air, its terminal speed by Stokes' law is about",
+    "options": [
+      "12 m/s",
+      "4.8 m/s",
+      "1.2 m/s",
+      "0.30 m/s"
+    ],
+    "answer": 2,
+    "explanation": "$v = \\frac{2r^2\\rho g}{9\\eta} = \\frac{2 \\times (1.0 \\times 10^{-4})^2 \\times 1000 \\times 9.8}{9 \\times 1.8 \\times 10^{-5}} \\approx 1.2$ m/s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Twenty-seven identical tiny raindrops, each falling at its terminal speed, join to form one bigger drop. The terminal speed of the big drop is how many times that of a small one?",
+    "options": [
+      "81",
+      "3",
+      "27",
+      "9"
+    ],
+    "answer": 3,
+    "explanation": "Volume is 27 times, so the radius is $\\sqrt[3]{27} = 3$ times. Terminal speed varies as $r^2$, so it becomes 9 times."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The water droplets that make up a cloud seem to float in the sky instead of falling as rain because",
+    "options": [
+      "water vapour is lighter than air, so the droplets have no weight",
+      "the droplets are repelled upward by the Earth's magnetic field",
+      "air has no viscosity at that height",
+      "they are so tiny that their terminal speed in air is very small, and rising air currents easily hold them up"
+    ],
+    "answer": 3,
+    "explanation": "Terminal speed varies as $r^2$; droplets a few micrometres across fall only a few millimetres per second, slower than the gentle updrafts in the air."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about the effect of temperature on viscosity is correct?",
+    "options": [
+      "Heating lowers the viscosity of a liquid but raises the viscosity of a gas",
+      "Heating raises the viscosity of a liquid but lowers that of a gas",
+      "Heating raises the viscosity of both liquids and gases",
+      "Heating lowers the viscosity of both liquids and gases"
+    ],
+    "answer": 0,
+    "explanation": "In a liquid, warming weakens the cohesive forces between molecules, so honey and engine oil flow more easily when warm. In a gas, viscosity comes from molecules carrying momentum between layers, which rises with their speed."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Water (density 1000 kg/m³, viscosity $1.0 \\times 10^{-3}$ Pa s) flows through a pipe of diameter 2.0 cm. If the flow stays streamlined up to a Reynolds number of about 2000, the largest average speed for streamline flow is about",
+    "options": [
+      "10 m/s",
+      "0.01 m/s",
+      "1.0 m/s",
+      "0.10 m/s"
+    ],
+    "answer": 3,
+    "explanation": "$Re = \\frac{\\rho v D}{\\eta}$, so $v = \\frac{2000 \\times 1.0 \\times 10^{-3}}{1000 \\times 0.020} = 0.10$ m/s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Fatty deposits reduce the inner radius of an artery by 10%. If the pressure difference along it stays the same and the flow stays streamlined, the rate of blood flow through it falls by about",
+    "options": [
+      "19%",
+      "34%",
+      "10%",
+      "40%"
+    ],
+    "answer": 1,
+    "explanation": "By Poiseuille's equation the flow rate varies as $r^4$, so it becomes $(0.9)^4 \\approx 0.66$ of its old value, a fall of about 34%."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A diver swims 20 m below the surface of a freshwater lake. Taking atmospheric pressure as $1.0 \\times 10^{5}$ Pa, the density of water as 1000 kg/m³ and g = 10 m/s², the total pressure on the diver is",
+    "options": [
+      "$2.0 \\times 10^{6}$ Pa",
+      "$2.0 \\times 10^{5}$ Pa",
+      "$1.2 \\times 10^{5}$ Pa",
+      "$3.0 \\times 10^{5}$ Pa"
+    ],
+    "answer": 3,
+    "explanation": "$p = p_0 + \\rho g h = 1.0 \\times 10^5 + 1000 \\times 10 \\times 20 = 3.0 \\times 10^5$ Pa, about three atmospheres."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The heart pumps about 5.0 litres of blood per minute against an average pressure of about 13 kPa. The mechanical power of the heart is about",
+    "options": [
+      "1.1 W",
+      "65 W",
+      "0.065 W",
+      "11 W"
+    ],
+    "answer": 0,
+    "explanation": "Power = pressure × volume flow rate $= 13\\,000 \\times \\frac{5.0 \\times 10^{-3}}{60} \\approx 1.1$ W."
+  }
+]

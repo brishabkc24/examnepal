@@ -1,0 +1,1442 @@
+[
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For two finite sets, $n(B) = 8$, $n(A \\cap B) = 3$ and $n(A \\cup B) = 15$. If $n(A) = k$, then $k$ is",
+    "options": [
+      "$13$",
+      "$4$",
+      "$7$",
+      "$10$"
+    ],
+    "answer": 3,
+    "explanation": "$n(A \\cup B) = n(A) + n(B) - n(A \\cap B)$ gives $15 = k + 8 - 3$, so $k = 10$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A set with $k$ elements has $224$ more subsets than a set with $5$ elements. The value of $k$ is",
+    "options": [
+      "$6$",
+      "$7$",
+      "$8$",
+      "$9$"
+    ],
+    "answer": 2,
+    "explanation": "$2^k - 2^5 = 224$ gives $2^k = 256$, so $k = 8$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A set with $k$ elements has exactly $62$ subsets that are neither empty nor the whole set. Then $k$ equals",
+    "options": [
+      "$31$",
+      "$6$",
+      "$5$",
+      "$7$"
+    ],
+    "answer": 1,
+    "explanation": "Leaving out the empty set and the set itself leaves $2^k - 2$ subsets. $2^k - 2 = 62$ gives $2^k = 64$, so $k = 6$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The set $\\{x \\in \\mathbb{R} : x^2 - 5x + k = 0\\}$ is a singleton. The value of $k$ is",
+    "options": [
+      "$\\frac{5}{2}$",
+      "$5$",
+      "$\\frac{25}{2}$",
+      "$\\frac{25}{4}$"
+    ],
+    "answer": 3,
+    "explanation": "The quadratic must have one repeated root, so its discriminant is zero: $25 - 4k = 0$, giving $k = \\frac{25}{4}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The set $\\{x \\in \\mathbb{R} : x^2 + kx + 9 = 0\\}$ is the empty set exactly when",
+    "options": [
+      "$-6 \\le k \\le 6$",
+      "$-6 < k < 6$",
+      "$-3 < k < 3$",
+      "$k < -6$ or $k > 6$"
+    ],
+    "answer": 1,
+    "explanation": "There is no real root when the discriminant is negative: $k^2 - 36 < 0$, that is $-6 < k < 6$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $g(x) = 2x + k$ and $g(g(g(0))) = 21$, then $k$ is",
+    "options": [
+      "$3$",
+      "$1$",
+      "$7$",
+      "$\\frac{21}{4}$"
+    ],
+    "answer": 0,
+    "explanation": "$g(0) = k$, $g(k) = 3k$ and $g(3k) = 7k$. So $7k = 21$ and $k = 3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The function $f(x) = \\frac{2x + 3}{x - k}$, $x \\ne k$, is its own inverse when $k$ equals",
+    "options": [
+      "$-2$",
+      "$-3$",
+      "$2$",
+      "$3$"
+    ],
+    "answer": 2,
+    "explanation": "Solving $y = \\frac{2x + 3}{x - k}$ for $x$ gives $x = \\frac{ky + 3}{y - 2}$. This is the same rule as $f$ only when $k = 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The function $f(x) = \\sqrt{x^2 - 2kx + 9}$ is defined for every real $x$ if and only if",
+    "options": [
+      "$-3 < k < 3$",
+      "$-9 \\le k \\le 9$",
+      "$k \\ge 3$",
+      "$-3 \\le k \\le 3$"
+    ],
+    "answer": 3,
+    "explanation": "We need $x^2 - 2kx + 9 \\ge 0$ for all $x$, so the discriminant $4k^2 - 36 \\le 0$, giving $-3 \\le k \\le 3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The domain of $f(x) = \\frac{1}{x^2 + 4x + k}$ is the whole of $\\mathbb{R}$ exactly when",
+    "options": [
+      "$k < 4$",
+      "$k > 2$",
+      "$k \\ge 4$",
+      "$k > 4$"
+    ],
+    "answer": 3,
+    "explanation": "The denominator must never vanish, so $x^2 + 4x + k = 0$ must have no real root: $16 - 4k < 0$, giving $k > 4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The function $f(x) = x^2 - 2ax + 5$ is one-one on $[1, \\infty)$ exactly when",
+    "options": [
+      "$a \\ge 1$",
+      "$a \\le -1$",
+      "$a < 1$",
+      "$a \\le 1$"
+    ],
+    "answer": 3,
+    "explanation": "The parabola turns at $x = a$ and is increasing to its right. It is one-one on $[1, \\infty)$ only if the whole interval lies right of the vertex, so $a \\le 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The function $f : \\mathbb{R} \\to \\mathbb{R}$, $f(x) = x^3 + kx$, is one-one exactly when",
+    "options": [
+      "$k > 0$",
+      "$k$ is any real number",
+      "$k \\ge 0$",
+      "$k \\le 0$"
+    ],
+    "answer": 2,
+    "explanation": "$f'(x) = 3x^2 + k \\ge 0$ for all $x$ when $k \\ge 0$, so $f$ is strictly increasing. If $k < 0$, $f$ has roots $0$ and $\\pm\\sqrt{-k}$, so it is not one-one."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For $k > 0$, the range of $f(x) = \\frac{x}{x^2 + k}$ is $\\left[-\\frac{1}{4}, \\frac{1}{4}\\right]$. The value of $k$ is",
+    "options": [
+      "$2$",
+      "$16$",
+      "$\\frac{1}{4}$",
+      "$4$"
+    ],
+    "answer": 3,
+    "explanation": "For $x > 0$, $\\frac{x}{x^2 + k} = \\frac{1}{x + k/x} \\le \\frac{1}{2\\sqrt{k}}$. Setting $\\frac{1}{2\\sqrt{k}} = \\frac{1}{4}$ gives $\\sqrt{k} = 2$, so $k = 4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A linear function $f(x) = ax + b$ has $f(1) = 5$ and $f(3) = 11$. If $f(k) = 20$, then $k$ is",
+    "options": [
+      "$6$",
+      "$5$",
+      "$7$",
+      "$\\frac{22}{3}$"
+    ],
+    "answer": 0,
+    "explanation": "$2a = 6$ gives $a = 3$ and $b = 2$. Then $3k + 2 = 20$, so $k = 6$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $f(x) = 3x + k$ and $g(x) = 2x - 1$, then $f \\circ g = g \\circ f$ when $k$ equals",
+    "options": [
+      "$1$",
+      "$-1$",
+      "$2$",
+      "$-2$"
+    ],
+    "answer": 3,
+    "explanation": "$f(g(x)) = 6x - 3 + k$ and $g(f(x)) = 6x + 2k - 1$. Equating gives $-3 + k = 2k - 1$, so $k = -2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "If $f(x) = x^2 + k$ and $f(f(1)) = 11$, the sum of all possible values of $k$ is",
+    "options": [
+      "$-7$",
+      "$-3$",
+      "$7$",
+      "$3$"
+    ],
+    "answer": 1,
+    "explanation": "$f(1) = 1 + k$, so $(1 + k)^2 + k = 11$, i.e. $k^2 + 3k - 10 = 0$. The roots $2$ and $-5$ add up to $-3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For how many integers $k$ is the set $\\{x \\in \\mathbb{Z} : |x - k| < 3\\}$ a subset of $\\{1, 2, 3, \\ldots, 10\\}$?",
+    "options": [
+      "$6$",
+      "$10$",
+      "$8$",
+      "$5$"
+    ],
+    "answer": 0,
+    "explanation": "The set is $\\{k - 2, \\ldots, k + 2\\}$. We need $k - 2 \\ge 1$ and $k + 2 \\le 10$, so $3 \\le k \\le 8$: six integers."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For the intervals $A = [a, a + 4]$ and $B = [3, 6]$, it is given that $A \\cap B = [3, 5]$. Then $a$ is",
+    "options": [
+      "$-1$",
+      "$3$",
+      "$2$",
+      "$1$"
+    ],
+    "answer": 3,
+    "explanation": "The right end of $A \\cap B$ is $a + 4 = 5$, so $a = 1$; then $A = [1, 5]$ and $A \\cap B = [3, 5]$ as required."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The open interval $(k, 2k + 1)$ is a non-empty subset of $(2, 7)$ exactly when",
+    "options": [
+      "$2 < k < 3$",
+      "$2 \\le k \\le 7$",
+      "$2 \\le k \\le 3$",
+      "$1 \\le k \\le 3$"
+    ],
+    "answer": 2,
+    "explanation": "We need $k \\ge 2$ and $2k + 1 \\le 7$, i.e. $k \\le 3$; for these $k$ the interval is non-empty since $k < 2k + 1$. So $2 \\le k \\le 3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "There are $243$ functions from a set with $k$ elements to a set with $3$ elements. The value of $k$ is",
+    "options": [
+      "$4$",
+      "$5$",
+      "$81$",
+      "$6$"
+    ],
+    "answer": 1,
+    "explanation": "The number of functions is $3^k$, and $3^k = 243 = 3^5$ gives $k = 5$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "There are exactly $30$ onto functions from a set with $k$ elements onto the set $\\{a, b\\}$. The value of $k$ is",
+    "options": [
+      "$6$",
+      "$4$",
+      "$15$",
+      "$5$"
+    ],
+    "answer": 3,
+    "explanation": "Of the $2^k$ functions into $\\{a, b\\}$, only the two constant ones fail to be onto. $2^k - 2 = 30$ gives $k = 5$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A set with $k$ elements has exactly $512$ relations defined on it. The value of $k$ is",
+    "options": [
+      "$9$",
+      "$3$",
+      "$4$",
+      "$2$"
+    ],
+    "answer": 1,
+    "explanation": "A relation is any subset of $A \\times A$, which has $k^2$ elements, so there are $2^{k^2}$ relations. $2^{k^2} = 512 = 2^9$ gives $k = 3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "On $A = \\{1, 2, 3\\}$, the relation $R = \\{(1, 1), (2, 2), (3, 3), (1, 2), (2, k)\\}$ is symmetric. Then $k$ is",
+    "options": [
+      "$3$",
+      "$2$",
+      "$1$",
+      "no value of $k$ works"
+    ],
+    "answer": 2,
+    "explanation": "Since $(1, 2) \\in R$, symmetry needs $(2, 1) \\in R$. The only pair left to supply it is $(2, k)$, so $k = 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The function $f(x) = \\sqrt{kx^2 - 6x + k}$ is defined for every real $x$ if and only if",
+    "options": [
+      "$k \\ge 3$",
+      "$k > 3$",
+      "$|k| \\ge 3$",
+      "$0 < k \\le 3$"
+    ],
+    "answer": 0,
+    "explanation": "We need $kx^2 - 6x + k \\ge 0$ for all $x$: $k > 0$ and discriminant $36 - 4k^2 \\le 0$. Together these give $k \\ge 3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The function $f(x) = \\log\\left(\\frac{1 + x}{k - x}\\right)$ is an odd function on its domain, which contains $0$. Then $k$ equals",
+    "options": [
+      "$-1$",
+      "$0$",
+      "$2$",
+      "$1$"
+    ],
+    "answer": 3,
+    "explanation": "$f(-x) = -f(x)$ needs $\\frac{1 - x}{k + x} = \\frac{k - x}{1 + x}$, i.e. $1 - x^2 = k^2 - x^2$, so $k = \\pm 1$. For $k = -1$ the fraction is $-1$ and the log is undefined, so $k = 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The function $f(x) = kx^3 + (k - 2)x^2 + x$ is an odd function when $k$ equals",
+    "options": [
+      "$0$",
+      "$2$",
+      "$1$",
+      "$-2$"
+    ],
+    "answer": 1,
+    "explanation": "An odd polynomial has no even powers of $x$, so $k - 2 = 0$ and $k = 2$; then $f(x) = 2x^3 + x$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The minimum value of $f(x) = |x - 1| + |x - k|$ over all real $x$ is $5$. The product of all possible values of $k$ is",
+    "options": [
+      "$24$",
+      "$-24$",
+      "$6$",
+      "$2$"
+    ],
+    "answer": 1,
+    "explanation": "The minimum of $|x - 1| + |x - k|$ is the distance $|k - 1|$. So $|k - 1| = 5$, giving $k = 6$ or $k = -4$, whose product is $-24$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Let $f(x) = x + k$ and $g(x) = x^2$. If $(f \\circ g)(2) = (g \\circ f)(2)$ and $k \\ne 0$, then $k$ is",
+    "options": [
+      "$-3$",
+      "$4$",
+      "$-4$",
+      "$3$"
+    ],
+    "answer": 0,
+    "explanation": "$(f \\circ g)(2) = 4 + k$ and $(g \\circ f)(2) = (2 + k)^2$. Then $k^2 + 3k = 0$, so the non-zero value is $k = -3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $f(x) = \\frac{x + k}{3}$ and $f^{-1}(5) = 11$, then $k$ equals",
+    "options": [
+      "$2$",
+      "$26$",
+      "$-4$",
+      "$4$"
+    ],
+    "answer": 3,
+    "explanation": "$f^{-1}(5) = 11$ means $f(11) = 5$, so $\\frac{11 + k}{3} = 5$ and $k = 4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In a group of $60$ students, $35$ like tea and $30$ like coffee. The least possible number of students who like both is",
+    "options": [
+      "$30$",
+      "$5$",
+      "$0$",
+      "$25$"
+    ],
+    "answer": 1,
+    "explanation": "$n(T \\cup C) \\le 60$ gives $35 + 30 - n(T \\cap C) \\le 60$, so $n(T \\cap C) \\ge 5$, and $5$ can occur when everyone likes at least one."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For a finite set $A$, the power set of the power set of $A$ has $65536$ elements. The number of elements of $A$ is",
+    "options": [
+      "$8$",
+      "$4$",
+      "$16$",
+      "$2$"
+    ],
+    "answer": 1,
+    "explanation": "If $n(A) = k$, then $n(P(P(A))) = 2^{2^k}$. $65536 = 2^{16}$, so $2^k = 16$ and $k = 4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The solution set of $|2x - k| < 3$ is the interval $(1, 4)$. The value of $k$ is",
+    "options": [
+      "$5$",
+      "$\\frac{5}{2}$",
+      "$3$",
+      "$4$"
+    ],
+    "answer": 0,
+    "explanation": "$|2x - k| < 3$ gives $\\frac{k - 3}{2} < x < \\frac{k + 3}{2}$. Setting $\\frac{k - 3}{2} = 1$ gives $k = 5$, and then the right end is $4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The solution set of $|x - a| \\le b$ is $[-1, 7]$. The value of $ab$ is",
+    "options": [
+      "$-7$",
+      "$12$",
+      "$21$",
+      "$7$"
+    ],
+    "answer": 1,
+    "explanation": "The interval is centred at $a = \\frac{-1 + 7}{2} = 3$ with half-width $b = 4$, so $ab = 12$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The equation $|x - 3| = k$ has exactly two real solutions if and only if",
+    "options": [
+      "$k > 0$",
+      "$k \\ge 0$",
+      "$k = 0$",
+      "$k < 0$"
+    ],
+    "answer": 0,
+    "explanation": "For $k > 0$ the solutions are $3 \\pm k$, two of them; $k = 0$ gives only $x = 3$ and $k < 0$ gives none."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The equation $\\big||x| - 2\\big| = k$ has exactly four real solutions if and only if",
+    "options": [
+      "$k = 2$",
+      "$k > 2$",
+      "$0 \\le k \\le 2$",
+      "$0 < k < 2$"
+    ],
+    "answer": 3,
+    "explanation": "It means $|x| = 2 + k$ or $|x| = 2 - k$. Four solutions need both right sides positive and different: $k > 0$ and $2 - k > 0$, so $0 < k < 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For a positive integer $k$, the inequality $|x - 5| \\le k$ has exactly $11$ integer solutions. Then $k$ is",
+    "options": [
+      "$6$",
+      "$10$",
+      "$5$",
+      "$11$"
+    ],
+    "answer": 2,
+    "explanation": "The integer solutions run from $5 - k$ to $5 + k$, which is $2k + 1$ integers. $2k + 1 = 11$ gives $k = 5$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For a rational number $k$, the number $(3 + k\\sqrt{2})(2 - \\sqrt{2})$ is rational. Then $k$ is",
+    "options": [
+      "$-\\frac{3}{2}$",
+      "$3$",
+      "$\\frac{2}{3}$",
+      "$\\frac{3}{2}$"
+    ],
+    "answer": 3,
+    "explanation": "Expanding gives $(6 - 2k) + (2k - 3)\\sqrt{2}$. Since $\\sqrt{2}$ is irrational, the product is rational only if $2k - 3 = 0$, so $k = \\frac{3}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For a natural number $k$, $\\frac{1}{3 - \\sqrt{k}} = \\frac{3 + \\sqrt{k}}{2}$. Then $k$ is",
+    "options": [
+      "$2$",
+      "$11$",
+      "$5$",
+      "$7$"
+    ],
+    "answer": 3,
+    "explanation": "Rationalising, $\\frac{1}{3 - \\sqrt{k}} = \\frac{3 + \\sqrt{k}}{9 - k}$. This equals $\\frac{3 + \\sqrt{k}}{2}$ when $9 - k = 2$, so $k = 7$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The statement $p \\wedge \\neg q$ is true exactly when",
+    "options": [
+      "$p$ and $q$ are both true",
+      "$p$ is false and $q$ is true",
+      "$p$ and $q$ are both false",
+      "$p$ is true and $q$ is false"
+    ],
+    "answer": 3,
+    "explanation": "A conjunction is true only when both parts are true: $p$ true and $\\neg q$ true, that is $q$ false."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The statement $(p \\to q) \\wedge (q \\to p)$ is true exactly when",
+    "options": [
+      "at least one of $p$, $q$ is true",
+      "$p$ is true and $q$ is false",
+      "$p$ and $q$ have the same truth value",
+      "$p$ and $q$ have different truth values"
+    ],
+    "answer": 2,
+    "explanation": "$(p \\to q) \\wedge (q \\to p)$ is the biconditional $p \\leftrightarrow q$, which is true precisely when $p$ and $q$ agree in truth value."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "It is known that $p \\to q$ is false. The truth value of $(p \\vee q) \\to q$ is",
+    "options": [
+      "impossible to decide from the given fact",
+      "false",
+      "true",
+      "true only if $q$ is true"
+    ],
+    "answer": 1,
+    "explanation": "$p \\to q$ is false only when $p$ is true and $q$ is false. Then $p \\vee q$ is true and $q$ is false, so the implication is false."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A truth table built from $k$ simple statements has $64$ rows. The value of $k$ is",
+    "options": [
+      "$5$",
+      "$32$",
+      "$6$",
+      "$8$"
+    ],
+    "answer": 2,
+    "explanation": "$k$ statements give $2^k$ combinations of truth values, and $2^k = 64$ gives $k = 6$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Of the $8$ ways of assigning truth values to $p$, $q$, $r$, how many make $(p \\wedge q) \\to r$ false?",
+    "options": [
+      "$2$",
+      "$1$",
+      "$7$",
+      "$3$"
+    ],
+    "answer": 1,
+    "explanation": "The implication is false only when $p \\wedge q$ is true and $r$ is false, i.e. $p$ true, $q$ true, $r$ false: one assignment."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Of the $8$ ways of assigning truth values to $p$, $q$, $r$, how many make $(p \\vee q) \\wedge \\neg r$ true?",
+    "options": [
+      "$4$",
+      "$1$",
+      "$3$",
+      "$6$"
+    ],
+    "answer": 2,
+    "explanation": "$p \\vee q$ is true in $3$ of the $4$ cases for $(p, q)$, and $\\neg r$ needs $r$ false. That gives $3 \\times 1 = 3$ assignments."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Let $p$ be '$x > k$' and $q$ be '$x > 5$'. The implication $p \\to q$ is true for every real $x$ exactly when",
+    "options": [
+      "$k > 5$",
+      "$k \\ge 5$",
+      "$k \\le 5$",
+      "$k < 5$"
+    ],
+    "answer": 1,
+    "explanation": "We need every $x > k$ to satisfy $x > 5$, i.e. $(k, \\infty) \\subseteq (5, \\infty)$, which holds exactly when $k \\ge 5$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The statement 'for every real $x$, $x^2 + 2x + k > 0$' is true if and only if",
+    "options": [
+      "$k \\ge 1$",
+      "$k < 1$",
+      "$k > 2$",
+      "$k > 1$"
+    ],
+    "answer": 3,
+    "explanation": "The quadratic is positive for all $x$ when its discriminant is negative: $4 - 4k < 0$, so $k > 1$. At $k = 1$ it vanishes at $x = -1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The statement 'there is a real $x$ with $x^2 - 4x + k < 0$' is true if and only if",
+    "options": [
+      "$k < 2$",
+      "$k < 4$",
+      "$k > 4$",
+      "$k \\le 4$"
+    ],
+    "answer": 1,
+    "explanation": "The least value of $x^2 - 4x + k$ is $k - 4$, at $x = 2$. Some value is negative exactly when $k - 4 < 0$, i.e. $k < 4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The statement 'if $x > k$, then $x^2 > 9$' is true for every real $x$ if and only if",
+    "options": [
+      "$k > 3$",
+      "$k \\ge 9$",
+      "$k \\ge -3$",
+      "$k \\ge 3$"
+    ],
+    "answer": 3,
+    "explanation": "We need $(k, \\infty)$ to lie inside $\\{x : |x| > 3\\}$, so $(k, \\infty) \\subseteq (3, \\infty)$, which gives $k \\ge 3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For $k > 0$, the set $S = \\{x \\in \\mathbb{R} : x^2 < k\\}$ has supremum $5$. Then $k$ equals",
+    "options": [
+      "$5$",
+      "$25$",
+      "$10$",
+      "$\\sqrt{5}$"
+    ],
+    "answer": 1,
+    "explanation": "$S = (-\\sqrt{k}, \\sqrt{k})$, whose supremum is $\\sqrt{k}$. $\\sqrt{k} = 5$ gives $k = 25$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For $k > 0$, the least element of the set $\\left\\{\\frac{n}{n + k} : n \\in \\mathbb{N}\\right\\}$ is $\\frac{1}{4}$. Then $k$ is",
+    "options": [
+      "$4$",
+      "$3$",
+      "$\\frac{1}{3}$",
+      "$\\frac{1}{4}$"
+    ],
+    "answer": 1,
+    "explanation": "$\\frac{n}{n + k} = 1 - \\frac{k}{n + k}$ increases with $n$, so the least element is at $n = 1$: $\\frac{1}{1 + k} = \\frac{1}{4}$, giving $k = 3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For a positive integer $k$, there are exactly $9$ integers strictly between $-k$ and $k$. Then $k$ is",
+    "options": [
+      "$9$",
+      "$4$",
+      "$5$",
+      "$10$"
+    ],
+    "answer": 2,
+    "explanation": "The integers strictly between $-k$ and $k$ are $-(k - 1), \\ldots, k - 1$, which is $2k - 1$ of them. $2k - 1 = 9$ gives $k = 5$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The solution set of $\\lfloor 2x + k \\rfloor = 5$, where $\\lfloor \\cdot \\rfloor$ is the greatest integer function, is $[1, 1.5)$. Then $k$ is",
+    "options": [
+      "$2$",
+      "$3$",
+      "$4$",
+      "$1$"
+    ],
+    "answer": 1,
+    "explanation": "$5 \\le 2x + k < 6$ gives $\\frac{5 - k}{2} \\le x < \\frac{6 - k}{2}$. The left end $\\frac{5 - k}{2} = 1$ gives $k = 3$, and the right end is then $1.5$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "How many integers $k$ with $10 < k < 50$ make $\\sqrt{k}$ a rational number?",
+    "options": [
+      "$4$",
+      "$3$",
+      "$5$",
+      "$6$"
+    ],
+    "answer": 0,
+    "explanation": "For an integer $k$, $\\sqrt{k}$ is rational only when $k$ is a perfect square. Between $10$ and $50$ these are $16, 25, 36, 49$: four values."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The equation $|x + 1| + |x - 3| = k$ has exactly two real solutions if and only if",
+    "options": [
+      "$k = 4$",
+      "$k < 4$",
+      "$k \\ge 4$",
+      "$k > 4$"
+    ],
+    "answer": 3,
+    "explanation": "The left side equals $4$ on $[-1, 3]$ and grows linearly outside it. So $k = 4$ gives infinitely many solutions, $k < 4$ none, and $k > 4$ exactly two."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Suppose $p$ is true and $q$ is false. The statement $(p \\wedge r) \\to q$ is true exactly when",
+    "options": [
+      "$r$ has no possible truth value",
+      "$r$ is either true or false",
+      "$r$ is false",
+      "$r$ is true"
+    ],
+    "answer": 2,
+    "explanation": "With $q$ false, the implication is true only if $p \\wedge r$ is false. Since $p$ is true, this needs $r$ false."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Let $p$: '$k$ divides $12$' and $q$: '$k$ divides $18$'. For how many positive integers $k$ is $p \\wedge q$ true?",
+    "options": [
+      "$3$",
+      "$6$",
+      "$4$",
+      "$2$"
+    ],
+    "answer": 2,
+    "explanation": "$k$ must be a common divisor of $12$ and $18$, i.e. a divisor of $6$: $1, 2, 3, 6$. That is four values."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For how many integers $k$ with $1 \\le k \\le 20$ is the statement '$k$ is prime $\\to$ $k$ is odd' false?",
+    "options": [
+      "$2$",
+      "$0$",
+      "$8$",
+      "$1$"
+    ],
+    "answer": 3,
+    "explanation": "The implication is false only when $k$ is prime and even. The only such $k$ is $2$, so the count is one."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Let $p(k)$: '$k^2 < 30$' and $q(k)$: '$k > 3$'. For how many positive integers $k$ is $p(k) \\wedge q(k)$ true?",
+    "options": [
+      "$5$",
+      "$1$",
+      "$2$",
+      "$3$"
+    ],
+    "answer": 2,
+    "explanation": "$k^2 < 30$ allows $k = 1, \\ldots, 5$, and $k > 3$ leaves $k = 4, 5$: two values."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Let $p(k)$: '$k < 4$' and $q(k)$: '$k > 9$'. For how many positive integers $k$ is $p(k) \\vee q(k)$ false?",
+    "options": [
+      "$5$",
+      "$6$",
+      "$7$",
+      "$4$"
+    ],
+    "answer": 1,
+    "explanation": "The disjunction is false when both parts are false: $4 \\le k \\le 9$, which is six integers."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For a positive integer $k$, the number $\\sqrt{k^2 + 9}$ is rational. Then $k$ is",
+    "options": [
+      "$3$",
+      "$5$",
+      "$6$",
+      "$4$"
+    ],
+    "answer": 3,
+    "explanation": "$k^2 + 9 = m^2$ for an integer $m$, so $(m - k)(m + k) = 9$. With $m - k = 1$ and $m + k = 9$ we get $k = 4$ ($\\sqrt{25} = 5$)."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For rational numbers $k$ and $c$, the number $k + \\sqrt{7}$ is a root of $x^2 - 6x + c = 0$. The value of $c$ is",
+    "options": [
+      "$-2$",
+      "$9$",
+      "$2$",
+      "$16$"
+    ],
+    "answer": 2,
+    "explanation": "With rational coefficients the other root is $k - \\sqrt{7}$. The sum $2k = 6$ gives $k = 3$, and the product is $c = 9 - 7 = 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The least positive integer $k$ such that $2^n > n^2$ for every integer $n \\ge k$ is",
+    "options": [
+      "$5$",
+      "$4$",
+      "$3$",
+      "$1$"
+    ],
+    "answer": 0,
+    "explanation": "$2^4 = 16 = 4^2$ fails the strict inequality, while $2^5 = 32 > 25$ and induction carries it on for all $n \\ge 5$. (It also fails at $n = 2, 3$.)"
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The smallest natural number $m$ such that $n! > 2^n$ for all $n \\ge m$ is",
+    "options": [
+      "$2$",
+      "$4$",
+      "$5$",
+      "$3$"
+    ],
+    "answer": 1,
+    "explanation": "$3! = 6 < 8$ but $4! = 24 > 16$, and if $n! > 2^n$ then $(n + 1)! > 2^n(n + 1) > 2^{n + 1}$. So $m = 4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For which of these values of $k$ is $n^3 + kn$ divisible by $3$ for every natural number $n$?",
+    "options": [
+      "$3$",
+      "$1$",
+      "$4$",
+      "$2$"
+    ],
+    "answer": 3,
+    "explanation": "$n^3 + 2n = n^3 - n + 3n = (n - 1)n(n + 1) + 3n$, a multiple of $3$. The others fail at $n = 1$: $2$, $4$ and $5$ are not multiples of $3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For which of these values of $k$ is $7^n - k$ divisible by $6$ for every natural number $n$?",
+    "options": [
+      "$5$",
+      "$2$",
+      "$1$",
+      "$3$"
+    ],
+    "answer": 2,
+    "explanation": "$7 \\equiv 1 \\pmod 6$, so $7^n \\equiv 1$ and $7^n - 1$ is always divisible by $6$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which of these numbers is a factor of $11^n - 4^n$ for every natural number $n$?",
+    "options": [
+      "$11$",
+      "$7$",
+      "$4$",
+      "$15$"
+    ],
+    "answer": 1,
+    "explanation": "$a^n - b^n$ always has the factor $a - b$, so $11^n - 4^n$ is a multiple of $11 - 4 = 7$. At $n = 1$ the value is $7$, which rules out the others."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For which of these values of $k$ is $8^n - 7n - k$ divisible by $49$ for every natural number $n$?",
+    "options": [
+      "$0$",
+      "$8$",
+      "$7$",
+      "$1$"
+    ],
+    "answer": 3,
+    "explanation": "$8^n = (1 + 7)^n = 1 + 7n + 49(\\ldots)$, so $8^n - 7n - 1$ is always a multiple of $49$. At $n = 1$ the expression is $1 - k$, which rules out $0$, $7$ and $8$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "If $1 \\cdot 2 + 2 \\cdot 3 + \\cdots + n(n + 1) = \\frac{n(n + 1)(n + k)}{3}$ for every natural $n$, then $k$ is",
+    "options": [
+      "$1$",
+      "$3$",
+      "$2$",
+      "$\\frac{1}{2}$"
+    ],
+    "answer": 2,
+    "explanation": "At $n = 1$: $2 = \\frac{2(1 + k)}{3}$, so $k = 2$. Indeed $\\sum r(r + 1) = \\frac{n(n+1)(2n+1)}{6} + \\frac{n(n+1)}{2} = \\frac{n(n+1)(n+2)}{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "If $\\frac{1}{1 \\cdot 2} + \\frac{1}{2 \\cdot 3} + \\cdots + \\frac{1}{n(n + 1)} = \\frac{n}{n + k}$ for every natural $n$, then $k$ is",
+    "options": [
+      "$0$",
+      "$1$",
+      "$\\frac{1}{2}$",
+      "$2$"
+    ],
+    "answer": 1,
+    "explanation": "Each term is $\\frac{1}{r} - \\frac{1}{r + 1}$, so the sum telescopes to $1 - \\frac{1}{n + 1} = \\frac{n}{n + 1}$. Hence $k = 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For $k > 0$, the least value of $x + \\frac{k}{x}$ over $x > 0$ is $6$. The value of $k$ is",
+    "options": [
+      "$3$",
+      "$6$",
+      "$36$",
+      "$9$"
+    ],
+    "answer": 3,
+    "explanation": "By AM-GM, $x + \\frac{k}{x} \\ge 2\\sqrt{k}$, with equality at $x = \\sqrt{k}$. $2\\sqrt{k} = 6$ gives $k = 9$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two positive numbers have sum $k$, and the greatest possible value of their product is $16$. Then $k$ is",
+    "options": [
+      "$8$",
+      "$32$",
+      "$16$",
+      "$4$"
+    ],
+    "answer": 0,
+    "explanation": "For a fixed sum the product is largest when the numbers are equal: $\\left(\\frac{k}{2}\\right)^2 = 16$, so $k = 8$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For $a > 0$, the least value of $\\frac{(x + a)(x + 4a)}{x}$ over $x > 0$ is $27$. The value of $a$ is",
+    "options": [
+      "$3$",
+      "$\\frac{27}{4}$",
+      "$\\frac{27}{5}$",
+      "$9$"
+    ],
+    "answer": 0,
+    "explanation": "The expression is $x + \\frac{4a^2}{x} + 5a \\ge 2 \\cdot 2a + 5a = 9a$, with equality at $x = 2a$. $9a = 27$ gives $a = 3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The inequality $x^2 - 8x + k < 0$ is satisfied by exactly five integers. The set of all real $k$ for which this happens is",
+    "options": [
+      "$[7, 12)$",
+      "$(7, 12)$",
+      "$[7, 12]$",
+      "$(12, 16)$"
+    ],
+    "answer": 0,
+    "explanation": "The solutions are symmetric about $x = 4$, so the five integers are $2$ to $6$. We need $f(6) = k - 12 < 0$ and $f(7) = k - 7 \\ge 0$, so $7 \\le k < 12$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The solution set of $\\frac{x + 2}{x - k} > 0$ is $(-\\infty, -2) \\cup (4, \\infty)$. The value of $k$ is",
+    "options": [
+      "$4$",
+      "$-2$",
+      "$2$",
+      "$-4$"
+    ],
+    "answer": 0,
+    "explanation": "The quotient changes sign at $x = -2$ and $x = k$, and is positive outside them. The given set has these points at $-2$ and $4$, so $k = 4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The inequality $kx^2 + 4x + k < 0$ holds for every real $x$ if and only if",
+    "options": [
+      "$k < -2$",
+      "$-2 < k < 0$",
+      "$k > 2$",
+      "$k < 0$"
+    ],
+    "answer": 0,
+    "explanation": "We need the parabola to open downward and miss the axis: $k < 0$ and $16 - 4k^2 < 0$, i.e. $|k| > 2$. Together, $k < -2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The equation $x^2 - 6x + k = 0$ has two distinct positive roots exactly when",
+    "options": [
+      "$0 \\le k < 9$",
+      "$k > 9$",
+      "$0 < k < 9$",
+      "$k < 9$"
+    ],
+    "answer": 2,
+    "explanation": "Distinct real roots need $36 - 4k > 0$, i.e. $k < 9$. Their sum $6$ is positive, so both are positive when the product $k > 0$. Hence $0 < k < 9$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Every $x > 1$ satisfies the inequality $2x + 3 > k$ exactly when",
+    "options": [
+      "$k < 5$",
+      "$k < 1$",
+      "$k \\le 5$",
+      "$k \\ge 5$"
+    ],
+    "answer": 2,
+    "explanation": "For $x > 1$ the values of $2x + 3$ fill $(5, \\infty)$. All of them exceed $k$ exactly when $k \\le 5$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The system $x > 2k - 1$ and $x < 7$ has no real solution exactly when",
+    "options": [
+      "$k > 3$",
+      "$k \\ge 4$",
+      "$k > 4$",
+      "$k \\le 4$"
+    ],
+    "answer": 1,
+    "explanation": "The solutions form the interval $(2k - 1, 7)$, which is empty when $2k - 1 \\ge 7$, i.e. $k \\ge 4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For $k > 0$, real numbers $x$ and $y$ satisfy $x + y = k$, and the least possible value of $x^2 + y^2$ is $18$. Then $k$ is",
+    "options": [
+      "$3$",
+      "$9$",
+      "$6$",
+      "$6\\sqrt{2}$"
+    ],
+    "answer": 2,
+    "explanation": "$x^2 + y^2 \\ge \\frac{(x + y)^2}{2} = \\frac{k^2}{2}$, with equality at $x = y$. $\\frac{k^2}{2} = 18$ gives $k = 6$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Positive numbers $a, b, c$ have sum $s$, and the greatest possible value of $abc$ is $64$. Then $s$ is",
+    "options": [
+      "$12$",
+      "$4$",
+      "$8$",
+      "$16$"
+    ],
+    "answer": 0,
+    "explanation": "By AM-GM, $abc \\le \\left(\\frac{s}{3}\\right)^3$, with equality when $a = b = c$. $\\left(\\frac{s}{3}\\right)^3 = 64$ gives $s = 12$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For $k > 0$, the least value of $x^2 + \\frac{k}{x}$ over $x > 0$ is $3$. The value of $k$ is",
+    "options": [
+      "$1$",
+      "$3$",
+      "$4$",
+      "$2$"
+    ],
+    "answer": 3,
+    "explanation": "Write it as $x^2 + \\frac{k}{2x} + \\frac{k}{2x} \\ge 3\\sqrt[3]{\\frac{k^2}{4}}$. Setting this equal to $3$ gives $k^2 = 4$, so $k = 2$ (minimum at $x = 1$)."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The least positive integer $k$ for which $10^n + 3 \\cdot 4^{n + 2} + k$ is divisible by $9$ for every natural $n$ is",
+    "options": [
+      "$2$",
+      "$9$",
+      "$4$",
+      "$5$"
+    ],
+    "answer": 3,
+    "explanation": "$10^n \\equiv 1 \\pmod 9$, and since $4^{n+2} \\equiv 1 \\pmod 3$, $3 \\cdot 4^{n+2} \\equiv 3 \\pmod 9$. The expression is therefore $\\equiv 4 + k \\pmod 9$ for every $n$, so the least positive $k$ is $5$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The integer $k$ makes '$n^2 + n + k$ is even' true for every natural number $n$ exactly when $k$ is",
+    "options": [
+      "any odd integer",
+      "any integer",
+      "only $0$",
+      "any even integer"
+    ],
+    "answer": 3,
+    "explanation": "$n^2 + n = n(n + 1)$ is a product of consecutive integers, so it is always even. Adding $k$ keeps it even exactly when $k$ is even."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The largest integer $k$ such that $3^n \\ge 2n + k$ for every natural number $n$ is",
+    "options": [
+      "$1$",
+      "$2$",
+      "$3$",
+      "$0$"
+    ],
+    "answer": 0,
+    "explanation": "We need $k \\le 3^n - 2n$ for all $n$. This difference is $1$ at $n = 1$ and grows after that ($5$, $21$, ...), so the largest $k$ is $1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Starting from which natural number $m$ does $2^n \\ge 10n$ hold for every $n \\ge m$?",
+    "options": [
+      "$10$",
+      "$6$",
+      "$5$",
+      "$7$"
+    ],
+    "answer": 1,
+    "explanation": "$2^5 = 32 < 50$ but $2^6 = 64 \\ge 60$. If $2^n \\ge 10n$, then $2^{n+1} \\ge 20n \\ge 10(n + 1)$, so it holds for all $n \\ge 6$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The smallest natural number $n$ for which $1 + 2 + 2^2 + \\cdots + 2^{n - 1}$ exceeds $1000$ is",
+    "options": [
+      "$10$",
+      "$11$",
+      "$1000$",
+      "$9$"
+    ],
+    "answer": 0,
+    "explanation": "The sum is $2^n - 1$. $2^9 - 1 = 511$ and $2^{10} - 1 = 1023$, so the first $n$ is $10$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Every $x$ in $[0, 2]$ satisfies $|3x - 2| \\le k$ exactly when",
+    "options": [
+      "$k \\ge 2$",
+      "$k > 4$",
+      "$k \\ge 4$",
+      "$k \\ge 6$"
+    ],
+    "answer": 2,
+    "explanation": "On $[0, 2]$, $3x - 2$ runs from $-2$ to $4$, so the largest value of $|3x - 2|$ is $4$. We need $k \\ge 4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Positive numbers $a$ and $b$ have product $k$, and the least possible value of $a + 4b$ is $24$. Then $k$ is",
+    "options": [
+      "$12$",
+      "$36$",
+      "$144$",
+      "$9$"
+    ],
+    "answer": 1,
+    "explanation": "By AM-GM, $a + 4b \\ge 2\\sqrt{4ab} = 4\\sqrt{k}$. $4\\sqrt{k} = 24$ gives $k = 36$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two positive numbers have arithmetic mean $k$, geometric mean $6$ and harmonic mean $4$. Then $k$ is",
+    "options": [
+      "$5$",
+      "$8$",
+      "$10$",
+      "$9$"
+    ],
+    "answer": 3,
+    "explanation": "For two positive numbers, $G^2 = A \\cdot H$. So $36 = 4k$ and $k = 9$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The least value of $k$ for which $x(1 - x) \\le k$ for every real $x$ is",
+    "options": [
+      "$\\frac{1}{2}$",
+      "$\\frac{1}{4}$",
+      "$0$",
+      "$1$"
+    ],
+    "answer": 1,
+    "explanation": "$x(1 - x) = \\frac{1}{4} - \\left(x - \\frac{1}{2}\\right)^2$ has greatest value $\\frac{1}{4}$. So the least such $k$ is $\\frac{1}{4}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The number of positive integers $n$ satisfying $n^2 + 2n < 50$ is",
+    "options": [
+      "$8$",
+      "$5$",
+      "$7$",
+      "$6$"
+    ],
+    "answer": 3,
+    "explanation": "$6^2 + 12 = 48 < 50$ but $7^2 + 14 = 63 > 50$, and the left side increases with $n$. So $n = 1, \\ldots, 6$: six values."
+  }
+]

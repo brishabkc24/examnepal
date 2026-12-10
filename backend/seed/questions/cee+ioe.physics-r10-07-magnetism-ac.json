@@ -1,0 +1,1442 @@
+[
+  {
+    "subject": "physics",
+    "topic": "Magnetic Effect of Current",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which statement about the magnetic field of a long straight wire carrying a steady current is correct?",
+    "options": [
+      "The field at every point near the wire is directed parallel to the wire.",
+      "The field at a point varies inversely as the perpendicular distance of the point from the wire.",
+      "The field lines are straight lines running radially outwards from the wire.",
+      "The field at a point varies inversely as the square of its distance from the wire, as for a point charge."
+    ],
+    "answer": 1,
+    "explanation": "For a long straight wire $B = \\frac{\\mu_0 I}{2\\pi r}$, so it falls as $\\frac{1}{r}$, and its lines are circles round the wire."
+  },
+  {
+    "subject": "physics",
+    "topic": "Magnetic Effect of Current",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which statement about the magnetic force on a charged particle is correct?",
+    "options": [
+      "A charged particle at rest in a magnetic field is pushed along the field lines.",
+      "The magnetic force does positive work on the particle and raises its kinetic energy.",
+      "The magnetic force can change the direction of the particle's velocity but never its speed.",
+      "The magnetic force is greatest when the particle moves along the field lines."
+    ],
+    "answer": 2,
+    "explanation": "$\\vec F = q\\vec v \\times \\vec B$ is always perpendicular to the velocity, so it does no work and only turns the particle; it is zero for a particle at rest or moving along the field."
+  },
+  {
+    "subject": "physics",
+    "topic": "Magnetic Effect of Current",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A charged particle moves in a circle at right angles to a uniform magnetic field. Which statement about its motion is correct?",
+    "options": [
+      "Its time period of revolution does not depend on its speed.",
+      "If its speed is doubled, both its radius and its period are doubled.",
+      "Its period is proportional to the radius of its circle.",
+      "A heavier particle with the same charge goes round in a shorter time."
+    ],
+    "answer": 0,
+    "explanation": "$r = \\frac{mv}{qB}$ and $T = \\frac{2\\pi r}{v} = \\frac{2\\pi m}{qB}$, so the speed cancels out of the period; a larger mass gives a longer period."
+  },
+  {
+    "subject": "physics",
+    "topic": "Magnetic Effect of Current",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which statement about two long parallel wires carrying currents is correct?",
+    "options": [
+      "Wires carrying currents in the same direction attract each other.",
+      "The force per unit length between them does not depend on their separation.",
+      "Only the wire carrying the larger current feels a force.",
+      "Wires carrying currents in the same direction repel each other, just as like charges repel."
+    ],
+    "answer": 0,
+    "explanation": "Each wire sits in the field of the other, and $F = I l B$ pulls like currents together; $\\frac{F}{l} = \\frac{\\mu_0 I_1 I_2}{2\\pi d}$ is the same on both wires and falls with distance."
+  },
+  {
+    "subject": "physics",
+    "topic": "Magnetic Effect of Current",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about Ampere's circuital law is NOT correct?",
+    "options": [
+      "The field at every point of the chosen closed path is produced only by the currents that pass through the path.",
+      "The line integral of $\\vec B$ round a closed path equals $\\mu_0$ times the net current threading the path.",
+      "Applied to a circle centred on a long straight wire, it gives $B = \\frac{\\mu_0 I}{2\\pi r}$.",
+      "It is most useful where symmetry makes $B$ constant in size along a suitable path."
+    ],
+    "answer": 0,
+    "explanation": "Currents outside the path also produce field at points on it; they only add nothing to the line integral of $\\vec B$ round the closed path."
+  },
+  {
+    "subject": "physics",
+    "topic": "Magnetic Effect of Current",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about the magnetic field of a long ideal solenoid is correct?",
+    "options": [
+      "The field inside is nearly uniform and does not depend on the radius of the solenoid.",
+      "The field inside is strongest close to the windings and zero on the axis.",
+      "The field at an end of the solenoid is equal to the field at its middle.",
+      "The field inside depends on the total length of wire used, not on the turns per unit length."
+    ],
+    "answer": 0,
+    "explanation": "Inside a long solenoid $B = \\mu_0 n I$, uniform over the cross-section and fixed by turns per metre and current; at an end it falls to half this value."
+  },
+  {
+    "subject": "physics",
+    "topic": "Magnetic Effect of Current",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A toroid has 600 turns wound on a ring of mean radius 12 cm and carries 2 A. Taking $\\mu_0 = 4\\pi \\times 10^{-7}\\ \\mathrm{T\\,m\\,A^{-1}}$, which claim about it holds?",
+    "options": [
+      "The field in the open hole at the centre of the ring is also $2 \\times 10^{-3}$ T.",
+      "The field inside the windings is $\\mu_0 N I \\approx 1.5 \\times 10^{-3}$ T, whatever the radius of the ring.",
+      "Doubling the mean radius with the same turns and current would double the field inside the windings.",
+      "The field inside the windings, along the mean circle, is $2 \\times 10^{-3}$ T."
+    ],
+    "answer": 3,
+    "explanation": "Ampere's law round the mean circle gives $B = \\frac{\\mu_0 N I}{2\\pi r} = \\frac{2 \\times 10^{-7} \\times 600 \\times 2}{0.12} = 2 \\times 10^{-3}$ T, which halves if $r$ doubles; a path through the hole encloses no current, so the field there is zero."
+  },
+  {
+    "subject": "physics",
+    "topic": "Magnetic Effect of Current",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about the magnetic field at the centre of a circular current loop is correct?",
+    "options": [
+      "The field at the centre lies in the plane of the loop.",
+      "Doubling both the current and the radius leaves the field at the centre unchanged.",
+      "The field at the centre equals $\\frac{\\mu_0 I}{2\\pi R}$, the same as that of a straight wire at distance $R$.",
+      "Doubling the radius while keeping the current fixed doubles the field at the centre."
+    ],
+    "answer": 1,
+    "explanation": "At the centre $B = \\frac{\\mu_0 I}{2R}$, directed along the axis; doubling $I$ and $R$ together leaves $\\frac{I}{R}$ and so $B$ the same."
+  },
+  {
+    "subject": "physics",
+    "topic": "Magnetic Effect of Current",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about a moving-coil galvanometer is correct?",
+    "options": [
+      "Increasing the number of turns on the coil lowers its current sensitivity.",
+      "A suspension with a large torsion constant is chosen to make the instrument more sensitive.",
+      "A radial magnetic field is used so that the coil turns faster for a given current.",
+      "A radial magnetic field is used so that the deflection is proportional to the current at every position of the coil."
+    ],
+    "answer": 3,
+    "explanation": "In a radial field the plane of the coil always lies along the field, so the torque is $NIAB$ at every angle and $\\theta = \\frac{NAB}{k} I$; more turns or a smaller $k$ raise the sensitivity."
+  },
+  {
+    "subject": "physics",
+    "topic": "Magnetic Effect of Current",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which statement about turning a galvanometer into other meters is correct?",
+    "options": [
+      "It becomes an ammeter when a high resistance is joined in parallel with it.",
+      "It becomes a voltmeter when a low resistance is joined in series with it.",
+      "An ideal voltmeter has zero resistance so that it draws no current.",
+      "It becomes an ammeter when a low resistance is joined in parallel with it."
+    ],
+    "answer": 3,
+    "explanation": "A low shunt in parallel carries most of the current and gives the ammeter a small resistance; a voltmeter needs a high series resistance, and an ideal one has infinite resistance."
+  },
+  {
+    "subject": "physics",
+    "topic": "Magnetic Effect of Current",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about a flat current loop placed in a uniform magnetic field is correct?",
+    "options": [
+      "The torque on it is greatest when its plane is at right angles to the field.",
+      "The torque on it does not depend on the area of the loop.",
+      "It feels no net force, though it may feel a torque.",
+      "It feels a net force along the direction of the field."
+    ],
+    "answer": 2,
+    "explanation": "Forces on opposite sides of the loop are equal and opposite, so the net force is zero; the torque $NIAB\\sin\\theta$ depends on area and is greatest when the plane lies along the field."
+  },
+  {
+    "subject": "physics",
+    "topic": "Magnetic Effect of Current",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about the field of a small current element, given by the Biot-Savart law, is correct?",
+    "options": [
+      "The field is the same at all points at a given distance, whatever their direction from the element.",
+      "The field at a point is directed along the current element.",
+      "The field falls off as the inverse first power of the distance from the element.",
+      "The field is zero at points lying on the line of the element itself."
+    ],
+    "answer": 3,
+    "explanation": "$dB = \\frac{\\mu_0}{4\\pi}\\frac{I\\,dl\\sin\\theta}{r^2}$, which is zero for $\\theta = 0$; the field is perpendicular to both $d\\vec l$ and $\\vec r$ and falls as $\\frac{1}{r^2}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Magnetic Effect of Current",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Crossed uniform electric and magnetic fields are set at right angles to each other and to a beam of charged particles. Which statement is correct?",
+    "options": [
+      "Only particles with speed $\\frac{E}{B}$ pass straight through, whatever their charge or mass.",
+      "Particles with speed $\\frac{B}{E}$ pass straight through.",
+      "Only particles of one particular mass can pass straight through.",
+      "Only positively charged particles can pass straight through."
+    ],
+    "answer": 0,
+    "explanation": "A particle goes undeflected when $qE = qvB$, which gives $v = \\frac{E}{B}$; $q$ and $m$ cancel, and for a negative charge both forces reverse together."
+  },
+  {
+    "subject": "physics",
+    "topic": "Magnetic Effect of Current",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A charged particle enters a uniform magnetic field with its velocity at $40^\\circ$ to the field. Which statement about its path is correct?",
+    "options": [
+      "It moves along a helix whose pitch is set by the velocity component along the field.",
+      "The radius of its helix is set by the velocity component along the field.",
+      "It moves along a parabola, like a projectile in a gravitational field.",
+      "It moves in a circle lying in a plane that contains the field direction."
+    ],
+    "answer": 0,
+    "explanation": "The component along $\\vec B$ feels no force and carries the particle forward, setting the pitch $v\\cos\\theta \\cdot \\frac{2\\pi m}{qB}$; the perpendicular component $v\\sin\\theta$ sets the radius $\\frac{mv\\sin\\theta}{qB}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Magnetic Effect of Current",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A proton and an alpha particle have equal kinetic energies and move at right angles to the same uniform magnetic field. Which statement is correct?",
+    "options": [
+      "They take equal times to complete one revolution.",
+      "The alpha particle's radius is double the proton's because its mass is four times as large.",
+      "The alpha particle's radius is half the proton's because it carries twice the charge.",
+      "They move on circles of equal radius."
+    ],
+    "answer": 3,
+    "explanation": "$r = \\frac{\\sqrt{2mK}}{qB}$; for the alpha particle $\\frac{\\sqrt{2(4m)K}}{2eB} = \\frac{\\sqrt{2mK}}{eB}$, the same as the proton. Its period $\\frac{2\\pi m}{qB}$ is twice the proton's."
+  },
+  {
+    "subject": "physics",
+    "topic": "Magnetic Effect of Current",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Two long parallel wires 10 cm apart in air carry 5 A and 8 A in the same direction. Taking $\\mu_0 = 4\\pi \\times 10^{-7}\\ \\mathrm{T\\,m\\,A^{-1}}$, which statement is correct?",
+    "options": [
+      "If both currents were doubled, the force per metre would also just double.",
+      "Each wire feels a force of $8 \\times 10^{-5}$ N per metre of its length.",
+      "The 8 A wire feels a larger force per metre than the 5 A wire.",
+      "If the 5 A current were reversed, the wires would still attract each other."
+    ],
+    "answer": 1,
+    "explanation": "$\\frac{F}{l} = \\frac{\\mu_0 I_1 I_2}{2\\pi d} = \\frac{2 \\times 10^{-7} \\times 5 \\times 8}{0.1} = 8 \\times 10^{-5}$ N/m on each wire, by Newton's third law; doubling both currents makes it four times, and opposite currents repel."
+  },
+  {
+    "subject": "physics",
+    "topic": "Magnetic Effect of Current",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A meter movement with a 40 Ω coil swings to the end of its scale when 5 mA passes. Someone wants it to measure currents up to 2 A. Which claim about the change is right?",
+    "options": [
+      "A resistor of about 0.1 Ω has to be connected in series with the coil.",
+      "A shunt of about 0.1 Ω has to be connected across the coil, in parallel.",
+      "The finished meter still has a resistance of about 40 Ω.",
+      "A 360 Ω resistor has to be connected in series with the coil."
+    ],
+    "answer": 1,
+    "explanation": "$S = \\frac{I_g G}{I - I_g} = \\frac{0.005 \\times 40}{1.995} \\approx 0.1$ Ω in parallel, so the finished meter has about 0.1 Ω; a 360 Ω series resistor would instead make a 2 V voltmeter."
+  },
+  {
+    "subject": "physics",
+    "topic": "Magnetic Effect of Current",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A vertical power lead carries a steady 6 A upwards. Taking $\\mu_0 = 4\\pi \\times 10^{-7}\\ \\mathrm{T\\,m\\,A^{-1}}$, one of these claims about the magnetic field round it is false. Which one?",
+    "options": [
+      "At 3 cm from the lead the field is $4 \\times 10^{-5}$ T.",
+      "At 6 cm from the lead the field is $1 \\times 10^{-5}$ T.",
+      "At every point near the lead the field is horizontal.",
+      "At 12 cm from the lead the field is $1 \\times 10^{-5}$ T."
+    ],
+    "answer": 1,
+    "explanation": "$B = \\frac{\\mu_0 I}{2\\pi r} = \\frac{1.2 \\times 10^{-6}}{r}$, giving $4 \\times 10^{-5}$ T at 3 cm, $2 \\times 10^{-5}$ T at 6 cm and $1 \\times 10^{-5}$ T at 12 cm, in horizontal circles; treating the fall as inverse-square gives the wrong value at 6 cm."
+  },
+  {
+    "subject": "physics",
+    "topic": "Magnetic Effect of Current",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which statement about the magnetic dipole moment of a flat current loop is correct?",
+    "options": [
+      "It points along the plane of the loop.",
+      "It equals the current times the area of the loop and points along the normal given by the right-hand rule.",
+      "It is proportional to the perimeter of the loop.",
+      "For the same current and area, it depends on whether the loop is circular or square."
+    ],
+    "answer": 1,
+    "explanation": "$\\vec m = I\\vec A$: only the area and current matter, and the direction is the normal found by curling the right-hand fingers along the current."
+  },
+  {
+    "subject": "physics",
+    "topic": "Magnetic Effect of Current",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Which statement about an electron moving round a nucleus in a circular orbit is correct?",
+    "options": [
+      "It produces no magnetic field because its speed is constant.",
+      "Its equivalent current equals its charge multiplied by its orbital speed.",
+      "Its orbital magnetic moment points in the same direction as its orbital angular momentum.",
+      "It behaves as a tiny current loop whose current flows opposite to its direction of motion."
+    ],
+    "answer": 3,
+    "explanation": "The orbiting charge is a current $I = \\frac{ev}{2\\pi r}$; since the electron is negative the current runs against its motion, so its magnetic moment is opposite to its angular momentum."
+  },
+  {
+    "subject": "physics",
+    "topic": "Magnetic Effect of Current",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which statement about a straight current-carrying wire in a uniform magnetic field is correct?",
+    "options": [
+      "The wire feels a force only if it is moving through the field.",
+      "A wire lying along the field lines feels no magnetic force.",
+      "The force on the wire acts along the direction of the field.",
+      "The force on the wire is the same whatever its angle with the field."
+    ],
+    "answer": 1,
+    "explanation": "$F = BIl\\sin\\theta$, perpendicular to both the wire and the field; it is zero for $\\theta = 0$ and needs no motion of the wire."
+  },
+  {
+    "subject": "physics",
+    "topic": "Magnetic Effect of Current",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Which statement about the sensitivity of a moving-coil galvanometer is NOT correct?",
+    "options": [
+      "Rewinding the coil with twice as many turns of the same wire doubles its voltage sensitivity.",
+      "A suspension with a smaller torsion constant raises both its current and its voltage sensitivity.",
+      "A stronger magnet raises both its current and its voltage sensitivity.",
+      "Rewinding the coil with twice as many turns of the same wire doubles its current sensitivity."
+    ],
+    "answer": 0,
+    "explanation": "Current sensitivity is $\\frac{NAB}{k}$ and voltage sensitivity is $\\frac{NAB}{kR}$; doubling the turns of the same wire also doubles $R$, so the voltage sensitivity stays the same."
+  },
+  {
+    "subject": "physics",
+    "topic": "Magnetic Effect of Current",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about the magnetic field on the axis of a circular current loop is correct?",
+    "options": [
+      "It reverses direction on passing through the plane of the loop.",
+      "It is strongest at the centre of the loop and weakens steadily as one moves along the axis away from it.",
+      "It is zero at the centre of the loop, where the contributions of opposite sides cancel.",
+      "Far from the loop it falls as the inverse square of the distance."
+    ],
+    "answer": 1,
+    "explanation": "$B = \\frac{\\mu_0 I R^2}{2(R^2 + x^2)^{3/2}}$ is greatest at $x = 0$, keeps the same direction on both sides, and far away falls as $\\frac{1}{x^3}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Magnetism",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A student writes four claims about the lines of force of a bar magnet. Which claim holds?",
+    "options": [
+      "They form closed loops, running from the south pole to the north pole inside the magnet.",
+      "Outside the magnet they are most crowded midway between the poles.",
+      "Two field lines can cross where the fields of two magnets meet.",
+      "They begin on the north pole and end on the south pole."
+    ],
+    "answer": 0,
+    "explanation": "Magnetic lines have no ends: outside the magnet they go from N to S and inside from S to N, closing on themselves. They never cross and crowd near the poles."
+  },
+  {
+    "subject": "physics",
+    "topic": "Magnetism",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which statement about breaking a bar magnet is correct?",
+    "options": [
+      "Each piece keeps the same magnetic moment as the whole magnet.",
+      "Each piece becomes a complete magnet with a north pole and a south pole.",
+      "Breaking it in the middle separates a north pole from a south pole.",
+      "Cutting it at right angles to its length halves the pole strength of each piece."
+    ],
+    "answer": 1,
+    "explanation": "Magnetism comes from atomic dipoles, so every piece has both poles; a cut across the length keeps the pole strength and halves the length, so each piece has half the moment."
+  },
+  {
+    "subject": "physics",
+    "topic": "Magnetism",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which statement about diamagnetic substances is correct?",
+    "options": [
+      "Their susceptibility is small, negative and almost independent of temperature.",
+      "Their susceptibility varies inversely as the absolute temperature.",
+      "They are weakly attracted towards the stronger part of a magnetic field.",
+      "Only metals can be diamagnetic."
+    ],
+    "answer": 0,
+    "explanation": "Diamagnetism comes from induced atomic currents that oppose the applied field, so $\\chi$ is slightly negative and hardly changes with temperature; water, bismuth and copper are examples."
+  },
+  {
+    "subject": "physics",
+    "topic": "Magnetism",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A rod of aluminium, a paramagnetic metal, is hung in a magnetic field. Which claim about it, and about paramagnetic materials in general, is right?",
+    "options": [
+      "They keep their magnetisation after the external field is removed.",
+      "Their susceptibility falls as their absolute temperature rises.",
+      "Their atoms have no permanent magnetic dipole moments.",
+      "A paramagnetic rod in a non-uniform field moves towards the weaker part of the field."
+    ],
+    "answer": 1,
+    "explanation": "Curie's law gives $\\chi \\propto \\frac{1}{T}$ because heat jumbles the permanent atomic dipoles; these dipoles line up only while the field acts and draw the material towards stronger field."
+  },
+  {
+    "subject": "physics",
+    "topic": "Magnetism",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about ferromagnetic materials is correct?",
+    "options": [
+      "An unmagnetised piece of iron contains no magnetic domains.",
+      "Above its Curie temperature a ferromagnetic material becomes diamagnetic.",
+      "Above its Curie temperature a ferromagnetic material becomes paramagnetic.",
+      "Ferromagnetism belongs to single atoms, so iron vapour is also ferromagnetic."
+    ],
+    "answer": 2,
+    "explanation": "Ferromagnetism needs the cooperative alignment of neighbouring atoms in domains; unmagnetised iron has randomly pointing domains, and heating above the Curie point destroys the order, leaving paramagnetism."
+  },
+  {
+    "subject": "physics",
+    "topic": "Magnetism",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about the hysteresis loop of a ferromagnetic material is correct?",
+    "options": [
+      "A good permanent magnet should have a low coercivity.",
+      "Retentivity is the reverse magnetising field needed to bring the magnetic field inside to zero.",
+      "Soft iron has a loop of large area.",
+      "Its area gives the energy lost as heat per unit volume in each cycle of magnetisation."
+    ],
+    "answer": 3,
+    "explanation": "The area of the B-H loop is the work done per unit volume per cycle, lost as heat; the reverse field needed is coercivity, which must be high for permanent magnets, while soft iron has a narrow loop."
+  },
+  {
+    "subject": "physics",
+    "topic": "Magnetism",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about choosing magnetic materials is NOT correct?",
+    "options": [
+      "Soft iron is suitable for cores because its permeability is high.",
+      "The core of an electromagnet should have high retentivity and high coercivity.",
+      "A permanent magnet should be made of a material with high coercivity.",
+      "A transformer core should have a narrow hysteresis loop so that little energy is lost."
+    ],
+    "answer": 1,
+    "explanation": "An electromagnet must lose its magnetism when the current is switched off, so its core needs low retentivity and low coercivity, as soft iron has."
+  },
+  {
+    "subject": "physics",
+    "topic": "Magnetism",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which statement about Earth's magnetism is correct?",
+    "options": [
+      "At the magnetic poles the horizontal component of Earth's field is greatest.",
+      "Near the geographic north pole lies a magnetic north pole.",
+      "At the magnetic equator the angle of dip is zero.",
+      "Declination is the angle that Earth's field makes with the horizontal."
+    ],
+    "answer": 2,
+    "explanation": "At the magnetic equator the field is horizontal, so dip is zero; at the poles the horizontal part vanishes. A south-type magnetic pole lies near geographic north, and the angle with the horizontal is dip, not declination."
+  },
+  {
+    "subject": "physics",
+    "topic": "Magnetism",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "At a place the horizontal component of Earth's field is 0.3 G and the vertical component is $0.3\\sqrt{3}$ G. Which statement is correct?",
+    "options": [
+      "The total field there is 0.6 G and the angle of dip is $60^\\circ$.",
+      "The total field there is about 0.82 G, the sum of the two components.",
+      "The angle of dip there is $30^\\circ$.",
+      "A dip needle there, swinging in a vertical plane at right angles to the magnetic meridian, rests at $60^\\circ$ to the horizontal."
+    ],
+    "answer": 0,
+    "explanation": "$\\tan\\delta = \\frac{V}{H} = \\sqrt{3}$, so $\\delta = 60^\\circ$, and $B = \\sqrt{0.09 + 0.27} = 0.6$ G. In a plane at right angles to the meridian only the vertical component acts on the needle, so it stands vertical."
+  },
+  {
+    "subject": "physics",
+    "topic": "Magnetism",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Which statement about the apparent dip shown by a dip needle is correct?",
+    "options": [
+      "In a vertical plane at right angles to the magnetic meridian, the needle rests horizontal.",
+      "Apparent dips $\\delta_1$ and $\\delta_2$ in two perpendicular planes give the true dip from $\\tan\\delta = \\tan\\delta_1 + \\tan\\delta_2$.",
+      "The apparent dip in any vertical plane is less than the true dip.",
+      "In a vertical plane at right angles to the magnetic meridian, the needle stands vertical."
+    ],
+    "answer": 3,
+    "explanation": "In a plane at angle $\\alpha$ to the meridian $\\tan\\delta' = \\frac{\\tan\\delta}{\\cos\\alpha} \\ge \\tan\\delta$, becoming $90^\\circ$ at $\\alpha = 90^\\circ$; for two perpendicular planes $\\cot^2\\delta = \\cot^2\\delta_1 + \\cot^2\\delta_2$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Magnetism",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about the field of a short bar magnet is correct?",
+    "options": [
+      "At equal distances from its centre, the field on its axis is twice the field on its equatorial line.",
+      "At equal distances from its centre, the fields on its axis and on its equatorial line are equal.",
+      "On its equatorial line the field points in the same direction as its magnetic moment.",
+      "Far from the magnet its field falls as the inverse square of the distance."
+    ],
+    "answer": 0,
+    "explanation": "$B_{axis} = \\frac{\\mu_0}{4\\pi}\\frac{2M}{d^3}$ and $B_{eq} = \\frac{\\mu_0}{4\\pi}\\frac{M}{d^3}$; both fall as $\\frac{1}{d^3}$, and the equatorial field points opposite to $\\vec M$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Magnetism",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about a bar magnet in a uniform magnetic field is correct?",
+    "options": [
+      "Its potential energy is least when its moment points along the field.",
+      "The torque on it is greatest when its moment points along the field.",
+      "The uniform field pulls it with a net force along the field lines.",
+      "The work needed to turn it from along the field to opposite the field is $MB$."
+    ],
+    "answer": 0,
+    "explanation": "$U = -MB\\cos\\theta$ is least at $\\theta = 0$, where the torque $MB\\sin\\theta$ is zero; the forces on the poles cancel, and turning through $180^\\circ$ needs $MB - (-MB) = 2MB$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Magnetism",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A bar magnet swings in a horizontal plane under Earth's field. Which statement about its period of small oscillations is correct?",
+    "options": [
+      "It varies inversely as the square root of the horizontal component of Earth's field.",
+      "It increases when a magnet of larger moment but the same moment of inertia is used.",
+      "It is the same at every place on Earth.",
+      "It varies inversely as the horizontal component of Earth's field."
+    ],
+    "answer": 0,
+    "explanation": "$T = 2\\pi\\sqrt{\\frac{I}{MB_H}}$, so $T \\propto \\frac{1}{\\sqrt{B_H}}$; a larger $M$ shortens the period, and $B_H$ changes from place to place."
+  },
+  {
+    "subject": "physics",
+    "topic": "Magnetism",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A bar magnet lies on a table in the magnetic meridian with its north pole pointing to geographic north. Which statement about its neutral points is correct?",
+    "options": [
+      "At a neutral point the field of the magnet itself is zero.",
+      "They lie on the axis of the magnet, beyond its poles.",
+      "They lie on the equatorial line of the magnet.",
+      "Their positions do not depend on the strength of Earth's horizontal field."
+    ],
+    "answer": 2,
+    "explanation": "On the equatorial line the magnet's field points opposite to its moment, that is southward, and cancels Earth's northward horizontal field at a distance where $\\frac{\\mu_0}{4\\pi}\\frac{M}{d^3} = B_H$, which depends on $B_H$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Magnetism",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which statement about magnetic permeability and susceptibility is correct?",
+    "options": [
+      "A diamagnetic material has a relative permeability greater than one.",
+      "The relative permeability of a material equals one plus its magnetic susceptibility.",
+      "Magnetic susceptibility is measured in henry per metre.",
+      "The relative permeability of a ferromagnet is only slightly more than one."
+    ],
+    "answer": 1,
+    "explanation": "$\\mu_r = 1 + \\chi$, and $\\chi = \\frac{M}{H}$ has no unit; diamagnets have $\\mu_r$ just below 1, while ferromagnets have $\\mu_r$ in the hundreds or thousands."
+  },
+  {
+    "subject": "physics",
+    "topic": "Magnetism",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A long solenoid with 500 turns per metre carries 2 A and is filled with a core of susceptibility 999. Taking $\\mu_0 = 4\\pi \\times 10^{-7}\\ \\mathrm{T\\,m\\,A^{-1}}$, which statement is correct?",
+    "options": [
+      "The magnetic field $B$ inside is about 1.26 mT.",
+      "The magnetic field $B$ inside is 1000 A/m.",
+      "The core makes the magnetising field $H$ inside 1000 times larger.",
+      "The magnetisation of the core is about $1 \\times 10^{6}$ A/m."
+    ],
+    "answer": 3,
+    "explanation": "$H = nI = 1000$ A/m whatever the core, $M = \\chi H = 9.99 \\times 10^5 \\approx 10^6$ A/m, and $B = \\mu_0(1 + \\chi)H = 4\\pi \\times 10^{-7} \\times 1000 \\times 1000 \\approx 1.26$ T."
+  },
+  {
+    "subject": "physics",
+    "topic": "Magnetism",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A thin magnetised wire of moment $M$ is folded into a U shape of three equal straight segments, each at right angles to the next, without changing its pole strength. Which claim about the folded wire is right?",
+    "options": [
+      "Its magnetic moment is still $M$, because its pole strength has not changed.",
+      "Its magnetic moment becomes $\\frac{M}{3}$.",
+      "Its magnetic moment becomes zero, because the two parallel arms of the U cancel everything.",
+      "Its magnetic moment becomes $\\frac{M}{2}$."
+    ],
+    "answer": 1,
+    "explanation": "The moment is pole strength times the straight distance between the ends; the ends are now one segment, $\\frac{l}{3}$, apart, so $M' = q_m\\frac{l}{3} = \\frac{M}{3}$. The two arms cancel each other, but the base remains."
+  },
+  {
+    "subject": "physics",
+    "topic": "Magnetism",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which statement about magnetic flux through a closed surface is correct?",
+    "options": [
+      "The net flux through a closed surface equals $\\mu_0$ times the pole strength inside it.",
+      "The net magnetic flux through any closed surface is zero.",
+      "The net flux out of a closed surface drawn round the north pole of a magnet is positive.",
+      "The net flux through a closed surface is zero only when there is no magnet inside it."
+    ],
+    "answer": 1,
+    "explanation": "Gauss's law for magnetism, $\\oint \\vec B \\cdot d\\vec A = 0$, holds for every closed surface because isolated magnetic poles do not exist: every line that enters also leaves."
+  },
+  {
+    "subject": "physics",
+    "topic": "Magnetism",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about how a piece of iron becomes magnetised in a weak field is correct?",
+    "options": [
+      "Each domain is a single atom whose dipole turns on its own.",
+      "Domains already pointing along the field grow at the expense of the others.",
+      "The field creates new magnetic dipoles in atoms that had none before.",
+      "The iron saturates when its electrons stop spinning."
+    ],
+    "answer": 1,
+    "explanation": "Iron already contains domains of many atoms with aligned dipoles; a weak field moves the domain walls so that favourably pointing domains grow, and saturation is reached when all domains point along the field."
+  },
+  {
+    "subject": "physics",
+    "topic": "Magnetism",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which statement about magnetic declination is correct?",
+    "options": [
+      "It is the angle between the geographic meridian and the magnetic meridian at a place.",
+      "Because of it, a compass needle points exactly to geographic north everywhere.",
+      "It is the angle that Earth's total field makes with the horizontal.",
+      "It has the same value everywhere on Earth."
+    ],
+    "answer": 0,
+    "explanation": "Declination is the horizontal angle between true north and the direction a compass needle settles in; it varies from place to place, and the angle with the horizontal is dip."
+  },
+  {
+    "subject": "physics",
+    "topic": "Magnetism",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about a tangent galvanometer is correct?",
+    "options": [
+      "It works just as well at a magnetic pole as elsewhere.",
+      "Its coil must be set with its plane at right angles to the magnetic meridian.",
+      "The current through it is proportional to the angle of deflection.",
+      "Its readings are most accurate when the deflection is about $45^\\circ$."
+    ],
+    "answer": 3,
+    "explanation": "$I = K\\tan\\theta$ with the coil set in the magnetic meridian; the fractional error in $I$ is least at $\\theta = 45^\\circ$, and it needs Earth's horizontal field, which is zero at a magnetic pole."
+  },
+  {
+    "subject": "physics",
+    "topic": "Magnetism",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which statement about magnetic units is NOT correct?",
+    "options": [
+      "One tesla is equal to $10^4$ gauss.",
+      "The magnetising field $H$ is measured in ampere per metre.",
+      "The magnetisation $M$ is measured in ampere per metre.",
+      "The magnetic field $B$ is measured in ampere per metre."
+    ],
+    "answer": 3,
+    "explanation": "$B$ is measured in tesla ($\\mathrm{N\\,A^{-1}\\,m^{-1}}$); $H$ and $M$ are both in A/m, and $1\\ \\mathrm{T} = 10^4$ G."
+  },
+  {
+    "subject": "physics",
+    "topic": "Magnetism",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement comparing magnetic and electric dipoles is correct?",
+    "options": [
+      "Field lines of both kinds of dipole begin and end on their poles or charges.",
+      "The field of a magnetic dipole falls as the inverse square of distance, while that of an electric dipole falls as the inverse cube.",
+      "Both feel a torque but no net force in a uniform field.",
+      "A magnetic dipole in a uniform field feels a net force, while an electric dipole does not."
+    ],
+    "answer": 2,
+    "explanation": "In a uniform field both dipoles feel equal and opposite forces on their two ends, giving a couple only, and both dipole fields fall as $\\frac{1}{r^3}$; only electric lines start and end on charges."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electromagnetic Induction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which statement about electromagnetic induction is correct?",
+    "options": [
+      "An emf is induced whenever the magnetic flux linked with a circuit changes, even if the circuit is open.",
+      "An emf is induced only when the magnetic field is very strong.",
+      "The induced emf is proportional to the flux linked with the circuit.",
+      "A large steady flux through a coil induces a large emf in it."
+    ],
+    "answer": 0,
+    "explanation": "Faraday's law gives $e = -\\frac{d\\Phi}{dt}$: the emf depends on how fast the flux changes, not on its size, and it appears even when no current can flow."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electromagnetic Induction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which statement about Lenz's law is correct?",
+    "options": [
+      "It follows from the conservation of energy.",
+      "It gives the size of the induced emf.",
+      "It says the induced current always opposes the magnetic flux through the circuit.",
+      "It follows from the conservation of charge."
+    ],
+    "answer": 0,
+    "explanation": "The induced current opposes the change of flux, not the flux; if it aided the change, energy would be created from nothing. The size of the emf comes from Faraday's law."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electromagnetic Induction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A strong bar magnet is dropped down a long vertical copper tube. Which statement is correct?",
+    "options": [
+      "It is attracted to the copper and sticks to the wall of the tube.",
+      "It falls faster than $g$ because the induced currents pull it downwards.",
+      "It falls freely with acceleration $g$ because copper is not magnetic.",
+      "It falls with an acceleration less than $g$ because induced currents in the tube oppose its motion."
+    ],
+    "answer": 3,
+    "explanation": "The moving magnet changes the flux through rings of the tube, inducing eddy currents which, by Lenz's law, oppose the fall; the magnet soon reaches a low steady speed."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electromagnetic Induction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A straight metal rod moves through a uniform magnetic field. Which statement about it is correct?",
+    "options": [
+      "No emf appears between its ends unless it is part of a closed circuit.",
+      "Moving along its own length, it has an emf $Blv$ between its ends.",
+      "Moving at right angles to the field and to its own length, it has an emf $Blv$ between its ends even when it is not part of a closed circuit.",
+      "Moving at right angles to the field and to its own length, it has an emf $\\frac{Bl}{v}$ between its ends."
+    ],
+    "answer": 2,
+    "explanation": "The magnetic force on free electrons pushes them to one end until the electric field balances it, giving an emf $Blv$; motion along the rod's own length moves no charge along it."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electromagnetic Induction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about the self-inductance of a long air-cored solenoid is correct?",
+    "options": [
+      "Doubling the current through it doubles its self-inductance.",
+      "It has a value only when alternating current flows through it.",
+      "It is proportional to the number of turns.",
+      "It depends on the number of turns, the cross-sectional area, the length and the core, but not on the current."
+    ],
+    "answer": 3,
+    "explanation": "$L = \\frac{\\mu_0 N^2 A}{l}$ is a property of the coil's shape and core; it grows as $N^2$ and is the same whether the current is steady or changing."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electromagnetic Induction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "An inductor of 0.4 H carries a steady current of 5 A. Which statement is correct?",
+    "options": [
+      "It stores 2 J of energy, the product of its inductance and current.",
+      "It stores 5 J of energy in its magnetic field.",
+      "Its energy is stored in the electric field between its turns.",
+      "If the current were doubled, its stored energy would also just double."
+    ],
+    "answer": 1,
+    "explanation": "$U = \\frac{1}{2}LI^2 = \\frac{1}{2} \\times 0.4 \\times 25 = 5$ J, held in the magnetic field; doubling $I$ makes it four times as large."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electromagnetic Induction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about the mutual inductance of two coils is correct?",
+    "options": [
+      "It increases when the coils are moved farther apart.",
+      "It depends on the size of the current in the first coil.",
+      "It has the same value whichever coil carries the changing current.",
+      "It is greatest when the axes of the two coils are at right angles."
+    ],
+    "answer": 2,
+    "explanation": "$M_{12} = M_{21}$ depends only on the coils and how they are placed; it is greatest when they are coaxial and close, so that most flux of one passes through the other."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electromagnetic Induction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which statement about eddy currents is correct?",
+    "options": [
+      "Eddy currents are set up only in non-metallic materials.",
+      "Eddy currents in a transformer core are useful because they raise its output.",
+      "Making a transformer core from thin insulated laminations reduces the eddy-current loss.",
+      "Laminating a transformer core increases the magnetic flux through it."
+    ],
+    "answer": 2,
+    "explanation": "Eddy currents are induced loops of current in bulk conductors; thin insulated sheets break up these loops and cut the heat lost in the core, while the flux in the core is not increased."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electromagnetic Induction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A coil rotates at a steady rate in a uniform magnetic field to generate alternating emf. Which statement is correct?",
+    "options": [
+      "The emf is greatest when the flux through the coil is greatest.",
+      "The generator produces electrical energy out of the magnetic field without any work being done.",
+      "The peak emf does not depend on how fast the coil turns.",
+      "The emf is greatest when the plane of the coil lies along the field."
+    ],
+    "answer": 3,
+    "explanation": "$\\Phi = NBA\\cos\\omega t$ and $e = NBA\\omega\\sin\\omega t$; the emf is greatest when the flux is zero (plane along the field), it grows with $\\omega$, and the energy comes from the work done in turning the coil."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electromagnetic Induction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A coil of 100 turns, each of area $0.02\\ \\mathrm{m^2}$, rotates at 100 rad/s about an axis at right angles to a uniform field of 0.5 T. Which statement is correct?",
+    "options": [
+      "Its peak emf occurs when the plane of the coil is at right angles to the field.",
+      "Doubling the number of turns while halving the angular speed doubles the peak emf.",
+      "Its rms emf is 100 V.",
+      "Its peak emf is 100 V."
+    ],
+    "answer": 3,
+    "explanation": "$e_0 = NBA\\omega = 100 \\times 0.5 \\times 0.02 \\times 100 = 100$ V, so the rms emf is about 71 V; the peak comes when the plane lies along the field, and $N\\omega$ is unchanged by the last change."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electromagnetic Induction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A metal rod 0.5 m long rotates at 20 rad/s about one end in a plane at right angles to a uniform field of 0.4 T. Which statement is correct?",
+    "options": [
+      "The emf between its ends is 2 V.",
+      "The emf between its ends is zero because the two halves of the rod cancel.",
+      "The emf between its ends is proportional to its length.",
+      "The emf between its ends is 1 V."
+    ],
+    "answer": 3,
+    "explanation": "Different parts move at different speeds, so $e = \\frac{1}{2}B\\omega l^2 = \\frac{1}{2} \\times 0.4 \\times 20 \\times 0.25 = 1$ V, proportional to $l^2$; $B\\omega l^2$ forgets the half from the average speed."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electromagnetic Induction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about the back emf of a d.c. motor is correct?",
+    "options": [
+      "It is greatest when the motor runs at full speed, so the current drawn is then smallest.",
+      "The back emf is greatest at the moment the motor is switched on.",
+      "A starter resistance is used to raise the back emf at starting.",
+      "The current drawn is largest when the motor runs at full speed."
+    ],
+    "answer": 0,
+    "explanation": "The back emf $NBA\\omega$ grows with speed and $I = \\frac{V - e_b}{R}$; at start $e_b = 0$ and the current would be huge, so a starter resistance limits it until the motor speeds up."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electromagnetic Induction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Which statement about the charge that flows round a closed coil when the flux through it changes is correct?",
+    "options": [
+      "The faster the flux changes, the more charge flows.",
+      "It depends only on the change of flux linkage and the resistance of the circuit, not on how quickly the change happens.",
+      "It does not depend on the resistance of the circuit.",
+      "It depends on the rate of change of flux but not on the total change."
+    ],
+    "answer": 1,
+    "explanation": "$q = \\int I\\,dt = \\int \\frac{1}{R}\\frac{N\\,d\\Phi}{dt}dt = \\frac{N\\Delta\\Phi}{R}$; a faster change gives a larger current for a shorter time, and the same charge."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electromagnetic Induction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A coil of 200 turns, each of area $50\\ \\mathrm{cm^2}$, and of resistance 20 Ω lies at right angles to a field of 0.4 T. The field is reversed steadily in 0.1 s. Which statement is correct?",
+    "options": [
+      "The charge that flows round the coil is 0.04 C.",
+      "If the field were reversed in 0.05 s, twice as much charge would flow.",
+      "The average induced current is 0.8 A.",
+      "The average induced emf is 4 V, since the flux through each turn changes by $BA$."
+    ],
+    "answer": 0,
+    "explanation": "Each turn's flux changes by $2BA = 2 \\times 0.4 \\times 0.005 = 0.004$ Wb, so $e = \\frac{200 \\times 0.004}{0.1} = 8$ V, $I = 0.4$ A and $q = \\frac{200 \\times 0.004}{20} = 0.04$ C, which does not depend on the time taken."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electromagnetic Induction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A battery is switched into a circuit of an inductor $L$ and a resistor $R$ in series. Which statement is correct?",
+    "options": [
+      "The current jumps at once to its final value $\\frac{V}{R}$.",
+      "The final steady current depends on the value of $L$.",
+      "The current reaches about 63% of its final value after a time $\\frac{L}{R}$.",
+      "The time constant of the circuit is $LR$."
+    ],
+    "answer": 2,
+    "explanation": "$I = \\frac{V}{R}(1 - e^{-Rt/L})$, so at $t = \\frac{L}{R}$ it is $(1 - e^{-1}) \\approx 63\\%$ of $\\frac{V}{R}$; the inductor delays the rise but does not change the final value."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electromagnetic Induction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In a dead-beat galvanometer the coil is wound on a light aluminium former. Pick the one true claim about the purpose of the former.",
+    "options": [
+      "Eddy currents in the frame increase the deflection for a given current.",
+      "The frame makes the coil swing for longer before it comes to rest.",
+      "The frame strengthens the magnetic field acting on the coil.",
+      "Eddy currents in the frame damp its swings so that the coil settles quickly."
+    ],
+    "answer": 3,
+    "explanation": "As the frame turns in the field, induced eddy currents oppose its motion (Lenz's law), bringing the coil to rest quickly without changing its final deflection."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electromagnetic Induction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which statement about Fleming's right-hand rule is correct?",
+    "options": [
+      "It gives the direction of the force on a current-carrying conductor in a magnetic field.",
+      "It gives the direction of the current induced in a conductor moving across a magnetic field.",
+      "In it the thumb shows the direction of the induced current.",
+      "It applies only when the moving conductor forms a closed loop."
+    ],
+    "answer": 1,
+    "explanation": "In the right-hand rule the forefinger shows the field, the thumb the motion and the middle finger the induced current; the force on a current is given by the left-hand rule."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electromagnetic Induction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A rigid square loop moves without turning through a region of uniform magnetic field, its plane at right angles to the field. Which statement is correct?",
+    "options": [
+      "A current is induced in it whenever it moves in a magnetic field.",
+      "No emf appears across any single side of the loop.",
+      "The current induced in it is proportional to its speed.",
+      "No current is induced in the loop, though its sides cutting the field have emfs across them."
+    ],
+    "answer": 3,
+    "explanation": "The flux through the loop stays constant, so the net emf round it is zero; the two sides moving across the field each have an emf $Blv$, but these oppose each other round the loop."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electromagnetic Induction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Two coils have a mutual inductance of 0.05 H. The current in the first rises steadily from 0 to 4 A in 0.02 s and then stays at 4 A. Which statement is correct?",
+    "options": [
+      "An emf of 10 V is induced in the second coil while the current is rising, and none once it is steady.",
+      "The mutual inductance rises as the current rises.",
+      "The emf of 10 V in the second coil continues while the 4 A current is steady.",
+      "The emf induced in the second coil is 0.2 V, the product of the mutual inductance and the final current."
+    ],
+    "answer": 0,
+    "explanation": "$e = M\\frac{dI}{dt} = 0.05 \\times \\frac{4}{0.02} = 10$ V only while the current changes; a steady current gives no change of flux, and $M$ does not depend on current."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electromagnetic Induction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two inductors of 2 H and 3 H are placed far apart, so that their mutual inductance is negligible. Which statement is correct?",
+    "options": [
+      "Joined in series, they act as a single inductor of 5 H.",
+      "Joined in parallel, they act as a single inductor of 5 H.",
+      "Joined in series, they act as a single inductor of 6 H.",
+      "Joined in series, they act as a single inductor of 1.2 H."
+    ],
+    "answer": 0,
+    "explanation": "In series the same current changes in both, so the emfs add: $L = 2 + 3 = 5$ H; in parallel $L = \\frac{2 \\times 3}{2 + 3} = 1.2$ H, just like resistors."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electromagnetic Induction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about self-induction is correct?",
+    "options": [
+      "Opening a switch in a circuit with a large inductor can cause a spark, because the rapid fall of current induces a large emf.",
+      "The self-induced emf at switch-off is small because the current is falling, not rising.",
+      "An inductor opposes a steady current more strongly than a changing one.",
+      "The energy of an inductor is stored in the electric field inside its wire."
+    ],
+    "answer": 0,
+    "explanation": "$e = -L\\frac{dI}{dt}$ is large when the current falls to zero very quickly, and it tries to keep the current going across the switch gap; an ideal inductor offers no opposition to steady current, and its energy is in the magnetic field."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electromagnetic Induction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A flat coil of area $0.5\\ \\mathrm{m^2}$ is placed in a uniform field of 0.2 T, with the normal to the coil at $60^\\circ$ to the field. Which statement is correct?",
+    "options": [
+      "Magnetic flux is a vector, pointing along the normal to the coil.",
+      "The flux through the coil is greatest when the plane of the coil lies along the field.",
+      "The flux through the coil is 0.05 Wb.",
+      "The flux through the coil is about 0.087 Wb, found using $\\sin 60^\\circ$."
+    ],
+    "answer": 2,
+    "explanation": "$\\Phi = BA\\cos\\theta = 0.2 \\times 0.5 \\times 0.5 = 0.05$ Wb, with $\\theta$ the angle between the field and the normal; flux is a scalar and is zero when the plane lies along the field."
+  },
+  {
+    "subject": "physics",
+    "topic": "Alternating Current",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which statement about the values of a sinusoidal alternating current is correct?",
+    "options": [
+      "Its rms value is its peak value divided by $\\sqrt{2}$.",
+      "An a.c. ammeter shows its peak value.",
+      "Its average value over a full cycle is $0.637$ times its peak value.",
+      "Its rms value is half its peak value."
+    ],
+    "answer": 0,
+    "explanation": "For $I = I_0\\sin\\omega t$, $I_{rms} = \\frac{I_0}{\\sqrt{2}} \\approx 0.707 I_0$; the value $0.637 I_0$ is the average over a half cycle, as the full-cycle average is zero. A.c. meters read rms."
+  },
+  {
+    "subject": "physics",
+    "topic": "Alternating Current",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which statement about 220 V, 50 Hz a.c. mains is correct?",
+    "options": [
+      "The voltage is 220 V at every instant.",
+      "Its peak-to-peak voltage is 440 V.",
+      "Its peak voltage is about 311 V.",
+      "Its peak voltage is 220 V."
+    ],
+    "answer": 2,
+    "explanation": "220 V is the rms value, so $V_0 = 220\\sqrt{2} \\approx 311$ V and the peak-to-peak voltage is about 622 V; the instantaneous voltage swings between $\\pm 311$ V."
+  },
+  {
+    "subject": "physics",
+    "topic": "Alternating Current",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which statement about reactance is correct?",
+    "options": [
+      "Reactance turns electrical energy into heat, as resistance does.",
+      "The reactance of a capacitor rises as the frequency rises.",
+      "An inductor blocks direct current completely.",
+      "The reactance of an inductor rises in proportion to the frequency."
+    ],
+    "answer": 3,
+    "explanation": "$X_L = \\omega L$ grows with frequency and is zero for d.c., while $X_C = \\frac{1}{\\omega C}$ falls with frequency; ideal reactances store and return energy rather than heat it."
+  },
+  {
+    "subject": "physics",
+    "topic": "Alternating Current",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "An a.c. source is connected across a capacitor alone. Which statement is correct?",
+    "options": [
+      "The average power taken by the capacitor is the product of the rms voltage and rms current.",
+      "A steady current flows through the capacitor if the source is d.c., but none for a.c.",
+      "The current lags behind the voltage by $90^\\circ$.",
+      "The current leads the voltage by $90^\\circ$."
+    ],
+    "answer": 3,
+    "explanation": "$q = CV$ so $I = \\frac{dq}{dt}$ is greatest when $V$ is changing fastest, a quarter cycle ahead; with $\\phi = 90^\\circ$, the average power $V_{rms}I_{rms}\\cos\\phi$ is zero, and a capacitor blocks steady d.c."
+  },
+  {
+    "subject": "physics",
+    "topic": "Alternating Current",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A resistor, an inductor and a capacitor in series are driven at the frequency at which the inductive and capacitive reactances are equal. Which claim about the circuit holds?",
+    "options": [
+      "Its impedance falls to zero.",
+      "Its resonant frequency depends on the value of the resistance.",
+      "The voltage across its inductor is zero.",
+      "Its impedance equals its resistance, and the current is greatest."
+    ],
+    "answer": 3,
+    "explanation": "At resonance $X_L = X_C$, so $Z = \\sqrt{R^2 + (X_L - X_C)^2} = R$ and $I = \\frac{V}{R}$ is greatest; $f_0 = \\frac{1}{2\\pi\\sqrt{LC}}$ has no $R$, and the inductor and capacitor voltages are equal and opposite, not zero."
+  },
+  {
+    "subject": "physics",
+    "topic": "Alternating Current",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about power factor in an a.c. circuit is correct?",
+    "options": [
+      "The power factor of a pure inductor is 1.",
+      "A wattless current is in phase with the voltage.",
+      "In a series LCR circuit it equals $\\frac{R}{Z}$ and becomes 1 at resonance.",
+      "The power factor equals the sine of the phase angle between voltage and current."
+    ],
+    "answer": 2,
+    "explanation": "Power factor is $\\cos\\phi = \\frac{R}{Z}$, which is 1 when $Z = R$; for a pure inductor $\\phi = 90^\\circ$ and it is zero, and the wattless current is the part $90^\\circ$ out of phase with the voltage."
+  },
+  {
+    "subject": "physics",
+    "topic": "Alternating Current",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which statement about an ideal step-up transformer is correct?",
+    "options": [
+      "The ratio of secondary to primary current equals the ratio of secondary to primary turns.",
+      "It raises both the voltage and the current.",
+      "It works just as well with a steady d.c. supply.",
+      "It raises the voltage but lowers the current, so the power stays the same."
+    ],
+    "answer": 3,
+    "explanation": "For an ideal transformer $\\frac{V_s}{V_p} = \\frac{N_s}{N_p} = \\frac{I_p}{I_s}$, so $V_pI_p = V_sI_s$; it needs a changing flux and so does not work on steady d.c."
+  },
+  {
+    "subject": "physics",
+    "topic": "Alternating Current",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about sending electric power over long distances is correct?",
+    "options": [
+      "It is sent at high voltage because electricity then travels faster along the lines.",
+      "It is sent at low voltage because the loss in the lines is $\\frac{V^2}{R}$ with $V$ the supply voltage.",
+      "It is sent at high voltage because a high voltage lowers the resistance of the lines.",
+      "It is sent at high voltage so that the current, and so the $I^2R$ loss in the lines, is small."
+    ],
+    "answer": 3,
+    "explanation": "For a given power $P = VI$, a high voltage means a small current, and the heat lost in lines of resistance $R$ is $I^2R$; the $\\frac{V^2}{R}$ form applies only to the voltage drop across the lines, not the supply voltage."
+  },
+  {
+    "subject": "physics",
+    "topic": "Alternating Current",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A series circuit of $R = 30$ Ω, $X_L = 80$ Ω and $X_C = 40$ Ω is connected to a 100 V rms a.c. supply. Which statement is correct?",
+    "options": [
+      "The average power taken by the circuit is 120 W.",
+      "The impedance of the circuit is 150 Ω.",
+      "The average power taken by the circuit is 200 W, the product of the rms voltage and rms current.",
+      "The current leads the supply voltage."
+    ],
+    "answer": 0,
+    "explanation": "$Z = \\sqrt{30^2 + (80 - 40)^2} = 50$ Ω, so $I = 2$ A and $P = I^2R = 4 \\times 30 = 120$ W ($\\cos\\phi = 0.6$); with $X_L > X_C$ the current lags."
+  },
+  {
+    "subject": "physics",
+    "topic": "Alternating Current",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A series LCR circuit has $L = 0.1$ H, $C = 10$ μF and $R = 20$ Ω. Which statement is correct?",
+    "options": [
+      "Replacing the resistor by one of 40 Ω would lower its resonant frequency.",
+      "Doubling the capacitance would double its resonant frequency.",
+      "Its resonant angular frequency is 1000 rad/s.",
+      "Its resonant frequency is 1000 Hz."
+    ],
+    "answer": 2,
+    "explanation": "$\\omega_0 = \\frac{1}{\\sqrt{LC}} = \\frac{1}{\\sqrt{0.1 \\times 10^{-5}}} = 1000$ rad/s, so $f_0 \\approx 159$ Hz; $R$ does not enter, and doubling $C$ lowers $\\omega_0$ by a factor $\\sqrt{2}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Alternating Current",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two series LCR circuits have the same inductor and the same capacitor but resistors of 10 Ω and 50 Ω. Which claim about their resonance curves is right?",
+    "options": [
+      "The circuit with the 50 Ω resistor resonates at a lower frequency.",
+      "The circuit with the 50 Ω resistor has the narrower peak.",
+      "The circuit with the 10 Ω resistor has the taller and narrower peak.",
+      "Both curves have the same width, since width depends only on $L$ and $C$."
+    ],
+    "answer": 2,
+    "explanation": "Both resonate at $\\frac{1}{2\\pi\\sqrt{LC}}$, but $Q = \\frac{\\omega_0 L}{R}$ is five times larger and the bandwidth $\\frac{R}{L}$ five times smaller with 10 Ω, giving a taller, sharper peak."
+  },
+  {
+    "subject": "physics",
+    "topic": "Alternating Current",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about a choke coil used to control alternating current is correct?",
+    "options": [
+      "It controls a steady d.c. current just as well as an a.c. current.",
+      "It works by turning the unwanted energy into heat.",
+      "It wastes little power because its current is nearly $90^\\circ$ out of phase with the voltage across it.",
+      "A resistor of the same impedance would waste less power than the choke."
+    ],
+    "answer": 2,
+    "explanation": "A choke has large inductance and small resistance, so its power factor $\\cos\\phi$ is nearly zero and little power is used; a resistor would waste $I^2R$, and on d.c. only the small resistance of the choke acts."
+  },
+  {
+    "subject": "physics",
+    "topic": "Alternating Current",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A 10 μF capacitor is connected to a 50 Hz a.c. supply. Which statement is correct?",
+    "options": [
+      "Doubling the capacitance would double its reactance.",
+      "Its reactance is about 318 Ω, and would be about 159 Ω at 100 Hz.",
+      "Its reactance is $2\\pi fC \\approx 3.1 \\times 10^{-3}$ Ω.",
+      "Its reactance would be zero if the supply were steady d.c."
+    ],
+    "answer": 1,
+    "explanation": "$X_C = \\frac{1}{2\\pi fC} = \\frac{1}{2\\pi \\times 50 \\times 10^{-5}} \\approx 318$ Ω, halving when $f$ or $C$ doubles; for d.c. ($f = 0$) it is infinite."
+  },
+  {
+    "subject": "physics",
+    "topic": "Alternating Current",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about energy losses in a transformer is NOT correct?",
+    "options": [
+      "Eddy-current loss is reduced by laminating the core.",
+      "Flux leakage is reduced by winding the primary and secondary coils one over the other.",
+      "Copper loss in the windings is reduced by laminating the core.",
+      "Hysteresis loss is reduced by using a soft-iron core with a narrow hysteresis loop."
+    ],
+    "answer": 2,
+    "explanation": "Copper loss is the $I^2R$ heating of the windings and is cut by using thick, low-resistance wire; laminating the core deals with eddy currents."
+  },
+  {
+    "subject": "physics",
+    "topic": "Alternating Current",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "An ideal transformer has 1100 turns on its primary, connected to 220 V a.c., and 50 turns on its secondary, which supplies a current of 4.4 A to a load. Which statement is correct?",
+    "options": [
+      "The primary current is 0.2 A.",
+      "The secondary voltage is 4840 V.",
+      "The primary current is 96.8 A.",
+      "The frequency of the secondary voltage is $\\frac{50}{1100}$ of the supply frequency."
+    ],
+    "answer": 0,
+    "explanation": "$V_s = 220 \\times \\frac{50}{1100} = 10$ V, and $V_pI_p = V_sI_s$ gives $I_p = \\frac{10 \\times 4.4}{220} = 0.2$ A; a transformer does not change the frequency."
+  },
+  {
+    "subject": "physics",
+    "topic": "Alternating Current",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A coil of resistance 6 Ω and inductive reactance 8 Ω is connected to an a.c. supply. Which statement is correct?",
+    "options": [
+      "The impedance of the coil is 14 Ω.",
+      "The current lags behind the voltage by about $37^\\circ$.",
+      "The current leads the voltage by about $53^\\circ$.",
+      "The current lags behind the voltage by about $53^\\circ$."
+    ],
+    "answer": 3,
+    "explanation": "$Z = \\sqrt{6^2 + 8^2} = 10$ Ω and $\\tan\\phi = \\frac{X_L}{R} = \\frac{8}{6}$, so $\\phi \\approx 53^\\circ$, with the current behind the voltage in an inductive circuit."
+  },
+  {
+    "subject": "physics",
+    "topic": "Alternating Current",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which statement about the heating effect of a sinusoidal alternating current is correct?",
+    "options": [
+      "A moving-coil d.c. ammeter in the circuit shows its rms value.",
+      "The heat it produces is proportional to its average value.",
+      "Its average value over a full cycle is zero, so it produces no heat.",
+      "Its average value over a full cycle is zero, yet it heats a resistor."
+    ],
+    "answer": 3,
+    "explanation": "Heat depends on $I^2$, which is positive in both halves of the cycle, giving $I_{rms}^2R$; a moving-coil meter responds to the average, which is zero over a cycle."
+  },
+  {
+    "subject": "physics",
+    "topic": "Alternating Current",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "An a.c. supply is connected across a pure inductor. Which statement is correct?",
+    "options": [
+      "A current flows, but the average power taken over a cycle is zero.",
+      "The current is in phase with the voltage.",
+      "The average power taken equals $V_{rms}I_{rms}$.",
+      "The inductor turns electrical energy steadily into heat."
+    ],
+    "answer": 0,
+    "explanation": "The current lags by $90^\\circ$, so $P = V_{rms}I_{rms}\\cos 90^\\circ = 0$; energy taken in one quarter cycle is given back in the next."
+  },
+  {
+    "subject": "physics",
+    "topic": "Alternating Current",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Which statement about the voltages in a series LCR circuit driven at resonance is correct?",
+    "options": [
+      "The rms voltage across the capacitor can never exceed the rms supply voltage.",
+      "The rms voltages across the resistor, inductor and capacitor always add up to the rms supply voltage.",
+      "The rms voltage across the inductor can be larger than the rms supply voltage.",
+      "The rms voltage across the resistor is less than the rms supply voltage."
+    ],
+    "answer": 2,
+    "explanation": "At resonance $V_R = V$, while $V_L = V_C = IX_L = \\frac{V}{R}X_L = QV$, which exceeds $V$ when $Q > 1$; the inductor and capacitor voltages are opposite in phase and cancel, so the rms values do not add."
+  },
+  {
+    "subject": "physics",
+    "topic": "Alternating Current",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about an ideal LC circuit oscillating freely is correct?",
+    "options": [
+      "It oscillates at frequency $2\\pi\\sqrt{LC}$.",
+      "Energy passes back and forth between the capacitor's electric field and the inductor's magnetic field at frequency $\\frac{1}{2\\pi\\sqrt{LC}}$.",
+      "Some of its energy is lost as heat in every cycle.",
+      "The current is greatest at the instant the charge on the capacitor is greatest."
+    ],
+    "answer": 1,
+    "explanation": "With no resistance the total energy $\\frac{q^2}{2C} + \\frac{1}{2}LI^2$ stays constant; the current is greatest when the capacitor is uncharged, and $\\omega = \\frac{1}{\\sqrt{LC}}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Alternating Current",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about meters for alternating current is correct?",
+    "options": [
+      "A hot-wire ammeter reads the peak value of an alternating current.",
+      "A moving-coil ammeter reads the rms value of an alternating current.",
+      "A hot-wire ammeter has a scale with equal divisions.",
+      "A hot-wire ammeter can measure both a.c. and d.c., since the heating depends on the square of the current."
+    ],
+    "answer": 3,
+    "explanation": "Heating $\\propto I^2$ does not depend on the direction of current, so a hot-wire meter reads rms a.c. and d.c. alike, though its scale is crowded at the low end; a moving-coil meter averages a.c. to zero."
+  },
+  {
+    "subject": "physics",
+    "topic": "Alternating Current",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The current in a circuit is $i = 5\\sin(100\\pi t)$ amperes, with $t$ in seconds. Which statement is correct?",
+    "options": [
+      "Its frequency is 100 Hz.",
+      "Its rms value is 5 A.",
+      "Its rms value is about 3.5 A.",
+      "Its period is 0.01 s."
+    ],
+    "answer": 2,
+    "explanation": "$\\omega = 100\\pi$ gives $f = 50$ Hz and $T = 0.02$ s, and $I_{rms} = \\frac{5}{\\sqrt{2}} \\approx 3.54$ A."
+  }
+]

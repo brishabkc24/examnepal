@@ -1,0 +1,1442 @@
+[
+  {
+    "subject": "aptitude",
+    "topic": "SQL Queries",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A trekking agency's table Trek(guide, days) has five rows: (Pasang, 7), (Mingma, 12), (Pasang, 5), (Lhakpa, 12) and (Mingma, 3). What does SELECT COUNT(DISTINCT days) FROM Trek; return?",
+    "options": [
+      "3",
+      "4",
+      "5",
+      "2"
+    ],
+    "answer": 1,
+    "explanation": "The days values are 7, 12, 5, 12 and 3; the repeated 12 is counted once, leaving 7, 12, 5 and 3, which is 4 distinct values."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Keys and Normal Forms",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In an Exam_Hall table, hall_no alone is unique for every row. The set {hall_no, capacity} also identifies each row. What is {hall_no, capacity}?",
+    "options": [
+      "A super key but not a candidate key",
+      "A composite primary key",
+      "A foreign key",
+      "A candidate key"
+    ],
+    "answer": 0,
+    "explanation": "It identifies every row, so it is a super key, but capacity can be removed and hall_no still works, so it is not minimal and not a candidate key."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Network Layers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Counting from the bottom of the OSI model, the transport layer is layer 4. What is the number of the presentation layer?",
+    "options": [
+      "5",
+      "7",
+      "3",
+      "6"
+    ],
+    "answer": 3,
+    "explanation": "From the bottom: physical 1, data link 2, network 3, transport 4, session 5, presentation 6, application 7."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Protocols and Ports",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Add the default port numbers of SSH, Telnet and SMTP. What is the total?",
+    "options": [
+      "66",
+      "68",
+      "72",
+      "70"
+    ],
+    "answer": 3,
+    "explanation": "SSH uses 22, Telnet 23 and SMTP 25, so 22 + 23 + 25 = 70."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "IP Addressing",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The masks 255.255.255.128, 255.255.255.192, 255.255.255.224 and 255.255.255.240 follow a pattern. Which mask comes next?",
+    "options": [
+      "255.255.255.248",
+      "255.255.255.244",
+      "255.255.255.252",
+      "255.255.255.250"
+    ],
+    "answer": 0,
+    "explanation": "Each mask turns on one more bit: 128, 128 + 64, + 32, + 16, so the next adds 8: 240 + 8 = 248 (/29)."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Web and Security",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A Caesar cipher shifts every letter 3 places forward in the alphabet. What does KTM become?",
+    "options": [
+      "NWP",
+      "HQJ",
+      "LUN",
+      "NWO"
+    ],
+    "answer": 0,
+    "explanation": "K + 3 = N, T + 3 = W and M + 3 = P, giving NWP."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "SQL Queries",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A table Score(roll, marks) has five rows whose marks are 40, NULL, 70, NULL and 90. What does SELECT COUNT(*) - COUNT(marks) FROM Score; return?",
+    "options": [
+      "0",
+      "5",
+      "2",
+      "3"
+    ],
+    "answer": 2,
+    "explanation": "COUNT(*) counts all 5 rows, while COUNT(marks) skips NULLs and counts 3, so the difference is 5 - 3 = 2, the number of missing marks."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Keys and Normal Forms",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Relation R(A, B, C, D, E) has exactly two candidate keys, {A} and {B}. How many super keys does R have?",
+    "options": [
+      "8",
+      "24",
+      "16",
+      "32"
+    ],
+    "answer": 1,
+    "explanation": "A super key is any set containing A or B. All subsets number 2^5 = 32; those with neither A nor B are the subsets of {C, D, E}, 2^3 = 8; so 32 - 8 = 24."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Network Layers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Add the OSI layer numbers at which a hub, a basic switch and a router mainly work. What is the total?",
+    "options": [
+      "7",
+      "5",
+      "6",
+      "9"
+    ],
+    "answer": 2,
+    "explanation": "A hub works at layer 1, a switch at layer 2 and a router at layer 3, so 1 + 2 + 3 = 6."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Protocols and Ports",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Among the default ports 22, 25, 80 and 161, which one belongs to a service that normally runs over UDP?",
+    "options": [
+      "161",
+      "25",
+      "80",
+      "22"
+    ],
+    "answer": 0,
+    "explanation": "Port 161 is SNMP, which normally runs over UDP; 22 (SSH), 25 (SMTP) and 80 (HTTP) run over TCP."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "IP Addressing",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The usable host counts of /30, /29, /28 and /27 subnets form the series 2, 6, 14, 30. What is the next term, for a /26?",
+    "options": [
+      "46",
+      "64",
+      "60",
+      "62"
+    ],
+    "answer": 3,
+    "explanation": "A /26 has 6 host bits: 2^6 - 2 = 62; each term is double the last plus 2."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Web and Security",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A bank changes its card PIN from 4 digits to 6 digits. How many times more PIN combinations does an attacker now have to try?",
+    "options": [
+      "2",
+      "10",
+      "100",
+      "50"
+    ],
+    "answer": 2,
+    "explanation": "A 4-digit PIN has 10^4 = 10,000 values and a 6-digit PIN has 10^6 = 1,000,000; 1,000,000 / 10,000 = 100."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "SQL Queries",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A table T(n) holds the whole numbers 1 to 20, one per row. How many rows does SELECT n FROM T WHERE MOD(n, 3) = 0 AND MOD(n, 2) = 1; return?",
+    "options": [
+      "10",
+      "9",
+      "6",
+      "3"
+    ],
+    "answer": 3,
+    "explanation": "The rows must be multiples of 3 that are also odd: 3, 9 and 15, so 3 rows come back."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Keys and Normal Forms",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A college table Course(course, teacher, teacher_phone) has one row per course, and teacher → teacher_phone holds. One teacher takes 6 courses. When her phone number changes, how many rows must be updated?",
+    "options": [
+      "7",
+      "6",
+      "1",
+      "12"
+    ],
+    "answer": 1,
+    "explanation": "Her phone number is repeated in each of her 6 course rows, so all 6 must change; this update anomaly is why teacher_phone belongs in a separate Teacher table."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Network Layers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "An application hands 1000 bytes to TCP. TCP adds a 20-byte header, IP adds a 20-byte header, and Ethernet adds a 14-byte header and a 4-byte trailer. Ignoring the preamble, how long is the frame?",
+    "options": [
+      "1054 bytes",
+      "1040 bytes",
+      "1058 bytes",
+      "1078 bytes"
+    ],
+    "answer": 2,
+    "explanation": "Each layer adds its overhead: 1000 + 20 + 20 + 14 + 4 = 1058 bytes."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Protocols and Ports",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "What is the default HTTPS port number minus the default HTTP port number?",
+    "options": [
+      "343",
+      "443",
+      "373",
+      "363"
+    ],
+    "answer": 3,
+    "explanation": "HTTPS uses 443 and HTTP uses 80, so 443 - 80 = 363."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "IP Addressing",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "What is the broadcast address of the subnet that holds the host 10.45.200.77/19?",
+    "options": [
+      "10.45.223.255",
+      "10.45.192.255",
+      "10.45.255.255",
+      "10.45.207.255"
+    ],
+    "answer": 0,
+    "explanation": "A /19 uses 3 bits of the third octet, so blocks there are 32 wide; 200 falls in 192 to 223, so the broadcast address is 10.45.223.255."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Web and Security",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Each character of a random password is chosen from 64 possible symbols, and the password is 8 characters long. How many bits of entropy does it have?",
+    "options": [
+      "512",
+      "64",
+      "14",
+      "48"
+    ],
+    "answer": 3,
+    "explanation": "Each character gives log2(64) = 6 bits, so 8 characters give 8 × 6 = 48 bits."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "SQL Queries",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In a race table, the finishing times in seconds are 50, 48, 50, 52 and 47. Using RANK() OVER (ORDER BY time), what rank does the runner with 52 seconds get?",
+    "options": [
+      "5",
+      "6",
+      "4",
+      "3"
+    ],
+    "answer": 0,
+    "explanation": "Sorted: 47 is rank 1, 48 is rank 2, the two 50s share rank 3, and RANK skips rank 4, so 52 gets rank 5 (DENSE_RANK would give 4)."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Keys and Normal Forms",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "If A → B and B → C hold in a relation, then A → C also holds. Which Armstrong rule gives this?",
+    "options": [
+      "Decomposition",
+      "Transitivity",
+      "Augmentation",
+      "Reflexivity"
+    ],
+    "answer": 1,
+    "explanation": "The transitivity rule says that if A determines B and B determines C, then A determines C."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Network Layers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "An IPv4 packet carries 3980 bytes of data behind a 20-byte header and must cross a link with an MTU of 1500 bytes. What is the fragment offset value of the third fragment?",
+    "options": [
+      "2960",
+      "370",
+      "185",
+      "2"
+    ],
+    "answer": 1,
+    "explanation": "Each fragment can carry 1480 data bytes, so the first two carry 2960 bytes; the third starts at byte 2960, and the offset is counted in 8-byte units: 2960 / 8 = 370."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Protocols and Ports",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A mail app downloads mail from the server with POP3 without TLS. Which default port does it connect to?",
+    "options": [
+      "110",
+      "25",
+      "143",
+      "995"
+    ],
+    "answer": 0,
+    "explanation": "Plain POP3 uses port 110; 995 is POP3 over TLS and 143 is IMAP."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "IP Addressing",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "How many usable host addresses does a /21 subnet have?",
+    "options": [
+      "1022",
+      "2048",
+      "2046",
+      "4094"
+    ],
+    "answer": 2,
+    "explanation": "A /21 leaves 32 - 21 = 11 host bits: 2^11 - 2 = 2046, after removing the network and broadcast addresses."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Web and Security",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Each of 25 staff in an office has her own public-private key pair for public-key encryption. How many keys are there in all?",
+    "options": [
+      "625",
+      "50",
+      "300",
+      "25"
+    ],
+    "answer": 1,
+    "explanation": "Every person holds one public and one private key: 25 × 2 = 50 keys, far fewer than pairwise symmetric keys."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "SQL Queries",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "What does SELECT LENGTH(TRIM('  Lalitpur  ')); return, if each side of the text has two spaces?",
+    "options": [
+      "8",
+      "10",
+      "12",
+      "9"
+    ],
+    "answer": 0,
+    "explanation": "TRIM removes the spaces on both sides, leaving 'Lalitpur', which has 8 letters."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Keys and Normal Forms",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which of these functional dependencies is trivial?",
+    "options": [
+      "B → AB",
+      "AB → C",
+      "AB → A",
+      "A → B"
+    ],
+    "answer": 2,
+    "explanation": "A dependency is trivial when the right side is part of the left side; A is part of AB, so AB → A always holds."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Network Layers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A link runs at 100 Mbps with a round-trip time of 40 ms. How many bits can the sender put out in one round trip (the bandwidth-delay product)?",
+    "options": [
+      "40,000,000 bits",
+      "400,000 bits",
+      "2,000,000 bits",
+      "4,000,000 bits"
+    ],
+    "answer": 3,
+    "explanation": "Bandwidth × round-trip time = 100,000,000 bits/s × 0.04 s = 4,000,000 bits."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Protocols and Ports",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A phone's mail app uses IMAP over TLS from the very start of the connection. Which default port does it use?",
+    "options": [
+      "995",
+      "993",
+      "465",
+      "143"
+    ],
+    "answer": 1,
+    "explanation": "IMAP over implicit TLS (IMAPS) uses 993; 143 is plain IMAP and 995 is POP3 over TLS."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "IP Addressing",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A college splits 192.168.30.0/24 for labs that need 100, 50 and 20 hosts, giving the largest lab the first block and each next lab the next free block of the smallest fitting size. What network address does the 20-host lab get?",
+    "options": [
+      "192.168.30.192/27",
+      "192.168.30.128/27",
+      "192.168.30.224/27",
+      "192.168.30.160/27"
+    ],
+    "answer": 0,
+    "explanation": "100 hosts need a /25 (.0 to .127), 50 hosts need a /26 (.128 to .191), and 20 hosts need a /27, which starts at .192."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Web and Security",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A POST request to an API successfully creates a new user record. Which status code fits this response best?",
+    "options": [
+      "201 Created",
+      "204 No Content",
+      "200 OK",
+      "202 Accepted"
+    ],
+    "answer": 0,
+    "explanation": "201 Created means the request worked and a new resource was made, usually with its address in the Location header."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "SQL Queries",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A table Bill(units) has four rows with units 15, 40, 120 and 75. What does SELECT SUM(CASE WHEN units > 50 THEN 1 ELSE 0 END) FROM Bill; return?",
+    "options": [
+      "195",
+      "3",
+      "2",
+      "1"
+    ],
+    "answer": 2,
+    "explanation": "The CASE gives 1 only for 120 and 75 and 0 for the others, so the sum counts the rows above 50: 0 + 0 + 1 + 1 = 2."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Keys and Normal Forms",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Relation R(W, X, Y, Z) has exactly two candidate keys, {W, X} and {Y}. How many prime attributes does R have?",
+    "options": [
+      "1",
+      "3",
+      "4",
+      "2"
+    ],
+    "answer": 1,
+    "explanation": "A prime attribute is one that belongs to some candidate key; W, X and Y each do, and Z does not, so there are 3."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Network Layers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which OSI layer sets up, manages and ends a dialogue between two applications and can insert checkpoints in a long transfer?",
+    "options": [
+      "Transport layer",
+      "Session layer",
+      "Presentation layer",
+      "Network layer"
+    ],
+    "answer": 1,
+    "explanation": "Dialogue control and synchronisation points are jobs of the session layer, layer 5."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Protocols and Ports",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A client picks 5000 as its initial sequence number and sends its SYN. After the handshake it sends 300 bytes of data in one segment. What acknowledgement number does the server send for that data?",
+    "options": [
+      "5301",
+      "5302",
+      "5300",
+      "5001"
+    ],
+    "answer": 0,
+    "explanation": "The SYN uses up number 5000, so the data bytes are numbered 5001 to 5300; the server acknowledges the next byte it expects, 5301."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "IP Addressing",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "What is the IPv6 loopback address?",
+    "options": [
+      "::",
+      "fe80::1",
+      "::1",
+      "127.0.0.1"
+    ],
+    "answer": 2,
+    "explanation": "In IPv6 the loopback address is ::1; 127.0.0.1 is the IPv4 loopback and :: is the unspecified address."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Web and Security",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "An exam-result API lets each client make 60 requests a minute. A client sends its 61st request in the same minute. Which status code should it get?",
+    "options": [
+      "503 Service Unavailable",
+      "429 Too Many Requests",
+      "403 Forbidden",
+      "400 Bad Request"
+    ],
+    "answer": 1,
+    "explanation": "429 is the code for rate limiting: the client has sent too many requests in a given time."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "SQL Queries",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A bus-ticket counter wants every row of table Bus whose seats value is from 30 to 40, both ends included. Which condition does this?",
+    "options": [
+      "seats LIKE '3%'",
+      "seats BETWEEN 30 AND 40",
+      "seats > 30 AND seats < 40",
+      "seats IN (30, 40)"
+    ],
+    "answer": 1,
+    "explanation": "BETWEEN includes both end values, so it keeps 30, 40 and everything in between; the strict comparisons would drop 30 and 40."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Keys and Normal Forms",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "An airline table Booking(flight_no, seat_no, passenger, aircraft_type) has the key (flight_no, seat_no), and flight_no → aircraft_type holds. Into how many tables should it be split to reach 2NF without losing data?",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "1"
+    ],
+    "answer": 0,
+    "explanation": "aircraft_type depends on only part of the key, so it moves to Flight(flight_no, aircraft_type), leaving Booking(flight_no, seat_no, passenger): 2 tables."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Network Layers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A switch has 4 ports in use, and each port connects to a separate hub with 5 PCs. There is no router or VLAN. How many collision domains and broadcast domains are there?",
+    "options": [
+      "20 and 1",
+      "4 and 4",
+      "4 and 1",
+      "1 and 4"
+    ],
+    "answer": 2,
+    "explanation": "Each switch port is its own collision domain and a hub does not split it, giving 4; a switch does not stop broadcasts, so there is 1 broadcast domain."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Protocols and Ports",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "IANA sets aside ports 49152 to 65535 as the dynamic (private) range. How many port numbers are in this range?",
+    "options": [
+      "16383",
+      "16384",
+      "15384",
+      "65535"
+    ],
+    "answer": 1,
+    "explanation": "Both ends are included: 65535 - 49152 + 1 = 16384."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "IP Addressing",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Every IPv6 interface makes itself an address that works only on the local link. Which prefix do these link-local addresses use?",
+    "options": [
+      "fc00::/7",
+      "fe80::/10",
+      "ff00::/8",
+      "2000::/3"
+    ],
+    "answer": 1,
+    "explanation": "Link-local addresses come from fe80::/10; ff00::/8 is multicast, 2000::/3 is global unicast and fc00::/7 is unique local."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Web and Security",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A website is down for planned maintenance and the server cannot handle requests for now. Which status code fits?",
+    "options": [
+      "503 Service Unavailable",
+      "301 Moved Permanently",
+      "500 Internal Server Error",
+      "404 Not Found"
+    ],
+    "answer": 0,
+    "explanation": "503 says the server is temporarily unable to serve requests, such as during maintenance or overload."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "SQL Queries",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Table Node(id, parent) has rows (1, NULL), (2, 1), (3, 1), (4, 2), (5, 2) and (6, 2). Which id does SELECT b.id FROM Node a JOIN Node b ON a.parent = b.id GROUP BY b.id ORDER BY COUNT(*) DESC LIMIT 1; return?",
+    "options": [
+      "4",
+      "6",
+      "1",
+      "2"
+    ],
+    "answer": 3,
+    "explanation": "The self-join pairs each child with its parent: id 1 has two children (2 and 3) and id 2 has three (4, 5 and 6), so id 2 has the highest count and is returned."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Keys and Normal Forms",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A hostel table Student(roll, hostel, warden) has the key roll, with roll → hostel and hostel → warden. Which dependency stops the table from being in 3NF?",
+    "options": [
+      "roll → hostel",
+      "roll → (hostel, warden)",
+      "hostel → warden",
+      "roll → roll"
+    ],
+    "answer": 2,
+    "explanation": "hostel is not a key, yet it determines the non-key warden, so warden depends on roll only through hostel; this transitive dependency breaks 3NF."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Network Layers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which IPv4 header field stops a packet from going round a routing loop forever?",
+    "options": [
+      "Fragment offset",
+      "Protocol",
+      "Time to Live (TTL)",
+      "Header checksum"
+    ],
+    "answer": 2,
+    "explanation": "Each router lowers the TTL by 1 and drops the packet when it reaches 0, so a looping packet cannot live forever."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Protocols and Ports",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In what order are the four DHCP messages sent when a laptop first gets an address?",
+    "options": [
+      "Request, Offer, Discover, Acknowledge",
+      "Offer, Discover, Acknowledge, Request",
+      "Discover, Offer, Request, Acknowledge",
+      "Discover, Request, Offer, Acknowledge"
+    ],
+    "answer": 2,
+    "explanation": "The client broadcasts Discover, a server replies with Offer, the client sends Request for that offer, and the server confirms with Acknowledge (DORA)."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "IP Addressing",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which dotted-decimal address is written in binary as 11000000.10101000.00000001.00001010?",
+    "options": [
+      "192.168.2.10",
+      "192.168.1.5",
+      "192.168.1.10",
+      "192.172.1.10"
+    ],
+    "answer": 2,
+    "explanation": "11000000 = 192, 10101000 = 128 + 32 + 8 = 168, 00000001 = 1 and 00001010 = 8 + 2 = 10."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Web and Security",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A browser asks for a page it already has cached, and the server replies 304 Not Modified. What does the browser do?",
+    "options": [
+      "Shows its cached copy",
+      "Clears its cache",
+      "Shows an error page",
+      "Downloads the page again"
+    ],
+    "answer": 0,
+    "explanation": "304 means the resource has not changed since the cached version, so the browser reuses its copy without a fresh download."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "SQL Queries",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Table Hall(name, seats) has rows (A, 120), (B, 80), (C, 200) and (D, 150). How many rows does SELECT name FROM Hall WHERE seats > (SELECT AVG(seats) FROM Hall); return?",
+    "options": [
+      "3",
+      "4",
+      "1",
+      "2"
+    ],
+    "answer": 3,
+    "explanation": "The average is (120 + 80 + 200 + 150) / 4 = 137.5, and only C (200) and D (150) are above it, so 2 rows."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Keys and Normal Forms",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A gym table Locker(member, branch, trainer) has the dependencies (member, branch) → trainer and trainer → branch. Which statement is true?",
+    "options": [
+      "It is in 3NF but not in BCNF",
+      "It is not in 1NF",
+      "It is not in 2NF",
+      "It is in BCNF"
+    ],
+    "answer": 0,
+    "explanation": "The keys are (member, branch) and (member, trainer), so branch is a prime attribute and 3NF holds; but trainer is not a super key, so trainer → branch breaks BCNF."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Network Layers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A packet leaves a host with TTL 64 and passes through 9 routers before reaching the destination host. What TTL does it carry on arrival?",
+    "options": [
+      "55",
+      "54",
+      "73",
+      "46"
+    ],
+    "answer": 0,
+    "explanation": "Each router reduces the TTL by 1, so 64 - 9 = 55 when it arrives."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Protocols and Ports",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which DNS record type maps a host name to an IPv6 address?",
+    "options": [
+      "CNAME",
+      "A",
+      "AAAA",
+      "PTR"
+    ],
+    "answer": 2,
+    "explanation": "An AAAA record holds a 128-bit IPv6 address; an A record holds an IPv4 address."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "IP Addressing",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "What is the first octet 172 of a private address written in 8-bit binary?",
+    "options": [
+      "10110100",
+      "10101010",
+      "11001010",
+      "10101100"
+    ],
+    "answer": 3,
+    "explanation": "172 = 128 + 32 + 8 + 4, which puts 1s in those bit places: 10101100."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Web and Security",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "An attacker loads a bank's page in an invisible frame on another site and tricks users into clicking its buttons. Which defence stops the page from being framed?",
+    "options": [
+      "The HttpOnly cookie flag",
+      "A longer session timeout",
+      "The X-Frame-Options header or CSP frame-ancestors",
+      "A salted password hash"
+    ],
+    "answer": 2,
+    "explanation": "This is clickjacking; X-Frame-Options or the CSP frame-ancestors rule tells the browser not to show the page inside frames from other sites."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "SQL Queries",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A clinic's table Visit(city) has five rows: Pokhara, NULL, Dharan, NULL and Pokhara. How many rows does SELECT city, COUNT(*) FROM Visit GROUP BY city; return?",
+    "options": [
+      "5",
+      "4",
+      "3",
+      "2"
+    ],
+    "answer": 2,
+    "explanation": "GROUP BY puts all NULLs together in one group, so the groups are Pokhara, Dharan and NULL: 3 rows."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Keys and Normal Forms",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A table Tutor(tutor, subject, language) stores every subject a tutor teaches against every language she speaks, though subjects and languages have nothing to do with each other. Which normal form removes this repetition?",
+    "options": [
+      "3NF",
+      "2NF",
+      "1NF",
+      "4NF"
+    ],
+    "answer": 3,
+    "explanation": "Two independent multivalued facts about the same tutor create a multivalued dependency, which 4NF removes by splitting into (tutor, subject) and (tutor, language)."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Network Layers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A sliding-window protocol uses 3-bit sequence numbers. What is the largest window size that Selective Repeat can safely use?",
+    "options": [
+      "8",
+      "7",
+      "4",
+      "3"
+    ],
+    "answer": 2,
+    "explanation": "With 3 bits there are 2^3 = 8 sequence numbers; Selective Repeat allows at most half of them, 8 / 2 = 4 (Go-Back-N would allow 7)."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Protocols and Ports",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A company wants shop.example.com to be simply another name for www.example.com, so both always reach the same place. Which DNS record does it add?",
+    "options": [
+      "PTR",
+      "CNAME",
+      "NS",
+      "MX"
+    ],
+    "answer": 1,
+    "explanation": "A CNAME record makes one name an alias of another canonical name."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "IP Addressing",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "What is the first usable host address in the subnet that holds 172.20.77.200/21?",
+    "options": [
+      "172.20.64.1",
+      "172.20.76.1",
+      "172.20.77.1",
+      "172.20.72.1"
+    ],
+    "answer": 3,
+    "explanation": "A /21 uses 5 bits of the third octet, so blocks there are 8 wide; 77 falls in 72 to 79, so the network is 172.20.72.0 and the first host is 172.20.72.1."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Web and Security",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "What does a site gain by sending the Strict-Transport-Security (HSTS) header?",
+    "options": [
+      "The browser will use only HTTPS for that site for a set time",
+      "The site can be framed safely",
+      "Passwords are hashed in the browser",
+      "Cookies cannot be read by JavaScript"
+    ],
+    "answer": 0,
+    "explanation": "HSTS tells the browser to reach the site only over HTTPS for the given max-age, which blocks downgrade attacks to plain HTTP."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "SQL Queries",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A results website shows 15 rows a page using LIMIT 15 OFFSET k, with page 1 at OFFSET 0. What value of k shows page 7?",
+    "options": [
+      "105",
+      "90",
+      "7",
+      "75"
+    ],
+    "answer": 1,
+    "explanation": "Pages 1 to 6 take up 6 × 15 = 90 rows, so page 7 starts after skipping 90 rows: OFFSET 90."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Keys and Normal Forms",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In a hospital database, Patient.ward_id refers to Ward.id with ON DELETE SET NULL. A ward with 4 patients is deleted. What happens to those 4 patients?",
+    "options": [
+      "Their rows are deleted too",
+      "Their ward_id keeps the old value",
+      "The delete is refused",
+      "Their rows stay, with ward_id set to NULL"
+    ],
+    "answer": 3,
+    "explanation": "SET NULL keeps the child rows but clears the foreign key value, so the 4 patients remain with ward_id NULL."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Network Layers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Classic 10 Mbps Ethernet uses Manchester encoding, which puts a transition in the middle of every bit. What signal rate does it need?",
+    "options": [
+      "10 Mbaud",
+      "40 Mbaud",
+      "5 Mbaud",
+      "20 Mbaud"
+    ],
+    "answer": 3,
+    "explanation": "Manchester encoding uses two signal elements per bit, so 10 Mbps × 2 = 20 Mbaud."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Protocols and Ports",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "What is the difference in bytes between the minimum TCP header and the UDP header?",
+    "options": [
+      "12",
+      "8",
+      "20",
+      "14"
+    ],
+    "answer": 0,
+    "explanation": "The minimum TCP header is 20 bytes and the UDP header is 8 bytes, so 20 - 8 = 12."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "IP Addressing",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "An ISP divides a /16 block into equal /22 subnets. How many subnets does it get?",
+    "options": [
+      "64",
+      "128",
+      "32",
+      "1024"
+    ],
+    "answer": 0,
+    "explanation": "Going from /16 to /22 borrows 6 bits, giving 2^6 = 64 subnets."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Web and Security",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "What does the Secure flag on a cookie do?",
+    "options": [
+      "JavaScript cannot read the cookie",
+      "The cookie never expires",
+      "The cookie is sent only over HTTPS",
+      "The cookie is encrypted on disk"
+    ],
+    "answer": 2,
+    "explanation": "A Secure cookie is never sent over plain HTTP, so it cannot leak on an unencrypted connection; HttpOnly is the flag that hides it from JavaScript."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "SQL Queries",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A school wants to add a new column email to its existing Student table without losing any data. Which statement does this?",
+    "options": [
+      "ALTER TABLE",
+      "CREATE INDEX",
+      "INSERT INTO",
+      "UPDATE"
+    ],
+    "answer": 0,
+    "explanation": "ALTER TABLE changes the structure of an existing table, for example ALTER TABLE Student ADD email VARCHAR(100); UPDATE and INSERT only change rows."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Keys and Normal Forms",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A table uses an auto-increment number with no business meaning as its key instead of, say, a citizenship number. What is such a key called?",
+    "options": [
+      "Surrogate key",
+      "Natural key",
+      "Alternate key",
+      "Composite key"
+    ],
+    "answer": 0,
+    "explanation": "A surrogate key is generated by the system only to identify rows; a natural key such as a citizenship number comes from real-world data."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Network Layers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The IEEE 802 model splits the data link layer into two sublayers. Which are they?",
+    "options": [
+      "LLC and MAC",
+      "LLC and TCP",
+      "PHY and ARP",
+      "MAC and IP"
+    ],
+    "answer": 0,
+    "explanation": "The data link layer is divided into Logical Link Control (LLC) above and Media Access Control (MAC) below."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Protocols and Ports",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "An engineer copies a router's configuration to a server with TFTP. Which transport protocol and default port does TFTP use?",
+    "options": [
+      "UDP port 69",
+      "TCP port 21",
+      "UDP port 68",
+      "TCP port 69"
+    ],
+    "answer": 0,
+    "explanation": "TFTP is a simple file transfer protocol that runs over UDP on port 69."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "IP Addressing",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Which is the smallest single block that contains both 192.168.64.0/24 and 192.168.95.0/24?",
+    "options": [
+      "192.168.64.0/20",
+      "192.168.0.0/17",
+      "192.168.64.0/19",
+      "192.168.64.0/18"
+    ],
+    "answer": 2,
+    "explanation": "In binary, 64 is 01000000 and 95 is 01011111; they share the first 3 bits of the third octet, so 16 + 3 = 19 bits: 192.168.64.0/19 covers 64 to 95 exactly."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Web and Security",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A developer stores an API secret in Base64 \"to keep it safe\". Why does this give no protection?",
+    "options": [
+      "Base64 output is too short",
+      "Base64 can only hold numbers",
+      "Base64 is a one-way hash",
+      "Base64 is an encoding that anyone can reverse without a key"
+    ],
+    "answer": 3,
+    "explanation": "Base64 only changes the form of data into printable text; anyone can decode it, since no key is involved."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "SQL Queries",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Table A has 6 different values in column x and table B has 4 different values in column x; exactly 2 values appear in both. How many rows do SELECT x FROM A UNION ALL SELECT x FROM B and SELECT x FROM A UNION SELECT x FROM B return?",
+    "options": [
+      "10 and 8",
+      "10 and 10",
+      "8 and 6",
+      "8 and 10"
+    ],
+    "answer": 0,
+    "explanation": "UNION ALL keeps every row: 6 + 4 = 10. UNION removes duplicates, so the 2 shared values are counted once: 10 - 2 = 8."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Keys and Normal Forms",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Relation R(A, B, C) has the dependencies A → BC, B → C and A → B. Which set is a minimal (canonical) cover?",
+    "options": [
+      "{A → BC}",
+      "{A → B, B → C}",
+      "{A → B, A → C, B → C}",
+      "{B → C}"
+    ],
+    "answer": 1,
+    "explanation": "A → BC splits into A → B and A → C; A → C follows from A → B and B → C, so it is dropped, leaving A → B and B → C."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Network Layers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Stop-and-wait sends 1000-bit frames on a 1 Mbps link whose one-way propagation delay is 4.5 ms. Ignoring the acknowledgement's own sending time, what is the link utilisation?",
+    "options": [
+      "1%",
+      "11.1%",
+      "50%",
+      "10%"
+    ],
+    "answer": 3,
+    "explanation": "Sending a frame takes 1000 / 1,000,000 = 1 ms, then the sender waits 2 × 4.5 = 9 ms for the ACK; utilisation = 1 / (1 + 9) = 10%."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Protocols and Ports",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which ports do a DHCP server and a DHCP client use?",
+    "options": [
+      "Both use 67",
+      "Server 67, client 68",
+      "Server 68, client 67",
+      "Server 53, client 68"
+    ],
+    "answer": 1,
+    "explanation": "DHCP runs over UDP, with the server listening on port 67 and the client on port 68."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "IP Addressing",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Class D IPv4 addresses, used for multicast, have a first octet in which range?",
+    "options": [
+      "192 to 223",
+      "224 to 239",
+      "128 to 191",
+      "240 to 255"
+    ],
+    "answer": 1,
+    "explanation": "Class D addresses start with the bits 1110, which gives first octets 224 to 239."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Web and Security",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Base64 turns every 3 bytes into 4 characters. How many characters does a 30-byte value become?",
+    "options": [
+      "40",
+      "30",
+      "45",
+      "60"
+    ],
+    "answer": 0,
+    "explanation": "30 bytes make 30 / 3 = 10 groups, and each group gives 4 characters: 10 × 4 = 40."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "SQL Queries",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "An account starts with balance 5000. The statements run are: BEGIN; add 2000; SAVEPOINT s; subtract 3000; ROLLBACK TO s; subtract 500; COMMIT. What is the balance after COMMIT?",
+    "options": [
+      "3500",
+      "6500",
+      "4500",
+      "7000"
+    ],
+    "answer": 1,
+    "explanation": "ROLLBACK TO s undoes only the subtraction of 3000 made after the savepoint, so the balance is 5000 + 2000 - 500 = 6500."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Keys and Normal Forms",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Relation R(A, B, C) has only the dependency B → C. Which split into two tables is lossless?",
+    "options": [
+      "(A) and (B, C)",
+      "(A, C) and (B, C)",
+      "(A, B) and (A, C)",
+      "(A, B) and (B, C)"
+    ],
+    "answer": 3,
+    "explanation": "A split is lossless when the common attribute is a key of one part; B is common to (A, B) and (B, C), and B → C makes B the key of (B, C)."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Network Layers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A switch receives a frame whose destination MAC address is not yet in its MAC table. What does it do?",
+    "options": [
+      "Drops the frame",
+      "Asks the router for the address",
+      "Sends it back to the sender",
+      "Sends it out of every port except the one it came in on"
+    ],
+    "answer": 3,
+    "explanation": "An unknown destination is flooded to all other ports; when the reply comes back, the switch learns which port that MAC is on."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Protocols and Ports",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Three browser tabs on one PC are each connected to the same web server on port 443. Which value differs between the three connections and keeps them apart?",
+    "options": [
+      "The server's port",
+      "The server's IP address",
+      "The client's source port",
+      "The client's IP address"
+    ],
+    "answer": 2,
+    "explanation": "A connection is identified by source IP, source port, destination IP and destination port; only the source port chosen by the PC differs between the tabs."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "IP Addressing",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "An office has 200 PCs with private addresses but only one public IPv4 address from its ISP. Which technique lets all of them browse the internet at once?",
+    "options": [
+      "Subnetting the public address",
+      "Giving every PC the public address",
+      "PAT (NAT overload), which tells hosts apart by port number",
+      "Static NAT, one public address for each PC"
+    ],
+    "answer": 2,
+    "explanation": "Port Address Translation maps many private addresses to one public address, using different source ports to keep the connections apart."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Web and Security",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A SHA-256 hash is written as hexadecimal text. How many hex characters long is it?",
+    "options": [
+      "256",
+      "128",
+      "32",
+      "64"
+    ],
+    "answer": 3,
+    "explanation": "SHA-256 gives 256 bits, and each hex character stands for 4 bits: 256 / 4 = 64 characters."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "SQL Queries",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which LIKE pattern matches every name that ends with the letters 'ta', such as Sita and Gita?",
+    "options": [
+      "'ta%'",
+      "'%ta'",
+      "'%ta_'",
+      "'_ta'"
+    ],
+    "answer": 1,
+    "explanation": "% stands for any number of characters, so '%ta' means anything followed by 'ta' at the end; '_ta' would allow exactly one character before 'ta'."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Keys and Normal Forms",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A Citizen table has three candidate keys: citizenship_no, passport_no and national_id. How many of them can be made the primary key?",
+    "options": [
+      "Exactly one",
+      "Any two",
+      "All three",
+      "None, as they are all alternate keys"
+    ],
+    "answer": 0,
+    "explanation": "A table has only one primary key; one candidate key is chosen and the other two become alternate keys."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Network Layers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Laptops and a Wi-Fi access point share the same radio channel. Which access method do they use to share it?",
+    "options": [
+      "CSMA/CA",
+      "Polling by the router",
+      "Token passing",
+      "CSMA/CD"
+    ],
+    "answer": 0,
+    "explanation": "Wireless stations cannot detect collisions while sending, so Wi-Fi tries to avoid them with CSMA/CA; CSMA/CD was used on wired Ethernet."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Protocols and Ports",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "HTTP/3 carries web traffic over which transport?",
+    "options": [
+      "TCP with TLS",
+      "Raw IP with no transport",
+      "SCTP",
+      "QUIC, which runs over UDP"
+    ],
+    "answer": 3,
+    "explanation": "HTTP/3 is built on QUIC, a transport protocol that runs over UDP and includes TLS 1.3 encryption."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "IP Addressing",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A router access list uses the network 10.1.0.0 with wildcard mask 0.0.3.255. How many addresses does it match?",
+    "options": [
+      "768",
+      "256",
+      "4",
+      "1024"
+    ],
+    "answer": 3,
+    "explanation": "The wildcard leaves the last 2 bits of the third octet and all 8 bits of the fourth free: 2^10 = 1024 addresses, from 10.1.0.0 to 10.1.3.255."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Web and Security",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Before a cross-origin request with a custom header, the browser sends a CORS preflight request. Which HTTP method does the preflight use?",
+    "options": [
+      "GET",
+      "OPTIONS",
+      "CONNECT",
+      "HEAD"
+    ],
+    "answer": 1,
+    "explanation": "The preflight is an OPTIONS request asking the server which origins, methods and headers it allows."
+  }
+]

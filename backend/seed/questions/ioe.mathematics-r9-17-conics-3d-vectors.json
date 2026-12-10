@@ -1,0 +1,1442 @@
+[
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The line $y = 2x + k$ touches the parabola $y^2 = 16x$. The value of $k$ is",
+    "options": [
+      "$2$",
+      "$\\frac{1}{2}$",
+      "$4$",
+      "$8$"
+    ],
+    "answer": 0,
+    "explanation": "For $y^2 = 4ax$ the line $y = mx + c$ is a tangent when $c = \\frac{a}{m}$. Here $a = 4$, $m = 2$, so $k = \\frac{4}{2} = 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For how many real values of $m$ is the line $y = mx - 2$ a normal to the parabola $y^2 = 4x$?",
+    "options": [
+      "$0$",
+      "$2$",
+      "$1$",
+      "$3$"
+    ],
+    "answer": 2,
+    "explanation": "The normal of slope $m$ to $y^2 = 4x$ is $y = mx - 2m - m^3$, so $m^3 + 2m - 2 = 0$. Its derivative $3m^2 + 2$ is always positive, so the cubic has exactly one real root."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Three distinct normals can be drawn to the parabola $y^2 = 8x$ from the point $(h, 0)$ exactly when",
+    "options": [
+      "$h > 2$",
+      "$h < 4$",
+      "$h > 8$",
+      "$h > 4$"
+    ],
+    "answer": 3,
+    "explanation": "A normal $y = mx - 4m - 2m^3$ passes through $(h, 0)$ when $m = 0$ or $m^2 = \\frac{h - 4}{2}$. Two more real slopes need $h - 4 > 0$, i.e. $h > 4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The point $(a, a)$ lies strictly inside the parabola $y^2 = 4x$ (on the side of its focus) for",
+    "options": [
+      "$a < 0$ or $a > 4$",
+      "$0 < a < 2$",
+      "$0 < a < 4$",
+      "$a > 4$"
+    ],
+    "answer": 2,
+    "explanation": "Inside means $y^2 - 4x < 0$, so $a^2 - 4a < 0$, i.e. $a(a - 4) < 0$, giving $0 < a < 4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The equation $x^2 + 4y^2 - 2x + 16y + \\lambda = 0$ represents a real ellipse when",
+    "options": [
+      "$\\lambda < 1$",
+      "$\\lambda < 15$",
+      "$\\lambda < 17$",
+      "$\\lambda > 17$"
+    ],
+    "answer": 2,
+    "explanation": "Completing squares gives $(x - 1)^2 + 4(y + 2)^2 = 17 - \\lambda$. This is a real ellipse only when $17 - \\lambda > 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The equation $\\frac{x^2}{9 - k} + \\frac{y^2}{k - 3} = 1$ represents an ellipse that is not a circle when",
+    "options": [
+      "$3 < k < 9$ and $k \\ne 6$",
+      "$k < 9$",
+      "$3 < k < 9$",
+      "$k > 3$"
+    ],
+    "answer": 0,
+    "explanation": "Both denominators must be positive, so $3 < k < 9$. They are equal (a circle) when $9 - k = k - 3$, i.e. $k = 6$, which must be left out."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The equation $\\frac{x^2}{10 - k} + \\frac{y^2}{4 - k} = 1$ represents a hyperbola when",
+    "options": [
+      "$k > 10$",
+      "$k < 10$",
+      "$k < 4$",
+      "$4 < k < 10$"
+    ],
+    "answer": 3,
+    "explanation": "A hyperbola needs the two denominators to have opposite signs: $(10 - k)(4 - k) < 0$, which holds for $4 < k < 10$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For every $k$ with $0 < k < 12$, the foci of the hyperbola $\\frac{x^2}{k} - \\frac{y^2}{12 - k} = 1$ are at",
+    "options": [
+      "$(\\pm 2\\sqrt{3}, 0)$",
+      "$(0, \\pm 2\\sqrt{3})$",
+      "$(\\pm\\sqrt{k}, 0)$",
+      "$(\\pm\\sqrt{12 - 2k}, 0)$"
+    ],
+    "answer": 0,
+    "explanation": "Here $c^2 = a^2 + b^2 = k + (12 - k) = 12$ whatever $k$ is, so the foci stay at $(\\pm 2\\sqrt{3}, 0)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The straight line $x + 2y = k$ has no point in common with the ellipse $\\frac{x^2}{4} + \\frac{y^2}{3} = 1$ exactly when",
+    "options": [
+      "$|k| > 16$",
+      "$|k| < 4$",
+      "$|k| > 4$",
+      "$|k| > 2$"
+    ],
+    "answer": 2,
+    "explanation": "The line $lx + my = n$ touches $\\frac{x^2}{a^2} + \\frac{y^2}{b^2} = 1$ when $n^2 = a^2l^2 + b^2m^2 = 4 + 12 = 16$. It misses the ellipse when $k^2 > 16$, i.e. $|k| > 4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A tangent of slope $3$ can be drawn to the hyperbola $\\frac{x^2}{4} - \\frac{y^2}{k} = 1$, where $k > 0$, exactly when",
+    "options": [
+      "$0 < k < 6$",
+      "$0 < k < 36$",
+      "$k > 9$",
+      "$k > 36$"
+    ],
+    "answer": 1,
+    "explanation": "The tangent $y = 3x + c$ needs $c^2 = 4 \\cdot 9 - k > 0$ (with $c = 0$ the line is an asymptote, not a tangent), so $k < 36$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The line $y = 2x + c$ cuts the ellipse $\\frac{x^2}{2} + y^2 = 1$ at two distinct points exactly when",
+    "options": [
+      "$|c| < 9$",
+      "$|c| > 3$",
+      "$|c| < 3$",
+      "$|c| < \\sqrt{5}$"
+    ],
+    "answer": 2,
+    "explanation": "Two distinct points need $c^2 < a^2m^2 + b^2 = 2(4) + 1 = 9$, so $|c| < 3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A line $y = mx$ through the centre meets the hyperbola $\\frac{x^2}{16} - \\frac{y^2}{9} = 1$ in real points exactly when",
+    "options": [
+      "$|m| > \\frac{4}{3}$",
+      "$|m| > \\frac{3}{4}$",
+      "$|m| < \\frac{4}{3}$",
+      "$|m| < \\frac{3}{4}$"
+    ],
+    "answer": 3,
+    "explanation": "Substituting gives $x^2\\left(\\frac{1}{16} - \\frac{m^2}{9}\\right) = 1$, which has real roots only when $\\frac{m^2}{9} < \\frac{1}{16}$, i.e. $|m| < \\frac{3}{4}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The hyperbola $\\frac{x^2}{k} - \\frac{y^2}{9} = 1$ has eccentricity $\\frac{5}{4}$. The value of $k$ is",
+    "options": [
+      "$4$",
+      "$16$",
+      "$25$",
+      "$9$"
+    ],
+    "answer": 1,
+    "explanation": "$e^2 = 1 + \\frac{9}{k} = \\frac{25}{16}$, so $\\frac{9}{k} = \\frac{9}{16}$ and $k = 16$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The hyperbola $\\frac{x^2}{k + 3} - \\frac{y^2}{2k - 1} = 1$ is rectangular. The value of $k$ is",
+    "options": [
+      "$2$",
+      "$3$",
+      "$4$",
+      "$-4$"
+    ],
+    "answer": 2,
+    "explanation": "A rectangular hyperbola has $a^2 = b^2$: $k + 3 = 2k - 1$ gives $k = 4$, and both denominators are then $7 > 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The curve $x^2 + ky^2 = 4$ is an ellipse whose foci lie on the $y$-axis exactly when",
+    "options": [
+      "$k > 0$",
+      "$k < 0$",
+      "$0 < k < 1$",
+      "$k > 1$"
+    ],
+    "answer": 2,
+    "explanation": "Written as $\\frac{x^2}{4} + \\frac{y^2}{4/k} = 1$, it is an ellipse for $k > 0$, and its major axis is along the $y$-axis when $\\frac{4}{k} > 4$, i.e. $k < 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The vertex of the parabola $y = x^2 - 2kx + k + 6$ lies on the $x$-axis. The values of $k$ are",
+    "options": [
+      "$6$ or $-1$",
+      "$-3$ or $2$",
+      "$3$ or $-2$",
+      "$2$ or $3$"
+    ],
+    "answer": 2,
+    "explanation": "The vertex is on the $x$-axis when the quadratic has equal roots: $4k^2 - 4(k + 6) = 0$, i.e. $k^2 - k - 6 = 0$, so $k = 3$ or $-2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The parabola $y^2 = 2kx$ passes through the point $(2, 6)$. The length of its latus rectum is",
+    "options": [
+      "$9$",
+      "$18$",
+      "$36$",
+      "$4.5$"
+    ],
+    "answer": 1,
+    "explanation": "$36 = 2k(2)$ gives $k = 9$, so the parabola is $y^2 = 18x$ and its latus rectum is $18$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A focal chord of the parabola $y^2 = 16x$ has one end at $(16, 16)$ and the other at $(k, -4)$. The value of $k$ is",
+    "options": [
+      "$\\frac{1}{4}$",
+      "$2$",
+      "$1$",
+      "$4$"
+    ],
+    "answer": 2,
+    "explanation": "Points are $(4t^2, 8t)$; $(16, 16)$ has $t = 2$. The ends of a focal chord satisfy $t_1t_2 = -1$, so $t_2 = -\\frac{1}{2}$, giving $(1, -4)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The point $(3, k)$ lies outside the ellipse $4x^2 + 9y^2 = 72$ exactly when",
+    "options": [
+      "$|k| > 2$",
+      "$|k| > \\sqrt{2}$",
+      "$|k| < 2$",
+      "$|k| > 4$"
+    ],
+    "answer": 0,
+    "explanation": "Outside means $4(9) + 9k^2 > 72$, so $9k^2 > 36$, $k^2 > 4$ and $|k| > 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The vertical line $x = k$ meets the hyperbola $\\frac{x^2}{9} - \\frac{y^2}{4} = 1$ at real points exactly when",
+    "options": [
+      "$k$ is any real number",
+      "$|k| \\ge 3$",
+      "$|k| \\ge 2$",
+      "$|k| \\le 3$"
+    ],
+    "answer": 1,
+    "explanation": "On the line, $\\frac{y^2}{4} = \\frac{k^2}{9} - 1$, which is real only when $k^2 \\ge 9$, i.e. $|k| \\ge 3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The ellipse $\\frac{x^2}{k^2} + \\frac{y^2}{16} = 1$ with $k > 4$ has eccentricity $\\frac{3}{5}$. The value of $k$ is",
+    "options": [
+      "$3$",
+      "$5$",
+      "$\\frac{25}{4}$",
+      "$4$"
+    ],
+    "answer": 1,
+    "explanation": "$b^2 = a^2(1 - e^2)$ gives $16 = k^2 \\cdot \\frac{16}{25}$, so $k^2 = 25$ and $k = 5$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The point $(4, 3)$ lies on the director circle of the ellipse $\\frac{x^2}{k} + \\frac{y^2}{9} = 1$. The value of $k$ is",
+    "options": [
+      "$25$",
+      "$34$",
+      "$7$",
+      "$16$"
+    ],
+    "answer": 3,
+    "explanation": "The director circle is $x^2 + y^2 = k + 9$. Putting in $(4, 3)$: $25 = k + 9$, so $k = 16$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Two perpendicular tangents can be drawn to the hyperbola $\\frac{x^2}{16} - \\frac{y^2}{b^2} = 1$ from some point of the plane exactly when",
+    "options": [
+      "$0 < b < 4$",
+      "$b > 4$",
+      "$0 < b < 16$",
+      "$b = 4$"
+    ],
+    "answer": 0,
+    "explanation": "Such points lie on the director circle $x^2 + y^2 = 16 - b^2$, which is a real circle only when $16 - b^2 > 0$, i.e. $0 < b < 4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The two tangents drawn from the point $(k, 5)$ to the parabola $y^2 = 12x$ are at right angles. The value of $k$ is",
+    "options": [
+      "$0$",
+      "$3$",
+      "$-3$",
+      "$-5$"
+    ],
+    "answer": 2,
+    "explanation": "Perpendicular tangents to a parabola meet on its directrix. For $y^2 = 12x$, $a = 3$ and the directrix is $x = -3$, so $k = -3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two distinct tangents can be drawn from the point $(k, 6)$ to the parabola $y^2 = 9x$ exactly when",
+    "options": [
+      "$k < 6$",
+      "$k < 4$",
+      "$k < \\frac{2}{3}$",
+      "$k > 4$"
+    ],
+    "answer": 1,
+    "explanation": "The point must lie outside the parabola: $6^2 - 9k > 0$, so $k < 4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The line $y = kx - 1$ touches the parabola $x^2 = 4y$ for",
+    "options": [
+      "$k = \\pm 2$",
+      "$k = 0$",
+      "$k = \\pm 1$",
+      "$k = \\pm\\frac{1}{2}$"
+    ],
+    "answer": 2,
+    "explanation": "Substituting gives $x^2 - 4kx + 4 = 0$. A tangent needs a zero discriminant: $16k^2 - 16 = 0$, so $k = \\pm 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The angle between the asymptotes of $\\frac{x^2}{k} - \\frac{y^2}{3} = 1$ that contains the hyperbola is $60^\\circ$. The value of $k$ is",
+    "options": [
+      "$9$",
+      "$27$",
+      "$3$",
+      "$1$"
+    ],
+    "answer": 0,
+    "explanation": "The asymptotes $y = \\pm\\frac{b}{a}x$ make an angle $2\\tan^{-1}\\frac{b}{a}$ containing the curve. So $\\frac{b}{a} = \\tan 30^\\circ = \\frac{1}{\\sqrt{3}}$, giving $\\frac{3}{k} = \\frac{1}{3}$ and $k = 9$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The parabola $(y - 2)^2 = k(x + 1)$ has its focus at $(2, 2)$. The value of $k$ is",
+    "options": [
+      "$4$",
+      "$3$",
+      "$8$",
+      "$12$"
+    ],
+    "answer": 3,
+    "explanation": "The vertex is $(-1, 2)$ and $4a = k$, so the focus is $\\left(-1 + \\frac{k}{4}, 2\\right)$. Then $-1 + \\frac{k}{4} = 2$ gives $k = 12$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The latus rectum of the ellipse $\\frac{x^2}{k} + \\frac{y^2}{9} = 1$, where $k > 9$, has length $4$. The value of $k$ is",
+    "options": [
+      "$\\frac{81}{4}$",
+      "$\\frac{81}{16}$",
+      "$18$",
+      "$\\frac{9}{2}$"
+    ],
+    "answer": 0,
+    "explanation": "With $a^2 = k$ and $b^2 = 9$, the latus rectum is $\\frac{2b^2}{a} = \\frac{18}{\\sqrt{k}} = 4$, so $\\sqrt{k} = \\frac{9}{2}$ and $k = \\frac{81}{4}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The equation $(k - 2)x^2 + (5 - k)y^2 = 1$ represents a circle when $k$ equals",
+    "options": [
+      "$5$",
+      "$\\frac{7}{2}$",
+      "$2$",
+      "$3$"
+    ],
+    "answer": 1,
+    "explanation": "A circle needs equal positive coefficients: $k - 2 = 5 - k$ gives $k = \\frac{7}{2}$, and both are then $\\frac{3}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The difference of the focal distances of every point on the hyperbola $\\frac{x^2}{k} - \\frac{y^2}{16} = 1$ is $6$. The value of $k$ is",
+    "options": [
+      "$3$",
+      "$36$",
+      "$9$",
+      "$6$"
+    ],
+    "answer": 2,
+    "explanation": "The difference of focal distances is $2a$, so $2a = 6$, $a = 3$ and $k = a^2 = 9$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For $0 < k < 4$, the sum of the focal distances of every point on the ellipse $4x^2 + ky^2 = 36$ is $8$. The value of $k$ is",
+    "options": [
+      "$\\frac{3}{2}$",
+      "$\\frac{9}{16}$",
+      "$\\frac{9}{4}$",
+      "$\\frac{4}{9}$"
+    ],
+    "answer": 2,
+    "explanation": "The ellipse is $\\frac{x^2}{9} + \\frac{y^2}{36/k} = 1$ with $\\frac{36}{k} > 9$, so the major semi-axis is $\\frac{6}{\\sqrt{k}}$. Then $\\frac{12}{\\sqrt{k}} = 8$ gives $k = \\frac{9}{4}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "3D Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "If $\\frac{1}{2}, \\frac{1}{\\sqrt{2}}, k$ are the direction cosines of a line, the possible values of $k$ are",
+    "options": [
+      "$\\pm\\frac{1}{\\sqrt{2}}$",
+      "$\\pm\\frac{1}{4}$",
+      "$\\pm\\frac{1}{2}$",
+      "$\\pm\\frac{\\sqrt{3}}{2}$"
+    ],
+    "answer": 2,
+    "explanation": "$l^2 + m^2 + n^2 = 1$ gives $\\frac{1}{4} + \\frac{1}{2} + k^2 = 1$, so $k^2 = \\frac{1}{4}$ and $k = \\pm\\frac{1}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "3D Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A line makes equal angles $\\theta$ with the $x$- and $y$-axes and an angle of $60^\\circ$ with the $z$-axis. Then $\\cos\\theta$ is",
+    "options": [
+      "$\\pm\\frac{3}{8}$",
+      "$\\pm\\frac{\\sqrt{6}}{4}$",
+      "$\\pm\\frac{\\sqrt{3}}{4}$",
+      "$\\pm\\frac{1}{2}$"
+    ],
+    "answer": 1,
+    "explanation": "$2\\cos^2\\theta + \\cos^2 60^\\circ = 1$ gives $\\cos^2\\theta = \\frac{3}{8}$, so $\\cos\\theta = \\pm\\sqrt{\\frac{3}{8}} = \\pm\\frac{\\sqrt{6}}{4}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "3D Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The line through $(1, 2, 3)$ and $(4, k, 5)$ is perpendicular to a line with direction ratios $2, 3, -6$. The value of $k$ is",
+    "options": [
+      "$2$",
+      "$-4$",
+      "$6$",
+      "$4$"
+    ],
+    "answer": 3,
+    "explanation": "The first line has direction ratios $3, k - 2, 2$. Perpendicularity gives $6 + 3(k - 2) - 12 = 0$, so $k = 4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "3D Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The lines $\\frac{x - 1}{2} = \\frac{y + 3}{k} = \\frac{z}{6}$ and $\\frac{x}{1} = \\frac{y - 2}{-2} = \\frac{z + 1}{3}$ are parallel. The value of $k$ is",
+    "options": [
+      "$\\frac{2}{3}$",
+      "$-4$",
+      "$4$",
+      "$-2$"
+    ],
+    "answer": 1,
+    "explanation": "The direction ratios must be proportional: $\\frac{2}{1} = \\frac{k}{-2} = \\frac{6}{3} = 2$, so $k = -4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "3D Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The distance between $(1, 2, 3)$ and $(k, 0, 5)$ is $3$ units. The possible values of $k$ are",
+    "options": [
+      "$-1$ or $3$",
+      "$2$ only",
+      "$1$ only",
+      "$0$ or $2$"
+    ],
+    "answer": 3,
+    "explanation": "$(k - 1)^2 + 4 + 4 = 9$ gives $(k - 1)^2 = 1$, so $k = 0$ or $2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "3D Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "One line passes through the origin with direction ratios $1, 2, 3$; another passes through $(1, 2, 3)$ with direction ratios $k, -1, 2$. The two lines have a common point for",
+    "options": [
+      "no real $k$",
+      "$k = \\frac{1}{2}$ only",
+      "$k = 0$ only",
+      "every real $k$"
+    ],
+    "answer": 3,
+    "explanation": "The point $(1, 2, 3)$ lies on the first line (parameter $1$) and on the second for every $k$, and $(k, -1, 2)$ is never parallel to $(1, 2, 3)$, so the lines always meet there."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "3D Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The planes $x + ky + 3z = 2$ and $2x + 4y + 6z = 9$ are parallel. The value of $k$ is",
+    "options": [
+      "$2$",
+      "$4$",
+      "$8$",
+      "$\\frac{1}{2}$"
+    ],
+    "answer": 0,
+    "explanation": "Parallel planes have proportional normals: $\\frac{1}{2} = \\frac{k}{4} = \\frac{3}{6}$, so $k = 2$; the constants $2$ and $\\frac{9}{2}$ differ, so the planes are distinct."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "3D Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The planes $x + 2y - 2z = 3$ and $2x + 4y - 4z = k$ are $1$ unit apart. The possible values of $k$ are",
+    "options": [
+      "$0$ or $6$",
+      "$-3$ or $9$",
+      "$12$ only",
+      "$0$ or $12$"
+    ],
+    "answer": 3,
+    "explanation": "The second plane is $x + 2y - 2z = \\frac{k}{2}$, so the distance is $\\frac{|k/2 - 3|}{3} = 1$. Then $\\frac{k}{2} = 6$ or $0$, i.e. $k = 12$ or $0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "3D Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The line through the origin with direction ratios $1, k, 2$ never meets the plane $2x - y + z = 5$. The value of $k$ is",
+    "options": [
+      "$-4$",
+      "$5$",
+      "$4$",
+      "$2$"
+    ],
+    "answer": 2,
+    "explanation": "The line misses the plane only if it is parallel to it: $2 - k + 2 = 0$, so $k = 4$. The origin is not on the plane, so the line is not inside it."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "3D Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The line $\\frac{x}{k} = \\frac{y}{4} = \\frac{z}{-6}$ is perpendicular to the plane $3x + 2y - 3z = 4$. The value of $k$ is",
+    "options": [
+      "$2$",
+      "$6$",
+      "$-6$",
+      "$3$"
+    ],
+    "answer": 1,
+    "explanation": "The direction $(k, 4, -6)$ must be parallel to the normal $(3, 2, -3)$; the ratio is $2$, so $k = 6$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "3D Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The point $(1, k, 2)$ is at a distance of $3$ units from the plane $2x - y + 2z + 1 = 0$. The values of $k$ are",
+    "options": [
+      "$-2$ only",
+      "$-2$ or $16$",
+      "$4$ or $10$",
+      "$2$ or $-16$"
+    ],
+    "answer": 1,
+    "explanation": "Distance $= \\frac{|2 - k + 4 + 1|}{\\sqrt{4 + 1 + 4}} = \\frac{|7 - k|}{3} = 3$, so $7 - k = \\pm 9$ and $k = -2$ or $16$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "3D Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The points $(1, 2, k)$ and $(-1, 0, 3)$ lie on opposite sides of the plane $x + y + z = 4$ exactly when",
+    "options": [
+      "$k > 1$",
+      "$k > 4$",
+      "$k < -2$",
+      "$k < 1$"
+    ],
+    "answer": 0,
+    "explanation": "Putting the points in $x + y + z - 4$ gives $k - 1$ and $-2$. Opposite sides need opposite signs, so $k - 1 > 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "3D Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The point $(k, k, k)$ lies in the plane through $(1, 0, 0)$, $(0, 1, 0)$ and $(0, 0, 1)$. The value of $k$ is",
+    "options": [
+      "$\\frac{1}{3}$",
+      "$1$",
+      "$3$",
+      "$0$"
+    ],
+    "answer": 0,
+    "explanation": "The plane through the three unit points is $x + y + z = 1$, so $3k = 1$ and $k = \\frac{1}{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "3D Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A line with direction ratios $1, 1, k$ makes an angle of $30^\\circ$ with the $xy$-plane. The values of $k$ are",
+    "options": [
+      "$\\pm\\frac{1}{\\sqrt{3}}$",
+      "$\\pm\\sqrt{3}$",
+      "$\\pm\\sqrt{2}$",
+      "$\\pm\\frac{\\sqrt{6}}{3}$"
+    ],
+    "answer": 3,
+    "explanation": "With the normal $(0, 0, 1)$, $\\sin 30^\\circ = \\frac{|k|}{\\sqrt{2 + k^2}}$. Then $4k^2 = 2 + k^2$, so $k^2 = \\frac{2}{3}$ and $k = \\pm\\frac{\\sqrt{6}}{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "3D Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Lines with direction ratios $1, 1, 0$ and $1, 0, k$ are inclined at $60^\\circ$. The values of $k$ are",
+    "options": [
+      "$\\pm\\sqrt{3}$",
+      "$0$",
+      "$\\pm 2$",
+      "$\\pm 1$"
+    ],
+    "answer": 3,
+    "explanation": "$\\cos 60^\\circ = \\frac{1}{\\sqrt{2}\\sqrt{1 + k^2}} = \\frac{1}{2}$, so $2(1 + k^2) = 4$ and $k = \\pm 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "3D Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The equation $x^2 + y^2 + z^2 - 2x + 4y - 6z + k = 0$ represents a real sphere of positive radius exactly when",
+    "options": [
+      "$k < 14$",
+      "$k < 36$",
+      "$k < -14$",
+      "$k > 14$"
+    ],
+    "answer": 0,
+    "explanation": "The centre is $(1, -2, 3)$ and $r^2 = 1 + 4 + 9 - k = 14 - k$, which must be positive."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "3D Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The line $\\frac{x - 1}{2} = \\frac{y + 2}{-1} = \\frac{z - k}{3}$ crosses the $xy$-plane at a point with $x = 5$. The value of $k$ is",
+    "options": [
+      "$6$",
+      "$2$",
+      "$-3$",
+      "$-6$"
+    ],
+    "answer": 3,
+    "explanation": "$x = 1 + 2t = 5$ gives $t = 2$, and then $z = k + 6$. On the $xy$-plane $z = 0$, so $k = -6$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "3D Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The plane $\\frac{x}{2} + \\frac{y}{k} + \\frac{z}{4} = 1$ passes through $(1, 1, 1)$. The value of $k$ is",
+    "options": [
+      "$4$",
+      "$-4$",
+      "$\\frac{1}{4}$",
+      "$2$"
+    ],
+    "answer": 0,
+    "explanation": "$\\frac{1}{2} + \\frac{1}{k} + \\frac{1}{4} = 1$ gives $\\frac{1}{k} = \\frac{1}{4}$, so $k = 4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "3D Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The projection of the segment from the origin to $(k, 2, 2)$ on a line with direction cosines $\\frac{2}{3}, \\frac{1}{3}, \\frac{2}{3}$ is $4$. The value of $k$ is",
+    "options": [
+      "$6$",
+      "$1$",
+      "$3$",
+      "$4$"
+    ],
+    "answer": 2,
+    "explanation": "The projection is $\\frac{2k + 2 + 4}{3} = 4$, so $2k = 6$ and $k = 3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "3D Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The $xy$-plane divides the segment joining $(2, 4, k)$ and $(5, -1, 6)$ internally in the ratio $1 : 3$. The value of $k$ is",
+    "options": [
+      "$-6$",
+      "$2$",
+      "$-18$",
+      "$-2$"
+    ],
+    "answer": 3,
+    "explanation": "The dividing point has $z = \\frac{1(6) + 3k}{1 + 3}$, which is $0$ on the $xy$-plane. So $3k = -6$ and $k = -2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "3D Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The plane $2x + ky - z = 4$ contains the whole line $\\frac{x - 2}{1} = \\frac{y}{3} = \\frac{z}{5}$. The value of $k$ is",
+    "options": [
+      "$3$",
+      "$-1$",
+      "$\\frac{5}{3}$",
+      "$1$"
+    ],
+    "answer": 3,
+    "explanation": "The point $(2, 0, 0)$ lies on the plane ($4 = 4$). The direction must be perpendicular to the normal: $2 + 3k - 5 = 0$, so $k = 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "3D Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The plane through $(2, 3, k)$ cuts off an intercept of $6$ on each of the three axes. The value of $k$ is",
+    "options": [
+      "$6$",
+      "$5$",
+      "$-1$",
+      "$1$"
+    ],
+    "answer": 3,
+    "explanation": "The plane is $x + y + z = 6$, so $2 + 3 + k = 6$ and $k = 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "3D Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The planes $2x - y + z = 4$ and $x + y + kz = 2$ are inclined at $60^\\circ$. The value of $k$ is",
+    "options": [
+      "$2$",
+      "$4$",
+      "$-2$",
+      "$1$"
+    ],
+    "answer": 0,
+    "explanation": "$\\cos 60^\\circ = \\frac{|2 - 1 + k|}{\\sqrt{6}\\sqrt{2 + k^2}}$ gives $4(1 + k)^2 = 6(2 + k^2)$, i.e. $k^2 - 4k + 4 = 0$, so $k = 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "3D Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A line has direction ratios $k, 2, 2k$ with $k > 0$, and its direction cosine along the $x$-axis is $\\frac{1}{3}$. The value of $k$ is",
+    "options": [
+      "$\\frac{1}{3}$",
+      "$1$",
+      "$2$",
+      "$3$"
+    ],
+    "answer": 1,
+    "explanation": "$\\frac{k}{\\sqrt{k^2 + 4 + 4k^2}} = \\frac{1}{3}$ gives $9k^2 = 5k^2 + 4$, so $k^2 = 1$ and $k = 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "3D Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The centroid of the triangle with vertices $(1, k, 3)$, $(2, 4, -1)$ and $(k, 1, 1)$ lies on the plane $x + y + z = 7$. The value of $k$ is",
+    "options": [
+      "$3$",
+      "$10$",
+      "$7$",
+      "$5$"
+    ],
+    "answer": 3,
+    "explanation": "The coordinates of the centroid add to $\\frac{(3 + k) + (5 + k) + 3}{3} = \\frac{11 + 2k}{3} = 7$, so $k = 5$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "3D Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The plane $3x + ky + (k - 2)z = 0$ contains the $z$-axis. The value of $k$ is",
+    "options": [
+      "$3$",
+      "$0$",
+      "$2$",
+      "$-3$"
+    ],
+    "answer": 2,
+    "explanation": "Every point $(0, 0, t)$ must satisfy the equation, so $(k - 2)t = 0$ for all $t$, giving $k = 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "3D Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The foot of the perpendicular from the origin to a plane is $(1, 2, k)$, and the plane passes through $(9, 0, 0)$. All possible values of $k$ are",
+    "options": [
+      "$2$ only",
+      "$\\pm 1$",
+      "$\\pm 2$",
+      "$\\pm 4$"
+    ],
+    "answer": 2,
+    "explanation": "The plane is $x + 2y + kz = 1 + 4 + k^2$. Putting in $(9, 0, 0)$: $9 = 5 + k^2$, so $k = \\pm 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "3D Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The point $(k, 3, 4)$ is at a distance of $5$ units from the $x$-axis for",
+    "options": [
+      "no real $k$",
+      "$k = 0$ only",
+      "every real $k$",
+      "$k = \\pm 5$ only"
+    ],
+    "answer": 2,
+    "explanation": "The distance of $(x, y, z)$ from the $x$-axis is $\\sqrt{y^2 + z^2} = \\sqrt{9 + 16} = 5$, which does not depend on $k$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "3D Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A straight line starts at $(1, k, -1)$, runs in the direction with ratios $3, 2, -1$, and reaches the point $(7, 5, -3)$. Then $k$ is",
+    "options": [
+      "$-1$",
+      "$3$",
+      "$1$",
+      "$9$"
+    ],
+    "answer": 2,
+    "explanation": "Points of the line are $(1 + 3t, k + 2t, -1 - t)$. The $x$ and $z$ values give $t = 2$, so $k + 4 = 5$ and $k = 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The vector $\\lambda\\hat{i} + 2\\hat{j} - \\hat{k}$ is perpendicular to the segment joining $(1, 0, 2)$ and $(3, 1, -1)$. The value of $\\lambda$ is",
+    "options": [
+      "$\\frac{5}{2}$",
+      "$\\frac{1}{2}$",
+      "$-\\frac{1}{2}$",
+      "$-\\frac{5}{2}$"
+    ],
+    "answer": 3,
+    "explanation": "The segment has direction $2\\hat{i} + \\hat{j} - 3\\hat{k}$. The dot product $2\\lambda + 2 + 3 = 0$ gives $\\lambda = -\\frac{5}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The vector $\\lambda\\hat{i} + 4\\hat{j} - 2\\hat{k}$ is parallel to $3\\hat{i} - 6\\hat{j} + 3\\hat{k}$. The value of $\\lambda$ is",
+    "options": [
+      "$-\\frac{9}{2}$",
+      "$\\frac{9}{2}$",
+      "$-2$",
+      "$2$"
+    ],
+    "answer": 2,
+    "explanation": "The ratio of the $j$ and $k$ components is $\\frac{4}{-6} = \\frac{-2}{3} = -\\frac{2}{3}$, so $\\lambda = 3 \\times \\left(-\\frac{2}{3}\\right) = -2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "$\\lambda(2\\hat{i} - \\hat{j} + 2\\hat{k})$ is a unit vector. The values of $\\lambda$ are",
+    "options": [
+      "$\\pm 3$",
+      "$\\pm\\frac{1}{3}$",
+      "$\\pm\\frac{1}{\\sqrt{3}}$",
+      "$\\pm\\frac{1}{9}$"
+    ],
+    "answer": 1,
+    "explanation": "$|\\lambda|\\sqrt{4 + 1 + 4} = 3|\\lambda| = 1$, so $\\lambda = \\pm\\frac{1}{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The vectors $2\\hat{i} - \\hat{j} + \\lambda\\hat{k}$, $\\hat{i} + 3\\hat{j}$ and $4\\hat{i} + 5\\hat{j} + 2\\hat{k}$ lie in one plane. The value of $\\lambda$ is",
+    "options": [
+      "$7$",
+      "$14$",
+      "$-2$",
+      "$2$"
+    ],
+    "answer": 3,
+    "explanation": "The scalar triple product is $2(6 - 0) + 1(2 - 0) + \\lambda(5 - 12) = 14 - 7\\lambda$, which is zero for $\\lambda = 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For $\\vec{a} = \\hat{i} + 2\\hat{j} - \\hat{k}$ and $\\vec{b} = 3\\hat{i} + \\lambda\\hat{j} + \\hat{k}$, $|\\vec{a} + \\vec{b}| = |\\vec{a} - \\vec{b}|$. The value of $\\lambda$ is",
+    "options": [
+      "$2$",
+      "$-2$",
+      "$-1$",
+      "$1$"
+    ],
+    "answer": 2,
+    "explanation": "Squaring, $|\\vec{a} + \\vec{b}|^2 - |\\vec{a} - \\vec{b}|^2 = 4\\,\\vec{a}\\cdot\\vec{b} = 0$. So $3 + 2\\lambda - 1 = 0$ and $\\lambda = -1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The angle between $\\lambda\\hat{i} - 2\\hat{j} + \\hat{k}$ and $2\\hat{i} + \\lambda\\hat{j} - 4\\hat{k}$ is obtuse for",
+    "options": [
+      "$\\lambda < 0$ only",
+      "every real $\\lambda$",
+      "$\\lambda > 2$ only",
+      "no real $\\lambda$"
+    ],
+    "answer": 1,
+    "explanation": "The dot product is $2\\lambda - 2\\lambda - 4 = -4 < 0$ whatever $\\lambda$ is, and the vectors are never opposite, so the angle is always obtuse."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The angle between $\\vec{a} = k\\hat{i} - 3\\hat{j} + 2\\hat{k}$ and $\\vec{b} = k\\hat{i} + k\\hat{j} + \\hat{k}$ is acute exactly when",
+    "options": [
+      "$k < -2$ or $k > -1$",
+      "$1 < k < 2$",
+      "$k > 2$",
+      "$k < 1$ or $k > 2$"
+    ],
+    "answer": 3,
+    "explanation": "Acute needs $\\vec{a}\\cdot\\vec{b} = k^2 - 3k + 2 = (k - 1)(k - 2) > 0$, so $k < 1$ or $k > 2$; the vectors are never parallel, so no value is lost."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "$\\vec{a}$ and $\\vec{b}$ are unit vectors with $\\vec{a}\\cdot\\vec{b} = \\lambda$ and $|\\vec{a} + 2\\vec{b}| = \\sqrt{7}$. The value of $\\lambda$ is",
+    "options": [
+      "$\\frac{1}{2}$",
+      "$1$",
+      "$-\\frac{1}{2}$",
+      "$\\frac{1}{4}$"
+    ],
+    "answer": 0,
+    "explanation": "$|\\vec{a} + 2\\vec{b}|^2 = 1 + 4 + 4\\lambda = 7$, so $\\lambda = \\frac{1}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The parallelogram with adjacent sides $\\hat{i} + \\lambda\\hat{j}$ and $\\hat{i} - \\hat{j}$ has area $3$. The values of $\\lambda$ are",
+    "options": [
+      "$2$ or $-4$",
+      "$-2$ or $4$",
+      "$2$ only",
+      "$3$ or $-3$"
+    ],
+    "answer": 0,
+    "explanation": "$(\\hat{i} + \\lambda\\hat{j}) \\times (\\hat{i} - \\hat{j}) = (-1 - \\lambda)\\hat{k}$, so $|1 + \\lambda| = 3$ and $\\lambda = 2$ or $-4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The parallelepiped with edges $\\hat{i} + 2\\hat{j}$, $\\hat{j} + \\lambda\\hat{k}$ and $3\\hat{i} + \\hat{k}$ has volume $13$. The values of $\\lambda$ are",
+    "options": [
+      "$2$ or $-\\frac{7}{3}$",
+      "$2$ only",
+      "$-2$ or $\\frac{7}{3}$",
+      "$\\frac{13}{6}$ or $-\\frac{13}{6}$"
+    ],
+    "answer": 0,
+    "explanation": "The scalar triple product is $1(1 - 0) - 2(0 - 3\\lambda) + 0 = 1 + 6\\lambda$. So $|1 + 6\\lambda| = 13$, giving $\\lambda = 2$ or $-\\frac{7}{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In triangle $ABC$, $\\vec{AB} = 2\\hat{i} + 3\\hat{j} - \\hat{k}$ and $\\vec{AC} = \\lambda\\hat{i} + \\hat{j} + 4\\hat{k}$. The triangle is right-angled at $B$ when $\\lambda$ equals",
+    "options": [
+      "$\\frac{1}{2}$",
+      "$\\frac{15}{2}$",
+      "$-\\frac{15}{2}$",
+      "$\\frac{11}{2}$"
+    ],
+    "answer": 1,
+    "explanation": "$\\vec{BC} = \\vec{AC} - \\vec{AB} = (\\lambda - 2)\\hat{i} - 2\\hat{j} + 5\\hat{k}$. A right angle at $B$ needs $\\vec{AB}\\cdot\\vec{BC} = 2\\lambda - 4 - 6 - 5 = 0$, so $\\lambda = \\frac{15}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A unit vector makes angles $\\frac{\\pi}{4}$ with $\\hat{i}$, $\\frac{\\pi}{3}$ with $\\hat{j}$ and an acute angle $\\theta$ with $\\hat{k}$. Then $\\theta$ is",
+    "options": [
+      "$\\frac{\\pi}{2}$",
+      "$\\frac{\\pi}{4}$",
+      "$\\frac{\\pi}{6}$",
+      "$\\frac{\\pi}{3}$"
+    ],
+    "answer": 3,
+    "explanation": "$\\cos^2\\theta = 1 - \\frac{1}{2} - \\frac{1}{4} = \\frac{1}{4}$, so $\\cos\\theta = \\frac{1}{2}$ and $\\theta = \\frac{\\pi}{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "$|\\vec{a}| = 3$, $|\\vec{b}| = 4$ and $\\vec{a}\\cdot\\vec{b} = 6$. The vector $\\vec{a} + \\lambda\\vec{b}$ is perpendicular to $\\vec{a}$ when $\\lambda$ equals",
+    "options": [
+      "$-\\frac{3}{2}$",
+      "$-\\frac{2}{3}$",
+      "$\\frac{3}{2}$",
+      "$-\\frac{9}{16}$"
+    ],
+    "answer": 0,
+    "explanation": "$\\vec{a}\\cdot(\\vec{a} + \\lambda\\vec{b}) = 9 + 6\\lambda = 0$, so $\\lambda = -\\frac{3}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "$\\vec{a}$ and $\\vec{b}$ are unit vectors with angle $\\theta$ between them. Then $|\\vec{a} - \\vec{b}| < 1$ exactly when",
+    "options": [
+      "$0 \\le \\theta < \\frac{\\pi}{6}$",
+      "$0 \\le \\theta < \\frac{\\pi}{2}$",
+      "$0 \\le \\theta < \\frac{\\pi}{3}$",
+      "$\\frac{\\pi}{3} < \\theta \\le \\pi$"
+    ],
+    "answer": 2,
+    "explanation": "$|\\vec{a} - \\vec{b}|^2 = 2 - 2\\cos\\theta < 1$ gives $\\cos\\theta > \\frac{1}{2}$, so $0 \\le \\theta < \\frac{\\pi}{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The number of distinct real values of $\\lambda$ for which $\\hat{i} + \\hat{j} + \\lambda\\hat{k}$, $\\hat{i} + \\lambda\\hat{j} + \\hat{k}$ and $\\lambda\\hat{i} + \\hat{j} + \\hat{k}$ are coplanar is",
+    "options": [
+      "$0$",
+      "$1$",
+      "$2$",
+      "$3$"
+    ],
+    "answer": 2,
+    "explanation": "The scalar triple product simplifies to $-(\\lambda - 1)^2(\\lambda + 2)$, which vanishes only for $\\lambda = 1$ and $\\lambda = -2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The vector $2\\hat{i} + \\lambda\\hat{j} + 3\\hat{k}$ is as long as $\\hat{i} + 2\\hat{j} + 4\\hat{k}$. The values of $\\lambda$ are",
+    "options": [
+      "$\\pm 8$",
+      "$\\pm 2$",
+      "$\\pm 2\\sqrt{2}$",
+      "$\\pm\\sqrt{2}$"
+    ],
+    "answer": 2,
+    "explanation": "$4 + \\lambda^2 + 9 = 1 + 4 + 16 = 21$ gives $\\lambda^2 = 8$, so $\\lambda = \\pm 2\\sqrt{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The angle between $\\vec{a}$ and $\\vec{b}$ is $60^\\circ$, $|\\vec{a}| = 2$, $|\\vec{b}| = \\lambda > 0$ and $|\\vec{a} - \\vec{b}| = \\sqrt{7}$. The value of $\\lambda$ is",
+    "options": [
+      "$\\sqrt{3}$",
+      "$1$",
+      "$2$",
+      "$3$"
+    ],
+    "answer": 3,
+    "explanation": "$|\\vec{a} - \\vec{b}|^2 = 4 + \\lambda^2 - 2(2)(\\lambda)\\cos 60^\\circ = \\lambda^2 - 2\\lambda + 4 = 7$, so $(\\lambda - 3)(\\lambda + 1) = 0$ and $\\lambda = 3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In the plane, the angle between $\\hat{i} + \\lambda\\hat{j}$ and $\\hat{i} + \\hat{j}$ is $\\frac{\\pi}{4}$. The value of $\\lambda$ is",
+    "options": [
+      "$2$",
+      "$-1$",
+      "$0$",
+      "$1$"
+    ],
+    "answer": 2,
+    "explanation": "$\\frac{1 + \\lambda}{\\sqrt{1 + \\lambda^2}\\sqrt{2}} = \\frac{1}{\\sqrt{2}}$ gives $1 + \\lambda = \\sqrt{1 + \\lambda^2}$; squaring, $2\\lambda = 0$, so $\\lambda = 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A force $2\\hat{i} + \\lambda\\hat{j} + \\hat{k}$ moves a particle from $(1, 1, 1)$ to $(3, 2, 4)$ and does $10$ units of work. The value of $\\lambda$ is",
+    "options": [
+      "$7$",
+      "$5$",
+      "$1$",
+      "$3$"
+    ],
+    "answer": 3,
+    "explanation": "The displacement is $2\\hat{i} + \\hat{j} + 3\\hat{k}$, so the work is $4 + \\lambda + 3 = 10$ and $\\lambda = 3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "$|\\vec{a} \\times \\vec{b}|^2 + (\\vec{a}\\cdot\\vec{b})^2 = 144$ and $|\\vec{a}| = 4$. Then $|\\vec{b}|$ is",
+    "options": [
+      "$6$",
+      "$9$",
+      "$2\\sqrt{3}$",
+      "$3$"
+    ],
+    "answer": 3,
+    "explanation": "The left side equals $|\\vec{a}|^2|\\vec{b}|^2$, so $16|\\vec{b}|^2 = 144$ and $|\\vec{b}| = 3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "$\\vec{a}$ and $\\vec{b}$ are the position vectors of $A$ and $B$, with $O$, $A$, $B$ not collinear. The point with position vector $\\frac{2\\vec{a} + \\lambda\\vec{b}}{3}$ lies on the line $AB$ when $\\lambda$ equals",
+    "options": [
+      "$2$",
+      "$\\frac{1}{3}$",
+      "$1$",
+      "$3$"
+    ],
+    "answer": 2,
+    "explanation": "A point $s\\vec{a} + t\\vec{b}$ lies on line $AB$ only when $s + t = 1$. So $\\frac{2}{3} + \\frac{\\lambda}{3} = 1$ and $\\lambda = 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The points with position vectors $\\lambda\\hat{i} + 3\\hat{j}$, $2\\hat{i} + 5\\hat{j}$ and $4\\hat{i} + 9\\hat{j}$ lie on one straight line. The value of $\\lambda$ is",
+    "options": [
+      "$3$",
+      "$1$",
+      "$0$",
+      "$-1$"
+    ],
+    "answer": 1,
+    "explanation": "The steps are $(2 - \\lambda)\\hat{i} + 2\\hat{j}$ and $2\\hat{i} + 4\\hat{j}$; they must be parallel, so $\\frac{2 - \\lambda}{2} = \\frac{2}{4}$ and $\\lambda = 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Take $\\vec{a} = \\hat{i} + 2\\hat{j}$ and $\\vec{b} = \\lambda\\hat{i} + \\hat{k}$. If the parallelogram on $\\vec{a}$ and $\\vec{b}$ has area $\\sqrt{21}$, then $\\lambda$ is",
+    "options": [
+      "$\\pm\\sqrt{2}$",
+      "$\\pm 4$",
+      "$2$ only",
+      "$\\pm 2$"
+    ],
+    "answer": 3,
+    "explanation": "$\\vec{a} \\times \\vec{b} = 2\\hat{i} - \\hat{j} - 2\\lambda\\hat{k}$, whose length is $\\sqrt{5 + 4\\lambda^2} = \\sqrt{21}$. So $\\lambda^2 = 4$ and $\\lambda = \\pm 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In triangle $ABC$, $\\vec{AB} = 3\\hat{i} + 4\\hat{j}$ and $\\vec{AC} = \\lambda\\hat{k}$, and the area is $10$ square units. The values of $\\lambda$ are",
+    "options": [
+      "$\\pm 4$",
+      "$4$ only",
+      "$\\pm 8$",
+      "$\\pm 2$"
+    ],
+    "answer": 0,
+    "explanation": "$|\\vec{AB} \\times \\vec{AC}| = |\\lambda|\\,|3\\hat{i} + 4\\hat{j}| = 5|\\lambda|$, so the area is $\\frac{5|\\lambda|}{2} = 10$ and $\\lambda = \\pm 4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "$\\vec{a}$ and $\\vec{b}$ are unit vectors at angle $\\theta$, and $\\vec{a} - \\sqrt{2}\\,\\vec{b}$ is also a unit vector. Then $\\theta$ is",
+    "options": [
+      "$\\frac{\\pi}{6}$",
+      "$\\frac{\\pi}{2}$",
+      "$\\frac{\\pi}{3}$",
+      "$\\frac{\\pi}{4}$"
+    ],
+    "answer": 3,
+    "explanation": "$|\\vec{a} - \\sqrt{2}\\vec{b}|^2 = 1 + 2 - 2\\sqrt{2}\\cos\\theta = 1$ gives $\\cos\\theta = \\frac{1}{\\sqrt{2}}$, so $\\theta = \\frac{\\pi}{4}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "$\\vec{a}$ and $\\vec{b}$ are perpendicular unit vectors. The vectors $2\\vec{a} + \\vec{b}$ and $\\lambda\\vec{a} - 3\\vec{b}$ are perpendicular when $\\lambda$ equals",
+    "options": [
+      "$\\frac{3}{2}$",
+      "$-\\frac{3}{2}$",
+      "$\\frac{2}{3}$",
+      "$6$"
+    ],
+    "answer": 0,
+    "explanation": "$(2\\vec{a} + \\vec{b})\\cdot(\\lambda\\vec{a} - 3\\vec{b}) = 2\\lambda - 3 = 0$, since $\\vec{a}\\cdot\\vec{a} = \\vec{b}\\cdot\\vec{b} = 1$ and $\\vec{a}\\cdot\\vec{b} = 0$. So $\\lambda = \\frac{3}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "$|\\vec{a}| = 2$ and $|\\vec{b}| = 3$. The vectors $\\vec{a} + \\lambda\\vec{b}$ and $\\vec{a} - \\lambda\\vec{b}$ are perpendicular for",
+    "options": [
+      "$\\lambda = \\pm\\frac{2}{3}$",
+      "$\\lambda = \\frac{2}{3}$ only",
+      "$\\lambda = \\pm\\frac{4}{9}$",
+      "$\\lambda = \\pm\\frac{3}{2}$"
+    ],
+    "answer": 0,
+    "explanation": "The dot product is $|\\vec{a}|^2 - \\lambda^2|\\vec{b}|^2 = 4 - 9\\lambda^2 = 0$, so $\\lambda = \\pm\\frac{2}{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The vector $3\\hat{i} + 4\\hat{j}$ is split into a part parallel to $\\hat{i} + \\hat{j}$ and a part perpendicular to it. The parallel part is $\\lambda(\\hat{i} + \\hat{j})$, where $\\lambda$ is",
+    "options": [
+      "$\\frac{7}{2}$",
+      "$\\frac{7}{\\sqrt{2}}$",
+      "$\\frac{5}{2}$",
+      "$7$"
+    ],
+    "answer": 0,
+    "explanation": "The parallel part is $\\frac{\\vec{a}\\cdot\\vec{b}}{|\\vec{b}|^2}\\vec{b}$ with $\\vec{a}\\cdot\\vec{b} = 7$ and $|\\vec{b}|^2 = 2$, so $\\lambda = \\frac{7}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "$|\\vec{a}| = 3$ and $|\\vec{b}| = 4$, while the angle between them may be anything. The set of all possible values of $\\vec{a}\\cdot\\vec{b}$ is",
+    "options": [
+      "$[0, 12]$",
+      "$[-1, 1]$",
+      "$[-7, 7]$",
+      "$[-12, 12]$"
+    ],
+    "answer": 3,
+    "explanation": "$\\vec{a}\\cdot\\vec{b} = 12\\cos\\theta$ and $\\cos\\theta$ takes every value in $[-1, 1]$, so the dot product ranges over $[-12, 12]$."
+  }
+]

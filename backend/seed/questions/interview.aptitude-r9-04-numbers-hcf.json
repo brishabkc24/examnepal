@@ -1,0 +1,1442 @@
+[
+  {
+    "subject": "aptitude",
+    "topic": "Number System",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "What is the sum of the digits of $10^{25} - 25$?",
+    "options": [
+      "225",
+      "219",
+      "216",
+      "207"
+    ],
+    "answer": 1,
+    "explanation": "$10^{25} - 25 = 99\\ldots975$: twenty-three 9s followed by 7 and 5. The digit sum is 23 × 9 + 7 + 5 = 219."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Number System",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The multiples of 5 from 5 to 250 (5, 10, 15, …, 250) are all multiplied together. How many zeros does the product end with?",
+    "options": [
+      "62",
+      "47",
+      "56",
+      "50"
+    ],
+    "answer": 1,
+    "explanation": "The product is $5^{50} \\times 50!$. It has 50 + 12 = 62 factors of 5 but only 25 + 12 + 6 + 3 + 1 = 47 factors of 2 (all from 50!), so it ends in 47 zeros."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Number System",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A ticket machine prints every whole number from 1 to 999. On how many tickets is the sum of the digits exactly 5?",
+    "options": [
+      "18",
+      "25",
+      "21",
+      "15"
+    ],
+    "answer": 2,
+    "explanation": "Write each number with three digits (leading zeros allowed); the count of digit triples adding to 5 is $\\binom{7}{2} = 21$, and none of them is 000."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Number System",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "What is the units digit of $1^1 + 2^2 + 3^3 + 4^4 + \\cdots + 10^{10}$?",
+    "options": [
+      "3",
+      "0",
+      "5",
+      "7"
+    ],
+    "answer": 3,
+    "explanation": "The units digits of the ten terms are 1, 4, 7, 6, 5, 6, 3, 6, 9 and 0. They add up to 47, so the units digit is 7."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Number System",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A child climbing a staircase with steps numbered 1 to 60 stamps on every step whose number is a perfect square or a perfect cube. How many steps get stamped?",
+    "options": [
+      "9",
+      "10",
+      "7",
+      "8"
+    ],
+    "answer": 0,
+    "explanation": "Squares: 1, 4, 9, 16, 25, 36, 49 (7). Cubes: 1, 8, 27 (3). Step 1 is counted twice, so 7 + 3 − 1 = 9."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Number System",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A tailor cuts a 360 cm strip of cloth into at least two equal pieces with nothing left over. Each piece must be a whole number of centimetres and a multiple of 6 cm. How many different piece lengths are possible?",
+    "options": [
+      "12",
+      "24",
+      "10",
+      "11"
+    ],
+    "answer": 3,
+    "explanation": "The length must be 6k where 6k divides 360, so k divides 60, which has 12 divisors. Removing k = 60 (one piece of 360 cm) leaves 11."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Number System",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The product of two consecutive even numbers is 5,328. What is their sum?",
+    "options": [
+      "146",
+      "142",
+      "150",
+      "148"
+    ],
+    "answer": 0,
+    "explanation": "$72 \\times 74 = 5328$, so the numbers are 72 and 74 and their sum is 146."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Number System",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "What is the tens digit of 1 + 11 + 111 + … + 111111111 (nine terms, the last having nine 1s)?",
+    "options": [
+      "4",
+      "9",
+      "8",
+      "1"
+    ],
+    "answer": 2,
+    "explanation": "Column by column the units get nine 1s, the tens eight, and so on, with no carries, so the sum is 123,456,789. Its tens digit is 8."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Number System",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which fraction equals the decimal $0.3\\overline{18}$ (0.31818…)?",
+    "options": [
+      "$\\frac{7}{22}$",
+      "$\\frac{35}{99}$",
+      "$\\frac{318}{999}$",
+      "$\\frac{7}{20}$"
+    ],
+    "answer": 0,
+    "explanation": "$0.3\\overline{18} = \\frac{318 - 3}{990} = \\frac{315}{990} = \\frac{7}{22}$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Number System",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For how many whole numbers n strictly between 5 and 30 is $\\frac{120}{n}$ a whole number?",
+    "options": [
+      "16",
+      "6",
+      "8",
+      "7"
+    ],
+    "answer": 3,
+    "explanation": "The divisors of 120 between 5 and 30 are 6, 8, 10, 12, 15, 20 and 24: seven of them."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Number System",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "How many perfect cubes lie between 1,000 and 20,000?",
+    "options": [
+      "16",
+      "17",
+      "27",
+      "18"
+    ],
+    "answer": 1,
+    "explanation": "$10^3 = 1000$ is not between them; the cubes run from $11^3 = 1331$ to $27^3 = 19683$, which is 27 − 11 + 1 = 17 cubes."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Number System",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "How many four-digit palindromes (numbers like 4,334 that read the same both ways) are divisible by 11?",
+    "options": [
+      "9",
+      "90",
+      "45",
+      "81"
+    ],
+    "answer": 1,
+    "explanation": "A four-digit palindrome abba equals 1001a + 110b = 11(91a + 10b), so every one of the 9 × 10 = 90 such numbers is divisible by 11."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Number System",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "What is the sum of all two-digit numbers whose two digits are both odd?",
+    "options": [
+      "1,375",
+      "1,125",
+      "1,425",
+      "1,250"
+    ],
+    "answer": 0,
+    "explanation": "There are 5 × 5 = 25 such numbers. Each odd digit appears 5 times in the tens place and 5 times in the units, so the sum is 5 × 25 × 10 + 5 × 25 = 1,250 + 125 = 1,375."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Number System",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A three-digit number and the number formed by reversing its digits are subtracted. What is the largest number that always divides this difference?",
+    "options": [
+      "101",
+      "11",
+      "99",
+      "9"
+    ],
+    "answer": 2,
+    "explanation": "abc − cba = 100a + c − 100c − a = 99(a − c), so the difference is always a multiple of 99 (for example 732 − 237 = 495 = 99 × 5)."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Number System",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "What is the smallest n for which 1 × 2 × 3 × … × n is divisible by 1,000?",
+    "options": [
+      "15",
+      "10",
+      "25",
+      "20"
+    ],
+    "answer": 0,
+    "explanation": "$1000 = 2^3 \\times 5^3$ needs three factors of 5, which first happens at 15 (from 5, 10, 15); factors of 2 are plentiful."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Divisibility",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which digit must replace ★ so that the five-digit number 5★274 is divisible by 11?",
+    "options": [
+      "9",
+      "6",
+      "3",
+      "4"
+    ],
+    "answer": 3,
+    "explanation": "The alternating sum (5 + 2 + 4) − (★ + 7) = 4 − ★ must be 0 or a multiple of 11, so ★ = 4. Check: 54,274 = 11 × 4,934."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Divisibility",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The four-digit number 7x8y is divisible by 72. What is x + y?",
+    "options": [
+      "3",
+      "16",
+      "12",
+      "8"
+    ],
+    "answer": 2,
+    "explanation": "Divisibility by 8 needs x8y divisible by 8 and by 9 needs 15 + x + y to be a multiple of 9. The only fit is 7,488 = 72 × 104, so x + y = 4 + 8 = 12."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Divisibility",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "What is the smallest number written using only the digit 1 (1, 11, 111, …) that is divisible by 7?",
+    "options": [
+      "1111",
+      "111111",
+      "11111",
+      "1111111"
+    ],
+    "answer": 1,
+    "explanation": "Trying in turn: 1, 11, 111, 1111 and 11111 leave remainders, but 111,111 = 7 × 15,873."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Divisibility",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "What is the smallest number written using only the digits 0 and 1 that is divisible by 225?",
+    "options": [
+      "111111111",
+      "11111111100",
+      "1111111110",
+      "111111111000"
+    ],
+    "answer": 1,
+    "explanation": "225 = 9 × 25. For 25 the number must end in 00, and for 9 its digit sum must be a multiple of 9, so it needs nine 1s: 11,111,111,100."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Divisibility",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For every whole number n, $n^5 - n$ is divisible by which largest number?",
+    "options": [
+      "10",
+      "30",
+      "60",
+      "120"
+    ],
+    "answer": 1,
+    "explanation": "$n^5 - n = (n - 1)n(n + 1)(n^2 + 1)$ is always divisible by 2, 3 and 5 (Fermat), hence by 30; at n = 2 it equals 30 itself, so nothing larger always works."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Divisibility",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Any four-digit number written twice in a row (for example 3,849 becomes 38,493,849) always gives a number divisible by",
+    "options": [
+      "10001",
+      "1001",
+      "11",
+      "7"
+    ],
+    "answer": 0,
+    "explanation": "Writing abcd twice gives abcd × 10,000 + abcd = abcd × 10,001, so 10,001 always divides it."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Divisibility",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "How many numbers from 1 to 1,000 are divisible by 4 or by 6 but not by 12?",
+    "options": [
+      "333",
+      "250",
+      "167",
+      "416"
+    ],
+    "answer": 1,
+    "explanation": "By 4: 250, by 6: 166, by 12: 83. Divisible by 4 or 6: 250 + 166 − 83 = 333. Removing the 83 multiples of 12 leaves 250."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Divisibility",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which of these order codes is divisible by 36?",
+    "options": [
+      "47,736",
+      "52,686",
+      "61,926",
+      "38,214"
+    ],
+    "answer": 0,
+    "explanation": "36 = 4 × 9. For 47,736 the last two digits 36 are divisible by 4 and the digit sum 27 is divisible by 9; each of the others ends in a two-digit number not divisible by 4."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Divisibility",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The product of any four consecutive whole numbers, increased by 1, is always",
+    "options": [
+      "a multiple of 5",
+      "a prime number",
+      "a perfect cube",
+      "a perfect square"
+    ],
+    "answer": 3,
+    "explanation": "$n(n+1)(n+2)(n+3) + 1 = (n^2 + 3n + 1)^2$; for example 1 × 2 × 3 × 4 + 1 = 25 = $5^2$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Divisibility",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which of these numbers divides $1 + 2 + 2^2 + 2^3 + \\cdots + 2^{11}$ exactly?",
+    "options": [
+      "11",
+      "13",
+      "17",
+      "19"
+    ],
+    "answer": 1,
+    "explanation": "The sum is $2^{12} - 1 = 4095 = 3^2 \\times 5 \\times 7 \\times 13$, so 13 divides it and 11, 17 and 19 do not."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Divisibility",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "What is the least number that must be added to 3,000 to make it divisible by 7, 8 and 9 together?",
+    "options": [
+      "36",
+      "16",
+      "48",
+      "24"
+    ],
+    "answer": 3,
+    "explanation": "LCM(7, 8, 9) = 504, and the next multiple after 3,000 is 504 × 6 = 3,024, so 24 must be added."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Divisibility",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For how many digits d is the three-digit number 3d6 divisible by 6?",
+    "options": [
+      "5",
+      "10",
+      "4",
+      "3"
+    ],
+    "answer": 2,
+    "explanation": "It is already even, so it needs a digit sum 9 + d divisible by 3: d = 0, 3, 6 or 9, four digits."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Divisibility",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "a and b are whole numbers such that 17 divides 2a + 3b. Which of these must 17 also divide?",
+    "options": [
+      "5a + 3b",
+      "9a + 5b",
+      "3a + 2b",
+      "4a + b"
+    ],
+    "answer": 1,
+    "explanation": "13(2a + 3b) = 26a + 39b = (9a + 5b) + 17(a + 2b), so whenever 17 divides 2a + 3b it also divides 9a + 5b. With a = 7, b = 1 the other three give 23, 38 and 29."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Divisibility",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The four-digit number a35b is divisible by 99. What is a + b?",
+    "options": [
+      "12",
+      "9",
+      "10",
+      "8"
+    ],
+    "answer": 2,
+    "explanation": "For 9 the digit sum 8 + a + b must be a multiple of 9, and for 11 the value (a + 5) − (3 + b) must be 0 or ±11. Only a = 4, b = 6 works (4,356 = 99 × 44), so a + b = 10."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Divisibility",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A teacher has 1,260 sweets. For how many group sizes from 2 to 20 (inclusive) can the sweets be shared equally with none left over?",
+    "options": [
+      "14",
+      "12",
+      "13",
+      "11"
+    ],
+    "answer": 2,
+    "explanation": "The divisors of 1,260 from 2 to 20 are 2, 3, 4, 5, 6, 7, 9, 10, 12, 14, 15, 18 and 20: thirteen in all."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Remainders",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "What is the remainder when $1^3 + 2^3 + 3^3 + \\cdots + 20^3$ is divided by 7?",
+    "options": [
+      "1",
+      "3",
+      "6",
+      "0"
+    ],
+    "answer": 3,
+    "explanation": "The sum of the first n cubes is $\\left(\\frac{n(n+1)}{2}\\right)^2 = 210^2 = 44{,}100$, and 210 is a multiple of 7, so the remainder is 0."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Remainders",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The digits 123456789 are written again and again, 123456789123…, until the number has exactly 100 digits. What remainder does it leave when divided by 9?",
+    "options": [
+      "0",
+      "1",
+      "8",
+      "4"
+    ],
+    "answer": 1,
+    "explanation": "100 digits are eleven full blocks of 123456789 (99 digits) and one more 1. The digit sum is 11 × 45 + 1 = 496, and 496 leaves remainder 1 on division by 9."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Remainders",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Today is a Friday. Which day of the week will it be $2^{20}$ days from today?",
+    "options": [
+      "Tuesday",
+      "Friday",
+      "Monday",
+      "Saturday"
+    ],
+    "answer": 0,
+    "explanation": "$2^3 = 8 \\equiv 1 \\pmod 7$, so $2^{20} = (2^3)^6 \\times 2^2 \\equiv 4$. Four days after Friday is Tuesday."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Remainders",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A number leaves remainder 3 when divided by 5, and the quotient leaves remainder 2 when divided by 4. What remainder does the number leave when divided by 20?",
+    "options": [
+      "11",
+      "3",
+      "13",
+      "7"
+    ],
+    "answer": 2,
+    "explanation": "Write the number as 5q + 3 with q = 4m + 2. Then it is 20m + 10 + 3 = 20m + 13, so the remainder is 13."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Remainders",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "When 2,468 is divided by a certain number, the quotient is 37 and the remainder is 26. What is the divisor?",
+    "options": [
+      "67",
+      "64",
+      "66",
+      "68"
+    ],
+    "answer": 2,
+    "explanation": "Divisor = (2,468 − 26) ÷ 37 = 2,442 ÷ 37 = 66."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Remainders",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A number leaves remainder 31 when divided by 45. What remainder does it leave when divided by 15?",
+    "options": [
+      "6",
+      "16",
+      "2",
+      "1"
+    ],
+    "answer": 3,
+    "explanation": "The number is 45k + 31 and 45 is a multiple of 15, so the remainder is 31 mod 15 = 1."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Remainders",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "What is the remainder when 123,456,789 is divided by 11?",
+    "options": [
+      "5",
+      "9",
+      "4",
+      "0"
+    ],
+    "answer": 0,
+    "explanation": "Alternating sum from the units digit: 9 − 8 + 7 − 6 + 5 − 4 + 3 − 2 + 1 = 5, which is the remainder."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Remainders",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "What is the remainder when $17^{23} + 23^{23}$ is divided by 40?",
+    "options": [
+      "23",
+      "17",
+      "0",
+      "1"
+    ],
+    "answer": 2,
+    "explanation": "For an odd power n, $a^n + b^n$ is divisible by a + b. Here a + b = 17 + 23 = 40, so the remainder is 0."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Remainders",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A number divided by 136 leaves remainder 36. What is the remainder when the same number is divided by 17?",
+    "options": [
+      "2",
+      "36",
+      "8",
+      "19"
+    ],
+    "answer": 0,
+    "explanation": "136 = 17 × 8, so the remainder is 36 mod 17 = 2."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Remainders",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A number is written with forty 1s (1111…1). What remainder does it leave when divided by 37?",
+    "options": [
+      "10",
+      "11",
+      "1",
+      "0"
+    ],
+    "answer": 2,
+    "explanation": "111 = 3 × 37, so a block of thirty-nine 1s is divisible by 37. The forty-1s number is that block × 10 + 1, leaving remainder 1."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Remainders",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "What is the remainder when 99 × 98 × 97 is divided by 100?",
+    "options": [
+      "6",
+      "3",
+      "94",
+      "97"
+    ],
+    "answer": 2,
+    "explanation": "Modulo 100 the factors are −1, −2 and −3, whose product is −6, and −6 + 100 = 94. (99 × 98 × 97 = 941,094.)"
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Remainders",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Marbles in a bag leave 5 over when counted in sixes, 7 over in eights and 9 over in tens. If there are fewer than 300 marbles, how many different totals are possible?",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "answer": 1,
+    "explanation": "Each time the count is one short of a full group, so it is a multiple of LCM(6, 8, 10) = 120 minus 1: 119 or 239, two totals."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Remainders",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A whole number n leaves remainder 4 when divided by 7. What remainder does $n^2 + 3n$ leave when divided by 7?",
+    "options": [
+      "0",
+      "4",
+      "2",
+      "5"
+    ],
+    "answer": 0,
+    "explanation": "Replace n by 4: $4^2 + 3 \\times 4 = 28 = 7 \\times 4$, so the remainder is 0 (for example n = 11 gives 154 = 7 × 22)."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Remainders",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "What is the remainder when $4^{61} + 4^{62} + 4^{63}$ is divided by 21?",
+    "options": [
+      "0",
+      "1",
+      "4",
+      "16"
+    ],
+    "answer": 0,
+    "explanation": "Take out $4^{61}$: the sum is $4^{61}(1 + 4 + 16) = 4^{61} \\times 21$, which is a multiple of 21."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Remainders",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A ribbon 1,000 cm long is cut into as many 37 cm pieces as possible. How many centimetres are left over?",
+    "options": [
+      "27",
+      "1",
+      "10",
+      "7"
+    ],
+    "answer": 1,
+    "explanation": "37 × 27 = 999, so 27 pieces use 999 cm and 1,000 − 999 = 1 cm is left."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "HCF and LCM",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A floor measures 7.80 m by 5.85 m. It is to be covered with the largest possible identical square tiles, none cut. How many tiles are needed?",
+    "options": [
+      "16",
+      "12",
+      "20",
+      "9"
+    ],
+    "answer": 1,
+    "explanation": "HCF(780, 585) = 195 cm, so each tile is 1.95 m. The floor takes (780 ÷ 195) × (585 ÷ 195) = 4 × 3 = 12 tiles."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "HCF and LCM",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Three temple bells ring every 18, 24 and 32 minutes. They ring together at 8:00 a.m. When do they next ring together?",
+    "options": [
+      "12:00 noon",
+      "1:36 p.m.",
+      "12:48 p.m.",
+      "11:12 a.m."
+    ],
+    "answer": 2,
+    "explanation": "LCM(18, 24, 32) = 288 minutes = 4 hours 48 minutes, and 8:00 a.m. + 4 h 48 min = 12:48 p.m."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "HCF and LCM",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Two numbers have HCF 12 and sum 84. How many such pairs of numbers are there?",
+    "options": [
+      "3",
+      "2",
+      "4",
+      "6"
+    ],
+    "answer": 0,
+    "explanation": "Write them as 12a and 12b with a and b coprime and a + b = 7. The pairs (1, 6), (2, 5) and (3, 4) all work, giving 3 pairs."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "HCF and LCM",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The product of two numbers is 2,160 and their HCF is 12. What is their LCM?",
+    "options": [
+      "216",
+      "120",
+      "180",
+      "25,920"
+    ],
+    "answer": 2,
+    "explanation": "Product = HCF × LCM, so LCM = 2,160 ÷ 12 = 180."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "HCF and LCM",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "What is the HCF of 1.75, 5.6 and 7?",
+    "options": [
+      "3.5",
+      "0.175",
+      "0.7",
+      "0.35"
+    ],
+    "answer": 3,
+    "explanation": "Write them in hundredths: 175, 560 and 700. Their HCF is 35, so the HCF of the decimals is 0.35."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "HCF and LCM",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Two co-prime numbers, both greater than 1, have LCM 391. What is the difference between them?",
+    "options": [
+      "4",
+      "8",
+      "390",
+      "6"
+    ],
+    "answer": 3,
+    "explanation": "Co-prime numbers have LCM equal to their product, and 391 = 17 × 23 is the only split into factors above 1. The difference is 23 − 17 = 6."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "HCF and LCM",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Poles are to be fixed around a rectangular field 75 m by 105 m, one at each corner and the rest equally spaced along the sides, using as few poles as possible. How many poles are needed?",
+    "options": [
+      "12",
+      "24",
+      "36",
+      "48"
+    ],
+    "answer": 1,
+    "explanation": "The gap must divide both 75 and 105, and the largest such gap is HCF(75, 105) = 15 m. The perimeter is 360 m, so 360 ÷ 15 = 24 poles."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "HCF and LCM",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "What is the largest number that divides 701, 1,149 and 1,821 leaving the same remainder each time?",
+    "options": [
+      "112",
+      "224",
+      "448",
+      "56"
+    ],
+    "answer": 1,
+    "explanation": "It must divide the differences 448, 672 and 1,120; their HCF is 224 (all three leave remainder 29)."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "HCF and LCM",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "What is the smallest number which, when increased by 5, is divisible by 12, 18, 21 and 30?",
+    "options": [
+      "625",
+      "1,265",
+      "1,260",
+      "1,255"
+    ],
+    "answer": 3,
+    "explanation": "LCM(12, 18, 21, 30) = 1,260, so the number is 1,260 − 5 = 1,255."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "HCF and LCM",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Three runners take 40 seconds, 50 seconds and 1 minute to run one lap of a track. They start together from the same point. After how long are they first together at the start again?",
+    "options": [
+      "20 minutes",
+      "150 seconds",
+      "10 minutes",
+      "5 minutes"
+    ],
+    "answer": 2,
+    "explanation": "LCM(40, 50, 60) = 600 seconds = 10 minutes."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "HCF and LCM",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The HCF and LCM of two numbers are 15 and 450. One of the numbers is 90. What is the other?",
+    "options": [
+      "75",
+      "45",
+      "30",
+      "150"
+    ],
+    "answer": 0,
+    "explanation": "Other number = HCF × LCM ÷ 90 = 15 × 450 ÷ 90 = 75. Check: HCF(90, 75) = 15 and LCM = 450."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "HCF and LCM",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A school has 84 pens, 126 pencils and 210 erasers to pack into identical gift packs with nothing left over. What is the largest number of packs possible?",
+    "options": [
+      "84",
+      "21",
+      "42",
+      "14"
+    ],
+    "answer": 2,
+    "explanation": "The number of packs must divide 84, 126 and 210, and HCF(84, 126, 210) = 42."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "HCF and LCM",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The LCM of two numbers is 14 times their HCF, and the HCF and LCM add up to 600. If one number is 280, what is the other?",
+    "options": [
+      "80",
+      "70",
+      "40",
+      "560"
+    ],
+    "answer": 0,
+    "explanation": "HCF + 14 × HCF = 600 gives HCF = 40 and LCM = 560. The other number is 40 × 560 ÷ 280 = 80; check HCF(280, 80) = 40 and LCM = 560."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "HCF and LCM",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "What is the greatest four-digit number that leaves remainder 4 when divided by 6, 9 and 15?",
+    "options": [
+      "9,999",
+      "9,994",
+      "9,904",
+      "9,984"
+    ],
+    "answer": 1,
+    "explanation": "LCM(6, 9, 15) = 90. The largest multiple of 90 not above 9,995 is 9,990, so the number is 9,990 + 4 = 9,994."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "HCF and LCM",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two gear wheels with 24 and 36 teeth are in mesh. A tooth on each is marked where they touch. How many full turns does the smaller wheel make before the two marks touch again for the first time?",
+    "options": [
+      "3",
+      "2",
+      "6",
+      "12"
+    ],
+    "answer": 0,
+    "explanation": "The marks meet again after LCM(24, 36) = 72 teeth have passed, which is 72 ÷ 24 = 3 turns of the small wheel (and 2 of the large one)."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Surds and Indices",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "What is the value of $\\sqrt{12 + \\sqrt{12 + \\sqrt{12 + \\cdots}}}$ (going on forever)?",
+    "options": [
+      "6",
+      "3",
+      "$2\\sqrt{3}$",
+      "4"
+    ],
+    "answer": 3,
+    "explanation": "Call it x. Then $x = \\sqrt{12 + x}$, so $x^2 - x - 12 = 0$, giving $(x - 4)(x + 3) = 0$; x is positive, so x = 4."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Surds and Indices",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "What is $\\frac{\\sqrt{5} + \\sqrt{3}}{\\sqrt{5} - \\sqrt{3}}$ in simplest form?",
+    "options": [
+      "$4 - \\sqrt{15}$",
+      "$1 + \\sqrt{15}$",
+      "$4 + \\sqrt{15}$",
+      "$8 + 2\\sqrt{15}$"
+    ],
+    "answer": 2,
+    "explanation": "Multiply top and bottom by $\\sqrt5 + \\sqrt3$: $\\frac{5 + 3 + 2\\sqrt{15}}{5 - 3} = \\frac{8 + 2\\sqrt{15}}{2} = 4 + \\sqrt{15}$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Surds and Indices",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "If $2^x = 3^y = 6^z$ (none of x, y, z being zero), which relation is true?",
+    "options": [
+      "$\\frac{1}{x} + \\frac{1}{y} = \\frac{1}{z}$",
+      "$\\frac{1}{x} + \\frac{1}{z} = \\frac{1}{y}$",
+      "$xy = z$",
+      "$x + y = z$"
+    ],
+    "answer": 0,
+    "explanation": "Let the common value be k. Then $2 = k^{1/x}$, $3 = k^{1/y}$, $6 = k^{1/z}$. Since 2 × 3 = 6, $\\frac{1}{x} + \\frac{1}{y} = \\frac{1}{z}$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Surds and Indices",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "If $3^a = 4$ and $4^b = 27$, what is the value of ab?",
+    "options": [
+      "3",
+      "$\\frac{4}{3}$",
+      "$\\frac{27}{4}$",
+      "12"
+    ],
+    "answer": 0,
+    "explanation": "$3^{ab} = (3^a)^b = 4^b = 27 = 3^3$, so ab = 3."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Surds and Indices",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "What is the value of $16^{0.75}$?",
+    "options": [
+      "8",
+      "12",
+      "6",
+      "4"
+    ],
+    "answer": 0,
+    "explanation": "$16^{0.75} = (2^4)^{3/4} = 2^3 = 8$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Surds and Indices",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Whole numbers a > b satisfy $\\sqrt{a} - \\sqrt{b} = \\sqrt{11 - 2\\sqrt{30}}$. What are a and b?",
+    "options": [
+      "a = 11, b = 30",
+      "a = 6, b = 5",
+      "a = 10, b = 3",
+      "a = 15, b = 2"
+    ],
+    "answer": 1,
+    "explanation": "$(\\sqrt6 - \\sqrt5)^2 = 6 + 5 - 2\\sqrt{30} = 11 - 2\\sqrt{30}$, and $\\sqrt6 - \\sqrt5$ is positive, so a = 6 and b = 5."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Surds and Indices",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $3^{x+2} - 3^x = 216$, what is x?",
+    "options": [
+      "6",
+      "2",
+      "4",
+      "3"
+    ],
+    "answer": 3,
+    "explanation": "$3^{x+2} - 3^x = 3^x(9 - 1) = 8 \\times 3^x = 216$, so $3^x = 27$ and x = 3."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Surds and Indices",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "What is the value of $\\frac{5^7 \\times 25^{-2}}{125}$?",
+    "options": [
+      "1",
+      "5",
+      "25",
+      "$\\frac{1}{5}$"
+    ],
+    "answer": 0,
+    "explanation": "$25^{-2} = 5^{-4}$ and $125 = 5^3$, so the value is $5^{7 - 4 - 3} = 5^0 = 1$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Surds and Indices",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "What is the value of $\\frac{1}{\\sqrt{2} + 1} + \\frac{1}{\\sqrt{3} + \\sqrt{2}} + \\frac{1}{\\sqrt{4} + \\sqrt{3}} + \\cdots + \\frac{1}{\\sqrt{81} + \\sqrt{80}}$?",
+    "options": [
+      "$\\sqrt{80}$",
+      "80",
+      "8",
+      "9"
+    ],
+    "answer": 2,
+    "explanation": "Each term $\\frac{1}{\\sqrt{k+1} + \\sqrt{k}}$ equals $\\sqrt{k+1} - \\sqrt{k}$, so the sum telescopes to $\\sqrt{81} - 1 = 9 - 1 = 8$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Surds and Indices",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A positive real number x satisfies $\\sqrt{x} + \\frac{1}{\\sqrt{x}} = \\sqrt{6}$. Work out the exact value of $x^2 + \\frac{1}{x^2}$.",
+    "options": [
+      "16",
+      "14",
+      "34",
+      "36"
+    ],
+    "answer": 1,
+    "explanation": "Squaring gives $x + 2 + \\frac1x = 6$, so $x + \\frac1x = 4$. Squaring again, $x^2 + 2 + \\frac{1}{x^2} = 16$, so $x^2 + \\frac{1}{x^2} = 14$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Surds and Indices",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $4^x \\times 8^{x+1} = 2^{23}$, what is x?",
+    "options": [
+      "5",
+      "4",
+      "3",
+      "$\\frac{20}{3}$"
+    ],
+    "answer": 1,
+    "explanation": "The left side is $2^{2x} \\times 2^{3x + 3} = 2^{5x + 3}$, so 5x + 3 = 23 and x = 4."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Surds and Indices",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which is greater, $2^{300}$ or $3^{200}$?",
+    "options": [
+      "They are equal",
+      "$2^{300}$",
+      "$3^{200}$",
+      "It cannot be decided"
+    ],
+    "answer": 2,
+    "explanation": "$2^{300} = (2^3)^{100} = 8^{100}$ and $3^{200} = (3^2)^{100} = 9^{100}$. Since 9 > 8, $3^{200}$ is greater."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Surds and Indices",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "What is the value of $\\frac{2^{n+4} - 2 \\times 2^n}{2 \\times 2^{n+3}}$?",
+    "options": [
+      "$\\frac{7}{8}$",
+      "$\\frac{3}{4}$",
+      "$\\frac{1}{2}$",
+      "$2^{n}$"
+    ],
+    "answer": 0,
+    "explanation": "Divide top and bottom by $2^n$: $\\frac{16 - 2}{2 \\times 8} = \\frac{14}{16} = \\frac{7}{8}$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Surds and Indices",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "To make the denominator of $\\frac{1}{\\sqrt[3]{2}}$ rational, both numerator and denominator can be multiplied by",
+    "options": [
+      "$\\sqrt[3]{4}$",
+      "$\\sqrt[3]{2}$",
+      "$\\sqrt{2}$",
+      "2"
+    ],
+    "answer": 0,
+    "explanation": "$\\sqrt[3]{2} \\times \\sqrt[3]{4} = \\sqrt[3]{8} = 2$, which is rational. Multiplying by $\\sqrt[3]{2}$ gives $\\sqrt[3]{4}$, still irrational."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Surds and Indices",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "How many digits does $4^{10} \\times 5^{18}$ have when written out in full?",
+    "options": [
+      "20",
+      "19",
+      "28",
+      "18"
+    ],
+    "answer": 1,
+    "explanation": "$4^{10} \\times 5^{18} = 2^{20} \\times 5^{18} = 2^2 \\times 10^{18} = 4 \\times 10^{18}$, which is 4 followed by 18 zeros: 19 digits."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Simplification",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "What is the value of $\\left(1 + \\frac{1}{2}\\right)\\left(1 + \\frac{1}{3}\\right)\\left(1 + \\frac{1}{4}\\right) \\cdots \\left(1 + \\frac{1}{29}\\right)$?",
+    "options": [
+      "15",
+      "30",
+      "$\\frac{29}{2}$",
+      "14"
+    ],
+    "answer": 0,
+    "explanation": "The product is $\\frac{3}{2} \\times \\frac{4}{3} \\times \\cdots \\times \\frac{30}{29}$; everything cancels except $\\frac{30}{2} = 15$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Simplification",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "What is $\\frac{1}{1 \\times 2} + \\frac{1}{2 \\times 3} + \\cdots + \\frac{1}{24 \\times 25}$?",
+    "options": [
+      "$\\frac{25}{24}$",
+      "$\\frac{1}{25}$",
+      "$\\frac{24}{25}$",
+      "$\\frac{23}{24}$"
+    ],
+    "answer": 2,
+    "explanation": "Each term $\\frac{1}{k(k+1)} = \\frac{1}{k} - \\frac{1}{k+1}$, so the sum is $1 - \\frac{1}{25} = \\frac{24}{25}$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Simplification",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Simplify: 4.75 × 64 + 4.75 × 36",
+    "options": [
+      "47.5",
+      "4,750",
+      "475",
+      "100"
+    ],
+    "answer": 2,
+    "explanation": "Take out the common factor: 4.75 × (64 + 36) = 4.75 × 100 = 475."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Simplification",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "What is the value of $\\frac{(4.6)^3 + (5.4)^3}{(4.6)^2 - 4.6 \\times 5.4 + (5.4)^2}$?",
+    "options": [
+      "1",
+      "100",
+      "10",
+      "0.8"
+    ],
+    "answer": 2,
+    "explanation": "$a^3 + b^3 = (a + b)(a^2 - ab + b^2)$, so the fraction equals a + b = 4.6 + 5.4 = 10."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Simplification",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "What is $\\frac{68^2 - 32^2}{36}$?",
+    "options": [
+      "64",
+      "100",
+      "36",
+      "136"
+    ],
+    "answer": 1,
+    "explanation": "$68^2 - 32^2 = (68 + 32)(68 - 32) = 100 \\times 36$, and dividing by 36 leaves 100."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Simplification",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Simplify: 48 ÷ 12 × 4 − 3 + 9 ÷ 3",
+    "options": [
+      "22",
+      "4",
+      "16",
+      "2"
+    ],
+    "answer": 2,
+    "explanation": "Division and multiplication go left to right first: 48 ÷ 12 × 4 = 16 and 9 ÷ 3 = 3. Then 16 − 3 + 3 = 16."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Simplification",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "What is $0.\\overline{7} + 0.\\overline{3}$ (0.777… + 0.333…) as a fraction?",
+    "options": [
+      "$\\frac{10}{11}$",
+      "$\\frac{10}{9}$",
+      "$1$",
+      "$\\frac{11}{10}$"
+    ],
+    "answer": 1,
+    "explanation": "$0.\\overline{7} = \\frac{7}{9}$ and $0.\\overline{3} = \\frac{3}{9}$, so the sum is $\\frac{10}{9} = 1.\\overline{1}$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Simplification",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "What is the value of 1 − 2 + 3 − 4 + 5 − 6 + … + 99 − 100?",
+    "options": [
+      "0",
+      "−100",
+      "−50",
+      "50"
+    ],
+    "answer": 2,
+    "explanation": "Pair the terms: (1 − 2) + (3 − 4) + … + (99 − 100) is 50 pairs of −1, which is −50."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Simplification",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "What is $\\sqrt{1 + 3 + 5 + 7 + \\cdots + 59}$?",
+    "options": [
+      "900",
+      "29",
+      "30",
+      "59"
+    ],
+    "answer": 2,
+    "explanation": "1 to 59 contains 30 odd numbers, and the sum of the first n odd numbers is $n^2$, so the root is $\\sqrt{900} = 30$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Simplification",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "What is $\\frac{3}{4}$ of $\\frac{8}{9}$ of 2,700 minus 40% of 1,500?",
+    "options": [
+      "1,800",
+      "600",
+      "1,200",
+      "1,400"
+    ],
+    "answer": 2,
+    "explanation": "$\\frac34 \\times \\frac89 \\times 2700 = \\frac{2}{3} \\times 2700 = 1800$, and 40% of 1,500 is 600, so the answer is 1,800 − 600 = 1,200."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Simplification",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "What is $\\frac{2^{10} - 1}{2^5 + 1}$?",
+    "options": [
+      "32",
+      "$2^5$",
+      "33",
+      "31"
+    ],
+    "answer": 3,
+    "explanation": "$2^{10} - 1 = (2^5 - 1)(2^5 + 1)$, so the quotient is $2^5 - 1 = 31$ (1023 ÷ 33 = 31)."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Simplification",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "What is $\\frac{1}{3} + \\frac{1}{15} + \\frac{1}{35} + \\frac{1}{63} + \\frac{1}{99}$?",
+    "options": [
+      "$\\frac{5}{9}$",
+      "$\\frac{4}{9}$",
+      "$\\frac{10}{11}$",
+      "$\\frac{5}{11}$"
+    ],
+    "answer": 3,
+    "explanation": "The denominators are 1 × 3, 3 × 5, …, 9 × 11 and $\\frac{1}{k(k+2)} = \\frac12\\left(\\frac1k - \\frac{1}{k+2}\\right)$, so the sum is $\\frac12\\left(1 - \\frac{1}{11}\\right) = \\frac{5}{11}$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Simplification",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "What is $\\frac{0.85 \\times 0.85 - 0.15 \\times 0.15}{0.7}$?",
+    "options": [
+      "0.1",
+      "1.4",
+      "1",
+      "0.7"
+    ],
+    "answer": 2,
+    "explanation": "The top is $(0.85 + 0.15)(0.85 - 0.15) = 1 \\times 0.7$, so dividing by 0.7 gives 1."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Simplification",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "What is $11^2 + 12^2 + 13^2 + \\cdots + 20^2$?",
+    "options": [
+      "2,155",
+      "2,870",
+      "2,385",
+      "2,485"
+    ],
+    "answer": 3,
+    "explanation": "Using $1^2 + \\cdots + n^2 = \\frac{n(n+1)(2n+1)}{6}$: up to 20 it is 2,870 and up to 10 it is 385, so the answer is 2,870 − 385 = 2,485."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Simplification",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $\\frac{x}{y} = \\frac{3}{4}$, what is $\\frac{4x - y}{2x + 3y}$?",
+    "options": [
+      "$\\frac{4}{9}$",
+      "$\\frac{11}{18}$",
+      "$\\frac{1}{2}$",
+      "$\\frac{2}{3}$"
+    ],
+    "answer": 0,
+    "explanation": "Take x = 3 and y = 4: $\\frac{12 - 4}{6 + 12} = \\frac{8}{18} = \\frac{4}{9}$."
+  }
+]

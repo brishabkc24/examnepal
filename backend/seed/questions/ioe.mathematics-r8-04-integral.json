@@ -1,0 +1,1442 @@
+[
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Working only on the negative real axis ($x < 0$), differentiating $\\ln(-x)$ produces",
+    "options": [
+      "$-\\frac{1}{x^2}$",
+      "$-\\ln x$",
+      "$-\\frac{1}{x}$",
+      "$\\frac{1}{x}$"
+    ],
+    "answer": 3,
+    "explanation": "By the chain rule, $\\frac{d}{dx}\\ln(-x) = \\frac{1}{-x}\\cdot(-1) = \\frac{1}{x}$. This is why $\\int\\frac{dx}{x} = \\ln|x| + C$ holds on both sides of zero."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which of the following is NOT an antiderivative of $2\\sin x\\cos x$?",
+    "options": [
+      "$\\cos^2 x$",
+      "$\\sin^2 x$",
+      "$-\\frac{1}{2}\\cos 2x$",
+      "$-\\cos^2 x$"
+    ],
+    "answer": 0,
+    "explanation": "$\\frac{d}{dx}\\cos^2 x = -2\\sin x\\cos x$, the wrong sign. The other three differ from $\\sin^2 x$ only by constants, so each has derivative $2\\sin x\\cos x$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Why does the Newton-Leibniz formula fail for $\\int_0^{2}\\frac{dx}{(x - 1)^2}$, and what is the integral's actual status?",
+    "options": [
+      "It diverges, because the integrand is unbounded at $x = 1$ inside $[0, 2]$",
+      "It equals $-2$",
+      "It equals $0$",
+      "It equals $2$"
+    ],
+    "answer": 0,
+    "explanation": "The integrand blows up at $x = 1$, and $\\int_1^2\\frac{dx}{(x - 1)^2}$ alone is infinite. Blindly using $\\left[-\\frac{1}{x - 1}\\right]_0^2$ gives the impossible negative value $-2$ for a positive integrand."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Using symmetry alone, evaluate $\\int_{-3}^{3}x\\,e^{x^2}\\ln(2 + x^2)\\,dx$.",
+    "options": [
+      "$3e^9\\ln 11$",
+      "$0$",
+      "$2\\int_0^3 x\\,e^{x^2}\\ln(2 + x^2)\\,dx$",
+      "$1$"
+    ],
+    "answer": 1,
+    "explanation": "$x$ is odd while $e^{x^2}$ and $\\ln(2 + x^2)$ are even, so the integrand is odd and its integral over $[-3, 3]$ is $0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Split at the kink: the integral of the modulus function $|x|$ from $-2$ to $1$ is",
+    "options": [
+      "$\\frac{5}{2}$",
+      "$\\frac{3}{2}$",
+      "$3$",
+      "$-\\frac{3}{2}$"
+    ],
+    "answer": 0,
+    "explanation": "$\\int_{-2}^{0}(-x)\\,dx + \\int_0^1 x\\,dx = 2 + \\frac{1}{2} = \\frac{5}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Taking absolute values seriously, $\\int_0^{3\\pi/2}|\\sin x|\\,dx$ comes to",
+    "options": [
+      "$3$",
+      "$2$",
+      "$1$",
+      "$4$"
+    ],
+    "answer": 0,
+    "explanation": "$\\int_0^{\\pi}\\sin x\\,dx = 2$ and $\\int_{\\pi}^{3\\pi/2}|\\sin x|\\,dx = 1$, total $3$. Dropping the modulus gives $1 - \\cos\\frac{3\\pi}{2} = 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Note the negative part: with $\\lfloor x \\rfloor$ the greatest integer (floor) function, $\\int_{-1}^{1}\\lfloor x \\rfloor\\,dx$ is",
+    "options": [
+      "$0$",
+      "$1$",
+      "$-\\frac{1}{2}$",
+      "$-1$"
+    ],
+    "answer": 3,
+    "explanation": "$\\lfloor x \\rfloor = -1$ on $[-1, 0)$ and $0$ on $[0, 1)$, so the integral is $-1 \\times 1 + 0 = -1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "$\\int_0^{2}\\lfloor x^2 \\rfloor\\,dx$ equals",
+    "options": [
+      "$6 - \\sqrt{2} - \\sqrt{3}$",
+      "$3 - \\sqrt{2}$",
+      "$5 - \\sqrt{2} - \\sqrt{3}$",
+      "$5 + \\sqrt{2} - \\sqrt{3}$"
+    ],
+    "answer": 2,
+    "explanation": "$\\lfloor x^2 \\rfloor$ is $0, 1, 2, 3$ on $[0,1), [1,\\sqrt2), [\\sqrt2,\\sqrt3), [\\sqrt3,2)$. The sum is $(\\sqrt2 - 1) + 2(\\sqrt3 - \\sqrt2) + 3(2 - \\sqrt3) = 5 - \\sqrt2 - \\sqrt3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "With the variable in the LOWER limit, the derivative of $F(x) = \\int_{x}^{5}\\cos(t^3)\\,dt$ is",
+    "options": [
+      "$\\cos 125 - \\cos(x^3)$",
+      "$-\\cos(x^3)$",
+      "$-3x^2\\sin(x^3)$",
+      "$\\cos(x^3)$"
+    ],
+    "answer": 1,
+    "explanation": "$F(x) = -\\int_5^x\\cos(t^3)\\,dt$, so by the fundamental theorem $F'(x) = -\\cos(x^3)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For $0 < x < \\frac{\\pi}{2}$, differentiate $G(x) = \\int_0^{\\sin x}\\sqrt{1 - t^2}\\,dt$ with respect to $x$. The result is",
+    "options": [
+      "$\\sin x\\cos x$",
+      "$\\cos x$",
+      "$\\cos^2 x$",
+      "$\\sqrt{1 - \\sin x}$"
+    ],
+    "answer": 2,
+    "explanation": "By Leibniz's rule $G'(x) = \\sqrt{1 - \\sin^2 x}\\cdot\\cos x = \\cos x\\cdot\\cos x = \\cos^2 x$ (as $\\cos x > 0$ here)."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Using L'Hospital's rule or small-angle approximations, the limit as $x \\to 0$ of $\\frac{\\int_0^{x^2}\\sec^2 t\\,dt}{x\\sin x}$ is",
+    "options": [
+      "$0$",
+      "$1$",
+      "$\\frac{1}{2}$",
+      "$2$"
+    ],
+    "answer": 1,
+    "explanation": "The numerator is $\\tan(x^2) \\approx x^2$ and the denominator $x\\sin x \\approx x^2$ near $0$, so the limit is $1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Treating the sum as a Riemann sum with the index running up to $2n$, $\\lim_{n \\to \\infty}\\frac{1}{n}\\sum_{r=1}^{2n}\\frac{n}{n + r}$ equals",
+    "options": [
+      "$\\ln 2$",
+      "$\\ln 3$",
+      "$\\ln\\frac{3}{2}$",
+      "$2\\ln 2$"
+    ],
+    "answer": 1,
+    "explanation": "The sum is $\\frac{1}{n}\\sum\\frac{1}{1 + r/n}$ with $\\frac{r}{n}$ running from $0$ to $2$, so the limit is $\\int_0^2\\frac{dx}{1 + x} = \\ln 3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Pairing $x$ with $-x$, the integral $\\int_{-1}^{1}\\frac{dx}{1 + e^{x}}$ simplifies to",
+    "options": [
+      "$0$",
+      "$2$",
+      "$1$",
+      "$\\ln 2$"
+    ],
+    "answer": 2,
+    "explanation": "$\\frac{1}{1 + e^x} + \\frac{1}{1 + e^{-x}} = 1$, so $2I = \\int_{-1}^{1}1\\,dx = 2$ and $I = 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Spotting the pattern $e^x\\{f(x) + f'(x)\\}$, evaluate $\\int e^{x}\\left(\\frac{1}{x} - \\frac{1}{x^2}\\right)dx$.",
+    "options": [
+      "$-\\frac{e^x}{x^2} + C$",
+      "$e^x\\ln|x| + C$",
+      "$\\frac{e^x}{x^2} + C$",
+      "$\\frac{e^x}{x} + C$"
+    ],
+    "answer": 3,
+    "explanation": "With $f(x) = \\frac{1}{x}$, $f'(x) = -\\frac{1}{x^2}$, so the integral is $e^x f(x) + C = \\frac{e^x}{x} + C$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Each of the following is a valid form of $\\int \\frac{dx}{\\sqrt{1 - x^2}}$ EXCEPT",
+    "options": [
+      "$-\\cos^{-1}x + C$",
+      "$\\frac{\\pi}{2} - \\cos^{-1}x + C$",
+      "$\\cos^{-1}x + C$",
+      "$\\sin^{-1}x + C$"
+    ],
+    "answer": 2,
+    "explanation": "$\\frac{d}{dx}\\cos^{-1}x = -\\frac{1}{\\sqrt{1 - x^2}}$, so $\\cos^{-1}x$ has the wrong sign. The others differ from $\\sin^{-1}x$ by constants."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "If $x$ is measured in degrees, $\\int_0^{90}\\sin(x^\\circ)\\,dx$ equals",
+    "options": [
+      "$\\frac{\\pi}{180}$",
+      "$\\frac{180}{\\pi}$",
+      "$90$",
+      "$1$"
+    ],
+    "answer": 1,
+    "explanation": "$\\sin(x^\\circ) = \\sin\\frac{\\pi x}{180}$, so the integral is $\\frac{180}{\\pi}\\left[-\\cos\\frac{\\pi x}{180}\\right]_0^{90} = \\frac{180}{\\pi}(0 + 1) = \\frac{180}{\\pi}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Applying the property $\\int_0^a f(x)\\,dx = \\int_0^a f(a - x)\\,dx$, the value of $\\int_0^{\\pi}x\\sin x\\cos^2 x\\,dx$ is",
+    "options": [
+      "$\\frac{\\pi^2}{3}$",
+      "$\\frac{\\pi}{6}$",
+      "$\\frac{2\\pi}{3}$",
+      "$\\frac{\\pi}{3}$"
+    ],
+    "answer": 3,
+    "explanation": "The property gives $I = \\frac{\\pi}{2}\\int_0^{\\pi}\\sin x\\cos^2 x\\,dx = \\frac{\\pi}{2}\\left[-\\frac{\\cos^3 x}{3}\\right]_0^{\\pi} = \\frac{\\pi}{2}\\cdot\\frac{2}{3} = \\frac{\\pi}{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For which of these functions is $\\int_{-1}^{1} f(x)\\,dx$ NOT zero?",
+    "options": [
+      "$x^2\\sin x$",
+      "$x\\sin x$",
+      "$\\sin^3 x$",
+      "$x\\cos x$"
+    ],
+    "answer": 1,
+    "explanation": "$x\\sin x$ is even and positive on $(-1, 1)$ away from $0$, so its integral is positive. The other three are odd functions, whose integrals over $[-1, 1]$ vanish."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Substituting $u = 1 + \\ln x$, the antiderivative $\\int \\frac{dx}{x(1 + \\ln x)^2}$ is",
+    "options": [
+      "$\\ln|1 + \\ln x| + C$",
+      "$-\\frac{1}{3(1 + \\ln x)^3} + C$",
+      "$-\\frac{1}{1 + \\ln x} + C$",
+      "$\\frac{1}{1 + \\ln x} + C$"
+    ],
+    "answer": 2,
+    "explanation": "$du = \\frac{dx}{x}$, so the integral is $\\int u^{-2}\\,du = -\\frac{1}{u} + C = -\\frac{1}{1 + \\ln x} + C$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Watch the order of terms: for $|x| \\ne 3$, $\\int \\frac{dx}{9 - x^2}$ equals",
+    "options": [
+      "$\\frac{1}{6}\\ln\\left|\\frac{x - 3}{x + 3}\\right| + C$",
+      "$\\frac{1}{6}\\ln\\left|\\frac{3 + x}{3 - x}\\right| + C$",
+      "$\\frac{1}{3}\\ln\\left|\\frac{3 + x}{3 - x}\\right| + C$",
+      "$\\frac{1}{3}\\sin^{-1}\\frac{x}{3} + C$"
+    ],
+    "answer": 1,
+    "explanation": "$\\frac{1}{9 - x^2} = \\frac{1}{6}\\left(\\frac{1}{3 - x} + \\frac{1}{3 + x}\\right)$, which integrates to $\\frac{1}{6}\\left(\\ln|3 + x| - \\ln|3 - x|\\right) + C$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "After completing the square, $\\int \\frac{dx}{\\sqrt{x^2 + 6x + 13}}$ becomes",
+    "options": [
+      "$\\ln\\left|x - 3 + \\sqrt{x^2 + 6x + 13}\\right| + C$",
+      "$\\frac{1}{2}\\tan^{-1}\\frac{x + 3}{2} + C$",
+      "$\\ln\\left|x + 3 + \\sqrt{x^2 + 6x + 13}\\right| + C$",
+      "$\\sin^{-1}\\frac{x + 3}{2} + C$"
+    ],
+    "answer": 2,
+    "explanation": "$x^2 + 6x + 13 = (x + 3)^2 + 4$, and $\\int\\frac{du}{\\sqrt{u^2 + a^2}} = \\ln\\left|u + \\sqrt{u^2 + a^2}\\right| + C$ with $u = x + 3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Although the integrand is unbounded at the upper end, $\\int_0^{2}\\frac{dx}{\\sqrt{4 - x^2}}$ has the value",
+    "options": [
+      "not finite: the integral diverges",
+      "$\\pi$",
+      "$\\frac{\\pi}{4}$",
+      "$\\frac{\\pi}{2}$"
+    ],
+    "answer": 3,
+    "explanation": "$\\int\\frac{dx}{\\sqrt{4 - x^2}} = \\sin^{-1}\\frac{x}{2}$, and $\\sin^{-1}1 - \\sin^{-1}0 = \\frac{\\pi}{2}$, a finite value."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which of these improper integrals does NOT converge?",
+    "options": [
+      "$\\int_1^{\\infty}\\frac{dx}{\\sqrt{x}}$",
+      "$\\int_1^{\\infty}e^{-x}\\,dx$",
+      "$\\int_1^{\\infty}\\frac{dx}{x^{1.01}}$",
+      "$\\int_1^{\\infty}\\frac{dx}{x^2}$"
+    ],
+    "answer": 0,
+    "explanation": "$\\int_1^{\\infty}x^{-p}\\,dx$ converges only for $p > 1$. Here $p = \\frac{1}{2}$, and $\\left[2\\sqrt{x}\\right]_1^{\\infty}$ is infinite."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The improper integral $\\int_0^{8}x^{-1/3}\\,dx$ (unbounded integrand near zero) evaluates to",
+    "options": [
+      "$12$",
+      "$6$",
+      "not finite: the integral diverges",
+      "$4$"
+    ],
+    "answer": 1,
+    "explanation": "$\\int x^{-1/3}\\,dx = \\frac{3}{2}x^{2/3}$, so the value is $\\frac{3}{2}\\times 8^{2/3} = \\frac{3}{2}\\times 4 = 6$; it converges because the power $\\frac{1}{3}$ is less than $1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "An antiderivative of the exponential $3^{2x}$ with base three is",
+    "options": [
+      "$\\frac{3^{2x}}{2\\ln 3}$",
+      "$2\\cdot 3^{2x}\\ln 3$",
+      "$\\frac{3^{2x}}{\\ln 3}$",
+      "$\\frac{3^{2x + 1}}{2x + 1}$"
+    ],
+    "answer": 0,
+    "explanation": "$\\frac{d}{dx}3^{2x} = 3^{2x}\\cdot 2\\ln 3$, so dividing by $2\\ln 3$ gives the antiderivative $\\frac{3^{2x}}{2\\ln 3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Though $\\ln x \\to -\\infty$ at zero, the improper integral $\\int_0^{1}x\\ln x\\,dx$ equals",
+    "options": [
+      "$-\\frac{1}{4}$",
+      "not finite: the integral diverges",
+      "$-\\frac{1}{2}$",
+      "$\\frac{1}{4}$"
+    ],
+    "answer": 0,
+    "explanation": "By parts, $\\int x\\ln x\\,dx = \\frac{x^2}{2}\\ln x - \\frac{x^2}{4}$, and $x^2\\ln x \\to 0$ as $x \\to 0^+$. The value is $0 - \\frac{1}{4} = -\\frac{1}{4}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Using $x \\to \\frac{\\pi}{2} - x$, the improper integral $\\int_0^{\\pi/2}\\ln(\\tan x)\\,dx$ equals",
+    "options": [
+      "$-\\frac{\\pi}{2}\\ln 2$",
+      "$\\frac{\\pi}{2}\\ln 2$",
+      "not finite: the integral diverges",
+      "$0$"
+    ],
+    "answer": 3,
+    "explanation": "The substitution turns $\\ln\\tan x$ into $\\ln\\cot x = -\\ln\\tan x$, so $I = -I$ and $I = 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "If $\\int_a^b f(x)\\,dx = 5$, then $\\int_b^a 2f(x)\\,dx$ equals",
+    "options": [
+      "$10$",
+      "$\\frac{5}{2}$",
+      "$-10$",
+      "$-5$"
+    ],
+    "answer": 2,
+    "explanation": "Swapping the limits changes the sign, and the constant 2 comes out: $\\int_b^a 2f = -2\\int_a^b f = -10$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Over the full interval from $0$ to $\\pi$, Wallis' formula gives $\\int_0^{\\pi}\\sin^4 x\\,dx =$",
+    "options": [
+      "$\\frac{3\\pi}{8}$",
+      "$\\frac{3\\pi}{4}$",
+      "$\\frac{3\\pi}{16}$",
+      "$\\frac{3}{8}$"
+    ],
+    "answer": 0,
+    "explanation": "$\\int_0^{\\pi/2}\\sin^4 x\\,dx = \\frac{3 \\cdot 1}{4 \\cdot 2}\\cdot\\frac{\\pi}{2} = \\frac{3\\pi}{16}$, and $\\sin^4 x$ is symmetric about $\\frac{\\pi}{2}$, so the full value is $\\frac{3\\pi}{8}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The average (mean) value of $\\sin^2 x$ on the interval $[0, \\pi]$, defined as $\\frac{1}{\\pi}\\int_0^{\\pi}\\sin^2 x\\,dx$, is",
+    "options": [
+      "$\\frac{\\pi}{2}$",
+      "$1$",
+      "$\\frac{1}{\\pi}$",
+      "$\\frac{1}{2}$"
+    ],
+    "answer": 3,
+    "explanation": "$\\int_0^{\\pi}\\sin^2 x\\,dx = \\int_0^{\\pi}\\frac{1 - \\cos 2x}{2}\\,dx = \\frac{\\pi}{2}$; dividing by the length $\\pi$ gives $\\frac{1}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Counting the part under the axis as positive, the region between the straight line $y = 2x - 2$, the $x$-axis, $x = 0$ and $x = 3$ has area",
+    "options": [
+      "$3$",
+      "$4$",
+      "$6$",
+      "$5$"
+    ],
+    "answer": 3,
+    "explanation": "The line crosses the axis at $x = 1$: the triangle below has area $\\frac{1}{2}\\cdot 1\\cdot 2 = 1$ and the one above $\\frac{1}{2}\\cdot 2\\cdot 4 = 4$, total $5$. The signed integral is only $3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Measured as a positive quantity, the region trapped by the cosine curve $y = \\cos x$ and the $x$-axis over $0 \\le x \\le \\frac{3\\pi}{2}$ has area",
+    "options": [
+      "$3$",
+      "$2$",
+      "$1$",
+      "$-1$"
+    ],
+    "answer": 0,
+    "explanation": "From $0$ to $\\frac{\\pi}{2}$ the area is $1$; from $\\frac{\\pi}{2}$ to $\\frac{3\\pi}{2}$ the curve is below the axis with area $2$. Total $3$, while the signed integral is $-1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The area between $y = x^3$ and the $x$-axis from $x = -1$ to $x = 2$ is",
+    "options": [
+      "$4$",
+      "$\\frac{9}{4}$",
+      "$\\frac{17}{4}$",
+      "$\\frac{15}{4}$"
+    ],
+    "answer": 2,
+    "explanation": "Split at $0$: $\\left|\\int_{-1}^{0}x^3\\,dx\\right| + \\int_0^2 x^3\\,dx = \\frac{1}{4} + 4 = \\frac{17}{4}$. The signed value $\\frac{15}{4}$ is not the area."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The area enclosed by $y = x^2$ and $y = 3x$ is",
+    "options": [
+      "$\\frac{27}{2}$",
+      "$9$",
+      "$\\frac{9}{2}$",
+      "$\\frac{3}{2}$"
+    ],
+    "answer": 2,
+    "explanation": "They meet at $x = 0$ and $x = 3$. Area $= \\int_0^3(3x - x^2)\\,dx = \\frac{27}{2} - 9 = \\frac{9}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The area enclosed between $y = x^2$ and $y = x^3$ is",
+    "options": [
+      "$\\frac{1}{6}$",
+      "$\\frac{7}{12}$",
+      "$\\frac{1}{20}$",
+      "$\\frac{1}{12}$"
+    ],
+    "answer": 3,
+    "explanation": "They meet at $x = 0, 1$, and $x^2 \\ge x^3$ there. Area $= \\int_0^1(x^2 - x^3)\\,dx = \\frac{1}{3} - \\frac{1}{4} = \\frac{1}{12}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The area enclosed by $|x| + |y| = 3$ is",
+    "options": [
+      "$9$",
+      "$12$",
+      "$36$",
+      "$18$"
+    ],
+    "answer": 3,
+    "explanation": "The curve is a square with diagonals of length $6$; area $= \\frac{1}{2} \\times 6 \\times 6 = 18$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The area enclosed by $4x^2 + 9y^2 = 36$ is",
+    "options": [
+      "$6\\pi$",
+      "$12\\pi$",
+      "$36\\pi$",
+      "$13\\pi$"
+    ],
+    "answer": 0,
+    "explanation": "In standard form $\\frac{x^2}{9} + \\frac{y^2}{4} = 1$, so $a = 3$, $b = 2$ and the area is $\\pi ab = 6\\pi$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The area of the region in the first quadrant inside $x^2 + y^2 = 4$ and above the line $x + y = 2$ is",
+    "options": [
+      "$\\frac{\\pi}{2} - 1$",
+      "$\\pi - 2$",
+      "$2\\pi - 2$",
+      "$\\pi - 1$"
+    ],
+    "answer": 1,
+    "explanation": "The quarter circle has area $\\frac{1}{4}\\pi(2)^2 = \\pi$; remove the triangle with vertices $(0,0), (2,0), (0,2)$ of area $2$, leaving $\\pi - 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The strip under the decaying curve $y = e^{-x}$ between the verticals $x = -\\ln 2$ and $x = \\ln 2$ has area",
+    "options": [
+      "$2$",
+      "$\\frac{3}{2}$",
+      "$\\frac{5}{2}$",
+      "$\\frac{1}{2}$"
+    ],
+    "answer": 1,
+    "explanation": "$\\int_{-\\ln 2}^{\\ln 2}e^{-x}\\,dx = e^{\\ln 2} - e^{-\\ln 2} = 2 - \\frac{1}{2} = \\frac{3}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The area under $y = \\frac{1}{x}$ from $x = 1$ to $x = e^2$ is",
+    "options": [
+      "$1$",
+      "$2$",
+      "$e^2 - 1$",
+      "$\\frac{1}{2}$"
+    ],
+    "answer": 1,
+    "explanation": "$\\int_1^{e^2}\\frac{dx}{x} = \\ln e^2 - \\ln 1 = 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which of these regions has an infinite area?",
+    "options": [
+      "Under $y = e^{-x}$ for $x \\ge 0$",
+      "Under $y = \\frac{1}{\\sqrt{x}}$ for $0 < x \\le 1$",
+      "Under $y = \\frac{1}{x}$ for $x \\ge 1$",
+      "Under $y = \\frac{1}{x^2}$ for $x \\ge 1$"
+    ],
+    "answer": 2,
+    "explanation": "$\\int_1^{R}\\frac{dx}{x} = \\ln R \\to \\infty$. The other three areas are $1$, $1$ and $2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The area bounded by the parabola $y^2 = 8x$ and its latus rectum is",
+    "options": [
+      "$\\frac{32}{3}$",
+      "$\\frac{16}{3}$",
+      "$\\frac{8}{3}$",
+      "$\\frac{64}{3}$"
+    ],
+    "answer": 0,
+    "explanation": "Here $a = 2$, so the latus rectum is $x = 2$. Area $= 2\\int_0^2\\sqrt{8x}\\,dx = 2\\sqrt{8}\\cdot\\frac{2}{3}(2)^{3/2} = \\frac{32}{3}$, matching $\\frac{8a^2}{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The area enclosed by $y = |x - 1|$ and $y = 1$ is",
+    "options": [
+      "$\\frac{3}{2}$",
+      "$\\frac{1}{2}$",
+      "$2$",
+      "$1$"
+    ],
+    "answer": 3,
+    "explanation": "The region is a triangle with vertices $(0, 1)$, $(2, 1)$ and $(1, 0)$: area $= \\frac{1}{2} \\times 2 \\times 1 = 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Between consecutive crossings at $x = \\frac{\\pi}{4}$ and $x = \\frac{5\\pi}{4}$, the lens enclosed by the sine and cosine curves has area",
+    "options": [
+      "$2\\sqrt{2}$",
+      "$\\sqrt{2}$",
+      "$4$",
+      "$2$"
+    ],
+    "answer": 0,
+    "explanation": "Here $\\sin x \\ge \\cos x$, so the area is $[-\\cos x - \\sin x]_{\\pi/4}^{5\\pi/4} = \\sqrt{2} - (-\\sqrt{2}) = 2\\sqrt{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The area enclosed between $y = x^2$ and $y = 4 - x^2$ is",
+    "options": [
+      "$\\frac{16\\sqrt{2}}{3}$",
+      "$\\frac{32}{3}$",
+      "$\\frac{8\\sqrt{2}}{3}$",
+      "$\\frac{16}{3}$"
+    ],
+    "answer": 0,
+    "explanation": "They meet at $x = \\pm\\sqrt{2}$. Area $= 2\\int_0^{\\sqrt2}(4 - 2x^2)\\,dx = 2\\left(4\\sqrt2 - \\frac{4\\sqrt2}{3}\\right) = \\frac{16\\sqrt2}{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "If $f$ is continuous, keeps one sign on $[a, b]$ with $a < b$, and $\\int_a^b f(x)\\,dx < 0$, then the graph of $f$ on $[a, b]$ lies",
+    "options": [
+      "on the $y$-axis",
+      "above the $x$-axis",
+      "below the $x$-axis",
+      "on both sides of the $x$-axis"
+    ],
+    "answer": 2,
+    "explanation": "With $a < b$, a negative integral of a one-signed function means $f(x) < 0$, so the curve is below the $x$-axis and the area is the absolute value of the integral."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The region below the axis, bounded by the logarithmic curve $y = \\ln x$, the $x$-axis and the vertical line $x = \\frac{1}{e}$, has area",
+    "options": [
+      "$\\frac{1}{e}$",
+      "$1 - \\frac{1}{e}$",
+      "$\\frac{2}{e} - 1$",
+      "$1 - \\frac{2}{e}$"
+    ],
+    "answer": 3,
+    "explanation": "$\\int_{1/e}^{1}\\ln x\\,dx = [x\\ln x - x]_{1/e}^{1} = -1 + \\frac{2}{e}$, a negative number, so the area is $1 - \\frac{2}{e}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The area enclosed between the curve $x = 9 - y^2$ and the $y$-axis is",
+    "options": [
+      "$18$",
+      "$36$",
+      "$27$",
+      "$54$"
+    ],
+    "answer": 1,
+    "explanation": "The curve meets the $y$-axis at $y = \\pm 3$. Area $= \\int_{-3}^{3}(9 - y^2)\\,dy = 54 - 18 = 36$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A field is bounded by the $x$-axis and the curve $y = 30 - \\frac{x^2}{30}$, with $x$ and $y$ in metres. Its area in hectares ($1$ ha $= 10\\,000$ m$^2$) is",
+    "options": [
+      "$1.2$",
+      "$0.012$",
+      "$0.12$",
+      "$12$"
+    ],
+    "answer": 2,
+    "explanation": "The curve meets the axis at $x = \\pm 30$. Area $= 2\\int_0^{30}\\left(30 - \\frac{x^2}{30}\\right)dx = 2(900 - 300) = 1200$ m$^2 = 0.12$ ha."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Adding the lobes above and below the axis, the total region between the cubic $y = x^3 - 4x$ and the $x$-axis on $[-2, 2]$ measures",
+    "options": [
+      "$4$",
+      "$0$",
+      "$8$",
+      "$16$"
+    ],
+    "answer": 2,
+    "explanation": "$\\int_0^2(4x - x^3)\\,dx = 8 - 4 = 4$ for the lobe below the axis, and the odd symmetry gives another $4$ on $[-2, 0]$. Total $8$; the signed integral is $0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The area enclosed by $y = |x|$ and $y = 2 - x^2$ is",
+    "options": [
+      "$\\frac{10}{3}$",
+      "$\\frac{5}{3}$",
+      "$\\frac{7}{6}$",
+      "$\\frac{7}{3}$"
+    ],
+    "answer": 3,
+    "explanation": "They meet at $x = \\pm 1$. Area $= 2\\int_0^1(2 - x^2 - x)\\,dx = 2\\left(2 - \\frac{1}{3} - \\frac{1}{2}\\right) = \\frac{7}{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A single hump of the stretched wave $y = 3\\sin\\frac{x}{2}$, from $x = 0$ to $x = 2\\pi$, encloses with the axis an area of",
+    "options": [
+      "$12$",
+      "$6$",
+      "$3$",
+      "$4$"
+    ],
+    "answer": 0,
+    "explanation": "$\\int_0^{2\\pi}3\\sin\\frac{x}{2}\\,dx = 3\\left[-2\\cos\\frac{x}{2}\\right]_0^{2\\pi} = 3(2 + 2) = 12$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The area enclosed by $x^2 + y^2 - 6x + 4y = 3$ is",
+    "options": [
+      "$16\\pi$",
+      "$13\\pi$",
+      "$4\\pi$",
+      "$3\\pi$"
+    ],
+    "answer": 0,
+    "explanation": "Completing squares: $(x - 3)^2 + (y + 2)^2 = 3 + 9 + 4 = 16$, a circle of radius $4$ with area $16\\pi$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The cotangent curve $y = \\cot x$ together with the $x$-axis and the verticals $x = \\frac{\\pi}{6}$, $x = \\frac{\\pi}{2}$ bounds a region whose area is",
+    "options": [
+      "$\\ln\\sqrt{3}$",
+      "$\\frac{1}{2}\\ln 2$",
+      "$\\sqrt{3} - 1$",
+      "$\\ln 2$"
+    ],
+    "answer": 3,
+    "explanation": "$\\int_{\\pi/6}^{\\pi/2}\\cot x\\,dx = [\\ln\\sin x]_{\\pi/6}^{\\pi/2} = 0 - \\ln\\frac{1}{2} = \\ln 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The area enclosed between $y = x^2$ and $y = |x|$ is",
+    "options": [
+      "$\\frac{1}{6}$",
+      "$\\frac{2}{3}$",
+      "$\\frac{1}{12}$",
+      "$\\frac{1}{3}$"
+    ],
+    "answer": 3,
+    "explanation": "They meet at $x = 0, \\pm 1$. Area $= 2\\int_0^1(x - x^2)\\,dx = 2 \\times \\frac{1}{6} = \\frac{1}{3}$; forgetting the left half gives $\\frac{1}{6}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The area of the unbounded region under $y = e^{-x}$ for $x \\ge 0$ is",
+    "options": [
+      "$1$",
+      "$\\frac{1}{e}$",
+      "infinite",
+      "$e$"
+    ],
+    "answer": 0,
+    "explanation": "$\\int_0^{\\infty}e^{-x}\\,dx = \\left[-e^{-x}\\right]_0^{\\infty} = 0 + 1 = 1$, finite even though the region never ends."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The total area between $y = \\frac{1}{1 + x^2}$ and the $x$-axis over the whole real line is",
+    "options": [
+      "$2\\pi$",
+      "$\\frac{\\pi}{2}$",
+      "$\\pi$",
+      "infinite"
+    ],
+    "answer": 2,
+    "explanation": "$\\int_{-\\infty}^{\\infty}\\frac{dx}{1 + x^2} = \\left[\\tan^{-1}x\\right]_{-\\infty}^{\\infty} = \\frac{\\pi}{2} - \\left(-\\frac{\\pi}{2}\\right) = \\pi$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The area under $y = \\sqrt{4 - x^2}$ from $x = 0$ to $x = 2$ is",
+    "options": [
+      "$\\frac{\\pi}{2}$",
+      "$4\\pi$",
+      "$\\pi$",
+      "$2\\pi$"
+    ],
+    "answer": 2,
+    "explanation": "The curve is the upper half of the circle of radius $2$; from $0$ to $2$ it bounds a quarter disc of area $\\frac{1}{4}\\pi(2)^2 = \\pi$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A horizontal line $y = c$ cuts the region between the parabola $y = x^2$ and the line $y = 4$ into two pieces of equal area. Then $c$ is",
+    "options": [
+      "$2$",
+      "$\\sqrt[3]{4}$",
+      "$\\sqrt{8}$",
+      "$\\sqrt[3]{16}$"
+    ],
+    "answer": 3,
+    "explanation": "The area between $y = x^2$ and $y = c$ is $\\frac{4}{3}c^{3/2}$, and the whole region is $\\frac{32}{3}$. Setting $\\frac{4}{3}c^{3/2} = \\frac{16}{3}$ gives $c^{3/2} = 4$, so $c = 4^{2/3} = \\sqrt[3]{16}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The endless region beneath the exponential $y = 3^{-x}$ for $x \\ge 0$ has finite area equal to",
+    "options": [
+      "$\\frac{1}{3}$",
+      "$3$",
+      "$\\frac{1}{\\ln 3}$",
+      "$\\ln 3$"
+    ],
+    "answer": 2,
+    "explanation": "$\\int_0^{\\infty}3^{-x}\\,dx = \\left[-\\frac{3^{-x}}{\\ln 3}\\right]_0^{\\infty} = \\frac{1}{\\ln 3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Reading off the highest derivative and its power in $y''' + 2(y'')^5 - y = e^x$, the order and degree are",
+    "options": [
+      "order 3, degree 5",
+      "order 3, degree 1",
+      "order 5, degree 3",
+      "order 2, degree 5"
+    ],
+    "answer": 1,
+    "explanation": "The highest derivative is $y'''$ (order 3), and it appears to the first power, so the degree is 1; the fifth power sits on the lower derivative $y''$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For which of these differential equations is the degree NOT defined?",
+    "options": [
+      "$\\sqrt{1 + (y')^2} = y''$",
+      "$y''' + xy = 0$",
+      "$y'' + \\sin(y') = 0$",
+      "$(y'')^2 + y' = 0$"
+    ],
+    "answer": 2,
+    "explanation": "$\\sin(y')$ cannot be written as a polynomial in the derivatives, so the degree is undefined. Squaring the last equation gives a polynomial of degree 2."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The degree of $\\left(\\frac{d^2y}{dx^2}\\right)^{1/3} = \\frac{dy}{dx} + 1$ is",
+    "options": [
+      "$1$",
+      "$\\frac{1}{3}$",
+      "$2$",
+      "$3$"
+    ],
+    "answer": 0,
+    "explanation": "Cubing removes the fractional power: $\\frac{d^2y}{dx^2} = \\left(\\frac{dy}{dx} + 1\\right)^3$. The highest derivative now has power 1."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Once initial conditions fix every constant, a particular solution contains how many arbitrary constants?",
+    "options": [
+      "exactly one",
+      "as many as the order",
+      "one less than the order",
+      "none"
+    ],
+    "answer": 3,
+    "explanation": "A particular solution is obtained by giving definite values to all the arbitrary constants of the general solution, so none remain."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The relation $y = (A + B)e^{x}$ seems to carry two arbitrary constants. The order of the differential equation it actually represents is",
+    "options": [
+      "$1$",
+      "$2$",
+      "$0$",
+      "$3$"
+    ],
+    "answer": 0,
+    "explanation": "$A + B$ is really a single constant $C$, so $y = Ce^x$ is a one-parameter family; eliminating $C$ gives $\\frac{dy}{dx} = y$, of order 1."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The differential equation of the family $y = Ae^{2x} + Be^{-2x}$ is",
+    "options": [
+      "$y'' + 4y' = 0$",
+      "$y'' = -4y$",
+      "$y'' = 4y$",
+      "$y'' = 2y$"
+    ],
+    "answer": 2,
+    "explanation": "$y'' = 4Ae^{2x} + 4Be^{-2x} = 4y$, which removes both constants."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The differential equation of the family of lines $y = cx + c^2$ is",
+    "options": [
+      "$y = \\frac{dy}{dx} + x\\left(\\frac{dy}{dx}\\right)^2$",
+      "$y = x\\frac{dy}{dx} - \\left(\\frac{dy}{dx}\\right)^2$",
+      "$\\frac{d^2y}{dx^2} = 0$",
+      "$y = x\\frac{dy}{dx} + \\left(\\frac{dy}{dx}\\right)^2$"
+    ],
+    "answer": 3,
+    "explanation": "Differentiating gives $\\frac{dy}{dx} = c$; substituting back for $c$ gives $y = x\\frac{dy}{dx} + \\left(\\frac{dy}{dx}\\right)^2$, a first-order equation."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Mind the minus sign: for $x > 0$, an integrating factor of $\\frac{dy}{dx} - \\frac{3y}{x} = x^2$ is",
+    "options": [
+      "$x^3$",
+      "$-3\\ln x$",
+      "$x^{-3}$",
+      "$e^{-3x}$"
+    ],
+    "answer": 2,
+    "explanation": "$P = -\\frac{3}{x}$, so IF $= e^{-3\\ln x} = x^{-3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "On $0 < x < \\pi$, the factor that makes $\\frac{dy}{dx} + y\\cot x = \\sin x$ exact (its integrating factor) is",
+    "options": [
+      "$e^{\\cot x}$",
+      "$\\sin x$",
+      "$\\cos x$",
+      "$\\operatorname{cosec} x$"
+    ],
+    "answer": 1,
+    "explanation": "IF $= e^{\\int\\cot x\\,dx} = e^{\\ln\\sin x} = \\sin x$, which is positive on $(0, \\pi)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Before reading off $P(x)$, divide through: an integrating factor of $(1 + x^2)\\frac{dy}{dx} + 2xy = 4x^2$ is",
+    "options": [
+      "$2x$",
+      "$\\frac{1}{1 + x^2}$",
+      "$1 + x^2$",
+      "$e^{x^2}$"
+    ],
+    "answer": 2,
+    "explanation": "Dividing gives $P = \\frac{2x}{1 + x^2}$, so IF $= e^{\\ln(1 + x^2)} = 1 + x^2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A quantity obeys $\\frac{dy}{dx} = -2y$ with starting value $y(0) = 5$. When $x = \\ln 3$ it has dropped to",
+    "options": [
+      "$\\frac{5}{9}$",
+      "$5 - 2\\ln 3$",
+      "$\\frac{5}{3}$",
+      "$45$"
+    ],
+    "answer": 0,
+    "explanation": "$y = 5e^{-2x}$, so $y(\\ln 3) = 5e^{-2\\ln 3} = \\frac{5}{9}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Separating variables in $y\\frac{dy}{dx} = x$ yields the family of curves",
+    "options": [
+      "$y^2 + x^2 = C$",
+      "$y^2 - x^2 = C$",
+      "$y = x + C$",
+      "$xy = C$"
+    ],
+    "answer": 1,
+    "explanation": "$y\\,dy = x\\,dx$ integrates to $\\frac{y^2}{2} = \\frac{x^2}{2} + C'$, that is $y^2 - x^2 = C$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Solving $\\frac{dy}{dx} = \\sqrt{\\frac{1 - y^2}{1 - x^2}}$ with $y(0) = \\frac{1}{2}$, the solution at $x = \\frac{1}{2}$ gives $y =$",
+    "options": [
+      "$\\frac{\\sqrt{3}}{2}$",
+      "$\\frac{1}{2}$",
+      "$1$",
+      "$\\frac{1}{\\sqrt{2}}$"
+    ],
+    "answer": 0,
+    "explanation": "Separating gives $\\sin^{-1}y = \\sin^{-1}x + C$ with $C = \\frac{\\pi}{6}$. At $x = \\frac{1}{2}$: $\\sin^{-1}y = \\frac{\\pi}{3}$, so $y = \\frac{\\sqrt{3}}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A quantity decays by $\\frac{dN}{dt} = -kN$ with $k = 0.0693$ per hour. Taking $\\ln 2 = 0.693$, its half-life in minutes is",
+    "options": [
+      "$14.4$",
+      "$10$",
+      "$600$",
+      "$865.8$"
+    ],
+    "answer": 2,
+    "explanation": "Half-life $= \\frac{\\ln 2}{k} = \\frac{0.693}{0.0693} = 10$ hours $= 600$ minutes."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A population grows by $\\frac{dP}{dt} = kP$ and doubles in 5 years. It becomes 8 times its first size after",
+    "options": [
+      "15 years",
+      "20 years",
+      "25 years",
+      "40 years"
+    ],
+    "answer": 0,
+    "explanation": "$P = P_0 2^{t/5}$; $2^{t/5} = 8 = 2^3$ gives $t = 15$ years."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which right-hand side would make $\\frac{dy}{dx} = f(x, y)$ fail to be a homogeneous equation?",
+    "options": [
+      "$e^{y/x} + \\frac{y}{x}$",
+      "$\\frac{x^2 - y^2}{2xy}$",
+      "$\\frac{x^2 + y}{xy}$",
+      "$\\frac{y}{x}\\ln\\frac{y}{x}$"
+    ],
+    "answer": 2,
+    "explanation": "Replacing $x, y$ by $tx, ty$ turns $\\frac{x^2 + y}{xy}$ into $\\frac{t^2x^2 + ty}{t^2xy}$, which is not the same; the other three depend only on $\\frac{y}{x}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For $\\frac{dy}{dx} = \\frac{x + y + 3}{x + y - 1}$, the substitution that separates the variables is",
+    "options": [
+      "$x = vy$",
+      "$v = x + y$",
+      "$y = vx$",
+      "$v = xy$"
+    ],
+    "answer": 1,
+    "explanation": "With $v = x + y$, $\\frac{dv}{dx} = 1 + \\frac{v + 3}{v - 1}$, which is a function of $v$ alone, so the variables separate."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "To make $\\frac{dy}{dx} + y = xy^3$ linear, the right substitution is $z =$",
+    "options": [
+      "$y^{2}$",
+      "$y^{-3}$",
+      "$y^{3}$",
+      "$y^{-2}$"
+    ],
+    "answer": 3,
+    "explanation": "For the Bernoulli equation $y' + Py = Qy^n$ the substitution is $z = y^{1 - n}$; with $n = 3$, $z = y^{-2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For what value of $k$ is $(3x^2y + ky^2)\\,dx + (x^3 + 4xy)\\,dy = 0$ exact?",
+    "options": [
+      "$4$",
+      "$1$",
+      "$3$",
+      "$2$"
+    ],
+    "answer": 3,
+    "explanation": "Exactness needs $\\frac{\\partial M}{\\partial y} = \\frac{\\partial N}{\\partial x}$: $3x^2 + 2ky = 3x^2 + 4y$, so $k = 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Integrate twice: if $y'' = 6x$ with $y(0) = 2$ and $y'(0) = -1$, then $y(1)$ is",
+    "options": [
+      "$1$",
+      "$2$",
+      "$3$",
+      "$0$"
+    ],
+    "answer": 1,
+    "explanation": "$y' = 3x^2 - 1$ and $y = x^3 - x + 2$, so $y(1) = 1 - 1 + 2 = 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The general solution of $\\frac{d^2y}{dx^2} + 9y = 0$ is",
+    "options": [
+      "$(A + Bx)e^{3x}$",
+      "$Ae^{3x} + Be^{-3x}$",
+      "$A\\cos 9x + B\\sin 9x$",
+      "$A\\cos 3x + B\\sin 3x$"
+    ],
+    "answer": 3,
+    "explanation": "The auxiliary equation $m^2 + 9 = 0$ has roots $\\pm 3i$, giving $A\\cos 3x + B\\sin 3x$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The general solution of $y'' - 5y' + 6y = 0$ is",
+    "options": [
+      "$Ae^{x} + Be^{6x}$",
+      "$Ae^{2x} + Be^{3x}$",
+      "$Ae^{-2x} + Be^{-3x}$",
+      "$Ae^{-x} + Be^{6x}$"
+    ],
+    "answer": 1,
+    "explanation": "$m^2 - 5m + 6 = 0$ gives $m = 2, 3$, so $y = Ae^{2x} + Be^{3x}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The characteristic equation of $y'' - 4y' + 4y = 0$ has a double root. Hence its complete solution is",
+    "options": [
+      "$(A + Bx)e^{2x}$",
+      "$(A + Bx)e^{-2x}$",
+      "$Ae^{2x} + Be^{2x}$",
+      "$A\\cos 2x + B\\sin 2x$"
+    ],
+    "answer": 0,
+    "explanation": "$m^2 - 4m + 4 = 0$ has the repeated root $m = 2$, so the second solution is $xe^{2x}$. $Ae^{2x} + Be^{2x}$ is really one constant, not a general solution."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $\\frac{dy}{dx} = 3 - y$ and $y(0) = 0$, then $\\lim_{x \\to \\infty}y(x)$ is",
+    "options": [
+      "$1$",
+      "infinite",
+      "$0$",
+      "$3$"
+    ],
+    "answer": 3,
+    "explanation": "The solution is $y = 3(1 - e^{-x})$, which tends to $3$ as $x \\to \\infty$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Testing each candidate in $y'' - 4y = 0$, which one is NOT a solution?",
+    "options": [
+      "$\\sin 2x$",
+      "$e^{2x}$",
+      "$e^{2x} - e^{-2x}$",
+      "$3e^{-2x}$"
+    ],
+    "answer": 0,
+    "explanation": "For $\\sin 2x$, $y'' - 4y = -4\\sin 2x - 4\\sin 2x = -8\\sin 2x \\ne 0$. The roots of $m^2 - 4 = 0$ are $\\pm 2$, so the exponentials work."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which of these first-order equations is a Bernoulli equation rather than a linear one?",
+    "options": [
+      "$x\\frac{dy}{dx} + 2y = x^3$",
+      "$\\frac{dy}{dx} + y = e^x$",
+      "$\\frac{dy}{dx} + \\frac{y}{x} = y^2\\ln x$",
+      "$\\frac{dy}{dx} = y\\cos x$"
+    ],
+    "answer": 2,
+    "explanation": "The term $y^2$ on the right gives the Bernoulli form $y' + Py = Qy^n$ with $n = 2$; the other three are linear in $y$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Multiplying by the integrating factor $x^2$, solve $x\\frac{dy}{dx} + 2y = x^2$ with $y(1) = 1$ for $x > 0$. Then $y(2)$ equals",
+    "options": [
+      "$\\frac{19}{16}$",
+      "$\\frac{5}{4}$",
+      "$\\frac{19}{8}$",
+      "$\\frac{17}{16}$"
+    ],
+    "answer": 0,
+    "explanation": "The equation becomes $\\frac{d}{dx}(x^2y) = x^3$, so $x^2y = \\frac{x^4}{4} + \\frac{3}{4}$. At $x = 2$: $4y = 4 + \\frac{3}{4}$, so $y = \\frac{19}{16}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Solving $\\frac{dy}{dx} = 2y + 4$ with $y(0) = 0$, the value $y\\left(\\frac{\\ln 3}{2}\\right)$ is",
+    "options": [
+      "$4$",
+      "$6$",
+      "$8$",
+      "$2$"
+    ],
+    "answer": 0,
+    "explanation": "$y + 2 = 2e^{2x}$, so $y = 2e^{2x} - 2$; at $x = \\frac{\\ln 3}{2}$, $y = 2 \\times 3 - 2 = 4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The differential equation of the family $y = ax^3$, where $a$ is a parameter, is",
+    "options": [
+      "$3x\\frac{dy}{dx} = y$",
+      "$x\\frac{dy}{dx} = 3y$",
+      "$\\frac{dy}{dx} = 3y$",
+      "$x\\frac{dy}{dx} = y + 3$"
+    ],
+    "answer": 1,
+    "explanation": "$\\frac{dy}{dx} = 3ax^2 = \\frac{3y}{x}$, so $x\\frac{dy}{dx} = 3y$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The separable equation $\\frac{dy}{dx} = 2xy^2$ with $y(0) = 1$ gives, at $x = \\frac{1}{2}$,",
+    "options": [
+      "$y = \\frac{3}{4}$",
+      "$y = 2$",
+      "$y = \\frac{4}{3}$",
+      "$y = \\frac{5}{4}$"
+    ],
+    "answer": 2,
+    "explanation": "$-\\frac{1}{y} = x^2 + C$ with $C = -1$, so $y = \\frac{1}{1 - x^2}$ and $y\\left(\\frac{1}{2}\\right) = \\frac{4}{3}$."
+  }
+]

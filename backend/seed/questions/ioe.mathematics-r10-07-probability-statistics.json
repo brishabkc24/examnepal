@@ -1,0 +1,1442 @@
+[
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A positive divisor of $2^n$, where $n$ is even, is chosen at random from all its divisors. The probability that the chosen divisor is a perfect square is",
+    "options": [
+      "$\\frac{1}{2}$",
+      "$\\frac{n + 2}{2(n + 1)}$",
+      "$\\frac{n + 2}{2n}$",
+      "$\\frac{n}{2(n + 1)}$"
+    ],
+    "answer": 1,
+    "explanation": "The divisors are $2^0, 2^1, \\ldots, 2^n$, which is $n + 1$ of them. The squares are those with even exponent $0, 2, \\ldots, n$, which is $\\frac n2 + 1$ of them, giving $\\frac{n + 2}{2(n + 1)}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Two different numbers are picked at random from $1, 2, 3, \\ldots, 2n$ (with $n \\ge 2$). The probability that their sum is even is",
+    "options": [
+      "$\\frac{n - 1}{2n - 1}$",
+      "$\\frac{n}{2n - 1}$",
+      "$\\frac{1}{2}$",
+      "$\\frac{n - 1}{2n}$"
+    ],
+    "answer": 0,
+    "explanation": "The sum is even when both are odd or both are even: $\\frac{2\\binom{n}{2}}{\\binom{2n}{2}} = \\frac{n(n-1)}{n(2n-1)} = \\frac{n-1}{2n-1}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A coin showing a head with probability $p$ ($0 < p < 1$) is tossed until the first head appears. The probability that the first head comes on an odd-numbered toss is",
+    "options": [
+      "$\\frac{1}{1 + p}$",
+      "$\\frac{1 - p}{2 - p}$",
+      "$\\frac{1}{2 - p}$",
+      "$\\frac{p}{2 - p}$"
+    ],
+    "answer": 2,
+    "explanation": "With $q = 1 - p$, $P = p + pq^2 + pq^4 + \\cdots = \\frac{p}{1 - q^2} = \\frac{1}{1 + q} = \\frac{1}{2 - p}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Two players throw a fair die in turn, the first player starting, and whoever throws a six first wins. The ratio of the first player's chance of winning to the second player's chance is",
+    "options": [
+      "$5 : 6$",
+      "$1 : 1$",
+      "$6 : 5$",
+      "$6 : 11$"
+    ],
+    "answer": 2,
+    "explanation": "The first player wins with probability $\\frac{1/6}{1 - 25/36} = \\frac{6}{11}$, so the second wins with $\\frac{5}{11}$; the ratio is $6 : 5$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In a family of $n$ children ($n \\ge 2$), each child is equally likely to be a boy or a girl, independently. The probability that the family has at least one boy and at least one girl is",
+    "options": [
+      "$1 - 2^{-(n + 1)}$",
+      "$1 - 2^{-n}$",
+      "$1 - 2^{1 - n}$",
+      "$2^{1 - n}$"
+    ],
+    "answer": 2,
+    "explanation": "The only failing cases are all boys or all girls, with total probability $2 \\cdot 2^{-n} = 2^{1-n}$. So the answer is $1 - 2^{1-n}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "$n$ letters ($n \\ge 2$) are placed at random into their $n$ addressed envelopes, one letter in each. The probability that exactly $n - 1$ letters go into their correct envelopes is",
+    "options": [
+      "$\\frac{n}{n!}$",
+      "$\\frac{1}{n!}$",
+      "$0$",
+      "$\\frac{1}{(n - 1)!}$"
+    ],
+    "answer": 2,
+    "explanation": "If $n - 1$ letters are correct, the one envelope left must belong to the last letter, so it is correct too. Exactly $n - 1$ correct is impossible, so the probability is $0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Of $n$ coins in a purse, one has heads on both faces and the rest are fair. A coin is picked at random and tossed $k$ times, showing a head every time. The probability that it is the two-headed coin is",
+    "options": [
+      "$\\frac{1}{1 + (n - 1)2^k}$",
+      "$\\frac{1}{n}$",
+      "$\\frac{2^k}{2^k + n - 1}$",
+      "$\\frac{2^k}{2^k + n}$"
+    ],
+    "answer": 2,
+    "explanation": "By Bayes' theorem, $P = \\frac{\\frac1n\\cdot 1}{\\frac1n + \\frac{n-1}{n}\\cdot 2^{-k}}$. Multiplying top and bottom by $n2^k$ gives $\\frac{2^k}{2^k + n - 1}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For a binomial variable $X$ with $n$ trials and success probability $p$ ($q = 1 - p$), the ratio $\\frac{P(X = r + 1)}{P(X = r)}$ equals",
+    "options": [
+      "$\\frac{n - r}{r + 1}\\cdot\\frac{p}{q}$",
+      "$\\frac{n - r}{r + 1}\\cdot\\frac{q}{p}$",
+      "$\\frac{r + 1}{n - r}\\cdot\\frac{p}{q}$",
+      "$\\frac{n - r + 1}{r}\\cdot\\frac{p}{q}$"
+    ],
+    "answer": 0,
+    "explanation": "$\\frac{\\binom{n}{r+1}p^{r+1}q^{n-r-1}}{\\binom{n}{r}p^r q^{n-r}} = \\frac{n!/((r+1)!(n-r-1)!)}{n!/(r!(n-r)!)}\\cdot\\frac{p}{q} = \\frac{n-r}{r+1}\\cdot\\frac{p}{q}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For a binomial variable with $n$ trials and success probability $p$, the sum of the mean and the variance is",
+    "options": [
+      "$np(1 + p)$",
+      "$np(2 + p)$",
+      "$2np$",
+      "$np(2 - p)$"
+    ],
+    "answer": 3,
+    "explanation": "Mean $+$ variance $= np + np(1 - p) = np(2 - p)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The graph of the probability density function of $X$ is the straight segment from $(0, 0)$ to $(a, h)$, and the density is zero outside $[0, a]$. The height $h$ must be",
+    "options": [
+      "$\\frac{a}{2}$",
+      "$\\frac{2}{a}$",
+      "$2a$",
+      "$\\frac{1}{a}$"
+    ],
+    "answer": 1,
+    "explanation": "The total area under a density is $1$. The region is a triangle of area $\\frac12 a h$, so $\\frac12 a h = 1$ and $h = \\frac{2}{a}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The graph of the density function of $X$ is a straight line falling from a point on the $y$-axis at $x = 0$ to the point $(a, 0)$, and the density is zero outside $[0, a]$. The probability $P\\left(X \\le \\frac{a}{2}\\right)$ is",
+    "options": [
+      "$\\frac{1}{4}$",
+      "$\\frac{1}{2}$",
+      "$\\frac{3}{4}$",
+      "$\\frac{7}{8}$"
+    ],
+    "answer": 2,
+    "explanation": "The area to the right of $\\frac{a}{2}$ is a triangle similar to the whole one with half the size, so its area is $\\frac14$ of the total. Hence $P\\left(X \\le \\frac a2\\right) = 1 - \\frac14 = \\frac34$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "$X$ has density $f(x) = \\frac{2x}{a^2}$ for $0 \\le x \\le a$ and $0$ elsewhere, so its graph is a straight line rising from the origin. The mean of $X$ is",
+    "options": [
+      "$\\frac{a}{3}$",
+      "$\\frac{3a}{4}$",
+      "$\\frac{2a}{3}$",
+      "$\\frac{a}{2}$"
+    ],
+    "answer": 2,
+    "explanation": "$E(X) = \\int_0^a x\\cdot\\frac{2x}{a^2}\\,dx = \\frac{2}{a^2}\\cdot\\frac{a^3}{3} = \\frac{2a}{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The graph of the distribution function $F(x)$ of $X$ is the straight segment from $(0, 0)$ to $(b, 1)$, with $F = 0$ before it and $F = 1$ after it. On $0 < x < b$ the density of $X$ is",
+    "options": [
+      "$\\frac{x}{b}$",
+      "$\\frac{1}{b}$",
+      "$b$",
+      "$1$"
+    ],
+    "answer": 1,
+    "explanation": "The density is the slope of the distribution function. The segment rises $1$ over a run of $b$, so $f(x) = \\frac{1}{b}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A random variable has distribution function $F(x) = \\frac{x^2}{c^2}$ for $0 \\le x \\le c$, with $F(x) = 1$ for $x > c$. Its median is",
+    "options": [
+      "$\\frac{c}{4}$",
+      "$\\frac{c}{\\sqrt{2}}$",
+      "$\\frac{2c}{3}$",
+      "$\\frac{c}{2}$"
+    ],
+    "answer": 1,
+    "explanation": "The median $m$ satisfies $F(m) = \\frac12$, so $\\frac{m^2}{c^2} = \\frac12$ and $m = \\frac{c}{\\sqrt2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Independent events $E$ and $F$ happen with chances $a$ and $b$. It is known that exactly one of the two happened. The chance that it was $E$ is",
+    "options": [
+      "$\\frac{a(1 - b)}{a + b - 2ab}$",
+      "$\\frac{a(1 - b)}{a + b - ab}$",
+      "$\\frac{a}{a + b}$",
+      "$a(1 - b)$"
+    ],
+    "answer": 0,
+    "explanation": "$P(\\text{only } E) = a(1 - b)$ and $P(\\text{exactly one}) = a(1 - b) + b(1 - a) = a + b - 2ab$. The conditional chance is their quotient."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A trial succeeds with probability $p$ and is repeated independently until the first success. The expected number of trials needed is",
+    "options": [
+      "$\\frac{1}{1 - p}$",
+      "$\\frac{1}{p}$",
+      "$\\frac{1 - p}{p}$",
+      "$\\frac{p}{1 - p}$"
+    ],
+    "answer": 1,
+    "explanation": "With $q = 1 - p$, $E = \\sum_{k \\ge 1} k p q^{k-1} = \\frac{p}{(1 - q)^2} = \\frac{1}{p}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A number $x$ is chosen at random from the interval $[0, 3]$. The probability that the equation $t^2 + 2xt + 2x = 0$ has real roots in $t$ is",
+    "options": [
+      "$\\frac{1}{6}$",
+      "$\\frac{1}{3}$",
+      "$\\frac{1}{2}$",
+      "$\\frac{2}{3}$"
+    ],
+    "answer": 1,
+    "explanation": "Real roots need $4x^2 - 8x \\ge 0$, i.e. $x \\le 0$ or $x \\ge 2$. In $[0, 3]$ this is the interval $[2, 3]$ (plus the single point $0$), of length $1$, so the probability is $\\frac13$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A point $(x, y)$ is chosen at random in the square $0 \\le x \\le 1$, $0 \\le y \\le 1$. The probability that it lies on or below the curve $y = x^2$ is",
+    "options": [
+      "$\\frac{1}{4}$",
+      "$\\frac{1}{3}$",
+      "$\\frac{1}{2}$",
+      "$\\frac{2}{3}$"
+    ],
+    "answer": 1,
+    "explanation": "The probability is the area under $y = x^2$ divided by the square's area $1$: $\\int_0^1 x^2\\,dx = \\frac13$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Two numbers are picked at random from the interval $[0, 1]$, independently of each other. The probability that their product is at most $\\frac{1}{2}$ is",
+    "options": [
+      "$\\frac{1 + \\ln 2}{2}$",
+      "$\\frac{1}{2}$",
+      "$\\frac{1 - \\ln 2}{2}$",
+      "$\\frac{\\ln 2}{2}$"
+    ],
+    "answer": 0,
+    "explanation": "The pair is a random point of the unit square. The region $xy > \\frac12$ has area $\\int_{1/2}^1\\left(1 - \\frac{1}{2x}\\right)dx = \\frac12 - \\frac12\\ln 2$, so $P = 1 - \\frac12 + \\frac12\\ln 2 = \\frac{1 + \\ln 2}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A rod of length $L$ is cut at a point chosen at random along it. The probability that the shorter piece is less than $\\frac{L}{3}$ long is",
+    "options": [
+      "$\\frac{1}{2}$",
+      "$\\frac{1}{3}$",
+      "$\\frac{2}{3}$",
+      "$\\frac{1}{6}$"
+    ],
+    "answer": 2,
+    "explanation": "The shorter piece is under $\\frac L3$ when the cut is within $\\frac L3$ of either end. Those two stretches have total length $\\frac{2L}{3}$, giving $\\frac23$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A point is chosen at random inside a regular hexagon. The ratio of the probability that it lies inside the hexagon's inscribed circle to the probability that it does not is",
+    "options": [
+      "$\\pi : (3\\sqrt{3} - \\pi)$",
+      "$\\pi : (2\\sqrt{3} - \\pi)$",
+      "$\\pi : 2\\sqrt{3}$",
+      "$\\pi : (4 - \\pi)$"
+    ],
+    "answer": 1,
+    "explanation": "For side $s$, the hexagon's area is $\\frac{3\\sqrt3}{2}s^2$ and the inscribed circle (radius $\\frac{\\sqrt3}{2}s$) has area $\\frac{3\\pi}{4}s^2$. The ratio is $\\frac{3\\pi}{4} : \\left(\\frac{3\\sqrt3}{2} - \\frac{3\\pi}{4}\\right) = \\pi : (2\\sqrt3 - \\pi)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A machine is in good order with probability $w$. In good order it makes an item that passes inspection for certain; out of order, an item passes with probability $t$. An item from the machine passes. The probability that the machine is in good order is",
+    "options": [
+      "$\\frac{w}{w + t}$",
+      "$\\frac{(1 - w)t}{w + (1 - w)t}$",
+      "$\\frac{w}{w + (1 - w)t}$",
+      "$w$"
+    ],
+    "answer": 2,
+    "explanation": "$P(\\text{pass}) = w \\cdot 1 + (1 - w)t$. By Bayes' theorem, $P(\\text{good} \\mid \\text{pass}) = \\frac{w}{w + (1 - w)t}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Three independent events each have probability $p$. The probability that at least two of them occur is",
+    "options": [
+      "$3p^2 - 2p^3$",
+      "$p^3$",
+      "$3p^2 - p^3$",
+      "$3p^2(1 - p)$"
+    ],
+    "answer": 0,
+    "explanation": "Exactly two: $3p^2(1 - p)$; all three: $p^3$. The sum is $3p^2 - 3p^3 + p^3 = 3p^2 - 2p^3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Events $A$ and $B$ satisfy $A \\subset B$, with $P(A) = a < 1$ and $P(B) = b$. The value of $P(B \\mid A')$ is",
+    "options": [
+      "$\\frac{b}{1 - a}$",
+      "$\\frac{b - a}{b}$",
+      "$b - a$",
+      "$\\frac{b - a}{1 - a}$"
+    ],
+    "answer": 3,
+    "explanation": "Since $A \\subset B$, $P(B \\cap A') = P(B) - P(A) = b - a$. So $P(B \\mid A') = \\frac{b - a}{1 - a}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For events $A$ and $B$, $P(A \\cup B) = u$ and $P(B) = b$. The probability that $A$ happens but $B$ does not is",
+    "options": [
+      "$1 - u + b$",
+      "$b - u$",
+      "$u + b$",
+      "$u - b$"
+    ],
+    "answer": 3,
+    "explanation": "$A \\cup B$ is the union of the disjoint events $A \\cap B'$ and $B$, so $u = P(A \\cap B') + b$ and $P(A \\cap B') = u - b$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "$A$ and $B$ are mutually exclusive events with $P(A) = x$ and $P(B) = y$, where $x + y > 0$. The value of $P(A \\mid A \\cup B)$ is",
+    "options": [
+      "$\\frac{x}{x + y}$",
+      "$\\frac{xy}{x + y}$",
+      "$x$",
+      "$\\frac{x}{1 - y}$"
+    ],
+    "answer": 0,
+    "explanation": "$A \\cap (A \\cup B) = A$ and $P(A \\cup B) = x + y$ for exclusive events, so $P(A \\mid A \\cup B) = \\frac{x}{x + y}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "$A$ and $B$ are independent, with $P(A') = \\alpha$ and $P(B') = \\beta$. The value of $P(A \\cup B)$ is",
+    "options": [
+      "$1 - \\alpha\\beta$",
+      "$\\alpha + \\beta - \\alpha\\beta$",
+      "$1 - \\alpha - \\beta$",
+      "$\\alpha\\beta$"
+    ],
+    "answer": 0,
+    "explanation": "$A'$ and $B'$ are also independent, so $P(\\text{neither}) = \\alpha\\beta$ and $P(A \\cup B) = 1 - \\alpha\\beta$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The odds in favour of event $A$ are $a : b$ and the odds against an independent event $B$ are $c : d$. The probability that both $A$ and $B$ happen is",
+    "options": [
+      "$\\frac{bc}{(a + b)(c + d)}$",
+      "$\\frac{bd}{(a + b)(c + d)}$",
+      "$\\frac{ad}{(a + b)(c + d)}$",
+      "$\\frac{ac}{(a + b)(c + d)}$"
+    ],
+    "answer": 2,
+    "explanation": "$P(A) = \\frac{a}{a + b}$ and, since the odds against $B$ are $c : d$, $P(B) = \\frac{d}{c + d}$. By independence $P(A \\cap B) = \\frac{ad}{(a + b)(c + d)}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Three fair dice are thrown. The ratio of the probability that all three show different numbers to the probability that all three show the same number is",
+    "options": [
+      "$10 : 1$",
+      "$20 : 1$",
+      "$36 : 1$",
+      "$5 : 1$"
+    ],
+    "answer": 1,
+    "explanation": "All different: $6 \\times 5 \\times 4 = 120$ outcomes; all the same: $6$ outcomes. The ratio is $120 : 6 = 20 : 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A fair die is thrown $n$ times. The probability that the largest number shown is exactly $5$ is",
+    "options": [
+      "$\\frac{5^n - 4^n}{6^n}$",
+      "$\\frac{5^n - 1}{6^n}$",
+      "$\\frac{1}{6}\\left(\\frac{5}{6}\\right)^{n - 1}$",
+      "$\\left(\\frac{5}{6}\\right)^n$"
+    ],
+    "answer": 0,
+    "explanation": "The largest is at most $5$ with probability $\\left(\\frac56\\right)^n$ and at most $4$ with probability $\\left(\\frac46\\right)^n$. The difference, $\\frac{5^n - 4^n}{6^n}$, is the chance that it is exactly $5$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For a binomial distribution with a fixed number of trials $n$, the variance is plotted against the success probability $p$. The slope of this graph at $p = \\frac{1}{4}$ is",
+    "options": [
+      "$\\frac{n}{4}$",
+      "$\\frac{n}{2}$",
+      "$n$",
+      "$\\frac{3n}{16}$"
+    ],
+    "answer": 1,
+    "explanation": "$V(p) = np(1 - p) = n(p - p^2)$, so $V'(p) = n(1 - 2p)$. At $p = \\frac14$ the slope is $\\frac{n}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If the number of trials of a binomial variable is multiplied by $4$ while the success probability stays the same, its standard deviation is multiplied by",
+    "options": [
+      "$\\sqrt{2}$",
+      "$16$",
+      "$4$",
+      "$2$"
+    ],
+    "answer": 3,
+    "explanation": "The standard deviation is $\\sqrt{npq}$, which grows as $\\sqrt{n}$. Multiplying $n$ by $4$ multiplies it by $\\sqrt4 = 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "An integer $X$ is chosen at random from $1, 2, \\ldots, n$, each equally likely. The variance of $X$ is",
+    "options": [
+      "$\\frac{(n + 1)(2n + 1)}{6}$",
+      "$\\frac{n^2 + 1}{12}$",
+      "$\\frac{n^2 - 1}{12}$",
+      "$\\frac{(n - 1)^2}{12}$"
+    ],
+    "answer": 2,
+    "explanation": "$E(X) = \\frac{n + 1}{2}$ and $E(X^2) = \\frac{(n + 1)(2n + 1)}{6}$. So $\\mathrm{Var}(X) = \\frac{(n+1)(2n+1)}{6} - \\frac{(n+1)^2}{4} = \\frac{(n+1)(n-1)}{12}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A random variable has $P(X = k) = \\frac{1}{2^k}$ for $k = 1, 2, 3, \\ldots$. Its mean $E(X)$ is",
+    "options": [
+      "$\\frac{3}{2}$",
+      "$2$",
+      "$1$",
+      "$4$"
+    ],
+    "answer": 1,
+    "explanation": "$E(X) = \\sum_{k \\ge 1} k x^k$ at $x = \\frac12$, which is $\\frac{x}{(1 - x)^2} = \\frac{1/2}{1/4} = 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A random variable has $P(X = k) = \\frac{c}{k(k + 1)}$ for $k = 1, 2, 3, \\ldots$. The constant $c$ is",
+    "options": [
+      "$1$",
+      "$2$",
+      "$\\frac{1}{2}$",
+      "$e$"
+    ],
+    "answer": 0,
+    "explanation": "$\\frac{1}{k(k+1)} = \\frac1k - \\frac{1}{k+1}$, so the sum telescopes to $1$. The probabilities add to $c$, hence $c = 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A random variable has $P(X = k) = c\\left(\\frac{2}{3}\\right)^k$ for $k = 0, 1, 2, \\ldots$. The constant $c$ is",
+    "options": [
+      "$3$",
+      "$\\frac{1}{3}$",
+      "$\\frac{2}{3}$",
+      "$\\frac{1}{2}$"
+    ],
+    "answer": 1,
+    "explanation": "The geometric series gives $\\sum_{k \\ge 0}\\left(\\frac23\\right)^k = \\frac{1}{1 - 2/3} = 3$, so $3c = 1$ and $c = \\frac13$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "$n$ people ($n \\ge 3$), including two friends, sit at random around a round table. The probability that the two friends sit next to each other is",
+    "options": [
+      "$\\frac{2}{n - 1}$",
+      "$\\frac{2}{n(n - 1)}$",
+      "$\\frac{2}{n}$",
+      "$\\frac{1}{n - 1}$"
+    ],
+    "answer": 0,
+    "explanation": "Seat the first friend anywhere. The second is equally likely to take any of the other $n - 1$ seats, and $2$ of them are beside the first, giving $\\frac{2}{n - 1}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A committee of $r$ people is chosen at random from $n$ people. The probability that a particular person is on the committee is",
+    "options": [
+      "$\\frac{r - 1}{n}$",
+      "$\\frac{1}{n}$",
+      "$\\frac{r}{n - 1}$",
+      "$\\frac{r}{n}$"
+    ],
+    "answer": 3,
+    "explanation": "$\\frac{\\binom{n-1}{r-1}}{\\binom{n}{r}} = \\frac{r}{n}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Two integers are drawn at random, with replacement, from $1, 2, \\ldots, n$. The probability that the first is greater than the second is",
+    "options": [
+      "$\\frac{n - 1}{n}$",
+      "$\\frac{n - 1}{2n}$",
+      "$\\frac{n + 1}{2n}$",
+      "$\\frac{1}{2}$"
+    ],
+    "answer": 1,
+    "explanation": "They are equal with probability $\\frac1n$. By symmetry the remaining $1 - \\frac1n$ is split equally between first-greater and second-greater: $\\frac{n - 1}{2n}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Each of the four entries of a $2 \\times 2$ matrix is chosen to be $0$ or $1$ at random, independently and with equal chance. The probability that the determinant of the matrix is $0$ is",
+    "options": [
+      "$\\frac{3}{8}$",
+      "$\\frac{5}{8}$",
+      "$\\frac{9}{16}$",
+      "$\\frac{1}{2}$"
+    ],
+    "answer": 1,
+    "explanation": "$ad - bc = 0$ needs $ad = bc$. Each product is $1$ in one of $4$ cases and $0$ in three. So the favourable count is $3 \\times 3 + 1 \\times 1 = 10$ of $16$, i.e. $\\frac58$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A fair die is thrown and shows $n$. The probability that $(1 + i)^n$ is a real number is",
+    "options": [
+      "$\\frac{1}{2}$",
+      "$\\frac{1}{3}$",
+      "$\\frac{1}{6}$",
+      "$\\frac{1}{4}$"
+    ],
+    "answer": 2,
+    "explanation": "$(1 + i)^n = 2^{n/2}\\left(\\cos\\frac{n\\pi}{4} + i\\sin\\frac{n\\pi}{4}\\right)$ is real when $n$ is a multiple of $4$. Among $1$ to $6$ only $n = 4$ works, so the probability is $\\frac16$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A box holds $n$ balls, exactly one of which is white. If $k$ balls ($k \\le n$) are drawn at random without replacement, the probability that the white ball is among them is",
+    "options": [
+      "$\\frac{1}{n}$",
+      "$1 - \\left(1 - \\frac{1}{n}\\right)^k$",
+      "$\\frac{k}{n - k}$",
+      "$\\frac{k}{n}$"
+    ],
+    "answer": 3,
+    "explanation": "$\\frac{\\binom{n-1}{k-1}}{\\binom{n}{k}} = \\frac{k}{n}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "An event has probability $p$ ($0 < p < 1$) in each independent trial. The probability that it happens at least once in $n$ trials is at least $\\frac{1}{2}$ exactly when",
+    "options": [
+      "$n \\ge \\frac{\\ln 2}{\\ln\\frac{1}{1 - p}}$",
+      "$n \\ge \\frac{\\ln 2}{\\ln(1 - p)}$",
+      "$n \\ge \\frac{\\ln(1 - p)}{\\ln 2}$",
+      "$n \\ge \\frac{1}{2p}$"
+    ],
+    "answer": 0,
+    "explanation": "We need $1 - (1 - p)^n \\ge \\frac12$, i.e. $(1 - p)^n \\le \\frac12$. Taking logs, $n\\ln\\frac{1}{1-p} \\ge \\ln 2$, so $n \\ge \\frac{\\ln 2}{\\ln\\frac{1}{1-p}}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The ratio of the probability of exactly $2$ heads in $4$ tosses of a fair coin to the probability of exactly $3$ heads in $6$ tosses is",
+    "options": [
+      "$1 : 1$",
+      "$5 : 6$",
+      "$3 : 2$",
+      "$6 : 5$"
+    ],
+    "answer": 3,
+    "explanation": "$\\frac{\\binom42}{16} = \\frac38$ and $\\frac{\\binom63}{64} = \\frac{20}{64} = \\frac{5}{16}$. The ratio is $\\frac38 : \\frac5{16} = 6 : 5$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For a binomial variable $X$ with $n$ trials, success probability $p$ and $q = 1 - p$, the ratio $\\frac{P(X = n)}{P(X = 0)}$ is",
+    "options": [
+      "$p^n$",
+      "$\\left(\\frac{q}{p}\\right)^n$",
+      "$\\left(\\frac{p}{q}\\right)^n$",
+      "$\\frac{np}{q}$"
+    ],
+    "answer": 2,
+    "explanation": "$P(X = n) = p^n$ and $P(X = 0) = q^n$, so the ratio is $\\left(\\frac pq\\right)^n$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A fair coin is tossed $n$ times, giving $H$ heads and $T$ tails. The expected value of $(H - T)^2$ is",
+    "options": [
+      "$n$",
+      "$0$",
+      "$\\frac{n}{2}$",
+      "$n^2$"
+    ],
+    "answer": 0,
+    "explanation": "$H - T = 2H - n$ has mean $0$, so $E[(H - T)^2] = \\mathrm{Var}(2H) = 4\\cdot\\frac{n}{4} = n$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Box I has $a$ white and $b$ black balls; box II has $c$ white and $d$ black balls. One ball is moved at random from box I to box II, and then a ball is drawn from box II. The probability that it is white is",
+    "options": [
+      "$\\frac{a(c + 1) + bc}{(a + b)(c + d)}$",
+      "$\\frac{a(c + 1) + bc}{(a + b)(c + d + 1)}$",
+      "$\\frac{c}{c + d}$",
+      "$\\frac{ac + bd}{(a + b)(c + d + 1)}$"
+    ],
+    "answer": 1,
+    "explanation": "By total probability, $P = \\frac{a}{a+b}\\cdot\\frac{c+1}{c+d+1} + \\frac{b}{a+b}\\cdot\\frac{c}{c+d+1} = \\frac{a(c+1) + bc}{(a+b)(c+d+1)}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two fair dice are thrown. Let $A$ be 'the first die shows an even number' and $B$ be 'the sum of the two numbers is even'. The events $A$ and $B$ are",
+    "options": [
+      "mutually exclusive",
+      "independent",
+      "exhaustive",
+      "complementary"
+    ],
+    "answer": 1,
+    "explanation": "$P(B) = \\frac12$, and given $A$ the sum is even exactly when the second die is even, so $P(B \\mid A) = \\frac12 = P(B)$. Hence they are independent, and both can happen together."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Two fair coins are tossed. $A$: the first shows a head; $B$: the second shows a head; $C$: exactly one coin shows a head. Comparing $P(A \\cap B \\cap C)$ with $P(A)P(B)P(C)$ gives",
+    "options": [
+      "both equal $0$",
+      "$P(A \\cap B \\cap C) = 0$ while $P(A)P(B)P(C) = \\frac{1}{8}$",
+      "$P(A \\cap B \\cap C) = \\frac{1}{4}$ while $P(A)P(B)P(C) = \\frac{1}{8}$",
+      "both equal $\\frac{1}{8}$"
+    ],
+    "answer": 1,
+    "explanation": "Each event has probability $\\frac12$, so the product is $\\frac18$. But if both coins show heads, 'exactly one head' fails, so $A \\cap B \\cap C$ is impossible. The events are pairwise independent but not mutually independent."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "$X$ has density $f(x) = \\lambda e^{-\\lambda x}$ for $x \\ge 0$ ($\\lambda > 0$) and $0$ for $x < 0$. The median of $X$ is",
+    "options": [
+      "$\\lambda\\ln 2$",
+      "$\\frac{1}{2\\lambda}$",
+      "$\\frac{\\ln 2}{\\lambda}$",
+      "$\\frac{1}{\\lambda}$"
+    ],
+    "answer": 2,
+    "explanation": "$P(X > m) = \\int_m^\\infty \\lambda e^{-\\lambda x}\\,dx = e^{-\\lambda m}$. Setting $e^{-\\lambda m} = \\frac12$ gives $m = \\frac{\\ln 2}{\\lambda}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "$X$ has density $f(x) = \\lambda e^{-\\lambda x}$ for $x \\ge 0$ ($\\lambda > 0$) and $0$ for $x < 0$. The area under the graph of $f$ from $x = 0$ to $x = \\frac{1}{\\lambda}$ is",
+    "options": [
+      "$\\frac{1}{2}$",
+      "$1 - \\frac{1}{2e}$",
+      "$\\frac{1}{e}$",
+      "$1 - \\frac{1}{e}$"
+    ],
+    "answer": 3,
+    "explanation": "$\\int_0^{1/\\lambda}\\lambda e^{-\\lambda x}\\,dx = \\left[-e^{-\\lambda x}\\right]_0^{1/\\lambda} = 1 - e^{-1}$, whatever the value of $\\lambda$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The function $f(x) = k\\sin x$ for $0 \\le x \\le \\pi$, and $0$ elsewhere, is a probability density function when $k$ equals",
+    "options": [
+      "$\\frac{1}{2}$",
+      "$2$",
+      "$1$",
+      "$\\frac{1}{\\pi}$"
+    ],
+    "answer": 0,
+    "explanation": "The total area must be $1$: $k\\int_0^\\pi \\sin x\\,dx = 2k = 1$, so $k = \\frac12$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The mean of the $n$ numbers $1^2, 2^2, 3^2, \\ldots, n^2$ is",
+    "options": [
+      "$\\frac{(n + 1)^2}{4}$",
+      "$\\frac{(n + 1)(2n + 1)}{3}$",
+      "$\\frac{(n + 1)(2n + 1)}{6}$",
+      "$\\frac{n(n + 1)(2n + 1)}{6}$"
+    ],
+    "answer": 2,
+    "explanation": "Their sum is $\\frac{n(n+1)(2n+1)}{6}$; dividing by $n$ gives $\\frac{(n+1)(2n+1)}{6}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Observations $x_i$ have mean $m$ and standard deviation $s$. The new values $u_i = \\frac{x_i - a}{h}$ are formed, with $h > 0$ and $m > a$. The coefficient of variation of the $u_i$ is",
+    "options": [
+      "$\\frac{100s}{m}\\%$",
+      "$\\frac{100s}{h(m - a)}\\%$",
+      "$\\frac{100sh}{m - a}\\%$",
+      "$\\frac{100s}{m - a}\\%$"
+    ],
+    "answer": 3,
+    "explanation": "The $u_i$ have mean $\\frac{m - a}{h}$ and standard deviation $\\frac{s}{h}$. Their ratio, times $100$, is $\\frac{100s}{m - a}\\%$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Drawn on the same $xy$-plane, the two regression lines of a set of paired data have slopes $2$ and $8$. The correlation coefficient of $x$ and $y$ is",
+    "options": [
+      "$\\frac{1}{8}$",
+      "$\\frac{1}{2}$",
+      "$\\frac{1}{4}$",
+      "$\\frac{1}{\\sqrt{2}}$"
+    ],
+    "answer": 1,
+    "explanation": "The line of $y$ on $x$ has slope $b_{yx}$; the line of $x$ on $y$ has slope $\\frac{1}{b_{xy}}$, the steeper one. So $b_{yx} = 2$, $b_{xy} = \\frac18$ and $r^2 = 2 \\cdot \\frac18 = \\frac14$. Both slopes are positive, so $r = \\frac12$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For paired data, $\\sigma_y = 2\\sigma_x$ and $r = \\frac{1}{2}$. When both regression lines are drawn in the $xy$-plane, their slopes are",
+    "options": [
+      "$1$ and $4$",
+      "$\\frac{1}{4}$ and $4$",
+      "$1$ and $\\frac{1}{4}$",
+      "$2$ and $\\frac{1}{2}$"
+    ],
+    "answer": 0,
+    "explanation": "$b_{yx} = r\\frac{\\sigma_y}{\\sigma_x} = 1$ is the slope of $y$ on $x$. $b_{xy} = r\\frac{\\sigma_x}{\\sigma_y} = \\frac14$, and the line of $x$ on $y$ has slope $\\frac{1}{b_{xy}} = 4$ in the $xy$-plane."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "On a smooth frequency curve, the $x$-coordinate of its highest point gives the",
+    "options": [
+      "mean",
+      "range",
+      "median",
+      "mode"
+    ],
+    "answer": 3,
+    "explanation": "The highest point marks the value with the greatest frequency, which is the mode by definition."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The two regression lines of a set of paired data are $x + 4y = 9$ and $x + y = 3$. The ratio $\\sigma_x : \\sigma_y$ of the standard deviations is",
+    "options": [
+      "$2 : 1$",
+      "$1 : 2$",
+      "$4 : 1$",
+      "$1 : 4$"
+    ],
+    "answer": 0,
+    "explanation": "If $x + 4y = 9$ is $y$ on $x$ then $b_{yx} = -\\frac14$, and $x + y = 3$ as $x$ on $y$ gives $b_{xy} = -1$; $r^2 = \\frac14$ and $r = -\\frac12$ (the other assignment gives $r^2 = 4$, impossible). Then $\\frac{\\sigma_y}{\\sigma_x} = \\frac{b_{yx}}{r} = \\frac12$, so $\\sigma_x : \\sigma_y = 2 : 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Every pair of observations satisfies $y = a + bx$ exactly, where $b < 0$. The correlation coefficient of $x$ and $y$ is",
+    "options": [
+      "$-1$",
+      "$1$",
+      "$b$",
+      "$-b$"
+    ],
+    "answer": 0,
+    "explanation": "An exact linear relation gives $|r| = 1$, and the sign of $r$ is the sign of the slope $b$. Since $b < 0$, $r = -1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two judges rank the same $n$ items. If the sum of the squares of the rank differences equals $\\frac{n(n^2 - 1)}{6}$, Spearman's rank correlation coefficient is",
+    "options": [
+      "$1$",
+      "$0$",
+      "$-\\frac{1}{2}$",
+      "$\\frac{1}{2}$"
+    ],
+    "answer": 1,
+    "explanation": "$R = 1 - \\frac{6\\sum d^2}{n(n^2 - 1)} = 1 - \\frac{6}{n(n^2-1)}\\cdot\\frac{n(n^2-1)}{6} = 1 - 1 = 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A less-than ogive is drawn for a frequency distribution with equal class widths. The class over which the ogive rises most steeply is the",
+    "options": [
+      "first class",
+      "class containing the mean",
+      "median class",
+      "modal class"
+    ],
+    "answer": 3,
+    "explanation": "Over each class the ogive climbs by that class's frequency across the same width. So its steepest part lies over the class with the greatest frequency, the modal class."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The less-than and more-than ogives of a distribution with total frequency $N$ cross each other at a point whose height (cumulative frequency) is",
+    "options": [
+      "$N$",
+      "$\\frac{N}{4}$",
+      "the frequency of the modal class",
+      "$\\frac{N}{2}$"
+    ],
+    "answer": 3,
+    "explanation": "At the crossing point, the numbers below and above are equal, so each is $\\frac N2$. The $x$-coordinate of this point is the median."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In a histogram drawn with bar heights equal to frequency density, two neighbouring bars have the same height, but the second class is three times as wide as the first. The ratio of the frequency of the first class to that of the second is",
+    "options": [
+      "$3 : 1$",
+      "$1 : 9$",
+      "$1 : 1$",
+      "$1 : 3$"
+    ],
+    "answer": 3,
+    "explanation": "In such a histogram a bar's area, height times width, gives its frequency. With equal heights, the frequencies are in the ratio of the widths, $1 : 3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "On a less-than ogive, the part over the class $20$–$30$ is a straight segment from $(20, 14)$ to $(30, 34)$. The slope of this segment, the frequency per unit of $x$ in that class, is",
+    "options": [
+      "$3.4$",
+      "$0.5$",
+      "$2$",
+      "$20$"
+    ],
+    "answer": 2,
+    "explanation": "The segment rises $34 - 14 = 20$ (the class frequency) over a run of $10$, so its slope is $\\frac{20}{10} = 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A less-than ogive is drawn for $80$ observations. Over the class $40$–$50$ it is the straight segment from $(40, 30)$ to $(50, 50)$. The median read from the ogive is",
+    "options": [
+      "$50$",
+      "$44$",
+      "$46$",
+      "$45$"
+    ],
+    "answer": 3,
+    "explanation": "The median is where the cumulative frequency is $\\frac{80}{2} = 40$. On the segment this is $10$ of its $20$ units of rise, so $x = 40 + \\frac{10}{20}\\times 10 = 45$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In a moderately skewed distribution, the mode is less than the mean by $k$. Using the empirical relation between mean, median and mode, the median is less than the mean by",
+    "options": [
+      "$3k$",
+      "$\\frac{2k}{3}$",
+      "$\\frac{k}{2}$",
+      "$\\frac{k}{3}$"
+    ],
+    "answer": 3,
+    "explanation": "Mode $= 3\\,\\text{Median} - 2\\,\\text{Mean}$ gives $\\text{Mean} - \\text{Mode} = 3(\\text{Mean} - \\text{Median})$. So $\\text{Mean} - \\text{Median} = \\frac{k}{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In a distribution the mean exceeds the median by one-sixth of the standard deviation. Karl Pearson's coefficient of skewness, using the median form, is",
+    "options": [
+      "$\\frac{1}{2}$",
+      "$\\frac{1}{3}$",
+      "$\\frac{3}{2}$",
+      "$\\frac{1}{6}$"
+    ],
+    "answer": 0,
+    "explanation": "$S_k = \\frac{3(\\text{Mean} - \\text{Median})}{\\sigma} = \\frac{3\\cdot\\sigma/6}{\\sigma} = \\frac12$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Two groups have means $m_1$ and $m_2$, and their combined mean is $m$, where $m_1 > m > m_2$. The ratio $n_1 : n_2$ of the group sizes is",
+    "options": [
+      "$m_2 : m_1$",
+      "$(m_1 - m) : (m - m_2)$",
+      "$(m - m_2) : (m_1 - m)$",
+      "$m_1 : m_2$"
+    ],
+    "answer": 2,
+    "explanation": "From $n_1 m_1 + n_2 m_2 = (n_1 + n_2)m$: $n_1(m_1 - m) = n_2(m - m_2)$, so $n_1 : n_2 = (m - m_2) : (m_1 - m)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The values $1, 2, 3, \\ldots, n$ are given weights equal to the values themselves (so $x$ has weight $x$). The weighted mean is",
+    "options": [
+      "$\\frac{2n + 1}{3}$",
+      "$\\frac{n + 1}{2}$",
+      "$\\frac{n(2n + 1)}{3}$",
+      "$\\frac{2n + 1}{6}$"
+    ],
+    "answer": 0,
+    "explanation": "Weighted mean $= \\frac{\\sum x^2}{\\sum x} = \\frac{n(n+1)(2n+1)/6}{n(n+1)/2} = \\frac{2n + 1}{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The mean of the $n$ numbers $1 \\cdot 2, 2 \\cdot 3, 3 \\cdot 4, \\ldots, n(n + 1)$ is",
+    "options": [
+      "$\\frac{(n + 1)(n + 2)}{3}$",
+      "$\\frac{n(n + 1)(n + 2)}{3}$",
+      "$\\frac{(n + 1)(2n + 1)}{6}$",
+      "$\\frac{(n + 1)(n + 2)}{2}$"
+    ],
+    "answer": 0,
+    "explanation": "$\\sum k(k + 1) = \\sum k^2 + \\sum k = \\frac{n(n+1)(2n+1)}{6} + \\frac{n(n+1)}{2} = \\frac{n(n+1)(n+2)}{3}$. Dividing by $n$ gives $\\frac{(n+1)(n+2)}{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The arithmetic mean and the geometric mean of two positive numbers $a > b$ are in the ratio $5 : 4$. The ratio $a : b$ is",
+    "options": [
+      "$5 : 4$",
+      "$9 : 1$",
+      "$4 : 1$",
+      "$2 : 1$"
+    ],
+    "answer": 2,
+    "explanation": "Put $a = t^2 b$. Then $\\frac{(t^2 + 1)/2}{t} = \\frac54$, so $2t^2 - 5t + 2 = 0$ and $t = 2$ (as $t > 1$). Hence $a : b = t^2 : 1 = 4 : 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A data set of positive numbers has mean $m$ and standard deviation $s$. Each value is multiplied by $3$, and then $2m$ is subtracted from it. The coefficient of variation of the new data is",
+    "options": [
+      "$\\frac{300s}{m}\\%$",
+      "$\\frac{100s}{3m}\\%$",
+      "$\\frac{100s}{m}\\%$",
+      "$\\frac{300s}{5m}\\%$"
+    ],
+    "answer": 0,
+    "explanation": "The new mean is $3m - 2m = m$ and the new standard deviation is $3s$. So the coefficient of variation is $\\frac{3s}{m}\\times 100 = \\frac{300s}{m}\\%$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "$n$ observations $x_i$ have mean $m$ and standard deviation $s$. For any constant $a$, the sum $\\sum (x_i - a)^2$ equals",
+    "options": [
+      "$n(s + m - a)^2$",
+      "$ns^2 + n(m - a)^2$",
+      "$ns^2 + (m - a)^2$",
+      "$ns^2 - n(m - a)^2$"
+    ],
+    "answer": 1,
+    "explanation": "$\\sum (x_i - a)^2 = \\sum[(x_i - m) + (m - a)]^2 = ns^2 + 2(m - a)\\sum(x_i - m) + n(m - a)^2$, and the middle sum is $0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For a data set of just two different numbers, the ratio of the mean deviation about the mean to the standard deviation is",
+    "options": [
+      "$2 : 1$",
+      "$1 : \\sqrt{2}$",
+      "$1 : 1$",
+      "$\\sqrt{2} : 1$"
+    ],
+    "answer": 2,
+    "explanation": "For $a$ and $b$, each value is $\\frac{|a - b|}{2}$ from the mean. Both the mean deviation and the standard deviation equal $\\frac{|a - b|}{2}$, so the ratio is $1 : 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For the three numbers $a - d$, $a$, $a + d$ (with $d \\ne 0$), the ratio of the mean deviation about the mean to the standard deviation is",
+    "options": [
+      "$2 : 3$",
+      "$\\sqrt{2} : \\sqrt{3}$",
+      "$\\sqrt{3} : \\sqrt{2}$",
+      "$1 : 1$"
+    ],
+    "answer": 1,
+    "explanation": "The mean is $a$. Mean deviation $= \\frac{2|d|}{3}$ and standard deviation $= \\sqrt{\\frac{2d^2}{3}} = |d|\\sqrt{\\frac23}$. Their ratio is $\\frac{2/3}{\\sqrt{2/3}} = \\sqrt{\\frac23}$, i.e. $\\sqrt2 : \\sqrt3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For paired data the standard deviation of $y$ is twice that of $x$, and the regression coefficient of $x$ on $y$ is $k$. The correlation coefficient is",
+    "options": [
+      "$2k$",
+      "$\\frac{k}{2}$",
+      "$4k$",
+      "$k^2$"
+    ],
+    "answer": 0,
+    "explanation": "$b_{xy} = r\\frac{\\sigma_x}{\\sigma_y} = \\frac{r}{2}$. Setting $\\frac r2 = k$ gives $r = 2k$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For paired data with means $\\bar x, \\bar y$, standard deviations $\\sigma_x, \\sigma_y$ and correlation coefficient $r$, the regression line of $y$ on $x$ predicts, for $x = \\bar x + \\sigma_x$, the value",
+    "options": [
+      "$\\bar y + r\\sigma_x$",
+      "$\\bar y + r\\sigma_y$",
+      "$\\bar y + \\frac{\\sigma_y}{r}$",
+      "$\\bar y + \\sigma_y$"
+    ],
+    "answer": 1,
+    "explanation": "The line is $y - \\bar y = r\\frac{\\sigma_y}{\\sigma_x}(x - \\bar x)$. Putting $x - \\bar x = \\sigma_x$ gives $y = \\bar y + r\\sigma_y$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In a grouped frequency distribution with equal class widths, the classes just before and just after the modal class have equal frequencies. The mode given by the usual formula lies at",
+    "options": [
+      "one-third of the way into the modal class",
+      "the midpoint of the modal class",
+      "the upper limit of the modal class",
+      "the lower limit of the modal class"
+    ],
+    "answer": 1,
+    "explanation": "Mode $= l + \\frac{f_1 - f_0}{2f_1 - f_0 - f_2}h$. With $f_0 = f_2$, the fraction is $\\frac{f_1 - f_0}{2(f_1 - f_0)} = \\frac12$, so the mode is $l + \\frac h2$, the midpoint."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The arithmetic mean of the $n + 1$ binomial coefficients $\\binom{n}{0}, \\binom{n}{1}, \\ldots, \\binom{n}{n}$ is",
+    "options": [
+      "$\\frac{2^{n+1}}{n + 1}$",
+      "$\\frac{2^n}{n + 1}$",
+      "$2^{n - 1}$",
+      "$\\frac{2^n}{n}$"
+    ],
+    "answer": 1,
+    "explanation": "The coefficients add up to $2^n$, and there are $n + 1$ of them, so the mean is $\\frac{2^n}{n + 1}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The geometric mean of the $n + 1$ numbers $1, 2, 4, \\ldots, 2^n$ is",
+    "options": [
+      "$2^{(n + 1)/2}$",
+      "$\\frac{2^{n+1} - 1}{n + 1}$",
+      "$2^{n - 1}$",
+      "$2^{n/2}$"
+    ],
+    "answer": 3,
+    "explanation": "The product is $2^{0 + 1 + \\cdots + n} = 2^{n(n+1)/2}$. Its $(n + 1)$-th root is $2^{n/2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The harmonic mean of the $n$ numbers $1, \\frac{1}{2}, \\frac{1}{3}, \\ldots, \\frac{1}{n}$ is",
+    "options": [
+      "$\\frac{2}{n + 1}$",
+      "$\\frac{n + 1}{2}$",
+      "$\\frac{1}{n}$",
+      "$\\frac{2}{n}$"
+    ],
+    "answer": 0,
+    "explanation": "$\\text{HM} = \\frac{n}{\\sum 1/x_i} = \\frac{n}{1 + 2 + \\cdots + n} = \\frac{n}{n(n+1)/2} = \\frac{2}{n + 1}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For an odd number $n$, the median of the $n$ numbers $1^2, 2^2, 3^2, \\ldots, n^2$ is",
+    "options": [
+      "$\\frac{n^2}{4}$",
+      "$\\frac{(n + 1)(2n + 1)}{6}$",
+      "$\\left(\\frac{n + 1}{2}\\right)^2$",
+      "$\\frac{n^2 + 1}{2}$"
+    ],
+    "answer": 2,
+    "explanation": "The numbers are already in increasing order, and for odd $n$ the middle one is the $\\frac{n+1}{2}$-th, which is $\\left(\\frac{n+1}{2}\\right)^2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A data set consists only of zeros and ones, and a fraction $p$ of the values are ones. The standard deviation of the data set is",
+    "options": [
+      "$\\sqrt{p(1 - p)}$",
+      "$\\sqrt{p}$",
+      "$p(1 - p)$",
+      "$1 - p$"
+    ],
+    "answer": 0,
+    "explanation": "The mean is $p$ and the mean of the squares is also $p$, since $1^2 = 1$ and $0^2 = 0$. So the variance is $p - p^2 = p(1 - p)$, and the standard deviation is its square root."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "$n$ observations with standard deviation $s > 0$ are converted to standard scores $z_i = \\frac{x_i - \\bar x}{s}$. The sum $\\sum z_i^2$ equals",
+    "options": [
+      "$1$",
+      "$0$",
+      "$n - 1$",
+      "$n$"
+    ],
+    "answer": 3,
+    "explanation": "$\\sum z_i^2 = \\frac{\\sum (x_i - \\bar x)^2}{s^2} = \\frac{ns^2}{s^2} = n$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "$n$ observations $x_1, x_2, \\ldots, x_n$ have mean $m$. If each $x_i$ is increased by $i$, the new mean is",
+    "options": [
+      "$m + \\frac{n - 1}{2}$",
+      "$m + \\frac{n}{2}$",
+      "$m + \\frac{n + 1}{2}$",
+      "$m + \\frac{n(n + 1)}{2}$"
+    ],
+    "answer": 2,
+    "explanation": "The total grows by $1 + 2 + \\cdots + n = \\frac{n(n+1)}{2}$, so the mean grows by $\\frac{n+1}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The mean of $n$ observations is $m$. When one observation of value $x$ is removed, the mean of the remaining $n - 1$ observations is",
+    "options": [
+      "$\\frac{m - x}{n - 1}$",
+      "$\\frac{nm - x}{n}$",
+      "$m - \\frac{x}{n}$",
+      "$\\frac{nm - x}{n - 1}$"
+    ],
+    "answer": 3,
+    "explanation": "The total was $nm$; after removing $x$ it is $nm - x$, shared by $n - 1$ observations."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two data sets each lie exactly on a straight line when plotted, one line with slope $5$ and the other with slope $0.2$. Their correlation coefficients are",
+    "options": [
+      "$\\sqrt{5}$ and $\\frac{1}{\\sqrt{5}}$",
+      "both $1$",
+      "$1$ and $0.04$",
+      "$5$ and $0.2$"
+    ],
+    "answer": 1,
+    "explanation": "Points on a straight line with positive slope give $r = 1$, however steep or flat the line is. The slope fixes the regression coefficient, not $r$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The regression line of $y$ on $x$ has slope $0.6$ when $x$ is measured in metres. If $x$ is measured in centimetres instead, with $y$ unchanged, the slope becomes",
+    "options": [
+      "$0.06$",
+      "$0.006$",
+      "$0.6$",
+      "$60$"
+    ],
+    "answer": 1,
+    "explanation": "An increase of $1$ m in $x$ is $100$ cm and raises $y$ by $0.6$. So per centimetre the slope is $\\frac{0.6}{100} = 0.006$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For a set of positive observations, the mean of their squares is $25$ and their standard deviation is $3$. Their mean is",
+    "options": [
+      "$16$",
+      "$22$",
+      "$\\sqrt{22}$",
+      "$4$"
+    ],
+    "answer": 3,
+    "explanation": "$\\sigma^2 = \\overline{x^2} - \\bar x^2$ gives $9 = 25 - \\bar x^2$, so $\\bar x^2 = 16$ and $\\bar x = 4$ (positive data)."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "$n$ observations have mean $m$, and the sum of their squares is $T$. Their variance is",
+    "options": [
+      "$\\frac{T}{n} - m$",
+      "$T - nm^2$",
+      "$\\frac{T}{n} - m^2$",
+      "$\\frac{T - m^2}{n}$"
+    ],
+    "answer": 2,
+    "explanation": "Variance $= \\frac{\\sum x^2}{n} - \\bar x^2 = \\frac{T}{n} - m^2$."
+  }
+]

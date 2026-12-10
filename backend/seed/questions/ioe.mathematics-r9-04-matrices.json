@@ -1,0 +1,1442 @@
+[
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A triangular plot of land has corners at $(0, 0)$, $(40, 10)$ and $(10, 30)$, with distances in metres. Using the determinant formula for the area of a triangle, the area of the plot is",
+    "options": [
+      "500 square metres",
+      "1100 square metres",
+      "550 square metres",
+      "650 square metres"
+    ],
+    "answer": 2,
+    "explanation": "Area $= \\frac{1}{2}|40 \\times 30 - 10 \\times 10| = \\frac{1}{2}(1200 - 100) = 550$ square metres."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A student buys 3 notebooks, 5 pens and 2 geometry boxes priced at Rs. 20, Rs. 15 and Rs. 40 each. The bill, found as the quantity row matrix $(3\\ \\ 5\\ \\ 2)$ times the price column matrix, is",
+    "options": [
+      "Rs. 215",
+      "Rs. 235",
+      "Rs. 750",
+      "Rs. 225"
+    ],
+    "answer": 0,
+    "explanation": "Multiply matching entries and add: $3(20) + 5(15) + 2(40) = 60 + 75 + 80 = 215$, so the bill is Rs. 215."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two branches of a sweet shop sell boxes of kinds A, B and C priced at Rs. 25, Rs. 40 and Rs. 60. Branch 1 sells 10, 4 and 6 boxes and Branch 2 sells 8, 12 and 5 boxes. In the revenue matrix (quantity matrix times price column), the entry for Branch 2 is",
+    "options": [
+      "Rs. 1750",
+      "Rs. 1120",
+      "Rs. 980",
+      "Rs. 770"
+    ],
+    "answer": 2,
+    "explanation": "Branch 2 row times the price column: $8(25) + 12(40) + 5(60) = 200 + 480 + 300 = 980$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A drawing program rotates a point $90^\\circ$ anticlockwise about the origin using the matrix with rows $(0, -1)$ and $(1, 0)$. The point $(3, 4)$ is moved to",
+    "options": [
+      "$(4, -3)$",
+      "$(-4, 3)$",
+      "$(-3, 4)$",
+      "$(3, -4)$"
+    ],
+    "answer": 1,
+    "explanation": "The new coordinates are $(0 \\cdot 3 - 1 \\cdot 4,\\ 1 \\cdot 3 + 0 \\cdot 4) = (-4, 3)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A photo editor enlarges an image using the matrix with rows $(2, 0)$ and $(0, 3)$. A logo that covers $5\\ \\mathrm{cm^2}$ in the original image covers, after enlarging,",
+    "options": [
+      "$30\\ \\mathrm{cm^2}$",
+      "$25\\ \\mathrm{cm^2}$",
+      "$180\\ \\mathrm{cm^2}$",
+      "$10\\ \\mathrm{cm^2}$"
+    ],
+    "answer": 0,
+    "explanation": "A linear map multiplies every area by the absolute value of its determinant, here $2 \\times 3 = 6$, so the area becomes $6 \\times 5 = 30\\ \\mathrm{cm^2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Seen from the side, a stack of cards is a rectangle of area $12\\ \\mathrm{cm^2}$. Pushing the top card sideways acts like the shear matrix with rows $(1, 3)$ and $(0, 1)$. The area of the slanted side view is",
+    "options": [
+      "$15\\ \\mathrm{cm^2}$",
+      "$4\\ \\mathrm{cm^2}$",
+      "$36\\ \\mathrm{cm^2}$",
+      "$12\\ \\mathrm{cm^2}$"
+    ],
+    "answer": 3,
+    "explanation": "The shear matrix has determinant $1 \\cdot 1 - 3 \\cdot 0 = 1$, so areas are unchanged: still $12\\ \\mathrm{cm^2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Three survey poles stand at $(1, 2)$, $(4, k)$ and $(7, 14)$ on a site plan and lie on one straight line. Setting the determinant with rows $(1, 2, 1)$, $(4, k, 1)$, $(7, 14, 1)$ equal to zero gives $k =$",
+    "options": [
+      "6",
+      "10",
+      "7",
+      "8"
+    ],
+    "answer": 3,
+    "explanation": "Expanding: $1(k - 14) - 2(4 - 7) + 1(56 - 7k) = 48 - 6k = 0$, so $k = 8$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A packing crate is a parallelepiped whose edges from one corner are the vectors $(2, 0, 0)$, $(1, 3, 0)$ and $(0, 1, 4)$, in metres. Its volume, found from the determinant of these three vectors, is",
+    "options": [
+      "$24\\ \\mathrm{m^3}$",
+      "$12\\ \\mathrm{m^3}$",
+      "$26\\ \\mathrm{m^3}$",
+      "$4\\ \\mathrm{m^3}$"
+    ],
+    "answer": 0,
+    "explanation": "The determinant with rows $(2, 0, 0)$, $(1, 3, 0)$, $(0, 1, 4)$ is lower triangular, so it equals $2 \\times 3 \\times 4 = 24$; the volume is $24\\ \\mathrm{m^3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A rock is shaped like a tetrahedron with one corner at the origin and the other three at $(2, 1, 0)$, $(0, 3, 1)$ and $(1, 0, 4)$, in metres. Its volume is",
+    "options": [
+      "$\\frac{25}{6}\\ \\mathrm{m^3}$",
+      "$\\frac{25}{2}\\ \\mathrm{m^3}$",
+      "$25\\ \\mathrm{m^3}$",
+      "$\\frac{23}{6}\\ \\mathrm{m^3}$"
+    ],
+    "answer": 0,
+    "explanation": "The determinant of the three vectors is $2(12 - 0) - 1(0 - 1) + 0 = 25$, and a tetrahedron's volume is one sixth of it: $\\frac{25}{6}\\ \\mathrm{m^3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Each year 10% of a town's people move to the nearby villages and 20% of the village people move to the town; the rest stay. The transition matrix has rows $(0.9, 0.2)$ and $(0.1, 0.8)$. If the town has 600 thousand and the villages 400 thousand people now, the town's population after one year is",
+    "options": [
+      "380 thousand",
+      "580 thousand",
+      "540 thousand",
+      "620 thousand"
+    ],
+    "answer": 3,
+    "explanation": "Town row times the population column: $0.9 \\times 600 + 0.2 \\times 400 = 540 + 80 = 620$ thousand."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In a two-sector input-output model (farming and industry), the input matrix $A$ has rows $(0.3, 0.2)$ and $(0.5, 0.4)$. The value of $|I - A|$, used to check that the economy can meet outside demand, is",
+    "options": [
+      "0.52",
+      "0.32",
+      "0.42",
+      "0.02"
+    ],
+    "answer": 1,
+    "explanation": "$I - A$ has rows $(0.7, -0.2)$ and $(-0.5, 0.6)$, so $|I - A| = 0.7 \\times 0.6 - (-0.2)(-0.5) = 0.42 - 0.10 = 0.32$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A two-sector economy has input-output matrix $A$ with rows $(0.2, 0.3)$ and $(0.4, 0.1)$. To meet an outside demand of 60 units for sector 1 and 30 units for sector 2, the total output $X = (I - A)^{-1}D$ of sector 1 must be",
+    "options": [
+      "90 units",
+      "80 units",
+      "63 units",
+      "105 units"
+    ],
+    "answer": 3,
+    "explanation": "$I - A$ has rows $(0.8, -0.3)$, $(-0.4, 0.9)$ and determinant $0.72 - 0.12 = 0.6$. Sector 1 output $= \\frac{0.9 \\times 60 + 0.3 \\times 30}{0.6} = \\frac{63}{0.6} = 105$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A message is coded by writing letters as numbers (A = 1, B = 2, ...) and multiplying each pair, as a column, by the matrix with rows $(2, 1)$ and $(1, 1)$. The pair CE, that is $(3, 5)$, is sent as",
+    "options": [
+      "$(11, 8)$",
+      "$(13, 8)$",
+      "$(8, 11)$",
+      "$(6, 5)$"
+    ],
+    "answer": 0,
+    "explanation": "$(2 \\cdot 3 + 1 \\cdot 5,\\ 1 \\cdot 3 + 1 \\cdot 5) = (11, 8)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Letter pairs (A = 1, B = 2, ...) are coded by multiplying each pair, as a column, by the matrix with rows $(3, 1)$ and $(2, 1)$. A coded pair arrives as $(19, 15)$. The original pair of letters is",
+    "options": [
+      "$(4, 7)$, that is DG",
+      "$(3, 9)$, that is CI",
+      "$(5, 4)$, that is ED",
+      "$(7, 4)$, that is GD"
+    ],
+    "answer": 0,
+    "explanation": "The determinant is $3 - 2 = 1$, so the inverse has rows $(1, -1)$ and $(-2, 3)$. Then $(19 - 15,\\ -38 + 45) = (4, 7)$, which is DG."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A mirror image of a plane drawing in the $x$-axis is made with the matrix with rows $(1, 0)$ and $(0, -1)$, whose determinant is $-1$. What does the value $-1$ tell us about the image?",
+    "options": [
+      "The drawing is turned through $180^\\circ$ without being flipped",
+      "Every area is halved",
+      "Every area becomes negative and the shape disappears",
+      "Areas stay the same but the orientation (order of the corners round a shape) is reversed"
+    ],
+    "answer": 3,
+    "explanation": "The absolute value 1 means areas are unchanged, and the negative sign means the map reverses orientation, as a mirror does."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A game first rotates a sprite $90^\\circ$ anticlockwise about the origin and then reflects it in the $x$-axis. A point of the sprite at $(2, 5)$ ends up at",
+    "options": [
+      "$(5, -2)$",
+      "$(5, 2)$",
+      "$(-5, -2)$",
+      "$(-5, 2)$"
+    ],
+    "answer": 2,
+    "explanation": "The rotation sends $(2, 5)$ to $(-5, 2)$, and the reflection in the $x$-axis then gives $(-5, -2)$. Doing them in the other order would give $(5, 2)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In a rabbit-breeding model the matrix $F$ with rows $(1, 1)$ and $(1, 0)$ moves the column (adult pairs, young pairs) one month forward. Starting from one adult pair and no young pairs, the number of adult pairs after 5 months is the top-left entry of $F^5$, which is",
+    "options": [
+      "13",
+      "5",
+      "32",
+      "8"
+    ],
+    "answer": 3,
+    "explanation": "$F^2$ has rows $(2, 1), (1, 1)$; $F^3$: $(3, 2), (2, 1)$; $F^4$: $(5, 3), (3, 2)$; $F^5$: $(8, 5), (5, 3)$. The top-left entry is 8."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "House design P needs 40 bags of cement and 1.5 tonnes of steel; design Q needs 60 bags and 2 tonnes. Cement costs Rs. 800 a bag and steel Rs. 100000 a tonne. Using matrix multiplication, the material cost of 3 houses of design P and 2 of design Q is",
+    "options": [
+      "Rs. 430000",
+      "Rs. 1042000",
+      "Rs. 1290000",
+      "Rs. 1108000"
+    ],
+    "answer": 1,
+    "explanation": "Cost per house: P $= 40(800) + 1.5(100000) = 182000$, Q $= 60(800) + 2(100000) = 248000$. Total $= 3(182000) + 2(248000) = 546000 + 496000 = 1042000$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A triangular field has corners $(1, 1)$, $(5, 2)$ and $(k, 6)$ on a map grid, and its area is 10 square units. If $k < 10$, the value of $k$ is",
+    "options": [
+      "5",
+      "3",
+      "1",
+      "11"
+    ],
+    "answer": 2,
+    "explanation": "Area $= \\frac{1}{2}|1(2 - 6) + 5(6 - 1) + k(1 - 2)| = \\frac{1}{2}|21 - k| = 10$, so $k = 1$ or $k = 41$; with $k < 10$, $k = 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A car park is a quadrilateral with corners $(0, 0)$, $(8, 0)$, $(10, 6)$ and $(2, 6)$ taken in order, in metres. Splitting it into two triangles and using determinants, its area is",
+    "options": [
+      "60 square metres",
+      "96 square metres",
+      "48 square metres",
+      "24 square metres"
+    ],
+    "answer": 2,
+    "explanation": "Triangles $(0,0),(8,0),(10,6)$ and $(0,0),(10,6),(2,6)$ have areas $\\frac{1}{2}|48| = 24$ and $\\frac{1}{2}|60 - 12| = 24$, so the area is 48 square metres."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Three students' marks (theory, practical) are $(70, 80)$, $(60, 90)$ and $(85, 65)$. The final score is $0.6 \\times$ theory $+ 0.4 \\times$ practical, found by multiplying the marks matrix by the column $(0.6, 0.4)$. The highest final score is",
+    "options": [
+      "74, by the first student",
+      "75, by the first student",
+      "78, by the second student",
+      "77, by the third student"
+    ],
+    "answer": 3,
+    "explanation": "The scores are $42 + 32 = 74$, $36 + 36 = 72$ and $51 + 26 = 77$, so the third student is highest with 77."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In ray optics a ray is the column (height, angle). Travel through a distance $d$ in air has matrix with rows $(1, d)$ and $(0, 1)$, and a thin lens of focal length $f$ has matrix with rows $(1, 0)$ and $(-\\frac{1}{f}, 1)$. For 10 cm of travel followed by a lens with $f = 20$ cm, the system matrix is (lens matrix)(travel matrix). Its bottom-right entry is",
+    "options": [
+      "$\\frac{1}{2}$",
+      "$-\\frac{1}{20}$",
+      "1",
+      "$\\frac{3}{2}$"
+    ],
+    "answer": 0,
+    "explanation": "The bottom row of the lens matrix, $(-\\frac{1}{20}, 1)$, times the second column of the travel matrix, $(10, 1)$, gives $-\\frac{10}{20} + 1 = \\frac{1}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A camera lens system is modelled as a product of ray matrices: air gaps with rows $(1, d)$ and $(0, 1)$, and thin lenses with rows $(1, 0)$ and $(-\\frac{1}{f}, 1)$. Whatever the distances and focal lengths, the determinant of the whole system matrix is",
+    "options": [
+      "1",
+      "the product of all the focal lengths",
+      "0",
+      "$-1$"
+    ],
+    "answer": 0,
+    "explanation": "Each factor has determinant 1, and the determinant of a product is the product of the determinants, so the system matrix has determinant 1."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A robot arm of length 10 units points along the positive $x$-axis. The controller turns it $30^\\circ$ anticlockwise using the matrix with rows $(\\cos\\theta, -\\sin\\theta)$ and $(\\sin\\theta, \\cos\\theta)$. The tip of the arm moves to",
+    "options": [
+      "$(5\\sqrt{3}, 5)$",
+      "$(5\\sqrt{3}, -5)$",
+      "$(5, 5\\sqrt{3})$",
+      "$(10, 5)$"
+    ],
+    "answer": 0,
+    "explanation": "Applying the matrix to $(10, 0)$ gives $(10\\cos 30^\\circ, 10\\sin 30^\\circ) = (5\\sqrt{3}, 5)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A turntable controller applies the $45^\\circ$ rotation matrix $R$ again and again. The smallest positive $n$ for which $R^n$ is the identity matrix is",
+    "options": [
+      "4",
+      "360",
+      "8",
+      "6"
+    ],
+    "answer": 2,
+    "explanation": "$R^n$ is the rotation through $45n$ degrees, which is the identity first when $45n = 360$, that is $n = 8$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A press transforms a square stamp of side 1 cm using the matrix with rows $(3, 1)$ and $(2, 4)$. The area of the printed parallelogram is",
+    "options": [
+      "$14\\ \\mathrm{cm^2}$",
+      "$12\\ \\mathrm{cm^2}$",
+      "$10\\ \\mathrm{cm^2}$",
+      "$7\\ \\mathrm{cm^2}$"
+    ],
+    "answer": 2,
+    "explanation": "The area scale factor is the determinant $3 \\times 4 - 1 \\times 2 = 10$, so the unit square becomes $10\\ \\mathrm{cm^2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A satellite dish is turned by a rotation matrix $R$, and the controller needs the matrix that turns it back. For every rotation matrix, $R^{-1}$ equals",
+    "options": [
+      "the matrix of the reciprocals of its entries",
+      "$R$ itself",
+      "$-R$",
+      "its transpose $R^T$"
+    ],
+    "answer": 3,
+    "explanation": "A rotation matrix is orthogonal: $R^T R = I$, so its inverse is its transpose (the rotation through the opposite angle)."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A table gives the road distance in km between every pair of four towns, with entry $a_{ij}$ the distance from town $i$ to town $j$. As a matrix, this table is",
+    "options": [
+      "symmetric, with zeros on the main diagonal",
+      "upper triangular",
+      "skew-symmetric",
+      "the identity matrix"
+    ],
+    "answer": 0,
+    "explanation": "The distance from $i$ to $j$ equals that from $j$ to $i$, so $a_{ij} = a_{ji}$, and each town is 0 km from itself, so $a_{ii} = 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Four towns P, Q, R and S are joined by the roads P-Q, P-R, Q-R, Q-S and R-S. In the adjacency matrix $A$ (entry 1 where a road joins two towns, else 0), the entry of $A^2$ in row P and column S counts the routes from P to S using exactly two roads. It equals",
+    "options": [
+      "1",
+      "3",
+      "2",
+      "0"
+    ],
+    "answer": 2,
+    "explanation": "$(A^2)_{PS} = \\sum_k a_{Pk}a_{kS}$; the middle town $k$ can be Q or R (P-Q-S and P-R-S), so the entry is 2."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A force $\\vec{F} = (0, 3, 4)$ N acts at the point with position vector $\\vec{r} = (2, 1, 0)$ m. The torque $\\vec{\\tau} = \\vec{r} \\times \\vec{F}$, found from the determinant with first row $\\hat{i}, \\hat{j}, \\hat{k}$, is",
+    "options": [
+      "$4\\hat{i} - 8\\hat{j} + 6\\hat{k}$ N m",
+      "$-4\\hat{i} + 8\\hat{j} - 6\\hat{k}$ N m",
+      "$4\\hat{i} - 8\\hat{j} - 6\\hat{k}$ N m",
+      "$4\\hat{i} + 8\\hat{j} + 6\\hat{k}$ N m"
+    ],
+    "answer": 0,
+    "explanation": "$\\hat{i}(1 \\cdot 4 - 0 \\cdot 3) - \\hat{j}(2 \\cdot 4 - 0 \\cdot 0) + \\hat{k}(2 \\cdot 3 - 1 \\cdot 0) = 4\\hat{i} - 8\\hat{j} + 6\\hat{k}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Three straight cables leave one anchor along the vectors $(1, 2, 3)$, $(2, k, 1)$ and $(3, 5, 4)$. They lie in one plane exactly when the determinant of these vectors is zero, that is when $k =$",
+    "options": [
+      "$-3$",
+      "3",
+      "5",
+      "1"
+    ],
+    "answer": 1,
+    "explanation": "The determinant is $1(4k - 5) - 2(8 - 3) + 3(10 - 3k) = 15 - 5k$, which is zero for $k = 3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A fish stock has young and adult fish. Each year each adult produces 4 young on average, half of the young survive to become adults, and no adult survives. With the Leslie matrix with rows $(0, 4)$ and $(0.5, 0)$ and the current column (young, adults) $= (100, 40)$, next year's column is",
+    "options": [
+      "$(160, 50)$",
+      "$(400, 20)$",
+      "$(160, 90)$",
+      "$(50, 160)$"
+    ],
+    "answer": 0,
+    "explanation": "Young $= 0 \\times 100 + 4 \\times 40 = 160$ and adults $= 0.5 \\times 100 + 0 \\times 40 = 50$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Every edge of a box-shaped water tank is doubled in length. Since the volume is the determinant of the $3 \\times 3$ matrix of edge vectors, the new volume is",
+    "options": [
+      "8 times the old volume",
+      "2 times the old volume",
+      "6 times the old volume",
+      "4 times the old volume"
+    ],
+    "answer": 0,
+    "explanation": "Doubling every row of a $3 \\times 3$ matrix multiplies its determinant by $2^3 = 8$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Sales of two items in two branches are the matrix with rows $(30, 45)$ and $(25, 50)$ for January and the matrix with rows $(35, 40)$ and $(20, 60)$ for February. The matrix of total sales over the two months has rows",
+    "options": [
+      "$(65, 45)$ and $(85, 110)$",
+      "$(75, 75)$ and $(45, 110)$",
+      "$(65, 85)$ and $(45, 110)$",
+      "$(5, -5)$ and $(-5, 10)$"
+    ],
+    "answer": 2,
+    "explanation": "Add matching entries: $(30 + 35, 45 + 40) = (65, 85)$ and $(25 + 20, 50 + 60) = (45, 110)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A store cuts every price by 10%. If its price list is the matrix $P$, the new price matrix is",
+    "options": [
+      "$0.1P$",
+      "$P - 0.1$",
+      "$P - 10I$",
+      "$0.9P$"
+    ],
+    "answer": 3,
+    "explanation": "Each price becomes $90\\%$ of itself, which is multiplying every entry, and so the whole matrix, by the scalar 0.9."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "System of Linear Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A school play sold 50 tickets: adults paid Rs. 150 and children Rs. 80. The takings were Rs. 6100. The number of adult tickets sold was",
+    "options": [
+      "25",
+      "35",
+      "20",
+      "30"
+    ],
+    "answer": 3,
+    "explanation": "With $a + c = 50$ and $150a + 80c = 6100$: $150a + 80(50 - a) = 6100$ gives $70a = 2100$, so $a = 30$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "System of Linear Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A metalworker melts an alloy with 30% copper and another with 60% copper to make 12 kg of alloy with 40% copper. The mass of the 30% alloy needed is",
+    "options": [
+      "4 kg",
+      "9 kg",
+      "8 kg",
+      "6 kg"
+    ],
+    "answer": 2,
+    "explanation": "$x + y = 12$ and $0.3x + 0.6y = 4.8$. Substituting: $0.3x + 7.2 - 0.6x = 4.8$, so $x = 8$ kg."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "System of Linear Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Mesh analysis of a circuit gives $5I_1 + 2I_2 = 16$ and $2I_1 + 6I_2 = 22$, with currents in amperes. The currents $(I_1, I_2)$ are",
+    "options": [
+      "$(3, 2)$ A",
+      "$(2, 3)$ A",
+      "$(4, -2)$ A",
+      "$(1, 3.5)$ A"
+    ],
+    "answer": 1,
+    "explanation": "$D = 30 - 4 = 26$, $I_1 = \\frac{96 - 44}{26} = 2$ and $I_2 = \\frac{110 - 32}{26} = 3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "System of Linear Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Rs. 50000 is split between a deposit paying 8% a year and a bond paying 10% a year. The total yearly interest is Rs. 4600. The amount in the 8% deposit is",
+    "options": [
+      "Rs. 30000",
+      "Rs. 23000",
+      "Rs. 25000",
+      "Rs. 20000"
+    ],
+    "answer": 3,
+    "explanation": "$0.08x + 0.10(50000 - x) = 4600$ gives $5000 - 0.02x = 4600$, so $x = 20000$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "System of Linear Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "At a stationery shop, 2 pens, 3 notebooks and 1 eraser cost Rs. 110; 1 pen, 2 notebooks and 2 erasers cost Rs. 90; and 3 pens, 1 notebook and 2 erasers cost Rs. 85. The price of one notebook is",
+    "options": [
+      "Rs. 20",
+      "Rs. 25",
+      "Rs. 15",
+      "Rs. 10"
+    ],
+    "answer": 1,
+    "explanation": "Solving $2p + 3n + e = 110$, $p + 2n + 2e = 90$, $3p + n + 2e = 85$ gives $p = 10$, $n = 25$, $e = 15$ (check: $20 + 75 + 15 = 110$)."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "System of Linear Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A caterer's costs give $3x + 2y = 1200$ and $x + 4y = 1400$, where $x$ and $y$ are the prices in rupees of a plate of rice and a plate of momo. By Cramer's rule the price of a plate of rice is",
+    "options": [
+      "Rs. 2000",
+      "Rs. 250",
+      "Rs. 200",
+      "Rs. 300"
+    ],
+    "answer": 2,
+    "explanation": "$D = 12 - 2 = 10$ and $D_x = 1200 \\times 4 - 2 \\times 1400 = 2000$, so $x = \\frac{2000}{10} = 200$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "System of Linear Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two suppliers' quotes lead to the equations $2x + 3y = 7$ and $4x + ky = 10$ for the unit costs $x$ and $y$. For which $k$ do the quotes contradict each other, so that the system has no solution?",
+    "options": [
+      "3",
+      "12",
+      "6",
+      "$-6$"
+    ],
+    "answer": 2,
+    "explanation": "No solution needs a zero determinant: $2k - 12 = 0$, so $k = 6$. Then the second equation reads $4x + 6y = 10$ while doubling the first gives $4x + 6y = 14$, a contradiction."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "System of Linear Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Balancing the burning of propane, $a\\,\\mathrm{C_3H_8} + b\\,\\mathrm{O_2} \\to c\\,\\mathrm{CO_2} + d\\,\\mathrm{H_2O}$, means solving the linear system given by the carbon, hydrogen and oxygen atoms. In smallest whole numbers, $b$ equals",
+    "options": [
+      "4",
+      "5",
+      "3",
+      "7"
+    ],
+    "answer": 1,
+    "explanation": "Carbon: $c = 3a$; hydrogen: $2d = 8a$; oxygen: $2b = 2c + d$. With $a = 1$: $c = 3$, $d = 4$, $2b = 10$, so $b = 5$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "System of Linear Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Balancing $a\\,\\mathrm{Al} + b\\,\\mathrm{HCl} \\to c\\,\\mathrm{AlCl_3} + d\\,\\mathrm{H_2}$ by solving the atom-count equations, the smallest whole-number coefficients have sum $a + b + c + d$ equal to",
+    "options": [
+      "9",
+      "13",
+      "12",
+      "7"
+    ],
+    "answer": 1,
+    "explanation": "Al: $a = c$; Cl: $b = 3c$; H: $b = 2d$. With $c = 2$: $a = 2$, $b = 6$, $d = 3$, and $2 + 6 + 2 + 3 = 13$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "System of Linear Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In a pipe network, 500 L/min enters junction A and leaves through pipes carrying $x_1$ and $x_2$. At junction B, $x_1$ arrives and leaves as 200 L/min to a tank plus $x_3$ to junction C. At junction C, $x_2$ and $x_3$ arrive and 300 L/min leaves. If $x_3 = 80$ L/min, then $x_2$ is",
+    "options": [
+      "120 L/min",
+      "280 L/min",
+      "220 L/min",
+      "300 L/min"
+    ],
+    "answer": 2,
+    "explanation": "Flow in equals flow out at each junction: $x_1 + x_2 = 500$, $x_1 = 200 + x_3$, $x_2 + x_3 = 300$. With $x_3 = 80$: $x_2 = 300 - 80 = 220$ (and $x_1 = 280$ fits)."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "System of Linear Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A cart moves with constant acceleration, so the distance covered is $s = ut + \\frac{1}{2}at^2$. It covers 14 m in the first 2 s and 36 m in the first 4 s. Its acceleration is",
+    "options": [
+      "$1\\ \\mathrm{m/s^2}$",
+      "$5\\ \\mathrm{m/s^2}$",
+      "$4\\ \\mathrm{m/s^2}$",
+      "$2\\ \\mathrm{m/s^2}$"
+    ],
+    "answer": 3,
+    "explanation": "$2u + 2a = 14$ and $4u + 8a = 36$, that is $u + a = 7$ and $u + 2a = 9$. Subtracting gives $a = 2\\ \\mathrm{m/s^2}$ (and $u = 5$ m/s)."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "System of Linear Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A ball's height is modelled as $h = at^2 + bt + c$ (in m, with $t$ in s). It is 1 m at $t = 0$, 16 m at $t = 1$ and 21 m at $t = 2$. After solving for $a$, $b$ and $c$, the model gives the height at $t = 3$ as",
+    "options": [
+      "6 m",
+      "16 m",
+      "21 m",
+      "26 m"
+    ],
+    "answer": 1,
+    "explanation": "$c = 1$, $a + b = 15$, $4a + 2b = 20$, so $a = -5$, $b = 20$. Then $h(3) = -45 + 60 + 1 = 16$ m."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "System of Linear Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A boat goes 36 km downstream in 2 hours and 24 km upstream in 3 hours. The speed of the current is",
+    "options": [
+      "10 km/h",
+      "13 km/h",
+      "8 km/h",
+      "5 km/h"
+    ],
+    "answer": 3,
+    "explanation": "Boat speed $b$ and current $c$: $b + c = 18$ and $b - c = 8$, so $c = 5$ km/h."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "System of Linear Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For a vegetable, demand is $Q_d = 120 - 3p$ and supply is $Q_s = 2p + 20$, with price $p$ in rupees per kg. The market settles where demand equals supply, at a quantity of",
+    "options": [
+      "80",
+      "100",
+      "60",
+      "20"
+    ],
+    "answer": 2,
+    "explanation": "$120 - 3p = 2p + 20$ gives $p = 20$, and then $Q = 2(20) + 20 = 60$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "System of Linear Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A cattle feed is mixed from food X (3 units of vitamin A and 1 unit of vitamin C per kg) and food Y (1 unit of A and 2 units of C per kg). To give exactly 18 units of A and 16 units of C, the amount of food Y needed is",
+    "options": [
+      "5 kg",
+      "8 kg",
+      "4 kg",
+      "6 kg"
+    ],
+    "answer": 3,
+    "explanation": "$3x + y = 18$ and $x + 2y = 16$. From the first, $y = 18 - 3x$; then $x + 36 - 6x = 16$, so $x = 4$ and $y = 6$ kg."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "System of Linear Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Rs. 100000 is invested in three schemes paying 5%, 6% and 8% a year, earning Rs. 6500 a year in total. The amount in the 8% scheme is Rs. 40000 less than the other two amounts together. The amount in the 6% scheme is",
+    "options": [
+      "Rs. 60000",
+      "Rs. 30000",
+      "Rs. 10000",
+      "Rs. 40000"
+    ],
+    "answer": 0,
+    "explanation": "$z = (x + y) - 40000$ with $x + y + z = 100000$ gives $z = 30000$, $x + y = 70000$. Then $0.05x + 0.06y = 6500 - 2400 = 4100$ gives $x = 10000$, $y = 60000$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "System of Linear Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Two shop orders are modelled by two linear equations. Using Cramer's rule you find $D = 0$ but $D_x \\neq 0$. This means the system",
+    "options": [
+      "has no solution",
+      "has infinitely many solutions",
+      "has the solution $x = D_x$",
+      "has exactly one solution, with $x = 0$"
+    ],
+    "answer": 0,
+    "explanation": "$D = 0$ with some $D_x \\neq 0$ means the equations are inconsistent (parallel lines), so there is no solution."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "System of Linear Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Fertilizer X contains 20% nitrogen and 10% phosphorus; fertilizer Y contains 10% nitrogen and 30% phosphorus. A field needs exactly 14 kg of nitrogen and 17 kg of phosphorus. The mass of fertilizer X to use is",
+    "options": [
+      "45 kg",
+      "50 kg",
+      "70 kg",
+      "40 kg"
+    ],
+    "answer": 1,
+    "explanation": "$0.2x + 0.1y = 14$ and $0.1x + 0.3y = 17$, that is $2x + y = 140$ and $x + 3y = 170$. Then $6x + 3y = 420$ minus the second gives $5x = 250$, so $x = 50$ kg."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "System of Linear Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A home-made thermometer reads $-10$ at $0^\\circ\\mathrm{C}$ and $140$ at $100^\\circ\\mathrm{C}$, and its reading is linear, $X = aC + b$. At what Celsius temperature does it show the same number as a Celsius thermometer?",
+    "options": [
+      "$10^\\circ\\mathrm{C}$",
+      "$-20^\\circ\\mathrm{C}$",
+      "$40^\\circ\\mathrm{C}$",
+      "$20^\\circ\\mathrm{C}$"
+    ],
+    "answer": 3,
+    "explanation": "$b = -10$ and $100a - 10 = 140$, so $a = 1.5$. Setting $1.5C - 10 = C$ gives $C = 20$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "System of Linear Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A spring's length follows $L = L_0 + kF$. With a 2 N load it is 25 cm long, and with a 5 N load it is 31 cm long. Its natural length $L_0$ is",
+    "options": [
+      "23 cm",
+      "21 cm",
+      "19 cm",
+      "25 cm"
+    ],
+    "answer": 1,
+    "explanation": "Subtracting, $3k = 6$, so $k = 2$ cm/N; then $L_0 = 25 - 2 \\times 2 = 21$ cm."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "System of Linear Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A rectangular garden is 4 m longer than twice its width, and 50 m of fencing goes exactly round it. The area of the garden is",
+    "options": [
+      "112 square metres",
+      "144 square metres",
+      "154 square metres",
+      "126 square metres"
+    ],
+    "answer": 3,
+    "explanation": "$l = 2w + 4$ and $2(l + w) = 50$ give $3w + 4 = 25$, so $w = 7$, $l = 18$ and the area is $7 \\times 18 = 126$ square metres."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "System of Linear Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A dietitian's conditions on the amounts $x$, $y$, $z$ of three foods are $x + y + z = 10$, $2x - y + z = 6$ and $3x + 2z = 16$. How many real solutions $(x, y, z)$ does this system have?",
+    "options": [
+      "Infinitely many",
+      "Exactly one",
+      "None",
+      "Exactly three"
+    ],
+    "answer": 0,
+    "explanation": "The third equation is the sum of the first two, so only two independent equations remain for three unknowns, and they are consistent: there are infinitely many solutions."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "System of Linear Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A cash box holds 30 notes, each of Rs. 50 or Rs. 100, worth Rs. 2200 in all. The number of Rs. 50 notes is",
+    "options": [
+      "18",
+      "12",
+      "16",
+      "14"
+    ],
+    "answer": 2,
+    "explanation": "$a + b = 30$ and $50a + 100b = 2200$, so $50a + 3000 - 100a = 2200$ and $a = 16$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "System of Linear Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Pipes A and B together fill a tank in 4 hours, B and C together in 3 hours, and A and C together in $\\frac{12}{5}$ hours. Taking the hourly filling rates as unknowns, all three pipes together fill the tank in",
+    "options": [
+      "1 hour",
+      "$\\frac{5}{2}$ hours",
+      "2 hours",
+      "3 hours"
+    ],
+    "answer": 2,
+    "explanation": "Adding $a + b = \\frac{1}{4}$, $b + c = \\frac{1}{3}$, $a + c = \\frac{5}{12}$ gives $2(a + b + c) = 1$, so $a + b + c = \\frac{1}{2}$ tank per hour: 2 hours."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "System of Linear Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A taxi charges a fixed amount plus a rate per km. An 8 km ride costs Rs. 330 and a 15 km ride costs Rs. 540. A 20 km ride costs",
+    "options": [
+      "Rs. 600",
+      "Rs. 690",
+      "Rs. 720",
+      "Rs. 825"
+    ],
+    "answer": 1,
+    "explanation": "The rate is $\\frac{540 - 330}{15 - 8} = 30$ per km and the fixed part is $330 - 240 = 90$, so 20 km costs $90 + 600 = 690$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "System of Linear Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A 100 N lamp hangs from two strings that make angles of $30^\\circ$ and $60^\\circ$ with the horizontal ceiling. Resolving forces gives two linear equations in the tensions. The tension in the string at $30^\\circ$ is",
+    "options": [
+      "50 N",
+      "$\\frac{100}{\\sqrt{3}}$ N",
+      "$50\\sqrt{3}$ N",
+      "100 N"
+    ],
+    "answer": 0,
+    "explanation": "Horizontal: $T_1\\cos 30^\\circ = T_2\\cos 60^\\circ$, so $T_2 = \\sqrt{3}T_1$. Vertical: $\\frac{T_1}{2} + \\frac{\\sqrt{3}}{2}T_2 = 100$ gives $2T_1 = 100$, so $T_1 = 50$ N."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "System of Linear Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A 6 m plank rests on supports at its two ends and carries a 300 N load 2 m from the left end (ignore the plank's own weight). Balance of forces and of moments gives two equations. The reaction at the left support is",
+    "options": [
+      "250 N",
+      "100 N",
+      "150 N",
+      "200 N"
+    ],
+    "answer": 3,
+    "explanation": "Moments about the left end: $6R_R = 300 \\times 2$, so $R_R = 100$ N; then $R_L = 300 - 100 = 200$ N."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "System of Linear Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A hotel has 40 rooms: singles, doubles and triples with 1, 2 and 3 beds, 90 beds in all. There are 5 more double rooms than triple rooms. The number of single rooms is",
+    "options": [
+      "15",
+      "20",
+      "5",
+      "10"
+    ],
+    "answer": 2,
+    "explanation": "$s + d + t = 40$, $s + 2d + 3t = 90$, $d = t + 5$. Then $s + 2t = 35$ and $s + 5t = 80$, so $t = 15$, $d = 20$, $s = 5$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "System of Linear Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "An engineer tries to solve $AX = B$ for the loads in a frame using $X = A^{-1}B$, but finds $|A| = 0$. Which statement is correct?",
+    "options": [
+      "The method still works with $A^T$ in place of $A^{-1}$",
+      "$A^{-1}$ does not exist, so this method fails; the system has no solution or infinitely many",
+      "$X = 0$ is always the only solution",
+      "The solution is simply $X = B$"
+    ],
+    "answer": 1,
+    "explanation": "A matrix with zero determinant is singular and has no inverse, and such a system never has a unique solution."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "System of Linear Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A battery with EMF $E$ and internal resistance $r$ has terminal voltage $V = E - Ir$. It reads 11.5 V when 1 A is drawn and 10.5 V when 3 A is drawn. Then $E$ and $r$ are",
+    "options": [
+      "11 V and $0.5\\ \\Omega$",
+      "12 V and $1\\ \\Omega$",
+      "12 V and $0.5\\ \\Omega$",
+      "12.5 V and $1\\ \\Omega$"
+    ],
+    "answer": 2,
+    "explanation": "$E - r = 11.5$ and $E - 3r = 10.5$; subtracting gives $2r = 1$, so $r = 0.5\\ \\Omega$ and $E = 12$ V."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Linear Programming",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A carpenter makes $x$ chairs and $y$ tables a week, with $x + y \\le 12$ (storage) and $2x + y \\le 16$ (machine hours), $x, y \\ge 0$. The profit is Rs. 500 per chair and Rs. 300 per table. The largest weekly profit is",
+    "options": [
+      "Rs. 4000",
+      "Rs. 4400",
+      "Rs. 3600",
+      "Rs. 5000"
+    ],
+    "answer": 1,
+    "explanation": "The corners are $(0, 0)$, $(8, 0)$, $(4, 8)$ and $(0, 12)$, giving profits 0, 4000, $2000 + 2400 = 4400$ and 3600. The largest is Rs. 4400 at $(4, 8)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Linear Programming",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A bakery's limits are $x + 2y \\le 10$ (oven hours) and $3x + y \\le 15$ (flour), with $x, y \\ge 0$. The corner of the feasible region where both limits are used fully is",
+    "options": [
+      "$(3, 4)$",
+      "$(5, 5)$",
+      "$(2, 4)$",
+      "$(4, 3)$"
+    ],
+    "answer": 3,
+    "explanation": "Solve $x + 2y = 10$ and $3x + y = 15$: from the second $y = 15 - 3x$, so $x + 30 - 6x = 10$, $x = 4$ and $y = 3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Linear Programming",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A hostel mixes foods P (Rs. 20 per unit) and Q (Rs. 30 per unit). Each unit of P gives 2 g of protein and 1 g of fibre; each unit of Q gives 1 g of protein and 2 g of fibre. At least 8 g of protein and 10 g of fibre are needed. The least cost is",
+    "options": [
+      "Rs. 200",
+      "Rs. 140",
+      "Rs. 240",
+      "Rs. 160"
+    ],
+    "answer": 3,
+    "explanation": "Constraints $2x + y \\ge 8$, $x + 2y \\ge 10$ give corners $(0, 8)$, $(2, 4)$, $(10, 0)$ with costs 240, $40 + 120 = 160$ and 200. The least is Rs. 160."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Linear Programming",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A factory manager solves a linear programming problem whose feasible region is a closed, bounded polygon. The maximum of the linear profit function is always found",
+    "options": [
+      "at a corner point of the region",
+      "on the line $y = x$",
+      "only at the origin",
+      "at the centre of the region"
+    ],
+    "answer": 0,
+    "explanation": "By the corner point theorem, a linear function on a bounded convex polygon reaches its maximum (and minimum) at a vertex."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Linear Programming",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A trader's sales must satisfy $x + y \\ge 4$, $x \\ge 0$, $y \\ge 0$, and the aim is to maximise profit $Z = 3x + 2y$. This problem",
+    "options": [
+      "has maximum 0 at the origin",
+      "has no maximum, because the region is unbounded and $Z$ grows without limit",
+      "has maximum 12 at $(4, 0)$",
+      "has maximum 8 at $(0, 4)$"
+    ],
+    "answer": 1,
+    "explanation": "The region extends without end to the right and upward, and $Z$ increases in both directions, so it has no largest value (12 at $(4, 0)$ is only the least value)."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Linear Programming",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A workshop maximises $Z = 4x + 2y$ subject to $2x + y \\le 10$, $x + y \\le 7$, $x, y \\ge 0$. Which statement about the optimal plans is true?",
+    "options": [
+      "Only $(5, 0)$ is optimal",
+      "Only $(3, 4)$ is optimal",
+      "The unique optimum is $(0, 7)$ with $Z = 14$",
+      "There are infinitely many optimal plans, all with $Z = 20$"
+    ],
+    "answer": 3,
+    "explanation": "The corners give $Z(5, 0) = 20$, $Z(3, 4) = 12 + 8 = 20$ and $Z(0, 7) = 14$. The objective is parallel to $2x + y = 10$, so every point of the edge from $(5, 0)$ to $(3, 4)$ gives $Z = 20$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Linear Programming",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Each chair needs 3 hours of carving and each table 5 hours, and at most 60 carving hours are available each week. With $x$ chairs and $y$ tables, the carving constraint is",
+    "options": [
+      "$x + y \\le 60$",
+      "$3x + 5y \\le 60$",
+      "$3x + 5y \\ge 60$",
+      "$5x + 3y \\le 60$"
+    ],
+    "answer": 1,
+    "explanation": "Carving used is $3x + 5y$ hours, and it may not exceed the 60 hours available."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Linear Programming",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A factory must make at least twice as many chairs ($x$) as tables ($y$). As a linear constraint this is",
+    "options": [
+      "$x \\ge 2y$",
+      "$x + y \\ge 2$",
+      "$y \\ge 2x$",
+      "$2x \\ge y$"
+    ],
+    "answer": 0,
+    "explanation": "The number of chairs must be at least two times the number of tables: $x \\ge 2y$ (for example 4 tables need at least 8 chairs)."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Linear Programming",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A factory makes $x$ units of A and $y$ units of B with $x + 2y \\le 40$ (machine 1) and $3x + 2y \\le 60$ (machine 2), $x, y \\ge 0$. Profit is Rs. 40 per A and Rs. 50 per B. The best plan is",
+    "options": [
+      "$(10, 15)$, with profit Rs. 1150",
+      "$(0, 20)$, with profit Rs. 1000",
+      "$(15, 10)$, with profit Rs. 1100",
+      "$(20, 0)$, with profit Rs. 800"
+    ],
+    "answer": 0,
+    "explanation": "The machine lines meet where $2x = 20$: $(10, 15)$. Corner profits: $(20, 0)$ 800, $(10, 15)$ $400 + 750 = 1150$, $(0, 20)$ 1000. The point $(15, 10)$ breaks machine 2's limit."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Linear Programming",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A farmer needs at least 9 units of nitrogen and 5 units of phosphorus. Brand A (Rs. 600 a bag) gives 3 units of nitrogen and 1 of phosphorus per bag; brand B (Rs. 400 a bag) gives 1 unit of each. The cheapest mix costs",
+    "options": [
+      "Rs. 3000",
+      "Rs. 2400",
+      "Rs. 3600",
+      "Rs. 2000"
+    ],
+    "answer": 1,
+    "explanation": "Constraints $3x + y \\ge 9$, $x + y \\ge 5$ give corners $(0, 9)$, $(2, 3)$, $(5, 0)$ costing 3600, $1200 + 1200 = 2400$ and 3000. The least is Rs. 2400."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Linear Programming",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A gardener's plan $(x, y)$ must satisfy $2x + 3y \\le 18$, $x + y \\ge 4$, $x \\le 6$ and $y \\ge 0$. Which plan is feasible?",
+    "options": [
+      "$(6, 3)$",
+      "$(7, 0)$",
+      "$(3, 3)$",
+      "$(1, 2)$"
+    ],
+    "answer": 2,
+    "explanation": "$(3, 3)$ gives $6 + 9 = 15 \\le 18$, $3 + 3 = 6 \\ge 4$ and $x = 3 \\le 6$. The others break $x + y \\ge 4$, $2x + 3y \\le 18$ and $x \\le 6$ in turn."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Linear Programming",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In a production problem the conditions $x \\ge 0$ and $y \\ge 0$, saying that output cannot be negative, are called",
+    "options": [
+      "the decision variables",
+      "iso-profit lines",
+      "non-negativity constraints",
+      "the objective function"
+    ],
+    "answer": 2,
+    "explanation": "They restrict the decision variables to non-negative values, so they are the non-negativity constraints."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Linear Programming",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "An investor puts at most Rs. 100 thousand into bonds ($x$) and shares ($y$), in thousands of rupees, with at least 30 in bonds and shares at most 1.5 times the bonds. Bonds return 8% and shares 12% a year. The largest yearly return is",
+    "options": [
+      "Rs. 7800",
+      "Rs. 12000",
+      "Rs. 10400",
+      "Rs. 8000"
+    ],
+    "answer": 2,
+    "explanation": "Corners: $(30, 0)$, $(100, 0)$, $(40, 60)$ (where $y = 1.5x$ meets $x + y = 100$) and $(30, 45)$. Returns $0.08x + 0.12y$ are 2.4, 8, $3.2 + 7.2 = 10.4$ and 7.8 thousand, so the best is Rs. 10400."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Linear Programming",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A plan makes 6 chairs and 4 tables. Polishing takes 2 hours per chair and 3 hours per table, and 30 polishing hours are available. The unused polishing hours (the slack) are",
+    "options": [
+      "4",
+      "6",
+      "24",
+      "0"
+    ],
+    "answer": 1,
+    "explanation": "Hours used $= 2(6) + 3(4) = 24$, so the slack is $30 - 24 = 6$ hours."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Linear Programming",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In a graphical solution, a company's profit $Z = 3x + 4y$ is drawn as a family of parallel iso-profit lines. Their slope is",
+    "options": [
+      "$-\\frac{3}{4}$",
+      "$-\\frac{4}{3}$",
+      "$\\frac{3}{4}$",
+      "$\\frac{4}{3}$"
+    ],
+    "answer": 0,
+    "explanation": "Writing $3x + 4y = Z$ as $y = -\\frac{3}{4}x + \\frac{Z}{4}$ shows the slope $-\\frac{3}{4}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Linear Programming",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A plant maximises $Z = cx + y$ subject to $x + y \\le 6$, $2x + y \\le 10$, $x, y \\ge 0$, where $c > 0$ is the profit per unit of $x$. For which values of $c$ is the corner $(4, 2)$ an optimal plan?",
+    "options": [
+      "$\\frac{1}{2} \\le c \\le 1$",
+      "$1 \\le c \\le 2$",
+      "$0 < c \\le 1$",
+      "$c \\ge 2$"
+    ],
+    "answer": 1,
+    "explanation": "The other corners are $(0, 6)$ with $Z = 6$ and $(5, 0)$ with $Z = 5c$. Need $4c + 2 \\ge 6$, so $c \\ge 1$, and $4c + 2 \\ge 5c$, so $c \\le 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Linear Programming",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A canteen's daily plan satisfies $x + y \\le 5$, $x \\le 3$, $y \\le 4$ and $x, y \\ge 0$. The number of corner points of the feasible region is",
+    "options": [
+      "4",
+      "6",
+      "5",
+      "3"
+    ],
+    "answer": 2,
+    "explanation": "The corners are $(0, 0)$, $(3, 0)$, $(3, 2)$, $(1, 4)$ and $(0, 4)$, which is 5 corners."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Linear Programming",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A shop needs exactly 50 bags of cement. Depot A can send at most 30 bags at a delivery cost of Rs. 10 per bag, and depot B at most 40 bags at Rs. 14 per bag. The least delivery cost is",
+    "options": [
+      "Rs. 500",
+      "Rs. 580",
+      "Rs. 660",
+      "Rs. 700"
+    ],
+    "answer": 1,
+    "explanation": "Minimise $10x + 14y$ with $x + y = 50$, $x \\le 30$, $y \\le 40$: take as much as possible from the cheaper depot, $x = 30$, $y = 20$, costing $300 + 280 = 580$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Linear Programming",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A workshop makes $x$ bicycles and $y$ tricycles a day, at most 10 in all, and the number of bicycles may exceed the number of tricycles by at most 2. Profit is Rs. 300 per bicycle and Rs. 200 per tricycle. The largest daily profit is",
+    "options": [
+      "Rs. 2600",
+      "Rs. 2400",
+      "Rs. 2000",
+      "Rs. 3000"
+    ],
+    "answer": 0,
+    "explanation": "Constraints $x + y \\le 10$, $x - y \\le 2$ give corners $(0, 0)$, $(2, 0)$, $(6, 4)$, $(0, 10)$. Profits: 0, 600, $1800 + 800 = 2600$, 2000; the largest is Rs. 2600."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Linear Programming",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A contractor needs at least 5 workers a day. At most 4 skilled workers (Rs. 4000 a day each) and at most 4 unskilled workers (Rs. 3000 a day each) are available. The least daily wage bill is",
+    "options": [
+      "Rs. 19000",
+      "Rs. 17000",
+      "Rs. 15000",
+      "Rs. 16000"
+    ],
+    "answer": 3,
+    "explanation": "With $x + y \\ge 5$, $x \\le 4$, $y \\le 4$ the corners are $(1, 4)$, $(4, 1)$, $(4, 4)$, costing $4000 + 12000 = 16000$, 19000 and 28000."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Linear Programming",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A delivery plan needs $x + y \\le 3$ and $x + y \\ge 5$, with $x, y \\ge 0$. The feasible region of this problem",
+    "options": [
+      "is a triangle",
+      "is unbounded",
+      "is the single point $(3, 5)$",
+      "is empty, so no plan meets all the conditions"
+    ],
+    "answer": 3,
+    "explanation": "No pair can have a sum that is both at most 3 and at least 5, so there is no feasible point."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Linear Programming",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A poultry farm mixes feeds X (Rs. 30 per kg) and Y (Rs. 50 per kg). The nutrient needs give $x + 3y \\ge 9$, $x + y \\ge 5$ and $2x + y \\ge 6$, with $x, y \\ge 0$ in kg. The least cost of the mix is",
+    "options": [
+      "Rs. 270",
+      "Rs. 190",
+      "Rs. 230",
+      "Rs. 300"
+    ],
+    "answer": 1,
+    "explanation": "The corners are $(0, 6)$, $(1, 4)$, $(3, 2)$ and $(9, 0)$, costing 300, $30 + 200 = 230$, $90 + 100 = 190$ and 270. The least is Rs. 190."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Linear Programming",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A farmer has 8 hectares for wheat ($x$ ha) and potatoes ($y$ ha). Labour allows $x + 3y \\le 18$ and seed allows $x \\le 6$. Profit is Rs. 20000 per hectare of wheat and Rs. 30000 per hectare of potatoes. The largest profit is",
+    "options": [
+      "Rs. 180000",
+      "Rs. 240000",
+      "Rs. 120000",
+      "Rs. 210000"
+    ],
+    "answer": 3,
+    "explanation": "Corners: $(0, 0)$, $(6, 0)$, $(6, 2)$, $(3, 5)$, $(0, 6)$. Profits (in thousands): 0, 120, 180, $60 + 150 = 210$, 180; the best is Rs. 210000 at $(3, 5)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Linear Programming",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A tailor makes $x$ shirts and $y$ trousers a day with $3x + 2y \\le 12$ (cutting hours) and $x + 3y \\le 11$ (stitching hours), $x, y \\ge 0$. Each item earns Rs. 100 profit. The largest daily profit is",
+    "options": [
+      "Rs. 450",
+      "Rs. 600",
+      "Rs. 400",
+      "Rs. 500"
+    ],
+    "answer": 3,
+    "explanation": "The two limits meet at $(2, 3)$. Corner values of $x + y$: $(4, 0)$ gives 4, $(2, 3)$ gives 5, $(0, \\frac{11}{3})$ gives about 3.7; so the best is $5 \\times 100 = $ Rs. 500."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Linear Programming",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A transport firm hires $x$ small and $y$ large trucks a day with $x + y \\ge 6$, $x \\ge 2$ and $y \\ge 1$. A small truck costs Rs. 1000 and a large one Rs. 2000 a day. The least daily cost is",
+    "options": [
+      "Rs. 7000",
+      "Rs. 6000",
+      "Rs. 10000",
+      "Rs. 8000"
+    ],
+    "answer": 0,
+    "explanation": "The region is unbounded with corners $(2, 4)$ and $(5, 1)$, costing 10000 and 7000. Costs only rise away from these corners, so the least is Rs. 7000."
+  }
+]

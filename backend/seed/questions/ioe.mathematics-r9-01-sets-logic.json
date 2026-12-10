@@ -1,0 +1,1442 @@
+[
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In a class of 120 students, 75 study physics, 60 study chemistry and 30 study both. How many students study neither subject?",
+    "options": [
+      "15",
+      "45",
+      "30",
+      "0"
+    ],
+    "answer": 0,
+    "explanation": "$n(P \\cup C) = 75 + 60 - 30 = 105$, so $120 - 105 = 15$ students study neither."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In a hostel of 200 residents, 120 drink tea, 90 drink coffee and 40 drink neither. How many residents drink both tea and coffee?",
+    "options": [
+      "50",
+      "70",
+      "30",
+      "10"
+    ],
+    "answer": 0,
+    "explanation": "Those drinking at least one number $200 - 40 = 160$. Then $n(T \\cap C) = 120 + 90 - 160 = 50$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Of 100 engineers in a firm, 50 know Python, 40 know C and 35 know Java; 15 know Python and C, 12 know C and Java, 10 know Python and Java, and 5 know all three. How many know none of the three languages?",
+    "options": [
+      "0",
+      "12",
+      "7",
+      "2"
+    ],
+    "answer": 2,
+    "explanation": "$n(P \\cup C \\cup J) = 50 + 40 + 35 - 15 - 12 - 10 + 5 = 93$, so $100 - 93 = 7$ know none."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In a town, 250 households read paper A, 200 read paper B and 150 read paper C; 80 read A and B, 60 read B and C, 50 read A and C, and 30 read all three. How many households read exactly one paper?",
+    "options": [
+      "280",
+      "220",
+      "310",
+      "440"
+    ],
+    "answer": 2,
+    "explanation": "Only A $= 250 - 80 - 50 + 30 = 150$, only B $= 200 - 80 - 60 + 30 = 90$, only C $= 150 - 60 - 50 + 30 = 70$. Total $150 + 90 + 70 = 310$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In a sports club, 35 members run, 30 swim and 25 cycle; 15 run and swim, 12 swim and cycle, 10 run and cycle, and 6 do all three. How many members do at least two of these sports?",
+    "options": [
+      "31",
+      "37",
+      "19",
+      "25"
+    ],
+    "answer": 3,
+    "explanation": "Exactly two: $(15-6) + (12-6) + (10-6) = 19$; adding the 6 who do all three gives $25$. Equivalently $37 - 2 \\times 6 = 25$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Of 50 students, 35 like football and 30 like cricket, and every student likes at least one of the two. How many students like both?",
+    "options": [
+      "20",
+      "5",
+      "15",
+      "30"
+    ],
+    "answer": 2,
+    "explanation": "$n(F \\cap C) = 35 + 30 - 50 = 15$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Of 80 commuters, 48 use the bus and 56 use a microbus (some may use both, some may use neither). If $x$ commuters use both, the possible values of $x$ satisfy",
+    "options": [
+      "$8 \\le x \\le 48$",
+      "$24 \\le x \\le 48$",
+      "$0 \\le x \\le 48$",
+      "$24 \\le x \\le 56$"
+    ],
+    "answer": 1,
+    "explanation": "$n(B \\cup M) = 104 - x \\le 80$ gives $x \\ge 24$, and $x$ cannot exceed the smaller set, 48. So $24 \\le x \\le 48$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A momo stall offers 5 different sauces. A customer may choose any selection of sauces but must take at least one. How many different selections are possible?",
+    "options": [
+      "25",
+      "31",
+      "120",
+      "32"
+    ],
+    "answer": 1,
+    "explanation": "The selections are the non-empty subsets of a 5-element set: $2^5 - 1 = 31$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Three cities are to be linked by flights of two airlines, and a relation from the set of cities to the set of airlines is any set of (city, airline) pairs. How many such relations exist?",
+    "options": [
+      "32",
+      "6",
+      "64",
+      "9"
+    ],
+    "answer": 2,
+    "explanation": "The Cartesian product has $3 \\times 2 = 6$ pairs, and a relation is any subset of it: $2^6 = 64$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Four jobs are given to three machines so that every job goes to exactly one machine and every machine gets at least one job. In how many ways can this be done?",
+    "options": [
+      "81",
+      "24",
+      "36",
+      "45"
+    ],
+    "answer": 2,
+    "explanation": "This counts onto functions from 4 jobs to 3 machines: $3^4 - 3 \\cdot 2^4 + 3 \\cdot 1^4 = 81 - 48 + 3 = 36$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Three parcels are placed in a row of 5 empty lockers, at most one parcel per locker. How many one-one functions from parcels to lockers describe the possible placements?",
+    "options": [
+      "10",
+      "243",
+      "60",
+      "125"
+    ],
+    "answer": 2,
+    "explanation": "The first parcel has 5 choices, the second 4 and the third 3: $5 \\times 4 \\times 3 = 60$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The Fahrenheit reading is $F = \\frac{9}{5}C + 32$. The inverse function, giving $C$ in terms of $F$, is",
+    "options": [
+      "$C = \\frac{5}{9}F + 32$",
+      "$C = \\frac{9}{5}(F - 32)$",
+      "$C = \\frac{5}{9}F - 32$",
+      "$C = \\frac{5}{9}(F - 32)$"
+    ],
+    "answer": 3,
+    "explanation": "From $F - 32 = \\frac{9}{5}C$, multiplying by $\\frac{5}{9}$ gives $C = \\frac{5}{9}(F - 32)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A shop sets its price with $f(x) = 1.2x$ (a 20% markup on cost $x$) and then adds VAT with $g(x) = 1.13x$. For an item costing Rs. 500, the final price $(g \\circ f)(500)$ is",
+    "options": [
+      "Rs. 678",
+      "Rs. 565",
+      "Rs. 600",
+      "Rs. 665"
+    ],
+    "answer": 0,
+    "explanation": "$f(500) = 600$ and $g(600) = 1.13 \\times 600 = 678$, so the price is Rs. 678."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A shop offers Rs. 100 off, $f(x) = x - 100$, and 10% off, $g(x) = 0.9x$, on a marked price $x > 100$. How do the two orders $g(f(x))$ and $f(g(x))$ compare?",
+    "options": [
+      "Taking 10% off first is cheaper by Rs. 90 for every such price",
+      "Taking Rs. 100 off first is cheaper by Rs. 10 for every such price",
+      "Taking 10% off first is cheaper by Rs. 10 for every such price",
+      "Both orders always give the same price"
+    ],
+    "answer": 2,
+    "explanation": "$g(f(x)) = 0.9x - 90$ while $f(g(x)) = 0.9x - 100$, so taking 10% off first is always Rs. 10 cheaper."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A ball of radius 3 cm is cut by a plane at signed distance $x$ cm from its centre. The radius of the circular cut is $r(x) = \\sqrt{9 - x^2}$. The natural domain of $r$ is",
+    "options": [
+      "$(-\\infty, \\infty)$",
+      "$(-3, 3)$",
+      "$[0, 3]$",
+      "$[-3, 3]$"
+    ],
+    "answer": 3,
+    "explanation": "We need $9 - x^2 \\ge 0$, that is $-3 \\le x \\le 3$, so the domain is $[-3, 3]$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A stone thrown upward has height $h(t) = 20t - 5t^2$ metres for $0 \\le t \\le 4$ seconds. The range of $h$ is",
+    "options": [
+      "$[0, 20]$",
+      "$[0, 15]$",
+      "$[0, 40]$",
+      "$[-20, 20]$"
+    ],
+    "answer": 0,
+    "explanation": "$h(t) = 20 - 5(t - 2)^2$, so the largest value is 20 at $t = 2$ and the smallest is 0 at $t = 0$ and $t = 4$. The range is $[0, 20]$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A deposit grows as $A(n) = 1000(1.1)^n$ rupees after $n$ years. The inverse function, giving $n$ in terms of $A$, is",
+    "options": [
+      "$n = \\frac{\\log(A/1000)}{\\log 1.1}$",
+      "$n = \\log\\left(\\frac{A}{1100}\\right)$",
+      "$n = \\frac{A - 1000}{1.1}$",
+      "$n = \\frac{\\log A}{1000\\log 1.1}$"
+    ],
+    "answer": 0,
+    "explanation": "$\\frac{A}{1000} = 1.1^n$, so taking logs, $\\log\\frac{A}{1000} = n\\log 1.1$ and $n = \\frac{\\log(A/1000)}{\\log 1.1}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "An electricity tariff charges Rs. 5 per unit for the first 20 units, Rs. 8 per unit for units 21 to 50, and Rs. 10 per unit above 50. The bill for 65 units is",
+    "options": [
+      "Rs. 460",
+      "Rs. 650",
+      "Rs. 490",
+      "Rs. 520"
+    ],
+    "answer": 2,
+    "explanation": "$20 \\times 5 + 30 \\times 8 + 15 \\times 10 = 100 + 240 + 150 = 490$, so the bill is Rs. 490."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A taxi charges Rs. 60 for the first 2 km and Rs. 35 for each further km, so the fare for $x > 2$ km is $f(x) = 60 + 35(x - 2)$. If a fare is Rs. 270, the distance travelled is",
+    "options": [
+      "8 km",
+      "7.7 km",
+      "6 km",
+      "9.7 km"
+    ],
+    "answer": 0,
+    "explanation": "$60 + 35(x - 2) = 270$ gives $x - 2 = 6$, so $x = 8$ km."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A car park charges Rs. 25 for each hour or part of an hour. For a stay of $t > 0$ hours, the charge in rupees is",
+    "options": [
+      "$25\\lfloor t \\rfloor$",
+      "$25\\lceil t \\rceil$",
+      "$25t$",
+      "$25(\\lfloor t \\rfloor + 1)$"
+    ],
+    "answer": 1,
+    "explanation": "Every started hour is charged, so $t$ is rounded up: $25\\lceil t \\rceil$. The form $25(\\lfloor t \\rfloor + 1)$ wrongly charges an extra hour when $t$ is a whole number."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A spring is 12 cm long under a load of 2 N and 15 cm long under 5 N, and its length is a linear function of the load. Its length with no load is",
+    "options": [
+      "12 cm",
+      "10 cm",
+      "9 cm",
+      "8 cm"
+    ],
+    "answer": 1,
+    "explanation": "The slope is $\\frac{15 - 12}{5 - 2} = 1$ cm per N, so $L(F) = 10 + F$ and $L(0) = 10$ cm."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A phone plan's monthly cost is a linear function $C(m) = a + bm$ of the minutes used. It costs Rs. 700 for 200 minutes and Rs. 1000 for 350 minutes. The cost for 500 minutes is",
+    "options": [
+      "Rs. 1750",
+      "Rs. 1150",
+      "Rs. 1600",
+      "Rs. 1300"
+    ],
+    "answer": 3,
+    "explanation": "$b = \\frac{1000 - 700}{150} = 2$ and $a = 700 - 400 = 300$. So $C(500) = 300 + 1000 = 1300$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For a lens of focal length 10 cm, the image distance is $v(u) = \\frac{10u}{u - 10}$ for $u \\ne 10$. For $u$ in the domain of $v \\circ v$, the composite $v(v(u))$ equals",
+    "options": [
+      "$\\frac{100}{u}$",
+      "$u$",
+      "$\\frac{u}{10}$",
+      "$10u$"
+    ],
+    "answer": 1,
+    "explanation": "$v(v(u)) = \\frac{10 \\cdot \\frac{10u}{u-10}}{\\frac{10u}{u-10} - 10} = \\frac{100u}{10u - 10u + 100} = u$, so $v$ is its own inverse."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In a shop, $A$ is the set of customers who bought rice and $B$ the set who bought dal. The customers who bought exactly one of the two items form the set",
+    "options": [
+      "$A \\,\\Delta\\, B$",
+      "$A \\cap B$",
+      "$A' \\cap B'$",
+      "$A \\cup B$"
+    ],
+    "answer": 0,
+    "explanation": "Exactly one means in $A$ but not $B$, or in $B$ but not $A$: $(A - B) \\cup (B - A) = A \\,\\Delta\\, B$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In a shop, $A$ is the set of customers who bought rice and $B$ the set who bought dal. The customers who bought neither item form the set",
+    "options": [
+      "$A - B$",
+      "$(A \\cap B)'$",
+      "$A' \\cup B'$",
+      "$A' \\cap B'$"
+    ],
+    "answer": 3,
+    "explanation": "Neither means not in $A$ and not in $B$, which is $A' \\cap B' = (A \\cup B)'$ by De Morgan's law."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A factory makes shirts in 4 sizes and 5 colours, and each variant is a pair in $S \\times C$. How many subsets of $S \\times C$ contain exactly two variants?",
+    "options": [
+      "400",
+      "380",
+      "190",
+      "45"
+    ],
+    "answer": 2,
+    "explanation": "$n(S \\times C) = 4 \\times 5 = 20$, and the 2-element subsets number $\\binom{20}{2} = 190$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A car goes from town P to town Q at 40 km/h and returns at $v$ km/h. Its average speed for the round trip is $s(v) = \\frac{80v}{40 + v}$. For $v > 0$, the range of $s$ is",
+    "options": [
+      "$(0, 80)$",
+      "$(40, 80)$",
+      "$(0, \\infty)$",
+      "$(0, 40)$"
+    ],
+    "answer": 0,
+    "explanation": "$s(v) = 80 - \\frac{3200}{40 + v}$ increases with $v$, tends to 0 as $v \\to 0$ and to 80 as $v \\to \\infty$ without reaching either, so the range is $(0, 80)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The kinetic energy of a body of mass $m$ in terms of its momentum $p > 0$ is $E = \\frac{p^2}{2m}$. The inverse function, giving $p$ in terms of $E$, is",
+    "options": [
+      "$p = \\sqrt{\\frac{E}{2m}}$",
+      "$p = \\sqrt{2mE}$",
+      "$p = 2mE$",
+      "$p = \\frac{E^2}{2m}$"
+    ],
+    "answer": 1,
+    "explanation": "$p^2 = 2mE$ and $p > 0$, so $p = \\sqrt{2mE}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Lockers are numbered 1 to 100, and two lockers are related when their numbers have the same last digit. This equivalence relation splits the lockers into how many classes?",
+    "options": [
+      "9",
+      "10",
+      "11",
+      "100"
+    ],
+    "answer": 1,
+    "explanation": "Each class collects the numbers with one last digit, from 0 to 9, and every digit occurs, so there are 10 classes of 10 lockers each."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A rectangular plot has perimeter 100 m, and one side is $x$ m. Its area is $A(x) = x(50 - x)$ for $0 < x < 50$. The range of $A$ is",
+    "options": [
+      "$[0, 625]$",
+      "$(0, 50)$",
+      "$(0, 2500]$",
+      "$(0, 625]$"
+    ],
+    "answer": 3,
+    "explanation": "$A(x) = 625 - (x - 25)^2$, which reaches 625 at $x = 25$ and tends to 0 at the open ends without reaching it, so the range is $(0, 625]$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A bolt's length $L$ (in mm) is accepted when $|L - 50| \\le 0.2$. The accepted lengths form the interval",
+    "options": [
+      "$[49.8, 50.2]$",
+      "$(49.8, 50.2)$",
+      "$[50, 50.2]$",
+      "$[49.6, 50.4]$"
+    ],
+    "answer": 0,
+    "explanation": "$|L - 50| \\le 0.2$ means $-0.2 \\le L - 50 \\le 0.2$, so $49.8 \\le L \\le 50.2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A thermostat keeps the room temperature $T$ between 18 °C and 24 °C, both included. Which statement describes this?",
+    "options": [
+      "$|T - 24| \\le 6$",
+      "$|T - 18| \\le 6$",
+      "$|T - 21| \\le 3$",
+      "$|T - 3| \\le 21$"
+    ],
+    "answer": 2,
+    "explanation": "The interval $[18, 24]$ has centre 21 and half-width 3, so it is $|T - 21| \\le 3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two shops stand at the 4 km and 10 km marks of a straight road. A point at the $x$ km mark has total distance 10 km to the two shops. Then $x$ is",
+    "options": [
+      "$-2$ or $12$",
+      "$7$ only",
+      "$2$ or $10$",
+      "$2$ or $12$"
+    ],
+    "answer": 3,
+    "explanation": "For $x < 4$: $14 - 2x = 10$ gives $x = 2$. For $x > 10$: $2x - 14 = 10$ gives $x = 12$. Between 4 and 10 the total is always 6."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Three houses stand at the 2 km, 7 km and 15 km marks of a straight road. A water tank is to be placed on the road so that the total pipe length $|x - 2| + |x - 7| + |x - 15|$ is least. That least total is",
+    "options": [
+      "15 km",
+      "14 km",
+      "20 km",
+      "13 km"
+    ],
+    "answer": 3,
+    "explanation": "The sum of distances is least at the middle point, $x = 7$: $5 + 0 + 8 = 13$ km."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which of these lengths is a rational number of centimetres?",
+    "options": [
+      "The diagonal of a square of side 1 cm",
+      "The side of a square of area 2 cm²",
+      "The circumference of a circle of diameter 1 cm",
+      "The diagonal of a 6 cm by 8 cm rectangle"
+    ],
+    "answer": 3,
+    "explanation": "The diagonal is $\\sqrt{36 + 64} = 10$, which is rational; the others are $\\sqrt{2}$, $\\pi$ and $\\sqrt{2}$, all irrational."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A meter shows the recurring decimal $0.363636\\ldots$ As a fraction in lowest terms this is",
+    "options": [
+      "$\\frac{9}{25}$",
+      "$\\frac{12}{37}$",
+      "$\\frac{3}{11}$",
+      "$\\frac{4}{11}$"
+    ],
+    "answer": 3,
+    "explanation": "$0.\\overline{36} = \\frac{36}{99} = \\frac{4}{11}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A calculator shows an average price as $2.4555\\ldots$ rupees, with the 5 recurring. As a fraction this equals",
+    "options": [
+      "$\\frac{49}{20}$",
+      "$\\frac{243}{99}$",
+      "$\\frac{221}{90}$",
+      "$\\frac{245}{99}$"
+    ],
+    "answer": 2,
+    "explanation": "$x = 2.4\\overline{5}$ gives $100x - 10x = 245.\\overline{5} - 24.\\overline{5} = 221$, so $x = \\frac{221}{90}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The width $x$ cm of a slot must satisfy $|2x - 7| < 5$. The allowed widths are",
+    "options": [
+      "$-1 < x < 6$",
+      "$1 < x < 12$",
+      "$1 < x < 6$",
+      "$x < 1$ or $x > 6$"
+    ],
+    "answer": 2,
+    "explanation": "$-5 < 2x - 7 < 5$ gives $2 < 2x < 12$, so $1 < x < 6$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The negation of the statement \"Every bus in the fleet passed the brake test\" is",
+    "options": [
+      "At least one bus in the fleet passed the brake test",
+      "At least one bus in the fleet did not pass the brake test",
+      "Every bus in the fleet failed the brake test",
+      "No bus in the fleet passed the brake test"
+    ],
+    "answer": 1,
+    "explanation": "The negation of \"for all, P\" is \"there exists one for which not P\": some bus did not pass."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The contrapositive of \"If the voltage exceeds 240 V, then the fuse blows\" is",
+    "options": [
+      "If the fuse blows, then the voltage exceeds 240 V",
+      "If the voltage does not exceed 240 V, then the fuse does not blow",
+      "The voltage exceeds 240 V and the fuse does not blow",
+      "If the fuse does not blow, then the voltage does not exceed 240 V"
+    ],
+    "answer": 3,
+    "explanation": "The contrapositive of $p \\to q$ is $\\sim q \\to \\sim p$: if the fuse does not blow, the voltage does not exceed 240 V."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A coach says, \"If it rains, the match is cancelled.\" In which situation is the coach's statement false?",
+    "options": [
+      "It does not rain and the match is cancelled",
+      "It rains and the match is not cancelled",
+      "It rains and the match is cancelled",
+      "It does not rain and the match is not cancelled"
+    ],
+    "answer": 1,
+    "explanation": "$p \\to q$ is false only when $p$ is true and $q$ is false: it rains but the match goes ahead."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The rule \"If a student scores above 90, she gets a scholarship\" is logically equivalent to",
+    "options": [
+      "A student scores above 90 and she gets a scholarship",
+      "If a student gets a scholarship, she scored above 90",
+      "A student does not score above 90 or she gets a scholarship",
+      "If a student does not score above 90, she does not get a scholarship"
+    ],
+    "answer": 2,
+    "explanation": "$p \\to q \\equiv \\sim p \\lor q$. The other two conditional forms are the converse and the inverse, which are not equivalent."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The negation of \"The pump is on and the tank is full\" is",
+    "options": [
+      "The pump is not on and the tank is not full",
+      "The pump is on or the tank is full",
+      "The pump is not on and the tank is full",
+      "The pump is not on or the tank is not full"
+    ],
+    "answer": 3,
+    "explanation": "By De Morgan's law, $\\sim(p \\land q) \\equiv \\sim p \\lor \\sim q$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The negation of \"If the balance is below Rs. 500, then a fee is charged\" is",
+    "options": [
+      "The balance is below Rs. 500 and no fee is charged",
+      "The balance is not below Rs. 500 or a fee is charged",
+      "If the balance is not below Rs. 500, then no fee is charged",
+      "If no fee is charged, then the balance is not below Rs. 500"
+    ],
+    "answer": 0,
+    "explanation": "$\\sim(p \\to q) \\equiv p \\land \\sim q$: the balance is below Rs. 500 and yet no fee is charged."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The statement \"The alarm sounds if and only if the door is open\" is false when",
+    "options": [
+      "The door is closed and the alarm is silent",
+      "The door is closed and the alarm sounds",
+      "In none of the cases, since such a statement is always true",
+      "The door is open and the alarm sounds"
+    ],
+    "answer": 1,
+    "explanation": "$p \\leftrightarrow q$ is false exactly when $p$ and $q$ have different truth values, as when the door is closed but the alarm sounds."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The negation of \"There is a month in which the rainfall exceeded 300 mm\" is",
+    "options": [
+      "In every month the rainfall was at most 300 mm",
+      "In every month the rainfall exceeded 300 mm",
+      "In no month was the rainfall at most 300 mm",
+      "There is a month in which the rainfall was at most 300 mm"
+    ],
+    "answer": 0,
+    "explanation": "The negation of \"there exists $x$ with $P(x)$\" is \"for all $x$, not $P(x)$\": every month had at most 300 mm."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A machine starts when (the guard is closed AND the key is turned) OR the override is on: $(p \\land q) \\lor r$. If the guard is open, the key is turned and the override is off, then",
+    "options": [
+      "The statement is true, so the machine starts",
+      "The statement is true only if the key is turned twice",
+      "The statement is false, so the machine does not start",
+      "The truth value cannot be decided"
+    ],
+    "answer": 2,
+    "explanation": "$p$ is false, so $p \\land q$ is false, and $r$ is false; hence $(p \\land q) \\lor r$ is false."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Let $p$: the order is confirmed, $q$: the item is in stock, $r$: the address is verified. In how many of the 8 rows of the truth table is $p \\to (q \\land r)$ true?",
+    "options": [
+      "3",
+      "4",
+      "6",
+      "5"
+    ],
+    "answer": 3,
+    "explanation": "When $p$ is false the statement is true in all 4 rows. When $p$ is true it needs $q$ and $r$ both true, which is 1 row. Total $4 + 1 = 5$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A length lies between 1.41 m and 1.42 m. Which of these could it be?",
+    "options": [
+      "$\\frac{7}{5}$ m",
+      "$\\frac{10}{7}$ m",
+      "$1.4\\overline{2}$ m",
+      "$\\sqrt{2}$ m"
+    ],
+    "answer": 3,
+    "explanation": "$\\sqrt{2} \\approx 1.4142$ lies in the interval, while $\\frac{10}{7} \\approx 1.4286$, $\\frac{7}{5} = 1.4$ and $1.4\\overline{2} \\approx 1.4222$ do not."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A tank holds $1000\\left(1 - \\frac{1}{2^n}\\right)$ litres after $n$ hours, $n = 1, 2, 3, \\ldots$ The supremum of this set of volumes is",
+    "options": [
+      "999 litres, the largest whole-number value",
+      "500 litres, the first value",
+      "1000 litres, which is never actually reached",
+      "1000 litres, which is reached after finitely many hours"
+    ],
+    "answer": 2,
+    "explanation": "The volumes increase and get as close to 1000 as we like, but $\\frac{1}{2^n} > 0$ always, so 1000 is the least upper bound and is not attained."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A circular plate has radius $\\frac{1}{\\sqrt{\\pi}}$ m. Which statement about its area is correct?",
+    "options": [
+      "The area is 1 m², a rational number",
+      "The area is irrational because the radius is irrational",
+      "The area is $\\pi$ m², an irrational number",
+      "The area is $\\sqrt{\\pi}$ m², an irrational number"
+    ],
+    "answer": 0,
+    "explanation": "Area $= \\pi r^2 = \\pi \\cdot \\frac{1}{\\pi} = 1$ m², which is rational even though the radius is irrational."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two displacements of 7 m and 3 m are made along the same straight line. The magnitude of the resultant displacement can be",
+    "options": [
+      "Any value from 4 m to 10 m",
+      "21 m",
+      "10 m only",
+      "4 m or 10 m only"
+    ],
+    "answer": 3,
+    "explanation": "Along one line the two are either in the same direction ($7 + 3 = 10$) or opposite ($7 - 3 = 4$), matching $|a| - |b| \\le |a + b| \\le |a| + |b|$ at its ends."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A student measures $g$ as 9.6 m/s² when its true value is 9.8 m/s². The relative error $\\frac{|9.6 - 9.8|}{9.8}$ is about",
+    "options": [
+      "20.4%",
+      "2.04%",
+      "0.2%",
+      "2.08%"
+    ],
+    "answer": 1,
+    "explanation": "$\\frac{0.2}{9.8} \\approx 0.0204$, that is about 2.04%. Dividing by 9.6 instead would give 2.08%."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The rule \"You may board the bus only if you have a ticket\" is, with $p$: you board and $q$: you have a ticket,",
+    "options": [
+      "$p \\to q$",
+      "$p \\land q$",
+      "$p \\leftrightarrow q$",
+      "$q \\to p$"
+    ],
+    "answer": 0,
+    "explanation": "\"$p$ only if $q$\" means $q$ is necessary for $p$, which is $p \\to q$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "\"A pass in the entrance test is a necessary condition for admission.\" With $a$: a student is admitted and $t$: the student passed the test, this means",
+    "options": [
+      "$t \\to a$",
+      "$a \\to t$",
+      "$t \\land \\sim a$",
+      "$\\sim a \\to \\sim t$"
+    ],
+    "answer": 1,
+    "explanation": "A necessary condition must hold whenever the outcome holds: if admitted, then passed, that is $a \\to t$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A train runs on a straight track between stations at the 3 km and 7 km marks. The positions $t$ (in km) for which $|t - 3| + |t - 7| = 4$ are",
+    "options": [
+      "$t = 5$ only",
+      "$t = 3$ or $t = 7$ only",
+      "Every $t$ with $3 \\le t \\le 7$",
+      "No value of $t$"
+    ],
+    "answer": 2,
+    "explanation": "For $3 \\le t \\le 7$ the sum is $(t - 3) + (7 - t) = 4$ for every $t$; outside this interval it is more than 4."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "It is known that \"If the fan is on, then the light is on\" is true, and that the light is off. What follows?",
+    "options": [
+      "The fan is on",
+      "Nothing about the fan",
+      "The fan is off",
+      "The light is on"
+    ],
+    "answer": 2,
+    "explanation": "From $p \\to q$ and $\\sim q$, modus tollens gives $\\sim p$: the fan is off."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A reading $x$, a whole number of degrees, satisfies $|x - 10| < 4$. How many readings are possible?",
+    "options": [
+      "7",
+      "9",
+      "8",
+      "6"
+    ],
+    "answer": 0,
+    "explanation": "$6 < x < 14$, so $x = 7, 8, \\ldots, 13$: 7 values."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "\"If it is a holiday, the office is closed\" and \"If the office is closed, no files are processed\" are both true. Files were processed today. What can be concluded?",
+    "options": [
+      "Today is a holiday",
+      "Nothing can be concluded",
+      "The office was closed today",
+      "Today is not a holiday"
+    ],
+    "answer": 3,
+    "explanation": "The two rules chain to $h \\to \\sim f$. Since files were processed, $f$ is true, so by modus tollens $h$ is false: not a holiday."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Production lines at the 1 km and 9 km marks of a road are linked to a store at the $x$ km mark. The store must have $|x - 1| + |x - 9| \\le 12$. The allowed positions are",
+    "options": [
+      "$-2 \\le x \\le 12$",
+      "$0 \\le x \\le 10$",
+      "$1 \\le x \\le 9$",
+      "$-1 \\le x \\le 11$"
+    ],
+    "answer": 3,
+    "explanation": "Between 1 and 9 the sum is 8. For $x > 9$: $2x - 10 \\le 12$ gives $x \\le 11$; for $x < 1$: $10 - 2x \\le 12$ gives $x \\ge -1$. So $-1 \\le x \\le 11$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A farmer fences a rectangular pen against a long wall, using 80 m of fencing for the other three sides. The largest area the pen can have is",
+    "options": [
+      "800 m²",
+      "1600 m²",
+      "400 m²",
+      "711 m²"
+    ],
+    "answer": 0,
+    "explanation": "With the two sides at right angles to the wall $x$ m each, area $= x(80 - 2x) = 800 - 2(x - 20)^2 \\le 800$, reached at $x = 20$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A rectangular garden must have an area of 400 m². The least possible perimeter is",
+    "options": [
+      "40 m",
+      "100 m",
+      "80 m",
+      "160 m"
+    ],
+    "answer": 2,
+    "explanation": "By AM-GM, $l + w \\ge 2\\sqrt{lw} = 40$, so the perimeter $2(l + w) \\ge 80$, with equality for a 20 m square."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Two resistors have a combined series resistance of 25 Ω. The greatest possible value of their parallel resistance is",
+    "options": [
+      "12.5 Ω",
+      "6.25 Ω",
+      "5 Ω",
+      "25 Ω"
+    ],
+    "answer": 1,
+    "explanation": "Parallel resistance is $\\frac{ab}{a + b} = \\frac{ab}{25}$ and $ab \\le \\left(\\frac{25}{2}\\right)^2 = 156.25$ by AM-GM, so it is at most $6.25$ Ω, when both are 12.5 Ω."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A cyclist covers equal distances at 30 km/h and 60 km/h. The average speed for the whole journey is",
+    "options": [
+      "42.4 km/h",
+      "40 km/h",
+      "45 km/h",
+      "50 km/h"
+    ],
+    "answer": 1,
+    "explanation": "For equal distances the average speed is the harmonic mean: $\\frac{2 \\times 30 \\times 60}{30 + 60} = 40$ km/h, less than the arithmetic mean 45."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A shop's stock cost per week is $C(x) = x + \\frac{400}{x}$ thousand rupees, where $x > 0$ is the order size. The least cost and the order size giving it are",
+    "options": [
+      "20 thousand at $x = 20$",
+      "40 thousand at $x = 400$",
+      "41 thousand at $x = 21$",
+      "40 thousand at $x = 20$"
+    ],
+    "answer": 3,
+    "explanation": "By AM-GM, $x + \\frac{400}{x} \\ge 2\\sqrt{400} = 40$, with equality when $x = \\frac{400}{x}$, that is $x = 20$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Sita has Rs. 1500. Each book costs Rs. 120, and she wants at least Rs. 300 left. The greatest number of books she can buy is",
+    "options": [
+      "10",
+      "9",
+      "12",
+      "11"
+    ],
+    "answer": 0,
+    "explanation": "$1500 - 120n \\ge 300$ gives $n \\le 10$, so 10 books."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Plan A costs Rs. 500 plus Rs. 1 per minute and Plan B costs Rs. 200 plus Rs. 2.50 per minute. Plan B is cheaper exactly when the minutes $m$ satisfy",
+    "options": [
+      "$m < 120$",
+      "$m < 200$",
+      "$m > 120$",
+      "$m > 200$"
+    ],
+    "answer": 1,
+    "explanation": "$200 + 2.5m < 500 + m$ gives $1.5m < 300$, so $m < 200$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A ball is thrown up with height $h = 30t - 5t^2$ metres at time $t$ seconds. For how long is the ball higher than 25 m?",
+    "options": [
+      "3 s",
+      "4 s",
+      "6 s",
+      "5 s"
+    ],
+    "answer": 1,
+    "explanation": "$30t - 5t^2 > 25$ gives $t^2 - 6t + 5 < 0$, that is $(t - 1)(t - 5) < 0$, so $1 < t < 5$: 4 seconds."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A firm's profit is $P(x) = -x^2 + 40x - 300$ thousand rupees when it sells $x$ hundred units. The profit is positive exactly when",
+    "options": [
+      "$x < 10$ or $x > 30$",
+      "$10 < x < 40$",
+      "$0 < x < 30$",
+      "$10 < x < 30$"
+    ],
+    "answer": 3,
+    "explanation": "$-x^2 + 40x - 300 > 0$ gives $x^2 - 40x + 300 < 0$, that is $(x - 10)(x - 30) < 0$, so $10 < x < 30$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Making $x$ units costs Rs. $(x + 50)$ thousand. The average cost per unit is at most Rs. 3 thousand exactly when",
+    "options": [
+      "$x \\le 25$",
+      "$x \\ge 50$",
+      "$x \\ge \\frac{50}{3}$",
+      "$x \\ge 25$"
+    ],
+    "answer": 3,
+    "explanation": "$\\frac{x + 50}{x} \\le 3$ with $x > 0$ gives $x + 50 \\le 3x$, so $x \\ge 25$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A bacterial count after $n$ hours is $2^n$, and a rival model predicts $n^2$. The smallest $n_0$ such that $2^n > n^2$ for every natural number $n \\ge n_0$ is",
+    "options": [
+      "1",
+      "3",
+      "4",
+      "5"
+    ],
+    "answer": 3,
+    "explanation": "$2^4 = 16 = 4^2$, so $n = 4$ fails, while $2^5 = 32 > 25$; induction then works since $2^{k+1} = 2 \\cdot 2^k > 2k^2 \\ge (k + 1)^2$ for $k \\ge 5$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A box has whole-number edges $n - 1$, $n$ and $n + 1$ cm, with $n \\ge 2$. The largest whole number that always divides its volume is",
+    "options": [
+      "6",
+      "3",
+      "24",
+      "12"
+    ],
+    "answer": 0,
+    "explanation": "Three consecutive integers include a multiple of 2 and a multiple of 3, so the product is divisible by 6; for $n = 2$ the volume is exactly 6, so no larger number always works."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A saver deposits Rs. 100 in month 1, Rs. 200 in month 2, Rs. 300 in month 3, and so on. The total deposited in 12 months is",
+    "options": [
+      "Rs. 6600",
+      "Rs. 15600",
+      "Rs. 1200",
+      "Rs. 7800"
+    ],
+    "answer": 3,
+    "explanation": "$100(1 + 2 + \\cdots + 12) = 100 \\times \\frac{12 \\times 13}{2} = 7800$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A pile of oranges has square layers of $1^2, 2^2, \\ldots, 10^2$ oranges. Using $\\sum k^2 = \\frac{n(n+1)(2n+1)}{6}$, the total number of oranges is",
+    "options": [
+      "100",
+      "506",
+      "355",
+      "385"
+    ],
+    "answer": 3,
+    "explanation": "$\\frac{10 \\times 11 \\times 21}{6} = 385$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Wooden cubes with edges 1, 2, 3, ..., 8 cm are made. Using $\\sum k^3 = \\left(\\frac{n(n+1)}{2}\\right)^2$, their total volume is",
+    "options": [
+      "204 cm³",
+      "648 cm³",
+      "1296 cm³",
+      "1024 cm³"
+    ],
+    "answer": 2,
+    "explanation": "$\\left(\\frac{8 \\times 9}{2}\\right)^2 = 36^2 = 1296$ cm³."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "To prove $1 + 2 + \\cdots + n = \\frac{n(n+1)}{2}$ by induction, after assuming it for $n = k$, the next step is to",
+    "options": [
+      "multiply both sides by $k + 1$",
+      "check the formula again for $n = 1$",
+      "add $k + 1$ to both sides and show the result is $\\frac{(k+1)(k+2)}{2}$",
+      "substitute $n = k - 1$ into the formula"
+    ],
+    "answer": 2,
+    "explanation": "The inductive step shows $P(k) \\Rightarrow P(k+1)$: $\\frac{k(k+1)}{2} + (k + 1) = \\frac{(k+1)(k+2)}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "An analyst notices that $n^2 + n + 41$ is prime for $n = 0, 1, 2, \\ldots$ and guesses it is always prime. The smallest $n \\ge 0$ for which it is not prime is",
+    "options": [
+      "It is prime for every $n$",
+      "41",
+      "40",
+      "10"
+    ],
+    "answer": 2,
+    "explanation": "At $n = 40$: $1600 + 40 + 41 = 1681 = 41^2$, which is not prime (all earlier values are prime). Checking cases is not a proof; induction is needed."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Compound interest at 5% for 10 years gives at least the simple-interest amount because $(1.05)^{10} \\ge 1 + 10(0.05)$. This follows from which result proved by induction?",
+    "options": [
+      "The inequality $2^n > n$",
+      "The inequality $n! \\ge 2^{n-1}$",
+      "Bernoulli's inequality $(1 + x)^n \\ge 1 + nx$",
+      "The triangle inequality $|a + b| \\le |a| + |b|$"
+    ],
+    "answer": 2,
+    "explanation": "Bernoulli's inequality with $x = 0.05$ and $n = 10$ gives $(1.05)^{10} \\ge 1.5$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Rods of lengths 4 cm, 7 cm and $x$ cm form a triangle, where $x$ is a whole number. How many values can $x$ take?",
+    "options": [
+      "6",
+      "8",
+      "7",
+      "9"
+    ],
+    "answer": 2,
+    "explanation": "The triangle inequality gives $7 - 4 < x < 7 + 4$, so $x = 4, 5, \\ldots, 10$: 7 values."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "An investment grows by 20% in one year and 5% in the next. The constant yearly rate that gives the same total growth over two years is about",
+    "options": [
+      "12%",
+      "12.25%",
+      "13%",
+      "12.5%"
+    ],
+    "answer": 1,
+    "explanation": "The equal factor is the geometric mean $\\sqrt{1.2 \\times 1.05} = \\sqrt{1.26} \\approx 1.1225$, a rate of 12.25%, which is below the arithmetic mean 12.5%."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A 40 cm wire is cut into two pieces, and each piece is bent into a square. The least possible total area of the two squares is",
+    "options": [
+      "50 cm²",
+      "25 cm²",
+      "100 cm²",
+      "200 cm²"
+    ],
+    "answer": 0,
+    "explanation": "With pieces $a$ and $40 - a$, area $= \\frac{a^2 + (40 - a)^2}{16}$. Since $a^2 + b^2 \\ge \\frac{(a + b)^2}{2} = 800$, the area is at least $\\frac{800}{16} = 50$ cm², at $a = 20$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A large pizza is cut by 6 straight cuts, every two of which cross inside the pizza and no three through one point. The number of pieces, from the formula $\\frac{n^2 + n + 2}{2}$ proved by induction, is",
+    "options": [
+      "64",
+      "22",
+      "16",
+      "21"
+    ],
+    "answer": 1,
+    "explanation": "$\\frac{36 + 6 + 2}{2} = 22$. Each new cut crosses all earlier ones, so the $k$th cut adds $k$ pieces: $1 + (1 + 2 + \\cdots + 6) = 22$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Moving a tower of $n$ discs in the Tower of Hanoi needs $2^n - 1$ moves, as shown by induction. For a tower of 7 discs this is",
+    "options": [
+      "49",
+      "127",
+      "128",
+      "63"
+    ],
+    "answer": 1,
+    "explanation": "$2^7 - 1 = 128 - 1 = 127$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "When an item is priced at Rs. $x$, the number sold is $100 - x$. The revenue $x(100 - x)$ is at least Rs. 2100 exactly when",
+    "options": [
+      "$30 \\le x \\le 50$",
+      "$30 \\le x \\le 70$",
+      "$x \\le 30$ or $x \\ge 70$",
+      "$21 \\le x \\le 100$"
+    ],
+    "answer": 1,
+    "explanation": "$x(100 - x) \\ge 2100$ gives $x^2 - 100x + 2100 \\le 0$, that is $(x - 30)(x - 70) \\le 0$, so $30 \\le x \\le 70$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Pens cost Rs. 50 and pencils Rs. 20. With a budget of Rs. 100, how many purchases $(x, y)$ of $x$ pens and $y$ pencils satisfy $50x + 20y \\le 100$, buying nothing included?",
+    "options": [
+      "10",
+      "9",
+      "8",
+      "11"
+    ],
+    "answer": 0,
+    "explanation": "$x = 0$: $y = 0$ to $5$ (6 ways); $x = 1$: $y = 0$ to $2$ (3 ways); $x = 2$: $y = 0$ (1 way). Total $6 + 3 + 1 = 10$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The number of orderings of $n$ files is $n!$ and the number of yes/no labellings is $2^n$. The smallest $n_0$ such that $n! > 2^n$ for every $n \\ge n_0$ is",
+    "options": [
+      "4",
+      "3",
+      "2",
+      "5"
+    ],
+    "answer": 0,
+    "explanation": "$3! = 6 < 8 = 2^3$ but $4! = 24 > 16 = 2^4$, and then $(k + 1)! = (k + 1)k! > 2 \\cdot 2^k$ for $k \\ge 4$, so $n_0 = 4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Two machines produce 2 and 8 units per hour. For these two rates, the arithmetic, geometric and harmonic means are",
+    "options": [
+      "5, 4 and 3.2",
+      "4, 5 and 3.2",
+      "5, 16 and 3.2",
+      "5, 4 and 3"
+    ],
+    "answer": 0,
+    "explanation": "AM $= \\frac{2 + 8}{2} = 5$, GM $= \\sqrt{16} = 4$, HM $= \\frac{2 \\times 2 \\times 8}{10} = 3.2$, showing AM $\\ge$ GM $\\ge$ HM."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A shop has only Rs. 3 and Rs. 5 coins, and every amount from Rs. 8 upward can be paid exactly, as shown by strong induction. The largest whole amount that cannot be paid exactly is",
+    "options": [
+      "Rs. 4",
+      "Rs. 7",
+      "Rs. 8",
+      "Rs. 15"
+    ],
+    "answer": 1,
+    "explanation": "7 cannot be made from 3s and 5s, while $8 = 3 + 5$, $9 = 3 + 3 + 3$, $10 = 5 + 5$, and adding a Rs. 3 coin covers every larger amount. The largest is $3 \\times 5 - 3 - 5 = 7$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A rectangular screen has a diagonal of 10 inches. The largest area it can have is",
+    "options": [
+      "48 square inches",
+      "50 square inches",
+      "100 square inches",
+      "25 square inches"
+    ],
+    "answer": 1,
+    "explanation": "With $l^2 + w^2 = 100$, $2lw \\le l^2 + w^2$ gives $lw \\le 50$, with equality for a square of side $\\sqrt{50}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A car's stopping distance is $d = v + \\frac{v^2}{20}$ metres at speed $v$ m/s. If it must stop within 75 m, the greatest allowed speed is",
+    "options": [
+      "30 m/s",
+      "25 m/s",
+      "75 m/s",
+      "50 m/s"
+    ],
+    "answer": 0,
+    "explanation": "$v + \\frac{v^2}{20} \\le 75$ gives $v^2 + 20v - 1500 \\le 0$, that is $(v - 30)(v + 50) \\le 0$, so $v \\le 30$ m/s."
+  }
+]

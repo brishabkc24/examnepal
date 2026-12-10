@@ -1,0 +1,1442 @@
+[
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Find the positive constant $p$ for which the average (mean) value of the function $f(x) = x^2$ over the interval $[0, p]$ is exactly $12$.",
+    "options": [
+      "$6$",
+      "$36$",
+      "$2\\sqrt{3}$",
+      "$12$"
+    ],
+    "answer": 0,
+    "explanation": "The mean value is $\\frac{1}{p}\\int_0^p x^2\\,dx = \\frac{p^2}{3}$. Setting $\\frac{p^2}{3} = 12$ gives $p^2 = 36$, so $p = 6$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A constant multiplier $k$ makes the definite integral $\\int_1^{4} \\frac{k}{\\sqrt{x}}\\,dx$ come out to $10$. What is $k$?",
+    "options": [
+      "$5$",
+      "$\\frac{5}{2}$",
+      "$10$",
+      "$\\frac{10}{3}$"
+    ],
+    "answer": 0,
+    "explanation": "$\\int_1^4 x^{-1/2}\\,dx = [2\\sqrt{x}]_1^4 = 4 - 2 = 2$, so $2k = 10$ and $k = 5$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $\\int_{-a}^{a} (x^3 + 3)\\,dx = 18$, then the value of $a$ is",
+    "options": [
+      "$9$",
+      "$6$",
+      "$3$",
+      "$\\frac{3}{2}$"
+    ],
+    "answer": 2,
+    "explanation": "$x^3$ is odd, so its integral over $[-a, a]$ is zero. The remaining part gives $3 \\cdot 2a = 6a = 18$, so $a = 3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "How many positive values of $a$ satisfy $\\int_0^a (3x^2 - 12x + 11)\\,dx = 6$?",
+    "options": [
+      "$3$",
+      "$1$",
+      "$2$",
+      "$0$"
+    ],
+    "answer": 0,
+    "explanation": "The integral is $a^3 - 6a^2 + 11a$, so $a^3 - 6a^2 + 11a - 6 = 0$, i.e. $(a - 1)(a - 2)(a - 3) = 0$. All three roots $1, 2, 3$ are positive."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $\\int \\frac{dx}{x^2 + 4x + 13} = k\\tan^{-1}\\left(\\frac{x + 2}{3}\\right) + C$, then $k$ equals",
+    "options": [
+      "$3$",
+      "$\\frac{1}{13}$",
+      "$\\frac{1}{3}$",
+      "$\\frac{1}{9}$"
+    ],
+    "answer": 2,
+    "explanation": "$x^2 + 4x + 13 = (x + 2)^2 + 3^2$, and $\\int \\frac{du}{u^2 + 9} = \\frac{1}{3}\\tan^{-1}\\frac{u}{3}$, so $k = \\frac{1}{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $\\int \\frac{dx}{\\sqrt{9 - 4x^2}} = k\\sin^{-1}\\left(\\frac{2x}{3}\\right) + C$, then $k$ equals",
+    "options": [
+      "$\\frac{2}{3}$",
+      "$2$",
+      "$\\frac{1}{2}$",
+      "$\\frac{1}{3}$"
+    ],
+    "answer": 2,
+    "explanation": "Put $u = 2x$, $dx = \\frac{du}{2}$: the integral becomes $\\frac{1}{2}\\int \\frac{du}{\\sqrt{9 - u^2}} = \\frac{1}{2}\\sin^{-1}\\frac{u}{3}$, so $k = \\frac{1}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Choose the real constant $b$ that minimises $\\int_0^{\\pi} (\\sin x - b)^2\\,dx$, the mean squared gap between $\\sin x$ and a horizontal line.",
+    "options": [
+      "$\\frac{1}{2}$",
+      "$\\frac{\\pi}{4}$",
+      "$1$",
+      "$\\frac{2}{\\pi}$"
+    ],
+    "answer": 3,
+    "explanation": "Expanding, the integral is $\\frac{\\pi}{2} - 4b + \\pi b^2$ (using $\\int_0^{\\pi}\\sin^2 x\\,dx = \\frac{\\pi}{2}$ and $\\int_0^{\\pi}\\sin x\\,dx = 2$). It is least when $2\\pi b = 4$, so $b = \\frac{2}{\\pi}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Determine the constant $c$ that makes the net signed integral of $x^2 - c$ over the interval $[0, 3]$ equal to zero.",
+    "options": [
+      "$\\sqrt{3}$",
+      "$9$",
+      "$3$",
+      "$1$"
+    ],
+    "answer": 2,
+    "explanation": "$\\int_0^3 (x^2 - c)\\,dx = 9 - 3c$, which is zero when $c = 3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Let $F(x) = \\int_0^x (t - 1)(t - k)\\,dt$ with $k > 1$. If $F$ has its local minimum at $x = 3$, what is $k$?",
+    "options": [
+      "$4$",
+      "$1$",
+      "$2$",
+      "$3$"
+    ],
+    "answer": 3,
+    "explanation": "$F'(x) = (x - 1)(x - k)$. With $k > 1$, $F'$ changes from negative to positive at $x = k$, which is the local minimum. So $k = 3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The positive number $a$ for which $\\int_0^a \\frac{dx}{1 + x^2} = \\frac{\\pi}{3}$ is",
+    "options": [
+      "$1$",
+      "$\\sqrt{3}$",
+      "$\\frac{\\pi}{3}$",
+      "$\\frac{1}{\\sqrt{3}}$"
+    ],
+    "answer": 1,
+    "explanation": "$\\int_0^a \\frac{dx}{1 + x^2} = \\tan^{-1}a = \\frac{\\pi}{3}$, so $a = \\tan\\frac{\\pi}{3} = \\sqrt{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For how many of the positive integers $n = 1, 2, \\dots, 10$ does $\\int_0^{\\pi/2} \\frac{\\sin^n x}{\\sin^n x + \\cos^n x}\\,dx$ equal $\\frac{\\pi}{4}$?",
+    "options": [
+      "$1$",
+      "$5$",
+      "$10$",
+      "$0$"
+    ],
+    "answer": 2,
+    "explanation": "Call the integral $I$. Replacing $x$ by $\\frac{\\pi}{2} - x$ gives the same integral with $\\cos^n x$ on top, and adding the two forms gives $2I = \\frac{\\pi}{2}$. So $I = \\frac{\\pi}{4}$ for every $n$, i.e. all $10$ values."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The improper integral $\\int_1^{\\infty} \\frac{dx}{x^a}$ has a finite value exactly when",
+    "options": [
+      "$a > 1$",
+      "$a \\ge 1$",
+      "$a < 1$",
+      "$a > 0$"
+    ],
+    "answer": 0,
+    "explanation": "For $a \\ne 1$ the integral is $\\lim_{b\\to\\infty}\\frac{b^{1 - a} - 1}{1 - a}$, finite only if $1 - a < 0$. For $a = 1$ it is $\\lim \\ln b = \\infty$. So $a > 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $\\int_0^1 (ax + b)\\,dx = 2$ and $\\int_0^1 x(ax + b)\\,dx = \\frac{7}{6}$, then $a$ equals",
+    "options": [
+      "$2$",
+      "$1$",
+      "$4$",
+      "$3$"
+    ],
+    "answer": 0,
+    "explanation": "The conditions are $\\frac{a}{2} + b = 2$ and $\\frac{a}{3} + \\frac{b}{2} = \\frac{7}{6}$. Putting $b = 2 - \\frac{a}{2}$ in the second gives $\\frac{a}{12} = \\frac{1}{6}$, so $a = 2$ (and $b = 1$)."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "If $f(x) = \\int_0^x (t^2 - kt)\\,dt$ and $f'(2) = 0$, then $k$ equals",
+    "options": [
+      "$2$",
+      "$4$",
+      "$\\frac{8}{3}$",
+      "$1$"
+    ],
+    "answer": 0,
+    "explanation": "By the fundamental theorem, $f'(x) = x^2 - kx$. So $f'(2) = 4 - 2k = 0$ and $k = 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The value of $a$ that makes $\\int_0^2 |x - a|\\,dx$ as small as possible is",
+    "options": [
+      "$1$",
+      "$2$",
+      "$\\frac{1}{2}$",
+      "$0$"
+    ],
+    "answer": 0,
+    "explanation": "For $0 \\le a \\le 2$ the integral is $\\frac{a^2}{2} + \\frac{(2 - a)^2}{2}$, least at $a = 1$ (value $1$); for $a$ outside $[0, 2]$ it is larger still."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "If $\\int_0^k \\sec^2 x\\,dx = \\sqrt{3}$ and $0 < k < \\frac{\\pi}{2}$, then $k$ equals",
+    "options": [
+      "$\\frac{\\pi}{4}$",
+      "$\\frac{\\pi}{6}$",
+      "$\\frac{\\pi}{3}$",
+      "$\\frac{2\\pi}{3}$"
+    ],
+    "answer": 2,
+    "explanation": "$\\int_0^k \\sec^2 x\\,dx = \\tan k = \\sqrt{3}$, so $k = \\frac{\\pi}{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For a positive constant $m$, the cosine wave $\\cos(mx)$ integrated from $0$ up to its first zero $x = \\frac{\\pi}{2m}$ gives $\\frac{1}{3}$. Find $m$.",
+    "options": [
+      "$6$",
+      "$3$",
+      "$\\frac{3\\pi}{2}$",
+      "$\\frac{1}{3}$"
+    ],
+    "answer": 1,
+    "explanation": "$\\int_0^{\\pi/(2m)}\\cos mx\\,dx = \\left[\\frac{\\sin mx}{m}\\right]_0^{\\pi/(2m)} = \\frac{1}{m} = \\frac{1}{3}$, so $m = 3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "If $\\int \\frac{3x + 5}{x^2 + 2x + 2}\\,dx = \\frac{3}{2}\\ln(x^2 + 2x + 2) + k\\tan^{-1}(x + 1) + C$, the constant $k$ is",
+    "options": [
+      "$-1$",
+      "$2$",
+      "$5$",
+      "$3$"
+    ],
+    "answer": 1,
+    "explanation": "Write $3x + 5 = \\frac{3}{2}(2x + 2) + 2$. The first part gives the logarithm, and $\\int \\frac{2\\,dx}{(x + 1)^2 + 1} = 2\\tan^{-1}(x + 1)$, so $k = 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Given $\\int_0^2 f(x)\\,dx = 5$ and $\\int_0^2 \\left[3f(x) + kx\\right]dx = 21$ for a continuous function $f$, the constant $k$ is",
+    "options": [
+      "$\\frac{3}{2}$",
+      "$2$",
+      "$3$",
+      "$6$"
+    ],
+    "answer": 2,
+    "explanation": "By linearity, $3 \\cdot 5 + k\\int_0^2 x\\,dx = 15 + 2k = 21$, so $k = 3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "How many numbers $k$ in the open interval $(0, 2\\pi)$ satisfy $\\int_0^{k} \\cos x\\,dx = 0$?",
+    "options": [
+      "$2$",
+      "$3$",
+      "$0$",
+      "$1$"
+    ],
+    "answer": 3,
+    "explanation": "$\\int_0^k\\cos x\\,dx = \\sin k = 0$. In $(0, 2\\pi)$ the only zero of $\\sin k$ is $k = \\pi$, so there is exactly one value."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For a positive constant $b$, the integral $\\int_0^{\\pi/2} \\frac{dx}{4\\cos^2 x + b^2\\sin^2 x}$ works out to $\\frac{\\pi}{12}$. Find $b$.",
+    "options": [
+      "$3$",
+      "$6$",
+      "$\\frac{3}{2}$",
+      "$9$"
+    ],
+    "answer": 0,
+    "explanation": "Dividing by $\\cos^2 x$ and putting $t = \\tan x$ gives $\\int_0^{\\infty}\\frac{dt}{4 + b^2t^2} = \\frac{1}{2b}\\cdot\\frac{\\pi}{2} = \\frac{\\pi}{4b}$. Setting $\\frac{\\pi}{4b} = \\frac{\\pi}{12}$ gives $b = 3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For a positive number $a$, what is the value of $\\int_a^{2a} \\frac{dx}{x}$, and how does it depend on $a$?",
+    "options": [
+      "$a\\ln 2$",
+      "$\\ln 2$ for every $a$",
+      "$\\ln a$",
+      "$\\ln 2a$"
+    ],
+    "answer": 1,
+    "explanation": "$\\int_a^{2a}\\frac{dx}{x} = \\ln 2a - \\ln a = \\ln 2$, which does not depend on $a$ at all."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The positive value of $a$ for which $\\int_0^a \\frac{2x}{1 + x^2}\\,dx = \\ln 17$ is",
+    "options": [
+      "$4$",
+      "$16$",
+      "$\\sqrt{17}$",
+      "$2$"
+    ],
+    "answer": 0,
+    "explanation": "The integral is $\\ln(1 + a^2)$, so $1 + a^2 = 17$ and $a = 4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The real number $a \\ne -1$ for which $\\int_{-1}^{a} x^3\\,dx = 0$ is",
+    "options": [
+      "$2$",
+      "$0$",
+      "$1$",
+      "$-2$"
+    ],
+    "answer": 2,
+    "explanation": "$\\int_{-1}^{a} x^3\\,dx = \\frac{a^4 - 1}{4} = 0$ gives $a^4 = 1$; the real values are $\\pm 1$, and with $a \\ne -1$ we get $a = 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "How many non-zero real values of $a$ satisfy $\\int_0^a (x^2 - 1)\\,dx = 0$?",
+    "options": [
+      "$3$",
+      "$0$",
+      "$2$",
+      "$1$"
+    ],
+    "answer": 2,
+    "explanation": "$\\frac{a^3}{3} - a = \\frac{a(a^2 - 3)}{3} = 0$ gives $a = 0, \\pm\\sqrt{3}$. The non-zero ones are $\\sqrt{3}$ and $-\\sqrt{3}$: two values."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The positive integer $n$ for which $\\int_0^1 x(1 - x)^n\\,dx = \\frac{1}{30}$ is",
+    "options": [
+      "$4$",
+      "$6$",
+      "$3$",
+      "$5$"
+    ],
+    "answer": 0,
+    "explanation": "With $u = 1 - x$ the integral is $\\int_0^1 (1 - u)u^n\\,du = \\frac{1}{n + 1} - \\frac{1}{n + 2} = \\frac{1}{(n + 1)(n + 2)}$. Since $30 = 5 \\times 6$, $n = 4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For positive integers $m$ and $n$, $\\int_0^{2\\pi} \\sin mx\\,\\sin nx\\,dx = 0$ exactly when",
+    "options": [
+      "$m + n$ is odd",
+      "$m = n$",
+      "$m + n$ is even",
+      "$m \\ne n$"
+    ],
+    "answer": 3,
+    "explanation": "$\\sin mx\\sin nx = \\frac{1}{2}[\\cos(m - n)x - \\cos(m + n)x]$. Over a full period each cosine integrates to $0$ unless its frequency is $0$; when $m = n$ the integral is $\\pi$. So it is zero exactly when $m \\ne n$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $\\int_0^{\\pi/2} \\sin^n x\\,dx = \\frac{8}{15}$ for a positive integer $n$, then $n$ equals",
+    "options": [
+      "$4$",
+      "$5$",
+      "$3$",
+      "$6$"
+    ],
+    "answer": 1,
+    "explanation": "By the reduction formula, $\\int_0^{\\pi/2}\\sin^5 x\\,dx = \\frac{4}{5}\\cdot\\frac{2}{3} = \\frac{8}{15}$ (while $n = 3$ gives $\\frac{2}{3}$ and $n = 4$ gives $\\frac{3\\pi}{16}$)."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "If $\\int_0^k \\frac{dx}{2 + 8x^2} = \\frac{\\pi}{16}$, then $k$ equals",
+    "options": [
+      "$\\frac{1}{4}$",
+      "$\\frac{1}{2}$",
+      "$1$",
+      "$2$"
+    ],
+    "answer": 1,
+    "explanation": "$\\int \\frac{dx}{2 + 8x^2} = \\frac{1}{8}\\int \\frac{dx}{x^2 + \\frac{1}{4}} = \\frac{1}{4}\\tan^{-1}(2x)$. So $\\frac{1}{4}\\tan^{-1}(2k) = \\frac{\\pi}{16}$, $2k = 1$, $k = \\frac{1}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The real number $a$ that makes $\\int_0^{\\pi/2} (a\\sin x + \\cos x)^2\\,dx$ least is",
+    "options": [
+      "$0$",
+      "$-\\frac{\\pi}{4}$",
+      "$\\frac{2}{\\pi}$",
+      "$-\\frac{2}{\\pi}$"
+    ],
+    "answer": 3,
+    "explanation": "Using $\\int_0^{\\pi/2}\\sin^2 x\\,dx = \\int_0^{\\pi/2}\\cos^2 x\\,dx = \\frac{\\pi}{4}$ and $\\int_0^{\\pi/2} 2\\sin x\\cos x\\,dx = 1$, the integral is $\\frac{\\pi}{4}a^2 + a + \\frac{\\pi}{4}$, least at $a = -\\frac{1}{2(\\pi/4)} = -\\frac{2}{\\pi}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The integral $\\int_0^1 (x^2 + kx)\\,dx$ is positive exactly when",
+    "options": [
+      "$k > -\\frac{2}{3}$",
+      "$k < \\frac{2}{3}$",
+      "$k > -\\frac{1}{3}$",
+      "$k > 0$"
+    ],
+    "answer": 0,
+    "explanation": "$\\int_0^1 (x^2 + kx)\\,dx = \\frac{1}{3} + \\frac{k}{2}$, which is positive when $k > -\\frac{2}{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The area bounded by $y = kx^2$ ($k > 0$), the $x$-axis and the lines $x = 0$, $x = 3$ is $18$ square units. Then $k$ equals",
+    "options": [
+      "$3$",
+      "$6$",
+      "$\\frac{2}{3}$",
+      "$2$"
+    ],
+    "answer": 3,
+    "explanation": "Area $= \\int_0^3 kx^2\\,dx = 9k = 18$, so $k = 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The parabola $y = x^2$ and the line $y = kx$ ($k > 0$) enclose an area of $36$ square units. Then $k$ equals",
+    "options": [
+      "$\\sqrt{6}$",
+      "$3$",
+      "$12$",
+      "$6$"
+    ],
+    "answer": 3,
+    "explanation": "They meet at $x = 0$ and $x = k$. Area $= \\int_0^k (kx - x^2)\\,dx = \\frac{k^3}{2} - \\frac{k^3}{3} = \\frac{k^3}{6} = 36$, so $k^3 = 216$ and $k = 6$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The area bounded by the parabola $y^2 = 4ax$ ($a > 0$) and its latus rectum $x = a$ is $24$ square units. Then $a$ equals",
+    "options": [
+      "$9$",
+      "$\\sqrt{3}$",
+      "$2$",
+      "$3$"
+    ],
+    "answer": 3,
+    "explanation": "Area $= 2\\int_0^a 2\\sqrt{ax}\\,dx = 4\\sqrt{a}\\cdot\\frac{2}{3}a^{3/2} = \\frac{8}{3}a^2 = 24$, so $a^2 = 9$ and $a = 3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The line $x = k$ divides the area bounded by $y = x^2$, the $x$-axis and $x = 2$ into two equal parts. Then $k$ equals",
+    "options": [
+      "$1$",
+      "$\\sqrt{2}$",
+      "$\\sqrt[3]{4}$",
+      "$\\sqrt[3]{2}$"
+    ],
+    "answer": 2,
+    "explanation": "The whole area is $\\int_0^2 x^2\\,dx = \\frac{8}{3}$. We need $\\int_0^k x^2\\,dx = \\frac{k^3}{3} = \\frac{4}{3}$, so $k^3 = 4$ and $k = \\sqrt[3]{4}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The line $y = k$ divides the region bounded by $y = x^2$ and $y = 4$ into two parts of equal area. Then $k$ equals",
+    "options": [
+      "$\\sqrt{8}$",
+      "$\\sqrt[3]{16}$",
+      "$2$",
+      "$\\sqrt[3]{4}$"
+    ],
+    "answer": 1,
+    "explanation": "The region between $y = x^2$ and $y = c$ has area $2\\int_0^{\\sqrt c}(c - x^2)\\,dx = \\frac{4}{3}c^{3/2}$. We need $\\frac{4}{3}k^{3/2} = \\frac{1}{2}\\cdot\\frac{4}{3}\\cdot 8$, so $k^{3/2} = 4$ and $k = 4^{2/3} = \\sqrt[3]{16}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The ellipse $\\frac{x^2}{a^2} + \\frac{y^2}{4} = 1$ ($a > 0$) encloses an area of $6\\pi$ square units. Then $a$ equals",
+    "options": [
+      "$\\sqrt{6}$",
+      "$6$",
+      "$\\frac{3}{2}$",
+      "$3$"
+    ],
+    "answer": 3,
+    "explanation": "An ellipse with semi-axes $a$ and $b$ has area $\\pi ab$. Here $\\pi \\cdot a \\cdot 2 = 6\\pi$, so $a = 3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The area under $y = e^x$ from $x = 0$ to $x = k$ is $3$ square units. Then $k$ equals",
+    "options": [
+      "$\\ln 3$",
+      "$3$",
+      "$e^3$",
+      "$\\ln 4$"
+    ],
+    "answer": 3,
+    "explanation": "Area $= \\int_0^k e^x\\,dx = e^k - 1 = 3$, so $e^k = 4$ and $k = \\ln 4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "One arch of $y = \\sin kx$ ($k > 0$), from $x = 0$ to $x = \\frac{\\pi}{k}$, encloses an area of $\\frac{1}{2}$ square unit with the $x$-axis. Then $k$ equals",
+    "options": [
+      "$2$",
+      "$\\pi$",
+      "$4$",
+      "$\\frac{1}{4}$"
+    ],
+    "answer": 2,
+    "explanation": "Area $= \\int_0^{\\pi/k}\\sin kx\\,dx = \\left[-\\frac{\\cos kx}{k}\\right]_0^{\\pi/k} = \\frac{2}{k} = \\frac{1}{2}$, so $k = 4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The parabolas $y^2 = 4ax$ and $x^2 = 4ay$ ($a > 0$) enclose an area of $3$ square units. Then $a$ equals",
+    "options": [
+      "$\\frac{4}{3}$",
+      "$\\frac{9}{16}$",
+      "$\\frac{3}{2}$",
+      "$\\frac{3}{4}$"
+    ],
+    "answer": 3,
+    "explanation": "They meet at $(0, 0)$ and $(4a, 4a)$, and the enclosed area is $\\frac{16a^2}{3}$. Setting $\\frac{16a^2}{3} = 3$ gives $a^2 = \\frac{9}{16}$, so $a = \\frac{3}{4}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The area between $y = x$ and $y = x^n$ ($n > 1$) for $0 \\le x \\le 1$ is $\\frac{1}{3}$ square unit. Then $n$ equals",
+    "options": [
+      "$6$",
+      "$3$",
+      "$4$",
+      "$5$"
+    ],
+    "answer": 3,
+    "explanation": "Area $= \\int_0^1 (x - x^n)\\,dx = \\frac{1}{2} - \\frac{1}{n + 1} = \\frac{1}{3}$, so $\\frac{1}{n+1} = \\frac{1}{6}$ and $n = 5$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The curve $y = \\sqrt{x}$ and the line $y = mx$ ($m > 0$) enclose an area of $\\frac{1}{48}$ square unit. Then $m$ equals",
+    "options": [
+      "$2$",
+      "$\\sqrt{2}$",
+      "$4$",
+      "$8$"
+    ],
+    "answer": 0,
+    "explanation": "They meet at $x = \\frac{1}{m^2}$. Area $= \\int_0^{1/m^2}(\\sqrt{x} - mx)\\,dx = \\frac{2}{3m^3} - \\frac{1}{2m^3} = \\frac{1}{6m^3}$. So $m^3 = 8$ and $m = 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The smaller region cut off from the circle $x^2 + y^2 = a^2$ ($a > 0$) by the line $x + y = a$ has area $\\pi - 2$. Then $a$ equals",
+    "options": [
+      "$1$",
+      "$\\sqrt{2}$",
+      "$2$",
+      "$4$"
+    ],
+    "answer": 2,
+    "explanation": "That region is a quarter circle minus a right triangle: $\\frac{\\pi a^2}{4} - \\frac{a^2}{2} = \\frac{(\\pi - 2)a^2}{4}$. Setting this equal to $\\pi - 2$ gives $a^2 = 4$, so $a = 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The region under the line $y = mx$ ($m > 0$), above the $x$-axis and left of $x = 4$ has the same area as the region under $y = \\sqrt{x}$ from $x = 0$ to $x = 4$. Find $m$.",
+    "options": [
+      "$\\frac{1}{2}$",
+      "$\\frac{2}{3}$",
+      "$\\frac{16}{3}$",
+      "$\\frac{4}{3}$"
+    ],
+    "answer": 1,
+    "explanation": "The triangle has area $\\frac{1}{2}\\cdot 4 \\cdot 4m = 8m$, and $\\int_0^4\\sqrt{x}\\,dx = \\frac{2}{3}\\cdot 8 = \\frac{16}{3}$. So $8m = \\frac{16}{3}$ and $m = \\frac{2}{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The parabolas $y = x^2$ and $y = 2a^2 - x^2$ ($a > 0$) enclose an area of $72$ square units. Then $a$ equals",
+    "options": [
+      "$9$",
+      "$3$",
+      "$2$",
+      "$\\sqrt{27}$"
+    ],
+    "answer": 1,
+    "explanation": "They meet at $x = \\pm a$. Area $= \\int_{-a}^{a}(2a^2 - 2x^2)\\,dx = 4a^3 - \\frac{4a^3}{3} = \\frac{8a^3}{3} = 72$, so $a^3 = 27$ and $a = 3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The area under $y = \\cos x$ from $x = 0$ to $x = k$, where $0 < k \\le \\frac{\\pi}{2}$, is $\\frac{1}{2}$ square unit. Then $k$ equals",
+    "options": [
+      "$\\frac{\\pi}{6}$",
+      "$\\frac{\\pi}{4}$",
+      "$\\frac{1}{2}$",
+      "$\\frac{\\pi}{3}$"
+    ],
+    "answer": 0,
+    "explanation": "Area $= \\int_0^k \\cos x\\,dx = \\sin k = \\frac{1}{2}$, and in $\\left(0, \\frac{\\pi}{2}\\right]$ this gives $k = \\frac{\\pi}{6}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The area bounded by $y = \\ln x$, the $x$-axis and the line $x = a$ ($a > 1$) is $1$ square unit. Then $a$ equals",
+    "options": [
+      "$e^2$",
+      "$e$",
+      "$2$",
+      "$\\sqrt{e}$"
+    ],
+    "answer": 1,
+    "explanation": "Area $= \\int_1^a \\ln x\\,dx = [x\\ln x - x]_1^a = a\\ln a - a + 1 = 1$, so $a(\\ln a - 1) = 0$ and $a = e$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The curve $|x| + |y| = k$ ($k > 0$) encloses an area of $50$ square units. Then $k$ equals",
+    "options": [
+      "$\\sqrt{50}$",
+      "$\\frac{5}{2}$",
+      "$5$",
+      "$25$"
+    ],
+    "answer": 2,
+    "explanation": "The curve is a square with diagonals of length $2k$, so its area is $\\frac{(2k)^2}{2} = 2k^2 = 50$, giving $k = 5$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The line $y = mx$ ($0 < m < 1$) divides the region between $y = x - x^2$ and the $x$-axis into two parts of equal area. Then $m$ equals",
+    "options": [
+      "$1 - \\frac{1}{\\sqrt[3]{2}}$",
+      "$1 - \\frac{1}{\\sqrt{2}}$",
+      "$\\frac{1}{2}$",
+      "$\\frac{1}{\\sqrt[3]{2}}$"
+    ],
+    "answer": 0,
+    "explanation": "The whole region has area $\\int_0^1 (x - x^2)\\,dx = \\frac{1}{6}$. The part above $y = mx$ has area $\\int_0^{1-m}((1 - m)x - x^2)\\,dx = \\frac{(1 - m)^3}{6}$. Setting this to $\\frac{1}{12}$ gives $(1 - m)^3 = \\frac{1}{2}$, so $m = 1 - \\frac{1}{\\sqrt[3]{2}}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The parabola $y = 4 - x^2$ and the line $y = k$ ($k < 4$) enclose an area of $36$ square units. Then $k$ equals",
+    "options": [
+      "$-2$",
+      "$1$",
+      "$-9$",
+      "$-5$"
+    ],
+    "answer": 3,
+    "explanation": "They meet at $x = \\pm\\sqrt{4 - k}$, and the area is $\\int (4 - k - x^2)\\,dx$ between these, which is $\\frac{4}{3}(4 - k)^{3/2}$. So $(4 - k)^{3/2} = 27$, $4 - k = 9$ and $k = -5$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The area bounded by $y = e^{kx}$ ($k > 0$), the two axes and the line $x = \\frac{1}{k}$ is $\\frac{e - 1}{2}$ square units. Then $k$ equals",
+    "options": [
+      "$2$",
+      "$1$",
+      "$e$",
+      "$\\frac{1}{2}$"
+    ],
+    "answer": 0,
+    "explanation": "Area $= \\int_0^{1/k} e^{kx}\\,dx = \\frac{e - 1}{k}$. Setting this to $\\frac{e - 1}{2}$ gives $k = 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The area under $y = \\frac{1}{1 + x^2}$ from $x = -a$ to $x = a$ ($a > 0$) is $\\frac{\\pi}{2}$ square units. Then $a$ equals",
+    "options": [
+      "$1$",
+      "$\\sqrt{3}$",
+      "$\\frac{\\pi}{4}$",
+      "$\\frac{1}{\\sqrt{3}}$"
+    ],
+    "answer": 0,
+    "explanation": "Area $= 2\\tan^{-1}a = \\frac{\\pi}{2}$, so $\\tan^{-1}a = \\frac{\\pi}{4}$ and $a = 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The region bounded by the semicircle $y = \\sqrt{a^2 - x^2}$ and the $x$-axis has area $8\\pi$ square units. Then $a$ equals",
+    "options": [
+      "$4$",
+      "$16$",
+      "$2\\sqrt{2}$",
+      "$8$"
+    ],
+    "answer": 0,
+    "explanation": "The region is half of a circle of radius $a$, with area $\\frac{\\pi a^2}{2} = 8\\pi$. So $a^2 = 16$ and $a = 4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The cubic curve $y = x(x - a)(x + a)$, $a > 0$, together with the $x$-axis encloses two loops whose total area is $8$ square units. Find $a$.",
+    "options": [
+      "$4$",
+      "$\\sqrt[4]{8}$",
+      "$2$",
+      "$\\sqrt{2}$"
+    ],
+    "answer": 2,
+    "explanation": "$y = x^3 - a^2x$ is odd, so both loops have equal area $\\int_0^a (a^2x - x^3)\\,dx = \\frac{a^4}{4}$. Total $\\frac{a^4}{2} = 8$ gives $a^4 = 16$, so $a = 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The curve $y = x^2 - k^2$ ($k > 0$) and the $x$-axis enclose an area of $\\frac{32}{3}$ square units. Then $k$ equals",
+    "options": [
+      "$\\sqrt{2}$",
+      "$4$",
+      "$\\sqrt[3]{4}$",
+      "$2$"
+    ],
+    "answer": 3,
+    "explanation": "The curve meets the axis at $x = \\pm k$. Area $= \\int_{-k}^{k}(k^2 - x^2)\\,dx = \\frac{4k^3}{3} = \\frac{32}{3}$, so $k^3 = 8$ and $k = 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For a real constant $a$, the area of the region bounded by $y = |x - a|$ and the line $y = 2$ is",
+    "options": [
+      "$4$ only when $a = 0$",
+      "$4$ for every $a$",
+      "$4|a|$",
+      "$2 + |a|$"
+    ],
+    "answer": 1,
+    "explanation": "Shifting the graph sideways does not change the area. The region is a triangle with vertices $(a, 0)$, $(a - 2, 2)$, $(a + 2, 2)$: base $4$, height $2$, area $4$ for every $a$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The region between one hump of $y = \\sin x$ and the $x$-axis, from $x = 0$ to $x = c$ with $0 < c \\le \\pi$, has area $\\frac{3}{2}$. Then $c$ equals",
+    "options": [
+      "$\\frac{5\\pi}{6}$",
+      "$\\frac{2\\pi}{3}$",
+      "$\\frac{\\pi}{3}$",
+      "$\\frac{3\\pi}{4}$"
+    ],
+    "answer": 1,
+    "explanation": "Area $= \\int_0^c\\sin x\\,dx = 1 - \\cos c = \\frac{3}{2}$, so $\\cos c = -\\frac{1}{2}$ and, in $(0, \\pi]$, $c = \\frac{2\\pi}{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The parabola $y = kx^2$ ($k > 0$) and the line $y = 1$ enclose an area of $\\frac{2}{3}$ square unit. Then $k$ equals",
+    "options": [
+      "$4$",
+      "$16$",
+      "$\\frac{1}{4}$",
+      "$2$"
+    ],
+    "answer": 0,
+    "explanation": "They meet at $x = \\pm\\frac{1}{\\sqrt{k}}$. Area $= 2\\int_0^{1/\\sqrt{k}}(1 - kx^2)\\,dx = \\frac{4}{3\\sqrt{k}} = \\frac{2}{3}$, so $\\sqrt{k} = 2$ and $k = 4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The vertical line $x = c$ cuts off from the parabola $y^2 = 9x$ a region (between the curve and the line) of area $32$ square units. Find $c$.",
+    "options": [
+      "$4$",
+      "$8$",
+      "$16$",
+      "$2$"
+    ],
+    "answer": 0,
+    "explanation": "Area $= 2\\int_0^c 3\\sqrt{x}\\,dx = 4c^{3/2} = 32$, so $c^{3/2} = 8$ and $c = 4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The line $y = 2x + k$ and the parabola $y = x^2$ enclose a region of positive area exactly when",
+    "options": [
+      "$k > 0$",
+      "$k \\ge -1$",
+      "$k > -1$",
+      "$k < 1$"
+    ],
+    "answer": 2,
+    "explanation": "They meet where $x^2 - 2x - k = 0$; a bounded region needs two distinct meeting points, so the discriminant $4 + 4k > 0$, i.e. $k > -1$. The area is then $\\frac{4}{3}(1 + k)^{3/2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The function $y = e^{kx}$ is a solution of $\\frac{d^2y}{dx^2} - 5\\frac{dy}{dx} + 6y = 0$ when $k$ equals",
+    "options": [
+      "$-2$ or $-3$",
+      "$1$ or $6$",
+      "$-1$ or $6$",
+      "$2$ or $3$"
+    ],
+    "answer": 3,
+    "explanation": "Substituting gives $e^{kx}(k^2 - 5k + 6) = 0$, so $(k - 2)(k - 3) = 0$ and $k = 2$ or $3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The function $y = \\sin kx$ satisfies $\\frac{d^2y}{dx^2} + 9y = 0$ when $k$ equals",
+    "options": [
+      "$\\pm 3$",
+      "$\\pm\\sqrt{3}$",
+      "$\\pm\\frac{1}{3}$",
+      "$\\pm 9$"
+    ],
+    "answer": 0,
+    "explanation": "$y'' = -k^2\\sin kx$, so $y'' + 9y = (9 - k^2)\\sin kx = 0$ for all $x$ needs $k^2 = 9$, i.e. $k = \\pm 3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The function $y = x^k$ ($x > 0$) is a solution of $x^2\\frac{d^2y}{dx^2} - 2x\\frac{dy}{dx} - 4y = 0$ when $k$ equals",
+    "options": [
+      "$4$ or $-1$",
+      "$-4$ or $1$",
+      "$1$ or $4$",
+      "$2$ or $-2$"
+    ],
+    "answer": 0,
+    "explanation": "Substituting gives $x^k[k(k - 1) - 2k - 4] = x^k(k^2 - 3k - 4) = 0$, so $(k - 4)(k + 1) = 0$: $k = 4$ or $-1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Eliminating the arbitrary constant $A$ from the family of curves $y = Ax^k$ gives the differential equation $x\\frac{dy}{dx} = 5y$. What is $k$?",
+    "options": [
+      "$6$",
+      "$5$",
+      "$\\frac{1}{5}$",
+      "$4$"
+    ],
+    "answer": 1,
+    "explanation": "From $y = Ax^k$, $\\frac{dy}{dx} = kAx^{k-1}$, so $x\\frac{dy}{dx} = kAx^k = ky$. Matching with $5y$ gives $k = 5$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Multiplying both sides of $x\\frac{dy}{dx} + ky = x^4$ ($x > 0$) by $x^2$ turns the left side into an exact derivative $\\frac{d}{dx}(x^k y)$. What is $k$?",
+    "options": [
+      "$1$",
+      "$3$",
+      "$2$",
+      "$4$"
+    ],
+    "answer": 1,
+    "explanation": "$\\frac{d}{dx}(x^k y) = x^k\\frac{dy}{dx} + kx^{k-1}y = x^{k-1}\\left(x\\frac{dy}{dx} + ky\\right)$. So the multiplier is $x^{k-1} = x^2$, giving $k = 3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The linear equation $\\frac{dy}{dx} + \\frac{kx}{1 + x^2}\\,y = 1$ has integrating factor $(1 + x^2)^2$. Then $k$ equals",
+    "options": [
+      "$2$",
+      "$1$",
+      "$\\frac{1}{2}$",
+      "$4$"
+    ],
+    "answer": 3,
+    "explanation": "The integrating factor is $e^{\\int \\frac{kx}{1 + x^2}dx} = e^{\\frac{k}{2}\\ln(1 + x^2)} = (1 + x^2)^{k/2}$. For this to be $(1 + x^2)^2$, $k = 4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The solution of $\\frac{dy}{dx} = ky$ with $y(0) = 3$ has $y(2) = 12$. Then $k$ equals",
+    "options": [
+      "$\\frac{3}{2}$",
+      "$2$",
+      "$\\ln 4$",
+      "$\\ln 2$"
+    ],
+    "answer": 3,
+    "explanation": "The solution is $y = 3e^{kx}$. Then $3e^{2k} = 12$, $e^{2k} = 4$ and $k = \\frac{\\ln 4}{2} = \\ln 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The general solution of $\\frac{d^2y}{dx^2} + p\\frac{dy}{dx} + qy = 0$ is $y = Ae^{x} + Be^{-2x}$. Then $p + q$ equals",
+    "options": [
+      "$-1$",
+      "$-3$",
+      "$1$",
+      "$3$"
+    ],
+    "answer": 0,
+    "explanation": "The auxiliary equation has roots $1$ and $-2$, so it is $(m - 1)(m + 2) = m^2 + m - 2 = 0$. Hence $p = 1$, $q = -2$ and $p + q = -1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The differential equation $(2xy + ky^2)\\,dx + (x^2 + 6xy)\\,dy = 0$ is exact when $k$ equals",
+    "options": [
+      "$6$",
+      "$3$",
+      "$2$",
+      "$1$"
+    ],
+    "answer": 1,
+    "explanation": "Exactness needs $\\frac{\\partial M}{\\partial y} = \\frac{\\partial N}{\\partial x}$: $2x + 2ky = 2x + 6y$, so $k = 3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A curve passes through $(0, 2)$ and $(1, 5)$, and its slope at every point $(x, y)$ is $3x^2 + k$ for a constant $k$. Find $k$.",
+    "options": [
+      "$3$",
+      "$5$",
+      "$2$",
+      "$0$"
+    ],
+    "answer": 2,
+    "explanation": "Integrating, $y = x^3 + kx + c$, and $(0, 2)$ gives $c = 2$. Then $(1, 5)$ gives $5 = 1 + k + 2$, so $k = 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The function $y = e^{-x}(A\\cos 2x + B\\sin 2x)$ is the general solution of $\\frac{d^2y}{dx^2} + 2\\frac{dy}{dx} + ky = 0$ when $k$ equals",
+    "options": [
+      "$5$",
+      "$3$",
+      "$4$",
+      "$-3$"
+    ],
+    "answer": 0,
+    "explanation": "The auxiliary roots must be $-1 \\pm 2i$, so the auxiliary equation is $(m + 1)^2 + 4 = m^2 + 2m + 5 = 0$. Hence $k = 5$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Every non-zero solution of $\\frac{d^2y}{dx^2} + ky = 0$ is a sine-type (oscillating) function exactly when",
+    "options": [
+      "$k \\ge 0$",
+      "$k < 0$",
+      "$k = 0$",
+      "$k > 0$"
+    ],
+    "answer": 3,
+    "explanation": "For $k > 0$ the solutions are $A\\cos\\sqrt{k}x + B\\sin\\sqrt{k}x$. For $k = 0$ they are straight lines and for $k < 0$ exponentials, which do not oscillate."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The auxiliary equation of $\\frac{d^2y}{dx^2} + 4\\frac{dy}{dx} + ky = 0$ has equal roots when $k$ equals",
+    "options": [
+      "$2$",
+      "$4$",
+      "$16$",
+      "$-4$"
+    ],
+    "answer": 1,
+    "explanation": "$m^2 + 4m + k = 0$ has equal roots when the discriminant $16 - 4k = 0$, so $k = 4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The auxiliary equation of $\\frac{d^2y}{dx^2} + 2\\frac{dy}{dx} + ky = 0$ has two distinct real roots exactly when",
+    "options": [
+      "$k < 4$",
+      "$k > 1$",
+      "$k < 1$",
+      "$k > 0$"
+    ],
+    "answer": 2,
+    "explanation": "$m^2 + 2m + k = 0$ has distinct real roots when $4 - 4k > 0$, i.e. $k < 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Every solution of $\\frac{d^2y}{dx^2} + k\\frac{dy}{dx} + 9y = 0$ tends to $0$ as $x \\to \\infty$ exactly when",
+    "options": [
+      "$k > 0$",
+      "$k > 6$",
+      "$k \\ge 0$",
+      "$k < 0$"
+    ],
+    "answer": 0,
+    "explanation": "The roots of $m^2 + km + 9 = 0$ have sum $-k$ and product $9$. Both have negative real parts exactly when $k > 0$; at $k = 0$ the solutions oscillate without decaying, and for $k < 0$ they grow."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For a fixed constant $k$, the order of the differential equation whose general solution is $y = Ae^{x} + Be^{2x} + Ce^{x + k}$ ($A, B, C$ arbitrary) is",
+    "options": [
+      "$3$",
+      "$4$",
+      "$1$",
+      "$2$"
+    ],
+    "answer": 3,
+    "explanation": "$Ce^{x + k} = (Ce^{k})e^{x}$ merges with $Ae^{x}$, so $y = (A + Ce^k)e^x + Be^{2x}$ has only two independent constants, and the equation has order $2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A solution curve of $\\frac{dy}{dx} = \\frac{ky}{x}$ passes through $(1, 2)$ and $(2, 16)$. Then $k$ equals",
+    "options": [
+      "$2$",
+      "$4$",
+      "$8$",
+      "$3$"
+    ],
+    "answer": 3,
+    "explanation": "Separating, $\\ln y = k\\ln x + c$, so $y = 2x^k$ through $(1, 2)$. Then $16 = 2\\cdot 2^k$ gives $2^k = 8$ and $k = 3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The orthogonal trajectories of the family of parabolas $y = cx^2$ form the family $x^2 + ky^2 = C$. Find $k$.",
+    "options": [
+      "$1$",
+      "$2$",
+      "$-2$",
+      "$\\frac{1}{2}$"
+    ],
+    "answer": 1,
+    "explanation": "For $y = cx^2$, $\\frac{dy}{dx} = \\frac{2y}{x}$, so the trajectories satisfy $\\frac{dy}{dx} = -\\frac{x}{2y}$. Then $2y\\,dy = -x\\,dx$ gives $x^2 + 2y^2 = C$, so $k = 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The solution of $\\frac{dy}{dx} = 2xy$ with $y(0) = 1$ has $y(a) = e^4$ for a positive $a$. Then $a$ equals",
+    "options": [
+      "$16$",
+      "$\\sqrt{2}$",
+      "$2$",
+      "$4$"
+    ],
+    "answer": 2,
+    "explanation": "Separating, $\\ln y = x^2 + c$, and $y(0) = 1$ gives $y = e^{x^2}$. Then $e^{a^2} = e^4$, so $a = 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The solution of $\\frac{dy}{dx} + y = k$ with $y(0) = 0$ approaches $5$ as $x \\to \\infty$. Then $k$ equals",
+    "options": [
+      "$\\frac{1}{5}$",
+      "$-5$",
+      "$10$",
+      "$5$"
+    ],
+    "answer": 3,
+    "explanation": "With integrating factor $e^x$, the solution is $y = k(1 - e^{-x})$, which tends to $k$. So $k = 5$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The solution of $\\frac{dy}{dx} = y^2$ with $y(0) = a$ ($a > 0$) becomes infinite at $x = \\frac{1}{4}$. Then $a$ equals",
+    "options": [
+      "$\\frac{1}{4}$",
+      "$2$",
+      "$16$",
+      "$4$"
+    ],
+    "answer": 3,
+    "explanation": "Separating, $-\\frac{1}{y} = x - \\frac{1}{a}$, so $y = \\frac{a}{1 - ax}$, which becomes infinite at $x = \\frac{1}{a}$. Thus $\\frac{1}{a} = \\frac{1}{4}$ and $a = 4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The equation $\\frac{dy}{dx} = \\frac{x^3 + y^3}{x^a y}$ is homogeneous (so $y = vx$ separates it) when $a$ equals",
+    "options": [
+      "$1$",
+      "$3$",
+      "$4$",
+      "$2$"
+    ],
+    "answer": 3,
+    "explanation": "The numerator has degree $3$ and the denominator degree $a + 1$. They must match, so $a + 1 = 3$ and $a = 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A radioactive sample obeys $\\frac{dN}{dt} = -\\lambda N$, and one-eighth of it remains after $30$ years. Its half-life, in years, is",
+    "options": [
+      "$15$",
+      "$\\frac{30}{8}$",
+      "$10$",
+      "$7.5$"
+    ],
+    "answer": 2,
+    "explanation": "$N = N_0e^{-\\lambda t}$ and $e^{-30\\lambda} = \\frac{1}{8} = \\left(\\frac{1}{2}\\right)^3$. So three half-lives make $30$ years, and the half-life is $10$ years."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Every function $y = x^2 + \\frac{C}{x}$ ($C$ any constant) satisfies $\\frac{dy}{dx} + \\frac{k}{x}y = 3x$ for $x > 0$. Then $k$ equals",
+    "options": [
+      "$1$",
+      "$-1$",
+      "$2$",
+      "$3$"
+    ],
+    "answer": 0,
+    "explanation": "$\\frac{dy}{dx} = 2x - \\frac{C}{x^2}$ and $\\frac{k}{x}y = kx + \\frac{kC}{x^2}$. The $C$ terms cancel for every $C$ only if $k = 1$, and then the left side is $2x + x = 3x$, as needed."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The function $y = e^{2x}$ is a solution of $\\frac{d^2y}{dx^2} + a\\frac{dy}{dx} - 6y = 0$ when $a$ equals",
+    "options": [
+      "$-1$",
+      "$2$",
+      "$1$",
+      "$5$"
+    ],
+    "answer": 2,
+    "explanation": "Substituting gives $e^{2x}(4 + 2a - 6) = 0$, so $2a = 2$ and $a = 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The function $y = xe^{kx}$ is a solution of $\\frac{d^2y}{dx^2} - 6\\frac{dy}{dx} + 9y = 0$ when $k$ equals",
+    "options": [
+      "$6$",
+      "$9$",
+      "$3$",
+      "$-3$"
+    ],
+    "answer": 2,
+    "explanation": "The auxiliary equation $m^2 - 6m + 9 = (m - 3)^2 = 0$ has the double root $3$, so $e^{3x}$ and $xe^{3x}$ are solutions. Hence $k = 3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The boundary-value problem $\\frac{d^2y}{dx^2} + \\lambda y = 0$, $y(0) = 0$, $y(\\pi) = 0$ has a solution other than $y = 0$ exactly when",
+    "options": [
+      "$\\lambda = 0$",
+      "$\\lambda = n^2$ for a positive integer $n$",
+      "$\\lambda = n$ for a positive integer $n$",
+      "$\\lambda < 0$"
+    ],
+    "answer": 1,
+    "explanation": "For $\\lambda \\le 0$ only $y = 0$ fits both ends. For $\\lambda > 0$, $y(0) = 0$ leaves $y = B\\sin\\sqrt{\\lambda}x$, and $y(\\pi) = 0$ with $B \\ne 0$ needs $\\sqrt{\\lambda} = n$, so $\\lambda = n^2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A body cools by $\\frac{dT}{dt} = k(T - 20)$ (temperature in degrees Celsius, $t$ in minutes). It is at $100$ at $t = 0$ and at $60$ at $t = 10$. It reaches $40$ at $t$ equal to",
+    "options": [
+      "$20$",
+      "$30$",
+      "$15$",
+      "$40$"
+    ],
+    "answer": 0,
+    "explanation": "$T - 20 = 80e^{kt}$, and $T(10) = 60$ gives $e^{10k} = \\frac{1}{2}$. For $T = 40$ we need $e^{kt} = \\frac{1}{4} = \\left(\\frac{1}{2}\\right)^2$, so $t = 20$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The solution of $\\frac{dy}{dx} = \\frac{1 + y^2}{1 + x^2}$ that starts at $(0, k)$ also passes through $\\left(\\frac{1}{2}, 3\\right)$. Then $k$ equals",
+    "options": [
+      "$3$",
+      "$\\frac{5}{2}$",
+      "$\\frac{1}{2}$",
+      "$1$"
+    ],
+    "answer": 3,
+    "explanation": "Separating, $\\tan^{-1}y - \\tan^{-1}x$ is constant, equal to $\\tan^{-1}k$. So $\\tan^{-1}k = \\tan^{-1}3 - \\tan^{-1}\\frac{1}{2} = \\tan^{-1}\\frac{3 - 1/2}{1 + 3/2} = \\tan^{-1}1$, giving $k = 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The equation $\\frac{d^2y}{dx^2} - 4y = e^{kx}$ has a particular solution of the form $y = Ae^{kx}$ (with $A$ a constant) exactly when",
+    "options": [
+      "$k > 2$",
+      "$k \\ne \\pm 2$",
+      "$k = \\pm 2$",
+      "$k \\ne 0$"
+    ],
+    "answer": 1,
+    "explanation": "Substituting gives $A(k^2 - 4)e^{kx} = e^{kx}$, so $A = \\frac{1}{k^2 - 4}$, which exists only if $k^2 \\ne 4$. For $k = \\pm 2$, $e^{kx}$ already solves the homogeneous equation."
+  }
+]

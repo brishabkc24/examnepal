@@ -1,0 +1,1442 @@
+[
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "If $A$ is a square matrix of order 3 with $|A| = k$, then $|\\operatorname{adj}(2A)|$ equals",
+    "options": [
+      "$16k^2$",
+      "$8k^2$",
+      "$64k^2$",
+      "$128k^2$"
+    ],
+    "answer": 2,
+    "explanation": "$\\operatorname{adj}(2A) = 2^{2}\\operatorname{adj}A$ for order 3, so $|\\operatorname{adj}(2A)| = (2^2)^3|\\operatorname{adj}A| = 64|A|^2 = 64k^2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For a non-singular square matrix $A$ of order $n$, the determinant $|\\operatorname{adj}(\\operatorname{adj}A)|$ equals",
+    "options": [
+      "$|A|^{n-1}$",
+      "$|A|^{(n-1)(n-2)}$",
+      "$|A|^{n(n-1)}$",
+      "$|A|^{(n-1)^2}$"
+    ],
+    "answer": 3,
+    "explanation": "$|\\operatorname{adj}B| = |B|^{n-1}$ for any $B$ of order $n$. Applying it twice gives $(|A|^{n-1})^{n-1} = |A|^{(n-1)^2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For a non-singular square matrix $A$ of order $n$, the matrix $\\operatorname{adj}(\\operatorname{adj}A)$ equals",
+    "options": [
+      "$|A|^{n-1}A$",
+      "$|A|^{n-2}A^{-1}$",
+      "$|A|^{n}A$",
+      "$|A|^{n-2}A$"
+    ],
+    "answer": 3,
+    "explanation": "$\\operatorname{adj}A = |A|A^{-1}$, so $\\operatorname{adj}(\\operatorname{adj}A) = |\\operatorname{adj}A|(\\operatorname{adj}A)^{-1} = |A|^{n-1}\\cdot\\frac{A}{|A|} = |A|^{n-2}A$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The third-order determinant whose rows are $(1, a, a^3)$, $(1, b, b^3)$ and $(1, c, c^3)$ factorises completely as",
+    "options": [
+      "$(a-b)(b-c)(c-a)\\,abc$",
+      "$(a-b)(b-c)(c-a)(a+b+c)$",
+      "$(a-b)(b-c)(c-a)(ab+bc+ca)$",
+      "$(a-b)(b-c)(a-c)(a+b+c)$"
+    ],
+    "answer": 1,
+    "explanation": "Subtracting rows takes out $(b-a)(c-a)$ and leaves $(c^2+ca+a^2) - (b^2+ab+a^2) = (c-b)(a+b+c)$. The product $(b-a)(c-a)(c-b)(a+b+c)$ equals $(a-b)(b-c)(c-a)(a+b+c)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A third-order determinant has rows $(a+b, b+c, c+a)$, $(b+c, c+a, a+b)$ and $(c+a, a+b, b+c)$, each a cyclic shift of the one above. Written using $abc$ and the cubes of $a$, $b$, $c$, it equals",
+    "options": [
+      "$2(a^3 + b^3 + c^3 - 3abc)$",
+      "$2(3abc - a^3 - b^3 - c^3)$",
+      "$4(3abc - a^3 - b^3 - c^3)$",
+      "$3abc - a^3 - b^3 - c^3$"
+    ],
+    "answer": 1,
+    "explanation": "Splitting the columns gives $2\\begin{vmatrix} a & b & c \\\\ b & c & a \\\\ c & a & b \\end{vmatrix}$, and that determinant expands to $3abc - a^3 - b^3 - c^3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $A$ is a square matrix of order 3 with $|A| = k \\ne 0$, the ratio $\\frac{|\\operatorname{adj}A|}{|A^{-1}|}$ equals",
+    "options": [
+      "$k^3$",
+      "$k^4$",
+      "$k^2$",
+      "$k$"
+    ],
+    "answer": 0,
+    "explanation": "$|\\operatorname{adj}A| = k^2$ and $|A^{-1}| = \\frac{1}{k}$, so the ratio is $k^2 \\cdot k = k^3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "If a square matrix $A$ satisfies $A^2 = A$ and $I$ is the unit matrix of the same order, then for every natural number $n$, $(I + A)^n$ equals",
+    "options": [
+      "$2^nI + A$",
+      "$I + 2^nA$",
+      "$I + (2^n - 1)A$",
+      "$I + nA$"
+    ],
+    "answer": 2,
+    "explanation": "Every power $A^k$ with $k \\ge 1$ equals $A$, so the binomial expansion gives $I + \\left(\\binom{n}{1} + \\dots + \\binom{n}{n}\\right)A = I + (2^n - 1)A$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "If $A = \\begin{pmatrix} a & 1 \\\\ 0 & a \\end{pmatrix}$, then for every natural number $n$, $A^n$ equals",
+    "options": [
+      "$\\begin{pmatrix} a^n & na^{n} \\\\ 0 & a^n \\end{pmatrix}$",
+      "$\\begin{pmatrix} a^n & na^{n-1} \\\\ 0 & a^n \\end{pmatrix}$",
+      "$\\begin{pmatrix} a^n & n \\\\ 0 & a^n \\end{pmatrix}$",
+      "$\\begin{pmatrix} a^n & a^{n-1} \\\\ 0 & a^n \\end{pmatrix}$"
+    ],
+    "answer": 1,
+    "explanation": "Write $A = aI + N$ with $N^2 = O$. Then $A^n = a^nI + na^{n-1}N$, which gives top-right entry $na^{n-1}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "If $A = \\begin{pmatrix} \\cos\\theta & \\sin\\theta \\\\ -\\sin\\theta & \\cos\\theta \\end{pmatrix}$, then for every natural number $n$, $A^{-n}$ equals",
+    "options": [
+      "$\\begin{pmatrix} -\\cos n\\theta & \\sin n\\theta \\\\ -\\sin n\\theta & -\\cos n\\theta \\end{pmatrix}$",
+      "$\\begin{pmatrix} \\cos n\\theta & \\sin n\\theta \\\\ -\\sin n\\theta & \\cos n\\theta \\end{pmatrix}$",
+      "$\\begin{pmatrix} \\cos^n\\theta & -\\sin^n\\theta \\\\ \\sin^n\\theta & \\cos^n\\theta \\end{pmatrix}$",
+      "$\\begin{pmatrix} \\cos n\\theta & -\\sin n\\theta \\\\ \\sin n\\theta & \\cos n\\theta \\end{pmatrix}$"
+    ],
+    "answer": 3,
+    "explanation": "$A^n$ has entries $\\cos n\\theta$ and $\\pm\\sin n\\theta$ in the same pattern as $A$. A rotation matrix has its transpose as inverse, so $A^{-n} = (A^n)^T$, which swaps the signs of the sine entries."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A matrix $B$ is formed from a $3 \\times 3$ matrix $A$ by multiplying the first row by 2, the second row by 3, and then adding 4 times the third row to the first row. The ratio $|B| : |A|$ is",
+    "options": [
+      "$24 : 1$",
+      "$10 : 1$",
+      "$30 : 1$",
+      "$6 : 1$"
+    ],
+    "answer": 3,
+    "explanation": "Scaling rows by 2 and 3 multiplies the determinant by 6; adding a multiple of one row to another leaves it unchanged. So $|B| = 6|A|$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "If $A$ is a real $3 \\times 3$ matrix with $AA^T = I$, then $|\\operatorname{adj}A|$ equals",
+    "options": [
+      "$0$",
+      "$1$",
+      "$3$",
+      "$-1$"
+    ],
+    "answer": 1,
+    "explanation": "$|A|^2 = |AA^T| = 1$, so $|A| = \\pm 1$. For order 3, $|\\operatorname{adj}A| = |A|^2 = 1$ in either case."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A third-order determinant has every diagonal entry equal to $x$ and every off-diagonal entry equal to $a$. As a product of linear factors it is",
+    "options": [
+      "$(x+2a)(x-a)^2$",
+      "$(x+2a)^2(x-a)$",
+      "$(x+a)(x-a)^2$",
+      "$(x-2a)(x+a)^2$"
+    ],
+    "answer": 0,
+    "explanation": "Adding all columns to the first takes out $x + 2a$; subtracting the first row from the others then leaves a triangular form with diagonal $1, x-a, x-a$. So the value is $(x+2a)(x-a)^2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For distinct non-zero $a$ and $b$ with $a + b \\ne 0$, the roots of $\\begin{vmatrix} x & a & b \\\\ a & x & b \\\\ a & b & x \\end{vmatrix} = 0$ are",
+    "options": [
+      "$a,\\ -b,\\ b-a$",
+      "$a,\\ b,\\ -(a+b)$",
+      "$-a,\\ -b,\\ a+b$",
+      "$a,\\ b,\\ a+b$"
+    ],
+    "answer": 1,
+    "explanation": "Each row sums to $x + a + b$, so $x = -(a+b)$ is a root. Putting $x = a$ makes the first two rows equal and $x = b$ makes the last two rows equal, so $a$ and $b$ are the other roots."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A third-order determinant has first row made of ones, second row $a$, $b$, $c$, and third row $a^2 - bc$, $b^2 - ca$, $c^2 - ab$. For all real $a$, $b$, $c$ it simplifies to",
+    "options": [
+      "$(a-b)(b-c)(c-a)$",
+      "$(a+b+c)(a-b)(b-c)(c-a)$",
+      "$abc$",
+      "$0$"
+    ],
+    "answer": 3,
+    "explanation": "Adding $(ab+bc+ca)$ times the first row to the third row gives $a(a+b+c), b(a+b+c), c(a+b+c)$, which is $(a+b+c)$ times the second row. So the determinant is 0."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Each column of a third-order determinant holds one letter twice: its rows are $(b+c, a, a)$, $(b, c+a, b)$ and $(c, c, a+b)$. In factored form the determinant equals",
+    "options": [
+      "$4abc$",
+      "$(a+b)(b+c)(c+a)$",
+      "$abc$",
+      "$2abc$"
+    ],
+    "answer": 0,
+    "explanation": "The determinant is a symmetric expression of degree 3 that vanishes when $a = 0$, $b = 0$ or $c = 0$, so it is $kabc$. Putting $a = b = c = 1$ gives $\\begin{vmatrix} 2&1&1\\\\1&2&1\\\\1&1&2\\end{vmatrix} = 4$, so $k = 4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Matrices $P$ and $Q$ of order 3 have determinants 2 and $-3$ respectively. The determinant of the product $2P^{-1}Q^T$ is",
+    "options": [
+      "$-12$",
+      "$-6$",
+      "$12$",
+      "$-3$"
+    ],
+    "answer": 0,
+    "explanation": "$|2P^{-1}Q^T| = 2^3 \\cdot \\frac{1}{|P|}\\cdot|Q| = 8 \\cdot \\frac{1}{2} \\cdot (-3) = -12$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A square matrix $A$ satisfies $A^2 = 5A - 7I$. Then $A^3$ equals",
+    "options": [
+      "$18A - 7I$",
+      "$25A - 35I$",
+      "$18A - 35I$",
+      "$32A - 35I$"
+    ],
+    "answer": 2,
+    "explanation": "$A^3 = A \\cdot A^2 = 5A^2 - 7A = 5(5A - 7I) - 7A = 18A - 35I$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For $A = \\begin{pmatrix} 2 & 1 \\\\ 1 & 3 \\end{pmatrix}$, the inverse $A^{-1}$ written in terms of $A$ is",
+    "options": [
+      "$\\frac{1}{5}(5I - A)$",
+      "$\\frac{1}{5}(A - 5I)$",
+      "$\\frac{1}{5}(5A - I)$",
+      "$5I - A$"
+    ],
+    "answer": 0,
+    "explanation": "By the Cayley-Hamilton theorem $A^2 - 5A + 5I = O$ (trace 5, determinant 5). Multiplying by $A^{-1}$ gives $A - 5I + 5A^{-1} = O$, so $A^{-1} = \\frac{1}{5}(5I - A)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $A$ is a square matrix of order 3 with $|A| = 4$, then $|A\\,\\operatorname{adj}A|$ equals",
+    "options": [
+      "$64$",
+      "$16$",
+      "$256$",
+      "$4$"
+    ],
+    "answer": 0,
+    "explanation": "$A\\,\\operatorname{adj}A = |A|I = 4I$, whose determinant is $4^3 = 64$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Corners $(1, k)$, $(3, 1)$ and $(5, 3)$ form a triangle; by the determinant formula its area is 4 square units. Every possible value of $k$ is listed in",
+    "options": [
+      "$3$ only",
+      "$-3$ or $5$",
+      "$5$ or $-5$",
+      "$3$ or $-5$"
+    ],
+    "answer": 3,
+    "explanation": "Area $= \\frac{1}{2}|1(1-3) + 3(3-k) + 5(k-1)| = \\frac{1}{2}|2 + 2k| = |1 + k| = 4$, so $k = 3$ or $k = -5$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For any real $a$, $b$, $c$, the area of the triangle with vertices $(a, b+c)$, $(b, c+a)$ and $(c, a+b)$ is",
+    "options": [
+      "$|abc|$",
+      "$0$",
+      "$\\frac{1}{2}|a+b+c|$",
+      "$\\frac{1}{2}|(a-b)(b-c)(c-a)|$"
+    ],
+    "answer": 1,
+    "explanation": "At each vertex $x + y = a + b + c$, so the three points lie on one line and the area is 0."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Using the determinant formula, the region enclosed by the triangle with corners $(t, 2t)$, $(-t, 0)$ and $(0, 3t)$, where the parameter $t$ is positive, covers an area of",
+    "options": [
+      "$2t^2$",
+      "$3t^2$",
+      "$t^2$",
+      "$4t^2$"
+    ],
+    "answer": 0,
+    "explanation": "Area $= \\frac{1}{2}|t(0 - 3t) + (-t)(3t - 2t) + 0| = \\frac{1}{2}|-3t^2 - t^2| = 2t^2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For $A = \\begin{pmatrix} 1 & 2 \\\\ 3 & 4 \\end{pmatrix}$, the numbers $p$ and $q$ with $A^2 + pA + qI = O$ are",
+    "options": [
+      "$p = -5,\\ q = -2$",
+      "$p = -5,\\ q = 2$",
+      "$p = 5,\\ q = -2$",
+      "$p = 5,\\ q = 2$"
+    ],
+    "answer": 0,
+    "explanation": "By Cayley-Hamilton, $A^2 - (\\text{trace})A + |A|I = O$ with trace 5 and $|A| = -2$, so $A^2 - 5A - 2I = O$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "If $A = \\begin{pmatrix} 0 & -\\tan\\frac{\\theta}{2} \\\\ \\tan\\frac{\\theta}{2} & 0 \\end{pmatrix}$, then $(I + A)(I - A)^{-1}$ equals",
+    "options": [
+      "$\\begin{pmatrix} \\cos\\theta & -\\sin\\theta \\\\ \\sin\\theta & \\cos\\theta \\end{pmatrix}$",
+      "$\\begin{pmatrix} \\sin\\theta & -\\cos\\theta \\\\ \\cos\\theta & \\sin\\theta \\end{pmatrix}$",
+      "$\\begin{pmatrix} \\cos\\theta & \\sin\\theta \\\\ -\\sin\\theta & \\cos\\theta \\end{pmatrix}$",
+      "$\\begin{pmatrix} 1 & -\\tan\\theta \\\\ \\tan\\theta & 1 \\end{pmatrix}$"
+    ],
+    "answer": 0,
+    "explanation": "With $t = \\tan\\frac{\\theta}{2}$, the product is $\\frac{1}{1+t^2}\\begin{pmatrix} 1-t^2 & -2t \\\\ 2t & 1-t^2 \\end{pmatrix}$, and $\\frac{1-t^2}{1+t^2} = \\cos\\theta$, $\\frac{2t}{1+t^2} = \\sin\\theta$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A non-zero square matrix $N$ is nilpotent of index 2, meaning $N^2$ is the null matrix while $N$ is not. The inverse of $I + N$ is",
+    "options": [
+      "$N - I$",
+      "$I$",
+      "$I + N$",
+      "$I - N$"
+    ],
+    "answer": 3,
+    "explanation": "$(I + N)(I - N) = I - N^2 = I$, so the inverse of $I + N$ is $I - N$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A square matrix $N$ is nilpotent of index 3, meaning $N^3$ is the null matrix but $N^2$ is not. The inverse of $I - N$ is",
+    "options": [
+      "$I + N$",
+      "$I - N + N^2$",
+      "$I + N + N^2$",
+      "$I - N - N^2$"
+    ],
+    "answer": 2,
+    "explanation": "$(I - N)(I + N + N^2) = I - N^3 = I$, so the inverse is $I + N + N^2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Let $f(x) = \\begin{vmatrix} x & 1 & 1 \\\\ 1 & x & 1 \\\\ 1 & 1 & x \\end{vmatrix}$. The slope of the graph of $y = f(x)$ at the point where it crosses the $y$-axis is",
+    "options": [
+      "$-3$",
+      "$0$",
+      "$3$",
+      "$2$"
+    ],
+    "answer": 0,
+    "explanation": "$f(x) = x^3 - 3x + 2$, so $f'(x) = 3x^2 - 3$ and the slope at $x = 0$ is $-3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The area of the region enclosed between the $x$-axis and the curve $y = \\begin{vmatrix} x & 1 \\\\ 4 & x \\end{vmatrix}$ is",
+    "options": [
+      "$\\frac{16}{3}$",
+      "$\\frac{64}{3}$",
+      "$\\frac{8}{3}$",
+      "$\\frac{32}{3}$"
+    ],
+    "answer": 3,
+    "explanation": "The curve is $y = x^2 - 4$, below the axis for $-2 < x < 2$. Area $= \\int_{-2}^{2}(4 - x^2)\\,dx = 16 - \\frac{16}{3} = \\frac{32}{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "As $\\theta$ varies over all real numbers, the set of values of $\\begin{vmatrix} 2 & \\cos\\theta & 1 \\\\ -\\cos\\theta & 2 & \\cos\\theta \\\\ -1 & -\\cos\\theta & 2 \\end{vmatrix}$ is",
+    "options": [
+      "$[6, 14]$",
+      "$[10, 12]$",
+      "$[8, 12]$",
+      "$[10, 14]$"
+    ],
+    "answer": 3,
+    "explanation": "Expanding along the first row gives $2(4 + \\cos^2\\theta) + \\cos^2\\theta + (\\cos^2\\theta + 2) = 10 + 4\\cos^2\\theta$, which runs from 10 to 14."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "If $A$ is a $2 \\times 3$ matrix and $B$ is a $3 \\times 2$ matrix, the order of $(AB)^TA$ is",
+    "options": [
+      "$2 \\times 3$",
+      "$3 \\times 2$",
+      "$3 \\times 3$",
+      "$2 \\times 2$"
+    ],
+    "answer": 0,
+    "explanation": "$AB$ is $2 \\times 2$, so is its transpose, and a $2 \\times 2$ matrix times the $2 \\times 3$ matrix $A$ is $2 \\times 3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Let $S$ be a symmetric matrix and $K$ a skew-symmetric matrix of the same order. Their commutator $SK - KS$ is always",
+    "options": [
+      "symmetric",
+      "skew-symmetric",
+      "the null matrix",
+      "the unit matrix"
+    ],
+    "answer": 0,
+    "explanation": "$(SK - KS)^T = K^TS^T - S^TK^T = (-K)S - S(-K) = SK - KS$, so the commutator is symmetric."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "If $A$ and $B$ are symmetric matrices of the same order, then $AB$ is symmetric exactly when",
+    "options": [
+      "$AB = -BA$",
+      "$AB = BA$",
+      "$A + B = O$",
+      "$|A| = |B|$"
+    ],
+    "answer": 1,
+    "explanation": "$(AB)^T = B^TA^T = BA$, so $AB$ equals its transpose exactly when $AB = BA$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $A = \\operatorname{diag}(a, b, c)$ with $abc \\ne 0$, then $\\operatorname{adj}A$ equals",
+    "options": [
+      "$\\operatorname{diag}\\left(\\frac{1}{a}, \\frac{1}{b}, \\frac{1}{c}\\right)$",
+      "$\\operatorname{diag}(bc, ca, ab)$",
+      "$abc\\,\\operatorname{diag}(a, b, c)$",
+      "$\\operatorname{diag}(a, b, c)$"
+    ],
+    "answer": 1,
+    "explanation": "$\\operatorname{adj}A = |A|A^{-1} = abc\\,\\operatorname{diag}\\left(\\frac{1}{a}, \\frac{1}{b}, \\frac{1}{c}\\right) = \\operatorname{diag}(bc, ca, ab)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For a $3 \\times 3$ matrix $A = [a_{ij}]$ with cofactors $C_{ij}$, the sum $a_{11}C_{21} + a_{12}C_{22} + a_{13}C_{23}$ equals",
+    "options": [
+      "$|A|$",
+      "$0$",
+      "$1$",
+      "$-|A|$"
+    ],
+    "answer": 1,
+    "explanation": "Elements of one row multiplied by the cofactors of a different row give the expansion of a determinant with two equal rows, which is 0."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For the $3 \\times 3$ matrix $A = [a_{ij}]$ with $a_{ij} = i^2 - j^2$, which statement is true?",
+    "options": [
+      "$A$ is symmetric and $|A| = 0$",
+      "$A$ is symmetric and $|A| \\ne 0$",
+      "$A$ is skew-symmetric and $|A| = 0$",
+      "$A$ is skew-symmetric and $|A| \\ne 0$"
+    ],
+    "answer": 2,
+    "explanation": "$a_{ji} = j^2 - i^2 = -a_{ij}$, so $A$ is skew-symmetric, and every skew-symmetric matrix of odd order has determinant 0."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "If $A$ is a real $3 \\times 3$ matrix with $A^TA = 4I$, then $|A|$ is",
+    "options": [
+      "$\\pm 8$",
+      "$\\pm 4$",
+      "$64$",
+      "$\\pm 2$"
+    ],
+    "answer": 0,
+    "explanation": "$|A^TA| = |A|^2 = |4I| = 64$, so $|A| = \\pm 8$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $A$ and $B$ are square matrices of order 3 with $AB = 2I$ and $|B| = 4$, then $|A|$ equals",
+    "options": [
+      "$8$",
+      "$\\frac{1}{2}$",
+      "$2$",
+      "$32$"
+    ],
+    "answer": 2,
+    "explanation": "$|A||B| = |2I| = 8$, so $|A| = \\frac{8}{4} = 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $A = \\begin{pmatrix} a & b \\\\ c & d \\end{pmatrix}$ with $ad - bc = 1$, then $(2A)^{-1}$ equals",
+    "options": [
+      "$2\\begin{pmatrix} d & -b \\\\ -c & a \\end{pmatrix}$",
+      "$\\frac{1}{2}\\begin{pmatrix} a & -b \\\\ -c & d \\end{pmatrix}$",
+      "$\\frac{1}{4}\\begin{pmatrix} d & -b \\\\ -c & a \\end{pmatrix}$",
+      "$\\frac{1}{2}\\begin{pmatrix} d & -b \\\\ -c & a \\end{pmatrix}$"
+    ],
+    "answer": 3,
+    "explanation": "$(2A)^{-1} = \\frac{1}{2}A^{-1}$ and $A^{-1} = \\begin{pmatrix} d & -b \\\\ -c & a \\end{pmatrix}$ because $|A| = 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The real roots of $\\begin{vmatrix} x+1 & 2 & 3 \\\\ 1 & x+2 & 3 \\\\ 1 & 2 & x+3 \\end{vmatrix} = 0$ are",
+    "options": [
+      "$0$ and $6$",
+      "$1$, $2$ and $3$",
+      "$-1$, $-2$ and $-3$",
+      "$0$ and $-6$"
+    ],
+    "answer": 3,
+    "explanation": "Adding all columns to the first takes out $x + 6$; subtracting the first row from the others then leaves $x^2$. The equation is $x^2(x + 6) = 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $A = \\begin{pmatrix} 0 & 1 \\\\ -1 & 0 \\end{pmatrix}$, then $A^{50}$ equals",
+    "options": [
+      "$I$",
+      "$A$",
+      "$-A$",
+      "$-I$"
+    ],
+    "answer": 3,
+    "explanation": "$A^2 = -I$, so $A^{50} = (A^2)^{25} = (-I)^{25} = -I$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "System of Linear Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For real parameters $\\lambda$ and $\\mu$, the three equations $x + y + z = 2$, $x + 2y + 4z = 3$ and $x + 3y + \\lambda z = \\mu$ are inconsistent exactly when",
+    "options": [
+      "$\\lambda \\ne 7,\\ \\mu = 4$",
+      "$\\lambda = 7,\\ \\mu \\ne 4$",
+      "$\\lambda = 7,\\ \\mu = 4$",
+      "$\\lambda = 4,\\ \\mu \\ne 7$"
+    ],
+    "answer": 1,
+    "explanation": "The coefficient determinant is $\\lambda - 7$. With $\\lambda = 7$, subtracting equations gives $y + 3z = 1$ and $y + 3z = \\mu - 3$, which clash unless $\\mu = 4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "System of Linear Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The system $2x + y - z = 1$, $x - y + 2z = 3$, $4x - y + kz = m$ has infinitely many solutions when",
+    "options": [
+      "$k = 7,\\ m = 3$",
+      "$k = 3,\\ m = 7$",
+      "$k = 3,\\ m = 5$",
+      "$k = -3,\\ m = 7$"
+    ],
+    "answer": 1,
+    "explanation": "The determinant is $9 - 3k$, zero at $k = 3$. Then the third left side equals the first plus twice the second, so the right side must be $1 + 2(3) = 7$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "System of Linear Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The system $x + ky - z = 0$, $2x - y + kz = 0$, $x + y + z = 0$ has a non-trivial solution exactly when $k$ is",
+    "options": [
+      "$4$ only",
+      "$-4$ or $1$",
+      "$4$ or $-1$",
+      "$1$ or $4$"
+    ],
+    "answer": 2,
+    "explanation": "The coefficient determinant is $(-1-k) - k(2-k) - 3 = k^2 - 3k - 4 = (k-4)(k+1)$, which is zero at $k = 4$ or $k = -1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "System of Linear Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The system $x + 2y - z = 0$, $3x - y + 2z = 0$, $4x + y + z = 0$ has non-trivial solutions. In every such solution $x : y : z$ equals",
+    "options": [
+      "$3 : -5 : 7$",
+      "$-3 : 5 : -7$",
+      "$3 : -5 : -7$",
+      "$3 : 5 : -7$"
+    ],
+    "answer": 2,
+    "explanation": "The third equation is the sum of the first two. Cross-multiplying the first two gives $x : y : z = (4-1) : (-2-3) : (-1-6) = 3 : -5 : -7$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "System of Linear Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For $a^2 + b^2 \\ne 0$, the solution of $bx + ay = 2ab$ and $ax - by = a^2 - b^2$ is",
+    "options": [
+      "$x = a,\\ y = b$",
+      "$x = b,\\ y = a$",
+      "$x = a + b,\\ y = a - b$",
+      "$x = a,\\ y = -b$"
+    ],
+    "answer": 0,
+    "explanation": "The determinant is $-(a^2+b^2) \\ne 0$, so the solution is unique, and $x = a$, $y = b$ satisfies both: $ba + ab = 2ab$ and $a^2 - b^2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "System of Linear Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In Cramer's rule for three equations in three unknowns, if $\\Delta = 0$ and at least one of $\\Delta_x$, $\\Delta_y$, $\\Delta_z$ is non-zero, the system",
+    "options": [
+      "has a unique solution",
+      "has no solution",
+      "has infinitely many solutions",
+      "has only the trivial solution"
+    ],
+    "answer": 1,
+    "explanation": "With $\\Delta = 0$ the relation $x\\Delta = \\Delta_x$ (or its $y$ or $z$ form) becomes 0 equal to a non-zero number, so the equations are inconsistent."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "System of Linear Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Three straight lines $2x + y = 3$, $x - y = 0$ and $kx + 3y = 8$ are concurrent. The real number $k$ must be",
+    "options": [
+      "$5$",
+      "$3$",
+      "$-5$",
+      "$8$"
+    ],
+    "answer": 0,
+    "explanation": "The first two lines meet at $(1, 1)$. The third passes through it when $k + 3 = 8$, so $k = 5$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "System of Linear Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $A = \\begin{pmatrix} 2 & 1 \\\\ 5 & 3 \\end{pmatrix}$ and $AX = \\begin{pmatrix} 4 \\\\ 11 \\end{pmatrix}$ with $X = \\begin{pmatrix} x \\\\ y \\end{pmatrix}$, then",
+    "options": [
+      "$x = -1,\\ y = 6$",
+      "$x = 1,\\ y = 2$",
+      "$x = 1,\\ y = 3$",
+      "$x = 2,\\ y = 0$"
+    ],
+    "answer": 1,
+    "explanation": "$|A| = 1$ and $A^{-1} = \\begin{pmatrix} 3 & -1 \\\\ -5 & 2 \\end{pmatrix}$, so $X = A^{-1}\\begin{pmatrix} 4 \\\\ 11 \\end{pmatrix} = \\begin{pmatrix} 1 \\\\ 2 \\end{pmatrix}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "System of Linear Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Three pens and two books cost Rs. 130, while two pens and three books cost Rs. 170. The ratio of the price of a book to the price of a pen is",
+    "options": [
+      "$4 : 1$",
+      "$3 : 2$",
+      "$5 : 1$",
+      "$17 : 13$"
+    ],
+    "answer": 2,
+    "explanation": "Adding the equations gives $p + b = 60$ and subtracting gives $b - p = 40$, so $b = 50$, $p = 10$ and the ratio is $5 : 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "System of Linear Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For the system $AX = B$ of three equations in three unknowns, $|A| = 0$ and $(\\operatorname{adj}A)B \\ne O$. Then the system",
+    "options": [
+      "has a unique solution",
+      "has no solution",
+      "has infinitely many solutions",
+      "has exactly two solutions"
+    ],
+    "answer": 1,
+    "explanation": "Multiplying $AX = B$ by $\\operatorname{adj}A$ gives $|A|X = (\\operatorname{adj}A)B$, that is $O = (\\operatorname{adj}A)B \\ne O$, which is impossible."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "System of Linear Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The pair of simultaneous equations $kx + 2y = 3$ and $2x + ky = 3$ is inconsistent (no common solution at all) for which real parameter values?",
+    "options": [
+      "$-2$ only",
+      "$0$",
+      "$2$ only",
+      "$2$ or $-2$"
+    ],
+    "answer": 0,
+    "explanation": "The determinant $k^2 - 4$ vanishes at $k = \\pm 2$. At $k = 2$ both equations are $2x + 2y = 3$ (infinitely many solutions); at $k = -2$ they give $y - x = \\frac{3}{2}$ and $x - y = \\frac{3}{2}$, which clash."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "System of Linear Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The solution of $x + 2y + z = 8$, $2x + 3y + 4z = 20$, $3x - y + 2z = 7$ is in the ratio $x : y : z$ equal to",
+    "options": [
+      "$3 : 2 : 1$",
+      "$2 : 1 : 3$",
+      "$1 : 2 : 3$",
+      "$1 : 3 : 2$"
+    ],
+    "answer": 2,
+    "explanation": "Elimination gives $x = 1$, $y = 2$, $z = 3$; check: $1 + 4 + 3 = 8$, $2 + 6 + 12 = 20$, $3 - 2 + 6 = 7$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "System of Linear Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For distinct $a$, $b$, $c$, the system $x + y + z = 1$, $ax + by + cz = d$, $a^2x + b^2y + c^2z = d^2$ gives $x$ equal to",
+    "options": [
+      "$\\frac{(d-a)(d-c)}{(b-a)(b-c)}$",
+      "$\\frac{(d-b)(d-c)}{(a-b)(a-c)}$",
+      "$\\frac{(d-b)(d-c)}{(a-b)(c-a)}$",
+      "$\\frac{(d-a)(d-b)}{(a-c)(b-c)}$"
+    ],
+    "answer": 1,
+    "explanation": "Both $\\Delta$ and $\\Delta_x$ are Vandermonde determinants: $\\Delta_x$ is $\\Delta$ with $a$ replaced by $d$. Their ratio is $\\frac{(d-b)(d-c)}{(a-b)(a-c)}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "System of Linear Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "All solutions of $x + 2y = 3$ and $2x + 4y = 6$ can be written, with $t$ any real number, as",
+    "options": [
+      "$x = t,\\ y = 3 - 2t$",
+      "$x = 1,\\ y = 1$",
+      "$x = 3 - 2t,\\ y = t$",
+      "$x = 3 + 2t,\\ y = t$"
+    ],
+    "answer": 2,
+    "explanation": "The second equation is twice the first, so only $x + 2y = 3$ remains; taking $y = t$ gives $x = 3 - 2t$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "System of Linear Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The lines $y = x$, $y = 2x$ and $x + y = 6$ enclose a triangle whose area is",
+    "options": [
+      "$2$",
+      "$4$",
+      "$3$",
+      "$6$"
+    ],
+    "answer": 2,
+    "explanation": "Solving in pairs gives vertices $(0, 0)$, $(3, 3)$ and $(2, 4)$. Area $= \\frac{1}{2}|3 \\cdot 4 - 3 \\cdot 2| = 3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "System of Linear Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Three unknowns are known only through their pairwise sums: $x + y = a$, $y + z = b$ and $z + x = c$. Solving gives the first unknown $x$ as",
+    "options": [
+      "$\\frac{a + b + c}{2}$",
+      "$\\frac{a + b - c}{2}$",
+      "$\\frac{a - b + c}{2}$",
+      "$\\frac{b + c - a}{2}$"
+    ],
+    "answer": 2,
+    "explanation": "Adding all three gives $x + y + z = \\frac{a+b+c}{2}$; subtracting $y + z = b$ leaves $x = \\frac{a - b + c}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "System of Linear Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Let $a + b + c = 0$ with $a$, $b$, $c$ not all zero. The system $ax + by + cz = 0$, $bx + cy + az = 0$, $cx + ay + bz = 0$ has non-trivial solutions with $x : y : z$ equal to",
+    "options": [
+      "$bc : ca : ab$",
+      "$1 : -1 : 1$",
+      "$1 : 1 : 1$",
+      "$a : b : c$"
+    ],
+    "answer": 2,
+    "explanation": "Putting $x = y = z$ turns each equation into $(a+b+c)x = 0$, which holds. The determinant is $3abc - a^3 - b^3 - c^3 = 0$, and the solutions form a single line through $(1, 1, 1)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "System of Linear Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The equations $4x - 6y = 10$ and $kx + 9y = -15$ describe the same straight line. Then $k$ is",
+    "options": [
+      "$9$",
+      "$6$",
+      "$-6$",
+      "$-4$"
+    ],
+    "answer": 2,
+    "explanation": "The second equation must be $-\\frac{3}{2}$ times the first, since $9 = -\\frac{3}{2}(-6)$ and $-15 = -\\frac{3}{2}(10)$. So $k = -\\frac{3}{2}(4) = -6$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "System of Linear Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The system $x + y + z = 1$, $x + ay + z = 1$, $x + y + bz = 1$ has a unique solution exactly when",
+    "options": [
+      "$a \\ne 1$ or $b \\ne 1$",
+      "$ab \\ne 1$",
+      "$a \\ne 1$ and $b \\ne 1$",
+      "$a + b \\ne 2$"
+    ],
+    "answer": 2,
+    "explanation": "The coefficient determinant is $ab - a - b + 1 = (a-1)(b-1)$, which is non-zero only when both $a \\ne 1$ and $b \\ne 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "System of Linear Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The solution of $2x - y = a$, $x + 3y = b$ has $x$ equal to",
+    "options": [
+      "$\\frac{2b - a}{7}$",
+      "$\\frac{3a - b}{7}$",
+      "$\\frac{a + 3b}{7}$",
+      "$\\frac{3a + b}{7}$"
+    ],
+    "answer": 3,
+    "explanation": "$\\Delta = 6 + 1 = 7$ and $\\Delta_x = 3a + b$, so $x = \\frac{3a + b}{7}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "System of Linear Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A sum of Rs. 9000 is split between two schemes paying 6% and 8% simple interest a year, and the yearly interest is Rs. 620. The ratio of the amount at 6% to the amount at 8% is",
+    "options": [
+      "$3 : 2$",
+      "$2 : 3$",
+      "$5 : 4$",
+      "$4 : 5$"
+    ],
+    "answer": 2,
+    "explanation": "$x + y = 9000$ and $6x + 8y = 62000$ give $2y = 8000$, so $y = 4000$, $x = 5000$ and the ratio is $5 : 4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "System of Linear Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A quadratic graph $y = ax^2 + bx + c$ is fitted through the three points $(1, 2)$, $(2, 5)$ and $(-1, 2)$ by solving for its coefficients. The gradient of its tangent where $x = 3$ is",
+    "options": [
+      "$7$",
+      "$10$",
+      "$3$",
+      "$6$"
+    ],
+    "answer": 3,
+    "explanation": "The equations $a + b + c = 2$, $4a + 2b + c = 5$, $a - b + c = 2$ give $b = 0$, $a = 1$, $c = 1$. So $y = x^2 + 1$ and $y' = 2x = 6$ at $x = 3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Linear Programming",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "On the quadrilateral cut from the first quadrant by the lines $x + y = 4$ and $x + 3y = 6$, keeping the side towards the origin, the largest value of the profit function $3x + 2y$ is",
+    "options": [
+      "$10$",
+      "$12$",
+      "$11$",
+      "$4$"
+    ],
+    "answer": 1,
+    "explanation": "The corners are $(0, 0)$, $(4, 0)$, $(3, 1)$, $(0, 2)$ with $Z = 0, 12, 11, 4$. The largest is 12."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Linear Programming",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The feasible region $x + 2y \\le 8$, $3x + y \\le 9$, $x \\ge 0$, $y \\ge 0$ has corners $(0,0)$, $(3,0)$, $(2,3)$ and $(0,4)$. If $Z = px + qy$ ($p, q > 0$) is maximum at every point of the edge from $(2, 3)$ to $(0, 4)$, then $p : q$ is",
+    "options": [
+      "$1 : 3$",
+      "$1 : 2$",
+      "$3 : 1$",
+      "$2 : 1$"
+    ],
+    "answer": 1,
+    "explanation": "$Z$ must take equal values at $(2, 3)$ and $(0, 4)$: $2p + 3q = 4q$, so $2p = q$ and $p : q = 1 : 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Linear Programming",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "An objective function $Z = ax + by$ with $a, b > 0$ reaches its maximum all along the edge of a feasible region joining $(0, 5)$ and $(3, 3)$. Then $a : b$ equals",
+    "options": [
+      "$5 : 3$",
+      "$2 : 3$",
+      "$2 : 5$",
+      "$3 : 2$"
+    ],
+    "answer": 1,
+    "explanation": "The edge has slope $\\frac{3-5}{3-0} = -\\frac{2}{3}$, and the lines $Z = $ constant have slope $-\\frac{a}{b}$. These must match, so $a : b = 2 : 3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Linear Programming",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The minimum of $Z = 2x + 5y$ subject to $x + y \\ge 6$, $x + 3y \\ge 10$, $x \\ge 0$, $y \\ge 0$ is",
+    "options": [
+      "$20$",
+      "$12$",
+      "$18$",
+      "$30$"
+    ],
+    "answer": 2,
+    "explanation": "The corners are $(10, 0)$, $(4, 2)$ and $(0, 6)$ with $Z = 20, 18, 30$. Since the coefficients are positive the minimum exists and is 18."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Linear Programming",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The points in the first quadrant obeying $x \\le 3$, $y \\le 4$ and $x + y \\le 5$ fill a pentagon. Its area in square units is",
+    "options": [
+      "$12$",
+      "$8$",
+      "$10$",
+      "$12.5$"
+    ],
+    "answer": 2,
+    "explanation": "The rectangle $0 \\le x \\le 3$, $0 \\le y \\le 4$ has area 12; the line $x + y = 5$ cuts off the triangle with corners $(1, 4)$, $(3, 4)$, $(3, 2)$ of area 2. So the area is 10."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Linear Programming",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The maximum of $Z = x + 3y$ over the region $2x + y \\ge 4$, $x + y \\le 6$, $x \\ge 0$, $y \\ge 0$ is",
+    "options": [
+      "$18$",
+      "$14$",
+      "$12$",
+      "$6$"
+    ],
+    "answer": 0,
+    "explanation": "The corners are $(2, 0)$, $(6, 0)$, $(0, 6)$ and $(0, 4)$ with $Z = 2, 6, 18, 12$. The largest is 18."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Linear Programming",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For $Z = x + y$ subject to $x - y \\le 1$, $-x + y \\le 2$, $x \\ge 0$, $y \\ge 0$, which statement is true?",
+    "options": [
+      "The feasible region is empty",
+      "$Z$ has no maximum value",
+      "The maximum of $Z$ is 1",
+      "The maximum of $Z$ is 3"
+    ],
+    "answer": 1,
+    "explanation": "Every point $(t, t)$ with $t \\ge 0$ satisfies all the constraints and gives $Z = 2t$, which grows without bound."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Linear Programming",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A linear programme in the first quadrant demands both $x + y \\le 2$ and $x + y \\ge 5$. The set of points meeting every demand is",
+    "options": [
+      "empty",
+      "a triangle",
+      "unbounded",
+      "a quadrilateral"
+    ],
+    "answer": 0,
+    "explanation": "No point can have $x + y$ both at most 2 and at least 5."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Linear Programming",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The maximum of $Z = ax + by$ over a feasible region is attained at both $(2, 4)$ and $(5, 1)$. Then",
+    "options": [
+      "$a = -b$",
+      "$2a = b$",
+      "$a = 2b$",
+      "$a = b$"
+    ],
+    "answer": 3,
+    "explanation": "$Z$ is equal at the two points: $2a + 4b = 5a + b$, so $3b = 3a$ and $a = b$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Linear Programming",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Product A needs 2 hours on machine I and 1 hour on machine II; product B needs 1 hour on machine I and 3 hours on machine II. Machine I is free for 40 hours and machine II for 45 hours. The profit is Rs. 30 on A and Rs. 40 on B. The maximum profit is",
+    "options": [
+      "Rs. 600",
+      "Rs. 900",
+      "Rs. 850",
+      "Rs. 700"
+    ],
+    "answer": 2,
+    "explanation": "With $2x + y \\le 40$ and $x + 3y \\le 45$, the corners $(20, 0)$, $(15, 10)$, $(0, 15)$ give Rs. 600, 850 and 600. The best is Rs. 850."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Linear Programming",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A farmer mixes two feeds. A kilogram of feed P costs Rs. 6 and supplies 3 units of protein and 1 unit of fat; a kilogram of feed Q costs Rs. 4 and supplies 1 unit of protein and 2 units of fat. The herd needs at least 9 units of protein and 8 units of fat daily. The cheapest daily mix costs",
+    "options": [
+      "Rs. 30",
+      "Rs. 24",
+      "Rs. 36",
+      "Rs. 48"
+    ],
+    "answer": 1,
+    "explanation": "Minimise $6x + 4y$ with $3x + y \\ge 9$ (protein) and $x + 2y \\ge 8$ (fat). The corners $(0, 9)$, $(2, 3)$, $(8, 0)$ cost Rs. 36, 24 and 48, so the least is Rs. 24."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Linear Programming",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A bounded feasible region has corners $(0, 0)$, $(5, 0)$, $(3, 4)$ and $(0, 5)$. For $Z = 3x - 2y$, the maximum minus the minimum is",
+    "options": [
+      "$5$",
+      "$11$",
+      "$15$",
+      "$25$"
+    ],
+    "answer": 3,
+    "explanation": "$Z$ at the corners is $0, 15, 1, -10$. The maximum 15 minus the minimum $-10$ is 25."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Linear Programming",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The line $3x + 4y = 12$ cuts the axes at $A$ and $B$. The area of triangle $OAB$, which is the region $3x + 4y \\le 12$, $x \\ge 0$, $y \\ge 0$, is",
+    "options": [
+      "$12$",
+      "$3$",
+      "$6$",
+      "$7$"
+    ],
+    "answer": 2,
+    "explanation": "$A = (4, 0)$ and $B = (0, 3)$, so the area is $\\frac{1}{2} \\times 4 \\times 3 = 6$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Linear Programming",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The half-plane $2x - 3y \\ge 6$ is",
+    "options": [
+      "the side of the line $2x - 3y = 6$ containing the origin",
+      "the whole plane",
+      "the side of the line $2x - 3y = 6$ away from the origin",
+      "the line $2x - 3y = 6$ only"
+    ],
+    "answer": 2,
+    "explanation": "At the origin $2(0) - 3(0) = 0$, which is not at least 6, so the origin is not in the half-plane."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Linear Programming",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For positive $a$ and $b$, the maximum of $Z = x + y$ subject to $\\frac{x}{a} + \\frac{y}{b} \\le 1$, $x \\ge 0$, $y \\ge 0$ is",
+    "options": [
+      "$a + b$",
+      "the smaller of $a$ and $b$",
+      "$\\frac{ab}{a+b}$",
+      "the larger of $a$ and $b$"
+    ],
+    "answer": 3,
+    "explanation": "The region is the triangle with corners $(0, 0)$, $(a, 0)$, $(0, b)$, where $Z = 0, a, b$. The maximum is the larger of $a$ and $b$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Linear Programming",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For $k > 0$, the feasible region is the triangle with corners $(0, 0)$, $(k, 0)$ and $(0, 2k)$. The maximum of $Z = 3x + y$ is",
+    "options": [
+      "$3k$",
+      "$2k$",
+      "$5k$",
+      "$4k$"
+    ],
+    "answer": 0,
+    "explanation": "$Z$ at the corners is $0$, $3k$ and $2k$, so the maximum is $3k$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Linear Programming",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A shop sells $x$ kettles and $y$ irons with profit $5x + 4y$ hundred rupees, under the limits $x + y \\le 7$ and $2x + y \\le 10$. At the most profitable plan, kettles and irons are sold in the ratio",
+    "options": [
+      "$3 : 4$",
+      "$2 : 5$",
+      "$1 : 1$",
+      "$4 : 3$"
+    ],
+    "answer": 0,
+    "explanation": "The corners are $(5, 0)$, $(3, 4)$, $(0, 7)$ with $Z = 25, 31, 28$. The maximum is at $(3, 4)$, so $x : y = 3 : 4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Linear Programming",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Inside the rectangle $0 \\le x \\le 4$, $0 \\le y \\le 3$, the points lying on or below the line $y = x$ form a region whose area is",
+    "options": [
+      "$7.5$",
+      "$6$",
+      "$8$",
+      "$4.5$"
+    ],
+    "answer": 0,
+    "explanation": "The rectangle has area 12. The part with $y > x$ is the triangle with corners $(0, 0)$, $(0, 3)$, $(3, 3)$ of area 4.5, so $12 - 4.5 = 7.5$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Linear Programming",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In the constraints $x + y \\le 10$, $x \\le 4$, $y \\le 5$, $x \\ge 0$, $y \\ge 0$, the constraint that does not change the feasible region is",
+    "options": [
+      "$x + y \\le 10$",
+      "$y \\ge 0$",
+      "$y \\le 5$",
+      "$x \\le 4$"
+    ],
+    "answer": 0,
+    "explanation": "The other constraints already force $x + y \\le 4 + 5 = 9$, so $x + y \\le 10$ is redundant."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Linear Programming",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Over the region $x + y \\ge 2$, $x \\ge 0$, $y \\ge 0$, the function $Z = 3x + 2y$ has",
+    "options": [
+      "maximum 4 and no minimum",
+      "minimum 6 and no maximum",
+      "maximum 6 and minimum 4",
+      "minimum 4 and no maximum"
+    ],
+    "answer": 3,
+    "explanation": "The region is unbounded with corners $(2, 0)$ and $(0, 2)$ where $Z = 6$ and $4$. $Z$ grows without limit, so there is a minimum 4 but no maximum."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Linear Programming",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A feasible region has corners $(0, 0)$, $(6, 0)$, $(4, 3)$ and $(0, 5)$. The maximum of $Z = x + ky$ occurs at $(4, 3)$ only when",
+    "options": [
+      "$k > \\frac{2}{3}$",
+      "$\\frac{1}{2} < k < 2$",
+      "$k < 2$",
+      "$\\frac{2}{3} < k < 2$"
+    ],
+    "answer": 3,
+    "explanation": "We need $4 + 3k > 6$ (so $k > \\frac{2}{3}$) and $4 + 3k > 5k$ (so $k < 2$)."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Linear Programming",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A table needs 3 hours of carpentry and 1 hour of painting; a chair needs 1 hour of carpentry and 2 hours of painting. At most 30 hours of carpentry and 20 hours of painting are available. With $x$ tables and $y$ chairs, the constraints are",
+    "options": [
+      "$3x + y \\le 30$, $x + 2y \\le 20$",
+      "$x + 3y \\le 30$, $2x + y \\le 20$",
+      "$3x + y \\le 20$, $x + 2y \\le 30$",
+      "$3x + 2y \\le 30$, $x + y \\le 20$"
+    ],
+    "answer": 0,
+    "explanation": "Carpentry used is $3x + y$ hours and painting used is $x + 2y$ hours, limited to 30 and 20."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Linear Programming",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The corner of the region $x + 2y \\le 10$, $3x + y \\le 15$, $x \\ge 0$, $y \\ge 0$ that lies on neither axis is",
+    "options": [
+      "$(3, 4)$",
+      "$(4, 3)$",
+      "$(5, 0)$",
+      "$(2, 4)$"
+    ],
+    "answer": 1,
+    "explanation": "Solving $x + 2y = 10$ and $3x + y = 15$: $x = 10 - 2y$ gives $30 - 5y = 15$, so $y = 3$, $x = 4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Linear Programming",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Over a bounded feasible region in the first quadrant that contains the origin, the maximum of $Z = -2x - 5y$ is",
+    "options": [
+      "reached at the corner farthest from the origin",
+      "not defined",
+      "$0$, at the origin",
+      "$-7$, at $(1, 1)$"
+    ],
+    "answer": 2,
+    "explanation": "For $x, y \\ge 0$, $Z = -2x - 5y \\le 0$, and $Z = 0$ at the origin, so the maximum is 0 there."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Linear Programming",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The maximum of $Z = x + 2y$ over the region $x + y \\le 6$, $y \\le x$, $y \\ge 0$ is",
+    "options": [
+      "$8$",
+      "$9$",
+      "$6$",
+      "$12$"
+    ],
+    "answer": 1,
+    "explanation": "The corners are $(0, 0)$, $(6, 0)$ and $(3, 3)$ with $Z = 0, 6, 9$, so the maximum is 9."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Linear Programming",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A feasible region has corners $(0, 2)$, $(3, 0)$, $(6, 0)$, $(6, 8)$ and $(0, 5)$. The minimum of $Z = 4x + 6y$ occurs",
+    "options": [
+      "at $(3, 0)$ only",
+      "at $(6, 8)$",
+      "at every point of the segment joining $(0, 2)$ and $(3, 0)$",
+      "at $(0, 2)$ only"
+    ],
+    "answer": 2,
+    "explanation": "$Z$ at the corners is $12, 12, 24, 72, 30$. The least value 12 occurs at both $(0, 2)$ and $(3, 0)$, hence at every point of the edge joining them."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Linear Programming",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For positive $a$, $b$, $c$ with $c > a$, $c > b$ and $c < a + b$, the maximum of $Z = x + y$ subject to $x \\le a$, $y \\le b$, $x + y \\le c$, $x \\ge 0$, $y \\ge 0$ is",
+    "options": [
+      "$c$",
+      "$a + b$",
+      "$a + b - c$",
+      "the larger of $a$ and $b$"
+    ],
+    "answer": 0,
+    "explanation": "$Z = x + y$ can never exceed $c$, and the point $(a, c - a)$ is feasible because $0 < c - a < b$, so $Z = c$ is reached."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "System of Linear Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For $0 < \\theta < \\pi$, the system $(\\sin\\theta)x + y + z = 0$, $x + (\\sin\\theta)y + z = 0$, $x + y + (\\sin\\theta)z = 0$ has a non-trivial solution when $\\theta$ equals",
+    "options": [
+      "$\\frac{\\pi}{6}$",
+      "$\\frac{\\pi}{3}$",
+      "$\\frac{\\pi}{2}$",
+      "$\\frac{5\\pi}{6}$"
+    ],
+    "answer": 2,
+    "explanation": "With $s = \\sin\\theta$ the determinant is $(s + 2)(s - 1)^2$. Since $s = -2$ is impossible, $\\sin\\theta = 1$, so $\\theta = \\frac{\\pi}{2}$."
+  }
+]

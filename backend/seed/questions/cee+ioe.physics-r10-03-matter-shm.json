@@ -1,0 +1,1442 @@
+[
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which statement about the acceleration of a particle moving in simple harmonic motion is correct?",
+    "options": [
+      "The acceleration always points towards the mean position and is proportional to the distance from it.",
+      "The acceleration keeps a constant size and only reverses its direction at the extreme points.",
+      "The acceleration always points in the same direction as the velocity.",
+      "The acceleration is greatest at the mean position, where the speed is greatest."
+    ],
+    "answer": 0,
+    "explanation": "In SHM $a = -\\omega^2 x$: the size grows with the displacement and the minus sign keeps it pointing to the mean position. It is zero at the mean position and largest at the extremes."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which statement about the energy of an undamped simple harmonic oscillator is correct?",
+    "options": [
+      "The kinetic energy is the same at every point of the path.",
+      "Doubling the amplitude doubles the total energy.",
+      "The total mechanical energy stays constant while kinetic and potential energy keep changing into each other.",
+      "The potential energy is greatest when the body passes through the mean position."
+    ],
+    "answer": 2,
+    "explanation": "With no damping $E = \\frac{1}{2}kA^2$ stays fixed, shared between kinetic and potential energy. Since $E \\propto A^2$, doubling the amplitude makes the energy four times as large."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about a simple pendulum making small swings is correct?",
+    "options": [
+      "Its period stays the same when it is taken to the Moon.",
+      "Making the bob heavier makes the pendulum swing faster.",
+      "Doubling its length doubles its period.",
+      "Its period does not depend on the mass of the bob."
+    ],
+    "answer": 3,
+    "explanation": "$T = 2\\pi\\sqrt{\\frac{l}{g}}$ has no mass in it. Doubling $l$ multiplies $T$ by $\\sqrt{2}$, and the smaller $g$ on the Moon makes $T$ longer."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A block on a light spring oscillates on a smooth horizontal table. Which statement about it is NOT correct?",
+    "options": [
+      "Taking the system to the Moon would lengthen its period, because gravity there is weaker.",
+      "Its period would be the same if it oscillated vertically, hanging from the same spring.",
+      "Its period does not depend on the amplitude of oscillation.",
+      "Making the mass four times as large doubles the period."
+    ],
+    "answer": 0,
+    "explanation": "$T = 2\\pi\\sqrt{\\frac{m}{k}}$ contains no $g$, so the period is the same on the Moon and the same for vertical oscillation. The other three statements follow directly from this formula."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about the phases of displacement, velocity and acceleration in simple harmonic motion is correct?",
+    "options": [
+      "The acceleration and the displacement are in phase.",
+      "The velocity leads the displacement by a quarter of a cycle, $\\frac{\\pi}{2}$ rad.",
+      "The acceleration leads the velocity by $\\pi$ rad.",
+      "The velocity and the displacement are in phase."
+    ],
+    "answer": 1,
+    "explanation": "With $x = A\\sin\\omega t$, $v = A\\omega\\cos\\omega t$ leads $x$ by $\\frac{\\pi}{2}$, and $a = -\\omega^2 x$ is $\\pi$ out of phase with $x$, so it leads $v$ by only $\\frac{\\pi}{2}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A particle moves in simple harmonic motion with amplitude 5 cm and angular frequency 4 rad/s. Which statement about it is correct?",
+    "options": [
+      "Its greatest acceleration is 20 cm/s².",
+      "At 3 cm from the mean position its speed is 16 cm/s.",
+      "At 3 cm from the mean position its speed is 12 cm/s.",
+      "Its greatest speed is 80 cm/s."
+    ],
+    "answer": 1,
+    "explanation": "$v = \\omega\\sqrt{A^2 - x^2} = 4\\sqrt{25 - 9} = 16$ cm/s. The greatest speed is $\\omega A = 20$ cm/s and the greatest acceleration is $\\omega^2 A = 80$ cm/s²."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about a particle in simple harmonic motion of amplitude $A$ is correct?",
+    "options": [
+      "Its kinetic and potential energies are equal at a displacement of $\\frac{A}{\\sqrt{2}}$.",
+      "Its kinetic and potential energies are equal at a displacement of $\\frac{A}{2}$.",
+      "At a displacement of $\\frac{A}{2}$ its speed is half its greatest speed.",
+      "At a displacement of $\\frac{A}{2}$ its kinetic energy is half its total energy."
+    ],
+    "answer": 0,
+    "explanation": "Potential energy is $\\frac{x^2}{A^2}$ of the total, so it equals the kinetic energy when $x^2 = \\frac{A^2}{2}$. At $x = \\frac{A}{2}$ the kinetic energy is $\\frac{3}{4}$ of the total and the speed is $\\frac{\\sqrt{3}}{2}$ of the greatest."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two identical springs, each of spring constant $k$, are used to hang the same mass $m$. Which statement is correct?",
+    "options": [
+      "With the springs in series, the period is half the period with one spring.",
+      "With the springs in parallel, the period is $\\frac{1}{\\sqrt{2}}$ times the period with one spring.",
+      "With the springs in parallel, the combined spring constant is $\\frac{k}{2}$.",
+      "Whether in series or in parallel, the period is the same as with one spring, because the mass is unchanged."
+    ],
+    "answer": 1,
+    "explanation": "In parallel the constant is $2k$, so $T = 2\\pi\\sqrt{\\frac{m}{2k}}$ is $\\frac{1}{\\sqrt{2}}$ of the single-spring value. In series the constant is $\\frac{k}{2}$ and the period becomes $\\sqrt{2}$ times as long."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which statement about periodic and simple harmonic motion is correct?",
+    "options": [
+      "The projection of uniform circular motion onto a diameter of the circle is simple harmonic.",
+      "Every periodic motion is simple harmonic.",
+      "The spinning of the Earth about its axis is a simple harmonic motion.",
+      "A ball bouncing elastically up and down on a hard floor moves in simple harmonic motion."
+    ],
+    "answer": 0,
+    "explanation": "The foot of the perpendicular from a point in uniform circular motion has $x = r\\cos\\omega t$, which is SHM. A bouncing ball and the spinning Earth are periodic, but their restoring force is not proportional to a displacement."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A simple pendulum hangs inside a lift. Which statement about its period is correct?",
+    "options": [
+      "It becomes shorter when the lift accelerates upwards.",
+      "It becomes shorter when the lift accelerates downwards.",
+      "It becomes shorter when the lift moves upwards at a steady speed.",
+      "It becomes very small when the lift falls freely, so the pendulum swings very fast."
+    ],
+    "answer": 0,
+    "explanation": "The period is $2\\pi\\sqrt{\\frac{l}{g_{\\text{eff}}}}$. Upward acceleration raises $g_{\\text{eff}}$ to $g + a$, steady motion leaves it at $g$, and in free fall $g_{\\text{eff}} = 0$, so the pendulum does not swing at all."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The displacement of a particle is $x = 0.04\\sin(10\\pi t + \\frac{\\pi}{6})$ m, with $t$ in seconds. Which statement about it is correct?",
+    "options": [
+      "Its greatest speed is 0.4 m/s.",
+      "At t = 0 it is at an extreme position.",
+      "Its frequency is 5 Hz and its greatest speed is about 1.26 m/s.",
+      "Its frequency is 10 Hz and its period is 0.1 s."
+    ],
+    "answer": 2,
+    "explanation": "$\\omega = 10\\pi$ rad/s gives $f = \\frac{\\omega}{2\\pi} = 5$ Hz, and $v_{max} = A\\omega = 0.04 \\times 10\\pi \\approx 1.26$ m/s. At $t = 0$, $x = 0.04\\sin\\frac{\\pi}{6} = 0.02$ m, only half the amplitude."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about damped oscillations is correct?",
+    "options": [
+      "The amplitude falls with time because energy is lost to the surroundings, for example against air resistance.",
+      "Damping makes the frequency rise steadily until the motion stops.",
+      "A damped oscillator keeps a constant amplitude but slowly loses speed.",
+      "Damping happens because the restoring force of the spring grows weaker with time."
+    ],
+    "answer": 0,
+    "explanation": "Damping forces such as friction and air drag take energy out of the oscillator, so its amplitude decays. The spring itself is unchanged, and light damping only slightly lowers the frequency."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about forced oscillations and resonance is correct?",
+    "options": [
+      "Resonance occurs when the driving frequency equals the natural frequency, and the amplitude is then greatest.",
+      "Heavier damping makes the resonance peak taller and sharper.",
+      "A forced oscillator always vibrates at its own natural frequency, not at the frequency of the driver.",
+      "Resonance can happen in mechanical systems but never in electrical circuits."
+    ],
+    "answer": 0,
+    "explanation": "Once steady, a forced oscillator follows the driver's frequency, and its amplitude peaks when that matches the natural frequency. Heavier damping flattens the peak, and tuned LC circuits are an electrical example of resonance."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A 0.5 kg block on a spring of constant 200 N/m oscillates on a smooth floor with an amplitude of 0.1 m. Which statement about it is correct?",
+    "options": [
+      "Its greatest acceleration is 2 m/s², reached at the mean position.",
+      "Its total energy is 10 J and its greatest speed is 20 m/s.",
+      "Its period is 0.05 s and its frequency is 20 Hz.",
+      "Its total energy is 1 J and its greatest speed is 2 m/s."
+    ],
+    "answer": 3,
+    "explanation": "$E = \\frac{1}{2}kA^2 = \\frac{1}{2} \\times 200 \\times 0.01 = 1$ J. $\\omega = \\sqrt{\\frac{200}{0.5}} = 20$ rad/s, so $v_{max} = \\omega A = 2$ m/s, $T = \\frac{2\\pi}{20} \\approx 0.31$ s and $a_{max} = \\omega^2 A = 40$ m/s² at the extremes."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which statement about a seconds pendulum is correct?",
+    "options": [
+      "Its length is about 0.25 m at the Earth's surface.",
+      "Its period is 1 s.",
+      "Its length is exactly the same at every place on the Earth.",
+      "Its period is 2 s, so it takes 1 s to swing from one extreme to the other."
+    ],
+    "answer": 3,
+    "explanation": "A seconds pendulum beats once a second, so its period is 2 s. Its length $l = \\frac{gT^2}{4\\pi^2} \\approx 0.99$ m varies with $g$ from place to place."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about the graphs of energy against displacement for a body in simple harmonic motion is correct?",
+    "options": [
+      "The kinetic energy graph is a straight line.",
+      "The potential energy graph is a straight line through the origin.",
+      "The potential energy graph is a parabola with its lowest point at the mean position.",
+      "The total energy graph is a parabola."
+    ],
+    "answer": 2,
+    "explanation": "$U = \\frac{1}{2}kx^2$ is a parabola opening upwards with its minimum at $x = 0$, and $K = \\frac{1}{2}k(A^2 - x^2)$ is an inverted parabola. Their sum is constant, a horizontal line."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A clock-maker lets out the thread of a simple pendulum until it is 44% longer than before. Which statement about the effect on its time of swing is correct?",
+    "options": [
+      "Each oscillation now takes 20% less time, because the bob gathers more speed.",
+      "Each oscillation now takes 20% longer.",
+      "Each oscillation now takes 44% longer.",
+      "Each oscillation now takes about 107% longer."
+    ],
+    "answer": 1,
+    "explanation": "$T \\propto \\sqrt{l}$, so the new period is $\\sqrt{1.44} = 1.2$ times the old one, an increase of 20%."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For a body moving in simple harmonic motion, which statement is NOT correct?",
+    "options": [
+      "Its speed is greatest as it passes through the mean position.",
+      "At the extreme positions both its velocity and its acceleration are zero.",
+      "At the mean position the net force on it is zero.",
+      "At the extreme positions its kinetic energy is zero."
+    ],
+    "answer": 1,
+    "explanation": "At an extreme the velocity is zero but the acceleration $\\omega^2 A$ is at its largest, so that statement is wrong. The other three are true."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A particle moves in simple harmonic motion with a period of 12 s. Which statement about it is correct?",
+    "options": [
+      "It takes 1.5 s to move from the mean position to half the amplitude.",
+      "It takes 1.5 s to move from half the amplitude to the extreme position.",
+      "It takes 1 s to move from the mean position to half the amplitude.",
+      "It takes 3 s to go from one extreme position to the other."
+    ],
+    "answer": 2,
+    "explanation": "From $x = A\\sin\\frac{2\\pi t}{T}$, $x = \\frac{A}{2}$ when $\\frac{2\\pi t}{T} = \\frac{\\pi}{6}$, so $t = \\frac{T}{12} = 1$ s. The rest of the quarter cycle, from $\\frac{A}{2}$ to $A$, takes $3 - 1 = 2$ s, and extreme to extreme takes 6 s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A straight tunnel is bored through the centre of the Earth, taken as a uniform airless sphere, and a stone is dropped into it. Which statement is correct?",
+    "options": [
+      "The stone speeds up all the way and shoots out of the far end at high speed.",
+      "The stone's acceleration is greatest at the centre of the Earth.",
+      "The stone stops for good at the centre of the Earth, where gravity is zero.",
+      "The stone moves to and fro in simple harmonic motion with a period of about 84 minutes."
+    ],
+    "answer": 3,
+    "explanation": "Inside a uniform Earth $g' = g\\frac{r}{R}$, a pull towards the centre proportional to the distance, so the motion is SHM with $T = 2\\pi\\sqrt{\\frac{R}{g}} \\approx 84$ min. The stone passes the centre at top speed with zero acceleration."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which statement about period, frequency and angular frequency in simple harmonic motion is correct?",
+    "options": [
+      "The angular frequency equals $2\\pi$ times the frequency.",
+      "The frequency is the time taken for one complete oscillation.",
+      "The angular frequency is measured in hertz and counts the oscillations made per second.",
+      "The period equals $2\\pi$ times the frequency."
+    ],
+    "answer": 0,
+    "explanation": "$\\omega = 2\\pi f$ in rad/s, while $T = \\frac{1}{f}$ is the time for one oscillation and $f$ is the number of oscillations per second."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A pendulum clock with a metal rod keeps correct time at sea level on a mild day. Which statement is correct?",
+    "options": [
+      "Taken up a high mountain, the clock runs fast because the air is thinner.",
+      "Its timekeeping does not depend on temperature, because the period does not depend on the mass of the bob.",
+      "On a hot day the rod lengthens and the clock runs slow.",
+      "On a cold day the clock runs slow."
+    ],
+    "answer": 2,
+    "explanation": "$T = 2\\pi\\sqrt{\\frac{l}{g}}$: heat lengthens the rod, so each swing takes longer and the clock loses time. On a mountain $g$ is smaller, which also makes it run slow, and cold makes it run fast."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Springs of constants 100 N/m and 300 N/m are used to hold a 1 kg block that oscillates on a smooth floor. Which statement is correct?",
+    "options": [
+      "Joined in series, they give a period of about 0.31 s.",
+      "Joined in parallel, they give a period of about 0.63 s.",
+      "Joined in series, they give a period of about 0.73 s.",
+      "Joined in parallel, they give a period of about 0.73 s."
+    ],
+    "answer": 2,
+    "explanation": "In series $k = \\frac{100 \\times 300}{400} = 75$ N/m, so $T = 2\\pi\\sqrt{\\frac{1}{75}} \\approx 0.73$ s. In parallel $k = 400$ N/m and $T = 2\\pi\\sqrt{\\frac{1}{400}} \\approx 0.31$ s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A particle moves with displacement $x = A\\cos\\omega t$. Which statement about it is correct?",
+    "options": [
+      "Its velocity is $A\\omega\\cos\\omega t$.",
+      "At $t = 0$ it is passing through the mean position at its greatest speed.",
+      "Its acceleration is $\\omega^2 x$, pointing away from the mean position.",
+      "At $t = 0$ it is at an extreme position and momentarily at rest."
+    ],
+    "answer": 3,
+    "explanation": "At $t = 0$, $x = A$ and $v = -A\\omega\\sin 0 = 0$, so it starts at an extreme at rest. Its acceleration is $-\\omega^2 x$, towards the mean position."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The amplitude of a block oscillating on a spring is doubled. Which statement about it is correct?",
+    "options": [
+      "Its greatest acceleration stays the same, but its period halves.",
+      "Its greatest speed stays the same, but its energy doubles.",
+      "Its period stays the same, but its greatest speed doubles.",
+      "Its period doubles, because it has twice as far to travel."
+    ],
+    "answer": 2,
+    "explanation": "$T = 2\\pi\\sqrt{\\frac{m}{k}}$ does not involve the amplitude, while $v_{max} = \\omega A$ and $a_{max} = \\omega^2 A$ both double and the energy $\\frac{1}{2}kA^2$ becomes four times as large."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A load hung from a light spring stretches it by 2.5 cm when at rest. Taking g = 10 m/s², which statement about its small vertical oscillations is correct?",
+    "options": [
+      "Their period is about 0.05 s.",
+      "Their period cannot be found without knowing the mass of the load.",
+      "Their period is about 0.31 s, whatever the size of the load.",
+      "Their period would be longer on the Moon, where g is smaller."
+    ],
+    "answer": 2,
+    "explanation": "At rest $mg = ke$, so $\\frac{m}{k} = \\frac{e}{g}$ and $T = 2\\pi\\sqrt{\\frac{0.025}{10}} = 2\\pi \\times 0.05 \\approx 0.31$ s. On the Moon the stretch is smaller in the same ratio, so the period is unchanged."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which statement about a simple pendulum is NOT correct?",
+    "options": [
+      "Its motion is simple harmonic for swings of any size, even 60° from the vertical.",
+      "The tension in the string is greatest when the bob passes through the lowest point.",
+      "Its period grows as the square root of its length.",
+      "The restoring force on the bob comes from a component of its weight."
+    ],
+    "answer": 0,
+    "explanation": "The restoring force is $mg\\sin\\theta$, which is close to proportional to $\\theta$ only for small angles, so a 60° swing is not simple harmonic. The other statements are true."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A particle moves in simple harmonic motion with frequency $f$. Which statement is correct?",
+    "options": [
+      "Its kinetic energy varies with frequency $f$.",
+      "Its total energy varies with frequency $2f$.",
+      "Its kinetic energy goes through a full cycle of values with frequency $2f$.",
+      "Its kinetic energy varies with frequency $\\frac{f}{2}$."
+    ],
+    "answer": 2,
+    "explanation": "$K = \\frac{1}{2}mA^2\\omega^2\\cos^2\\omega t = \\frac{1}{4}mA^2\\omega^2(1 + \\cos 2\\omega t)$ repeats at $2f$: the speed is greatest twice in each oscillation. The total energy is constant."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A mark on a vibrating rod moves in simple harmonic motion. It is seen to move at 24 cm/s as it passes 6 cm from the centre of its path, and at 18 cm/s as it passes 8 cm from the centre. Which statement is correct?",
+    "options": [
+      "Its amplitude is 14 cm and its period is $\\frac{2\\pi}{3}$ s.",
+      "Its amplitude is 10 cm and its period is 3 s.",
+      "Its amplitude is 10 cm and its period is $6\\pi$ s.",
+      "Its amplitude is 10 cm and its period is $\\frac{2\\pi}{3}$ s."
+    ],
+    "answer": 3,
+    "explanation": "From $v^2 = \\omega^2(A^2 - x^2)$: $576 = \\omega^2(A^2 - 36)$ and $324 = \\omega^2(A^2 - 64)$. Subtracting gives $252 = 28\\omega^2$, so $\\omega = 3$ rad/s, $A^2 = 100$, $A = 10$ cm and $T = \\frac{2\\pi}{3}$ s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A spring of constant $k$ is cut into two equal halves. Which statement is correct?",
+    "options": [
+      "Each half still has constant $k$, because the material is the same.",
+      "Each half has constant $\\frac{k}{2}$, since it is a smaller spring.",
+      "Each half has constant $2k$, so the period of a mass on it is halved.",
+      "Each half has constant $2k$, and a mass on one half oscillates with $\\frac{1}{\\sqrt{2}}$ of its original period."
+    ],
+    "answer": 3,
+    "explanation": "The same force stretches a half-length spring by half as much, so its constant is $2k$. Then $T = 2\\pi\\sqrt{\\frac{m}{2k}}$, which is $\\frac{1}{\\sqrt{2}}$ of the original."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which statement about Hooke's law is correct?",
+    "options": [
+      "Within the elastic limit, stress is proportional to strain.",
+      "Hooke's law applies to springs but not to wires or rods.",
+      "Stress is proportional to strain for any load, right up to breaking.",
+      "Within the elastic limit, strain is proportional to the square of the stress."
+    ],
+    "answer": 0,
+    "explanation": "Hooke's law says stress is proportional to strain, but only up to the limit of proportionality, near the elastic limit. It holds for wires and rods as well as springs."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which statement about the Young's modulus of a wire is correct?",
+    "options": [
+      "A thicker wire of the same metal has a larger Young's modulus.",
+      "It has no unit, because strain has no unit.",
+      "A longer wire of the same metal has a smaller Young's modulus.",
+      "It depends on the material of the wire, not on its length or thickness."
+    ],
+    "answer": 3,
+    "explanation": "$Y = \\frac{\\text{stress}}{\\text{strain}}$ is a property of the material. A thicker or longer wire changes the extension for a given load but not the ratio, and $Y$ has the unit of stress, the pascal."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement comparing steel and rubber is correct?",
+    "options": [
+      "Rubber has a larger Young's modulus than steel.",
+      "Steel is more elastic than rubber, because it needs a far greater stress to produce the same strain.",
+      "A perfectly rigid body would have a Young's modulus of zero.",
+      "Rubber is more elastic than steel, because it stretches much more."
+    ],
+    "answer": 1,
+    "explanation": "In physics, more elastic means a larger modulus: steel resists deformation far more than rubber. A perfectly rigid body has zero strain, so its modulus would be infinite."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about the stress-strain curve of a metal wire is correct?",
+    "options": [
+      "Beyond the yield point the wire stretches further with little or no increase in load.",
+      "Below the elastic limit the wire keeps a small permanent stretch when the load is removed.",
+      "A ductile metal breaks soon after its elastic limit, showing very little plastic flow.",
+      "The elastic limit is reached after the breaking point."
+    ],
+    "answer": 0,
+    "explanation": "At the yield point the metal starts to flow plastically, so the extension grows with little extra load. Below the elastic limit there is no permanent set, and it is brittle materials that break soon after the elastic limit."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A wire 2 m long with a cross-section of 1 mm² carries a load of 100 N. Its Young's modulus is $2 \\times 10^{11}$ Pa. Which statement is correct?",
+    "options": [
+      "The stress is $1 \\times 10^{8}$ Pa and the extension is 1 mm.",
+      "The stress is $1 \\times 10^{2}$ Pa and the extension is 1 μm.",
+      "The strain is $5 \\times 10^{-3}$ and the extension is 1 cm.",
+      "The extension is 0.5 mm, and a 1 m wire of the same kind would stretch twice as much."
+    ],
+    "answer": 0,
+    "explanation": "Stress $= \\frac{100}{1 \\times 10^{-6}} = 1 \\times 10^8$ Pa, strain $= \\frac{10^8}{2 \\times 10^{11}} = 5 \\times 10^{-4}$, and extension $= 5 \\times 10^{-4} \\times 2 = 1 \\times 10^{-3}$ m."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Wire Q is made of the same metal as wire P, but is twice as long and has twice the diameter. Both carry the same load. Which statement is correct?",
+    "options": [
+      "Q stretches half as much as P.",
+      "Q stretches twice as much as P.",
+      "Q stretches as much as P, because the extra length and thickness cancel out.",
+      "Q stretches one quarter as much as P."
+    ],
+    "answer": 0,
+    "explanation": "$e = \\frac{FL}{AY}$. Doubling the diameter makes the area four times as large, so $e$ changes by a factor $\\frac{2}{4} = \\frac{1}{2}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about the energy stored in a stretched wire is correct?",
+    "options": [
+      "The energy stored per unit volume equals half the product of stress and strain.",
+      "The energy stored equals the final load multiplied by the extension.",
+      "A stretched wire stores no energy once it has stopped moving.",
+      "The energy stored per unit volume equals stress divided by strain."
+    ],
+    "answer": 0,
+    "explanation": "Work done on the wire is $\\frac{1}{2}Fe$ because the force grows steadily from zero. Dividing by the volume $AL$ gives $\\frac{1}{2} \\times \\text{stress} \\times \\text{strain}$, held as elastic potential energy."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about Poisson's ratio is correct?",
+    "options": [
+      "It is measured in pascals, like Young's modulus.",
+      "For ordinary materials it is usually greater than 2.",
+      "It arises because the diameter of a wire increases when the wire is stretched.",
+      "It is the lateral strain divided by the longitudinal strain, and it has no unit."
+    ],
+    "answer": 3,
+    "explanation": "Poisson's ratio is a ratio of two strains, so it has no unit. A stretched wire becomes thinner, and for ordinary materials the ratio lies between 0 and 0.5."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which statement about bulk modulus and compressibility is correct?",
+    "options": [
+      "Compressibility is the reciprocal of bulk modulus.",
+      "Gases have a larger bulk modulus than solids.",
+      "Compressibility is measured in pascals.",
+      "Bulk modulus is defined using the change in length of a body."
+    ],
+    "answer": 0,
+    "explanation": "Compressibility is $\\frac{1}{B}$, with unit $\\mathrm{Pa^{-1}}$. Bulk modulus uses volume strain, and gases, being easy to squeeze, have a much smaller $B$ than solids."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which statement about the modulus of rigidity is correct?",
+    "options": [
+      "Liquids have a large modulus of rigidity, which is why they are hard to compress.",
+      "Shear strain, used to define it, is measured in metres.",
+      "Liquids have no modulus of rigidity, because they cannot keep a shear strain.",
+      "The modulus of rigidity describes a change in volume under pressure."
+    ],
+    "answer": 2,
+    "explanation": "The modulus of rigidity relates shear stress to shear strain, an angle with no unit. Liquids flow under any shear stress, so they have no rigidity; their resistance to squeezing is described by the bulk modulus."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Water has a bulk modulus of $2.2 \\times 10^{9}$ Pa. The pressure on 1 litre of water is raised by $1.1 \\times 10^{7}$ Pa. Which statement is correct?",
+    "options": [
+      "Its volume falls by 5 cm³.",
+      "Its volume falls by 0.5 cm³.",
+      "Its volume falls by 50 cm³.",
+      "Its volume does not change, because a liquid cannot be compressed at all."
+    ],
+    "answer": 0,
+    "explanation": "$\\frac{\\Delta V}{V} = \\frac{\\Delta p}{B} = \\frac{1.1 \\times 10^7}{2.2 \\times 10^9} = 5 \\times 10^{-3}$, so $\\Delta V = 5 \\times 10^{-3} \\times 1000 = 5$ cm³."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A steel rod is fixed between two rigid walls and then heated. Which statement is correct?",
+    "options": [
+      "The stress in it depends on the temperature rise but not on its length or cross-section.",
+      "A longer rod develops a larger stress for the same temperature rise.",
+      "No stress develops, because the rod is not allowed to expand.",
+      "A thicker rod develops a smaller stress for the same temperature rise."
+    ],
+    "answer": 0,
+    "explanation": "The walls must squeeze back the free expansion, a strain of $\\alpha\\Delta\\theta$, so the stress is $Y\\alpha\\Delta\\theta$. Length and area cancel out."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A steel rod with a cross-section of 2 cm² is held between rigid supports and warmed by 50 °C. For steel, $Y = 2 \\times 10^{11}$ Pa and $\\alpha = 1.2 \\times 10^{-5}$ per °C. Which statement is correct?",
+    "options": [
+      "The force cannot be found, because the length of the rod is not given.",
+      "The force on each support is $1.2 \\times 10^{8}$ N.",
+      "The force on each support is $2.4 \\times 10^{4}$ N.",
+      "The force on each support is $2.4 \\times 10^{8}$ N."
+    ],
+    "answer": 2,
+    "explanation": "Stress $= Y\\alpha\\Delta\\theta = 2 \\times 10^{11} \\times 1.2 \\times 10^{-5} \\times 50 = 1.2 \\times 10^8$ Pa. Force $= 1.2 \\times 10^8 \\times 2 \\times 10^{-4} = 2.4 \\times 10^4$ N, whatever the length."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about the longest wire of a given metal that can hang vertically under its own weight without breaking is correct?",
+    "options": [
+      "This length depends on the Young's modulus of the metal, not on its breaking stress.",
+      "A thicker wire can hang longer, because it is stronger.",
+      "This length does not depend on the cross-sectional area of the wire.",
+      "A thinner wire can hang longer, because it is lighter."
+    ],
+    "answer": 2,
+    "explanation": "The stress at the top is $\\frac{\\rho A L g}{A} = \\rho L g$, so the wire breaks when $L = \\frac{\\text{breaking stress}}{\\rho g}$. The area cancels, and $Y$ plays no part."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "When a rubber band is stretched and then released, its unloading curve does not retrace its loading curve. Which statement is correct?",
+    "options": [
+      "Rubber returns along exactly the same curve when unloaded, so it loses no energy.",
+      "The area of the loop between the two curves is the energy turned into heat in each cycle.",
+      "Car tyres are made of rubber with a large loop so that they stay cool.",
+      "The area of the loop is the energy stored permanently in the rubber."
+    ],
+    "answer": 1,
+    "explanation": "This elastic hysteresis means less work comes out on unloading than went in, and the difference, the loop area, appears as heat. Tyres use rubber with a small loop to limit heating."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which statement about elastic and plastic behaviour is NOT correct?",
+    "options": [
+      "A quartz fibre comes close to being perfectly elastic.",
+      "A spring stretched gently returns to its original length when released.",
+      "Putty and wet clay come close to being perfectly plastic.",
+      "A body loaded beyond its elastic limit always returns fully to its original shape."
+    ],
+    "answer": 3,
+    "explanation": "Beyond the elastic limit a body takes a permanent set and does not fully recover. The other three statements are true."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about the sag of a loaded horizontal beam supported at its ends is correct?",
+    "options": [
+      "A beam made of a material with a smaller Young's modulus sags less.",
+      "Its breadth and depth affect its sag equally.",
+      "It sags less if it is made longer, for the same load.",
+      "Its sag is reduced far more by increasing its depth than by increasing its breadth by the same factor."
+    ],
+    "answer": 3,
+    "explanation": "The sag varies as $\\frac{WL^3}{Ybd^3}$: doubling the depth cuts it to $\\frac{1}{8}$ while doubling the breadth only halves it. That is why girders are deep and I-shaped."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A steel wire ($Y = 2 \\times 10^{11}$ Pa) and a brass wire ($Y = 1 \\times 10^{11}$ Pa) of the same length and thickness are joined end to end and hung from a support with a load at the bottom. Which statement is correct?",
+    "options": [
+      "The steel wire stretches twice as much, since its modulus is twice as large.",
+      "Both stretch by the same amount, since they carry the same load.",
+      "Both carry the same stress, and the brass wire stretches twice as much as the steel wire.",
+      "The steel wire carries twice the stress of the brass wire."
+    ],
+    "answer": 2,
+    "explanation": "The same tension acts on equal areas, so the stresses are equal. Extension $e = \\frac{FL}{AY}$ is inversely proportional to $Y$, so brass stretches twice as much."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A wire stretches by 2 mm when a load of 50 N is applied to it gradually, within the elastic limit. Which statement is correct?",
+    "options": [
+      "Doubling the load, still within the elastic limit, would double the stored energy.",
+      "The elastic energy stored in it is 0.05 J.",
+      "The elastic energy stored in it is 50 J.",
+      "The elastic energy stored in it is 0.1 J."
+    ],
+    "answer": 1,
+    "explanation": "$U = \\frac{1}{2}Fe = \\frac{1}{2} \\times 50 \\times 0.002 = 0.05$ J. Doubling the load doubles the extension too, so the energy becomes four times as large."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about the molecular origin of elasticity is correct?",
+    "options": [
+      "At the equilibrium spacing between two atoms, the force between them is greatest.",
+      "When a wire is stretched, its atoms move closer together.",
+      "Atoms displaced from their equilibrium spacing are pulled back towards it by interatomic forces.",
+      "Elasticity arises because the atoms of a solid are completely at rest."
+    ],
+    "answer": 2,
+    "explanation": "At the equilibrium spacing the net interatomic force is zero; pulling atoms apart brings in attraction and pushing them together brings in repulsion. This restoring force is the source of elasticity."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A material has a Young's modulus of $2 \\times 10^{11}$ Pa and a Poisson's ratio of 0.25. Using $Y = 2G(1 + \\sigma)$, which statement is correct?",
+    "options": [
+      "Its modulus of rigidity is $1.6 \\times 10^{11}$ Pa.",
+      "Its modulus of rigidity is $8 \\times 10^{10}$ Pa.",
+      "Its modulus of rigidity is $5 \\times 10^{10}$ Pa.",
+      "Its modulus of rigidity is $1 \\times 10^{11}$ Pa."
+    ],
+    "answer": 1,
+    "explanation": "$G = \\frac{Y}{2(1 + \\sigma)} = \\frac{2 \\times 10^{11}}{2 \\times 1.25} = 8 \\times 10^{10}$ Pa."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which statement about stress is correct?",
+    "options": [
+      "Stress is the change in length divided by the original length.",
+      "Stress is measured in newtons.",
+      "Stress is the internal restoring force per unit area, and it has the same unit as pressure.",
+      "Stress has no unit, like strain."
+    ],
+    "answer": 2,
+    "explanation": "Stress $= \\frac{F}{A}$, measured in $\\mathrm{N\\,m^{-2}}$ or pascals. The change in length over the original length is strain."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about Searle's experiment for finding the Young's modulus of a wire is correct?",
+    "options": [
+      "A thick, short wire is chosen so that its extension is large and easy to read.",
+      "The reference wire carries the same increasing load as the test wire.",
+      "The extension is read with a metre rule, since it amounts to several centimetres.",
+      "A second, reference wire hung beside the test wire cancels the effects of temperature changes and of the support sagging."
+    ],
+    "answer": 3,
+    "explanation": "Both wires hang from the same support, so a sag or a temperature change moves both equally and cancels out. A long thin test wire is used and its tiny extension is read with a spirit level and micrometer screw."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The bulk modulus of copper is $1.4 \\times 10^{11}$ Pa. Which statement about reducing the volume of a copper block by 0.1% is correct?",
+    "options": [
+      "A pressure rise of $1.4 \\times 10^{9}$ Pa is needed.",
+      "A pressure rise of $1.4 \\times 10^{10}$ Pa is needed.",
+      "A pressure rise of $1.4 \\times 10^{14}$ Pa is needed.",
+      "A pressure rise of $1.4 \\times 10^{8}$ Pa is needed."
+    ],
+    "answer": 3,
+    "explanation": "$\\Delta p = B\\frac{\\Delta V}{V} = 1.4 \\times 10^{11} \\times 0.001 = 1.4 \\times 10^8$ Pa."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A student loads a copper wire, measures how much it lengthens and divides that by the wire's original length. Which statement about the quantity she has worked out is correct?",
+    "options": [
+      "It is the longitudinal strain, a ratio of two lengths, so it has no unit.",
+      "It is the volume strain of the wire.",
+      "It is the stress in the wire, the force on each unit of its length.",
+      "It is the longitudinal strain, and it is measured in metres."
+    ],
+    "answer": 0,
+    "explanation": "Longitudinal strain is the change in length over the original length, a pure number. The change in volume over the volume is volume strain."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about the breaking of wires is correct?",
+    "options": [
+      "The breaking stress of a wire depends on its length.",
+      "A wire loaded and unloaded many times can break under a stress lower than its normal breaking stress.",
+      "A wire twice as thick as another of the same metal has the same breaking force.",
+      "Repeated loading always makes a wire stronger, so it then breaks only at a higher stress."
+    ],
+    "answer": 1,
+    "explanation": "Repeated cycles of stress weaken a material, which is elastic fatigue. Breaking stress is a property of the material, so the breaking force grows with the area of the wire."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A steel wire 10 m long hangs from a ceiling with no load except its own weight. Take its density as 8000 kg/m³, $Y = 2 \\times 10^{11}$ Pa and g = 10 m/s². Which statement is correct?",
+    "options": [
+      "It stretches by $4 \\times 10^{-5}$ m.",
+      "It does not stretch, because no load hangs from it.",
+      "It would stretch by the same amount if it were 20 m long.",
+      "It stretches by $2 \\times 10^{-5}$ m."
+    ],
+    "answer": 3,
+    "explanation": "The tension grows from zero at the bottom, so the extension is $\\frac{\\rho g L^2}{2Y} = \\frac{8000 \\times 10 \\times 100}{2 \\times 2 \\times 10^{11}} = 2 \\times 10^{-5}$ m. Treating the whole weight as a load at the end doubles this, and the stretch varies as $L^2$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about the moduli of elasticity is NOT correct?",
+    "options": [
+      "A solid has only one modulus of elasticity, its Young's modulus.",
+      "For an ideal gas compressed isothermally, the bulk modulus equals its pressure.",
+      "A gas has a bulk modulus but no Young's modulus.",
+      "A solid has a Young's modulus, a bulk modulus and a modulus of rigidity."
+    ],
+    "answer": 0,
+    "explanation": "A solid resists stretching, squeezing and shearing, so it has all three moduli. A gas resists only a change in volume, and for an isothermal change $B = p$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Air is at a pressure of $1 \\times 10^{5}$ Pa, and its ratio of specific heats is 1.4. Which statement is correct?",
+    "options": [
+      "Its bulk modulus for slow, isothermal compression is $1.4 \\times 10^{5}$ Pa.",
+      "Its isothermal bulk modulus is $7.1 \\times 10^{4}$ Pa.",
+      "Its adiabatic bulk modulus equals its isothermal bulk modulus.",
+      "Its bulk modulus for rapid, adiabatic compression is $1.4 \\times 10^{5}$ Pa."
+    ],
+    "answer": 3,
+    "explanation": "For $pV = $ constant, $B = p = 1 \\times 10^5$ Pa. For $pV^\\gamma = $ constant, $B = \\gamma p = 1.4 \\times 10^5$ Pa."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A force is applied along the top face of a cube whose bottom face is fixed. Which statement is correct?",
+    "options": [
+      "The angle through which a vertical side turns measures the shear strain.",
+      "The shear changes the volume of the cube but not its shape.",
+      "The shear strain is the change in height divided by the original height.",
+      "The shear stress acts at right angles to the top face."
+    ],
+    "answer": 0,
+    "explanation": "A tangential force tilts the vertical sides through an angle that measures the shear strain. Shear changes the shape at constant volume, and the shear stress acts along the face."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which statement about the pressure in a liquid at rest is correct?",
+    "options": [
+      "At a given depth it is the same in every liquid.",
+      "It increases with depth and is the same at all points on the same horizontal level.",
+      "At any point it acts only downwards.",
+      "Its value at the bottom depends on the shape of the vessel."
+    ],
+    "answer": 1,
+    "explanation": "$p = h\\rho g$ depends on depth and density only, and at a point it acts equally in all directions. Points on one level in the same connected liquid share the same pressure."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which statement about Pascal's law and the hydraulic press is correct?",
+    "options": [
+      "A pressure applied to an enclosed liquid is passed on undiminished to every part of it.",
+      "A hydraulic press multiplies energy as well as force.",
+      "In a hydraulic lift, the small piston moves the same distance as the large one.",
+      "Pascal's law holds for gases but not for liquids."
+    ],
+    "answer": 0,
+    "explanation": "The pressure added at the small piston reaches the large piston unchanged, so the force grows with the area. Work in equals work out, so the small piston must move much further."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which statement about upthrust is correct?",
+    "options": [
+      "Upthrust acts only on bodies that float.",
+      "A fully immersed solid feels a larger upthrust the deeper it sinks in water.",
+      "The upthrust on a body in a fluid equals the weight of the fluid it displaces.",
+      "The upthrust depends on the density of the body, not on that of the fluid."
+    ],
+    "answer": 2,
+    "explanation": "By Archimedes' principle the upthrust is the weight of displaced fluid, so it depends on the fluid's density and the immersed volume. Once fully under water the volume, and so the upthrust, stays the same at any depth."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A block of pure ice floats in a glass of water. Which statement is correct?",
+    "options": [
+      "When the ice melts, the water level rises.",
+      "When the ice melts, the water level stays the same.",
+      "If the ice had a small stone frozen inside it, the level would also stay the same on melting.",
+      "When the ice melts, the water level falls."
+    ],
+    "answer": 1,
+    "explanation": "Floating ice displaces its own weight of water, and on melting it becomes exactly that much water, so the level is unchanged. A trapped stone displaces more water while floating than when it lies on the bottom, so the level would fall."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A wooden block of density 600 kg/m³ floats first in water (1000 kg/m³) and then in an oil of density 800 kg/m³. Which statement is correct?",
+    "options": [
+      "It floats with 60% of its volume under water and 48% of its volume under the oil.",
+      "It floats with 40% of its volume under water.",
+      "It sinks deeper in water than in the oil.",
+      "It floats with 60% of its volume under water and 75% of its volume under the oil."
+    ],
+    "answer": 3,
+    "explanation": "The fraction submerged is $\\frac{\\rho_{block}}{\\rho_{liquid}}$: $\\frac{600}{1000} = 0.6$ in water and $\\frac{600}{800} = 0.75$ in oil, so it sinks deeper in the less dense oil."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about surface tension is correct?",
+    "options": [
+      "It depends on the area of the liquid surface.",
+      "It is measured in N/m².",
+      "It increases as the temperature of the liquid rises.",
+      "It is a force per unit length acting along the surface, at right angles to any line drawn in it."
+    ],
+    "answer": 3,
+    "explanation": "Surface tension is force per unit length, in N/m, and is a property of the liquid that does not depend on area. It decreases as the temperature rises."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Thin glass tubes of different bores are stood upright, some in a dish of water and some in a dish of mercury. Which statement about what is seen is correct?",
+    "options": [
+      "If the tube is shorter than the full rise height, water flows out of its top like a fountain.",
+      "Water rises to the same height in all glass tubes, whatever their radius.",
+      "Water rises higher in a narrower glass tube, since the height varies inversely with the radius.",
+      "Mercury rises in a glass capillary because of its high surface tension."
+    ],
+    "answer": 2,
+    "explanation": "$h = \\frac{2T\\cos\\theta}{r\\rho g}$, so $h \\propto \\frac{1}{r}$. Mercury, with an obtuse angle of contact, is pushed down, and in a short tube the meniscus just flattens; the water does not overflow."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about the excess pressure inside drops and bubbles is correct?",
+    "options": [
+      "A smaller soap bubble has a smaller excess pressure inside it.",
+      "The excess pressure inside a liquid drop is $\\frac{4T}{r}$.",
+      "When two soap bubbles of different sizes are joined by a tube, the smaller one grows.",
+      "The excess pressure inside a soap bubble is $\\frac{4T}{r}$, twice that inside a liquid drop of the same radius."
+    ],
+    "answer": 3,
+    "explanation": "A soap bubble has two surfaces, giving $\\frac{4T}{r}$, while a drop has one, giving $\\frac{2T}{r}$. Excess pressure grows as $r$ shrinks, so air flows from the small bubble into the large one."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A clean glass tube of internal radius 0.2 mm stands upright in water. Take the surface tension of water as 0.072 N/m, the angle of contact as 0° and g = 10 m/s². Which statement is correct?",
+    "options": [
+      "Water rises 3.6 cm in the tube.",
+      "Water rises 72 cm in the tube.",
+      "Water rises 7.2 cm in the tube.",
+      "Water rises 14.4 cm in the tube."
+    ],
+    "answer": 2,
+    "explanation": "$h = \\frac{2T}{r\\rho g} = \\frac{2 \\times 0.072}{2 \\times 10^{-4} \\times 1000 \\times 10} = 0.072$ m $= 7.2$ cm."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Honey poured on a cold winter morning flows far more slowly than on a hot afternoon. Which statement about viscosity is correct?",
+    "options": [
+      "Viscosity is measured in N/m.",
+      "The viscosity of a gas falls as its temperature rises.",
+      "The viscosity of a liquid falls as its temperature rises.",
+      "Viscosity acts in liquids but never in gases."
+    ],
+    "answer": 2,
+    "explanation": "Warming a liquid loosens the bonds between its layers, so it flows more easily, while a gas becomes more viscous when warmed. The coefficient of viscosity is measured in Pa s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about a small sphere falling steadily through a viscous liquid is correct?",
+    "options": [
+      "A larger sphere of the same material reaches a smaller terminal velocity.",
+      "Its terminal velocity is proportional to the square of its radius.",
+      "At terminal velocity the viscous force on it is zero.",
+      "Its terminal velocity is proportional to its radius."
+    ],
+    "answer": 1,
+    "explanation": "At terminal velocity weight equals upthrust plus Stokes drag $6\\pi\\eta rv$, giving $v = \\frac{2r^2(\\rho - \\sigma)g}{9\\eta}$. The drag is then at its largest, not zero."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A metal ball of radius 1 mm falls through an oil of viscosity 1.0 Pa s. The ball's density is 4500 kg/m³ more than the oil's. Taking g = 10 m/s², which statement is correct?",
+    "options": [
+      "Its terminal velocity is 0.5 cm/s.",
+      "Its terminal velocity is 1 cm/s.",
+      "Its terminal velocity is 9 cm/s.",
+      "A ball of radius 2 mm of the same metal would fall at 2 cm/s."
+    ],
+    "answer": 1,
+    "explanation": "$v = \\frac{2r^2(\\rho - \\sigma)g}{9\\eta} = \\frac{2 \\times 10^{-6} \\times 4500 \\times 10}{9 \\times 1} = 0.01$ m/s. Since $v \\propto r^2$, a 2 mm ball would reach 4 cm/s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Water flows steadily through a horizontal pipe whose width changes along its length. Which statement is correct?",
+    "options": [
+      "Where the pipe narrows, the water speeds up.",
+      "The speed of the water is the same everywhere along the pipe.",
+      "Where the pipe narrows, the water slows down.",
+      "More water passes each second through the wider parts than through the narrow parts."
+    ],
+    "answer": 0,
+    "explanation": "By continuity $Av$ is constant: the same volume passes every section each second, so a smaller area means a larger speed."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about Bernoulli's principle is correct?",
+    "options": [
+      "It applies equally well to viscous, turbulent flow.",
+      "Along a horizontal streamline, the pressure is higher where the speed is higher.",
+      "In steady flow along a horizontal streamline, the pressure is lower where the speed is higher.",
+      "It follows from the conservation of mass alone."
+    ],
+    "answer": 2,
+    "explanation": "$p + \\frac{1}{2}\\rho v^2 + \\rho g h$ is constant along a streamline in steady, non-viscous flow; it is a statement of energy conservation. At the same height, a larger $v$ means a smaller $p$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about everyday effects of moving air or water is correct?",
+    "options": [
+      "A spinning ball swerves towards the side where the air moves more slowly past it.",
+      "An aircraft wing gets lift because air moves faster over its curved top than beneath it, lowering the pressure above.",
+      "Two ships moving side by side close together are pushed apart by the water between them.",
+      "A strong wind blows a roof off by pressing down harder on it from above."
+    ],
+    "answer": 1,
+    "explanation": "Faster flow means lower pressure. Fast wind over a roof lowers the pressure above it, fast water between ships draws them together, and a spinning ball swerves towards the side where the air moves faster past it."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Water flows steadily through a horizontal pipe at 1.5 m/s where the radius is 4 cm. The pipe then narrows to a radius of 2 cm. Which statement is correct?",
+    "options": [
+      "The speed in the narrow part is 0.375 m/s.",
+      "The speed in the narrow part is 6 m/s, and the pressure there is about $1.69 \\times 10^{4}$ Pa lower.",
+      "The speed in the narrow part is 6 m/s, and the pressure there is about $1.69 \\times 10^{4}$ Pa higher.",
+      "The speed in the narrow part is 3 m/s."
+    ],
+    "answer": 1,
+    "explanation": "$v_2 = v_1\\frac{r_1^2}{r_2^2} = 1.5 \\times 4 = 6$ m/s. Then $p_1 - p_2 = \\frac{1}{2}\\rho(v_2^2 - v_1^2) = 500 \\times (36 - 2.25) \\approx 1.69 \\times 10^4$ Pa, so the pressure is lower where the flow is faster."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Water in a large open tank stands 5 m above a small hole in the tank's side, and the hole is 1.25 m above level ground. Taking g = 10 m/s², which statement is correct?",
+    "options": [
+      "Water leaves the hole at 10 m/s and lands 12.5 m from the tank.",
+      "The outflow would be slower if the tank held mercury instead of water.",
+      "Water leaves the hole at about 7.1 m/s.",
+      "Water leaves the hole at 10 m/s and lands 5 m from the tank."
+    ],
+    "answer": 3,
+    "explanation": "By Torricelli's law $v = \\sqrt{2gh} = \\sqrt{100} = 10$ m/s, whatever the liquid. The jet falls 1.25 m in $t = \\sqrt{\\frac{2 \\times 1.25}{10}} = 0.5$ s, so it lands $10 \\times 0.5 = 5$ m away."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about streamline and turbulent flow is correct?",
+    "options": [
+      "A more viscous liquid turns turbulent more easily, other things being equal.",
+      "In streamline flow the paths of two particles can cross each other.",
+      "Flow tends to become turbulent when the Reynolds number is large, for example at high speed.",
+      "The Reynolds number is measured in m/s."
+    ],
+    "answer": 2,
+    "explanation": "$R_e = \\frac{\\rho v D}{\\eta}$ has no unit; a large value, from high speed or low viscosity, leads to turbulence. In streamline flow the streamlines never cross."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about the mercury barometer and atmospheric pressure is correct?",
+    "options": [
+      "The height of the mercury column does not change if a wider tube is used.",
+      "Tilting the tube makes the vertical height of the mercury column greater.",
+      "Atmospheric pressure increases as one climbs a mountain.",
+      "A water barometer would need a shorter column than a mercury barometer."
+    ],
+    "answer": 0,
+    "explanation": "The air balances a pressure $h\\rho g$, which depends on the vertical height only, not the width or tilt of the tube. Water is about 13.6 times less dense, so it needs a column about 10 m tall."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In a hydraulic press, the small piston has an area of 5 cm² and the large piston an area of 500 cm². Which statement is correct?",
+    "options": [
+      "A 200 N push on the small piston can hold up 20 000 N, and moving the small piston down 10 cm lifts the large one 10 cm.",
+      "A 200 N push on the small piston can hold up 20 000 N, and moving the small piston down 10 cm lifts the large one 1 mm.",
+      "A 200 N push on the small piston can hold up 20 000 N, so the press gives out 100 times the work put into it.",
+      "A 200 N push on the small piston can hold up only 2000 N."
+    ],
+    "answer": 1,
+    "explanation": "Equal pressure gives $F = 200 \\times \\frac{500}{5} = 20\\,000$ N. The liquid volume moved is the same, so the large piston rises $\\frac{10 \\times 5}{500} = 0.1$ cm, and the work out equals the work in."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about the angle of contact is correct?",
+    "options": [
+      "A liquid whose angle of contact with a solid is obtuse, like mercury on glass, falls in a capillary tube of that solid.",
+      "Water on clean glass has an angle of contact close to 140°.",
+      "Adding detergent to water raises its surface tension so that it wets better.",
+      "The angle of contact depends only on the liquid, not on the solid it touches."
+    ],
+    "answer": 0,
+    "explanation": "With $\\theta > 90^\\circ$, $\\cos\\theta$ is negative and $h = \\frac{2T\\cos\\theta}{r\\rho g}$ is a fall. Water on clean glass has an angle near 0°, detergent lowers surface tension, and the angle depends on the pair of substances."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which statement about floating and sinking is correct?",
+    "options": [
+      "A steel ship floats because steel is less dense than water.",
+      "Heavy bodies always sink and light bodies always float.",
+      "A solid body floats in a liquid when its average density is less than that of the liquid.",
+      "A floating body displaces its own volume of liquid."
+    ],
+    "answer": 2,
+    "explanation": "A hollow steel ship has an average density below that of water. A floating body displaces its own weight of liquid, and whether it floats depends on density, not on weight."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A stone weighs 30 N in air and 20 N when fully under water. Taking g = 10 m/s² and the density of water as 1000 kg/m³, which statement is correct?",
+    "options": [
+      "Its density is 3000 kg/m³, and it would weigh 22 N fully immersed in a liquid of density 800 kg/m³.",
+      "Its volume is 10 litres.",
+      "Its density is 1500 kg/m³.",
+      "Its density is 3000 kg/m³, and it would weigh 16 N fully immersed in a liquid of density 800 kg/m³."
+    ],
+    "answer": 0,
+    "explanation": "The upthrust in water is 10 N, so the volume is $\\frac{10}{1000 \\times 10} = 10^{-3}$ m³ (1 litre) and the density is $\\frac{3}{10^{-3}} = 3000$ kg/m³. In the liquid the upthrust is 8 N, leaving $30 - 8 = 22$ N."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about surface energy and surface tension is correct?",
+    "options": [
+      "Work is needed to enlarge a liquid surface, and this work per unit area is numerically equal to the surface tension.",
+      "Raindrops are nearly spherical because gravity pulls equally on all their sides.",
+      "Small drops join into a large drop by absorbing heat, because the total surface area grows.",
+      "Surface tension arises because surface molecules are pulled outwards by the air."
+    ],
+    "answer": 0,
+    "explanation": "Surface molecules are pulled inwards by the liquid, so enlarging the surface takes work, which per unit area equals the surface tension. Small drops merging lose surface area and give out energy, and a sphere is the shape of least surface for a given volume."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A child blows a soap bubble out to a radius of 3 cm, using a solution whose surface tension is 0.025 N/m. Which statement about the work the child does against surface tension is correct?",
+    "options": [
+      "It is about $1.4 \\times 10^{-4}$ J.",
+      "It is about $2.8 \\times 10^{-4}$ J.",
+      "It is about $5.7 \\times 10^{-4}$ J, because the soap film has two surfaces.",
+      "It is about $1.1 \\times 10^{-3}$ J."
+    ],
+    "answer": 2,
+    "explanation": "$W = T \\times 2 \\times 4\\pi r^2 = 0.025 \\times 8\\pi \\times (0.03)^2 \\approx 5.7 \\times 10^{-4}$ J, counting the inner and outer surfaces of the film."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about the water pressure on a dam is correct?",
+    "options": [
+      "The wall is made thicker at the bottom because the water pressure is greatest there.",
+      "The water pressure on the wall acts vertically downwards.",
+      "The wall must be stronger if the lake behind it is longer, for the same depth of water.",
+      "The thrust on the wall depends on the total volume of water stored behind it."
+    ],
+    "answer": 0,
+    "explanation": "Pressure $h\\rho g$ grows with depth and pushes at right angles to the wall. It depends on the depth alone, not on how long the lake is or how much water it holds."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which statement about pressure is correct?",
+    "options": [
+      "Standard atmospheric pressure is about $10^{3}$ Pa.",
+      "One pascal is a pressure of one newton per square metre.",
+      "A sharp knife cuts easily because it exerts a larger force.",
+      "Pressure is a vector that always points downwards."
+    ],
+    "answer": 1,
+    "explanation": "$1\\ \\mathrm{Pa} = 1\\ \\mathrm{N\\,m^{-2}}$. Pressure is a scalar, standard atmospheric pressure is about $1.01 \\times 10^5$ Pa, and a sharp edge gives a larger pressure from the same force."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Bernoulli's equation is derived under certain assumptions. Which statement about these assumptions is NOT correct?",
+    "options": [
+      "The flow is taken to be steady.",
+      "The flow is taken to be turbulent.",
+      "The fluid is taken to be incompressible.",
+      "Losses of energy through viscosity are neglected."
+    ],
+    "answer": 1,
+    "explanation": "Bernoulli's equation assumes steady, streamline flow of an incompressible, non-viscous fluid. Turbulent flow breaks those assumptions."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Eight identical small raindrops, each falling at a terminal speed of 2 cm/s, merge into one larger drop. Which statement is correct?",
+    "options": [
+      "The larger drop falls at a terminal speed of 16 cm/s.",
+      "The larger drop falls at 2 cm/s, since its density is unchanged.",
+      "The larger drop falls at a terminal speed of 4 cm/s.",
+      "The larger drop falls at a terminal speed of 8 cm/s."
+    ],
+    "answer": 3,
+    "explanation": "Eight times the volume gives twice the radius, $R = 2r$. Terminal speed varies as $r^2$, so it becomes $4 \\times 2 = 8$ cm/s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A pearl diver works 30 m down in calm water. Taking the air pressure at the surface as 100 kPa, the water's density as 1000 kg/m³ and g = 10 m/s², which statement about the pressure on her is correct?",
+    "options": [
+      "It would be smaller in a narrow, deep shaft of water at the same depth.",
+      "It is 300 kPa.",
+      "It is 400 kPa, and at 60 m it would be 800 kPa.",
+      "It is 400 kPa, four times the pressure at the surface."
+    ],
+    "answer": 3,
+    "explanation": "$p = p_0 + h\\rho g = 100 + \\frac{30 \\times 1000 \\times 10}{1000} = 400$ kPa. At 60 m it would be 700 kPa, and the width of the water does not matter."
+  }
+]

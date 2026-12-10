@@ -1,0 +1,1442 @@
+[
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Events $A$ and $B$ are mutually exclusive with $P(A) = 0.4$ and $P(B) = k$. The set of all possible values of $k$ is",
+    "options": [
+      "$0 \\le k \\le 0.6$",
+      "$0.4 \\le k \\le 1$",
+      "$0 \\le k \\le 0.4$",
+      "$0 \\le k \\le 1$"
+    ],
+    "answer": 0,
+    "explanation": "Mutually exclusive events need $P(A) + P(B) = P(A \\cup B) \\le 1$, so $k \\le 0.6$; also $k \\ge 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Events $A$ and $B$ are independent with $P(A) = 0.3$ and $P(A \\cup B) = 0.65$. The value of $P(B)$ is",
+    "options": [
+      "$0.25$",
+      "$0.5$",
+      "$0.35$",
+      "$0.65$"
+    ],
+    "answer": 1,
+    "explanation": "$0.65 = 0.3 + P(B) - 0.3P(B) = 0.3 + 0.7P(B)$, so $P(B) = \\frac{0.35}{0.7} = 0.5$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A random variable has $P(X = x) = kx^2$ for $x = 1, 2, 3$. Its mean $E(X)$ is",
+    "options": [
+      "$\\frac{7}{3}$",
+      "$\\frac{18}{7}$",
+      "$2$",
+      "$\\frac{36}{7}$"
+    ],
+    "answer": 1,
+    "explanation": "$k(1 + 4 + 9) = 1$ gives $k = \\frac{1}{14}$. Then $E(X) = \\frac{1 + 8 + 27}{14} = \\frac{36}{14} = \\frac{18}{7}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For a binomial variable with $n = 10$, $P(X = 3) = P(X = 4)$. The probability of success $p$ is",
+    "options": [
+      "$\\frac{3}{7}$",
+      "$\\frac{7}{11}$",
+      "$\\frac{4}{11}$",
+      "$\\frac{1}{2}$"
+    ],
+    "answer": 2,
+    "explanation": "$\\binom{10}{3}p^3q^7 = \\binom{10}{4}p^4q^6$ gives $120q = 210p$, i.e. $4(1 - p) = 7p$, so $p = \\frac{4}{11}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A binomial distribution has mean 6 and variance $k$. The condition that $k$ must satisfy is",
+    "options": [
+      "$0 < k < 3$",
+      "$0 < k \\le 36$",
+      "$k > 6$",
+      "$0 < k < 6$"
+    ],
+    "answer": 3,
+    "explanation": "Variance $= npq = 6q$ with $0 < q < 1$ (for a genuine binomial with $0<p<1$), so $0 < k < 6$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A binomial distribution has $n = 12$ and variance $\\frac{9}{4}$. How many values of the success probability $p$ are possible?",
+    "options": [
+      "1",
+      "2",
+      "0",
+      "4"
+    ],
+    "answer": 1,
+    "explanation": "$12p(1 - p) = \\frac{9}{4}$ gives $p(1 - p) = \\frac{3}{16}$, i.e. $16p^2 - 16p + 3 = 0$, so $p = \\frac{1}{4}$ or $\\frac{3}{4}$: two values."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For a binomial distribution with $n = 20$, the largest possible variance is",
+    "options": [
+      "2.5",
+      "5",
+      "20",
+      "10"
+    ],
+    "answer": 1,
+    "explanation": "Variance $= 20p(1 - p)$ is greatest at $p = \\frac{1}{2}$, giving $20 \\times \\frac{1}{4} = 5$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $P(A) = \\frac{1}{3}$ and $P(B) = \\frac{1}{4}$, then $P(A \\cup B)$ can take every value in the interval",
+    "options": [
+      "$\\left[\\frac{1}{3}, \\frac{7}{12}\\right]$",
+      "$\\left[\\frac{1}{3}, 1\\right]$",
+      "$\\left[\\frac{1}{4}, \\frac{7}{12}\\right]$",
+      "$\\left[0, \\frac{7}{12}\\right]$"
+    ],
+    "answer": 0,
+    "explanation": "$P(A \\cup B) \\ge \\max(P(A), P(B)) = \\frac{1}{3}$ (when $B \\subset A$) and $P(A \\cup B) \\le \\frac{1}{3} + \\frac{1}{4} = \\frac{7}{12}$ (when they are disjoint)."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $P(A) = 0.7$, $P(B) = 0.6$ and $P(A \\cap B) = k$, then the possible values of $k$ satisfy",
+    "options": [
+      "$0.42 \\le k \\le 0.6$",
+      "$0.3 \\le k \\le 0.7$",
+      "$0 \\le k \\le 0.6$",
+      "$0.3 \\le k \\le 0.6$"
+    ],
+    "answer": 3,
+    "explanation": "$P(A \\cup B) = 1.3 - k \\le 1$ gives $k \\ge 0.3$, and $A \\cap B \\subset B$ gives $k \\le 0.6$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two fair dice are thrown. The probability that the sum of the numbers equals $k$ is $\\frac{1}{9}$ when $k$ is",
+    "options": [
+      "9 only",
+      "4 or 10",
+      "6 or 8",
+      "5 or 9"
+    ],
+    "answer": 3,
+    "explanation": "A probability of $\\frac{1}{9} = \\frac{4}{36}$ needs 4 outcomes. Sum 5 comes from $(1,4),(2,3),(3,2),(4,1)$ and sum 9 from $(3,6),(4,5),(5,4),(6,3)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two fair dice are thrown. The largest integer $k$ for which $P(\\text{sum} \\ge k) \\ge \\frac{1}{2}$ is",
+    "options": [
+      "7",
+      "8",
+      "9",
+      "6"
+    ],
+    "answer": 0,
+    "explanation": "$P(\\text{sum} \\ge 7) = \\frac{6+5+4+3+2+1}{36} = \\frac{21}{36} > \\frac{1}{2}$, but $P(\\text{sum} \\ge 8) = \\frac{15}{36} < \\frac{1}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A fair coin is tossed $n$ times. The least $n$ for which the probability of at least one head exceeds $0.95$ is",
+    "options": [
+      "5",
+      "6",
+      "4",
+      "20"
+    ],
+    "answer": 0,
+    "explanation": "Need $1 - \\left(\\frac{1}{2}\\right)^n > 0.95$, i.e. $2^n > 20$. Since $2^4 = 16$ and $2^5 = 32$, the least $n$ is 5."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A fair die is thrown $n$ times. The least $n$ for which the chance of getting at least one six is more than $\\frac{1}{2}$ is",
+    "options": [
+      "3",
+      "4",
+      "6",
+      "5"
+    ],
+    "answer": 1,
+    "explanation": "Need $\\left(\\frac{5}{6}\\right)^n < \\frac{1}{2}$. $\\left(\\frac{5}{6}\\right)^3 \\approx 0.579$ and $\\left(\\frac{5}{6}\\right)^4 \\approx 0.482$, so $n = 4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A bag has 4 red balls and some white balls. Two balls are drawn together at random and the probability that both are red is $\\frac{1}{11}$. The number of white balls is",
+    "options": [
+      "8",
+      "10",
+      "12",
+      "7"
+    ],
+    "answer": 0,
+    "explanation": "With $n$ balls in all, $\\frac{\\binom{4}{2}}{\\binom{n}{2}} = \\frac{12}{n(n-1)} = \\frac{1}{11}$, so $n(n - 1) = 132$ and $n = 12$. White balls $= 12 - 4 = 8$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A bag has $k$ white and 6 black balls. Two balls are drawn together and the probability that they are of different colours is $\\frac{1}{2}$. The possible values of $k$ are",
+    "options": [
+      "3 only",
+      "10 only",
+      "3 or 10",
+      "5 or 6"
+    ],
+    "answer": 2,
+    "explanation": "$\\frac{6k}{\\binom{k+6}{2}} = \\frac{12k}{(k+6)(k+5)} = \\frac{1}{2}$ gives $k^2 - 13k + 30 = 0$, so $k = 3$ or $k = 10$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A random variable takes three values with probabilities $k$, $4k$ and $6k^2$. The value of $k$ is",
+    "options": [
+      "$\\frac{1}{3}$",
+      "$\\frac{1}{6}$",
+      "$\\frac{1}{11}$",
+      "$\\frac{1}{5}$"
+    ],
+    "answer": 1,
+    "explanation": "$6k^2 + 5k - 1 = 0$ factors as $(6k - 1)(k + 1) = 0$. A probability cannot be negative, so $k = \\frac{1}{6}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The function $f(x) = kx(2 - x)$ for $0 \\le x \\le 2$, and $0$ elsewhere, is a probability density function when $k$ equals",
+    "options": [
+      "$\\frac{4}{3}$",
+      "$\\frac{3}{2}$",
+      "$\\frac{1}{2}$",
+      "$\\frac{3}{4}$"
+    ],
+    "answer": 3,
+    "explanation": "$\\int_0^2 x(2 - x)\\,dx = 4 - \\frac{8}{3} = \\frac{4}{3}$, so $k \\cdot \\frac{4}{3} = 1$ and $k = \\frac{3}{4}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The function $f(x) = \\frac{k}{1 + x^2}$, $-\\infty < x < \\infty$, is a probability density function for $k$ equal to",
+    "options": [
+      "$\\frac{2}{\\pi}$",
+      "$\\pi$",
+      "$\\frac{1}{2\\pi}$",
+      "$\\frac{1}{\\pi}$"
+    ],
+    "answer": 3,
+    "explanation": "$\\int_{-\\infty}^{\\infty}\\frac{dx}{1 + x^2} = \\left[\\tan^{-1}x\\right]_{-\\infty}^{\\infty} = \\pi$, so $k\\pi = 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Independent events $A$ and $B$ have $P(A) = P(B) = p$ and $P(A \\cup B) = 0.75$. The value of $p$ is",
+    "options": [
+      "$0.5$ or $1.5$",
+      "$0.25$",
+      "$0.375$",
+      "$0.5$"
+    ],
+    "answer": 3,
+    "explanation": "$2p - p^2 = 0.75$ gives $p^2 - 2p + 0.75 = 0$, so $p = 0.5$ or $1.5$. A probability cannot exceed 1, so $p = 0.5$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For independent events $A$ and $B$, $P(A \\cap B) = \\frac{1}{8}$ and the probability that neither occurs is $\\frac{3}{8}$. The possible values of $P(A)$ are",
+    "options": [
+      "$\\frac{1}{2}$ only",
+      "$\\frac{3}{4}$ or $\\frac{1}{8}$",
+      "$\\frac{1}{3}$ or $\\frac{3}{8}$",
+      "$\\frac{1}{2}$ or $\\frac{1}{4}$"
+    ],
+    "answer": 3,
+    "explanation": "With $a = P(A)$, $b = P(B)$: $ab = \\frac{1}{8}$ and $(1 - a)(1 - b) = \\frac{3}{8}$ give $a + b = \\frac{3}{4}$. So $a$ is a root of $8t^2 - 6t + 1 = 0$, i.e. $\\frac{1}{2}$ or $\\frac{1}{4}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Box I has 2 white and 3 black balls; box II has 4 white and 1 black ball. Box I is chosen with probability $k$, otherwise box II, and one ball is drawn. If the probability of white is $\\frac{1}{2}$, then $k$ is",
+    "options": [
+      "$\\frac{2}{3}$",
+      "$\\frac{1}{4}$",
+      "$\\frac{1}{2}$",
+      "$\\frac{3}{4}$"
+    ],
+    "answer": 3,
+    "explanation": "$\\frac{2}{5}k + \\frac{4}{5}(1 - k) = \\frac{4 - 2k}{5} = \\frac{1}{2}$ gives $2k = 1.5$, so $k = \\frac{3}{4}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "An integer is chosen at random from $1, 2, \\ldots, n$. For how many values of $n$ is the probability that it is a perfect square exactly $\\frac{1}{5}$?",
+    "options": [
+      "3",
+      "5",
+      "2",
+      "1"
+    ],
+    "answer": 0,
+    "explanation": "Need $\\lfloor\\sqrt{n}\\rfloor = \\frac{n}{5}$, so $n = 5m$ with $m^2 \\le 5m < (m + 1)^2$, giving $m = 3, 4, 5$. Thus $n = 15, 20, 25$ (3, 4, 5 squares respectively)."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "$A$ and $B$ take turns at a trial, $A$ first; each trial succeeds with probability $p$, and the first to succeed wins. If $A$'s chance of winning is $\\frac{3}{5}$, then $p$ is",
+    "options": [
+      "$\\frac{3}{5}$",
+      "$\\frac{2}{5}$",
+      "$\\frac{1}{3}$",
+      "$\\frac{1}{2}$"
+    ],
+    "answer": 2,
+    "explanation": "$P(A \\text{ wins}) = p + q^2p + q^4p + \\cdots = \\frac{p}{1 - q^2} = \\frac{1}{2 - p}$. Setting $\\frac{1}{2 - p} = \\frac{3}{5}$ gives $p = \\frac{1}{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A number $b$ is chosen at random from $1, 2, \\ldots, n$. If the probability that $x^2 + bx + 4 = 0$ has real roots is $\\frac{3}{4}$, then $n$ is",
+    "options": [
+      "9",
+      "12",
+      "8",
+      "16"
+    ],
+    "answer": 1,
+    "explanation": "Real roots need $b^2 \\ge 16$, i.e. $b \\ge 4$, which happens for $n - 3$ values. $\\frac{n - 3}{n} = \\frac{3}{4}$ gives $n = 12$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "$X$ takes the values 1, 2, 3 with probabilities $0.2$, $k$ and $0.8 - k$. If $E(X) = 2.3$, then $k$ is",
+    "options": [
+      "$0.4$",
+      "$0.5$",
+      "$0.2$",
+      "$0.3$"
+    ],
+    "answer": 3,
+    "explanation": "$E(X) = 0.2 + 2k + 3(0.8 - k) = 2.6 - k = 2.3$, so $k = 0.3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "$X$ takes the values $-1, 0, 1$ with probabilities $p$, $1 - 2p$, $p$. As $p$ varies over all allowed values, $\\mathrm{Var}(X)$ can take every value in",
+    "options": [
+      "$\\left[0, \\frac{1}{2}\\right]$",
+      "$[0, 2]$",
+      "$[0, 1]$",
+      "$\\left[0, \\frac{1}{4}\\right]$"
+    ],
+    "answer": 2,
+    "explanation": "$E(X) = 0$ and $E(X^2) = 2p$, so $\\mathrm{Var}(X) = 2p$. Valid probabilities need $0 \\le p \\le \\frac{1}{2}$, so the variance ranges over $[0, 1]$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "$X$ takes the value $a$ with probability $\\frac{1}{4}$ and $0$ otherwise. If $\\mathrm{Var}(X) = \\frac{27}{4}$ and $a > 0$, then $a$ is",
+    "options": [
+      "3",
+      "36",
+      "6",
+      "9"
+    ],
+    "answer": 2,
+    "explanation": "$E(X) = \\frac{a}{4}$, $E(X^2) = \\frac{a^2}{4}$, so $\\mathrm{Var}(X) = \\frac{a^2}{4} - \\frac{a^2}{16} = \\frac{3a^2}{16} = \\frac{27}{4}$, giving $a^2 = 36$ and $a = 6$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For a binomial variable with $p = \\frac{1}{2}$, $P(X = 4) = P(X = 6)$ holds when $n$ equals",
+    "options": [
+      "12",
+      "5",
+      "10",
+      "24"
+    ],
+    "answer": 2,
+    "explanation": "With $p = q$, $P(X = r) = \\binom{n}{r}\\frac{1}{2^n}$, and $\\binom{n}{4} = \\binom{n}{6}$ needs $4 + 6 = n$, so $n = 10$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "$X$ is binomial with $p = \\frac{1}{2}$. For how many values of $n$ is $X = 5$ a most probable value of $X$?",
+    "options": [
+      "3",
+      "1",
+      "2",
+      "4"
+    ],
+    "answer": 0,
+    "explanation": "For $p = \\frac{1}{2}$ the mode is $\\frac{n}{2}$ for even $n$, and both $\\frac{n - 1}{2}, \\frac{n + 1}{2}$ for odd $n$. So 5 is a mode for $n = 9, 10, 11$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A card is drawn from a well-shuffled pack of 52. Which pair of events is independent?",
+    "options": [
+      "\"a king\" and \"a heart\"",
+      "\"a heart\" and \"a red card\"",
+      "\"a face card\" and \"a king\"",
+      "\"a spade\" and \"a heart\""
+    ],
+    "answer": 0,
+    "explanation": "$P(\\text{king}) = \\frac{1}{13}$, $P(\\text{heart}) = \\frac{1}{4}$ and $P(\\text{king of hearts}) = \\frac{1}{52} = \\frac{1}{13} \\cdot \\frac{1}{4}$, so these two are independent."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Events $A$ and $B$ are mutually exclusive and $P(A) = 0.3$. For $A$ and $B$ to be independent as well, $P(B)$ must be",
+    "options": [
+      "$0.7$",
+      "$0$",
+      "$0.09$",
+      "$0.3$"
+    ],
+    "answer": 1,
+    "explanation": "Independence needs $P(A \\cap B) = P(A)P(B)$; mutual exclusion makes the left side $0$, so $0.3P(B) = 0$ and $P(B) = 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A fair coin is tossed $n$ times. The probability of getting an even number of heads equals $\\frac{1}{2}$",
+    "options": [
+      "only when $n = 1$",
+      "only when $n$ is even",
+      "only when $n$ is odd",
+      "for every $n \\ge 1$"
+    ],
+    "answer": 3,
+    "explanation": "$P(\\text{even}) = \\frac{1}{2^n}\\sum_{r \\text{ even}}\\binom{n}{r} = \\frac{2^{n-1}}{2^n} = \\frac{1}{2}$ for every $n \\ge 1$, since the even and odd binomial coefficients have equal sums."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A player pays Rs. $k$ to throw a fair die and receives Rs. 10 times the number shown. The game is fair when $k$ is",
+    "options": [
+      "30",
+      "35",
+      "60",
+      "21"
+    ],
+    "answer": 1,
+    "explanation": "The expected receipt is $10 \\times \\frac{1 + 2 + \\cdots + 6}{6} = 10 \\times 3.5 = 35$, so a fair entry fee is Rs. 35."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A point $(x, y)$ is chosen at random in the square $0 \\le x \\le 1$, $0 \\le y \\le 1$. If $P(x + y \\le k) = \\frac{7}{8}$, then $k$ is",
+    "options": [
+      "$\\frac{7}{4}$",
+      "$\\frac{3}{2}$",
+      "$\\frac{5}{4}$",
+      "$\\frac{\\sqrt{7}}{2}$"
+    ],
+    "answer": 1,
+    "explanation": "Here $k > 1$, and the part with $x + y > k$ is a triangle of area $\\frac{(2 - k)^2}{2} = \\frac{1}{8}$. So $2 - k = \\frac{1}{2}$ and $k = \\frac{3}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "$n$ people stand in a row in random order. If the probability that two particular people stand next to each other is $\\frac{1}{4}$, then $n$ is",
+    "options": [
+      "4",
+      "7",
+      "9",
+      "8"
+    ],
+    "answer": 3,
+    "explanation": "$P = \\frac{2(n - 1)!}{n!} = \\frac{2}{n}$. Setting $\\frac{2}{n} = \\frac{1}{4}$ gives $n = 8$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "$A$ and $B$ are independent, $P(A) = 0.6$ and $P(A \\cap B') = 0.2$. The value of $P(B)$ is",
+    "options": [
+      "$0.8$",
+      "$\\frac{2}{3}$",
+      "$\\frac{1}{3}$",
+      "$0.4$"
+    ],
+    "answer": 1,
+    "explanation": "$P(A \\cap B') = P(A)(1 - P(B)) = 0.6(1 - P(B)) = 0.2$, so $1 - P(B) = \\frac{1}{3}$ and $P(B) = \\frac{2}{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A disease affects a fraction $p$ of a population. A test is positive for 90% of those with the disease and for 10% of those without it. If a positive result means a 50% chance of having the disease, then $p$ is",
+    "options": [
+      "$0.1$",
+      "$0.5$",
+      "$0.9$",
+      "$0.05$"
+    ],
+    "answer": 0,
+    "explanation": "By Bayes' theorem $\\frac{0.9p}{0.9p + 0.1(1 - p)} = \\frac{1}{2}$, so $0.9p = 0.1(1 - p)$ and $p = 0.1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "$P(X = x) = c\\binom{4}{x}$ for $x = 0, 1, 2, 3, 4$ is a probability distribution when $c$ equals",
+    "options": [
+      "$\\frac{1}{4}$",
+      "$\\frac{1}{5}$",
+      "$\\frac{1}{10}$",
+      "$\\frac{1}{16}$"
+    ],
+    "answer": 3,
+    "explanation": "$\\sum_{x=0}^{4}\\binom{4}{x} = 2^4 = 16$, so $16c = 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The distribution function of $X$ is $F(x) = kx^2$ for $0 \\le x \\le 3$, with $F(x) = 1$ for $x > 3$. For $F$ to be continuous, $k$ must be",
+    "options": [
+      "$\\frac{2}{9}$",
+      "$\\frac{1}{3}$",
+      "$\\frac{1}{27}$",
+      "$\\frac{1}{9}$"
+    ],
+    "answer": 3,
+    "explanation": "$F(3) = 9k$ must equal 1, so $k = \\frac{1}{9}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "$X$ has density $f(x) = kx$ for $0 \\le x \\le 4$ and $0$ elsewhere. The value of $m$ for which $P(X \\le m) = \\frac{1}{4}$ is",
+    "options": [
+      "1",
+      "$\\sqrt{2}$",
+      "$2\\sqrt{2}$",
+      "2"
+    ],
+    "answer": 3,
+    "explanation": "$\\int_0^4 kx\\,dx = 8k = 1$ gives $k = \\frac{1}{8}$. Then $P(X \\le m) = \\frac{m^2}{16} = \\frac{1}{4}$, so $m = 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Two fair dice are thrown. The product of the two numbers is most likely to equal",
+    "options": [
+      "6 or 12 (equally likely)",
+      "12 only",
+      "6 only",
+      "4 or 6 (equally likely)"
+    ],
+    "answer": 0,
+    "explanation": "Product 6 comes from $(1,6),(6,1),(2,3),(3,2)$ and product 12 from $(2,6),(6,2),(3,4),(4,3)$: 4 ways each. Every other product has at most 3 ways."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two fair dice are thrown. The probability that the difference of the numbers (larger minus smaller) equals $k$ is $\\frac{1}{6}$ for",
+    "options": [
+      "$k = 3$ only",
+      "$k = 2$ or $k = 4$",
+      "$k = 1$ only",
+      "$k = 0$ or $k = 3$"
+    ],
+    "answer": 3,
+    "explanation": "$\\frac{1}{6} = \\frac{6}{36}$. A difference of 0 has 6 outcomes (doubles) and a difference of 3 has $(1,4),(2,5),(3,6)$ in either order: 6 outcomes."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Three independent events have probabilities $\\frac{1}{2}$, $\\frac{1}{3}$ and $k$. If the probability that none of them occurs is $\\frac{1}{4}$, then $k$ is",
+    "options": [
+      "$\\frac{1}{4}$",
+      "$\\frac{1}{6}$",
+      "$\\frac{5}{12}$",
+      "$\\frac{3}{4}$"
+    ],
+    "answer": 0,
+    "explanation": "$\\frac{1}{2} \\cdot \\frac{2}{3} \\cdot (1 - k) = \\frac{1}{4}$ gives $1 - k = \\frac{3}{4}$, so $k = \\frac{1}{4}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "If $P(A) = 0.8$ and $P(B) = 0.5$, the least possible value of $P(A \\mid B)$ is",
+    "options": [
+      "$0.8$",
+      "$0.6$",
+      "$0.4$",
+      "$0.3$"
+    ],
+    "answer": 1,
+    "explanation": "$P(A \\cap B) \\ge P(A) + P(B) - 1 = 0.3$, so $P(A \\mid B) = \\frac{P(A \\cap B)}{0.5} \\ge 0.6$, with equality when $A \\cup B$ is the whole sample space."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $P(A) > 0$, $P(B) > 0$ and $P(A \\mid B) > P(A)$, then it follows that",
+    "options": [
+      "$P(A \\cap B) = 0$",
+      "$P(B \\mid A) < P(B)$",
+      "$P(B \\mid A) = P(B)$",
+      "$P(B \\mid A) > P(B)$"
+    ],
+    "answer": 3,
+    "explanation": "$P(A \\mid B) > P(A)$ means $P(A \\cap B) > P(A)P(B)$; dividing by $P(A)$ gives $P(B \\mid A) > P(B)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For events $A$ and $B$ with $P(B) > 0$, the equation $P(A \\mid B) = P(A)$ holds exactly when",
+    "options": [
+      "$A \\subset B$",
+      "$A$ and $B$ are mutually exclusive",
+      "$P(A) = P(B)$",
+      "$A$ and $B$ are independent"
+    ],
+    "answer": 3,
+    "explanation": "$P(A \\mid B) = \\frac{P(A \\cap B)}{P(B)} = P(A)$ is the same as $P(A \\cap B) = P(A)P(B)$, the definition of independence."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A binomial variable has $n = 4$ and $P(X = 0) = \\frac{16}{81}$. The probability of success $p$ is",
+    "options": [
+      "$\\frac{1}{3}$",
+      "$\\frac{2}{3}$",
+      "$\\frac{4}{9}$",
+      "$\\frac{16}{81}$"
+    ],
+    "answer": 0,
+    "explanation": "$P(X = 0) = q^4 = \\frac{16}{81}$ gives $q = \\frac{2}{3}$, so $p = \\frac{1}{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A binomial variable with $p = \\frac{1}{3}$ has variance 4. The number of trials is",
+    "options": [
+      "36",
+      "18",
+      "9",
+      "12"
+    ],
+    "answer": 1,
+    "explanation": "$npq = n \\cdot \\frac{1}{3} \\cdot \\frac{2}{3} = \\frac{2n}{9} = 4$, so $n = 18$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Two events have $P(A) = 2k$ and $P(B) = 3k$. If they are mutually exclusive and exhaustive, then $k$ is",
+    "options": [
+      "$\\frac{1}{5}$",
+      "$\\frac{1}{2}$",
+      "$\\frac{1}{6}$",
+      "$\\frac{1}{3}$"
+    ],
+    "answer": 0,
+    "explanation": "Mutually exclusive and exhaustive events have probabilities adding to 1: $5k = 1$, so $k = \\frac{1}{5}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For events $A$ and $B$, the equation $P(A \\cup B) = P(A) + P(B)$ holds exactly when",
+    "options": [
+      "$P(A) = P(B)$",
+      "$A$ and $B$ are independent",
+      "$P(A \\cap B) = 0$",
+      "$P(A) + P(B) = 1$"
+    ],
+    "answer": 2,
+    "explanation": "In general $P(A \\cup B) = P(A) + P(B) - P(A \\cap B)$, so the simple sum holds exactly when $P(A \\cap B) = 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A point is chosen at random on the segment $[0, a]$. If the probability that it lies in $[0, 2]$ is $\\frac{1}{3}$, then $a$ is",
+    "options": [
+      "5",
+      "6",
+      "$\\frac{2}{3}$",
+      "3"
+    ],
+    "answer": 1,
+    "explanation": "The probability is the ratio of lengths: $\\frac{2}{a} = \\frac{1}{3}$, so $a = 6$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The eight observations $2, 5, 7, x, x + 2, 13, 15, 18$ are in increasing order and their median is 10. The value of $x$ is",
+    "options": [
+      "8",
+      "10",
+      "11",
+      "9"
+    ],
+    "answer": 3,
+    "explanation": "The median is the mean of the 4th and 5th values: $\\frac{x + (x + 2)}{2} = x + 1 = 10$, so $x = 9$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The data $4, 6, 8, 6, 9, 4, k, 8, 6$ have 6 as their only mode for every whole-number value of $k$ except",
+    "options": [
+      "4, 8 and 9",
+      "4 and 8",
+      "4 only",
+      "6 only"
+    ],
+    "answer": 1,
+    "explanation": "Without $k$, 6 occurs 3 times, 4 and 8 twice each. If $k = 4$ or $k = 8$, that value ties with 6 at 3 and the data become bimodal; any other $k$ leaves 6 as the only mode."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The variance of $x_1, x_2, \\ldots, x_n$ is 9 and the variance of $kx_1 + 5, kx_2 + 5, \\ldots, kx_n + 5$ is 36. The values of $k$ are",
+    "options": [
+      "$\\pm\\sqrt{2}$",
+      "2 only",
+      "$\\pm 4$",
+      "$\\pm 2$"
+    ],
+    "answer": 3,
+    "explanation": "Adding 5 does not change variance, and multiplying by $k$ multiplies it by $k^2$: $9k^2 = 36$, so $k = \\pm 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The standard deviation of the two numbers 4 and $k$ is 3. The possible values of $k$ are",
+    "options": [
+      "10 or $-2$",
+      "7 or 1",
+      "10 only",
+      "13 or $-5$"
+    ],
+    "answer": 0,
+    "explanation": "For two numbers the standard deviation is half their distance apart: $\\frac{|k - 4|}{2} = 3$, so $k - 4 = \\pm 6$, giving $k = 10$ or $k = -2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The regression line of $y$ on $x$ is $y = kx + 3$ and that of $x$ on $y$ is $x = \\frac{y}{4} + 1$. All the values of $k$ for which these can be the two regression lines are",
+    "options": [
+      "$k \\le 4$",
+      "$0 < k < 4$",
+      "$k \\ge 4$",
+      "$0 < k \\le \\frac{1}{4}$"
+    ],
+    "answer": 1,
+    "explanation": "$b_{yx} = k$ and $b_{xy} = \\frac{1}{4}$ must have the same sign, so $k > 0$, and $r^2 = b_{yx}b_{xy} = \\frac{k}{4} \\le 1$, so $k \\le 4$. But $k = 4$ gives $r^2 = 1$, when the two lines must coincide; here they would be $y = 4x + 3$ and $y = 4x - 4$, parallel and distinct, which is impossible. Hence $0 < k < 4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The correlation coefficient of $x$ and $y$ is $0.5$. If $u = 2x + 3$ and $v = ky - 1$ with $k \\ne 0$, the correlation of $u$ and $v$ is $-0.5$ exactly when",
+    "options": [
+      "$k = -2$",
+      "$k < 0$",
+      "$k = -\\frac{1}{2}$",
+      "$k > 0$"
+    ],
+    "answer": 1,
+    "explanation": "Changing origin does not affect $r$, and scaling multiplies it by the sign of the product of the scale factors. So $r(u, v) = \\mathrm{sign}(2k) \\times 0.5$, which is $-0.5$ for every negative $k$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A group of 20 students has mean mark 60 and a second group of $k$ students has mean mark 75. If the combined mean is 65, then $k$ is",
+    "options": [
+      "20",
+      "10",
+      "40",
+      "15"
+    ],
+    "answer": 1,
+    "explanation": "$\\frac{20 \\times 60 + 75k}{20 + k} = 65$ gives $1200 + 75k = 1300 + 65k$, so $k = 10$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A distribution has standard deviation 6 and coefficient of variation 12%. Its mean is",
+    "options": [
+      "2",
+      "0.72",
+      "72",
+      "50"
+    ],
+    "answer": 3,
+    "explanation": "$\\mathrm{CV} = \\frac{\\sigma}{\\bar{x}} \\times 100$, so $12 = \\frac{6}{\\bar{x}} \\times 100$ and $\\bar{x} = 50$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The values $x = 1, 2, 3, 4$ occur with frequencies $3, k, 5, 2$. If the mean is $2.5$, then $k$ is",
+    "options": [
+      "3",
+      "4",
+      "2",
+      "5"
+    ],
+    "answer": 2,
+    "explanation": "$\\frac{3 + 2k + 15 + 8}{10 + k} = 2.5$ gives $26 + 2k = 25 + 2.5k$, so $k = 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In a grouped distribution the modal class is 20-30, the class before it has frequency 8 and the class after it has frequency 6. If the mode is 24, the frequency of the modal class is",
+    "options": [
+      "10",
+      "12",
+      "16",
+      "14"
+    ],
+    "answer": 1,
+    "explanation": "Mode $= 20 + \\frac{f - 8}{2f - 8 - 6} \\times 10 = 24$ gives $\\frac{f - 8}{2f - 14} = 0.4$, so $f - 8 = 0.8f - 5.6$ and $f = 12$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The first quartile of a distribution is 15 and the third quartile is $k$. If the coefficient of quartile deviation is $0.25$, then $k$ is",
+    "options": [
+      "25",
+      "30",
+      "45",
+      "20"
+    ],
+    "answer": 0,
+    "explanation": "$\\frac{Q_3 - Q_1}{Q_3 + Q_1} = \\frac{k - 15}{k + 15} = \\frac{1}{4}$ gives $4k - 60 = k + 15$, so $k = 25$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The smallest observation in a data set is 12 and the coefficient of range is $0.6$. The largest observation is",
+    "options": [
+      "30",
+      "36",
+      "48",
+      "60"
+    ],
+    "answer": 2,
+    "explanation": "$\\frac{L - 12}{L + 12} = 0.6$ gives $L - 12 = 0.6L + 7.2$, so $0.4L = 19.2$ and $L = 48$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If the mean of $2, 4, 6, k$ is 5, the variance of these four numbers is",
+    "options": [
+      "4",
+      "5",
+      "$\\frac{20}{3}$",
+      "$\\sqrt{5}$"
+    ],
+    "answer": 1,
+    "explanation": "$\\frac{12 + k}{4} = 5$ gives $k = 8$. Deviations from 5 are $-3, -1, 1, 3$, so the variance is $\\frac{9 + 1 + 1 + 9}{4} = 5$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The variance of $n$ observations is zero exactly when",
+    "options": [
+      "their sum is zero",
+      "all the observations are equal",
+      "$n = 1$",
+      "their mean is zero"
+    ],
+    "answer": 1,
+    "explanation": "Variance is the mean of the squared deviations; it is zero only if every deviation from the mean is zero, i.e. all observations are equal."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For $r = \\frac{k - 1}{2}$ to be a possible correlation coefficient, $k$ must satisfy",
+    "options": [
+      "$-1 \\le k \\le 1$",
+      "$0 \\le k \\le 2$",
+      "$-1 \\le k \\le 3$",
+      "$-3 \\le k \\le 1$"
+    ],
+    "answer": 2,
+    "explanation": "A correlation coefficient lies in $[-1, 1]$: $-1 \\le \\frac{k - 1}{2} \\le 1$ gives $-1 \\le k \\le 3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The two regression lines are $2x - y = 4$ and $x - 2y + k = 0$. If the mean of $x$ is 5, then $k$ is",
+    "options": [
+      "6",
+      "3",
+      "7",
+      "-7"
+    ],
+    "answer": 2,
+    "explanation": "Both lines pass through $(\\bar{x}, \\bar{y})$. From the first, $\\bar{y} = 2(5) - 4 = 6$; then $5 - 12 + k = 0$ gives $k = 7$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Six items are ranked by two judges. For Spearman's rank correlation to equal $-1$, the sum of the squares of the rank differences must be",
+    "options": [
+      "105",
+      "70",
+      "0",
+      "35"
+    ],
+    "answer": 1,
+    "explanation": "$\\rho = -1$ means $\\frac{6\\sum d^2}{n(n^2 - 1)} = 2$, so $\\sum d^2 = \\frac{n(n^2 - 1)}{3} = \\frac{6 \\times 35}{3} = 70$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The mean of 10 observations was found to be 15. It was later found that the value 25 had been misread as $k$, and the correct mean is 16. The value of $k$ is",
+    "options": [
+      "35",
+      "25",
+      "15",
+      "10"
+    ],
+    "answer": 2,
+    "explanation": "Recorded sum $= 150$. Correct sum $= 150 - k + 25 = 160$, so $k = 15$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The two regression lines of $y$ on $x$ and of $x$ on $y$ coincide exactly when",
+    "options": [
+      "$\\sigma_x = \\sigma_y$",
+      "$r = 0$",
+      "$r = \\frac{1}{2}$",
+      "$|r| = 1$"
+    ],
+    "answer": 3,
+    "explanation": "The lines coincide when $b_{yx} = \\frac{1}{b_{xy}}$, i.e. $r^2 = b_{yx}b_{xy} = 1$, which is perfect correlation, $r = \\pm 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For 10 observations $\\sum x = 60$ and $\\sum x^2 = k$. If the variance is 4, then $k$ is",
+    "options": [
+      "360",
+      "400",
+      "40",
+      "396"
+    ],
+    "answer": 1,
+    "explanation": "$\\sigma^2 = \\frac{\\sum x^2}{n} - \\bar{x}^2 = \\frac{k}{10} - 36 = 4$, so $k = 400$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For how many real values of $k$ is the mean of $3, 7, k, 11, 15$ equal to their median?",
+    "options": [
+      "infinitely many",
+      "3",
+      "2",
+      "1"
+    ],
+    "answer": 1,
+    "explanation": "Mean $= \\frac{36 + k}{5}$. If $k \\le 7$ the median is 7, giving $k = -1$; if $7 \\le k \\le 11$ the median is $k$, giving $k = 9$; if $k \\ge 11$ the median is 11, giving $k = 19$. All three fit their cases."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Series A has mean 50 and standard deviation 10; series B has mean 40 and standard deviation $k$. Series B is more consistent than A exactly when",
+    "options": [
+      "$k < 10$",
+      "$k < 8$",
+      "$k < 12.5$",
+      "$k > 8$"
+    ],
+    "answer": 1,
+    "explanation": "The more consistent series has the smaller coefficient of variation. A has $\\frac{10}{50} = 20\\%$; B has $\\frac{k}{40}$, which is below $0.2$ when $k < 8$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The geometric mean of 2, 8 and $k$ is 4. The value of $k$ is",
+    "options": [
+      "8",
+      "16",
+      "4",
+      "2"
+    ],
+    "answer": 2,
+    "explanation": "$\\sqrt[3]{2 \\times 8 \\times k} = 4$ gives $16k = 64$, so $k = 4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The harmonic mean of 3 and $k$ is 4. The value of $k$ is",
+    "options": [
+      "6",
+      "4",
+      "12",
+      "5"
+    ],
+    "answer": 0,
+    "explanation": "$\\frac{2 \\times 3k}{3 + k} = 4$ gives $6k = 12 + 4k$, so $k = 6$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The arithmetic mean of the positive numbers $a$ and 9 exceeds their geometric mean by 2. The possible values of $a$ are",
+    "options": [
+      "16 or 4",
+      "49 or 1",
+      "25 or 1",
+      "25 only"
+    ],
+    "answer": 2,
+    "explanation": "$\\frac{a + 9}{2} - 3\\sqrt{a} = 2$ gives $(\\sqrt{a} - 3)^2 = 4$, so $\\sqrt{a} = 5$ or $1$, i.e. $a = 25$ or $a = 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For observations $x_1, x_2, \\ldots, x_n$, the sum $\\sum (x_i - a)^2$ is smallest when $a$ equals",
+    "options": [
+      "the mean",
+      "the median",
+      "the mode",
+      "zero"
+    ],
+    "answer": 0,
+    "explanation": "$\\sum (x_i - a)^2 = \\sum (x_i - \\bar{x})^2 + n(\\bar{x} - a)^2$, which is least when $a = \\bar{x}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For observations $x_1, x_2, \\ldots, x_n$, the sum $\\sum |x_i - a|$ is smallest when $a$ equals",
+    "options": [
+      "the mean",
+      "the mode",
+      "the median",
+      "the midrange"
+    ],
+    "answer": 2,
+    "explanation": "Moving $a$ towards the side holding more observations lowers $\\sum |x_i - a|$, so the sum is least when half the observations lie on each side of $a$, at the median."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The standard deviation of $a, a + d, a + 2d, a + 3d, a + 4d$ is 6. The values of $d$ are",
+    "options": [
+      "$\\pm 3\\sqrt{2}$",
+      "$\\pm 6$",
+      "$\\pm 3$",
+      "$\\pm\\sqrt{18}/2$"
+    ],
+    "answer": 0,
+    "explanation": "The deviations from the mean $a + 2d$ are $-2d, -d, 0, d, 2d$, so $\\sigma^2 = \\frac{10d^2}{5} = 2d^2 = 36$, giving $d = \\pm 3\\sqrt{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "$X$ takes the values 1, 2, 3 with $P(X = x) = \\frac{x + k}{12}$. The value of $k$ is",
+    "options": [
+      "6",
+      "2",
+      "3",
+      "4"
+    ],
+    "answer": 1,
+    "explanation": "The probabilities add to 1: $\\frac{(1 + 2 + 3) + 3k}{12} = 1$, so $6 + 3k = 12$ and $k = 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A biased coin shows heads with probability $p$. In two tosses, the chance of two heads is at most $\\frac{1}{4}$ and the chance of two tails is at most $\\frac{9}{16}$. The possible values of $p$ are",
+    "options": [
+      "$0 \\le p \\le \\frac{1}{2}$",
+      "$\\frac{7}{16} \\le p \\le \\frac{1}{2}$",
+      "$\\frac{1}{4} \\le p \\le \\frac{1}{2}$",
+      "$\\frac{1}{4} \\le p \\le \\frac{3}{4}$"
+    ],
+    "answer": 2,
+    "explanation": "$p^2 \\le \\frac{1}{4}$ gives $p \\le \\frac{1}{2}$, and $(1 - p)^2 \\le \\frac{9}{16}$ gives $1 - p \\le \\frac{3}{4}$, i.e. $p \\ge \\frac{1}{4}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "$X$ is binomial with $n = 6$, and $P(X = 6) = 64\\,P(X = 0)$. The probability of success $p$ is",
+    "options": [
+      "$\\frac{1}{3}$",
+      "$\\frac{2}{3}$",
+      "$\\frac{64}{65}$",
+      "$\\frac{1}{2}$"
+    ],
+    "answer": 1,
+    "explanation": "$\\frac{P(X = 6)}{P(X = 0)} = \\frac{p^6}{q^6} = 64$, so $\\frac{p}{q} = 2$, i.e. $p = 2(1 - p)$ and $p = \\frac{2}{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A number $x$ is chosen at random from the interval $[0, 2]$. If $P(x^2 \\le k) = \\frac{3}{4}$, then $k$ is",
+    "options": [
+      "$\\frac{9}{4}$",
+      "3",
+      "$\\frac{3}{2}$",
+      "$\\frac{3}{4}$"
+    ],
+    "answer": 0,
+    "explanation": "$x^2 \\le k$ means $x \\le \\sqrt{k}$, so $\\frac{\\sqrt{k}}{2} = \\frac{3}{4}$, giving $\\sqrt{k} = \\frac{3}{2}$ and $k = \\frac{9}{4}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The mean of $5, 10, 15, \\ldots, 5n$ is 30. The value of $n$ is",
+    "options": [
+      "12",
+      "6",
+      "11",
+      "10"
+    ],
+    "answer": 2,
+    "explanation": "The mean is $\\frac{5(1 + 2 + \\cdots + n)}{n} = \\frac{5(n + 1)}{2} = 30$, so $n + 1 = 12$ and $n = 11$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The mean of $k, 2k, 3k, 4k, 5k$ is 12. Their variance is",
+    "options": [
+      "32",
+      "40",
+      "8",
+      "16"
+    ],
+    "answer": 0,
+    "explanation": "The mean is $3k = 12$, so $k = 4$. The deviations are $-8, -4, 0, 4, 8$, giving variance $\\frac{64 + 16 + 0 + 16 + 64}{5} = 32$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The regression coefficient of $y$ on $x$ is $-0.5$ and that of $x$ on $y$ is $k$. Both can belong to the same data exactly when",
+    "options": [
+      "$k \\le -2$",
+      "$-2 \\le k < 0$",
+      "$0 < k \\le 2$",
+      "$-0.5 \\le k < 0$"
+    ],
+    "answer": 1,
+    "explanation": "The two coefficients must share the sign of $r$, so $k < 0$, and $r^2 = (-0.5)k \\le 1$ gives $k \\ge -2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The median of the ten numbers $1, 2, 3, \\ldots, 9$ and $k$ equals $5.5$ exactly when",
+    "options": [
+      "$k \\ge 5$",
+      "$k \\ge 5.5$",
+      "$k \\ge 6$",
+      "$k = 10$"
+    ],
+    "answer": 2,
+    "explanation": "The median is the mean of the 5th and 6th values. If $k \\ge 6$ these are 5 and 6, giving $5.5$. If $k < 6$ the 6th value is below 6 and the 5th is at most 5, so the median is below $5.5$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The mean of 6 observations is 10. When one more observation $k$ is added, the mean of the 7 observations becomes 11. The value of $k$ is",
+    "options": [
+      "21",
+      "17",
+      "11",
+      "16"
+    ],
+    "answer": 1,
+    "explanation": "The sum rises from $6 \\times 10 = 60$ to $7 \\times 11 = 77$, so $k = 17$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Variables $x$ and $y$ have variances 9 and 16, and $\\mathrm{Var}(x - y) = 13$. The correlation coefficient of $x$ and $y$ is",
+    "options": [
+      "$\\frac{13}{25}$",
+      "$-0.5$",
+      "$0.25$",
+      "$0.5$"
+    ],
+    "answer": 3,
+    "explanation": "$\\mathrm{Var}(x - y) = 9 + 16 - 2r(3)(4) = 25 - 24r = 13$, so $r = 0.5$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Two groups of equal size each have variance 4; their means are 10 and $k$. If the variance of the combined group is 13, the possible values of $k$ are",
+    "options": [
+      "16 or 4",
+      "19 or 1",
+      "13 or 7",
+      "16 only"
+    ],
+    "answer": 0,
+    "explanation": "For equal groups with equal variance, combined variance $= 4 + \\left(\\frac{k - 10}{2}\\right)^2 = 13$, so $|k - 10| = 6$, giving $k = 16$ or $k = 4$."
+  }
+]

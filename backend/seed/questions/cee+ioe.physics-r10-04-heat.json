@@ -1,0 +1,1442 @@
+[
+  {
+    "subject": "physics",
+    "topic": "Thermometry and Expansion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which one of these statements about the Celsius and Fahrenheit scales is correct?",
+    "options": [
+      "The two scales give the same number at a temperature of −40 degrees.",
+      "A rise of 1 °F is a larger temperature change than a rise of 1 °C.",
+      "A rise of 1 °C is exactly the same size as a rise of 1 °F.",
+      "The two scales give the same number at 0 degrees."
+    ],
+    "answer": 0,
+    "explanation": "From $F = \\frac{9}{5}C + 32$, putting $F = C$ gives $-\\frac{4}{5}C = 32$, so $C = -40$. A Celsius degree is $\\frac{9}{5}$ times as large as a Fahrenheit degree."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermometry and Expansion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about the triple point of water, used to define the kelvin, is correct?",
+    "options": [
+      "It is the temperature at which water boils and freezes together at 1 atm.",
+      "Ice, liquid water and water vapour coexist there at one definite temperature and pressure, which makes it easy to reproduce.",
+      "It lies at exactly 0 °C, the melting point of ice at normal atmospheric pressure.",
+      "It can be reached at any pressure simply by adjusting the temperature."
+    ],
+    "answer": 1,
+    "explanation": "The triple point is fixed at 273.16 K (0.01 °C) and a pressure of about 611 Pa; only one pair of values allows all three phases to coexist, so it is a reproducible fixed point."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermometry and Expansion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Four students describe a constant-volume gas thermometer. Which description is correct?",
+    "options": [
+      "At low pressures, thermometers filled with different gases give almost the same reading for the same body.",
+      "Its reading depends mainly on the expansion of the glass bulb that holds the gas.",
+      "It cannot be used to measure any temperature below 0 °C.",
+      "It works because, at constant volume, the gas pressure is inversely proportional to the absolute temperature."
+    ],
+    "answer": 0,
+    "explanation": "At low pressure all gases approach ideal behaviour, where $p \\propto T$ at constant volume, so their readings agree; this is why gas thermometers serve as standards, and they work well below 0 °C."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermometry and Expansion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A faulty thermometer reads 5 °C in melting ice and 95 °C in steam at 1 atm, and its scale is uniform. Which statement about it is correct?",
+    "options": [
+      "It shows the true temperature only when the true temperature is 50 °C.",
+      "When it reads 59 °C, the true temperature is 54 °C.",
+      "It reads correctly at every temperature, because the errors at the two fixed points cancel.",
+      "It reads exactly 5 °C too low at every temperature."
+    ],
+    "answer": 0,
+    "explanation": "True temperature $T = \\frac{(R - 5) \\times 100}{90}$. Setting $T = R$ gives $9R = 10R - 50$, so $R = 50$; a reading of 59 °C means $T = 54 \\times \\frac{10}{9} = 60$ °C."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermometry and Expansion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which statement about the coefficient of linear expansion of a solid is correct?",
+    "options": [
+      "It has the same numerical value whether temperature changes are measured in kelvin or in degrees Celsius.",
+      "It tells how far a rod lengthens per kelvin, whatever the rod's original length.",
+      "It has the same value for every solid.",
+      "Its SI unit is metre per kelvin."
+    ],
+    "answer": 0,
+    "explanation": "$\\alpha = \\frac{\\Delta L}{L\\,\\Delta T}$ is a fractional change per degree, with unit $\\mathrm{K^{-1}}$; a kelvin and a Celsius degree are the same size, so its value is the same on both scales."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermometry and Expansion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For an isotropic solid with coefficients $\\alpha$ (linear), $\\beta$ (area) and $\\gamma$ (volume), which statement is correct?",
+    "options": [
+      "The coefficient of area expansion is three times the linear coefficient.",
+      "The coefficient of volume expansion is about three times the coefficient of linear expansion.",
+      "The coefficient of volume expansion is one third of the linear coefficient.",
+      "The coefficient of volume expansion equals the cube of the linear coefficient."
+    ],
+    "answer": 1,
+    "explanation": "Each side grows by the factor $(1 + \\alpha \\Delta T)$, so volume grows by $(1 + \\alpha\\Delta T)^3 \\approx 1 + 3\\alpha\\Delta T$; hence $\\gamma \\approx 3\\alpha$ and $\\beta \\approx 2\\alpha$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermometry and Expansion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A flat steel plate has a circular hole cut in its middle. When the whole plate is heated evenly, which statement is correct?",
+    "options": [
+      "The hole becomes smaller, because the metal around it expands inwards.",
+      "The hole becomes larger, just as a disc of steel filling it would expand.",
+      "The hole becomes larger only if the plate is thinner than the hole's diameter.",
+      "The hole keeps the same size, because it contains no metal to expand."
+    ],
+    "answer": 1,
+    "explanation": "Uniform heating scales every length in the plate by the same factor $(1 + \\alpha\\Delta T)$, including the circumference of the hole, so the hole grows like the metal disc that was cut out."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermometry and Expansion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which one of these statements about the unusual expansion of water is WRONG?",
+    "options": [
+      "A pond freezes from the top downwards, so fish can survive in the water below.",
+      "Pure water has its greatest density at about 4 °C.",
+      "Water contracts steadily as it is cooled from 10 °C all the way down to 0 °C.",
+      "Ice floats on water because ice is less dense than water at 0 °C."
+    ],
+    "answer": 2,
+    "explanation": "Water contracts only down to about 4 °C; from 4 °C to 0 °C it expands, so the coldest water rises to the top and freezes there first."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermometry and Expansion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A mercury-in-glass thermometer at room temperature is plunged suddenly into hot water. Which statement about the mercury thread is correct?",
+    "options": [
+      "It first dips a little, because the glass bulb warms and expands before the mercury inside it does.",
+      "It stays exactly where it is until the glass and the mercury have reached the same temperature.",
+      "It rises at once, because mercury expands as soon as the bulb touches the hot water.",
+      "It first dips a little, because mercury contracts for a moment when it is suddenly heated."
+    ],
+    "answer": 0,
+    "explanation": "Heat reaches the glass first; the bulb's volume grows before the mercury warms, so the thread drops slightly, then rises as the mercury, which expands much more than glass, heats up."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermometry and Expansion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A steel rod is clamped between two rigid walls with no gap and heated by 50 K. Take Young's modulus of steel as $2 \\times 10^{11}$ Pa and $\\alpha = 1.2 \\times 10^{-5}\\ \\mathrm{K^{-1}}$. Which statement is correct?",
+    "options": [
+      "The thermal stress in the rod is $6 \\times 10^{7}$ Pa.",
+      "The thermal stress in the rod is $1.2 \\times 10^{8}$ Pa, whatever its length and cross-section.",
+      "A rod twice as long, heated in the same way, would have twice the thermal stress.",
+      "The force the rod exerts on the walls does not depend on its cross-sectional area."
+    ],
+    "answer": 1,
+    "explanation": "The prevented strain is $\\alpha\\Delta T$, so stress $= Y\\alpha\\Delta T = 2 \\times 10^{11} \\times 1.2 \\times 10^{-5} \\times 50 = 1.2 \\times 10^8$ Pa, independent of length; the force is stress times area, so it does depend on area."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermometry and Expansion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A liquid is heated in a glass flask. Which statement about its expansion is correct?",
+    "options": [
+      "The real coefficient equals the apparent coefficient minus the volume coefficient of the glass.",
+      "The apparent coefficient is always larger than the real coefficient.",
+      "The real coefficient of expansion of the liquid equals its apparent coefficient plus the volume coefficient of the glass.",
+      "The apparent coefficient is the same whatever material the flask is made of."
+    ],
+    "answer": 2,
+    "explanation": "The flask also expands, so the liquid seems to expand less than it really does: $\\gamma_{real} = \\gamma_{app} + \\gamma_{glass}$, and the apparent value depends on the container."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermometry and Expansion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A pendulum clock with a brass rod keeps correct time in spring. Which statement about it in hot summer is correct?",
+    "options": [
+      "It loses time, because the bob becomes heavier when it is warm.",
+      "It gains time, because heat makes the pendulum swing faster.",
+      "It loses time, because the longer rod gives the pendulum a longer period.",
+      "Its time-keeping does not change, because a pendulum's period does not depend on its length."
+    ],
+    "answer": 2,
+    "explanation": "The period is $T = 2\\pi\\sqrt{L/g}$; heat lengthens the rod, so each swing takes longer and the clock runs slow. The mass of the bob does not affect the period."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermometry and Expansion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which statement about absolute zero is correct?",
+    "options": [
+      "Temperatures below 0 K can be reached with a strong enough refrigerator.",
+      "Absolute zero is 0 K, which is −273.15 °C, and no temperature below it is possible.",
+      "At absolute zero an ideal gas kept at constant volume would exert its greatest pressure.",
+      "Absolute zero is −273.15 °F."
+    ],
+    "answer": 1,
+    "explanation": "0 K = −273.15 °C is the lower limit of temperature; for an ideal gas at constant volume $p \\propto T$, so its pressure would fall to zero there."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermometry and Expansion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A solid with volume coefficient of expansion $\\gamma$ is heated through a small rise $\\Delta T$. Which statement about its density is correct?",
+    "options": [
+      "Its density stays the same, because its mass does not change.",
+      "Its density rises by approximately the fraction $\\gamma\\Delta T$.",
+      "Its density falls by approximately the fraction $\\gamma\\Delta T$.",
+      "Its density falls by approximately the fraction $\\alpha\\Delta T$, where $\\alpha$ is the linear coefficient."
+    ],
+    "answer": 2,
+    "explanation": "Mass is fixed while volume grows to $V(1 + \\gamma\\Delta T)$, so $\\rho' = \\frac{\\rho}{1 + \\gamma\\Delta T} \\approx \\rho(1 - \\gamma\\Delta T)$: a fall by the fraction $\\gamma\\Delta T$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermometry and Expansion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about practical thermometers is correct?",
+    "options": [
+      "The constriction in a clinical thermometer makes the mercury rise more quickly.",
+      "A thermocouple measures temperature by the different expansion of its two metals.",
+      "A platinum resistance thermometer uses the rise in electrical resistance of platinum as its temperature rises.",
+      "Mercury is used in thermometers because it has a high specific heat capacity."
+    ],
+    "answer": 2,
+    "explanation": "Platinum's resistance increases steadily with temperature. Mercury is chosen partly for its low specific heat; a thermocouple uses the emf at a junction of two metals; the constriction stops mercury from falling back."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermometry and Expansion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "An ideal gas is heated at constant pressure. Which statement about its volume coefficient of expansion is correct?",
+    "options": [
+      "Measured from 0 °C, it is about $\\frac{1}{273}$ per °C, the same for every ideal gas.",
+      "At constant pressure, it becomes larger as the gas gets hotter.",
+      "It is about $10^{-5}$ per °C, similar to that of common solids.",
+      "It is smaller than the volume coefficient of most liquids."
+    ],
+    "answer": 0,
+    "explanation": "At constant pressure $V \\propto T$, so $\\frac{1}{V}\\frac{dV}{dT} = \\frac{1}{T}$: about $\\frac{1}{273}$ per kelvin at 0 °C for all ideal gases, far larger than for solids or liquids, and it decreases as $T$ rises."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermometry and Expansion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which one of these statements about temperature scales is WRONG?",
+    "options": [
+      "A temperature difference of 30 °C is the same as a difference of 30 K.",
+      "Water at 20 °C has twice the absolute temperature of water at 10 °C.",
+      "A temperature difference of 30 °C is the same as a difference of 54 °F.",
+      "A body at 300 K is at 26.85 °C."
+    ],
+    "answer": 1,
+    "explanation": "Absolute temperatures must be compared in kelvin: 293.15 K is not twice 283.15 K. The other three follow from $T = t + 273.15$ and a Celsius degree being $\\frac{9}{5}$ Fahrenheit degrees."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermometry and Expansion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Each edge of a metal cube becomes 0.2 % longer when the cube is heated. Which statement is correct?",
+    "options": [
+      "Its volume increases by about 0.008 %, the cube of 0.2 %.",
+      "Its volume increases by about 0.6 %.",
+      "Its volume increases by about 0.2 %, the same as each edge.",
+      "Its volume increases by about 0.8 %."
+    ],
+    "answer": 1,
+    "explanation": "$V' = L^3(1.002)^3 \\approx V(1 + 3 \\times 0.002) = 1.006\\,V$, an increase of about 0.6 %."
+  },
+  {
+    "subject": "physics",
+    "topic": "Calorimetry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which statement about specific heat capacity is correct?",
+    "options": [
+      "Two bodies at the same temperature always contain the same amount of heat.",
+      "The heat capacity of a body does not depend on its mass.",
+      "It is the heat needed to raise the temperature of unit mass of a substance by one kelvin, and it differs from material to material.",
+      "A substance with a high specific heat capacity warms up quickly when heated."
+    ],
+    "answer": 2,
+    "explanation": "$c = \\frac{Q}{m\\Delta T}$ is a property of the material; heat capacity $mc$ grows with mass, and a large $c$ means a slow rise in temperature for a given heat supply."
+  },
+  {
+    "subject": "physics",
+    "topic": "Calorimetry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Ice at 0 °C is melting steadily while heat is supplied to it. Which statement is correct?",
+    "options": [
+      "The heat supplied increases the potential energy of the molecules, not their average kinetic energy.",
+      "The latent heat of fusion of ice is larger than the latent heat of vaporisation of water.",
+      "Melting gives out heat to the surroundings.",
+      "The temperature of the ice rises slowly while it melts."
+    ],
+    "answer": 0,
+    "explanation": "During melting the temperature, and so the average kinetic energy, stays at 0 °C; the latent heat goes into breaking the bonds that hold the solid together. Vaporisation needs much more energy than fusion."
+  },
+  {
+    "subject": "physics",
+    "topic": "Calorimetry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement explains why steam at 100 °C causes a worse burn than the same mass of boiling water?",
+    "options": [
+      "Steam gives up its large latent heat of vaporisation as it condenses on the skin, before cooling like hot water.",
+      "Steam is always at a much higher temperature than 100 °C.",
+      "Steam has a much larger specific heat capacity than liquid water.",
+      "Steam conducts heat to the skin far better than liquid water does."
+    ],
+    "answer": 0,
+    "explanation": "Each gram of condensing steam releases about 2260 J at 100 °C, on top of the heat both release on cooling, so steam delivers far more heat to the skin."
+  },
+  {
+    "subject": "physics",
+    "topic": "Calorimetry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "100 g of water at 80 °C is mixed with 300 g of water at 20 °C in an insulated vessel of negligible heat capacity. Which statement is correct?",
+    "options": [
+      "The hot water loses more heat than the cold water gains, even with no loss to the surroundings.",
+      "The final temperature is 65 °C.",
+      "The final temperature is 35 °C.",
+      "The final temperature is 50 °C, the average of the two temperatures."
+    ],
+    "answer": 2,
+    "explanation": "Heat lost = heat gained: $100(80 - T) = 300(T - 20)$, so $8000 + 6000 = 400T$ and $T = 35$ °C."
+  },
+  {
+    "subject": "physics",
+    "topic": "Calorimetry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "50 g of ice at 0 °C is dropped into 200 g of water at 40 °C in an insulated vessel of negligible heat capacity. Take $L_f = 336$ J/g and $c = 4.2$ J g⁻¹ K⁻¹. Which statement is correct?",
+    "options": [
+      "The final temperature is 20 °C.",
+      "The final temperature is 32 °C.",
+      "All the ice melts and the final temperature is 16 °C.",
+      "Only part of the ice melts and the mixture stays at 0 °C."
+    ],
+    "answer": 2,
+    "explanation": "Water cooling to 0 °C can give $200 \\times 4.2 \\times 40 = 33600$ J, more than the 16800 J needed to melt the ice. The remaining 16800 J warms 250 g: $\\Delta T = \\frac{16800}{250 \\times 4.2} = 16$ °C."
+  },
+  {
+    "subject": "physics",
+    "topic": "Calorimetry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A copper calorimeter has mass 200 g; the specific heat of copper is 0.42 J g⁻¹ K⁻¹ and of water 4.2 J g⁻¹ K⁻¹. Which statement is correct?",
+    "options": [
+      "Its water equivalent is 20 g.",
+      "Its heat capacity is 0.42 J/K, the same as its specific heat.",
+      "Its water equivalent is 2000 g.",
+      "Its water equivalent is 200 g, equal to its own mass."
+    ],
+    "answer": 0,
+    "explanation": "Water equivalent $= \\frac{mc}{c_w} = \\frac{200 \\times 0.42}{4.2} = 20$ g; its heat capacity is $200 \\times 0.42 = 84$ J/K."
+  },
+  {
+    "subject": "physics",
+    "topic": "Calorimetry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "When hot and cold bodies are placed in contact inside an insulated box, which statement is correct?",
+    "options": [
+      "Heat flows from the body holding more heat to the one holding less, even if the second is hotter.",
+      "Temperature flows from the hotter body to the colder body until both hold equal amounts of heat.",
+      "The heat lost by the hotter bodies equals the heat gained by the colder bodies until they reach a common temperature.",
+      "The common final temperature is always the average of the starting temperatures."
+    ],
+    "answer": 2,
+    "explanation": "Heat flows from higher to lower temperature, and with no loss to the outside energy conservation gives heat lost = heat gained; the final temperature depends on the masses and specific heats."
+  },
+  {
+    "subject": "physics",
+    "topic": "Calorimetry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Water is boiled in an open pot high in the Himalaya. Which statement is correct?",
+    "options": [
+      "It boils below 100 °C, because the air pressure there is lower than at sea level.",
+      "It boils above 100 °C, because it takes longer to reach boiling.",
+      "It boils at exactly 100 °C, because the boiling point of water does not depend on pressure.",
+      "It boils below 100 °C, because the air there is colder."
+    ],
+    "answer": 0,
+    "explanation": "Water boils when its vapour pressure equals the surrounding pressure; at lower pressure this happens at a lower temperature, which is why food cooks slowly at altitude."
+  },
+  {
+    "subject": "physics",
+    "topic": "Calorimetry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which statement correctly separates heat from temperature?",
+    "options": [
+      "Heat is energy transferred because of a temperature difference, while temperature measures the average random kinetic energy of the molecules.",
+      "Heat and temperature are both measured in joules.",
+      "A bucket of water at 40 °C has a higher temperature than a cup of water at 60 °C, because it holds more energy.",
+      "A body contains a fixed quantity of heat that it keeps until it is cooled."
+    ],
+    "answer": 0,
+    "explanation": "Temperature is measured in kelvin and does not depend on the amount of matter; heat, in joules, is energy in transit between bodies at different temperatures."
+  },
+  {
+    "subject": "physics",
+    "topic": "Calorimetry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A hot metal block is dropped into cold water in a calorimeter to find the metal's specific heat, but some heat leaks to the room before the final reading. Which statement about the result is correct?",
+    "options": [
+      "The calculated specific heat comes out larger than its true value.",
+      "The calculated specific heat of the metal comes out smaller than its true value.",
+      "The leak affects the result only if the calorimeter is made of a poor conductor.",
+      "The leak has no effect, because the heat lost cancels between the block and the water."
+    ],
+    "answer": 1,
+    "explanation": "The leak makes the final temperature lower, so the water's measured heat gain is smaller while the block's measured fall is larger; $c = \\frac{Q_{water}}{m\\Delta T_{block}}$ therefore comes out too small."
+  },
+  {
+    "subject": "physics",
+    "topic": "Calorimetry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which one of these statements about evaporation and boiling is WRONG?",
+    "options": [
+      "Evaporation cools the liquid that is left behind.",
+      "Evaporation is faster when the air above the liquid is humid.",
+      "Boiling takes place throughout the liquid, at a fixed temperature for a given pressure.",
+      "Evaporation takes place at all temperatures, from the surface of a liquid."
+    ],
+    "answer": 1,
+    "explanation": "Humid air already holds much vapour, so fewer molecules escape net from the liquid and evaporation slows down; dry, moving air speeds it up."
+  },
+  {
+    "subject": "physics",
+    "topic": "Calorimetry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A loaded thin wire hung over a block of ice slowly cuts through it, yet the block stays in one piece. Which statement is correct?",
+    "options": [
+      "Pressure has no effect on the melting point of ice.",
+      "Raising the pressure raises the melting point of ice.",
+      "Raising the pressure slightly lowers the melting point of ice, so ice melts under the wire and refreezes above it.",
+      "After the wire passes, the block is left split into two separate pieces."
+    ],
+    "answer": 2,
+    "explanation": "Ice contracts on melting, so extra pressure lowers its melting point; the ice under the wire melts, the water flows above the wire where the pressure is normal and freezes again (regelation)."
+  },
+  {
+    "subject": "physics",
+    "topic": "Calorimetry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A 1 kW electric kettle heats 2 kg of water from 20 °C to 80 °C; take $c = 4200$ J kg⁻¹ K⁻¹. Which statement is correct?",
+    "options": [
+      "Heat losses to the surroundings would make the time shorter than 8.4 minutes.",
+      "Ignoring heat losses, it takes 2 minutes.",
+      "A 2 kW kettle heating 4 kg of water through the same rise would take half as long.",
+      "Ignoring heat losses, it takes 8.4 minutes."
+    ],
+    "answer": 3,
+    "explanation": "$Q = 2 \\times 4200 \\times 60 = 504000$ J, and $t = \\frac{504000}{1000} = 504$ s $= 8.4$ min. Losses lengthen the time; doubling both power and mass leaves it unchanged."
+  },
+  {
+    "subject": "physics",
+    "topic": "Calorimetry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Two blocks of equal mass, one of aluminium and one of lead, each receive the same quantity of heat. Aluminium has the larger specific heat. Which statement is correct?",
+    "options": [
+      "Both blocks rise by the same amount, because their masses are equal.",
+      "The lead block shows the larger rise in temperature.",
+      "The denser block always shows the smaller rise in temperature.",
+      "The aluminium block shows the larger rise in temperature."
+    ],
+    "answer": 1,
+    "explanation": "$\\Delta T = \\frac{Q}{mc}$: with equal $Q$ and $m$, the block with the smaller specific heat, lead, warms more."
+  },
+  {
+    "subject": "physics",
+    "topic": "Calorimetry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which statement about the latent heats of water is correct?",
+    "options": [
+      "Its latent heat of vaporisation, about 2.26 MJ/kg, is much larger than its latent heat of fusion, about 0.336 MJ/kg.",
+      "Its latent heat of fusion is larger than its latent heat of vaporisation.",
+      "Its latent heats of fusion and vaporisation are equal.",
+      "Latent heat is measured in joules per kelvin."
+    ],
+    "answer": 0,
+    "explanation": "Separating molecules completely into a gas needs far more energy than loosening them into a liquid; latent heat is energy per unit mass, J/kg."
+  },
+  {
+    "subject": "physics",
+    "topic": "Calorimetry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement explains why sweating keeps the body cool?",
+    "options": [
+      "Sweat is cooler than the body when it comes out of the skin.",
+      "Sweating cools the body faster in humid weather than in dry weather.",
+      "Evaporation needs no energy, so the cooling comes from the moisture alone.",
+      "As sweat evaporates, it takes its latent heat of vaporisation from the skin."
+    ],
+    "answer": 3,
+    "explanation": "The fastest molecules escape during evaporation, and the energy for this comes from the skin; humid air slows evaporation and so reduces the cooling."
+  },
+  {
+    "subject": "physics",
+    "topic": "Calorimetry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "10 g of steam at 100 °C is passed into 300 g of water at 20 °C in an insulated vessel of negligible heat capacity until it all condenses. Take $L_v = 540$ cal/g and $c = 1$ cal g⁻¹ °C⁻¹. Which statement is correct?",
+    "options": [
+      "The mixture ends at 100 °C, because steam keeps its temperature until it has all condensed.",
+      "The final temperature is 38 °C.",
+      "The final temperature is 40 °C.",
+      "The final temperature is about 22.6 °C."
+    ],
+    "answer": 2,
+    "explanation": "Heat given by the steam: $10 \\times 540 + 10 \\times (100 - T)$; heat taken by the water: $300(T - 20)$. Equating, $6400 - 10T = 300T - 6000$, so $310T = 12400$ and $T = 40$ °C."
+  },
+  {
+    "subject": "physics",
+    "topic": "Calorimetry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Ice at −10 °C is heated at a steady rate until it has all turned to steam at 100 °C. Which statement about its temperature-time graph is correct?",
+    "options": [
+      "The slope while the ice warms is the same as the slope while the water warms.",
+      "The temperature rises slowly during the melting part.",
+      "The flat part for boiling lasts longer than the flat part for melting.",
+      "The longest part is the warming of water from 0 °C to 100 °C."
+    ],
+    "answer": 2,
+    "explanation": "Per gram, boiling needs about 2260 J, melting 336 J and warming water through 100 K only 420 J; ice has about half the specific heat of water, so it warms faster and its slope is steeper."
+  },
+  {
+    "subject": "physics",
+    "topic": "Heat Transfer",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which statement about the ways heat is transferred is correct?",
+    "options": [
+      "In metals, conduction happens mainly by atoms flowing from the hot end to the cold end.",
+      "In convection, heat is carried by the bulk movement of the fluid itself.",
+      "Heat radiation needs a material medium to travel through.",
+      "Convection can take place inside a solid block of metal."
+    ],
+    "answer": 1,
+    "explanation": "Convection needs a fluid that can flow; radiation crosses a vacuum, as sunlight does; in metals conduction is mainly by free electrons, with atoms only vibrating about fixed positions."
+  },
+  {
+    "subject": "physics",
+    "topic": "Heat Transfer",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Heat is conducted steadily through a flat wall whose two faces are held at fixed temperatures. Which statement is correct?",
+    "options": [
+      "Doubling the thickness of the wall doubles the rate of heat flow.",
+      "Doubling the area of the wall halves the rate of heat flow.",
+      "The rate of heat flow depends only on the temperature of the hotter face.",
+      "Doubling the thickness of the wall halves the rate of heat flow through it."
+    ],
+    "answer": 3,
+    "explanation": "Fourier's law gives $H = \\frac{kA(T_1 - T_2)}{L}$: the rate is inversely proportional to thickness, proportional to area and set by the temperature difference."
+  },
+  {
+    "subject": "physics",
+    "topic": "Heat Transfer",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Two slabs of different materials are pressed together face to face, and heat flows steadily through one and then the other. Which statement is correct?",
+    "options": [
+      "The same heat current passes through each slab.",
+      "More heat per second passes through the slab of higher conductivity.",
+      "The combined thermal resistance is less than that of either slab.",
+      "The larger temperature drop is across the slab of higher conductivity."
+    ],
+    "answer": 0,
+    "explanation": "In steady state no heat builds up at the junction, so the current is the same in both; series resistances add, and the bigger drop $\\Delta T = HR$ is across the poorer conductor."
+  },
+  {
+    "subject": "physics",
+    "topic": "Heat Transfer",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A copper rod 0.5 m long with cross-section 2 cm² has its ends held at 100 °C and 0 °C, and its sides are insulated. Take $k = 400$ W m⁻¹ K⁻¹. Which statement is correct?",
+    "options": [
+      "The steady heat current along the rod is 1600 W.",
+      "The steady heat current along the rod is 16 W.",
+      "The steady heat current along the rod is 4 W.",
+      "In the steady state every point of the rod is at the same temperature."
+    ],
+    "answer": 1,
+    "explanation": "$H = \\frac{kA\\Delta T}{L} = \\frac{400 \\times 2 \\times 10^{-4} \\times 100}{0.5} = 16$ W. In steady state the temperature falls uniformly along the rod; it is not the same everywhere."
+  },
+  {
+    "subject": "physics",
+    "topic": "Heat Transfer",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The absolute temperature of a black body is doubled. Which statement is correct?",
+    "options": [
+      "Raising it from 100 °C to 200 °C would also make the radiated power 16 times as large.",
+      "The power it radiates becomes 4 times as large.",
+      "The power it radiates becomes twice as large.",
+      "The power it radiates becomes 16 times as large."
+    ],
+    "answer": 3,
+    "explanation": "Stefan's law: $P = \\sigma A T^4$, so $2^4 = 16$. The law uses kelvin: 373 K to 473 K is not a doubling of $T$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Heat Transfer",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A piece of iron is heated until it glows dull red and then bright white. Which statement is correct?",
+    "options": [
+      "As it gets hotter, the wavelength of strongest radiation becomes longer.",
+      "The wavelength of strongest radiation is directly proportional to the absolute temperature.",
+      "The iron is hotter when it glows red than when it glows white.",
+      "As it gets hotter, the wavelength at which it radiates most strongly becomes shorter."
+    ],
+    "answer": 3,
+    "explanation": "Wien's law: $\\lambda_m T = b$, a constant, so $\\lambda_m \\propto \\frac{1}{T}$; hotter bodies peak at shorter wavelengths and white-hot iron is hotter than red-hot iron."
+  },
+  {
+    "subject": "physics",
+    "topic": "Heat Transfer",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which statement about the absorption and emission of heat radiation is correct?",
+    "options": [
+      "A polished silver surface absorbs radiation better than a dull black surface.",
+      "A good absorber of radiation is a poor emitter at the same temperature.",
+      "A black body absorbs all radiation falling on it but emits none.",
+      "At a given temperature, a good absorber of radiation is also a good emitter."
+    ],
+    "answer": 3,
+    "explanation": "Kirchhoff's law: the ratio of emissive power to absorptivity is the same for all bodies at a given temperature, so good absorbers are good emitters; a heated black body is the best emitter."
+  },
+  {
+    "subject": "physics",
+    "topic": "Heat Transfer",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which one of these statements about a vacuum flask is WRONG?",
+    "options": [
+      "The vacuum between its walls cuts down conduction and convection.",
+      "The vacuum between its walls stops heat transfer by radiation.",
+      "The stopper reduces heat loss by convection and evaporation.",
+      "The silvered walls reduce heat transfer by radiation."
+    ],
+    "answer": 1,
+    "explanation": "Radiation can cross a vacuum, so the vacuum does nothing to stop it; that is the job of the shiny silvered surfaces."
+  },
+  {
+    "subject": "physics",
+    "topic": "Heat Transfer",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A cup of tea cools in a room. Which statement about Newton's law of cooling is correct?",
+    "options": [
+      "For a small temperature excess, the rate of cooling is proportional to the difference between the tea's temperature and the room's.",
+      "The rate of cooling is proportional to the temperature of the tea alone.",
+      "The rate of cooling does not depend on the surface area of the tea exposed.",
+      "The tea cools at a constant rate until it reaches room temperature."
+    ],
+    "answer": 0,
+    "explanation": "Newton's law gives $\\frac{dT}{dt} = -k(T - T_0)$, so cooling slows as the tea nears room temperature; the constant $k$ grows with exposed area."
+  },
+  {
+    "subject": "physics",
+    "topic": "Heat Transfer",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A body cools from 70 °C to 50 °C in 5 minutes in a room at 20 °C. Using Newton's law of cooling with average temperatures, which statement is correct?",
+    "options": [
+      "It takes less than 5 minutes to cool from 50 °C to 30 °C.",
+      "In the next 5 minutes it cools by another 20 °C, to 30 °C.",
+      "In the next 5 minutes it cools to about 38 °C.",
+      "Its rate of cooling stays at 4 °C per minute until it reaches room temperature."
+    ],
+    "answer": 2,
+    "explanation": "First interval: $\\frac{20}{5} = k(60 - 20)$, so $k = 0.1$ per min. Next: $\\frac{50 - T}{5} = 0.1\\left(\\frac{50 + T}{2} - 20\\right)$, giving $1.25T = 47.5$ and $T = 38$ °C."
+  },
+  {
+    "subject": "physics",
+    "topic": "Heat Transfer",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "On a hot sunny day, which statement about clothing is correct?",
+    "options": [
+      "Dark clothes absorb more sunlight than white clothes, so white clothes keep you cooler.",
+      "The colour of clothing affects only heat conduction, not radiation.",
+      "Dark clothes reflect more sunlight than white clothes.",
+      "White clothes keep you cooler because they radiate heat away faster than dark ones."
+    ],
+    "answer": 0,
+    "explanation": "Dark surfaces absorb most of the radiation falling on them, while white surfaces reflect most of it; this is an effect on radiation, not conduction."
+  },
+  {
+    "subject": "physics",
+    "topic": "Heat Transfer",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which statement about a sea breeze on a sunny afternoon is correct?",
+    "options": [
+      "The breeze blows from the land towards the sea during the day.",
+      "The sea heats up faster than the land, because water has a lower specific heat.",
+      "The breeze is driven by radiation alone, without any convection.",
+      "The land heats up faster than the sea, so warm air rises over the land and cooler air blows in from the sea."
+    ],
+    "answer": 3,
+    "explanation": "Water has a much higher specific heat than soil, so by day the land is warmer; the hot air above it rises and cooler sea air flows in to replace it, a convection current."
+  },
+  {
+    "subject": "physics",
+    "topic": "Heat Transfer",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two identical metal rods are used to carry heat between a hot and a cold reservoir. Which statement is correct?",
+    "options": [
+      "Placed side by side, they carry the same heat current as one rod.",
+      "Placed side by side between the reservoirs, the two rods carry twice the heat current of one rod.",
+      "Joined end to end, the two rods carry twice the heat current of one rod.",
+      "Placed side by side, the two rods carry half the heat current of one rod."
+    ],
+    "answer": 1,
+    "explanation": "Side by side the rods act in parallel and their conductances add, so the current doubles; end to end the resistance doubles and the current halves."
+  },
+  {
+    "subject": "physics",
+    "topic": "Heat Transfer",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A wall is made of two layers of equal thickness; the outer face of layer P, whose conductivity is twice that of layer Q, is at 100 °C and the outer face of Q is at 0 °C. Which statement is correct?",
+    "options": [
+      "The larger temperature drop is across layer P, the better conductor.",
+      "The temperature at the junction is 50 °C, midway between the outer faces.",
+      "The temperature at the junction is about 33.3 °C.",
+      "The temperature at the junction of the layers is about 66.7 °C."
+    ],
+    "answer": 3,
+    "explanation": "Thermal resistances are $R_P = \\frac{L}{2kA}$ and $R_Q = \\frac{L}{kA}$, so P takes one third of the 100 K drop: junction $= 100 - 33.3 = 66.7$ °C, with the larger drop across Q."
+  },
+  {
+    "subject": "physics",
+    "topic": "Heat Transfer",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about a perfect black body is correct?",
+    "options": [
+      "A perfect black body looks black at every temperature.",
+      "A perfect black body emits radiation of only one wavelength.",
+      "A highly polished metal surface is nearly a perfect black body.",
+      "A small hole in the wall of a large hollow enclosure behaves almost like a perfect black body."
+    ],
+    "answer": 3,
+    "explanation": "Radiation entering the hole is reflected many times inside and almost all of it is absorbed. A hot black body glows brightly and emits a continuous spectrum; polished metal reflects most radiation."
+  },
+  {
+    "subject": "physics",
+    "topic": "Heat Transfer",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A body stands in a room at the same temperature as itself. Which statement is correct?",
+    "options": [
+      "It stops emitting radiation, because there is no temperature difference.",
+      "Its net rate of loss is proportional to $(T - T_0)^4$, which is zero here.",
+      "Only bodies hotter than their surroundings emit any radiation.",
+      "It still emits radiation, but it absorbs the same amount from the room, so its net loss is zero."
+    ],
+    "answer": 3,
+    "explanation": "Every body above 0 K radiates; the net loss is $\\sigma A(T^4 - T_0^4)$, which is zero when $T = T_0$ because emission and absorption balance."
+  },
+  {
+    "subject": "physics",
+    "topic": "Heat Transfer",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Take Wien's constant as $2.9 \\times 10^{-3}$ m K. Which statement is correct?",
+    "options": [
+      "A body at 290 K radiates most strongly at a wavelength of about 10 nm.",
+      "A star whose radiation peaks at 250 nm is cooler than one that peaks at 500 nm.",
+      "A star whose radiation peaks at 1000 nm is at about 11600 K.",
+      "A star whose radiation peaks at 500 nm has a surface temperature of about 5800 K."
+    ],
+    "answer": 3,
+    "explanation": "$T = \\frac{b}{\\lambda_m} = \\frac{2.9 \\times 10^{-3}}{5 \\times 10^{-7}} = 5800$ K. Peak wavelength falls as temperature rises, and at 290 K it is about $10^{-5}$ m, that is 10 μm."
+  },
+  {
+    "subject": "physics",
+    "topic": "Heat Transfer",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "On a cold morning, an iron railing feels much colder to the hand than a wooden bench beside it. Which statement is correct?",
+    "options": [
+      "The iron is really at a lower temperature than the wood.",
+      "Iron has a higher specific heat than wood, so it stays colder.",
+      "Wood produces a little heat of its own, so it feels warmer.",
+      "Both are at the same temperature, but iron conducts heat away from the hand much faster than wood."
+    ],
+    "answer": 3,
+    "explanation": "Objects left together reach the same temperature; the feeling of cold measures how fast heat leaves the skin, which is fast for a good conductor like iron."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinetic Theory of Gases",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Two ideal gases that do not react are mixed in one closed vessel at a fixed temperature. Which statement is correct?",
+    "options": [
+      "The total pressure is the average of the pressures the two gases would exert alone.",
+      "The heavier gas exerts most of the pressure, whatever the numbers of molecules.",
+      "Each gas exerts its pressure only on the part of the vessel it occupies, so the pressures do not add.",
+      "The total pressure is the sum of the pressures each gas would exert if it alone filled the whole vessel."
+    ],
+    "answer": 3,
+    "explanation": "Dalton's law: each gas spreads through the whole vessel and its molecules strike the walls independently, so $p = p_1 + p_2$, with each partial pressure set by its own $nRT/V$, not by molecular mass."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinetic Theory of Gases",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement explains where the pressure of a gas on the walls of its container comes from?",
+    "options": [
+      "The pressure comes mainly from the weight of the gas pressing down.",
+      "Molecules hitting a wall have their momentum changed, and the wall must push on them, so they push on the wall.",
+      "Molecules at rest against the wall press on it steadily.",
+      "The molecules repel the wall from a distance without touching it."
+    ],
+    "answer": 1,
+    "explanation": "Each collision reverses the normal component of momentum, giving an impulse $2mv_x$; the rate of these impulses per unit area is the pressure."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinetic Theory of Gases",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Hydrogen and oxygen are kept at the same temperature. Which statement is correct?",
+    "options": [
+      "Oxygen molecules have the larger average kinetic energy, because they are heavier.",
+      "Hydrogen molecules have a higher rms speed than oxygen molecules.",
+      "Doubling the kelvin temperature doubles the rms speed of either gas.",
+      "Both gases have the same rms speed, because they are at the same temperature."
+    ],
+    "answer": 1,
+    "explanation": "Mean kinetic energy $\\frac{3}{2}kT$ is the same for both, so $v_{rms} = \\sqrt{\\frac{3RT}{M}}$ is larger for the lighter gas; doubling $T$ raises $v_{rms}$ by $\\sqrt{2}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinetic Theory of Gases",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A gas is at 27 °C. Which statement about doubling the rms speed of its molecules is correct?",
+    "options": [
+      "The gas must be heated to 54 °C.",
+      "The gas must be heated to 327 °C.",
+      "The gas must be heated to 927 °C.",
+      "The gas must be heated to 108 °C."
+    ],
+    "answer": 2,
+    "explanation": "$v_{rms} \\propto \\sqrt{T}$, so doubling it needs four times the absolute temperature: $4 \\times 300 = 1200$ K $= 927$ °C."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinetic Theory of Gases",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about the average translational kinetic energy of a molecule of an ideal gas is correct?",
+    "options": [
+      "It increases when the gas is compressed at constant temperature.",
+      "It is zero at 0 °C.",
+      "It is larger for heavier molecules at the same temperature.",
+      "It equals $\\frac{3}{2}kT$, so it depends only on the absolute temperature."
+    ],
+    "answer": 3,
+    "explanation": "Kinetic theory gives $\\frac{1}{2}m\\overline{v^2} = \\frac{3}{2}kT$, independent of mass and pressure; at 0 °C (273 K) it is far from zero."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinetic Theory of Gases",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about a nitrogen molecule, $\\mathrm{N_2}$, in air at room temperature is correct?",
+    "options": [
+      "It has six degrees of freedom, three translational and three rotational.",
+      "It has only three degrees of freedom, like a single atom.",
+      "It has five degrees of freedom: three translational and two rotational.",
+      "It has seven degrees of freedom, because its vibration is fully active at room temperature."
+    ],
+    "answer": 2,
+    "explanation": "Rotation about the axis joining the two atoms has negligible moment of inertia, so only two rotations count, and vibration is frozen out at room temperature: $3 + 2 = 5$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinetic Theory of Gases",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Which statement about the ratio $\\gamma = \\frac{C_p}{C_v}$ for ideal gases is correct?",
+    "options": [
+      "For a monatomic gas, $\\gamma = \\frac{5}{3}$.",
+      "For a diatomic gas at room temperature, $\\gamma = \\frac{5}{3}$.",
+      "For a monatomic gas, $\\gamma = \\frac{7}{5}$.",
+      "The relation $C_p - C_v = R$ holds only for monatomic gases."
+    ],
+    "answer": 0,
+    "explanation": "A monatomic gas has $C_v = \\frac{3}{2}R$ and $C_p = \\frac{5}{2}R$, giving $\\frac{5}{3}$; a diatomic gas has $\\frac{7}{5}$; $C_p - C_v = R$ holds for every ideal gas."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinetic Theory of Gases",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement of the law of equipartition of energy is correct?",
+    "options": [
+      "Only translational degrees of freedom receive any share of the energy.",
+      "Each degree of freedom of a molecule has an average energy of $\\frac{1}{2}RT$.",
+      "Each degree of freedom of a molecule has an average energy of $kT$.",
+      "In thermal equilibrium, each degree of freedom of a molecule has an average energy of $\\frac{1}{2}kT$."
+    ],
+    "answer": 3,
+    "explanation": "Equipartition gives $\\frac{1}{2}kT$ per molecule per degree of freedom ($\\frac{1}{2}RT$ per mole), shared by translation, rotation and, when active, vibration."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinetic Theory of Gases",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which one of these statements about the mean free path of gas molecules is WRONG?",
+    "options": [
+      "In air at room conditions, the mean free path is much larger than the diameter of a molecule.",
+      "The mean free path increases as the number of molecules per unit volume decreases.",
+      "The mean free path decreases as the diameter of the molecules increases.",
+      "At constant temperature, the mean free path does not change when the pressure is lowered."
+    ],
+    "answer": 3,
+    "explanation": "$\\lambda = \\frac{1}{\\sqrt{2}\\pi d^2 n}$ and at fixed temperature $n \\propto p$, so lowering the pressure makes the mean free path longer."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinetic Theory of Gases",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which statement about ideal gases is correct?",
+    "options": [
+      "At the same temperature, pressure and volume, a heavier gas contains fewer molecules.",
+      "Equal volumes of all ideal gases at the same temperature and pressure contain equal numbers of molecules.",
+      "Equal masses of all gases at the same temperature and pressure occupy equal volumes.",
+      "One mole of any gas occupies 22.4 litres at every temperature."
+    ],
+    "answer": 1,
+    "explanation": "From $pV = NkT$, $N$ is fixed by $p$, $V$ and $T$ alone, whatever the gas (Avogadro's law). The molar volume is 22.4 L only at 0 °C and 1 atm."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinetic Theory of Gases",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Air of density 1.2 kg/m³ is at a pressure of $1.0 \\times 10^{5}$ Pa. Which statement is correct?",
+    "options": [
+      "The rms speed of its molecules is $2.5 \\times 10^{5}$ m/s.",
+      "Doubling the pressure at the same density would double the rms speed.",
+      "The rms speed of its molecules is 500 m/s.",
+      "The rms speed of its molecules is about 289 m/s."
+    ],
+    "answer": 2,
+    "explanation": "$p = \\frac{1}{3}\\rho v_{rms}^2$, so $v_{rms} = \\sqrt{\\frac{3 \\times 10^5}{1.2}} = \\sqrt{2.5 \\times 10^5} = 500$ m/s; at fixed density $v_{rms} \\propto \\sqrt{p}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinetic Theory of Gases",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "According to kinetic theory, which statement about the temperature of a gas is correct?",
+    "options": [
+      "Its temperature measures the potential energy stored between its molecules.",
+      "Its absolute temperature is proportional to the average speed of its molecules.",
+      "Its absolute temperature is proportional to the average translational kinetic energy of its molecules.",
+      "Its temperature equals the total kinetic energy of all its molecules."
+    ],
+    "answer": 2,
+    "explanation": "$\\frac{1}{2}m\\overline{v^2} = \\frac{3}{2}kT$: temperature tracks the mean kinetic energy per molecule, which goes as speed squared, and it does not depend on how many molecules there are."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinetic Theory of Gases",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about real gases is correct?",
+    "options": [
+      "Real gases differ from ideal gases because their molecules collide elastically.",
+      "An ideal gas would turn into a liquid more easily than any real gas.",
+      "Real gases behave most like an ideal gas at high pressure and low temperature.",
+      "Real gases behave most like an ideal gas at low pressure and high temperature."
+    ],
+    "answer": 3,
+    "explanation": "At low pressure molecules are far apart, so their own volume and mutual attraction matter little, and at high temperature their kinetic energy swamps the attraction; an ideal gas, having no attraction, never liquefies."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinetic Theory of Gases",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A gas is compressed slowly to half its volume at constant temperature. Which statement explains why its pressure doubles?",
+    "options": [
+      "The molecules move faster, so each strike is harder.",
+      "The temperature of the gas doubles during the compression.",
+      "Molecules strike each unit area of the walls twice as often, while each strike carries the same momentum change.",
+      "Each molecule becomes heavier when the gas is squeezed."
+    ],
+    "answer": 2,
+    "explanation": "At constant temperature the molecular speeds are unchanged; halving the volume doubles the number of molecules per unit volume and so the rate of collisions with the walls."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinetic Theory of Gases",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Take $R = 8.31$ J mol⁻¹ K⁻¹. Which statement about 2 mol of an ideal monatomic gas at 300 K is correct?",
+    "options": [
+      "Its internal energy would change if it were compressed at constant temperature.",
+      "Its internal energy is about 3.7 kJ.",
+      "Its internal energy is about 7.5 kJ.",
+      "Its internal energy is about 12.5 kJ."
+    ],
+    "answer": 2,
+    "explanation": "$U = \\frac{3}{2}nRT = 1.5 \\times 2 \\times 8.31 \\times 300 \\approx 7480$ J. For an ideal gas $U$ depends on temperature alone, not on volume."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinetic Theory of Gases",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Tiny smoke particles seen under a microscope jiggle about at random. Which statement explains this Brownian motion?",
+    "options": [
+      "Each particle vibrates on its own because it is hot.",
+      "Convection currents in the air carry the particles back and forth.",
+      "The smoke particles are tiny living things that swim about.",
+      "Air molecules strike each particle unequally from different sides at each instant."
+    ],
+    "answer": 3,
+    "explanation": "The particle is small enough that the random molecular impacts on it do not balance at each instant, so it is pushed first one way and then another; this was strong evidence for molecules."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinetic Theory of Gases",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For the molecules of a gas in equilibrium, which statement comparing the most probable speed, the average speed and the rms speed is correct?",
+    "options": [
+      "The most probable speed is the largest of the three.",
+      "All three speeds are equal, because every molecule moves at the same speed.",
+      "The most probable speed is less than the average speed, which is less than the rms speed.",
+      "The rms speed is the smallest of the three."
+    ],
+    "answer": 2,
+    "explanation": "For a Maxwell distribution they are in the ratio $\\sqrt{2} : \\sqrt{8/\\pi} : \\sqrt{3}$, about $1.41 : 1.60 : 1.73$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinetic Theory of Gases",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement linking the pressure of an ideal gas to the kinetic energy of its molecules is correct?",
+    "options": [
+      "The pressure equals two-thirds of the translational kinetic energy per unit volume.",
+      "The pressure equals one-third of the translational kinetic energy per unit volume.",
+      "The pressure equals the translational kinetic energy per unit volume.",
+      "The pressure equals three-halves of the translational kinetic energy per unit volume."
+    ],
+    "answer": 0,
+    "explanation": "$p = \\frac{1}{3}\\rho\\overline{v^2} = \\frac{2}{3}\\left(\\frac{1}{2}\\rho\\overline{v^2}\\right)$, and $\\frac{1}{2}\\rho\\overline{v^2}$ is the kinetic energy per unit volume."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermodynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which statement about the zeroth law of thermodynamics is correct?",
+    "options": [
+      "It states that heat cannot flow by itself from a cold body to a hot one.",
+      "If bodies A and B are each in thermal equilibrium with C, then A and B are in thermal equilibrium with each other.",
+      "It states that energy can neither be created nor destroyed.",
+      "It states that bodies in thermal equilibrium contain equal amounts of heat."
+    ],
+    "answer": 1,
+    "explanation": "The zeroth law makes temperature meaningful: C can be a thermometer, and equal readings mean no heat will flow. Energy conservation is the first law, and the direction of heat flow is the second."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermodynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement of the first law of thermodynamics for a gas is correct?",
+    "options": [
+      "Whenever heat is supplied to a gas, its internal energy must rise.",
+      "All the heat supplied to the gas always becomes work done by the gas.",
+      "It states that heat cannot flow by itself from a colder body to a hotter one.",
+      "The heat supplied to the gas equals the rise in its internal energy plus the work done by the gas."
+    ],
+    "answer": 3,
+    "explanation": "$Q = \\Delta U + W$. In an isothermal expansion all of $Q$ becomes work and $U$ is unchanged, so supplying heat need not raise $U$; the direction of heat flow belongs to the second law."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermodynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "An ideal gas expands slowly at constant temperature. Which statement is correct?",
+    "options": [
+      "The internal energy of the gas increases.",
+      "No heat passes between the gas and its surroundings.",
+      "The temperature of the gas falls as it expands.",
+      "All the heat absorbed by the gas is used to do work on the surroundings."
+    ],
+    "answer": 3,
+    "explanation": "For an ideal gas $U$ depends on temperature only, so $\\Delta U = 0$ and $Q = W$: the heat absorbed equals the work done."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermodynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "An ideal gas expands adiabatically. Which statement is correct?",
+    "options": [
+      "The gas warms up as it expands.",
+      "The temperature of the gas stays the same.",
+      "The gas cools because it loses heat to the surroundings.",
+      "The gas cools, because it does work using its own internal energy."
+    ],
+    "answer": 3,
+    "explanation": "Adiabatic means $Q = 0$, so $\\Delta U = -W$; work done by the gas lowers its internal energy and so its temperature."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermodynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about the two principal specific heats of a gas is correct?",
+    "options": [
+      "$C_p$ exceeds $C_v$ because, at constant pressure, part of the heat supplied does work as the gas expands.",
+      "$C_p$ exceeds $C_v$ because molecules move faster at constant pressure than at constant volume for the same temperature.",
+      "$C_v$ exceeds $C_p$ because at constant volume the gas must withstand a higher pressure.",
+      "$C_p$ equals $C_v$ for an ideal gas."
+    ],
+    "answer": 0,
+    "explanation": "For the same temperature rise the internal energy change is the same, but at constant pressure extra heat is needed for the work $p\\Delta V$; for an ideal gas $C_p - C_v = R$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermodynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "2 mol of an ideal diatomic gas is heated at constant pressure through 50 K. Take $R = 8.31$ J mol⁻¹ K⁻¹. Which statement is correct?",
+    "options": [
+      "Its internal energy does not change, because the pressure is constant.",
+      "The heat absorbed equals the work done, 831 J.",
+      "The gas does 831 J of work on its surroundings.",
+      "The gas does about 2078 J of work on its surroundings."
+    ],
+    "answer": 2,
+    "explanation": "$W = p\\Delta V = nR\\Delta T = 2 \\times 8.31 \\times 50 = 831$ J. The internal energy rises by $nC_v\\Delta T = 2 \\times 2.5 \\times 8.31 \\times 50 \\approx 2078$ J, so the heat absorbed is about 2909 J."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermodynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A heat engine works between a source at 527 °C and a sink at 127 °C. Which statement is correct?",
+    "options": [
+      "Its greatest possible efficiency is 50 %.",
+      "A carefully built real engine between these temperatures could reach 60 %.",
+      "Its greatest possible efficiency is about 76 %.",
+      "Its efficiency would become 100 % if the sink were cooled to 0 °C."
+    ],
+    "answer": 0,
+    "explanation": "The Carnot limit uses kelvin: $\\eta = 1 - \\frac{400}{800} = 0.5$. No real engine can beat it, and even a sink at 273 K gives only $1 - \\frac{273}{800} \\approx 66$ %."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermodynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement of the second law of thermodynamics is correct?",
+    "options": [
+      "The second law is simply the law of conservation of energy.",
+      "No engine working in a cycle can turn all the heat it takes in into work.",
+      "A frictionless engine could turn all its heat input into work.",
+      "Heat can flow by itself from a colder body to a hotter body."
+    ],
+    "answer": 1,
+    "explanation": "Kelvin-Planck: some heat must be rejected to a cooler sink, even with no friction. Heat flows by itself only from hot to cold, and energy conservation is the first law."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermodynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which statement about a household refrigerator is correct?",
+    "options": [
+      "It produces cold and pumps it into its interior.",
+      "It moves heat from its cold interior to the warmer room, using work supplied by the compressor.",
+      "Its coefficient of performance can never be more than 1.",
+      "Leaving its door open in a closed room cools the room."
+    ],
+    "answer": 1,
+    "explanation": "A refrigerator is a heat engine run backwards; it dumps the extracted heat plus the compressor's work into the room, so an open door warms the room, and its COP is usually well above 1."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermodynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A refrigerator works between an inside temperature of −3 °C and a room temperature of 27 °C. Which statement is correct?",
+    "options": [
+      "Its greatest possible coefficient of performance is 0.1.",
+      "Its greatest possible coefficient of performance is 9.",
+      "Its greatest possible coefficient of performance is 10.",
+      "Its coefficient of performance cannot exceed 1."
+    ],
+    "answer": 1,
+    "explanation": "$\\mathrm{COP} = \\frac{T_c}{T_h - T_c} = \\frac{270}{300 - 270} = 9$. The value 10 is $\\frac{T_h}{T_h - T_c}$, which belongs to a heat pump."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermodynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A gas is taken round a closed cycle shown on a P-V diagram. Which statement is correct?",
+    "options": [
+      "The net work done by the gas in one cycle equals the area enclosed by the loop.",
+      "The net work done equals the area under the expansion curve alone.",
+      "The work done between two states is the same whatever path the gas follows.",
+      "The net work done in one cycle is zero, because the gas returns to its starting state."
+    ],
+    "answer": 0,
+    "explanation": "Work is the area under a P-V curve; going round the loop, the area under the expansion minus that under the compression is the enclosed area. Work depends on the path, unlike internal energy."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermodynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "An ideal gas is taken from state A to state B by two different paths. Which statement is correct?",
+    "options": [
+      "The heat absorbed is the same for both paths.",
+      "The change in its internal energy is the same for both paths.",
+      "Its internal energy depends on its volume as well as its temperature.",
+      "The work done by the gas is the same for both paths."
+    ],
+    "answer": 1,
+    "explanation": "Internal energy is a function of state, and for an ideal gas it depends on temperature alone; heat and work depend on the path, though their difference does not."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermodynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A gas is heated in a closed rigid container. Which statement is correct?",
+    "options": [
+      "The gas does no work, so all the heat supplied increases its internal energy.",
+      "The pressure of the gas stays constant.",
+      "All the heat supplied is converted into work done by the gas.",
+      "The temperature of the gas stays constant."
+    ],
+    "answer": 0,
+    "explanation": "At constant volume $W = p\\Delta V = 0$, so $Q = \\Delta U$; the temperature and pressure both rise."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermodynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "An ideal gas with $\\gamma = 1.5$ is compressed adiabatically to one quarter of its volume. Which statement is correct?",
+    "options": [
+      "Its absolute temperature stays the same.",
+      "Its absolute temperature becomes 8 times as large.",
+      "Its pressure becomes 8 times as large.",
+      "Its pressure becomes 4 times as large, as Boyle's law predicts."
+    ],
+    "answer": 2,
+    "explanation": "$pV^\\gamma$ is constant, so $p_2 = p_1 \\times 4^{1.5} = 8p_1$; $TV^{\\gamma - 1}$ is constant, so $T_2 = T_1 \\times 4^{0.5} = 2T_1$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermodynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "An ideal gas in one half of an insulated vessel is allowed to rush into the other half, which is empty. Which statement is correct?",
+    "options": [
+      "The gas does work in pushing into the empty half.",
+      "The gas cools because it expands.",
+      "The gas absorbs heat from the vessel during the expansion.",
+      "The temperature of the gas does not change."
+    ],
+    "answer": 3,
+    "explanation": "In free expansion there is nothing to push against, so $W = 0$, and the insulation makes $Q = 0$; hence $\\Delta U = 0$ and the temperature of an ideal gas is unchanged."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermodynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "An ideal gas with ratio of specific heats $\\gamma$ is at pressure $p$. Which statement about how hard it is to compress is correct?",
+    "options": [
+      "Its isothermal bulk modulus equals $p$, while its adiabatic bulk modulus equals $\\gamma p$.",
+      "Its isothermal bulk modulus equals $\\gamma p$, while its adiabatic bulk modulus equals $p$.",
+      "Its bulk modulus does not depend on its pressure at all.",
+      "Its isothermal and adiabatic bulk moduli are both equal to $p$."
+    ],
+    "answer": 0,
+    "explanation": "Bulk modulus is $-V\\frac{dp}{dV}$. From $pV = $ constant this gives $p$; from $pV^\\gamma = $ constant it gives $\\gamma p$, so the gas is stiffer when no heat can flow in or out."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermodynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A heat engine takes in 1000 J from its source and rejects 700 J to its sink in each cycle. Which statement is correct?",
+    "options": [
+      "It does 300 J of work per cycle, with an efficiency of 30 %.",
+      "Its efficiency is 70 %.",
+      "It breaks the second law, because it throws away heat.",
+      "It does 1700 J of work per cycle."
+    ],
+    "answer": 0,
+    "explanation": "$W = Q_1 - Q_2 = 1000 - 700 = 300$ J and $\\eta = \\frac{300}{1000} = 30$ %; rejecting heat is exactly what the second law requires."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermodynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Which statement about entropy is correct?",
+    "options": [
+      "The entropy of an isolated system can decrease on its own.",
+      "The entropy of a gas does not change during a reversible adiabatic process.",
+      "Entropy is measured in joules, like heat.",
+      "The entropy of ice decreases as it melts."
+    ],
+    "answer": 1,
+    "explanation": "$\\Delta S = \\int \\frac{dQ}{T}$, which is zero when no heat flows reversibly; entropy is in J/K, melting ice absorbs heat so its entropy rises, and an isolated system's entropy never decreases."
+  }
+]

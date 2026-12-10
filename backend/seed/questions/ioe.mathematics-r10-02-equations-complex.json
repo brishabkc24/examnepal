@@ -1,0 +1,1442 @@
+[
+  {
+    "subject": "mathematics",
+    "topic": "Quadratic Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "If $\\alpha$ and $\\beta$ are the roots of $ax^2 + bx + c = 0$, then $\\alpha^3\\beta + \\alpha\\beta^3$ equals",
+    "options": [
+      "$\\frac{c(2ac - b^2)}{a^3}$",
+      "$\\frac{c(b^2 + 2ac)}{a^3}$",
+      "$\\frac{b^2 - 2ac}{a^2}$",
+      "$\\frac{c(b^2 - 2ac)}{a^3}$"
+    ],
+    "answer": 3,
+    "explanation": "$\\alpha^3\\beta + \\alpha\\beta^3 = \\alpha\\beta(\\alpha^2 + \\beta^2) = \\frac{c}{a}\\cdot\\frac{b^2 - 2ac}{a^2} = \\frac{c(b^2 - 2ac)}{a^3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Quadratic Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "If one root of $px^2 + qx + r = 0$ is three times the other, then",
+    "options": [
+      "$16q^2 = 3pr$",
+      "$3q^2 = 4pr$",
+      "$3q^2 = 16pr$",
+      "$9q^2 = 16pr$"
+    ],
+    "answer": 2,
+    "explanation": "Let the roots be $t$ and $3t$. Then $4t = -\\frac{q}{p}$ and $3t^2 = \\frac{r}{p}$, so $3\\cdot\\frac{q^2}{16p^2} = \\frac{r}{p}$, giving $3q^2 = 16pr$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Quadratic Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The roots of $ax^2 + bx + c = 0$ are in the ratio $3 : 4$. The coefficients then satisfy",
+    "options": [
+      "$12b^2 = 49ac$",
+      "$12b^2 = 7ac$",
+      "$49b^2 = 12ac$",
+      "$7b^2 = 12ac$"
+    ],
+    "answer": 0,
+    "explanation": "Take roots $3t$ and $4t$: $7t = -\\frac{b}{a}$ and $12t^2 = \\frac{c}{a}$. Then $12\\cdot\\frac{b^2}{49a^2} = \\frac{c}{a}$, so $12b^2 = 49ac$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Quadratic Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The equations $2x^2 + 3x + 4 = 0$ and $ax^2 + bx + c = 0$, with $a, b, c$ real, have a common root. Then $a : b : c$ is",
+    "options": [
+      "$4 : 3 : 2$",
+      "$1 : 2 : 3$",
+      "$3 : 2 : 4$",
+      "$2 : 3 : 4$"
+    ],
+    "answer": 3,
+    "explanation": "The first equation has discriminant $9 - 32 < 0$, so its roots are a conjugate pair. A real-coefficient quadratic sharing one of them must share both, so it is a multiple of the first: $a : b : c = 2 : 3 : 4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Quadratic Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The graph of $y = x^2 - 6x + 5$ cuts the $x$-axis at $P$ and $Q$ and the $y$-axis at $R$. The area of triangle $PQR$ is",
+    "options": [
+      "$20$",
+      "$12.5$",
+      "$10$",
+      "$5$"
+    ],
+    "answer": 2,
+    "explanation": "$x^2 - 6x + 5 = (x - 1)(x - 5)$, so $P(1, 0)$, $Q(5, 0)$, and $R(0, 5)$. Area $= \\frac{1}{2}\\times 4 \\times 5 = 10$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Quadratic Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The parabola $y = x^2 + bx + c$ touches the $x$-axis at $x = 3$. The point where it crosses the $y$-axis is at height",
+    "options": [
+      "$3$",
+      "$-9$",
+      "$6$",
+      "$9$"
+    ],
+    "answer": 3,
+    "explanation": "Touching the $x$-axis at $3$ means $y = (x - 3)^2 = x^2 - 6x + 9$, so the $y$-intercept is $9$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Quadratic Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The area of the region enclosed between the curve $y = x^2 - 4x + 3$ and the $x$-axis is",
+    "options": [
+      "$\\frac{2}{3}$",
+      "$\\frac{4}{3}$",
+      "$\\frac{1}{3}$",
+      "$\\frac{8}{3}$"
+    ],
+    "answer": 1,
+    "explanation": "The curve is below the axis between its roots $1$ and $3$. Area $= -\\int_1^3 (x^2 - 4x + 3)\\,dx = -\\left[\\frac{x^3}{3} - 2x^2 + 3x\\right]_1^3 = -\\left(0 - \\frac{4}{3}\\right) = \\frac{4}{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Quadratic Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The curve $y = x^2 + px + q$ cuts the $x$-axis at two distinct points. The area enclosed between the curve and the $x$-axis is",
+    "options": [
+      "$\\frac{(p^2 - 4q)^{3/2}}{6}$",
+      "$\\frac{p^2 - 4q}{6}$",
+      "$\\frac{\\sqrt{p^2 - 4q}}{6}$",
+      "$\\frac{(p^2 - 4q)^{3/2}}{3}$"
+    ],
+    "answer": 0,
+    "explanation": "For $y = (x - \\alpha)(x - \\beta)$ the enclosed area is $\\frac{(\\beta - \\alpha)^3}{6}$, and $\\beta - \\alpha = \\sqrt{p^2 - 4q}$. So the area is $\\frac{(p^2 - 4q)^{3/2}}{6}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Quadratic Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The equation $x^2 + 2(a + 1)x + 9a - 5 = 0$ has equal roots for two values of $a$. The sum of these values is",
+    "options": [
+      "$1$",
+      "$7$",
+      "$6$",
+      "$-7$"
+    ],
+    "answer": 1,
+    "explanation": "Equal roots need $(a + 1)^2 = 9a - 5$, i.e. $a^2 - 7a + 6 = 0$, so $a = 1$ or $6$. Their sum is $7$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Quadratic Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "If $\\alpha$ and $\\beta$ are the roots of $ax^2 + bx + c = 0$, the equation whose roots are $\\alpha^2$ and $\\beta^2$ is",
+    "options": [
+      "$a^2x^2 + (b^2 - 2ac)x + c^2 = 0$",
+      "$a^2x^2 - (b^2 + 2ac)x + c^2 = 0$",
+      "$a^2x^2 - (b^2 - 2ac)x + c^2 = 0$",
+      "$ax^2 - (b^2 - 2ac)x + c = 0$"
+    ],
+    "answer": 2,
+    "explanation": "$\\alpha^2 + \\beta^2 = \\frac{b^2 - 2ac}{a^2}$ and $\\alpha^2\\beta^2 = \\frac{c^2}{a^2}$. Multiplying $x^2 - (\\text{sum})x + \\text{product} = 0$ by $a^2$ gives $a^2x^2 - (b^2 - 2ac)x + c^2 = 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Quadratic Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "If $\\alpha$ and $\\beta$ are the roots of $ax^2 + bx + c = 0$, the equation whose roots are $\\alpha + \\frac{1}{\\beta}$ and $\\beta + \\frac{1}{\\alpha}$ is",
+    "options": [
+      "$acx^2 - b(a + c)x + (a + c)^2 = 0$",
+      "$acx^2 + b(a + c)x + (a + c)^2 = 0$",
+      "$acx^2 + b(a + c)x + (a - c)^2 = 0$",
+      "$ax^2 + b(a + c)x + c(a + c)^2 = 0$"
+    ],
+    "answer": 1,
+    "explanation": "Sum $= (\\alpha + \\beta)\\left(1 + \\frac{1}{\\alpha\\beta}\\right) = -\\frac{b}{a}\\cdot\\frac{a + c}{c}$; product $= \\alpha\\beta + 2 + \\frac{1}{\\alpha\\beta} = \\frac{(a + c)^2}{ac}$. Multiplying through by $ac$ gives $acx^2 + b(a + c)x + (a + c)^2 = 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Quadratic Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The roots of $(k - 2)x^2 + 3x + (k - 5) = 0$ are real and of opposite signs exactly when",
+    "options": [
+      "$k < 2$ or $k > 5$",
+      "$k > 5$",
+      "$2 < k < 5$",
+      "$-5 < k < 2$"
+    ],
+    "answer": 2,
+    "explanation": "Opposite signs means the product $\\frac{k - 5}{k - 2} < 0$, which holds for $2 < k < 5$; a negative product also makes the discriminant positive, so the roots are real."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Quadratic Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "If $\\sin\\theta$ and $\\cos\\theta$ are the roots of $ax^2 + bx + c = 0$, then",
+    "options": [
+      "$b^2 - a^2 = 2ac$",
+      "$b^2 + a^2 = 2ac$",
+      "$a^2 - b^2 = 2ac$",
+      "$b^2 - a^2 = ac$"
+    ],
+    "answer": 0,
+    "explanation": "$(\\sin\\theta + \\cos\\theta)^2 = 1 + 2\\sin\\theta\\cos\\theta$ gives $\\frac{b^2}{a^2} = 1 + \\frac{2c}{a}$, so $b^2 - a^2 = 2ac$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Quadratic Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "If $\\tan A$ and $\\tan B$ are the roots of $ax^2 + bx + c = 0$ with $a \\ne c$, then $\\tan(A + B)$ equals",
+    "options": [
+      "$-\\frac{b}{a + c}$",
+      "$\\frac{b}{c - a}$",
+      "$\\frac{c}{a - b}$",
+      "$\\frac{b}{a - c}$"
+    ],
+    "answer": 1,
+    "explanation": "$\\tan(A + B) = \\frac{\\tan A + \\tan B}{1 - \\tan A\\tan B} = \\frac{-b/a}{1 - c/a} = \\frac{-b}{a - c} = \\frac{b}{c - a}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Quadratic Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "As $x$ runs over all real numbers, the ratio of the greatest value to the least value of $\\frac{x^2 + 1}{x^2 + x + 1}$ is",
+    "options": [
+      "$\\frac{3}{2}$",
+      "$2$",
+      "$3$",
+      "$\\frac{4}{3}$"
+    ],
+    "answer": 2,
+    "explanation": "Put $y$ equal to the expression: $(y - 1)x^2 + yx + (y - 1) = 0$ must have a real root, so $y^2 - 4(y - 1)^2 \\ge 0$, i.e. $\\frac{2}{3} \\le y \\le 2$. The ratio is $2 \\div \\frac{2}{3} = 3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Quadratic Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Straight lines through the point $(0, 1)$ just touch the parabola $y = x^2 + 2$. Their slopes are",
+    "options": [
+      "$\\pm 2$",
+      "$\\pm 1$",
+      "$\\pm 4$",
+      "$\\pm\\sqrt{2}$"
+    ],
+    "answer": 0,
+    "explanation": "The line $y = mx + 1$ meets the parabola where $x^2 - mx + 1 = 0$. Touching needs a zero discriminant: $m^2 - 4 = 0$, so $m = \\pm 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Quadratic Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Two straight lines through the origin just touch the parabola $y = x^2 + 4$. The tangent of the acute angle between these lines is",
+    "options": [
+      "$\\frac{8}{15}$",
+      "$\\frac{8}{17}$",
+      "$\\frac{15}{8}$",
+      "$\\frac{4}{15}$"
+    ],
+    "answer": 0,
+    "explanation": "$y = mx$ touches when $x^2 - mx + 4 = 0$ has a double root: $m^2 = 16$, $m = \\pm 4$. Then $\\tan\\theta = \\left|\\frac{4 - (-4)}{1 + (4)(-4)}\\right| = \\frac{8}{15}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Quadratic Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "If $\\alpha, \\beta$ are the roots of $x^2 + px + q = 0$ and $\\gamma, \\delta$ are the roots of $x^2 + rx + s = 0$, then $(\\alpha - \\gamma)(\\alpha - \\delta)(\\beta - \\gamma)(\\beta - \\delta)$ equals",
+    "options": [
+      "$(q - s)^2 - (r - p)(qr - ps)$",
+      "$(q - s)^2 + (r - p)(qr - ps)$",
+      "$(q + s)^2 + (r - p)(qr - ps)$",
+      "$(q - s)^2 + (r + p)(qr + ps)$"
+    ],
+    "answer": 1,
+    "explanation": "$(\\alpha - \\gamma)(\\alpha - \\delta) = \\alpha^2 + r\\alpha + s = (r - p)\\alpha + (s - q)$. Multiplying the same for $\\beta$ gives $(r - p)^2q - p(r - p)(s - q) + (s - q)^2 = (q - s)^2 + (r - p)(qr - ps)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Quadratic Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The graph of $y = ax^2 + bx + c$ opens downward, crosses the $y$-axis above the origin, and has its highest point to the right of the $y$-axis. Then",
+    "options": [
+      "$a < 0,\\ b < 0,\\ c > 0$",
+      "$a > 0,\\ b > 0,\\ c < 0$",
+      "$a < 0,\\ b > 0,\\ c > 0$",
+      "$a < 0,\\ b > 0,\\ c < 0$"
+    ],
+    "answer": 2,
+    "explanation": "Opening downward gives $a < 0$; the $y$-intercept is $c > 0$; the vertex at $x = -\\frac{b}{2a} > 0$ with $a < 0$ needs $b > 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Quadratic Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The parabola $y = x^2 + bx + c$ has its lowest point at $(2, -1)$. The area of the triangle formed by this point and the two points where the curve meets the $x$-axis is",
+    "options": [
+      "$1$",
+      "$4$",
+      "$\\frac{1}{2}$",
+      "$2$"
+    ],
+    "answer": 0,
+    "explanation": "$y = (x - 2)^2 - 1$ meets the axis at $x = 1$ and $x = 3$. The triangle has base $2$ and height $1$, so area $= 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Quadratic Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The curve $y = x^2 + bx + c$ meets the $x$-axis at two points, with $b^2 > 4c$. The area of the triangle formed by these two points and the vertex of the curve is",
+    "options": [
+      "$\\frac{(b^2 - 4c)^{3/2}}{4}$",
+      "$\\frac{b^2 - 4c}{8}$",
+      "$\\frac{(b^2 - 4c)^{3/2}}{16}$",
+      "$\\frac{(b^2 - 4c)^{3/2}}{8}$"
+    ],
+    "answer": 3,
+    "explanation": "The base is the root gap $\\sqrt{b^2 - 4c}$ and the height is the depth of the vertex, $\\frac{b^2 - 4c}{4}$. Area $= \\frac{1}{2}\\sqrt{b^2 - 4c}\\cdot\\frac{b^2 - 4c}{4} = \\frac{(b^2 - 4c)^{3/2}}{8}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Quadratic Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A parabola $y = x^2 + bx + c$ cuts the $x$-axis at two points. The area enclosed between the parabola and the $x$-axis, divided by the area of the triangle whose corners are the two crossing points and the vertex, equals",
+    "options": [
+      "$\\frac{3}{2}$",
+      "$\\frac{4}{3}$",
+      "$\\frac{2}{3}$",
+      "$\\frac{3}{4}$"
+    ],
+    "answer": 1,
+    "explanation": "With $D = b^2 - 4c$, the enclosed area is $\\frac{D^{3/2}}{6}$ and the triangle's area is $\\frac{1}{2}\\sqrt{D}\\cdot\\frac{D}{4} = \\frac{D^{3/2}}{8}$. Their ratio is $\\frac{8}{6} = \\frac{4}{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Quadratic Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The product of the roots of $x^{\\log_{10} x} = 100x$ (for $x > 0$) is",
+    "options": [
+      "$10$",
+      "$1000$",
+      "$100$",
+      "$\\frac{1}{10}$"
+    ],
+    "answer": 0,
+    "explanation": "Taking $\\log_{10}$: $t^2 = 2 + t$ with $t = \\log_{10}x$, so $t = 2$ or $-1$, giving $x = 100$ or $\\frac{1}{10}$. Product $= 10$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Quadratic Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The sum of the real roots of $4^x - 3\\cdot 2^{x + 1} + 8 = 0$ is",
+    "options": [
+      "$6$",
+      "$2$",
+      "$3$",
+      "$8$"
+    ],
+    "answer": 2,
+    "explanation": "With $t = 2^x$: $t^2 - 6t + 8 = 0$, so $t = 2$ or $4$, giving $x = 1$ or $2$. Their sum is $3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Polynomial Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "If $\\alpha, \\beta, \\gamma$ are the roots of $x^3 + px^2 + qx + r = 0$, then $\\sum \\alpha^2\\beta$ (the sum of all six terms $\\alpha^2\\beta, \\alpha^2\\gamma, \\beta^2\\alpha, \\beta^2\\gamma, \\gamma^2\\alpha, \\gamma^2\\beta$) equals",
+    "options": [
+      "$pq - 3r$",
+      "$3r + pq$",
+      "$-pq - r$",
+      "$3r - pq$"
+    ],
+    "answer": 3,
+    "explanation": "$\\sum\\alpha^2\\beta = (\\alpha + \\beta + \\gamma)(\\alpha\\beta + \\beta\\gamma + \\gamma\\alpha) - 3\\alpha\\beta\\gamma = (-p)(q) - 3(-r) = 3r - pq$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Polynomial Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "If $\\alpha, \\beta, \\gamma$ are the roots of $x^3 + px^2 + qx + r = 0$ with $r \\ne 0$, then $\\frac{1}{\\alpha^2} + \\frac{1}{\\beta^2} + \\frac{1}{\\gamma^2}$ equals",
+    "options": [
+      "$\\frac{q^2 + 2pr}{r^2}$",
+      "$\\frac{q^2 - 2pr}{r}$",
+      "$\\frac{p^2 - 2q}{r^2}$",
+      "$\\frac{q^2 - 2pr}{r^2}$"
+    ],
+    "answer": 3,
+    "explanation": "$\\sum\\frac{1}{\\alpha} = \\frac{q}{-r}$ and $\\sum\\frac{1}{\\alpha\\beta} = \\frac{\\alpha + \\beta + \\gamma}{\\alpha\\beta\\gamma} = \\frac{p}{r}$. So the sum is $\\frac{q^2}{r^2} - \\frac{2p}{r} = \\frac{q^2 - 2pr}{r^2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Polynomial Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The roots of $x^3 + px^2 + qx + r = 0$ are in geometric progression. Then",
+    "options": [
+      "$q^3r = p^3$",
+      "$p^3r = q^3$",
+      "$pr^3 = q^3$",
+      "$p^3r^2 = q^2$"
+    ],
+    "answer": 1,
+    "explanation": "Take roots $\\frac{a}{k}, a, ak$: product $a^3 = -r$ and $\\sum\\alpha\\beta = a^2\\left(\\frac{1}{k} + 1 + k\\right) = a\\cdot(-p)$, so $q = -pa$. Cubing: $q^3 = -p^3a^3 = p^3r$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Polynomial Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $\\alpha, \\beta, \\gamma$ are the roots of $x^3 + px^2 + qx + r = 0$, the equation whose roots are $2\\alpha$, $2\\beta$ and $2\\gamma$ is",
+    "options": [
+      "$x^3 + 2px^2 + 2qx + 2r = 0$",
+      "$8x^3 + 4px^2 + 2qx + r = 0$",
+      "$x^3 + 4px^2 + 2qx + 8r = 0$",
+      "$x^3 + 2px^2 + 4qx + 8r = 0$"
+    ],
+    "answer": 3,
+    "explanation": "Replace $x$ by $\\frac{x}{2}$: $\\frac{x^3}{8} + \\frac{px^2}{4} + \\frac{qx}{2} + r = 0$; multiplying by $8$ gives $x^3 + 2px^2 + 4qx + 8r = 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Polynomial Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The equation $x^3 + ax + b = 0$ has a repeated root. Then",
+    "options": [
+      "$27a^3 + 4b^2 = 0$",
+      "$4a^3 + 27b^2 = 0$",
+      "$4a^3 - 27b^2 = 0$",
+      "$a^3 + b^2 = 0$"
+    ],
+    "answer": 1,
+    "explanation": "A repeated root also satisfies $3x^2 + a = 0$, so $x^2 = -\\frac{a}{3}$ and then $x\\cdot\\frac{2a}{3} = -b$. Squaring: $\\frac{4a^2}{9}\\cdot\\left(-\\frac{a}{3}\\right) = b^2$, i.e. $4a^3 + 27b^2 = 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Polynomial Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The equation $x^3 - 6x^2 + 9x + k = 0$ has a repeated root. The possible values of $k$ are",
+    "options": [
+      "$0$ or $4$",
+      "$4$ or $-4$",
+      "$-4$ only",
+      "$0$ or $-4$"
+    ],
+    "answer": 3,
+    "explanation": "A repeated root is a zero of $3x^2 - 12x + 9$, so $x = 1$ or $3$. Then $1 - 6 + 9 + k = 0$ gives $k = -4$, and $27 - 54 + 27 + k = 0$ gives $k = 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Polynomial Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The sum of the squares of the four roots of $x^4 - 2x^3 + 3x^2 - 4x + 5 = 0$ is",
+    "options": [
+      "$10$",
+      "$2$",
+      "$-10$",
+      "$-2$"
+    ],
+    "answer": 3,
+    "explanation": "$\\sum\\alpha = 2$ and $\\sum\\alpha\\beta = 3$, so $\\sum\\alpha^2 = 2^2 - 2(3) = -2$. (A negative value shows some roots are non-real.)"
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Polynomial Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The product of the four roots of $2x^4 - 3x^3 + 5x^2 - x + 6 = 0$ is",
+    "options": [
+      "$-3$",
+      "$\\frac{1}{2}$",
+      "$3$",
+      "$6$"
+    ],
+    "answer": 2,
+    "explanation": "For a quartic $ax^4 + \\dots + e = 0$ the product of the roots is $\\frac{e}{a} = \\frac{6}{2} = 3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Polynomial Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The number $2 + i$ is a root of $x^3 - 5x^2 + 9x - k = 0$, where $k$ is real. Then",
+    "options": [
+      "$k = 9$ and the real root is $1$",
+      "$k = 5$ and the real root is $-1$",
+      "$k = 1$ and the real root is $5$",
+      "$k = 5$ and the real root is $1$"
+    ],
+    "answer": 3,
+    "explanation": "$2 - i$ is also a root, giving the factor $x^2 - 4x + 5$. Writing the cubic as $(x^2 - 4x + 5)(x - c)$, the $x^2$ term gives $c = 1$, and the constant gives $k = 5c = 5$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Polynomial Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The monic cubic with rational coefficients that has $3$ and $1 + \\sqrt{2}$ as roots is",
+    "options": [
+      "$x^3 - 5x^2 + 7x - 3$",
+      "$x^3 - 5x^2 + 5x + 3$",
+      "$x^3 + 5x^2 - 5x - 3$",
+      "$x^3 - 5x^2 + 5x - 3$"
+    ],
+    "answer": 1,
+    "explanation": "$1 - \\sqrt{2}$ must also be a root, giving $x^2 - 2x - 1$. Then $(x^2 - 2x - 1)(x - 3) = x^3 - 5x^2 + 5x + 3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Polynomial Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "If $\\alpha, \\beta, \\gamma$ are the roots of $x^3 + qx + r = 0$, then $(\\alpha + \\beta)(\\beta + \\gamma)(\\gamma + \\alpha)$ equals",
+    "options": [
+      "$-r$",
+      "$q$",
+      "$r$",
+      "$-q$"
+    ],
+    "answer": 2,
+    "explanation": "The roots add to $0$, so $\\alpha + \\beta = -\\gamma$ and so on. The product is $(-\\gamma)(-\\alpha)(-\\beta) = -\\alpha\\beta\\gamma = -(-r) = r$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Polynomial Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "If $\\alpha, \\beta, \\gamma$ are the roots of $x^3 + px^2 + qx + r = 0$, then $(\\alpha - \\beta)^2 + (\\beta - \\gamma)^2 + (\\gamma - \\alpha)^2$ equals",
+    "options": [
+      "$2p^2 - 6q$",
+      "$p^2 - 3q$",
+      "$2p^2 + 6q$",
+      "$2p^2 - 4q$"
+    ],
+    "answer": 0,
+    "explanation": "The sum is $2\\sum\\alpha^2 - 2\\sum\\alpha\\beta = 2(p^2 - 2q) - 2q = 2p^2 - 6q$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Polynomial Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The roots of $x^3 - px^2 + qx - r = 0$ are the side lengths of a triangle. The square of the triangle's area is",
+    "options": [
+      "$\\frac{p(4pq - p^3 - 8r)}{4}$",
+      "$\\frac{p(4pq - p^3 - 8r)}{8}$",
+      "$\\frac{p(p^3 - 4pq + 8r)}{16}$",
+      "$\\frac{p(4pq - p^3 - 8r)}{16}$"
+    ],
+    "answer": 3,
+    "explanation": "The semi-perimeter is $s = \\frac{p}{2}$ and $(s - a)(s - b)(s - c) = f(s) = -\\frac{p^3}{8} + \\frac{pq}{2} - r$. By Heron, area$^2 = \\frac{p}{2}\\cdot\\frac{4pq - p^3 - 8r}{8} = \\frac{p(4pq - p^3 - 8r)}{16}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Polynomial Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The polynomial $x^3 + ax^2 + bx + 6$ is divisible by $x^2 - x - 2$. Then",
+    "options": [
+      "$a = 4,\\ b = -1$",
+      "$a = -2,\\ b = -3$",
+      "$a = -4,\\ b = 1$",
+      "$a = -3,\\ b = -1$"
+    ],
+    "answer": 2,
+    "explanation": "$x^2 - x - 2 = (x - 2)(x + 1)$, so $P(2) = 14 + 4a + 2b = 0$ and $P(-1) = 5 + a - b = 0$. Solving gives $a = -4$, $b = 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Polynomial Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The curve $y = x^3 - 3x^2 + 2x$ crosses the $x$-axis at three points. Its slope at the middle crossing point is",
+    "options": [
+      "$-2$",
+      "$-1$",
+      "$1$",
+      "$2$"
+    ],
+    "answer": 1,
+    "explanation": "$x^3 - 3x^2 + 2x = x(x - 1)(x - 2)$, so the middle crossing is $x = 1$. There $y' = 3x^2 - 6x + 2 = -1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Polynomial Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The curve $y = x^3 - 7x + 6$ crosses the $x$-axis at three points. The sum of the reciprocals of the slopes of the curve at these three points is",
+    "options": [
+      "$0$",
+      "$1$",
+      "$-\\frac{1}{4}$",
+      "$\\frac{1}{20}$"
+    ],
+    "answer": 0,
+    "explanation": "The roots are $1, 2, -3$ and $y' = 3x^2 - 7$ gives slopes $-4, 5, 20$. Then $-\\frac{1}{4} + \\frac{1}{5} + \\frac{1}{20} = 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Polynomial Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The sum of the distinct real roots of $x^4 - 5x^3 + 8x^2 - 5x + 1 = 0$ is",
+    "options": [
+      "$2$",
+      "$4$",
+      "$3$",
+      "$5$"
+    ],
+    "answer": 1,
+    "explanation": "Dividing by $x^2$ and putting $t = x + \\frac{1}{x}$: $t^2 - 5t + 6 = 0$, so $t = 2$ (giving $x = 1$ twice) or $t = 3$ (giving two real roots with sum $3$). The distinct real roots add to $1 + 3 = 4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Polynomial Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "If $\\alpha, \\beta, \\gamma$ are the roots of $x^3 + px + q = 0$, the equation whose roots are $\\alpha^2, \\beta^2, \\gamma^2$ is",
+    "options": [
+      "$x^3 + 2px^2 + p^2x + q^2 = 0$",
+      "$x^3 - 2px^2 + p^2x - q^2 = 0$",
+      "$x^3 + 2px^2 + p^2x - q^2 = 0$",
+      "$x^3 + px^2 + 2p^2x - q^2 = 0$"
+    ],
+    "answer": 2,
+    "explanation": "With $\\sum\\alpha = 0$: $\\sum\\alpha^2 = -2p$, $\\sum\\alpha^2\\beta^2 = p^2 - 2\\alpha\\beta\\gamma\\sum\\alpha = p^2$, and $\\alpha^2\\beta^2\\gamma^2 = q^2$. So the equation is $x^3 + 2px^2 + p^2x - q^2 = 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Complex Numbers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Complex numbers $z_1$ and $z_2$ satisfy $|z_1| = 2$, $|z_2| = 3$ and $|z_1 + z_2| = 4$. Then $|z_1 - z_2|$ is",
+    "options": [
+      "$\\sqrt{6}$",
+      "$\\sqrt{10}$",
+      "$\\sqrt{26}$",
+      "$1$"
+    ],
+    "answer": 1,
+    "explanation": "By the parallelogram law $|z_1 + z_2|^2 + |z_1 - z_2|^2 = 2(|z_1|^2 + |z_2|^2) = 26$, so $|z_1 - z_2|^2 = 26 - 16 = 10$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Complex Numbers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The points $z$ with $|z - 1| = 2|z + 1|$ form a circle in the Argand plane. The area it encloses is",
+    "options": [
+      "$\\frac{16\\pi}{9}$",
+      "$\\frac{25\\pi}{9}$",
+      "$\\frac{16\\pi}{3}$",
+      "$\\frac{4\\pi}{3}$"
+    ],
+    "answer": 0,
+    "explanation": "$(x - 1)^2 + y^2 = 4[(x + 1)^2 + y^2]$ gives $x^2 + y^2 + \\frac{10}{3}x + 1 = 0$: centre $\\left(-\\frac{5}{3}, 0\\right)$, radius$^2 = \\frac{25}{9} - 1 = \\frac{16}{9}$. Area $= \\frac{16\\pi}{9}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Complex Numbers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The points $z$ with $\\arg\\left(\\frac{z - 1}{z + 1}\\right) = \\frac{\\pi}{2}$ trace a curve in the Argand plane. Its length is",
+    "options": [
+      "$2\\pi$",
+      "$\\pi$",
+      "$\\frac{\\pi}{2}$",
+      "$2$"
+    ],
+    "answer": 1,
+    "explanation": "$\\frac{z - 1}{z + 1} = \\frac{x^2 + y^2 - 1 + 2iy}{|z + 1|^2}$ must have zero real part and positive imaginary part: $x^2 + y^2 = 1$ with $y > 0$. This upper half of the unit circle has length $\\pi$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Complex Numbers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The region of the Argand plane where $|z| \\le 2$ and $\\mathrm{Re}(z) \\ge 1$ has area",
+    "options": [
+      "$\\frac{4\\pi}{3} - \\sqrt{3}$",
+      "$\\frac{2\\pi}{3} - \\frac{\\sqrt{3}}{2}$",
+      "$\\frac{4\\pi}{3} + \\sqrt{3}$",
+      "$\\frac{8\\pi}{3} - \\sqrt{3}$"
+    ],
+    "answer": 0,
+    "explanation": "The chord $x = 1$ of the circle of radius $2$ subtends angle $\\frac{2\\pi}{3}$ at the centre. Segment area $= \\frac{1}{2}\\cdot 4\\left(\\frac{2\\pi}{3} - \\sin\\frac{2\\pi}{3}\\right) = \\frac{4\\pi}{3} - \\sqrt{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Complex Numbers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The six roots of $z^6 = 64$ are the corners of a polygon in the Argand plane. Its area is",
+    "options": [
+      "$12\\sqrt{3}$",
+      "$3\\sqrt{3}$",
+      "$24$",
+      "$6\\sqrt{3}$"
+    ],
+    "answer": 3,
+    "explanation": "The roots lie on $|z| = 2$, equally spaced, forming a regular hexagon of side $2$. Area $= 6\\cdot\\frac{\\sqrt{3}}{4}\\cdot 4 = 6\\sqrt{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Complex Numbers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The product $i \\cdot i^2 \\cdot i^3 \\cdots i^{50}$ equals",
+    "options": [
+      "$-i$",
+      "$-1$",
+      "$1$",
+      "$i$"
+    ],
+    "answer": 0,
+    "explanation": "The product is $i^{1 + 2 + \\cdots + 50} = i^{1275}$. Since $1275 = 4(318) + 3$, it equals $i^3 = -i$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Complex Numbers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For $z = 3 + 2i$, the four points $z$, $\\bar{z}$, $-z$ and $-\\bar{z}$ are the corners of a rectangle in the Argand plane. Its area is",
+    "options": [
+      "$6$",
+      "$12$",
+      "$13$",
+      "$24$"
+    ],
+    "answer": 3,
+    "explanation": "The corners are $(\\pm 3, \\pm 2)$, so the rectangle is $6$ wide and $4$ tall, with area $24$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Complex Numbers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $|z| = 1$ and $z \\ne 1$, then the real part of $\\frac{1 + z}{1 - z}$ is",
+    "options": [
+      "$1$",
+      "$\\frac{1}{2}$",
+      "$-1$",
+      "$0$"
+    ],
+    "answer": 3,
+    "explanation": "With $\\bar z = \\frac{1}{z}$, the conjugate of $w = \\frac{1 + z}{1 - z}$ is $\\frac{1 + 1/z}{1 - 1/z} = \\frac{z + 1}{z - 1} = -w$. So $w$ is purely imaginary and its real part is $0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Complex Numbers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The equation $\\bar{z} = z^2$ has",
+    "options": [
+      "$3$ solutions, with sum $0$",
+      "$4$ solutions, with sum $1$",
+      "$4$ solutions, with sum $0$",
+      "$2$ solutions, with sum $1$"
+    ],
+    "answer": 2,
+    "explanation": "$z = 0$ works. Otherwise $|z| = 1$, so $\\bar z = \\frac{1}{z}$ and $z^3 = 1$: $z = 1, \\omega, \\omega^2$. The four solutions add to $0 + 1 + \\omega + \\omega^2 = 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Complex Numbers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The points $1 + i$ and $3 + 2i$ are adjacent corners of a square, with the corners named anticlockwise starting from $1 + i$. The corner that follows $3 + 2i$ is",
+    "options": [
+      "$2 + 4i$",
+      "$5 + 3i$",
+      "$4$",
+      "$3i$"
+    ],
+    "answer": 0,
+    "explanation": "Turning the side $z_2 - z_1 = 2 + i$ through $90^\\circ$ anticlockwise gives $i(2 + i) = -1 + 2i$. The next corner is $3 + 2i + (-1 + 2i) = 2 + 4i$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Complex Numbers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The origin and the points $z_1$ and $z_2$ are the corners of an equilateral triangle. Then",
+    "options": [
+      "$z_1^2 + z_2^2 = 0$",
+      "$z_1^2 + z_2^2 = z_1z_2$",
+      "$z_1^2 + z_2^2 = 2z_1z_2$",
+      "$z_1^2 + z_2^2 + z_1z_2 = 0$"
+    ],
+    "answer": 1,
+    "explanation": "$z_2 = z_1e^{\\pm i\\pi/3}$, so $t = \\frac{z_2}{z_1}$ satisfies $t^2 - t + 1 = 0$. Multiplying by $z_1^2$: $z_1^2 + z_2^2 = z_1z_2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Complex Numbers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A point $z$ moves on the circle $|z - 3 - 4i| = 2$. The ratio of the greatest to the least value of $|z|$ is",
+    "options": [
+      "$\\frac{5}{2}$",
+      "$2$",
+      "$\\frac{5}{3}$",
+      "$\\frac{7}{3}$"
+    ],
+    "answer": 3,
+    "explanation": "The centre is $5$ units from the origin and the radius is $2$, so $|z|$ runs from $5 - 2 = 3$ to $5 + 2 = 7$. The ratio is $\\frac{7}{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Complex Numbers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "If $\\left|z + \\frac{6}{z}\\right| = 1$, the greatest possible value of $|z|$ is",
+    "options": [
+      "$3$",
+      "$6$",
+      "$2$",
+      "$\\sqrt{6}$"
+    ],
+    "answer": 0,
+    "explanation": "$|z| - \\frac{6}{|z|} \\le \\left|z + \\frac{6}{z}\\right| = 1$, so $r^2 - r - 6 \\le 0$ and $r \\le 3$. It is reached at $z = 3i$, where $3i + \\frac{6}{3i} = i$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Complex Numbers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "If $\\alpha$ is a non-real fifth root of unity, then $(1 + \\alpha)(1 + \\alpha^2)(1 + \\alpha^3)(1 + \\alpha^4)$ equals",
+    "options": [
+      "$1$",
+      "$0$",
+      "$-1$",
+      "$5$"
+    ],
+    "answer": 0,
+    "explanation": "$\\alpha, \\alpha^2, \\alpha^3, \\alpha^4$ are the roots of $x^4 + x^3 + x^2 + x + 1 = 0$, so $\\prod(x - \\alpha^k)$ is that polynomial. At $x = -1$: $\\prod(-1 - \\alpha^k) = \\prod(1 + \\alpha^k) = 1 - 1 + 1 - 1 + 1 = 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Complex Numbers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The product of all eight of the 8th roots of unity is",
+    "options": [
+      "$i$",
+      "$1$",
+      "$0$",
+      "$-1$"
+    ],
+    "answer": 3,
+    "explanation": "They are the roots of $z^8 - 1 = 0$, whose product is $(-1)^8\\cdot(-1) = -1$. (The roots pair as conjugates except $1$ and $-1$, giving the same result.)"
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Complex Numbers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "If $\\alpha_1, \\alpha_2, \\dots, \\alpha_8$ are the 9th roots of unity other than $1$, then $\\sum_{k=1}^{8}\\frac{1}{1 - \\alpha_k}$ equals",
+    "options": [
+      "$4$",
+      "$\\frac{9}{2}$",
+      "$8$",
+      "$0$"
+    ],
+    "answer": 0,
+    "explanation": "For a root $\\alpha = e^{i\\phi}$, $\\frac{1}{1 - \\alpha}$ has real part $\\frac{1}{2}$, and the imaginary parts cancel in conjugate pairs. So the sum is $8\\cdot\\frac{1}{2} = 4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Complex Numbers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A regular 12-sided polygon is drawn inside the unit circle with one corner at the point $1$. The product of the distances from that corner to the other eleven corners is",
+    "options": [
+      "$11$",
+      "$12$",
+      "$2^{11}$",
+      "$1$"
+    ],
+    "answer": 1,
+    "explanation": "The corners are the 12th roots of unity, and $\\frac{z^{12} - 1}{z - 1} = \\prod_{k=1}^{11}(z - \\alpha_k)$. At $z = 1$ the left side is $12$, so the product of distances $|1 - \\alpha_k|$ is $12$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Complex Numbers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "One root of $z^2 - (3 + i)z + k = 0$ is $1 + i$. Then",
+    "options": [
+      "the other root is $1 - i$ and $k = 2$",
+      "the other root is $2$ and $k = 2 - 2i$",
+      "the other root is $2$ and $k = 2 + 2i$",
+      "the other root is $2 + 2i$ and $k = 4i$"
+    ],
+    "answer": 2,
+    "explanation": "The roots add to $3 + i$, so the other root is $(3 + i) - (1 + i) = 2$, and $k = 2(1 + i) = 2 + 2i$. (With non-real coefficients the roots need not be conjugates.)"
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Complex Numbers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "If $(a + ib)^{1/3} = x + iy$ with $x, y$ non-zero reals, then $\\frac{a}{x} + \\frac{b}{y}$ equals",
+    "options": [
+      "$x^2 - y^2$",
+      "$4(x^2 - y^2)$",
+      "$2(x^2 - y^2)$",
+      "$4(x^2 + y^2)$"
+    ],
+    "answer": 1,
+    "explanation": "Cubing: $a = x^3 - 3xy^2$ and $b = 3x^2y - y^3$. So $\\frac{a}{x} + \\frac{b}{y} = (x^2 - 3y^2) + (3x^2 - y^2) = 4(x^2 - y^2)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Complex Numbers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In the Argand plane, the points $z$ with $\\mathrm{Re}(z^2) = 4$ lie on",
+    "options": [
+      "a circle of radius $2$",
+      "a pair of straight lines",
+      "a rectangular hyperbola",
+      "a parabola"
+    ],
+    "answer": 2,
+    "explanation": "With $z = x + iy$, $\\mathrm{Re}(z^2) = x^2 - y^2 = 4$, a hyperbola with perpendicular asymptotes $y = \\pm x$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Complex Numbers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The points $z$ with $|z - 2| + |z + 2| = 6$ form a closed curve in the Argand plane. The area it encloses is",
+    "options": [
+      "$2\\sqrt{5}\\,\\pi$",
+      "$3\\sqrt{5}\\,\\pi$",
+      "$6\\pi$",
+      "$9\\pi$"
+    ],
+    "answer": 1,
+    "explanation": "It is an ellipse with foci $\\pm 2$ and $2a = 6$: $a = 3$, $c = 2$, $b = \\sqrt{9 - 4} = \\sqrt{5}$. Area $= \\pi ab = 3\\sqrt{5}\\,\\pi$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Complex Numbers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The points $z$ with $|z - 3| - |z + 3| = 4$ lie on one branch of a hyperbola. Its eccentricity is",
+    "options": [
+      "$\\frac{4}{3}$",
+      "$\\frac{2}{3}$",
+      "$\\frac{\\sqrt{13}}{2}$",
+      "$\\frac{3}{2}$"
+    ],
+    "answer": 3,
+    "explanation": "The foci are $\\pm 3$, so $c = 3$, and the constant difference is $2a = 4$, so $a = 2$. Eccentricity $= \\frac{c}{a} = \\frac{3}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Complex Numbers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The distance in the Argand plane between the two roots of $z^2 + 2z + 5 = 0$ is",
+    "options": [
+      "$2$",
+      "$2\\sqrt{5}$",
+      "$2\\sqrt{2}$",
+      "$4$"
+    ],
+    "answer": 3,
+    "explanation": "The roots are $-1 \\pm 2i$, which differ by $4i$, so they are $4$ units apart."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Complex Numbers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The modulus of $(3 + 4i)(1 - i)$ is",
+    "options": [
+      "$5\\sqrt{2}$",
+      "$7$",
+      "$10$",
+      "$\\sqrt{50} + 1$"
+    ],
+    "answer": 0,
+    "explanation": "The modulus of a product is the product of moduli: $5\\times\\sqrt{2} = 5\\sqrt{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Complex Numbers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The principal argument of $-1 - i$ is",
+    "options": [
+      "$-\\frac{3\\pi}{4}$",
+      "$\\frac{3\\pi}{4}$",
+      "$\\frac{5\\pi}{4}$",
+      "$\\frac{\\pi}{4}$"
+    ],
+    "answer": 0,
+    "explanation": "$-1 - i$ lies in the third quadrant at $45^\\circ$ below the negative real axis. The principal argument, in $(-\\pi, \\pi]$, is $-\\frac{3\\pi}{4}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Quadratic Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The roots of $ax^2 + bx + c = 0$ are the same distance apart as the roots of $px^2 + qx + r = 0$. Then",
+    "options": [
+      "$\\frac{b^2 - 4ac}{b^2} = \\frac{q^2 - 4pr}{q^2}$",
+      "$\\frac{b^2 - 4ac}{a^2} = \\frac{q^2 - 4pr}{p^2}$",
+      "$b^2 - 4ac = q^2 - 4pr$",
+      "$\\frac{b^2 - 4ac}{a} = \\frac{q^2 - 4pr}{p}$"
+    ],
+    "answer": 1,
+    "explanation": "The gap between the roots of $ax^2 + bx + c = 0$ is $\\frac{\\sqrt{b^2 - 4ac}}{|a|}$. Equating the squares of the two gaps gives $\\frac{b^2 - 4ac}{a^2} = \\frac{q^2 - 4pr}{p^2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Quadratic Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Tangents are drawn to the parabola $y = x^2 + bx + c$ at the two points where it crosses the $x$-axis. The point where these tangents meet lies below the $x$-axis by a distance that, compared with the depth of the parabola's vertex below the axis, is",
+    "options": [
+      "four times as much",
+      "twice as much",
+      "the same",
+      "half as much"
+    ],
+    "answer": 1,
+    "explanation": "With roots $\\alpha < \\beta$, the tangents $y = (\\alpha - \\beta)(x - \\alpha)$ and $y = (\\beta - \\alpha)(x - \\beta)$ meet at $x = \\frac{\\alpha + \\beta}{2}$, $y = -\\frac{(\\beta - \\alpha)^2}{2}$. The vertex is at depth $\\frac{(\\beta - \\alpha)^2}{4}$, half as deep."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Quadratic Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The length and breadth of a rectangle are the roots of $x^2 - px + q = 0$, where $p > 0$. For the sides to be real, the area $q$ can be at most",
+    "options": [
+      "$\\frac{p^2}{4}$",
+      "$\\frac{p^2}{2}$",
+      "$p^2$",
+      "$\\frac{p^2}{8}$"
+    ],
+    "answer": 0,
+    "explanation": "The area is the product of the roots, $q$. Real roots need $p^2 - 4q \\ge 0$, so $q \\le \\frac{p^2}{4}$, reached when the rectangle is a square of side $\\frac{p}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Quadratic Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For $0 \\le \\theta \\le \\pi$, the equation $x^2 + 2x\\cos\\theta + 1 = 0$ has real roots",
+    "options": [
+      "for every $\\theta$",
+      "only for $\\theta = \\frac{\\pi}{2}$",
+      "for no value of $\\theta$",
+      "only for $\\theta = 0$ and $\\theta = \\pi$"
+    ],
+    "answer": 3,
+    "explanation": "The discriminant is $4\\cos^2\\theta - 4 = -4\\sin^2\\theta$, which is $\\ge 0$ only when $\\sin\\theta = 0$, i.e. $\\theta = 0$ or $\\pi$ in this range."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Quadratic Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The line $y = x + 1$ cuts the parabola $y = x^2 - 2x - 3$ at two points. The area of the region between the line and the parabola is",
+    "options": [
+      "$\\frac{125}{3}$",
+      "$\\frac{125}{6}$",
+      "$\\frac{25}{6}$",
+      "$\\frac{64}{3}$"
+    ],
+    "answer": 1,
+    "explanation": "They meet where $x^2 - 3x - 4 = 0$, i.e. $x = -1$ and $x = 4$. The area between a line and $y = x^2 + \\dots$ is $\\frac{(\\beta - \\alpha)^3}{6} = \\frac{5^3}{6} = \\frac{125}{6}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Quadratic Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Let $\\alpha$ and $\\beta$ be the roots of $x^2 - 3x + 1 = 0$ and $a_n = \\alpha^n + \\beta^n$. For every $n \\ge 0$, $a_{n+2}$ equals",
+    "options": [
+      "$3a_{n+1} - a_n$",
+      "$3a_{n+1} + a_n$",
+      "$a_{n+1} - 3a_n$",
+      "$3a_n - a_{n+1}$"
+    ],
+    "answer": 0,
+    "explanation": "Each root satisfies $x^{n+2} = 3x^{n+1} - x^n$ (multiply $x^2 = 3x - 1$ by $x^n$). Adding for both roots gives $a_{n+2} = 3a_{n+1} - a_n$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Polynomial Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The sum of the cubes of the roots of $x^3 - 3x^2 + 5x - 1 = 0$ is",
+    "options": [
+      "$-15$",
+      "$15$",
+      "$-9$",
+      "$27$"
+    ],
+    "answer": 0,
+    "explanation": "$\\sum\\alpha = 3$, $\\sum\\alpha\\beta = 5$, $\\alpha\\beta\\gamma = 1$. Then $\\sum\\alpha^2 = 9 - 10 = -1$ and $\\sum\\alpha^3 = 3(-1) - 5(3) + 3(1) = -15$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Polynomial Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The curve $y = (x - 1)^2(x - 4)$ touches the $x$-axis at one point and crosses it at another. The area enclosed between the curve and the $x$-axis is",
+    "options": [
+      "$\\frac{9}{4}$",
+      "$\\frac{81}{4}$",
+      "$\\frac{27}{4}$",
+      "$\\frac{27}{2}$"
+    ],
+    "answer": 2,
+    "explanation": "Between $x = 1$ and $x = 4$ the curve lies below the axis. With $u = x - 1$: $\\int_0^3 u^2(u - 3)\\,du = \\frac{81}{4} - 27 = -\\frac{27}{4}$, so the area is $\\frac{27}{4}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Polynomial Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The number of common roots of $x^3 + 2x^2 + 2x + 1 = 0$ and $x^{2027} + x^{2026} + 1 = 0$ is",
+    "options": [
+      "$3$",
+      "$0$",
+      "$2$",
+      "$1$"
+    ],
+    "answer": 2,
+    "explanation": "$x^3 + 2x^2 + 2x + 1 = (x + 1)(x^2 + x + 1)$, with roots $-1, \\omega, \\omega^2$. Since $2027 \\equiv 2$ and $2026 \\equiv 1 \\pmod 3$, both $\\omega$ and $\\omega^2$ give $\\omega^2 + \\omega + 1 = 0$, while $-1$ gives $-1 + 1 + 1 = 1$. So there are $2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Polynomial Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The remainder when $x^n$ is divided by $(x - 1)(x - 2)$ is",
+    "options": [
+      "$(2^n - 1)x + 2^n - 2$",
+      "$(2^n + 1)x - 2^n$",
+      "$(2^n - 1)x + 2 - 2^n$",
+      "$2^nx - 1$"
+    ],
+    "answer": 2,
+    "explanation": "Write the remainder as $mx + c$: $m + c = 1^n = 1$ and $2m + c = 2^n$. So $m = 2^n - 1$ and $c = 2 - 2^n$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Polynomial Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For a certain $k$, the three roots of $x^3 - 13x^2 + kx - 27 = 0$ form a geometric progression. Then $k$ is",
+    "options": [
+      "$27$",
+      "$30$",
+      "$39$",
+      "$13$"
+    ],
+    "answer": 2,
+    "explanation": "The product of the roots is $27$, so the middle root is $3$. Substituting: $27 - 117 + 3k - 27 = 0$ gives $k = 39$ (roots $1, 3, 9$)."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Polynomial Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The curve $y = x^3 - 6x^2 + 11x - 6$ crosses the $x$-axis at three points. The total area of the two pieces enclosed between the curve and the $x$-axis is",
+    "options": [
+      "$0$",
+      "$\\frac{1}{4}$",
+      "$1$",
+      "$\\frac{1}{2}$"
+    ],
+    "answer": 3,
+    "explanation": "The roots are $1, 2, 3$ and the curve is symmetric about $(2, 0)$. With $u = x - 1$, $\\int_0^1 (u^3 - 3u^2 + 2u)\\,du = \\frac{1}{4} - 1 + 1 = \\frac{1}{4}$, so the two pieces total $\\frac{1}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Polynomial Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "If $\\alpha, \\beta, \\gamma$ are the roots of $x^3 + px^2 + qx + r = 0$, then $(1 + \\alpha)(1 + \\beta)(1 + \\gamma)$ equals",
+    "options": [
+      "$1 - p + q - r$",
+      "$1 + p + q + r$",
+      "$1 + p - q + r$",
+      "$-1 + p - q + r$"
+    ],
+    "answer": 0,
+    "explanation": "$f(x) = (x - \\alpha)(x - \\beta)(x - \\gamma)$, so $f(-1) = -(1 + \\alpha)(1 + \\beta)(1 + \\gamma)$. Hence the product is $-f(-1) = -(-1 + p - q + r) = 1 - p + q - r$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Complex Numbers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The points $z$ with $|z - 2i| = |z + 2|$ lie on a straight line. Its slope is",
+    "options": [
+      "$2$",
+      "$1$",
+      "$-1$",
+      "$-2$"
+    ],
+    "answer": 2,
+    "explanation": "$x^2 + (y - 2)^2 = (x + 2)^2 + y^2$ simplifies to $-4y = 4x$, i.e. $y = -x$, with slope $-1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Complex Numbers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The region of the Argand plane where $1 \\le |z| \\le 2$ and $0 \\le \\arg z \\le \\frac{\\pi}{2}$ has area",
+    "options": [
+      "$3\\pi$",
+      "$\\frac{\\pi}{4}$",
+      "$\\frac{3\\pi}{2}$",
+      "$\\frac{3\\pi}{4}$"
+    ],
+    "answer": 3,
+    "explanation": "It is a quarter of the ring between radii $1$ and $2$: $\\frac{1}{4}\\pi(2^2 - 1^2) = \\frac{3\\pi}{4}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Complex Numbers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Multiplying the complex number $1 + 2i$ by $1 + i$ moves its point in the Argand plane by a turn through an angle $\\theta$ about the origin together with a scaling by a factor $k$. Then",
+    "options": [
+      "$\\theta = 45^\\circ$, $k = 2$",
+      "$\\theta = 90^\\circ$, $k = \\sqrt{2}$",
+      "$\\theta = 30^\\circ$, $k = \\sqrt{2}$",
+      "$\\theta = 45^\\circ$, $k = \\sqrt{2}$"
+    ],
+    "answer": 3,
+    "explanation": "$1 + i = \\sqrt{2}(\\cos 45^\\circ + i\\sin 45^\\circ)$, and multiplying by it multiplies moduli by $\\sqrt{2}$ and adds $45^\\circ$ to the argument."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Complex Numbers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The three cube roots of $8i$ are the corners of a triangle in the Argand plane. Its perimeter is",
+    "options": [
+      "$6$",
+      "$3\\sqrt{3}$",
+      "$12$",
+      "$6\\sqrt{3}$"
+    ],
+    "answer": 3,
+    "explanation": "The cube roots all have modulus $2$ and are $120^\\circ$ apart, so they form an equilateral triangle of side $2\\sqrt{3}$. Perimeter $= 6\\sqrt{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Complex Numbers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "If $z = x + iy$ and $w = \\frac{1 - iz}{z - i}$ satisfies $|w| = 1$, then $z$ lies on",
+    "options": [
+      "the line $y = x$",
+      "the unit circle",
+      "the real axis",
+      "the imaginary axis"
+    ],
+    "answer": 2,
+    "explanation": "$|1 - iz|^2 = (1 + y)^2 + x^2$ and $|z - i|^2 = x^2 + (y - 1)^2$. Setting them equal gives $4y = 0$, so $y = 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Complex Numbers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $z_1 = 2(\\cos 40^\\circ + i\\sin 40^\\circ)$ and $z_2 = 4(\\cos 10^\\circ + i\\sin 10^\\circ)$, then $\\frac{z_1^2}{z_2}$ equals",
+    "options": [
+      "$\\cos 30^\\circ + i\\sin 30^\\circ$",
+      "$\\cos 90^\\circ + i\\sin 90^\\circ$",
+      "$\\cos 70^\\circ + i\\sin 70^\\circ$",
+      "$2(\\cos 70^\\circ + i\\sin 70^\\circ)$"
+    ],
+    "answer": 2,
+    "explanation": "Moduli: $\\frac{2^2}{4} = 1$. Arguments: $2(40^\\circ) - 10^\\circ = 70^\\circ$. So the result is $\\cos 70^\\circ + i\\sin 70^\\circ$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Complex Numbers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The sum of those roots of $z^6 + 64 = 0$ that lie above the real axis is",
+    "options": [
+      "$2i$",
+      "$0$",
+      "$4i$",
+      "$4$"
+    ],
+    "answer": 2,
+    "explanation": "The roots are $2e^{i(\\pi/6 + k\\pi/3)}$. Those above the axis are at angles $30^\\circ, 90^\\circ, 150^\\circ$: $(\\sqrt{3} + i) + 2i + (-\\sqrt{3} + i) = 4i$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Complex Numbers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Real numbers $x$ and $y$ satisfy $(x + iy)(2 - 3i) = 4 + i$. Then $x + y$ equals",
+    "options": [
+      "$\\frac{5}{13}$",
+      "$\\frac{19}{13}$",
+      "$\\frac{9}{13}$",
+      "$1$"
+    ],
+    "answer": 1,
+    "explanation": "$x + iy = \\frac{4 + i}{2 - 3i} = \\frac{(4 + i)(2 + 3i)}{13} = \\frac{5 + 14i}{13}$, so $x + y = \\frac{19}{13}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Complex Numbers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Using the 7th roots of unity, the value of $\\sum_{k=0}^{6}\\cos^2\\frac{2\\pi k}{7}$ is",
+    "options": [
+      "$0$",
+      "$\\frac{7}{2}$",
+      "$7$",
+      "$3$"
+    ],
+    "answer": 1,
+    "explanation": "$\\cos^2 t = \\frac{1 + \\cos 2t}{2}$, and $\\sum_{k=0}^{6}\\cos\\frac{4\\pi k}{7}$ is the real part of the sum of all 7th roots of unity, which is $0$. So the sum is $\\frac{7}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Complex Numbers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "As $z$ moves on the circle $|z| = 2$, the point $w = z + \\frac{1}{z}$ traces an ellipse. Its eccentricity is",
+    "options": [
+      "$\\frac{4}{5}$",
+      "$\\frac{3}{5}$",
+      "$\\frac{3}{4}$",
+      "$\\frac{5}{4}$"
+    ],
+    "answer": 0,
+    "explanation": "With $z = 2e^{i\\theta}$, $w = \\frac{5}{2}\\cos\\theta + \\frac{3}{2}i\\sin\\theta$: semi-axes $\\frac{5}{2}$ and $\\frac{3}{2}$. Eccentricity $= \\sqrt{1 - \\frac{9}{25}} = \\frac{4}{5}$."
+  }
+]

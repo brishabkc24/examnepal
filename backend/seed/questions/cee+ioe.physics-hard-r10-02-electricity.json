@@ -1,0 +1,1442 @@
+[
+  {
+    "subject": "physics",
+    "topic": "Electrostatics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two identical small conducting spheres carrying charges $+q$ and $-3q$ attract each other with a force $F$ when their centres are a distance $r$ apart. They are touched together and then placed with their centres $\\frac{r}{2}$ apart. The force between them is now",
+    "options": [
+      "$\\frac{F}{3}$, repulsive",
+      "$\\frac{16F}{3}$, repulsive",
+      "$\\frac{4F}{3}$, attractive",
+      "$\\frac{4F}{3}$, repulsive"
+    ],
+    "answer": 3,
+    "explanation": "Initially $F = \\frac{3kq^2}{r^2}$. After touching each carries $\\frac{q - 3q}{2} = -q$, so the new force is $\\frac{kq^2}{(r/2)^2} = \\frac{4kq^2}{r^2} = \\frac{4F}{3}$, and like charges repel."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electrostatics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Equal point charges $+q$ sit at three corners of a square of side $a$. The magnitude of the electric field at the fourth corner is",
+    "options": [
+      "$\\frac{(2\\sqrt{2} + 1)\\,q}{8\\pi\\varepsilon_0 a^2}$",
+      "$\\frac{(\\sqrt{2} + 1)\\,q}{4\\pi\\varepsilon_0 a^2}$",
+      "$\\frac{(2\\sqrt{2} + 1)\\,q}{4\\pi\\varepsilon_0 a^2}$",
+      "$\\frac{\\sqrt{2}\\,q}{4\\pi\\varepsilon_0 a^2}$"
+    ],
+    "answer": 0,
+    "explanation": "The two adjacent charges give $\\frac{kq}{a^2}$ each at right angles, adding to $\\frac{\\sqrt{2}kq}{a^2}$ along the diagonal; the far charge adds $\\frac{kq}{2a^2}$ along the same diagonal. Total $\\frac{kq}{a^2}\\left(\\sqrt{2} + \\frac{1}{2}\\right) = \\frac{(2\\sqrt{2} + 1)q}{8\\pi\\varepsilon_0 a^2}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electrostatics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The work needed to bring four equal charges $q$ from infinity and place them at the corners of a square of side $a$ is",
+    "options": [
+      "$\\frac{(4 + \\sqrt{2})\\,q^2}{4\\pi\\varepsilon_0 a}$",
+      "$\\frac{(4 + 2\\sqrt{2})\\,q^2}{4\\pi\\varepsilon_0 a}$",
+      "$\\frac{6q^2}{4\\pi\\varepsilon_0 a}$",
+      "$\\frac{(2 + \\sqrt{2})\\,q^2}{4\\pi\\varepsilon_0 a}$"
+    ],
+    "answer": 0,
+    "explanation": "There are six pairs: four sides of length $a$ and two diagonals of length $\\sqrt{2}a$. $U = kq^2\\left(\\frac{4}{a} + \\frac{2}{\\sqrt{2}a}\\right) = \\frac{(4 + \\sqrt{2})q^2}{4\\pi\\varepsilon_0 a}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electrostatics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A non-conducting sphere of radius $R$ carries a total charge $Q$ spread uniformly through its volume. On the graph of its electric field $E$ against distance $r$ from the centre, the area under the graph from $r = 0$ to $r = R$ equals",
+    "options": [
+      "zero",
+      "$\\frac{Q}{4\\pi\\varepsilon_0 R}$",
+      "$\\frac{3Q}{8\\pi\\varepsilon_0 R}$",
+      "$\\frac{Q}{8\\pi\\varepsilon_0 R}$"
+    ],
+    "answer": 3,
+    "explanation": "The area is $\\int_0^R E\\,dr = V(0) - V(R)$. Inside $E = \\frac{kQr}{R^3}$, so the area is $\\frac{kQ}{R^3} \\times \\frac{R^2}{2} = \\frac{kQ}{2R} = \\frac{Q}{8\\pi\\varepsilon_0 R}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electrostatics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For an isolated charged conducting sphere of radius $R$, the graph of electric potential $V$ against distance $r$ from its centre is best described as",
+    "options": [
+      "a straight line rising from zero at the centre to a peak at $r = R$, then falling as $\\frac{1}{r^2}$",
+      "a horizontal line from $r = 0$ to $r = R$, then a curve falling as $\\frac{1}{r}$",
+      "a horizontal line from $r = 0$ to $r = R$, then a curve falling as $\\frac{1}{r^2}$",
+      "zero from $r = 0$ to $r = R$, then a curve falling as $\\frac{1}{r}$"
+    ],
+    "answer": 1,
+    "explanation": "The field inside a conductor is zero, so the potential inside equals the surface value $\\frac{kQ}{R}$; outside it falls as $\\frac{kQ}{r}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electrostatics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Along the $x$-axis, the graph of electric potential against $x$ is a straight line of slope $-200$ V/m. A charge of $-2$ μC placed on the axis experiences a force of",
+    "options": [
+      "$4 \\times 10^{-4}$ N at right angles to the axis",
+      "$1 \\times 10^{-8}$ N towards decreasing $x$",
+      "$4 \\times 10^{-4}$ N towards increasing $x$",
+      "$4 \\times 10^{-4}$ N towards decreasing $x$"
+    ],
+    "answer": 3,
+    "explanation": "$E_x = -\\frac{dV}{dx} = +200$ V/m, pointing towards increasing $x$. The force on the negative charge is $qE = 2 \\times 10^{-6} \\times 200 = 4 \\times 10^{-4}$ N, opposite to the field."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electrostatics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "An electric field points along $+x$. Its graph against $x$ is a straight line rising from zero at $x = 0$ to 300 V/m at $x = 0.4$ m. The potential at $x = 0$ minus the potential at $x = 0.4$ m is",
+    "options": [
+      "750 V",
+      "60 V",
+      "$-60$ V",
+      "120 V"
+    ],
+    "answer": 1,
+    "explanation": "$V(0) - V(0.4) = \\int_0^{0.4} E\\,dx$, the area under the graph: $\\frac{1}{2} \\times 0.4 \\times 300 = 60$ V. Potential falls along the field, so the answer is positive."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electrostatics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "An electron and a proton, each starting from rest, are accelerated through the same potential difference $V$. Writing $m_e$ and $m_p$ for their masses, their kinetic energies and speeds compare as",
+    "options": [
+      "equal speeds; kinetic energy of electron : kinetic energy of proton $= m_e : m_p$",
+      "equal kinetic energies; speed of electron : speed of proton $= m_p : m_e$",
+      "equal kinetic energies; speed of electron : speed of proton $= \\sqrt{m_p} : \\sqrt{m_e}$",
+      "equal kinetic energies; equal speeds"
+    ],
+    "answer": 2,
+    "explanation": "Both gain $eV$ of kinetic energy, so $\\frac{1}{2}mv^2$ is the same and $v \\propto \\frac{1}{\\sqrt{m}}$, giving $v_e : v_p = \\sqrt{m_p} : \\sqrt{m_e}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electrostatics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A proton and an alpha particle start from rest and are accelerated through the same potential difference. The ratio of the speed of the alpha particle to that of the proton is",
+    "options": [
+      "1 : 2",
+      "$\\sqrt{2} : 1$",
+      "2 : 1",
+      "$1 : \\sqrt{2}$"
+    ],
+    "answer": 3,
+    "explanation": "$v = \\sqrt{\\frac{2qV}{m}}$. The alpha particle has twice the charge and four times the mass, so $\\frac{v_\\alpha}{v_p} = \\sqrt{\\frac{2}{4}} = \\frac{1}{\\sqrt{2}}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electrostatics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A charged oil drop of mass $m$ hangs at rest between two horizontal plates with a potential difference across them. If the polarity of the plates is suddenly reversed, keeping the size of the potential difference the same, the drop moves with acceleration",
+    "options": [
+      "$2g$ upwards",
+      "$g$ downwards",
+      "$2g$ downwards",
+      "zero"
+    ],
+    "answer": 2,
+    "explanation": "At rest the electric force $qE$ equals $mg$ upwards. Reversed, it acts downwards, so the net force is $2mg$ downwards and the acceleration is $2g$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electrostatics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A point charge $q$ is placed exactly at one corner of a cube. The electric flux through one of the three faces of the cube that do not touch that corner is",
+    "options": [
+      "zero",
+      "$\\frac{q}{6\\varepsilon_0}$",
+      "$\\frac{q}{24\\varepsilon_0}$",
+      "$\\frac{q}{8\\varepsilon_0}$"
+    ],
+    "answer": 2,
+    "explanation": "Eight such cubes would enclose the charge, so this cube receives $\\frac{q}{8\\varepsilon_0}$. The three faces meeting at the corner get no flux (the field runs along them), so each of the other three gets $\\frac{q}{24\\varepsilon_0}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electrostatics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Two thin concentric conducting shells have radii $R$ and $2R$. The outer shell is given a charge $Q$ and the inner shell is connected to earth. The charge on the inner shell is",
+    "options": [
+      "$-\\frac{Q}{2}$",
+      "zero",
+      "$-2Q$",
+      "$-Q$"
+    ],
+    "answer": 0,
+    "explanation": "The inner shell's potential must be zero: $\\frac{kq}{R} + \\frac{kQ}{2R} = 0$, so $q = -\\frac{Q}{2}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electrostatics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "An electric dipole made of charges $+q$ and $-q$ a distance $2a$ apart lies in a uniform field $E$, pointing along the field. The work needed to turn it until it points exactly against the field is",
+    "options": [
+      "$2qaE$",
+      "zero",
+      "$4qaE$",
+      "$qaE$"
+    ],
+    "answer": 2,
+    "explanation": "$W = pE(\\cos 0^\\circ - \\cos 180^\\circ) = 2pE$, and $p = 2qa$, so $W = 4qaE$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electrostatics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A short electric dipole produces a field $E_1$ at a point on its axis a distance $r$ from its centre, and $E_2$ at a point on its perpendicular bisector a distance $2r$ from its centre. The ratio $E_1 : E_2$ is",
+    "options": [
+      "8 : 1",
+      "16 : 1",
+      "2 : 1",
+      "4 : 1"
+    ],
+    "answer": 1,
+    "explanation": "$E_1 = \\frac{2kp}{r^3}$ and $E_2 = \\frac{kp}{(2r)^3} = \\frac{kp}{8r^3}$, so $\\frac{E_1}{E_2} = 16$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electrostatics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The largest torque a uniform electric field can exert on a certain dipole is $\\tau_0$. The potential energy of the dipole when its axis makes an angle of $60^\\circ$ with the field is",
+    "options": [
+      "$-\\frac{\\tau_0}{2}$",
+      "$-\\tau_0$",
+      "$-\\frac{\\sqrt{3}\\,\\tau_0}{2}$",
+      "$+\\frac{\\tau_0}{2}$"
+    ],
+    "answer": 0,
+    "explanation": "$\\tau_0 = pE$ (at $90^\\circ$), and $U = -pE\\cos\\theta = -\\tau_0 \\cos 60^\\circ = -\\frac{\\tau_0}{2}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electrostatics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two charged metal spheres of radii $R$ and $3R$, far apart, are joined by a thin wire. The ratio of the electric field just outside the smaller sphere to that just outside the larger one is",
+    "options": [
+      "9 : 1",
+      "1 : 3",
+      "1 : 1",
+      "3 : 1"
+    ],
+    "answer": 3,
+    "explanation": "Joined, they share one potential, so $\\frac{q_1}{R} = \\frac{q_2}{3R}$ and $\\sigma \\propto \\frac{q}{r^2} \\propto \\frac{1}{r}$. The surface field $\\frac{\\sigma}{\\varepsilon_0}$ is therefore 3 : 1."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electrostatics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Around an isolated point charge, a graph of the electric potential $V$ against $\\frac{1}{r}$ is a straight line through the origin with slope $9 \\times 10^{3}$ V m. Taking $\\frac{1}{4\\pi\\varepsilon_0} = 9 \\times 10^9\\ \\mathrm{N\\,m^2\\,C^{-2}}$, the charge is",
+    "options": [
+      "1 μC",
+      "$1 \\times 10^{-3}$ C",
+      "0.1 μC",
+      "9 μC"
+    ],
+    "answer": 0,
+    "explanation": "$V = \\frac{kq}{r}$, so the slope is $kq$: $q = \\frac{9 \\times 10^3}{9 \\times 10^9} = 1 \\times 10^{-6}$ C."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electrostatics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A small ball of mass $m$ and charge $q$ hangs from a light thread in a uniform horizontal electric field $E$ and rests with the thread slanting. The tension in the thread is",
+    "options": [
+      "$\\sqrt{(mg)^2 + (qE)^2}$",
+      "$\\frac{mg}{\\cos\\left(\\frac{qE}{mg}\\right)}$",
+      "$mg + qE$",
+      "$mg$"
+    ],
+    "answer": 0,
+    "explanation": "The thread balances the weight $mg$ downwards and the electric force $qE$ sideways, which are at right angles, so $T = \\sqrt{(mg)^2 + (qE)^2}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electrostatics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Two identical small balls hang from the same point on threads of equal length and, carrying equal charges, rest a small distance $x$ apart. If the charge on each ball is doubled, the new separation (still small compared with the thread length) is",
+    "options": [
+      "$\\sqrt{2}\\,x$",
+      "$4x$",
+      "$2x$",
+      "$4^{1/3}\\,x$"
+    ],
+    "answer": 3,
+    "explanation": "For small angles $\\tan\\theta \\approx \\frac{x}{2L} = \\frac{kq^2}{x^2 mg}$, so $x^3 \\propto q^2$. Doubling $q$ multiplies $x^3$ by 4, giving $x' = 4^{1/3}x$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electrostatics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Point charges $+4q$ and $-q$ are fixed a distance $d$ apart. On the line through them, apart from infinity, the electric potential is zero at",
+    "options": [
+      "$d$ from $-q$ on the side away from $+4q$ only",
+      "$\\frac{d}{5}$ from $-q$ between the charges, and $\\frac{d}{3}$ from $-q$ on the side away from $+4q$",
+      "$\\frac{d}{3}$ from $-q$ between the charges, and $d$ from $-q$ on the side away from $+4q$",
+      "$\\frac{d}{5}$ from $-q$ between the charges only"
+    ],
+    "answer": 1,
+    "explanation": "Between, at $x$ from $-q$: $\\frac{4}{d - x} = \\frac{1}{x}$ gives $x = \\frac{d}{5}$. Beyond $-q$: $\\frac{4}{d + x} = \\frac{1}{x}$ gives $x = \\frac{d}{3}$. (The point $d$ beyond $-q$ is where the field, not the potential, is zero.)"
+  },
+  {
+    "subject": "physics",
+    "topic": "Electrostatics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A very long straight wire carries a positive charge $\\lambda$ per unit length. The work an external agent must do to move a small charge $+q$ slowly from a distance $2a$ to a distance $a$ from the wire is",
+    "options": [
+      "$\\frac{q\\lambda}{4\\pi\\varepsilon_0 a}$",
+      "$\\frac{q\\lambda \\ln 2}{2\\pi\\varepsilon_0}$",
+      "$\\frac{q\\lambda \\ln 2}{4\\pi\\varepsilon_0}$",
+      "$-\\frac{q\\lambda \\ln 2}{2\\pi\\varepsilon_0}$"
+    ],
+    "answer": 1,
+    "explanation": "$E = \\frac{\\lambda}{2\\pi\\varepsilon_0 r}$, so $V(a) - V(2a) = \\frac{\\lambda}{2\\pi\\varepsilon_0}\\ln\\frac{2a}{a}$. The work is $q$ times this, $\\frac{q\\lambda\\ln 2}{2\\pi\\varepsilon_0}$, positive because the charge is pushed against repulsion."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electrostatics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A charge $q$ is carried once round a circle of radius $r$ whose centre is a fixed point charge $Q$. The work done by the electric field on $q$ is",
+    "options": [
+      "$\\frac{Qq}{2\\varepsilon_0}$",
+      "zero",
+      "$\\frac{Qq}{4\\pi\\varepsilon_0 r}$",
+      "$\\frac{Qq}{4\\pi\\varepsilon_0 r} \\times 2\\pi r$"
+    ],
+    "answer": 1,
+    "explanation": "Every point of the circle is at the same potential $\\frac{kQ}{r}$, and the force is always at right angles to the motion, so the work is zero."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electrostatics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A point charge $q$ sits at the centre of a thick, uncharged metal spherical shell of inner radius $a$ and outer radius $b$. The graph of the electric field against distance $r$ from the centre is best described as",
+    "options": [
+      "falling as $\\frac{1}{r^2}$ everywhere, the shell making no difference",
+      "falling as $\\frac{1}{r^2}$ up to $r = a$ and zero everywhere beyond $a$",
+      "falling as $\\frac{1}{r^2}$ up to $r = a$, zero from $a$ to $b$, then falling as $\\frac{1}{r^3}$ beyond $b$",
+      "falling as $\\frac{1}{r^2}$ up to $r = a$, zero from $a$ to $b$, then falling as $\\frac{1}{r^2}$ again on the same curve beyond $b$"
+    ],
+    "answer": 3,
+    "explanation": "The field inside the metal is zero, with $-q$ induced on the inner surface and $+q$ on the outer. Outside, the enclosed charge is again $q$, so $E = \\frac{kq}{r^2}$ resumes on the same curve."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electrostatics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A uniform electric field of 100 V/m points along the $+x$ direction. Point A is at (0, 0) and point B at (3 m, 4 m). The potential difference $V_A - V_B$ is",
+    "options": [
+      "500 V",
+      "300 V",
+      "400 V",
+      "$-300$ V"
+    ],
+    "answer": 1,
+    "explanation": "Only displacement along the field matters: $V_A - V_B = E\\,\\Delta x = 100 \\times 3 = 300$ V, and the potential falls along the field."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electrostatics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Two large parallel non-conducting sheets carry uniform surface charge densities $+2\\sigma$ and $-\\sigma$. The ratio of the field between the sheets to the field outside them is",
+    "options": [
+      "2 : 1",
+      "1 : 1",
+      "1 : 3",
+      "3 : 1"
+    ],
+    "answer": 3,
+    "explanation": "Each sheet gives $\\frac{\\sigma_i}{2\\varepsilon_0}$. Between them the fields add: $\\frac{2\\sigma + \\sigma}{2\\varepsilon_0} = \\frac{3\\sigma}{2\\varepsilon_0}$; outside they oppose: $\\frac{2\\sigma - \\sigma}{2\\varepsilon_0} = \\frac{\\sigma}{2\\varepsilon_0}$. Ratio 3 : 1."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electrostatics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "An electron of mass $m$ and charge $e$ enters midway between two parallel plates with speed $u$ parallel to them. The field between the plates is $E$ and the plates are of length $L$. If it does not hit a plate, the angle $\\theta$ its path makes with its original direction on leaving satisfies",
+    "options": [
+      "$\\tan\\theta = \\frac{eEL}{2mu^2}$",
+      "$\\tan\\theta = \\frac{eEL^2}{2mu^2}$",
+      "$\\tan\\theta = \\frac{mu^2}{eEL}$",
+      "$\\tan\\theta = \\frac{eEL}{mu^2}$"
+    ],
+    "answer": 3,
+    "explanation": "Time between plates $t = \\frac{L}{u}$; the sideways speed gained is $\\frac{eE}{m}t = \\frac{eEL}{mu}$. So $\\tan\\theta = \\frac{v_y}{u} = \\frac{eEL}{mu^2}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electrostatics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Dry air breaks down at about $3 \\times 10^{6}$ V/m. Taking $\\varepsilon_0 = 8.85 \\times 10^{-12}\\ \\mathrm{C^2\\,N^{-1}\\,m^{-2}}$, the largest energy per unit volume that the electric field in dry air can hold is about",
+    "options": [
+      "$39.8\\ \\mathrm{J\\,m^{-3}}$",
+      "$79.7\\ \\mathrm{J\\,m^{-3}}$",
+      "$1.33 \\times 10^{-5}\\ \\mathrm{J\\,m^{-3}}$",
+      "$13.3\\ \\mathrm{J\\,m^{-3}}$"
+    ],
+    "answer": 0,
+    "explanation": "$u = \\frac{1}{2}\\varepsilon_0 E^2 = \\frac{1}{2} \\times 8.85 \\times 10^{-12} \\times 9 \\times 10^{12} \\approx 39.8\\ \\mathrm{J\\,m^{-3}}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electrostatics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A particle of mass $m$ and charge $q$ is released from rest at a distance $r$ from a fixed charge $Q$ of the same sign. Ignoring gravity, its speed when it is $2r$ from $Q$ is",
+    "options": [
+      "$\\sqrt{\\frac{Qq}{2\\pi\\varepsilon_0 m r}}$",
+      "$\\sqrt{\\frac{Qq}{8\\pi\\varepsilon_0 m r}}$",
+      "$\\sqrt{\\frac{Qq}{4\\pi\\varepsilon_0 m r}}$",
+      "$\\sqrt{\\frac{Qq}{\\pi\\varepsilon_0 m r}}$"
+    ],
+    "answer": 2,
+    "explanation": "Energy conservation: $\\frac{1}{2}mv^2 = kQq\\left(\\frac{1}{r} - \\frac{1}{2r}\\right) = \\frac{kQq}{2r}$, so $v^2 = \\frac{kQq}{mr} = \\frac{Qq}{4\\pi\\varepsilon_0 mr}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electrostatics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Twenty-seven identical spherical mercury drops, each charged to the same potential, merge into one big drop. The electrostatic energy of the big drop is how many times the total electrostatic energy of the small drops?",
+    "options": [
+      "27",
+      "9",
+      "81",
+      "3"
+    ],
+    "answer": 1,
+    "explanation": "The big drop has radius $3r$ and charge $27q$, so its potential is $\\frac{27}{3} = 9$ times. Its energy $\\frac{1}{2}(27q)(9V)$ divided by the total $27 \\times \\frac{1}{2}qV$ gives 9."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electrostatics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A metal sphere of radius $R$ is connected to earth. A point charge $q$ is held at a distance $3R$ from its centre. The charge induced on the sphere is",
+    "options": [
+      "zero",
+      "$-\\frac{q}{3}$",
+      "$-\\frac{q}{9}$",
+      "$-q$"
+    ],
+    "answer": 1,
+    "explanation": "The earthed sphere is at zero potential, and its centre gets $\\frac{kq}{3R}$ from the point charge and $\\frac{kq'}{R}$ from its own charge. Setting the sum to zero gives $q' = -\\frac{q}{3}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Capacitors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A parallel-plate capacitor of capacitance $C$ is charged to a potential difference $V$ and disconnected from the battery. The work needed to pull its plates apart to twice their separation is",
+    "options": [
+      "$\\frac{1}{4}CV^2$",
+      "$\\frac{1}{2}CV^2$",
+      "$CV^2$",
+      "zero"
+    ],
+    "answer": 1,
+    "explanation": "The charge stays $CV$ while the capacitance halves, so $U = \\frac{Q^2}{2C}$ doubles from $\\frac{1}{2}CV^2$ to $CV^2$. The work done equals this rise, $\\frac{1}{2}CV^2$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Capacitors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A parallel-plate capacitor of capacitance $C$ stays connected to a battery of emf $V$ while its plates are slowly pulled apart to twice their separation. The work done by the person pulling the plates is",
+    "options": [
+      "$-\\frac{1}{4}CV^2$",
+      "$\\frac{1}{2}CV^2$",
+      "$\\frac{1}{4}CV^2$",
+      "zero"
+    ],
+    "answer": 2,
+    "explanation": "The stored energy falls from $\\frac{1}{2}CV^2$ to $\\frac{1}{4}CV^2$, and charge $\\frac{CV}{2}$ is pushed back into the battery, which takes in $\\frac{1}{2}CV^2$. So $W = -\\frac{1}{4}CV^2 + \\frac{1}{2}CV^2 = \\frac{1}{4}CV^2$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Capacitors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "An air-filled parallel-plate capacitor has capacitance $C_0$ and plate gap $d$. A dielectric slab of dielectric constant 4 and thickness $\\frac{d}{2}$, with the same area as the plates, is slid in parallel to them. The capacitance becomes",
+    "options": [
+      "$\\frac{5C_0}{2}$",
+      "$\\frac{5C_0}{8}$",
+      "$\\frac{8C_0}{5}$",
+      "$2C_0$"
+    ],
+    "answer": 2,
+    "explanation": "$C = \\frac{\\varepsilon_0 A}{d - t + \\frac{t}{K}} = \\frac{\\varepsilon_0 A}{\\frac{d}{2} + \\frac{d}{8}} = \\frac{8}{5}\\frac{\\varepsilon_0 A}{d} = \\frac{8C_0}{5}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Capacitors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "An air-filled parallel-plate capacitor has capacitance $C_0$. Half of the area between its plates is filled, edge to edge across the whole gap, with a material of dielectric constant 5, and the other half is left as air. The capacitance becomes",
+    "options": [
+      "$5C_0$",
+      "$3C_0$",
+      "$\\frac{5C_0}{3}$",
+      "$6C_0$"
+    ],
+    "answer": 1,
+    "explanation": "The two halves are side by side, so they act in parallel: $\\frac{C_0}{2} + \\frac{5C_0}{2} = 3C_0$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Capacitors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A capacitor $2C$ charged to a potential difference $V$ is joined, positive plate to positive plate, to an uncharged capacitor $C$. The fraction of the original stored energy that is lost is",
+    "options": [
+      "$\\frac{1}{2}$",
+      "$\\frac{2}{3}$",
+      "$\\frac{1}{3}$",
+      "$\\frac{1}{4}$"
+    ],
+    "answer": 2,
+    "explanation": "Charge $2CV$ spreads over $3C$, so the common potential is $\\frac{2V}{3}$. Energy goes from $CV^2$ to $\\frac{1}{2}(3C)\\frac{4V^2}{9} = \\frac{2}{3}CV^2$, a loss of one third."
+  },
+  {
+    "subject": "physics",
+    "topic": "Capacitors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A capacitor $C$ charged to $2V$ and a capacitor $2C$ charged to $V$ are joined with the positive plate of each connected to the negative plate of the other. The final common potential difference is",
+    "options": [
+      "$\\frac{4V}{3}$",
+      "$\\frac{2V}{3}$",
+      "zero",
+      "$V$"
+    ],
+    "answer": 2,
+    "explanation": "Each carries $2CV$. Joined opposite plates together, the net charge on each connected pair is $2CV - 2CV = 0$, so the final potential difference is zero."
+  },
+  {
+    "subject": "physics",
+    "topic": "Capacitors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "An uncharged capacitor $C$ is charged through a resistor $R$ from a battery. The time taken for the stored energy to reach half of its final value is",
+    "options": [
+      "$RC\\ln(2 + \\sqrt{2})$",
+      "$RC\\ln\\sqrt{2}$",
+      "$\\frac{1}{2}RC\\ln 2$",
+      "$RC\\ln 2$"
+    ],
+    "answer": 0,
+    "explanation": "Half the energy means $q = \\frac{Q}{\\sqrt{2}}$, so $1 - e^{-t/RC} = \\frac{1}{\\sqrt{2}}$ and $e^{-t/RC} = \\frac{\\sqrt{2} - 1}{\\sqrt{2}}$. Then $t = RC\\ln\\frac{\\sqrt{2}}{\\sqrt{2} - 1} = RC\\ln(2 + \\sqrt{2}) \\approx 1.23RC$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Capacitors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A charged capacitor $C$ discharges through a resistor $R$. The time after which its stored energy has fallen to one quarter of the starting value is",
+    "options": [
+      "$\\frac{1}{2}RC\\ln 2$",
+      "$\\frac{RC}{4}$",
+      "$RC\\ln 2$",
+      "$2RC\\ln 2$"
+    ],
+    "answer": 2,
+    "explanation": "$q = Q_0e^{-t/RC}$, so $U \\propto q^2 \\propto e^{-2t/RC}$. Setting $e^{-2t/RC} = \\frac{1}{4}$ gives $\\frac{2t}{RC} = \\ln 4$, so $t = RC\\ln 2$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Capacitors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For a capacitor, the graph of potential difference $V$ (vertical) against charge $Q$ (horizontal) is a straight line through the origin. The slope of the line, and the area under it up to a charge $Q$, are",
+    "options": [
+      "$C$ and the potential difference",
+      "$C$ and the energy stored",
+      "$\\frac{1}{C}$ and the charge stored",
+      "$\\frac{1}{C}$ and the energy stored"
+    ],
+    "answer": 3,
+    "explanation": "$V = \\frac{Q}{C}$, so the slope is $\\frac{1}{C}$. The area $\\int V\\,dQ = \\frac{Q^2}{2C}$ is the work done in charging, the stored energy."
+  },
+  {
+    "subject": "physics",
+    "topic": "Capacitors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A charged capacitor discharges through a 200 kΩ resistor. A graph of the natural logarithm of the current against time is a straight line of slope $-0.5\\ \\mathrm{s^{-1}}$. The capacitance is",
+    "options": [
+      "2.5 μF",
+      "10 μF",
+      "100 μF",
+      "1 μF"
+    ],
+    "answer": 1,
+    "explanation": "$\\ln I = \\ln I_0 - \\frac{t}{RC}$, so $\\frac{1}{RC} = 0.5$ and $RC = 2$ s. Then $C = \\frac{2}{2 \\times 10^5} = 1 \\times 10^{-5}$ F."
+  },
+  {
+    "subject": "physics",
+    "topic": "Capacitors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A charged parallel-plate capacitor is disconnected from its battery, and a slab of dielectric is then pushed in to fill the gap. Which quantity stays the same?",
+    "options": [
+      "The charge on each plate",
+      "The energy stored",
+      "The potential difference between the plates",
+      "The electric field between the plates"
+    ],
+    "answer": 0,
+    "explanation": "With the battery removed, the charge has nowhere to go, so it is unchanged; the capacitance rises, so the potential difference, field and stored energy all fall."
+  },
+  {
+    "subject": "physics",
+    "topic": "Capacitors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Between points A and B, a 2 μF and a 4 μF capacitor are in series along one path (2 μF next to A), and a 3 μF and a 6 μF capacitor are in series along a second path (3 μF next to A). A 5 μF capacitor joins the junction of the first path to the junction of the second. The capacitance between A and B is",
+    "options": [
+      "$\\frac{10}{3}$ μF",
+      "$\\frac{25}{3}$ μF",
+      "$\\frac{20}{3}$ μF",
+      "$\\frac{18}{5}$ μF"
+    ],
+    "answer": 0,
+    "explanation": "In each path the potential divides inversely as capacitance, so each junction sits at $\\frac{2}{3}$ of the way from A; the 5 μF capacitor gets no charge. $C = \\frac{2 \\times 4}{6} + \\frac{3 \\times 6}{9} = \\frac{4}{3} + 2 = \\frac{10}{3}$ μF."
+  },
+  {
+    "subject": "physics",
+    "topic": "Capacitors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A 10 V supply of negligible internal resistance feeds two parallel branches. Branch 1 is a 2 Ω resistor followed by a 3 Ω resistor; branch 2 is a 3 Ω resistor followed by a 2 Ω resistor, both starting from the positive terminal. A 5 μF capacitor joins the midpoint of branch 1 to the midpoint of branch 2. In the steady state its charge is",
+    "options": [
+      "50 μC",
+      "20 μC",
+      "zero",
+      "10 μC"
+    ],
+    "answer": 3,
+    "explanation": "Each branch carries 2 A. Above the negative terminal, the branch 1 midpoint is at $2 \\times 3 = 6$ V and the branch 2 midpoint at $2 \\times 2 = 4$ V. The capacitor has 2 V across it, so $Q = 5 \\times 2 = 10$ μC."
+  },
+  {
+    "subject": "physics",
+    "topic": "Capacitors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "An isolated parallel-plate capacitor with plates of area $A$ carries charges $+Q$ and $-Q$. The force with which one plate pulls the other is",
+    "options": [
+      "$\\frac{Q^2}{4\\pi\\varepsilon_0 A}$",
+      "$\\frac{Q^2}{2\\varepsilon_0 A}$",
+      "$\\frac{Q}{2\\varepsilon_0 A}$",
+      "$\\frac{Q^2}{\\varepsilon_0 A}$"
+    ],
+    "answer": 1,
+    "explanation": "Each plate sits in the field of the other alone, $\\frac{\\sigma}{2\\varepsilon_0} = \\frac{Q}{2\\varepsilon_0 A}$, not the full gap field. So $F = Q \\times \\frac{Q}{2\\varepsilon_0 A} = \\frac{Q^2}{2\\varepsilon_0 A}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Capacitors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Two identical air capacitors, each storing energy $U$, are filled with a dielectric of constant 3. Capacitor X was disconnected from its battery first; capacitor Y stays connected to its battery throughout. The ratio of the final energy of Y to that of X is",
+    "options": [
+      "3",
+      "9",
+      "$\\frac{1}{9}$",
+      "1"
+    ],
+    "answer": 1,
+    "explanation": "X keeps its charge, so $U_X = \\frac{Q^2}{2(3C)} = \\frac{U}{3}$. Y keeps its potential difference, so $U_Y = \\frac{1}{2}(3C)V^2 = 3U$. The ratio is 9."
+  },
+  {
+    "subject": "physics",
+    "topic": "Capacitors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A dielectric of dielectric constant 5 fills the gap of a parallel-plate capacitor whose plates carry a free charge of 10 μC. The size of the charge induced on each face of the dielectric is",
+    "options": [
+      "50 μC",
+      "2 μC",
+      "10 μC",
+      "8 μC"
+    ],
+    "answer": 3,
+    "explanation": "$q_{\\mathrm{ind}} = q\\left(1 - \\frac{1}{K}\\right) = 10 \\times \\frac{4}{5} = 8$ μC."
+  },
+  {
+    "subject": "physics",
+    "topic": "Capacitors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A 2 μF and a 3 μF capacitor are charged in series from a 100 V supply. They are then disconnected and joined in parallel, positive plate to positive plate. The common potential difference is",
+    "options": [
+      "100 V",
+      "48 V",
+      "24 V",
+      "zero"
+    ],
+    "answer": 1,
+    "explanation": "In series $C = \\frac{6}{5} = 1.2$ μF, so each holds 120 μC. In parallel the total 240 μC spreads over 5 μF, giving 48 V."
+  },
+  {
+    "subject": "physics",
+    "topic": "Capacitors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For a set of air-filled parallel-plate capacitors with the same plates, a graph of $\\frac{1}{C}$ against plate separation $d$ is a straight line through the origin of slope $2.26 \\times 10^{11}\\ \\mathrm{F^{-1}\\,m^{-1}}$. Taking $\\varepsilon_0 = 8.85 \\times 10^{-12}\\ \\mathrm{F\\,m^{-1}}$, the plate area is about",
+    "options": [
+      "0.25 $\\mathrm{m^2}$",
+      "2.0 $\\mathrm{m^2}$",
+      "0.50 $\\mathrm{m^2}$",
+      "1.0 $\\mathrm{m^2}$"
+    ],
+    "answer": 2,
+    "explanation": "$\\frac{1}{C} = \\frac{d}{\\varepsilon_0 A}$, so the slope is $\\frac{1}{\\varepsilon_0 A}$ and $A = \\frac{1}{8.85 \\times 10^{-12} \\times 2.26 \\times 10^{11}} \\approx 0.50\\ \\mathrm{m^2}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Capacitors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A number of identical capacitors store 36 times as much energy when joined in parallel across a supply as when joined in series across the same supply. The number of capacitors is",
+    "options": [
+      "36",
+      "6",
+      "3",
+      "18"
+    ],
+    "answer": 1,
+    "explanation": "In parallel the capacitance is $nC$; in series it is $\\frac{C}{n}$. At the same voltage the energy ratio is $n^2 = 36$, so $n = 6$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Capacitors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "An air-filled parallel-plate capacitor has capacitance $C_0$. Over half the plate area the gap is filled completely with a dielectric of constant 2; over the other half, only the lower half of the gap is filled with a dielectric of constant 4 and the rest is air. The capacitance becomes",
+    "options": [
+      "$\\frac{7C_0}{5}$",
+      "$2C_0$",
+      "$3C_0$",
+      "$\\frac{9C_0}{5}$"
+    ],
+    "answer": 3,
+    "explanation": "The first half gives $\\frac{C_0}{2} \\times 2 = C_0$. In the second half, the air and dielectric layers are $C_0$ and $4C_0$ in series, $\\frac{4C_0}{5}$. In parallel: $C_0 + \\frac{4C_0}{5} = \\frac{9C_0}{5}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Capacitors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "An isolated metal sphere of radius $R$ is surrounded by a thin concentric metal shell of radius $3R$, which is connected to earth. Compared with the sphere standing alone, its capacitance becomes",
+    "options": [
+      "$\\frac{1}{3}$ times",
+      "$\\frac{3}{2}$ times",
+      "$\\frac{2}{3}$ times",
+      "3 times"
+    ],
+    "answer": 1,
+    "explanation": "Alone, $C = 4\\pi\\varepsilon_0 R$. With the earthed shell, $C = 4\\pi\\varepsilon_0\\frac{R \\times 3R}{3R - R} = 6\\pi\\varepsilon_0 R$, which is $\\frac{3}{2}$ times as large."
+  },
+  {
+    "subject": "physics",
+    "topic": "Capacitors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A parallel-plate capacitor with a gap of 2 mm, filled with a dielectric of constant 4, is connected to a 200 V supply. Taking $\\varepsilon_0 = 8.85 \\times 10^{-12}\\ \\mathrm{F\\,m^{-1}}$, the energy stored per unit volume of the dielectric is about",
+    "options": [
+      "$0.044\\ \\mathrm{J\\,m^{-3}}$",
+      "$0.354\\ \\mathrm{J\\,m^{-3}}$",
+      "$0.177\\ \\mathrm{J\\,m^{-3}}$",
+      "$0.708\\ \\mathrm{J\\,m^{-3}}$"
+    ],
+    "answer": 2,
+    "explanation": "$E = \\frac{V}{d} = 10^5$ V/m, and $u = \\frac{1}{2}K\\varepsilon_0E^2 = \\frac{1}{2} \\times 4 \\times 8.85 \\times 10^{-12} \\times 10^{10} \\approx 0.177\\ \\mathrm{J\\,m^{-3}}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Capacitors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "An uncharged capacitor is charged fully through a resistor by a battery of steady emf. The fraction of the work done by the battery that ends up as heat in the resistor is",
+    "options": [
+      "$\\frac{1}{e}$",
+      "$\\frac{1}{2}$ only if the resistance is small",
+      "all of it",
+      "$\\frac{1}{2}$, whatever the resistance"
+    ],
+    "answer": 3,
+    "explanation": "The battery does work $QV = CV^2$ and the capacitor stores $\\frac{1}{2}CV^2$, so the other half is dissipated, independent of $R$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Capacitors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A capacitor is charged through a resistor from a battery. On the graph of its charge against time, the tangent at $t = 0$ has a slope of 2 mC/s, and the charge levels off at 10 mC. The time constant of the circuit is",
+    "options": [
+      "20 s",
+      "0.2 s",
+      "5 s",
+      "3.5 s"
+    ],
+    "answer": 2,
+    "explanation": "The starting slope is the initial current $\\frac{E}{R}$, and the final charge is $CE$. Their ratio is $RC = \\frac{10}{2} = 5$ s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Capacitors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "An air-filled parallel-plate capacitor has capacitance $C_0$ and gap $d$. A metal slab of thickness $\\frac{d}{3}$, as wide as the plates, is placed in the gap parallel to them without touching them. The capacitance becomes",
+    "options": [
+      "$\\frac{4C_0}{3}$",
+      "$\\frac{2C_0}{3}$",
+      "$\\frac{3C_0}{2}$",
+      "$3C_0$"
+    ],
+    "answer": 2,
+    "explanation": "A metal slab removes its thickness from the gap: $C = \\frac{\\varepsilon_0 A}{d - \\frac{d}{3}} = \\frac{3}{2}C_0$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Capacitors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Capacitors of 1 μF, 2 μF and 3 μF are joined in series across a 110 V supply. The potential difference across the 2 μF capacitor is",
+    "options": [
+      "20 V",
+      "36.7 V",
+      "30 V",
+      "60 V"
+    ],
+    "answer": 2,
+    "explanation": "$\\frac{1}{C} = 1 + \\frac{1}{2} + \\frac{1}{3} = \\frac{11}{6}$, so $C = \\frac{6}{11}$ μF and $Q = 60$ μC. Across the 2 μF capacitor, $V = \\frac{60}{2} = 30$ V."
+  },
+  {
+    "subject": "physics",
+    "topic": "Capacitors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A 2 μF capacitor rated for 100 V and a 3 μF capacitor rated for 50 V are joined in series. The greatest potential difference that can safely be put across the pair is",
+    "options": [
+      "125 V",
+      "150 V",
+      "166.7 V",
+      "100 V"
+    ],
+    "answer": 0,
+    "explanation": "Both carry the same charge. The 3 μF one limits it to $3 \\times 50 = 150$ μC, at which the 2 μF one has 75 V. Total $75 + 50 = 125$ V."
+  },
+  {
+    "subject": "physics",
+    "topic": "Capacitors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Two isolated parallel plates, each of area $A$ and a small distance $d$ apart, are given charges $+3Q$ and $+Q$. The potential difference between them is",
+    "options": [
+      "$\\frac{Qd}{\\varepsilon_0 A}$",
+      "$\\frac{Qd}{2\\varepsilon_0 A}$",
+      "$\\frac{4Qd}{\\varepsilon_0 A}$",
+      "$\\frac{2Qd}{\\varepsilon_0 A}$"
+    ],
+    "answer": 0,
+    "explanation": "Each outer face takes half the total, $2Q$; the inner faces carry $+Q$ and $-Q$. The gap field is $\\frac{Q}{\\varepsilon_0 A}$, so $V = \\frac{Qd}{\\varepsilon_0 A}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Capacitors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A 2000 μF capacitor charged to 100 V is discharged through a small resistor sunk in 5 g of water. If all the energy heats the water (specific heat capacity $4200\\ \\mathrm{J\\,kg^{-1}\\,K^{-1}}$), its temperature rises by about",
+    "options": [
+      "0.24 K",
+      "0.95 K",
+      "2.1 K",
+      "0.48 K"
+    ],
+    "answer": 3,
+    "explanation": "$U = \\frac{1}{2}CV^2 = \\frac{1}{2} \\times 2 \\times 10^{-3} \\times 10^4 = 10$ J. Then $\\Delta T = \\frac{10}{0.005 \\times 4200} \\approx 0.48$ K."
+  },
+  {
+    "subject": "physics",
+    "topic": "Capacitors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A capacitor $C$ stays connected to a battery of emf $V$ while a slab of dielectric constant $K$ is slid in to fill its gap completely. The work done by the battery during this is",
+    "options": [
+      "$KCV^2$",
+      "$(K - 1)CV^2$",
+      "$\\frac{(K - 1)CV^2}{K}$",
+      "$\\frac{1}{2}(K - 1)CV^2$"
+    ],
+    "answer": 1,
+    "explanation": "The charge rises from $CV$ to $KCV$, so the battery pushes $(K - 1)CV$ through emf $V$, doing work $(K - 1)CV^2$. Only half of this is added to the stored energy."
+  },
+  {
+    "subject": "physics",
+    "topic": "Current Electricity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Two wires of the same metal have lengths in the ratio 2 : 3 and masses in the ratio 3 : 4. The ratio of their resistances is",
+    "options": [
+      "1 : 2",
+      "27 : 16",
+      "8 : 9",
+      "16 : 27"
+    ],
+    "answer": 3,
+    "explanation": "With fixed density, $A = \\frac{m}{\\rho_d L}$, so $R = \\frac{\\rho L}{A} \\propto \\frac{L^2}{m}$. Ratio $\\frac{4}{9} \\times \\frac{4}{3} = \\frac{16}{27}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Current Electricity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A steady current flows through two wires of the same metal joined end to end, one of radius $r$ and the other of radius $2r$. The ratio of the electric field inside the thinner wire to that inside the thicker wire is",
+    "options": [
+      "4 : 1",
+      "1 : 1",
+      "1 : 4",
+      "2 : 1"
+    ],
+    "answer": 0,
+    "explanation": "The same current gives current density $J = \\frac{I}{\\pi r^2}$ four times larger in the thinner wire, and $E = \\rho J$ for the same metal, so the ratio is 4 : 1."
+  },
+  {
+    "subject": "physics",
+    "topic": "Current Electricity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A fixed potential difference is kept across a metal wire. If the wire is replaced by one of the same metal and length but twice the diameter, the drift speed of the electrons",
+    "options": [
+      "doubles",
+      "stays the same",
+      "becomes four times",
+      "becomes a quarter"
+    ],
+    "answer": 1,
+    "explanation": "The current becomes four times, but so does the area, so $v = \\frac{I}{nAe}$ is unchanged; equally $v = \\mu E$ and $E = \\frac{V}{L}$ has not changed."
+  },
+  {
+    "subject": "physics",
+    "topic": "Current Electricity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A coil has a resistance of 50 Ω at 20 °C and 60 Ω at 70 °C. Using $R = R_0(1 + \\alpha t)$, where $R_0$ is the resistance at 0 °C, the temperature coefficient of resistance $\\alpha$ is about",
+    "options": [
+      "$4.35 \\times 10^{-3}\\ \\mathrm{^\\circ C^{-1}}$",
+      "$4.0 \\times 10^{-3}\\ \\mathrm{^\\circ C^{-1}}$",
+      "$2.0 \\times 10^{-2}\\ \\mathrm{^\\circ C^{-1}}$",
+      "$3.33 \\times 10^{-3}\\ \\mathrm{^\\circ C^{-1}}$"
+    ],
+    "answer": 0,
+    "explanation": "$\\frac{60}{50} = \\frac{1 + 70\\alpha}{1 + 20\\alpha}$, so $60 + 1200\\alpha = 50 + 3500\\alpha$, giving $\\alpha = \\frac{10}{2300} \\approx 4.35 \\times 10^{-3}\\ \\mathrm{^\\circ C^{-1}}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Current Electricity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Current $I$ (vertical) is plotted against potential difference $V$ (horizontal) for one metal wire at two temperatures. The two straight lines make angles of $30^\\circ$ and $60^\\circ$ with the $V$-axis. The ratio of the wire's resistance at the higher temperature to that at the lower temperature is",
+    "options": [
+      "3",
+      "$\\sqrt{3}$",
+      "$\\frac{1}{3}$",
+      "2"
+    ],
+    "answer": 0,
+    "explanation": "The slope $\\frac{I}{V} = \\tan\\theta = \\frac{1}{R}$. A metal's resistance rises with temperature, so the hotter line is the $30^\\circ$ one: $\\frac{R_{\\mathrm{hot}}}{R_{\\mathrm{cold}}} = \\frac{\\tan 60^\\circ}{\\tan 30^\\circ} = 3$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Current Electricity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The graph of a cell's terminal voltage against the current it delivers is a straight line meeting the voltage axis at 6 V and the current axis at 3 A. The greatest power the cell can give to an external resistor is",
+    "options": [
+      "18 W",
+      "9 W",
+      "2.25 W",
+      "4.5 W"
+    ],
+    "answer": 3,
+    "explanation": "The intercepts give $E = 6$ V and short-circuit current $\\frac{E}{r} = 3$ A, so $r = 2$ Ω. Maximum power, with $R = r$, is $\\frac{E^2}{4r} = \\frac{36}{8} = 4.5$ W."
+  },
+  {
+    "subject": "physics",
+    "topic": "Current Electricity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A cell of emf $E$ and internal resistance $r$ is connected to an external resistor chosen so that the resistor receives the greatest possible power. The fraction of the cell's total power output that reaches the resistor is then",
+    "options": [
+      "100%",
+      "50%",
+      "75%",
+      "25%"
+    ],
+    "answer": 1,
+    "explanation": "Maximum power transfer needs $R = r$; the same current flows through both, so they share the power equally and the efficiency is $\\frac{R}{R + r} = 50\\%$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Current Electricity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Twelve identical cells, each of emf 1.5 V and internal resistance 0.5 Ω, are to be arranged in equal rows of series cells, the rows joined in parallel, to drive current through a 1.5 Ω resistor. The largest current that can be obtained is",
+    "options": [
+      "2.77 A",
+      "0.97 A",
+      "3 A",
+      "2.4 A"
+    ],
+    "answer": 2,
+    "explanation": "With $n$ in series in each of $m$ rows ($nm = 12$), current is greatest when $\\frac{nr}{m} = R$: $n = 6$, $m = 2$. Then $I = \\frac{6 \\times 1.5}{1.5 + 1.5} = 3$ A."
+  },
+  {
+    "subject": "physics",
+    "topic": "Current Electricity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A cell of emf 2 V and internal resistance 1 Ω is joined in parallel, positive to positive, with a cell of emf 6 V and internal resistance 2 Ω. The pair drives current through an external 2 Ω resistor. The current in the 2 Ω resistor is",
+    "options": [
+      "1.25 A",
+      "1.6 A",
+      "2 A",
+      "0.83 A"
+    ],
+    "answer": 0,
+    "explanation": "For the common terminal voltage $V$: $\\frac{2 - V}{1} + \\frac{6 - V}{2} = \\frac{V}{2}$, giving $V = 2.5$ V, so the current is $\\frac{2.5}{2} = 1.25$ A."
+  },
+  {
+    "subject": "physics",
+    "topic": "Current Electricity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "On a potentiometer wire, two cells joined in series so that their emfs add balance at 450 cm, and joined so that their emfs oppose balance at 150 cm. The ratio of the larger emf to the smaller is",
+    "options": [
+      "4",
+      "2",
+      "3",
+      "1.5"
+    ],
+    "answer": 1,
+    "explanation": "$\\frac{E_1 + E_2}{E_1 - E_2} = \\frac{450}{150} = 3$, so $E_1 + E_2 = 3E_1 - 3E_2$ and $E_1 = 2E_2$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Current Electricity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A cell balances at 280 cm on a potentiometer wire. When a 12 Ω resistor is connected across the cell, the balance point moves to 240 cm. The internal resistance of the cell is",
+    "options": [
+      "1.71 Ω",
+      "0.5 Ω",
+      "14 Ω",
+      "2 Ω"
+    ],
+    "answer": 3,
+    "explanation": "$r = R\\left(\\frac{l_1}{l_2} - 1\\right) = 12 \\times \\frac{40}{240} = 2$ Ω."
+  },
+  {
+    "subject": "physics",
+    "topic": "Current Electricity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In a metre bridge, resistance X is in the left gap and resistance R in the right gap, and balance is at 40 cm from the left end. When a 10 Ω resistor is put in series with X, the balance point moves to 60 cm. The values of X and R are",
+    "options": [
+      "X = 8 Ω, R = 12 Ω",
+      "X = 12 Ω, R = 8 Ω",
+      "X = 8 Ω, R = 6 Ω",
+      "X = 4 Ω, R = 6 Ω"
+    ],
+    "answer": 0,
+    "explanation": "$\\frac{X}{R} = \\frac{40}{60} = \\frac{2}{3}$ and $\\frac{X + 10}{R} = \\frac{60}{40} = \\frac{3}{2}$. Dividing, $\\frac{X + 10}{X} = \\frac{9}{4}$, so $X = 8$ Ω and $R = 12$ Ω."
+  },
+  {
+    "subject": "physics",
+    "topic": "Current Electricity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A galvanometer of resistance $G$ becomes an ammeter of range $I$ when a shunt $S$ is connected across it. The shunt needed to give it a range of $2I$ is",
+    "options": [
+      "$\\frac{GS}{2S + G}$",
+      "$\\frac{S}{2}$",
+      "$2S$",
+      "$\\frac{GS}{S + 2G}$"
+    ],
+    "answer": 3,
+    "explanation": "$S = \\frac{G}{n - 1}$ with $n = \\frac{I}{I_g}$, so $n = 1 + \\frac{G}{S}$. For $2n$: $S' = \\frac{G}{2n - 1} = \\frac{G}{1 + \\frac{2G}{S}} = \\frac{GS}{S + 2G}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Current Electricity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A 100 W and a 25 W bulb, both rated for 220 V, are joined in series across a 220 V supply. Treating their resistances as fixed, the ratio of the power used by the 100 W bulb to that used by the 25 W bulb is",
+    "options": [
+      "1 : 1",
+      "1 : 4",
+      "1 : 2",
+      "4 : 1"
+    ],
+    "answer": 1,
+    "explanation": "$R = \\frac{V^2}{P}$, so the 25 W bulb has four times the resistance. In series the same current flows, so power is proportional to $R$: 1 : 4."
+  },
+  {
+    "subject": "physics",
+    "topic": "Current Electricity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A 40 W and a 60 W lamp, both rated for 220 V, are joined in series across a 220 V supply. Treating their resistances as fixed, the total power drawn is",
+    "options": [
+      "100 W",
+      "50 W",
+      "24 W",
+      "12 W"
+    ],
+    "answer": 2,
+    "explanation": "The resistances add, so $\\frac{1}{P} = \\frac{1}{40} + \\frac{1}{60}$, giving $P = \\frac{40 \\times 60}{100} = 24$ W."
+  },
+  {
+    "subject": "physics",
+    "topic": "Current Electricity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A kettle has two heating coils. On the same supply, one coil alone boils a fixed amount of water in 10 minutes and the other alone in 15 minutes. With both coils in parallel, the same water boils in",
+    "options": [
+      "6 minutes",
+      "25 minutes",
+      "5 minutes",
+      "12.5 minutes"
+    ],
+    "answer": 0,
+    "explanation": "In parallel the powers add, and time is inversely proportional to power: $\\frac{1}{t} = \\frac{1}{10} + \\frac{1}{15}$, so $t = 6$ minutes."
+  },
+  {
+    "subject": "physics",
+    "topic": "Current Electricity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A fuse wire loses heat only from its surface, at a rate proportional to its surface area. If a fuse wire of radius $r$ melts at a current $I$, a wire of the same material and length but radius $4r$ melts at",
+    "options": [
+      "$16I$",
+      "$8I$",
+      "$2I$",
+      "$4I$"
+    ],
+    "answer": 1,
+    "explanation": "At the melting point $I^2\\frac{\\rho L}{\\pi r^2} \\propto 2\\pi rL$, so $I^2 \\propto r^3$ and $I \\propto r^{3/2}$. With $4r$, $I' = 4^{3/2}I = 8I$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Current Electricity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A battery of emf $E$ and internal resistance $r$ is being charged by a current $I$. The ratio of the rate at which energy is stored in the battery to the rate at which the charger supplies energy to it is",
+    "options": [
+      "$\\frac{E}{E - Ir}$",
+      "$\\frac{E - Ir}{E}$",
+      "$\\frac{E}{E + Ir}$",
+      "$\\frac{Ir}{E + Ir}$"
+    ],
+    "answer": 2,
+    "explanation": "The terminal voltage while charging is $E + Ir$, so the charger supplies $I(E + Ir)$; the stored part is $EI$, the rest is heat $I^2r$. Ratio $\\frac{E}{E + Ir}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Current Electricity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "An endless ladder network has a resistance $R$ in each rung and a resistance $R$ in each section of the side rail, repeating without end. The resistance measured across its input terminals is",
+    "options": [
+      "$\\frac{(\\sqrt{5} - 1)R}{2}$",
+      "$\\frac{(1 + \\sqrt{5})R}{2}$",
+      "$2R$",
+      "$\\sqrt{2}R$"
+    ],
+    "answer": 1,
+    "explanation": "Adding one more section leaves the total $x$ unchanged: $x = R + \\frac{Rx}{R + x}$, so $x^2 - Rx - R^2 = 0$ and $x = \\frac{(1 + \\sqrt{5})R}{2}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Current Electricity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Twelve equal resistors $R$ form the edges of a cube. The resistance between the two ends of one edge is",
+    "options": [
+      "$\\frac{5R}{6}$",
+      "$\\frac{R}{2}$",
+      "$\\frac{7R}{12}$",
+      "$\\frac{3R}{4}$"
+    ],
+    "answer": 2,
+    "explanation": "By symmetry and Kirchhoff's laws, the resistance across one edge of the resistor cube is $\\frac{7R}{12}$; the body diagonal gives $\\frac{5R}{6}$ and a face diagonal $\\frac{3R}{4}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Current Electricity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A uniform wire of resistance $R$ is bent into a circle. The resistance between two points on the circle that are $60^\\circ$ apart at the centre is",
+    "options": [
+      "$\\frac{5R}{36}$",
+      "$\\frac{R}{6}$",
+      "$\\frac{5R}{6}$",
+      "$\\frac{R}{4}$"
+    ],
+    "answer": 0,
+    "explanation": "The two arcs are $\\frac{R}{6}$ and $\\frac{5R}{6}$ in parallel: $\\frac{\\frac{R}{6} \\times \\frac{5R}{6}}{R} = \\frac{5R}{36}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Current Electricity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The current in a wire rises steadily from 2 A at $t = 0$ to 8 A at $t = 4$ s, so its current-time graph is a straight line. Taking $e = 1.6 \\times 10^{-19}$ C, the number of electrons passing a cross-section in these 4 s is",
+    "options": [
+      "$5.0 \\times 10^{19}$",
+      "$1.25 \\times 10^{20}$",
+      "$2.5 \\times 10^{20}$",
+      "$2.0 \\times 10^{20}$"
+    ],
+    "answer": 1,
+    "explanation": "Charge is the area under the graph: $\\frac{2 + 8}{2} \\times 4 = 20$ C, so $n = \\frac{20}{1.6 \\times 10^{-19}} = 1.25 \\times 10^{20}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Current Electricity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A cell delivers exactly the same power to an external resistor of 4 Ω as to one of 9 Ω. The internal resistance of the cell is",
+    "options": [
+      "2.5 Ω",
+      "6.5 Ω",
+      "5 Ω",
+      "6 Ω"
+    ],
+    "answer": 3,
+    "explanation": "$\\frac{4}{(4 + r)^2} = \\frac{9}{(9 + r)^2}$ gives $2(9 + r) = 3(4 + r)$, so $r = 6$ Ω, which is $\\sqrt{4 \\times 9}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Current Electricity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A cell of emf $E$ and internal resistance $r$ is connected to a variable external resistor $R$. The graph of terminal potential difference against $R$ rises from zero and levels off towards a limiting value. It reaches half of that limiting value when $R$ equals",
+    "options": [
+      "zero",
+      "$\\frac{r}{2}$",
+      "$r$",
+      "$2r$"
+    ],
+    "answer": 2,
+    "explanation": "$V = \\frac{ER}{R + r}$, which tends to $E$ as $R$ grows. $V = \\frac{E}{2}$ when $R + r = 2R$, that is $R = r$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Current Electricity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Two branches join points P and Q: one has a 12 V cell with a 2 Ω resistor, the other a 6 V cell with a 2 Ω resistor, both cells with their positive terminals towards P. A third branch is a 4 Ω resistor between P and Q. With the cells' internal resistances negligible, the current in the 4 Ω resistor is",
+    "options": [
+      "0.6 A",
+      "2.25 A",
+      "3.0 A",
+      "1.8 A"
+    ],
+    "answer": 3,
+    "explanation": "For the potential $V$ of P above Q: $\\frac{12 - V}{2} + \\frac{6 - V}{2} = \\frac{V}{4}$, so $9 = 1.25V$ and $V = 7.2$ V. Current $= \\frac{7.2}{4} = 1.8$ A."
+  },
+  {
+    "subject": "physics",
+    "topic": "Current Electricity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For a cell connected to a variable resistor $R$, the graph of $\\frac{1}{I}$ against $R$ is a straight line of slope $0.5\\ \\mathrm{V^{-1}}$ meeting the $\\frac{1}{I}$ axis at $0.25\\ \\mathrm{A^{-1}}$. The emf and internal resistance of the cell are",
+    "options": [
+      "4 V and 1 Ω",
+      "2 V and 0.5 Ω",
+      "2 V and 0.25 Ω",
+      "0.5 V and 0.25 Ω"
+    ],
+    "answer": 1,
+    "explanation": "$\\frac{1}{I} = \\frac{R}{E} + \\frac{r}{E}$, so the slope $\\frac{1}{E} = 0.5$ gives $E = 2$ V, and the intercept $\\frac{r}{E} = 0.25$ gives $r = 0.5$ Ω."
+  },
+  {
+    "subject": "physics",
+    "topic": "Current Electricity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A conductor of resistivity $\\rho$ and length $L$ is shaped as a truncated cone whose radius changes steadily from $a$ at one end to $b$ at the other. Its resistance between the flat ends is",
+    "options": [
+      "$\\frac{2\\rho L}{\\pi(a^2 + b^2)}$",
+      "$\\frac{\\rho L}{\\pi a^2}$",
+      "$\\frac{4\\rho L}{\\pi(a + b)^2}$",
+      "$\\frac{\\rho L}{\\pi ab}$"
+    ],
+    "answer": 3,
+    "explanation": "With $r = a + \\frac{(b - a)x}{L}$, $R = \\int_0^L \\frac{\\rho\\,dx}{\\pi r^2} = \\frac{\\rho L}{\\pi(b - a)}\\left(\\frac{1}{a} - \\frac{1}{b}\\right) = \\frac{\\rho L}{\\pi ab}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Current Electricity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A heater coil connected to a fixed supply voltage gives power $P$. A quarter of the coil's length is cut off and the rest is reconnected to the same supply. The power becomes",
+    "options": [
+      "$\\frac{16P}{9}$",
+      "$\\frac{9P}{16}$",
+      "$\\frac{3P}{4}$",
+      "$\\frac{4P}{3}$"
+    ],
+    "answer": 3,
+    "explanation": "The resistance becomes $\\frac{3}{4}R$, and at fixed voltage $P = \\frac{V^2}{R}$, so the power becomes $\\frac{4P}{3}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Current Electricity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Kirchhoff's junction (first) law and loop (second) law follow, respectively, from the conservation of",
+    "options": [
+      "charge and energy",
+      "momentum and energy",
+      "charge and momentum",
+      "energy and charge"
+    ],
+    "answer": 0,
+    "explanation": "Charge cannot pile up at a junction, giving the current law; the work done on a charge round a closed loop sums to zero, giving the voltage law from energy conservation."
+  },
+  {
+    "subject": "physics",
+    "topic": "Current Electricity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In a simple model of the hydrogen atom, the electron (mass $m$, charge $e$) moves in a circle of radius $r$ round the proton, held by the Coulomb attraction. The current equivalent to this orbiting electron is",
+    "options": [
+      "$\\frac{e^2}{2\\pi r\\sqrt{\\pi\\varepsilon_0 m r}}$",
+      "$\\frac{e^2}{4\\pi r\\sqrt{\\pi\\varepsilon_0 m r}}$",
+      "$\\frac{e}{2\\pi r}\\sqrt{\\frac{\\varepsilon_0 m r}{\\pi}}$",
+      "$\\frac{e^2}{4\\pi r\\sqrt{4\\pi\\varepsilon_0 m r}}$"
+    ],
+    "answer": 1,
+    "explanation": "$\\frac{mv^2}{r} = \\frac{e^2}{4\\pi\\varepsilon_0 r^2}$ gives $v = \\frac{e}{2\\sqrt{\\pi\\varepsilon_0 m r}}$. Then $I = \\frac{ev}{2\\pi r} = \\frac{e^2}{4\\pi r\\sqrt{\\pi\\varepsilon_0 m r}}$."
+  }
+]

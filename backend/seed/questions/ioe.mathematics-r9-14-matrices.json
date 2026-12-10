@@ -1,0 +1,1442 @@
+[
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The matrix with rows $(3,\\ k)$ and $(4,\\ 8)$ is singular when $k$ equals",
+    "options": [
+      "$6$",
+      "$-6$",
+      "$\\frac{32}{3}$",
+      "$\\frac{3}{2}$"
+    ],
+    "answer": 0,
+    "explanation": "Singular means the determinant is zero: $3 \\cdot 8 - 4k = 0$, so $24 = 4k$ and $k = 6$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The matrix with rows $(k,\\ 2)$ and $(8,\\ k)$ has no inverse exactly when",
+    "options": [
+      "$k = \\pm 4$",
+      "$k = \\pm 2$",
+      "$k = \\pm 16$",
+      "$k = 4$ only"
+    ],
+    "answer": 0,
+    "explanation": "The determinant is $k^2 - 16$, which is zero for $k = 4$ and for $k = -4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The matrix with rows $(1,\\ 2,\\ 3)$, $(2,\\ k,\\ 1)$ and $(3,\\ 1,\\ 2)$ is singular for $k$ equal to",
+    "options": [
+      "$\\frac{3}{7}$",
+      "$\\frac{7}{3}$",
+      "$3$",
+      "$-\\frac{3}{7}$"
+    ],
+    "answer": 0,
+    "explanation": "Expanding along the first row: $1(2k - 1) - 2(4 - 3) + 3(2 - 3k) = 3 - 7k$. Setting this to zero gives $k = \\frac{3}{7}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The sum of all the distinct real values of $\\lambda$ for which the matrix with rows $(\\lambda,\\ 2,\\ 2)$, $(2,\\ \\lambda,\\ 2)$ and $(2,\\ 2,\\ \\lambda)$ is singular is",
+    "options": [
+      "$0$",
+      "$-6$",
+      "$-2$",
+      "$2$"
+    ],
+    "answer": 2,
+    "explanation": "Adding all columns to the first gives a factor $\\lambda + 4$, and the determinant is $(\\lambda + 4)(\\lambda - 2)^2$. The distinct roots are $-4$ and $2$, with sum $-2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The matrix with rows $(a,\\ a + 1)$ and $(a - 2,\\ a)$ is invertible for",
+    "options": [
+      "all real $a$",
+      "all real $a$ except $a = 2$",
+      "all real $a$ except $a = -2$",
+      "$a = -2$ only"
+    ],
+    "answer": 2,
+    "explanation": "The determinant is $a^2 - (a + 1)(a - 2) = a^2 - (a^2 - a - 2) = a + 2$, which is non-zero unless $a = -2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The values of $x$ for which the determinant with rows $(x + 1,\\ 3)$ and $(2,\\ x + 2)$ is zero are",
+    "options": [
+      "$2$ and $-3$",
+      "$1$ and $4$",
+      "$1$ and $-4$",
+      "$-1$ and $4$"
+    ],
+    "answer": 2,
+    "explanation": "The determinant is $(x + 1)(x + 2) - 6 = x^2 + 3x - 4 = (x + 4)(x - 1)$, so $x = 1$ or $x = -4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "If $A$ is the matrix with rows $(3,\\ -3)$ and $(-3,\\ 3)$ and $A^2 = kA$, then $k$ equals",
+    "options": [
+      "$3$",
+      "$6$",
+      "$18$",
+      "$9$"
+    ],
+    "answer": 1,
+    "explanation": "$A^2$ has rows $(18,\\ -18)$ and $(-18,\\ 18)$, which is $6A$. So $k = 6$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For the matrix $A$ with rows $(2,\\ 3)$ and $(1,\\ 4)$, $A^2 - kA + 5I = O$ holds when $k$ equals",
+    "options": [
+      "$8$",
+      "$-6$",
+      "$6$",
+      "$5$"
+    ],
+    "answer": 2,
+    "explanation": "Every $2 \\times 2$ matrix satisfies $A^2 - (\\text{tr}A)A + |A|I = O$. Here $\\text{tr}A = 6$ and $|A| = 8 - 3 = 5$, so $k = 6$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $A$ is the matrix with rows $(1,\\ a)$ and $(0,\\ 1)$ and $A^5$ has rows $(1,\\ 15)$ and $(0,\\ 1)$, then $a$ equals",
+    "options": [
+      "$3$",
+      "$15$",
+      "$5$",
+      "$\\frac{3}{5}$"
+    ],
+    "answer": 0,
+    "explanation": "By induction $A^n$ has rows $(1,\\ na)$ and $(0,\\ 1)$. So $5a = 15$ and $a = 3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The matrix with rows $(0,\\ k - 1,\\ 3)$, $(4,\\ 0,\\ -5)$ and $(-3,\\ 5,\\ 0)$ is skew-symmetric when $k$ equals",
+    "options": [
+      "$5$",
+      "$3$",
+      "$-3$",
+      "$-5$"
+    ],
+    "answer": 2,
+    "explanation": "Skew-symmetry needs $a_{12} = -a_{21}$, that is $k - 1 = -4$, so $k = -3$. The other pairs already satisfy the rule."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The matrix with rows $(1,\\ 2k + 1)$ and $(k + 4,\\ 3)$ is symmetric when $k$ equals",
+    "options": [
+      "$-3$",
+      "$1$",
+      "$\\frac{5}{3}$",
+      "$3$"
+    ],
+    "answer": 3,
+    "explanation": "Symmetry needs $a_{12} = a_{21}$: $2k + 1 = k + 4$, so $k = 3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Let $A$ be the matrix with rows $(\\cos\\theta,\\ \\sin\\theta)$ and $(-\\sin\\theta,\\ \\cos\\theta)$. The value of $\\theta$ in $\\left(0, \\frac{\\pi}{2}\\right)$ for which $A + A^T = I$ is",
+    "options": [
+      "$\\frac{\\pi}{4}$",
+      "$\\frac{\\pi}{6}$",
+      "$\\frac{\\pi}{3}$",
+      "$\\frac{\\pi}{2}$"
+    ],
+    "answer": 2,
+    "explanation": "$A + A^T$ has rows $(2\\cos\\theta,\\ 0)$ and $(0,\\ 2\\cos\\theta)$. It equals $I$ when $\\cos\\theta = \\frac{1}{2}$, so $\\theta = \\frac{\\pi}{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "$A$ is a $3 \\times 3$ matrix with $|A| = 4$. If $|kA| = 108$, then $k$ equals",
+    "options": [
+      "$3$",
+      "$27$",
+      "$\\sqrt[3]{3}$",
+      "$9$"
+    ],
+    "answer": 0,
+    "explanation": "For a $3 \\times 3$ matrix $|kA| = k^3|A|$, so $4k^3 = 108$, $k^3 = 27$ and $k = 3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "$A$ is a non-singular $3 \\times 3$ matrix with $|\\text{adj}\\,A| = 49$. The possible values of $|A|$ are",
+    "options": [
+      "$\\pm\\sqrt{7}$",
+      "$49$",
+      "$7$ only",
+      "$\\pm 7$"
+    ],
+    "answer": 3,
+    "explanation": "For an $n \\times n$ matrix $|\\text{adj}\\,A| = |A|^{n-1}$, so here $|A|^2 = 49$ and $|A| = 7$ or $-7$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "$A$ is a $3 \\times 3$ matrix with $|A| = 2$. If $|k\\,\\text{adj}\\,A| = 256$, then $k$ equals",
+    "options": [
+      "$64$",
+      "$2$",
+      "$8$",
+      "$4$"
+    ],
+    "answer": 3,
+    "explanation": "$|\\text{adj}\\,A| = |A|^2 = 4$ and $|k\\,\\text{adj}\\,A| = k^3 \\cdot 4$. So $k^3 = 64$ and $k = 4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "If $A$ is the matrix with rows $(k,\\ 2)$ and $(2,\\ k)$ and $A^2$ has rows $(13,\\ 12)$ and $(12,\\ 13)$, then",
+    "options": [
+      "$k = 3$",
+      "$k = \\pm 3$",
+      "$k = \\sqrt{13}$",
+      "$k = -3$"
+    ],
+    "answer": 0,
+    "explanation": "$A^2$ has rows $(k^2 + 4,\\ 4k)$ and $(4k,\\ k^2 + 4)$. The diagonal gives $k^2 = 9$, but the off-diagonal $4k = 12$ forces $k = 3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The matrix with rows $(1,\\ a,\\ a^2)$, $(1,\\ 2,\\ 4)$ and $(1,\\ 3,\\ 9)$ is singular exactly when",
+    "options": [
+      "$a = 2$ or $a = 3$",
+      "$a = 6$ only",
+      "$a = -2$ or $a = -3$",
+      "$a = 1$ only"
+    ],
+    "answer": 0,
+    "explanation": "This Vandermonde determinant equals $(2 - a)(3 - a)(3 - 2)$, which vanishes only for $a = 2$ or $a = 3$, when two rows coincide."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The product of the roots of the equation in $x$ formed by setting the determinant with rows $(x,\\ 2,\\ 3)$, $(2,\\ x,\\ 3)$ and $(2,\\ 3,\\ x)$ equal to zero is",
+    "options": [
+      "$30$",
+      "$-5$",
+      "$-30$",
+      "$6$"
+    ],
+    "answer": 2,
+    "explanation": "Each row sums to $x + 5$, so $x + 5$ is a factor; subtracting rows leaves $(x + 5)(x - 2)(x - 3)$. The roots $-5, 2, 3$ have product $-30$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $A$ is the matrix with rows $(k,\\ 1)$ and $(2,\\ 3)$ and the trace of $A^2$ is $22$, then",
+    "options": [
+      "$k = 3$ only",
+      "$k = \\pm 3$",
+      "$k = \\pm 9$",
+      "$k = \\pm\\sqrt{22}$"
+    ],
+    "answer": 1,
+    "explanation": "The diagonal entries of $A^2$ are $k^2 + 2$ and $2 + 9 = 11$. So $k^2 + 13 = 22$, $k^2 = 9$ and $k = \\pm 3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The matrix with rows $(2,\\ -2)$ and $(1,\\ k)$ is idempotent ($A^2 = A$) when $k$ equals",
+    "options": [
+      "$2$",
+      "$-2$",
+      "$1$",
+      "$-1$"
+    ],
+    "answer": 3,
+    "explanation": "$A^2$ has rows $(2,\\ -4 - 2k)$ and $(2 + k,\\ k^2 - 2)$. Matching $A$ needs $2 + k = 1$, so $k = -1$, and then $-4 - 2k = -2$ and $k^2 - 2 = -1$ also match."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The matrix with rows $(2,\\ k)$ and $(-1,\\ -2)$ is nilpotent with $A^2 = O$ when $k$ equals",
+    "options": [
+      "$1$",
+      "$2$",
+      "$-4$",
+      "$4$"
+    ],
+    "answer": 3,
+    "explanation": "$A^2$ has rows $(4 - k,\\ 0)$ and $(0,\\ 4 - k)$. This is the zero matrix exactly when $k = 4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The matrix with rows $(3,\\ k)$ and $(-2,\\ -3)$ is involutory ($A^2 = I$) when $k$ equals",
+    "options": [
+      "$\\frac{9}{2}$",
+      "$5$",
+      "$-4$",
+      "$4$"
+    ],
+    "answer": 3,
+    "explanation": "$A^2$ has rows $(9 - 2k,\\ 0)$ and $(0,\\ 9 - 2k)$. Setting $9 - 2k = 1$ gives $k = 4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "$A$ has rows $(1,\\ 2)$ and $(3,\\ 4)$, and $B$ has rows $(k,\\ 2)$ and $(3,\\ 5)$. Then $AB = BA$ when $k$ equals",
+    "options": [
+      "$1$",
+      "$4$",
+      "$2$",
+      "$5$"
+    ],
+    "answer": 2,
+    "explanation": "$B - A$ has rows $(k - 1,\\ 0)$ and $(0,\\ 1)$, and it commutes with $A$ only when it is a scalar matrix, so $k - 1 = 1$. Then $B = A + I$, which commutes with $A$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "$A = \\frac{1}{3}M$, where $M$ has rows $(2,\\ -2,\\ 1)$, $(1,\\ 2,\\ 2)$ and $(a,\\ b,\\ -2)$. If $A$ is orthogonal, then $a + b$ equals",
+    "options": [
+      "$-3$",
+      "$3$",
+      "$0$",
+      "$1$"
+    ],
+    "answer": 1,
+    "explanation": "The third row must be perpendicular to the first two: $2a - 2b - 2 = 0$ and $a + 2b - 4 = 0$. These give $a = 2$, $b = 1$, so $a + b = 3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The matrix with rows $(1,\\ 2,\\ 3)$ and $(2,\\ 4,\\ k)$ has rank $1$ when $k$ equals",
+    "options": [
+      "$6$",
+      "$5$",
+      "$4$",
+      "$3$"
+    ],
+    "answer": 0,
+    "explanation": "Rank $1$ needs the second row to be a multiple of the first. Since $2 = 2 \\cdot 1$ and $4 = 2 \\cdot 2$, we need $k = 2 \\cdot 3 = 6$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The matrix with rows $(1,\\ 2,\\ 1)$, $(2,\\ k,\\ 3)$ and $(3,\\ 6,\\ 4)$ has rank less than $3$ when $k$ equals",
+    "options": [
+      "$-4$",
+      "$6$",
+      "$2$",
+      "$4$"
+    ],
+    "answer": 3,
+    "explanation": "The determinant is $1(4k - 18) - 2(8 - 9) + 1(12 - 3k) = k - 4$. It vanishes, and the rank drops below $3$, only for $k = 4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The matrix with rows $(1,\\ 1,\\ 1)$, $(1,\\ k,\\ 1)$ and $(1,\\ 1,\\ k)$ has rank exactly $2$ for",
+    "options": [
+      "$k = 1$ only",
+      "no real value of $k$",
+      "$k = 0$ only",
+      "every $k \\ne 1$"
+    ],
+    "answer": 1,
+    "explanation": "The determinant is $(k - 1)^2$, so the rank is $3$ for $k \\ne 1$. At $k = 1$ all three rows are equal and the rank is $1$, so rank $2$ never occurs."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $A$ has rows $(2,\\ 3)$ and $(1,\\ k)$, and $A^{-1}$ has rows $(k,\\ -3)$ and $(-1,\\ 2)$, then $k$ equals",
+    "options": [
+      "$1$",
+      "$2$",
+      "$3$",
+      "$\\frac{3}{2}$"
+    ],
+    "answer": 1,
+    "explanation": "$A^{-1} = \\frac{1}{|A|}\\text{adj}\\,A$, and $\\text{adj}\\,A$ has rows $(k,\\ -3)$ and $(-1,\\ 2)$. So $|A| = 2k - 3$ must be $1$, giving $k = 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $A$ is the matrix with rows $(3,\\ 4)$ and $(2,\\ -3)$ and $A^{-1} = kA$, then $k$ equals",
+    "options": [
+      "$\\frac{1}{9}$",
+      "$17$",
+      "$-\\frac{1}{17}$",
+      "$\\frac{1}{17}$"
+    ],
+    "answer": 3,
+    "explanation": "$A^2$ has rows $(17,\\ 0)$ and $(0,\\ 17)$, so $A^2 = 17I$ and $A^{-1} = \\frac{1}{17}A$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For the matrix $A$ with rows $(3,\\ 2)$ and $(4,\\ 3)$, $A^{-1} = aA + bI$. The value of $a + b$ is",
+    "options": [
+      "$-5$",
+      "$5$",
+      "$7$",
+      "$6$"
+    ],
+    "answer": 1,
+    "explanation": "Here $\\text{tr}A = 6$ and $|A| = 1$, so $A^2 - 6A + I = O$. Multiplying by $A^{-1}$ gives $A^{-1} = 6I - A$, so $a = -1$, $b = 6$ and $a + b = 5$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "$A$ is a $2 \\times 3$ matrix and $B$ is a $k \\times 4$ matrix. The product $AB$ is defined when $k$ equals",
+    "options": [
+      "$2$",
+      "$6$",
+      "$4$",
+      "$3$"
+    ],
+    "answer": 3,
+    "explanation": "$AB$ is defined only when the number of columns of $A$ equals the number of rows of $B$, so $k = 3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The number of values of $\\theta$ in $[0, 2\\pi]$ for which the matrix with rows $(\\sin\\theta,\\ \\cos\\theta)$ and $(\\cos\\theta,\\ \\sin\\theta)$ is singular is",
+    "options": [
+      "$8$",
+      "$4$",
+      "$3$",
+      "$2$"
+    ],
+    "answer": 1,
+    "explanation": "The determinant is $\\sin^2\\theta - \\cos^2\\theta = -\\cos 2\\theta$. It vanishes when $2\\theta = \\frac{\\pi}{2}, \\frac{3\\pi}{2}, \\frac{5\\pi}{2}, \\frac{7\\pi}{2}$, giving four values of $\\theta$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The matrix with rows $(k,\\ 2,\\ 1)$, $(0,\\ k,\\ 3)$ and $(0,\\ 0,\\ k - 1)$ is invertible exactly when",
+    "options": [
+      "$k \\ne 1$",
+      "$k \\ne -1$",
+      "$k \\ne 0$ and $k \\ne 1$",
+      "$k \\ne 0$"
+    ],
+    "answer": 2,
+    "explanation": "The matrix is upper triangular, so its determinant is the product of the diagonal, $k^2(k - 1)$. It is non-zero unless $k = 0$ or $k = 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "As $\\theta$ varies over all real numbers, the determinant with rows $(2,\\ \\cos\\theta,\\ 1)$, $(-\\cos\\theta,\\ 2,\\ \\cos\\theta)$ and $(-1,\\ -\\cos\\theta,\\ 2)$ takes every value in the interval",
+    "options": [
+      "$[8, 12]$",
+      "$[10, 14]$",
+      "$[6, 10]$",
+      "$[10, 12]$"
+    ],
+    "answer": 1,
+    "explanation": "Expanding along the first row gives $2(4 + \\cos^2\\theta) - \\cos\\theta(-\\cos\\theta) + (\\cos^2\\theta + 2) = 10 + 4\\cos^2\\theta$. Since $0 \\le \\cos^2\\theta \\le 1$, the value runs over $[10, 14]$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The determinant with rows $(x,\\ 3)$ and $(4,\\ x)$ equals the determinant with rows $(9,\\ 4)$ and $(2,\\ 5)$ when",
+    "options": [
+      "$x = \\pm 5$",
+      "$x = 7$ only",
+      "$x = \\pm\\sqrt{37}$",
+      "$x = \\pm 7$"
+    ],
+    "answer": 3,
+    "explanation": "$x^2 - 12 = 45 - 8 = 37$, so $x^2 = 49$ and $x = \\pm 7$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "If $A$ has rows $(k,\\ 3)$ and $(2,\\ 5)$, and $\\text{adj}\\,A$ has rows $(5,\\ -3)$ and $(-2,\\ 4)$, then $k$ equals",
+    "options": [
+      "$5$",
+      "$4$",
+      "$2$",
+      "$-4$"
+    ],
+    "answer": 1,
+    "explanation": "For a $2 \\times 2$ matrix the adjoint swaps the diagonal entries and changes the signs of the others. The $(2,2)$ entry of $\\text{adj}\\,A$ is therefore $k$, so $k = 4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "System of Linear Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The system $x + 2y = 3$, $3x + ky = 7$ has no solution when $k$ equals",
+    "options": [
+      "$\\frac{7}{3}$",
+      "$\\frac{2}{3}$",
+      "$-6$",
+      "$6$"
+    ],
+    "answer": 3,
+    "explanation": "For $k = 6$ the second equation reads $3x + 6y = 7$, while three times the first gives $3x + 6y = 9$. The lines are parallel and distinct."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "System of Linear Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The system $kx + 4y = 3$, $9x + ky = 2$ has a unique solution for",
+    "options": [
+      "every real $k$ except $\\pm 6$",
+      "every real $k$ except $6$",
+      "every real $k$ except $\\pm 3$",
+      "$k = \\pm 6$ only"
+    ],
+    "answer": 0,
+    "explanation": "A unique solution needs a non-zero coefficient determinant: $k^2 - 36 \\ne 0$, that is $k \\ne \\pm 6$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "System of Linear Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The system $x + y + z = 0$, $2x + ky + z = 0$, $x - y + 3z = 0$ has a non-trivial solution when $k$ equals",
+    "options": [
+      "$-3$",
+      "$2$",
+      "$3$",
+      "$6$"
+    ],
+    "answer": 2,
+    "explanation": "A homogeneous system has non-trivial solutions when its determinant is zero: $1(3k + 1) - 1(6 - 1) + 1(-2 - k) = 2k - 6 = 0$, so $k = 3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "System of Linear Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The system $x + y + z = 4$, $2x + 3y + z = 7$, $3x + 4y + az = b$ has infinitely many solutions when",
+    "options": [
+      "$a = 2$ and $b \\ne 11$",
+      "$a \\ne 2$ and $b = 11$",
+      "$a = 2$ and $b = 11$",
+      "$a = 11$ and $b = 2$"
+    ],
+    "answer": 2,
+    "explanation": "Subtracting the sum of the first two equations from the third leaves $(a - 2)z = b - 11$. This holds for every $z$ only when $a = 2$ and $b = 11$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "System of Linear Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The system $x + 2y - z = 1$, $2x + y + z = 4$, $x - y + az = b$ has no solution when",
+    "options": [
+      "$a \\ne 2$",
+      "$a = 2$ and $b = 3$",
+      "$a = 2$ and $b \\ne 3$",
+      "$a = -2$ and $b \\ne 3$"
+    ],
+    "answer": 2,
+    "explanation": "Elimination gives $-3y + 3z = 2$ and $-3y + (a + 1)z = b - 1$; subtracting, $(a - 2)z = b - 3$. With $a = 2$ and $b \\ne 3$ this is impossible."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "System of Linear Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The equations $x - ky = 2$ and $3x + 2y = 6$ represent the same line when $k$ equals",
+    "options": [
+      "$-\\frac{2}{3}$",
+      "$\\frac{3}{2}$",
+      "$\\frac{2}{3}$",
+      "$-\\frac{3}{2}$"
+    ],
+    "answer": 0,
+    "explanation": "Three times the first is $3x - 3ky = 6$. It matches the second when $-3k = 2$, so $k = -\\frac{2}{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "System of Linear Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "If the solution of $2x + y = k$ and $x - y = 1$ has $x = 3$, then $k$ equals",
+    "options": [
+      "$4$",
+      "$8$",
+      "$5$",
+      "$7$"
+    ],
+    "answer": 1,
+    "explanation": "From $x - y = 1$ with $x = 3$ we get $y = 2$. Then $k = 2(3) + 2 = 8$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "System of Linear Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The system $x + 2y = 4$, $3x + 6y = k$ has at least one solution for",
+    "options": [
+      "every real $k$",
+      "$k = 12$ only",
+      "every $k \\ne 12$",
+      "$k = 4$ only"
+    ],
+    "answer": 1,
+    "explanation": "The left side of the second equation is three times that of the first, so it is consistent only when $k = 3 \\times 4 = 12$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "System of Linear Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "By Cramer's rule, the system $kx + 2y = 5$, $3x + y = 4$ has the solution with $x = 1$ when $k$ equals",
+    "options": [
+      "$6$",
+      "$3$",
+      "$9$",
+      "$-3$"
+    ],
+    "answer": 1,
+    "explanation": "$D = k - 6$ and $D_x = 5 - 8 = -3$, so $x = \\frac{-3}{k - 6}$. Setting $x = 1$ gives $k - 6 = -3$, $k = 3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "System of Linear Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The number of real values of $k$ for which $x + y - z = 0$, $2x - y + kz = 0$, $x + ky + z = 0$ has a non-trivial solution is",
+    "options": [
+      "infinitely many",
+      "$1$",
+      "$0$",
+      "$2$"
+    ],
+    "answer": 2,
+    "explanation": "The determinant is $1(-1 - k^2) - 1(2 - k) - 1(2k + 1) = -(k^2 + k + 4)$. The quadratic $k^2 + k + 4$ has discriminant $1 - 16 < 0$, so it never vanishes."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "System of Linear Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The equations $3x + ky = 0$ and $kx + 12y = 0$ have a solution other than $x = y = 0$ when",
+    "options": [
+      "$k = \\pm 2$",
+      "$k = \\pm 18$",
+      "$k = 6$ only",
+      "$k = \\pm 6$"
+    ],
+    "answer": 3,
+    "explanation": "A non-trivial solution needs $36 - k^2 = 0$, so $k = 6$ or $k = -6$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "System of Linear Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For $k = 1$, the system $x + y + z = 3$, $x - y + z = 1$, $x + y + kz = 3$ has",
+    "options": [
+      "exactly two solutions",
+      "infinitely many solutions",
+      "only the solution $(1, 1, 1)$",
+      "no solution"
+    ],
+    "answer": 1,
+    "explanation": "For $k = 1$ the third equation is the same as the first, leaving two independent equations in three unknowns, so there is a whole line of solutions."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "System of Linear Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The system $x + 2y + z = 1$, $2x + 4y + 2z = b$, $3x + y - z = 2$ is consistent exactly when",
+    "options": [
+      "$b = 2$",
+      "every real $b$",
+      "$b \\ne 2$",
+      "$b = 1$"
+    ],
+    "answer": 0,
+    "explanation": "The left side of the second equation is twice the first, so the system is consistent only if $b = 2 \\times 1 = 2$; then it has infinitely many solutions."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "System of Linear Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The system $x + ay = 1$, $ax + y = 1$ has no solution when",
+    "options": [
+      "$a = 0$",
+      "$a = 1$",
+      "$a = -1$",
+      "$a = \\pm 1$"
+    ],
+    "answer": 2,
+    "explanation": "The determinant $1 - a^2$ vanishes at $a = \\pm 1$. For $a = 1$ both equations are $x + y = 1$, but for $a = -1$ they become $x - y = 1$ and $x - y = -1$, which conflict."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "System of Linear Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The system $2x - y + z = 0$, $x + ky - z = 0$, $x + y + z = 0$ has only the trivial solution exactly when",
+    "options": [
+      "$k \\ne -5$",
+      "$k = -5$",
+      "$k \\ne 0$",
+      "$k \\ne 5$"
+    ],
+    "answer": 0,
+    "explanation": "The determinant is $2(k + 1) + 1(1 + 1) + 1(1 - k) = k + 5$. Only the trivial solution exists when this is non-zero, that is $k \\ne -5$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "System of Linear Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The equations $4x + y = \\lambda x$ and $2x + 3y = \\lambda y$ have a non-zero solution $(x, y)$ for",
+    "options": [
+      "$\\lambda = 1$ and $\\lambda = 6$",
+      "$\\lambda = -2$ and $\\lambda = -5$",
+      "$\\lambda = 3$ and $\\lambda = 4$",
+      "$\\lambda = 2$ and $\\lambda = 5$"
+    ],
+    "answer": 3,
+    "explanation": "Rewriting, $(4 - \\lambda)x + y = 0$ and $2x + (3 - \\lambda)y = 0$. Then $(4 - \\lambda)(3 - \\lambda) - 2 = \\lambda^2 - 7\\lambda + 10 = 0$, giving $\\lambda = 2, 5$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "System of Linear Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The system $x + y = 2$, $y + z = 3$, $x + az = 1$ has no solution when",
+    "options": [
+      "$a = -1$",
+      "$a = 1$",
+      "no real $a$",
+      "$a = 0$"
+    ],
+    "answer": 0,
+    "explanation": "The determinant is $a + 1$. For $a = -1$ the first two give $x - z = (2 - y) - (3 - y) = -1$, which contradicts $x - z = 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "System of Linear Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For $k \\ne \\pm 1$, the solution of $kx + y = k + 1$ and $x + ky = k + 1$ is",
+    "options": [
+      "$x = y = k + 1$",
+      "$x = y = k$",
+      "$x = y = 1$",
+      "$x = 1,\\ y = k$"
+    ],
+    "answer": 2,
+    "explanation": "Subtracting the equations gives $(k - 1)(x - y) = 0$, so $x = y$. Then $(k + 1)x = k + 1$ gives $x = y = 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "System of Linear Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The number of real values of $k$ for which the three equations $x + ky = 1$, $kx + y = 1$, $x + y = k$ have a common solution is",
+    "options": [
+      "$3$",
+      "$2$",
+      "$1$",
+      "$0$"
+    ],
+    "answer": 1,
+    "explanation": "The augmented determinant must vanish: it equals $-(k - 1)^2(k + 2)$, so $k = 1$ or $k = -2$. Both work: $k = 1$ makes all three equations $x + y = 1$, and $k = -2$ gives $x = y = -1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "System of Linear Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The system $2x + 3y - z = 0$, $x - y + 2z = 0$, $3x + 2y + kz = 0$ has infinitely many solutions when $k$ equals",
+    "options": [
+      "$1$",
+      "$-1$",
+      "$3$",
+      "$0$"
+    ],
+    "answer": 0,
+    "explanation": "Adding the first two equations gives $3x + 2y + z = 0$, so the third adds nothing new exactly when $k = 1$. Then the determinant is zero and the solutions form a line."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "System of Linear Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For the system $AX = B$ with $|A| = 0$, if $(\\text{adj}\\,A)B \\ne O$, then the system",
+    "options": [
+      "has no solution",
+      "has exactly two solutions",
+      "has infinitely many solutions",
+      "has a unique solution"
+    ],
+    "answer": 0,
+    "explanation": "From $AX = B$, multiplying by $\\text{adj}\\,A$ gives $|A|X = (\\text{adj}\\,A)B$. With $|A| = 0$ the left side is $O$ while the right is not, so no $X$ exists."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "System of Linear Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The homogeneous system $AX = O$, with $A$ a square matrix, has a non-trivial solution exactly when",
+    "options": [
+      "$|A| = 0$",
+      "$|A| \\ne 0$",
+      "$A$ is symmetric",
+      "$A = O$"
+    ],
+    "answer": 0,
+    "explanation": "If $|A| \\ne 0$, $X = A^{-1}O = O$ is the only solution. Non-trivial solutions exist precisely when $A$ is singular."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "System of Linear Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The system $ax + 3y = 6$, $2x + by = 4$ has infinitely many solutions. The value of $a + b$ is",
+    "options": [
+      "$6$",
+      "$4$",
+      "$5$",
+      "$7$"
+    ],
+    "answer": 2,
+    "explanation": "The ratios must be equal: $\\frac{a}{2} = \\frac{3}{b} = \\frac{6}{4}$. So $a = 3$ and $b = 2$, and $a + b = 5$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "System of Linear Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For $k = 2$, which of these is a solution of $x + 2y + z = 0$, $2x + 4y + kz = 0$, $x + y + z = 0$?",
+    "options": [
+      "$(0,\\ 1,\\ -2)$",
+      "$(1,\\ 0,\\ -1)$",
+      "$(1,\\ -1,\\ 1)$",
+      "$(2,\\ -1,\\ 0)$"
+    ],
+    "answer": 1,
+    "explanation": "With $k = 2$ the second equation is twice the first. Subtracting the third from the first gives $y = 0$, then $x = -z$, so $(1, 0, -1)$ works."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "System of Linear Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The system $x + y = 1$, $kx + 2y = 3$ has a solution with $x = y$ when $k$ equals",
+    "options": [
+      "$5$",
+      "$2$",
+      "$6$",
+      "$4$"
+    ],
+    "answer": 3,
+    "explanation": "$x = y$ and $x + y = 1$ give $x = y = \\frac{1}{2}$. Then $\\frac{k}{2} + 1 = 3$, so $k = 4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "System of Linear Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The system $mx + y = 2$, $4x + my = 4$ has no solution when",
+    "options": [
+      "$m = -2$",
+      "$m = \\pm 2$",
+      "$m = 2$",
+      "$m = 4$"
+    ],
+    "answer": 0,
+    "explanation": "The determinant $m^2 - 4$ vanishes at $m = \\pm 2$. At $m = 2$ the second equation is twice the first (infinitely many solutions); at $m = -2$ they become $-2x + y = 2$ and $-2x + y = -2$, which conflict."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Linear Programming",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Over the region $x + y \\le 4$, $x \\ge 0$, $y \\ge 0$, the maximum of $Z = 3x + ky$ equals $12$ for",
+    "options": [
+      "$k = 3$ only",
+      "$k \\le 4$",
+      "$k \\ge 3$",
+      "$k \\le 3$"
+    ],
+    "answer": 3,
+    "explanation": "The corners are $(0,0)$, $(4,0)$, $(0,4)$ with $Z = 0, 12, 4k$. The maximum is $12$ exactly when $4k \\le 12$, that is $k \\le 3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Linear Programming",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Over the region $x + y \\le 5$, $x \\le 3$, $x \\ge 0$, $y \\ge 0$, the maximum of $Z = px + y$ occurs only at the corner $(0,\\ 5)$ when",
+    "options": [
+      "$p > 1$",
+      "$p = 1$",
+      "$p < \\frac{5}{3}$",
+      "$p < 1$"
+    ],
+    "answer": 3,
+    "explanation": "The corners give $Z = 0$, $3p$, $3p + 2$ at $(0,0)$, $(3,0)$, $(3,2)$ and $Z = 5$ at $(0,5)$. The value $5$ is strictly largest when $3p + 2 < 5$, that is $p < 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Linear Programming",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The region $x + y \\le k$, $x \\ge 2$, $y \\ge 3$ is non-empty exactly when",
+    "options": [
+      "$k \\ge 2$",
+      "$k \\ge 3$",
+      "$k > 5$",
+      "$k \\ge 5$"
+    ],
+    "answer": 3,
+    "explanation": "The smallest value of $x + y$ with $x \\ge 2$, $y \\ge 3$ is $5$, at $(2, 3)$. So a feasible point exists when $k \\ge 5$; at $k = 5$ the region is the single point $(2,3)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Linear Programming",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The region $x + y \\le 6$, $x - y \\ge k$, $x \\ge 0$, $y \\ge 0$ is empty exactly when",
+    "options": [
+      "$k < -6$",
+      "$k > 6$",
+      "$k \\ge 6$",
+      "$k > 0$"
+    ],
+    "answer": 1,
+    "explanation": "On the triangle $x + y \\le 6$, $x, y \\ge 0$, the largest value of $x - y$ is $6$, at $(6, 0)$. So some point satisfies $x - y \\ge k$ unless $k > 6$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Linear Programming",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The point $(2,\\ k)$ satisfies the constraint $3x + 2y \\le 12$ exactly when",
+    "options": [
+      "$k \\ge 3$",
+      "$k < 3$",
+      "$k \\le 6$",
+      "$k \\le 3$"
+    ],
+    "answer": 3,
+    "explanation": "Substituting gives $6 + 2k \\le 12$, so $k \\le 3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Linear Programming",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A feasible region has corners $(0,0)$, $(6,0)$, $(4,3)$ and $(0,5)$. For $p, q > 0$, $Z = px + qy$ is maximum only at $(4,\\ 3)$ when",
+    "options": [
+      "$\\frac{2p}{3} < q < 2p$",
+      "$p < q < 2p$",
+      "$q < \\frac{2p}{3}$",
+      "$q > 2p$"
+    ],
+    "answer": 0,
+    "explanation": "We need $4p + 3q > 6p$, giving $q > \\frac{2p}{3}$, and $4p + 3q > 5q$, giving $q < 2p$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Linear Programming",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A feasible region has corners $(0,0)$, $(6,0)$, $(4,3)$ and $(0,5)$. The objective $Z = x + ky$ takes equal values at $(6,\\ 0)$ and $(4,\\ 3)$ when $k$ equals",
+    "options": [
+      "$\\frac{1}{3}$",
+      "$\\frac{3}{2}$",
+      "$\\frac{2}{3}$",
+      "$2$"
+    ],
+    "answer": 2,
+    "explanation": "Equal values need $6 = 4 + 3k$, so $3k = 2$ and $k = \\frac{2}{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Linear Programming",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For $3 < k < 6$, the number of corner points of the region $x + y \\le k$, $x \\le 3$, $y \\le 3$, $x \\ge 0$, $y \\ge 0$ is",
+    "options": [
+      "$6$",
+      "$5$",
+      "$3$",
+      "$4$"
+    ],
+    "answer": 1,
+    "explanation": "The line $x + y = k$ cuts off the corner $(3, 3)$ of the square, leaving $(0,0)$, $(3,0)$, $(3, k - 3)$, $(k - 3, 3)$ and $(0, 3)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Linear Programming",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The region $x + y \\le 4$, $x + y \\ge k$, $x \\ge 0$, $y \\ge 0$ is a line segment exactly when",
+    "options": [
+      "$k > 4$",
+      "$k = 4$",
+      "$k < 4$",
+      "$k = 0$"
+    ],
+    "answer": 1,
+    "explanation": "For $k = 4$ the two constraints force $x + y = 4$, the segment from $(4,0)$ to $(0,4)$. For $k < 4$ it is a region with area, and for $k > 4$ it is empty."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Linear Programming",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The maximum of $Z = 2x + 3y$ subject to $x + y \\le k$, $x \\ge 0$, $y \\ge 0$ is $24$. Then $k$ equals",
+    "options": [
+      "$6$",
+      "$\\frac{24}{5}$",
+      "$12$",
+      "$8$"
+    ],
+    "answer": 3,
+    "explanation": "The corners $(k, 0)$ and $(0, k)$ give $Z = 2k$ and $3k$, so the maximum is $3k = 24$ and $k = 8$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Linear Programming",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Each chair needs $2$ hours and each table $3$ hours of work, and at most $k$ hours are available. If making $10$ chairs and $5$ tables uses all the hours exactly, then $k$ equals",
+    "options": [
+      "$50$",
+      "$25$",
+      "$30$",
+      "$35$"
+    ],
+    "answer": 3,
+    "explanation": "The constraint is $2x + 3y \\le k$. With $x = 10$, $y = 5$ it is met with equality: $k = 20 + 15 = 35$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Linear Programming",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For $a > 0$, the minimum of $Z = ax + y$ subject to $x + y \\ge 6$, $x \\ge 0$, $y \\ge 0$ equals $6$ exactly when",
+    "options": [
+      "every $a > 0$",
+      "$a = 1$",
+      "$a \\ge 1$",
+      "$a \\le 1$"
+    ],
+    "answer": 2,
+    "explanation": "The corners are $(6, 0)$ and $(0, 6)$ with $Z = 6a$ and $6$, and $Z$ only grows further out. The minimum is $\\min(6a, 6)$, which is $6$ when $a \\ge 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Linear Programming",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Over the region $x + y \\ge 3$, $x \\ge 0$, $y \\ge 0$, the objective $Z = -x + ky$ has a finite maximum exactly when",
+    "options": [
+      "every real $k$",
+      "$k \\ge 0$",
+      "$k < 0$",
+      "$k \\le 0$"
+    ],
+    "answer": 3,
+    "explanation": "If $k > 0$, letting $y$ grow makes $Z$ unbounded. If $k \\le 0$, then $Z \\le 0$ and the maximum is reached at a corner, $(3, 0)$ or $(0, 3)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Linear Programming",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For $k > 0$, the maximum of $Z = x + y$ subject to $x + 2y \\le 8$, $2x + y \\le k$, $x \\ge 0$, $y \\ge 0$ occurs where the lines $x + 2y = 8$ and $2x + y = k$ meet exactly when",
+    "options": [
+      "$0 < k < 8$",
+      "$k > 16$",
+      "$4 \\le k \\le 16$",
+      "$k > 8$"
+    ],
+    "answer": 2,
+    "explanation": "The lines meet at $\\left(\\frac{2k - 8}{3}, \\frac{16 - k}{3}\\right)$, which lies in the feasible region only for $4 \\le k \\le 16$. There $Z = \\frac{k + 8}{3}$, which is at least $4$ (the value at $(0, 4)$) when $k \\ge 4$ and at least $\\frac{k}{2}$ (the value at $\\left(\\frac{k}{2}, 0\\right)$) when $k \\le 16$. At $k = 4$ and $k = 16$ the meeting point is $(0, 4)$ or $(8, 0)$, still the maximum, so the condition is $4 \\le k \\le 16$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Linear Programming",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The region $x + y \\le k$, $x \\ge 0$, $y \\ge 0$, with $k$ a positive integer, contains exactly $21$ points with integer coordinates. Then $k$ equals",
+    "options": [
+      "$4$",
+      "$20$",
+      "$5$",
+      "$6$"
+    ],
+    "answer": 2,
+    "explanation": "The line $x + y = m$ holds $m + 1$ such points, so the total is $1 + 2 + \\dots + (k + 1) = \\frac{(k + 1)(k + 2)}{2}$. This equals $21$ when $k = 5$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Linear Programming",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The problem: maximise $Z = 2x + ky$ subject to $2x + 3y \\le 12$, $x \\ge 0$, $y \\ge 0$, has infinitely many optimal solutions when $k$ equals",
+    "options": [
+      "$3$",
+      "$6$",
+      "$4$",
+      "$2$"
+    ],
+    "answer": 0,
+    "explanation": "The corners $(6, 0)$ and $(0, 4)$ give $Z = 12$ and $4k$. Every point of the edge between them is optimal when $4k = 12$, that is $k = 3$; then $Z$ is parallel to the constraint line."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Linear Programming",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For $4 < k < 12$, the maximum of $Z = 3x + 4y$ subject to $x + y \\le 4$, $x + 3y \\le k$, $x \\ge 0$, $y \\ge 0$ is $14$. Then $k$ equals",
+    "options": [
+      "$8$",
+      "$\\frac{28}{3}$",
+      "$10$",
+      "$6$"
+    ],
+    "answer": 0,
+    "explanation": "The lines meet at $\\left(\\frac{12 - k}{2}, \\frac{k - 4}{2}\\right)$, where $Z = \\frac{20 + k}{2}$; the other corners give $12$ and $\\frac{4k}{3}$, which are smaller. Setting $\\frac{20 + k}{2} = 14$ gives $k = 8$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Linear Programming",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For $0 < k < 5$, the maximum of $Z = 3x - y$ subject to $x + y \\le 5$, $x \\le k$, $x \\ge 0$, $y \\ge 0$ is $12$. Then $k$ equals",
+    "options": [
+      "$5$",
+      "$4$",
+      "$3$",
+      "$\\frac{12}{5}$"
+    ],
+    "answer": 1,
+    "explanation": "Since $y$ only lowers $Z$, the maximum is at the corner $(k, 0)$, where $Z = 3k$. So $3k = 12$ and $k = 4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The matrix with rows $(k,\\ k + 1)$ and $(k + 2,\\ k + 4)$ is singular when $k$ equals",
+    "options": [
+      "$4$",
+      "$-2$",
+      "$2$",
+      "$1$"
+    ],
+    "answer": 2,
+    "explanation": "The determinant is $k(k + 4) - (k + 1)(k + 2) = k^2 + 4k - k^2 - 3k - 2 = k - 2$, which is zero for $k = 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $A$ is the matrix with rows $(1,\\ k)$ and $(k,\\ 1)$ and $A^2 = 2A$, then",
+    "options": [
+      "$k = 1$ only",
+      "$k = \\pm 1$",
+      "$k = \\pm 2$",
+      "$k = 0$"
+    ],
+    "answer": 1,
+    "explanation": "$A^2$ has rows $(1 + k^2,\\ 2k)$ and $(2k,\\ 1 + k^2)$, while $2A$ has rows $(2,\\ 2k)$ and $(2k,\\ 2)$. So $1 + k^2 = 2$ and $k = \\pm 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "$A$ is a $3 \\times k$ matrix and $A^TA$ is a $5 \\times 5$ matrix. Then $k$ equals",
+    "options": [
+      "$5$",
+      "$15$",
+      "$3$",
+      "$8$"
+    ],
+    "answer": 0,
+    "explanation": "$A^T$ is $k \\times 3$, so $A^TA$ is $k \\times k$. Hence $k = 5$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "System of Linear Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The system $x + y + 2z = 3$, $2x + y + z = 4$, $3x + 2y + pz = q$ has infinitely many solutions. The value of $p + q$ is",
+    "options": [
+      "$12$",
+      "$7$",
+      "$10$",
+      "$3$"
+    ],
+    "answer": 2,
+    "explanation": "Adding the first two equations gives $3x + 2y + 3z = 7$. The third must be this same equation, so $p = 3$, $q = 7$ and $p + q = 10$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "System of Linear Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For $k \\ne \\pm 2$, the solution of $kx + 2y = 6$ and $2x + ky = 6$ satisfies $x + y = 2$ when $k$ equals",
+    "options": [
+      "$4$",
+      "$3$",
+      "$2$",
+      "$6$"
+    ],
+    "answer": 0,
+    "explanation": "By symmetry $x = y$, so $(k + 2)x = 6$ and $x + y = \\frac{12}{k + 2}$. Setting this to $2$ gives $k = 4$; check: $4x + 2y = 6$ and $2x + 4y = 6$ give $x = y = 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "System of Linear Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The number of real values of $k$ for which $x + ky + z = 0$, $kx + y + z = 0$, $x + y + z = 0$ has a non-trivial solution is",
+    "options": [
+      "$3$",
+      "$1$",
+      "$2$",
+      "$0$"
+    ],
+    "answer": 1,
+    "explanation": "The determinant is $0 - k(k - 1) + (k - 1) = -(k - 1)^2$. It vanishes only at $k = 1$, a single value."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Linear Programming",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For $k > \\frac{3}{2}$, the region $x \\le k$, $y \\le k$, $x + y \\ge 3$ is a triangle. Its area is $8$ square units when $k$ equals",
+    "options": [
+      "$\\frac{5}{2}$",
+      "$3$",
+      "$\\frac{7}{2}$",
+      "$4$"
+    ],
+    "answer": 2,
+    "explanation": "The corners are $(k, k)$, $(k, 3 - k)$ and $(3 - k, k)$, a right triangle with both legs $2k - 3$. So $\\frac{(2k - 3)^2}{2} = 8$, $2k - 3 = 4$ and $k = \\frac{7}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Linear Programming",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The point $(k,\\ 2k)$ lies in the region $x + y \\le 12$, $y - x \\le 2$, $x \\ge 0$, $y \\ge 0$ exactly when",
+    "options": [
+      "$k \\le 2$",
+      "$0 \\le k \\le 2$",
+      "$2 \\le k \\le 4$",
+      "$0 \\le k \\le 4$"
+    ],
+    "answer": 1,
+    "explanation": "The constraints give $3k \\le 12$ (so $k \\le 4$), $2k - k \\le 2$ (so $k \\le 2$) and $k \\ge 0$. Together, $0 \\le k \\le 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Linear Programming",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For the objective $Z = 6x + ky$, the line $Z = 30$ passes through the corner point $(3,\\ 4)$ when $k$ equals",
+    "options": [
+      "$6$",
+      "$4$",
+      "$3$",
+      "$12$"
+    ],
+    "answer": 2,
+    "explanation": "Substituting gives $18 + 4k = 30$, so $k = 3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Linear Programming",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For $k > 0$, the region $x + y \\le 4$, $x - y \\le k$, $x \\ge 0$, $y \\ge 0$ has exactly three corner points when",
+    "options": [
+      "$k \\ge 2$",
+      "$0 < k < 4$",
+      "$k > 4$",
+      "$k \\ge 4$"
+    ],
+    "answer": 3,
+    "explanation": "For $0 < k < 4$ the line $x - y = k$ cuts the triangle, giving corners $(0,0)$, $(k,0)$, $\\left(\\frac{4 + k}{2}, \\frac{4 - k}{2}\\right)$, $(0,4)$. For $k \\ge 4$ it misses the triangle's interior, leaving only $(0,0)$, $(4,0)$, $(0,4)$."
+  }
+]

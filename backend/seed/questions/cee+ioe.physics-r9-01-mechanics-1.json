@@ -1,0 +1,1442 @@
+[
+  {
+    "subject": "physics",
+    "topic": "Units and Measurement",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Using Coulomb's law $F = \\frac{1}{4\\pi\\varepsilon_0}\\frac{q_1 q_2}{r^2}$, the dimensional formula of the permittivity of free space $\\varepsilon_0$ is",
+    "options": [
+      "$\\mathrm{[ML^{3}T^{-4}A^{-2}]}$",
+      "$\\mathrm{[M^{-1}L^{-3}T^{4}A^{2}]}$",
+      "$\\mathrm{[M^{-1}L^{-3}T^{2}A^{2}]}$",
+      "$\\mathrm{[M^{-1}L^{-2}T^{4}A^{2}]}$"
+    ],
+    "answer": 1,
+    "explanation": "$\\varepsilon_0 = \\frac{q^2}{Fr^2} = \\frac{\\mathrm{A^2T^2}}{\\mathrm{MLT^{-2}}\\cdot\\mathrm{L^2}} = \\mathrm{[M^{-1}L^{-3}T^{4}A^{2}]}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Units and Measurement",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The product $\\mu_0\\varepsilon_0$ of the permeability and the permittivity of free space has the dimensions of",
+    "options": [
+      "$\\mathrm{[L^{2}T^{-2}]}$",
+      "$\\mathrm{[LT^{-1}]}$",
+      "$\\mathrm{[M^{0}L^{0}T^{0}]}$",
+      "$\\mathrm{[L^{-2}T^{2}]}$"
+    ],
+    "answer": 3,
+    "explanation": "Since $c = \\frac{1}{\\sqrt{\\mu_0\\varepsilon_0}}$, $\\mu_0\\varepsilon_0 = \\frac{1}{c^2}$, which has dimensions $\\mathrm{[L^{-2}T^{2}]}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Units and Measurement",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Magnetic flux is the product of magnetic field and area, where the field follows from $F = BIL$. The dimensional formula of magnetic flux is",
+    "options": [
+      "$\\mathrm{[ML^{2}T^{-2}A^{-2}]}$",
+      "$\\mathrm{[ML^{2}T^{-2}A^{-1}]}$",
+      "$\\mathrm{[ML^{2}T^{-3}A^{-1}]}$",
+      "$\\mathrm{[MT^{-2}A^{-1}]}$"
+    ],
+    "answer": 1,
+    "explanation": "$B = \\frac{F}{IL} = \\mathrm{[MT^{-2}A^{-1}]}$, so $\\Phi = BA = \\mathrm{[ML^{2}T^{-2}A^{-1}]}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Units and Measurement",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The ratio $\\frac{h}{e}$ of Planck's constant to the electronic charge has the same SI unit as",
+    "options": [
+      "inductance (henry)",
+      "magnetic field (tesla)",
+      "electric potential (volt)",
+      "magnetic flux (weber)"
+    ],
+    "answer": 3,
+    "explanation": "$\\frac{h}{e}$ has unit $\\frac{\\mathrm{J\\,s}}{\\mathrm{C}} = \\mathrm{V\\,s}$, and by Faraday's law $\\varepsilon = \\frac{d\\Phi}{dt}$ one volt-second is one weber."
+  },
+  {
+    "subject": "physics",
+    "topic": "Units and Measurement",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "From the ideal gas equation $PV = nRT$, the dimensional formula of the gas constant $R$ is",
+    "options": [
+      "$\\mathrm{[ML^{2}T^{-2}K^{-1}mol^{-1}]}$",
+      "$\\mathrm{[ML^{2}T^{-2}K^{-1}]}$",
+      "$\\mathrm{[ML^{2}T^{-1}K^{-1}mol^{-1}]}$",
+      "$\\mathrm{[ML^{-1}T^{-2}K^{-1}mol^{-1}]}$"
+    ],
+    "answer": 0,
+    "explanation": "$R = \\frac{PV}{nT}$ and $PV$ is an energy, $\\mathrm{[ML^2T^{-2}]}$, so $R = \\mathrm{[ML^{2}T^{-2}K^{-1}mol^{-1}]}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Units and Measurement",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In Stefan's law $E = \\sigma T^4$, $E$ is the power radiated per unit area. The dimensional formula of $\\sigma$ is",
+    "options": [
+      "$\\mathrm{[ML^{2}T^{-3}K^{-4}]}$",
+      "$\\mathrm{[MT^{-3}K^{-4}]}$",
+      "$\\mathrm{[ML^{-2}T^{-3}K^{-4}]}$",
+      "$\\mathrm{[MT^{-2}K^{-4}]}$"
+    ],
+    "answer": 1,
+    "explanation": "$E$ is $\\frac{\\mathrm{W}}{\\mathrm{m^2}} = \\frac{\\mathrm{ML^2T^{-3}}}{\\mathrm{L^2}} = \\mathrm{[MT^{-3}]}$, so $\\sigma = \\frac{E}{T^4} = \\mathrm{[MT^{-3}K^{-4}]}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Units and Measurement",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The heat produced in a resistor is found from $H = I^2Rt$. If the current, resistance and time are measured with errors of 2%, 1% and 1%, the largest possible error in $H$ is",
+    "options": [
+      "6%",
+      "8%",
+      "4%",
+      "5%"
+    ],
+    "answer": 0,
+    "explanation": "Relative errors add with their powers: $2(2) + 1 + 1 = 6\\%$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Units and Measurement",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The kinetic energy of a body is worked out from its measured momentum and mass as $K = \\frac{p^2}{2m}$. If $p$ has an error of 1.5% and $m$ an error of 1%, the largest possible error in $K$ is",
+    "options": [
+      "4%",
+      "0.5%",
+      "2.5%",
+      "3.25%"
+    ],
+    "answer": 0,
+    "explanation": "$\\frac{\\Delta K}{K} = 2\\frac{\\Delta p}{p} + \\frac{\\Delta m}{m} = 2(1.5) + 1 = 4\\%$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Units and Measurement",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The SI unit of electric field, N/C, is the same as",
+    "options": [
+      "J/m",
+      "V/m",
+      "C/m",
+      "$\\mathrm{V\\,m}$"
+    ],
+    "answer": 1,
+    "explanation": "$\\frac{\\mathrm{N}}{\\mathrm{C}} = \\frac{\\mathrm{N\\,m}}{\\mathrm{C\\,m}} = \\frac{\\mathrm{J/C}}{\\mathrm{m}} = \\frac{\\mathrm{V}}{\\mathrm{m}}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Units and Measurement",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "With $L$ an inductance, $C$ a capacitance and $R$ a resistance, which of these has the dimensions of time?",
+    "options": [
+      "$RL$",
+      "$\\frac{L}{C}$",
+      "$LC$",
+      "$\\sqrt{LC}$"
+    ],
+    "answer": 3,
+    "explanation": "$\\frac{1}{\\sqrt{LC}}$ is an angular frequency, so $\\sqrt{LC}$ is a time, while $LC$ is time squared and $\\frac{L}{C}$ is resistance squared."
+  },
+  {
+    "subject": "physics",
+    "topic": "Units and Measurement",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The energy density $\\frac{1}{2}\\varepsilon_0E^2$ stored in an electric field has the same dimensions as",
+    "options": [
+      "power",
+      "pressure",
+      "force",
+      "energy"
+    ],
+    "answer": 1,
+    "explanation": "It is energy per unit volume, $\\frac{\\mathrm{ML^2T^{-2}}}{\\mathrm{L^3}} = \\mathrm{[ML^{-1}T^{-2}]}$, which is also force per unit area, that is pressure."
+  },
+  {
+    "subject": "physics",
+    "topic": "Units and Measurement",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A capacitor of 2.5 μF is charged to 12.0 V. Using $Q = CV$ and the rules for significant figures, the charge is best written as",
+    "options": [
+      "$3.000 \\times 10^{-5}$ C",
+      "$3.00 \\times 10^{-5}$ C",
+      "$3 \\times 10^{-5}$ C",
+      "$3.0 \\times 10^{-5}$ C"
+    ],
+    "answer": 3,
+    "explanation": "$Q = 2.5 \\times 10^{-6} \\times 12.0 = 3.0 \\times 10^{-5}$ C; a product keeps the fewest significant figures of its factors, here two (from 2.5)."
+  },
+  {
+    "subject": "physics",
+    "topic": "Units and Measurement",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In semiconductor physics the 'thermal voltage' is $\\frac{k_B T}{e}$, where $k_B$ is Boltzmann's constant, $T$ the temperature and $e$ the electronic charge. Its SI unit is",
+    "options": [
+      "volt",
+      "kelvin",
+      "joule",
+      "coulomb per kelvin"
+    ],
+    "answer": 0,
+    "explanation": "$k_BT$ is an energy in joules, and energy per unit charge, $\\frac{\\mathrm{J}}{\\mathrm{C}}$, is the volt."
+  },
+  {
+    "subject": "physics",
+    "topic": "Units and Measurement",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Wien's displacement law is $\\lambda_{max} T = b$. The dimensions of Wien's constant $b$ are",
+    "options": [
+      "$\\mathrm{[LK^{-1}]}$",
+      "$\\mathrm{[LK]}$",
+      "$\\mathrm{[MLK]}$",
+      "$\\mathrm{[L^{-1}K]}$"
+    ],
+    "answer": 1,
+    "explanation": "$b$ is a wavelength times a temperature, so its dimensions are $\\mathrm{[LK]}$ (unit m K)."
+  },
+  {
+    "subject": "physics",
+    "topic": "Units and Measurement",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $E$ is an electric field and $B$ a magnetic field, the ratio $\\frac{E}{B}$ has the unit of",
+    "options": [
+      "no unit, it is dimensionless",
+      "speed",
+      "time per metre",
+      "acceleration"
+    ],
+    "answer": 1,
+    "explanation": "Equating $qE$ and $qvB$ for a particle passing undeflected gives $\\frac{E}{B} = v$, so the ratio is in m/s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A charge of $+2$ μC moves with velocity $\\vec{v} = (3\\hat{i} + 4\\hat{j})$ m/s through a magnetic field $\\vec{B} = 0.5\\hat{k}$ T. The magnetic force on it is",
+    "options": [
+      "$(-4\\hat{i} + 3\\hat{j})$ μN",
+      "$(3\\hat{i} - 4\\hat{j})$ μN",
+      "$(4\\hat{i} + 3\\hat{j})$ μN",
+      "$(4\\hat{i} - 3\\hat{j})$ μN"
+    ],
+    "answer": 3,
+    "explanation": "$\\vec{v} \\times \\vec{B} = (3\\hat{i} + 4\\hat{j}) \\times 0.5\\hat{k} = -1.5\\hat{j} + 2\\hat{i}$, so $\\vec{F} = q\\vec{v} \\times \\vec{B} = 2 \\times 10^{-6}(2\\hat{i} - 1.5\\hat{j}) = (4\\hat{i} - 3\\hat{j})$ μN."
+  },
+  {
+    "subject": "physics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A charge of 5 μC is moved through a displacement $(0.3\\hat{i} - 0.2\\hat{j})$ m in a uniform electric field $\\vec{E} = (200\\hat{i} + 100\\hat{j})$ N/C. The work done by the field is",
+    "options": [
+      "$2 \\times 10^{-4}$ J",
+      "$4 \\times 10^{-4}$ J",
+      "$1 \\times 10^{-4}$ J",
+      "$3 \\times 10^{-4}$ J"
+    ],
+    "answer": 0,
+    "explanation": "$W = q\\vec{E} \\cdot \\vec{d} = 5 \\times 10^{-6}(200 \\times 0.3 - 100 \\times 0.2) = 5 \\times 10^{-6} \\times 40 = 2 \\times 10^{-4}$ J."
+  },
+  {
+    "subject": "physics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A flat coil has area vector $\\vec{A} = (2\\hat{i} + 3\\hat{k})\\ \\mathrm{m^2}$ in a magnetic field $\\vec{B} = (0.4\\hat{i} + 0.1\\hat{j} + 0.2\\hat{k})$ T. The magnetic flux through it is",
+    "options": [
+      "1.4 Wb",
+      "0.8 Wb",
+      "2.0 Wb",
+      "0.6 Wb"
+    ],
+    "answer": 0,
+    "explanation": "$\\Phi = \\vec{B} \\cdot \\vec{A} = 0.4 \\times 2 + 0.1 \\times 0 + 0.2 \\times 3 = 0.8 + 0.6 = 1.4$ Wb."
+  },
+  {
+    "subject": "physics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A current loop with magnetic moment $\\vec{m} = 2\\hat{k}\\ \\mathrm{A\\,m^2}$ is placed in a field $\\vec{B} = 0.3\\hat{i}$ T. The torque on the loop is",
+    "options": [
+      "$0.6\\hat{i}$ N m",
+      "$0.6\\hat{j}$ N m",
+      "$-0.6\\hat{j}$ N m",
+      "$0.6\\hat{k}$ N m"
+    ],
+    "answer": 1,
+    "explanation": "$\\vec{\\tau} = \\vec{m} \\times \\vec{B} = 2 \\times 0.3(\\hat{k} \\times \\hat{i}) = 0.6\\hat{j}$ N m."
+  },
+  {
+    "subject": "physics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "At a point, two charges each produce an electric field of 400 N/C, the two fields making an angle of 60° with each other. The resultant field there is about",
+    "options": [
+      "400 N/C",
+      "566 N/C",
+      "693 N/C",
+      "800 N/C"
+    ],
+    "answer": 2,
+    "explanation": "$E = \\sqrt{400^2 + 400^2 + 2 \\times 400^2\\cos 60^\\circ} = 400\\sqrt{3} \\approx 693$ N/C."
+  },
+  {
+    "subject": "physics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A point charge of 2 nC sits at the origin. Taking $\\frac{1}{4\\pi\\varepsilon_0} = 9 \\times 10^9\\ \\mathrm{N\\,m^2\\,C^{-2}}$, the electric field at the point (3 m, 4 m) in vector form is",
+    "options": [
+      "$(0.24\\hat{i} + 0.32\\hat{j})$ N/C",
+      "$(0.576\\hat{i} + 0.432\\hat{j})$ N/C",
+      "$(2.16\\hat{i} + 2.88\\hat{j})$ N/C",
+      "$(0.432\\hat{i} + 0.576\\hat{j})$ N/C"
+    ],
+    "answer": 3,
+    "explanation": "$E = \\frac{9 \\times 10^9 \\times 2 \\times 10^{-9}}{5^2} = 0.72$ N/C along the unit vector $\\frac{3\\hat{i} + 4\\hat{j}}{5}$, giving $(0.432\\hat{i} + 0.576\\hat{j})$ N/C."
+  },
+  {
+    "subject": "physics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A straight wire segment $\\vec{L} = (0.2\\hat{i} + 0.4\\hat{j})$ m carries 3 A in a uniform field $\\vec{B} = (0.5\\hat{i} + 1.0\\hat{j})$ T. The magnetic force on the segment is",
+    "options": [
+      "$0.3$ N along $-\\hat{k}$",
+      "$0.6$ N along $\\hat{k}$",
+      "$1.5$ N along $\\hat{k}$",
+      "zero"
+    ],
+    "answer": 3,
+    "explanation": "$\\vec{L} \\times \\vec{B} = (0.2 \\times 1.0 - 0.4 \\times 0.5)\\hat{k} = 0$, because the wire lies along the field; so $\\vec{F} = I\\vec{L} \\times \\vec{B} = 0$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A uniform electric field of 500 N/C points at 37° to the x-axis. A charge of 4 μC is moved 0.5 m along the x-axis. Taking $\\cos 37^\\circ = 0.8$, the work done by the field is",
+    "options": [
+      "$8 \\times 10^{-4}$ J",
+      "$1 \\times 10^{-3}$ J",
+      "$6 \\times 10^{-4}$ J",
+      "$1.6 \\times 10^{-3}$ J"
+    ],
+    "answer": 0,
+    "explanation": "Only the component along the motion does work: $W = qEd\\cos 37^\\circ = 4 \\times 10^{-6} \\times 500 \\times 0.5 \\times 0.8 = 8 \\times 10^{-4}$ J."
+  },
+  {
+    "subject": "physics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A triangular wire loop has two sides $\\vec{a} = 2\\hat{i}$ m and $\\vec{b} = (\\hat{i} + 3\\hat{j})$ m from one corner and lies in a uniform field $\\vec{B} = 0.2\\hat{k}$ T. The magnetic flux through the loop is",
+    "options": [
+      "0.3 Wb",
+      "1.2 Wb",
+      "0.4 Wb",
+      "0.6 Wb"
+    ],
+    "answer": 3,
+    "explanation": "$\\vec{a} \\times \\vec{b} = 6\\hat{k}$, so the triangle's area is $\\frac{1}{2} \\times 6 = 3\\ \\mathrm{m^2}$ normal to $\\hat{k}$, and $\\Phi = 0.2 \\times 3 = 0.6$ Wb."
+  },
+  {
+    "subject": "physics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "An electric dipole of moment $2 \\times 10^{-9}$ C m lies at 30° to a uniform field of $1 \\times 10^{4}$ N/C. The torque on it is",
+    "options": [
+      "$2 \\times 10^{-5}$ N m",
+      "$1 \\times 10^{-5}$ N m",
+      "$1.73 \\times 10^{-5}$ N m",
+      "$5 \\times 10^{-6}$ N m"
+    ],
+    "answer": 1,
+    "explanation": "$\\tau = |\\vec{p} \\times \\vec{E}| = pE\\sin 30^\\circ = 2 \\times 10^{-9} \\times 10^4 \\times 0.5 = 1 \\times 10^{-5}$ N m."
+  },
+  {
+    "subject": "physics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A 2 kg charged body on a smooth table feels an electric force of 6 N east and a magnetic force of 8 N north at the same instant. Its acceleration is",
+    "options": [
+      "$1\\ \\mathrm{m\\,s^{-2}}$",
+      "$10\\ \\mathrm{m\\,s^{-2}}$",
+      "$5\\ \\mathrm{m\\,s^{-2}}$",
+      "$7\\ \\mathrm{m\\,s^{-2}}$"
+    ],
+    "answer": 2,
+    "explanation": "The forces are at right angles, so the net force is $\\sqrt{6^2 + 8^2} = 10$ N and $a = \\frac{10}{2} = 5\\ \\mathrm{m\\,s^{-2}}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In a uniform field $\\vec{E} = (3\\hat{i} + 4\\hat{j})$ V/m, a charge of 2 μC is carried through the displacement $(4\\hat{i} - 3\\hat{j})$ m. The potential difference between its starting and finishing points is",
+    "options": [
+      "25 V",
+      "5 V",
+      "24 V",
+      "0 V"
+    ],
+    "answer": 3,
+    "explanation": "$\\Delta V = -\\vec{E} \\cdot \\vec{d} = -(12 - 12) = 0$; the displacement is perpendicular to the field, so both points lie on one equipotential surface."
+  },
+  {
+    "subject": "physics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A charged particle enters a uniform magnetic field at 4 × 10⁵ m/s, its velocity making 30° with the field. The component of its velocity that decides the radius of its helical path is",
+    "options": [
+      "$2 \\times 10^{5}$ m/s",
+      "$4 \\times 10^{5}$ m/s",
+      "$3.46 \\times 10^{5}$ m/s",
+      "$1 \\times 10^{5}$ m/s"
+    ],
+    "answer": 0,
+    "explanation": "Only the component perpendicular to $\\vec{B}$ makes the particle circle: $v\\sin 30^\\circ = 4 \\times 10^5 \\times 0.5 = 2 \\times 10^5$ m/s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A charge of 3 μC is held at position $\\vec{r} = (0.2\\hat{i} + 0.1\\hat{j})$ m from a pivot, in a uniform field $\\vec{E} = 1000\\hat{j}$ N/C. The torque of the electric force about the pivot is",
+    "options": [
+      "$6 \\times 10^{-4}\\hat{k}$ N m",
+      "$3 \\times 10^{-4}\\hat{k}$ N m",
+      "$-6 \\times 10^{-4}\\hat{k}$ N m",
+      "$6 \\times 10^{-4}\\hat{i}$ N m"
+    ],
+    "answer": 0,
+    "explanation": "$\\vec{F} = q\\vec{E} = 3 \\times 10^{-3}\\hat{j}$ N and $\\vec{\\tau} = \\vec{r} \\times \\vec{F} = 0.2 \\times 3 \\times 10^{-3}(\\hat{i} \\times \\hat{j}) = 6 \\times 10^{-4}\\hat{k}$ N m."
+  },
+  {
+    "subject": "physics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A particle carrying 2 μC moves with velocity $\\vec{v} = (300\\hat{i} - 200\\hat{j} + 100\\hat{k})$ m/s through a uniform electric field $\\vec{E} = (1000\\hat{i} + 500\\hat{j})$ N/C. The rate at which the field does work on it at that instant is",
+    "options": [
+      "0.6 W",
+      "0.4 W",
+      "0.2 W",
+      "0.8 W"
+    ],
+    "answer": 1,
+    "explanation": "Power is $\\vec{F} \\cdot \\vec{v} = q\\vec{E} \\cdot \\vec{v} = 2 \\times 10^{-6}(1000 \\times 300 - 500 \\times 200) = 2 \\times 10^{-6} \\times 2 \\times 10^5 = 0.4$ W."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinematics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "An electron starts from rest in a uniform electric field of 910 N/C. Taking $e = 1.6 \\times 10^{-19}$ C and $m = 9.1 \\times 10^{-31}$ kg, the time it takes to reach a speed of $3.2 \\times 10^{6}$ m/s is",
+    "options": [
+      "$5 \\times 10^{-9}$ s",
+      "$1 \\times 10^{-8}$ s",
+      "$2 \\times 10^{-6}$ s",
+      "$2 \\times 10^{-8}$ s"
+    ],
+    "answer": 3,
+    "explanation": "$a = \\frac{eE}{m} = \\frac{1.6 \\times 10^{-19} \\times 910}{9.1 \\times 10^{-31}} = 1.6 \\times 10^{14}\\ \\mathrm{m\\,s^{-2}}$, so $t = \\frac{v}{a} = \\frac{3.2 \\times 10^6}{1.6 \\times 10^{14}} = 2 \\times 10^{-8}$ s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinematics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A proton starts from rest and is pushed 2 cm by a uniform electric field of $5 \\times 10^{4}$ N/C. Taking $e = 1.6 \\times 10^{-19}$ C and $m_p = 1.67 \\times 10^{-27}$ kg, its final speed is about",
+    "options": [
+      "$4.4 \\times 10^{5}$ m/s",
+      "$1.9 \\times 10^{11}$ m/s",
+      "$3.1 \\times 10^{5}$ m/s",
+      "$6.2 \\times 10^{5}$ m/s"
+    ],
+    "answer": 0,
+    "explanation": "$a = \\frac{eE}{m_p}$ and $v^2 = 2as = \\frac{2eEs}{m_p} = \\frac{2 \\times 1.6 \\times 10^{-19} \\times 5 \\times 10^4 \\times 0.02}{1.67 \\times 10^{-27}} = 1.92 \\times 10^{11}$, so $v \\approx 4.4 \\times 10^5$ m/s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinematics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "An electron moving at $4 \\times 10^{6}$ m/s enters a region where a uniform electric field of 1000 N/C points along its motion. Taking $\\frac{e}{m} = 1.76 \\times 10^{11}\\ \\mathrm{C\\,kg^{-1}}$, the distance it travels before coming to rest is about",
+    "options": [
+      "9.1 cm",
+      "2.3 cm",
+      "0.45 cm",
+      "4.5 cm"
+    ],
+    "answer": 3,
+    "explanation": "The force on the electron is opposite to the field, so it slows at $a = 1.76 \\times 10^{11} \\times 1000 = 1.76 \\times 10^{14}\\ \\mathrm{m\\,s^{-2}}$; $s = \\frac{v^2}{2a} = \\frac{1.6 \\times 10^{13}}{3.52 \\times 10^{14}} \\approx 0.045$ m."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinematics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A planet has twice the mass and twice the radius of the earth, where $g = 10\\ \\mathrm{m\\,s^{-2}}$. A ball thrown straight up at 20 m/s on that planet rises to a height of",
+    "options": [
+      "20 m",
+      "10 m",
+      "40 m",
+      "80 m"
+    ],
+    "answer": 2,
+    "explanation": "$g' = \\frac{G(2M)}{(2R)^2} = \\frac{g}{2} = 5\\ \\mathrm{m\\,s^{-2}}$, so $h = \\frac{u^2}{2g'} = \\frac{400}{10} = 40$ m."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinematics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "An alpha particle from a radioactive source enters air at $1.5 \\times 10^{7}$ m/s and is brought to rest in 5 cm. Treating its slowing as uniform, the time it takes to stop is about",
+    "options": [
+      "$3.3 \\times 10^{-9}$ s",
+      "$3.0 \\times 10^{8}$ s",
+      "$6.7 \\times 10^{-9}$ s",
+      "$1.3 \\times 10^{-8}$ s"
+    ],
+    "answer": 2,
+    "explanation": "For uniform slowing the average speed is $\\frac{u}{2}$, so $t = \\frac{2s}{u} = \\frac{2 \\times 0.05}{1.5 \\times 10^7} \\approx 6.7 \\times 10^{-9}$ s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinematics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A copper wire of cross-section $1\\ \\mathrm{mm^2}$ carries 1.6 A. Copper has $8 \\times 10^{28}$ free electrons per cubic metre and $e = 1.6 \\times 10^{-19}$ C. Moving at the drift speed, an electron takes how long to travel 0.5 m along the wire?",
+    "options": [
+      "2000 s",
+      "$1.25 \\times 10^{-4}$ s",
+      "4000 s",
+      "40 s"
+    ],
+    "answer": 2,
+    "explanation": "$v_d = \\frac{I}{nAe} = \\frac{1.6}{8 \\times 10^{28} \\times 10^{-6} \\times 1.6 \\times 10^{-19}} = 1.25 \\times 10^{-4}$ m/s, so $t = \\frac{0.5}{1.25 \\times 10^{-4}} = 4000$ s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinematics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Just as displacement is the area under a velocity–time graph, charge is the area under a current–time graph. If a current rises steadily from 0 to 4 A in 5 s, the charge that passes is",
+    "options": [
+      "1.25 C",
+      "20 C",
+      "10 C",
+      "0.8 C"
+    ],
+    "answer": 2,
+    "explanation": "The area under the straight-line graph is a triangle: $\\frac{1}{2} \\times 5 \\times 4 = 10$ C."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinematics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A proton moving at $1 \\times 10^{6}$ m/s circles at right angles to a uniform magnetic field of 0.1 T. Taking $m_p = 1.67 \\times 10^{-27}$ kg and $e = 1.6 \\times 10^{-19}$ C, its centripetal acceleration is about",
+    "options": [
+      "$9.6 \\times 10^{6}\\ \\mathrm{m\\,s^{-2}}$",
+      "$9.6 \\times 10^{12}\\ \\mathrm{m\\,s^{-2}}$",
+      "$9.6 \\times 10^{18}\\ \\mathrm{m\\,s^{-2}}$",
+      "$1.0 \\times 10^{11}\\ \\mathrm{m\\,s^{-2}}$"
+    ],
+    "answer": 1,
+    "explanation": "The magnetic force $evB$ is the only force, so $a = \\frac{evB}{m_p} = \\frac{1.6 \\times 10^{-19} \\times 10^6 \\times 0.1}{1.67 \\times 10^{-27}} \\approx 9.6 \\times 10^{12}\\ \\mathrm{m\\,s^{-2}}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinematics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In the Bohr model, the electron in the first orbit of hydrogen moves at $2.2 \\times 10^{6}$ m/s on a radius of $0.53 \\times 10^{-10}$ m. Its centripetal acceleration is about",
+    "options": [
+      "$4.2 \\times 10^{16}\\ \\mathrm{m\\,s^{-2}}$",
+      "$9.1 \\times 10^{22}\\ \\mathrm{m\\,s^{-2}}$",
+      "$1.2 \\times 10^{-4}\\ \\mathrm{m\\,s^{-2}}$",
+      "$4.8 \\times 10^{12}\\ \\mathrm{m\\,s^{-2}}$"
+    ],
+    "answer": 1,
+    "explanation": "$a = \\frac{v^2}{r} = \\frac{(2.2 \\times 10^6)^2}{0.53 \\times 10^{-10}} = \\frac{4.84 \\times 10^{12}}{5.3 \\times 10^{-11}} \\approx 9.1 \\times 10^{22}\\ \\mathrm{m\\,s^{-2}}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinematics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A satellite circles just above the earth's surface. Taking $g = 10\\ \\mathrm{m\\,s^{-2}}$ and $R = 6.4 \\times 10^{6}$ m, its time for one orbit is about",
+    "options": [
+      "168 minutes",
+      "42 minutes",
+      "84 minutes",
+      "24 hours"
+    ],
+    "answer": 2,
+    "explanation": "Gravity supplies the centripetal force, so $v = \\sqrt{gR} = 8000$ m/s and $T = \\frac{2\\pi R}{v} = \\frac{2\\pi \\times 6.4 \\times 10^6}{8000} \\approx 5030\\ \\mathrm{s} \\approx 84$ min."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinematics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A 1000 kg car braking uniformly stops from 20 m/s in 40 m, all its kinetic energy turning into heat in the brakes. The average rate at which heat is produced is",
+    "options": [
+      "100 kW",
+      "5 kW",
+      "50 kW",
+      "25 kW"
+    ],
+    "answer": 2,
+    "explanation": "The stopping time is $t = \\frac{2s}{u} = \\frac{80}{20} = 4$ s and the heat is $\\frac{1}{2} \\times 1000 \\times 20^2 = 2 \\times 10^5$ J, so the power is $\\frac{2 \\times 10^5}{4} = 5 \\times 10^4$ W."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinematics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A particle moves in simple harmonic motion as $x = 0.1\\sin 5t$, with $x$ in metres and $t$ in seconds. Its speed when it is 0.06 m from the centre is",
+    "options": [
+      "0.3 m/s",
+      "0.4 m/s",
+      "0.5 m/s",
+      "0.08 m/s"
+    ],
+    "answer": 1,
+    "explanation": "$v = \\omega\\sqrt{A^2 - x^2} = 5\\sqrt{0.01 - 0.0036} = 5 \\times 0.08 = 0.4$ m/s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinematics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "An electron starting from rest is accelerated through a potential difference of 182 V and then drifts in a field-free tube. Taking $\\frac{e}{m} = 1.76 \\times 10^{11}\\ \\mathrm{C\\,kg^{-1}}$, it crosses 20 cm of the tube in about",
+    "options": [
+      "$3.1 \\times 10^{-15}$ s",
+      "$2.5 \\times 10^{-6}$ s",
+      "$2.5 \\times 10^{-8}$ s",
+      "$1.25 \\times 10^{-8}$ s"
+    ],
+    "answer": 2,
+    "explanation": "$v = \\sqrt{2\\frac{e}{m}V} = \\sqrt{2 \\times 1.76 \\times 10^{11} \\times 182} \\approx 8.0 \\times 10^6$ m/s, so $t = \\frac{0.2}{8.0 \\times 10^6} = 2.5 \\times 10^{-8}$ s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinematics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A laser pulse sent to a reflector on the Moon returns 2.56 s later. Taking the speed of light as $3 \\times 10^{8}$ m/s, the distance to the reflector is",
+    "options": [
+      "$7.68 \\times 10^{8}$ m",
+      "$1.17 \\times 10^{8}$ m",
+      "$3.84 \\times 10^{8}$ m",
+      "$1.92 \\times 10^{8}$ m"
+    ],
+    "answer": 2,
+    "explanation": "The light covers the distance twice, so $d = \\frac{3 \\times 10^8 \\times 2.56}{2} = 3.84 \\times 10^8$ m."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinematics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "At 300 K, a nitrogen molecule ($M = 28$ g/mol, $R = 8.31\\ \\mathrm{J\\,mol^{-1}\\,K^{-1}}$) moving at its rms speed without collisions would cross a 5.2 m wide room in about",
+    "options": [
+      "0.32 s",
+      "0.017 s",
+      "0.010 s",
+      "0.0058 s"
+    ],
+    "answer": 2,
+    "explanation": "$v_{rms} = \\sqrt{\\frac{3RT}{M}} = \\sqrt{\\frac{3 \\times 8.31 \\times 300}{0.028}} \\approx 517$ m/s, so $t = \\frac{5.2}{517} \\approx 0.010$ s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Projectile Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A small ball of mass 10 g carrying $+5$ μC is thrown at 10 m/s at 45° to the ground in a region with a uniform upward electric field of $1 \\times 10^{4}$ N/C. Taking $g = 10\\ \\mathrm{m\\,s^{-2}}$, its horizontal range is",
+    "options": [
+      "40 m",
+      "10 m",
+      "6.67 m",
+      "20 m"
+    ],
+    "answer": 3,
+    "explanation": "The upward electric force $qE = 0.05$ N cancels half the 0.1 N weight, so the effective acceleration is $5\\ \\mathrm{m\\,s^{-2}}$ and $R = \\frac{u^2\\sin 90^\\circ}{5} = \\frac{100}{5} = 20$ m."
+  },
+  {
+    "subject": "physics",
+    "topic": "Projectile Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A stone thrown at a certain speed and angle has a range of 30 m on the earth. On a planet of the same density but half the earth's radius, the same throw gives a range of",
+    "options": [
+      "120 m",
+      "60 m",
+      "30 m",
+      "15 m"
+    ],
+    "answer": 1,
+    "explanation": "$g = \\frac{4}{3}\\pi G\\rho R$, so half the radius gives half of $g$; since $R = \\frac{u^2\\sin 2\\theta}{g}$, the range doubles to 60 m."
+  },
+  {
+    "subject": "physics",
+    "topic": "Projectile Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "An electron enters a uniform electric field moving at right angles to the field lines. Inside the field its path is",
+    "options": [
+      "a circle",
+      "a straight line",
+      "a helix",
+      "a parabola"
+    ],
+    "answer": 3,
+    "explanation": "The electron has a constant acceleration along the field and a constant velocity across it, just like a horizontally thrown ball under gravity, so its path is a parabola."
+  },
+  {
+    "subject": "physics",
+    "topic": "Projectile Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A 0.5 kg ball is thrown at 20 m/s at 60° above the horizontal. Neglecting air resistance, its kinetic energy at the top of its path is",
+    "options": [
+      "0 J",
+      "75 J",
+      "25 J",
+      "100 J"
+    ],
+    "answer": 2,
+    "explanation": "At the top only the horizontal velocity remains, $20\\cos 60^\\circ = 10$ m/s, so $K = \\frac{1}{2} \\times 0.5 \\times 10^2 = 25$ J."
+  },
+  {
+    "subject": "physics",
+    "topic": "Projectile Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A stone tied to a string is whirled in a horizontal circle of radius 1.5 m at 4 rad/s, 1.8 m above level ground. If the string snaps, the stone lands at a horizontal distance from the point of release of (take $g = 10\\ \\mathrm{m\\,s^{-2}}$)",
+    "options": [
+      "6.0 m",
+      "1.8 m",
+      "2.4 m",
+      "3.6 m"
+    ],
+    "answer": 3,
+    "explanation": "It flies off along the tangent at $v = \\omega r = 4 \\times 1.5 = 6$ m/s and falls 1.8 m in $\\sqrt{\\frac{2 \\times 1.8}{10}} = 0.6$ s, travelling $6 \\times 0.6 = 3.6$ m horizontally."
+  },
+  {
+    "subject": "physics",
+    "topic": "Projectile Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A ball is projected at 20 m/s at 60° above the horizontal. Taking $g = 10\\ \\mathrm{m\\,s^{-2}}$, the radius of curvature of its path at the highest point is",
+    "options": [
+      "30 m",
+      "40 m",
+      "10 m",
+      "20 m"
+    ],
+    "answer": 2,
+    "explanation": "At the top the speed is $20\\cos 60^\\circ = 10$ m/s and gravity acts as the centripetal acceleration, so $r = \\frac{v^2}{g} = \\frac{100}{10} = 10$ m."
+  },
+  {
+    "subject": "physics",
+    "topic": "Projectile Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A shell fired from a gun would land 40 m away. At the highest point it bursts into two equal halves; one half moves straight back along the path and returns to the gun. Neglecting air resistance, the other half lands at a distance from the gun of",
+    "options": [
+      "120 m",
+      "100 m",
+      "80 m",
+      "60 m"
+    ],
+    "answer": 2,
+    "explanation": "Momentum along the horizontal is kept: $2mu_x = m(-u_x) + mv$, so $v = 3u_x$. The burst is at 20 m, and in the remaining half flight the piece moves $3 \\times 20 = 60$ m further, landing 80 m from the gun."
+  },
+  {
+    "subject": "physics",
+    "topic": "Projectile Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "An electron enters a region of uniform electric field at $2 \\times 10^{6}$ m/s at 45° to a plate, the field pushing it back towards that plate. Taking $\\frac{e}{m} = 1.76 \\times 10^{11}\\ \\mathrm{C\\,kg^{-1}}$ and $E = 1000$ N/C, it lands back on the plate at a distance from its entry point of about",
+    "options": [
+      "1.1 cm",
+      "0.57 cm",
+      "2.3 cm",
+      "4.5 cm"
+    ],
+    "answer": 2,
+    "explanation": "Its acceleration is $a = 1.76 \\times 10^{11} \\times 1000 = 1.76 \\times 10^{14}\\ \\mathrm{m\\,s^{-2}}$, so like a projectile $R = \\frac{v^2\\sin 90^\\circ}{a} = \\frac{4 \\times 10^{12}}{1.76 \\times 10^{14}} \\approx 0.023$ m."
+  },
+  {
+    "subject": "physics",
+    "topic": "Projectile Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two balls thrown with the same speed at different angles both have a range of 40 m. Taking $g = 10\\ \\mathrm{m\\,s^{-2}}$, the product of their times of flight is",
+    "options": [
+      "$2\\ \\mathrm{s^2}$",
+      "$8\\ \\mathrm{s^2}$",
+      "$16\\ \\mathrm{s^2}$",
+      "$4\\ \\mathrm{s^2}$"
+    ],
+    "answer": 1,
+    "explanation": "The angles are $\\theta$ and $90^\\circ - \\theta$, so $T_1T_2 = \\frac{2u\\sin\\theta}{g} \\cdot \\frac{2u\\cos\\theta}{g} = \\frac{2R}{g} = \\frac{80}{10} = 8\\ \\mathrm{s^2}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Projectile Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A 0.2 kg ball is thrown straight up at 20 m/s while a steady horizontal wind pushes it with a force of 0.5 N. Taking $g = 10\\ \\mathrm{m\\,s^{-2}}$, it lands at a horizontal distance from the thrower of",
+    "options": [
+      "10 m",
+      "40 m",
+      "5 m",
+      "20 m"
+    ],
+    "answer": 3,
+    "explanation": "The flight lasts $\\frac{2 \\times 20}{10} = 4$ s and the wind gives $a_x = \\frac{0.5}{0.2} = 2.5\\ \\mathrm{m\\,s^{-2}}$, so $x = \\frac{1}{2} \\times 2.5 \\times 4^2 = 20$ m."
+  },
+  {
+    "subject": "physics",
+    "topic": "Projectile Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A passenger in a train moving steadily at 15 m/s throws a ball straight up at 10 m/s and catches it again. Taking $g = 10\\ \\mathrm{m\\,s^{-2}}$, the horizontal distance the ball moves over the ground while in the air is",
+    "options": [
+      "30 m",
+      "0 m",
+      "60 m",
+      "15 m"
+    ],
+    "answer": 0,
+    "explanation": "The ball is in the air for $\\frac{2 \\times 10}{10} = 2$ s and keeps the train's horizontal velocity, so it travels $15 \\times 2 = 30$ m over the ground (and lands back in the hand)."
+  },
+  {
+    "subject": "physics",
+    "topic": "Projectile Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A body is projected at 30° above the horizontal. Neglecting air resistance, what fraction of its initial kinetic energy has turned into potential energy at the highest point?",
+    "options": [
+      "87%",
+      "50%",
+      "25%",
+      "75%"
+    ],
+    "answer": 2,
+    "explanation": "At the top the vertical part of the velocity is lost, so the potential energy gained is $\\frac{\\frac{1}{2}m(u\\sin 30^\\circ)^2}{\\frac{1}{2}mu^2} = \\sin^2 30^\\circ = 0.25$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Projectile Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In a lift accelerating upward at $2\\ \\mathrm{m\\,s^{-2}}$, a ball is thrown at 12 m/s at 45° to the floor, both measured relative to the lift. Taking $g = 10\\ \\mathrm{m\\,s^{-2}}$, its range on the floor is",
+    "options": [
+      "14.4 m",
+      "7.2 m",
+      "18 m",
+      "12 m"
+    ],
+    "answer": 3,
+    "explanation": "In the lift's frame the effective gravity is $g + a = 12\\ \\mathrm{m\\,s^{-2}}$, so $R = \\frac{u^2\\sin 90^\\circ}{12} = \\frac{144}{12} = 12$ m."
+  },
+  {
+    "subject": "physics",
+    "topic": "Projectile Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Water flows at 0.4 L/s through a hose fitted with a nozzle of cross-section $0.5\\ \\mathrm{cm^2}$. If the nozzle is held at ground level at 45°, the water lands at a distance of (take $g = 10\\ \\mathrm{m\\,s^{-2}}$)",
+    "options": [
+      "3.2 m",
+      "12.8 m",
+      "6.4 m",
+      "0.4 m"
+    ],
+    "answer": 2,
+    "explanation": "By continuity $v = \\frac{Q}{A} = \\frac{4 \\times 10^{-4}}{5 \\times 10^{-5}} = 8$ m/s, so $R = \\frac{v^2\\sin 90^\\circ}{g} = \\frac{64}{10} = 6.4$ m."
+  },
+  {
+    "subject": "physics",
+    "topic": "Projectile Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A spring of force constant 160 N/m launches a 0.1 kg ball horizontally off a table 1.25 m high, and the ball lands 2 m from the table's edge. Taking $g = 10\\ \\mathrm{m\\,s^{-2}}$ and ignoring friction, the spring had been compressed by",
+    "options": [
+      "1 cm",
+      "20 cm",
+      "10 cm",
+      "5 cm"
+    ],
+    "answer": 2,
+    "explanation": "The fall takes $\\sqrt{\\frac{2 \\times 1.25}{10}} = 0.5$ s, so the launch speed is $\\frac{2}{0.5} = 4$ m/s; then $\\frac{1}{2}kx^2 = \\frac{1}{2}mv^2$ gives $x = 4\\sqrt{\\frac{0.1}{160}} = 0.1$ m."
+  },
+  {
+    "subject": "physics",
+    "topic": "Laws of Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A charged pith ball of mass 2 g hangs from a silk thread in a uniform horizontal electric field of $1 \\times 10^{4}$ N/C. In equilibrium the thread makes 45° with the vertical. Taking $g = 10\\ \\mathrm{m\\,s^{-2}}$, the charge on the ball is",
+    "options": [
+      "2 μC",
+      "2.8 μC",
+      "20 μC",
+      "0.2 μC"
+    ],
+    "answer": 0,
+    "explanation": "Balancing forces, $\\tan 45^\\circ = \\frac{qE}{mg}$, so $q = \\frac{mg}{E} = \\frac{0.002 \\times 10}{10^4} = 2 \\times 10^{-6}$ C."
+  },
+  {
+    "subject": "physics",
+    "topic": "Laws of Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "An oil drop of mass $3.2 \\times 10^{-15}$ kg carrying two electronic charges stays at rest between two horizontal plates. Taking $g = 10\\ \\mathrm{m\\,s^{-2}}$ and $e = 1.6 \\times 10^{-19}$ C, the electric field between the plates is",
+    "options": [
+      "$2 \\times 10^{5}$ N/C",
+      "$5 \\times 10^{4}$ N/C",
+      "$1 \\times 10^{5}$ N/C",
+      "$1 \\times 10^{4}$ N/C"
+    ],
+    "answer": 2,
+    "explanation": "For balance $qE = mg$, so $E = \\frac{3.2 \\times 10^{-15} \\times 10}{2 \\times 1.6 \\times 10^{-19}} = 1 \\times 10^{5}$ N/C."
+  },
+  {
+    "subject": "physics",
+    "topic": "Laws of Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A charged dust particle floats at rest between two horizontal plates. The voltage across the plates is suddenly raised to 1.5 times its value. Taking $g = 10\\ \\mathrm{m\\,s^{-2}}$, the particle's acceleration just afterwards is",
+    "options": [
+      "$5\\ \\mathrm{m\\,s^{-2}}$ upward",
+      "$10\\ \\mathrm{m\\,s^{-2}}$ upward",
+      "$15\\ \\mathrm{m\\,s^{-2}}$ upward",
+      "$5\\ \\mathrm{m\\,s^{-2}}$ downward"
+    ],
+    "answer": 0,
+    "explanation": "The electric force was $mg$ and becomes $1.5mg$ upward, so the net upward force is $0.5mg$ and $a = 0.5g = 5\\ \\mathrm{m\\,s^{-2}}$ upward."
+  },
+  {
+    "subject": "physics",
+    "topic": "Laws of Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A horizontal wire with 0.05 kg of mass per metre lies at right angles to a horizontal magnetic field of 0.5 T. Taking $g = 10\\ \\mathrm{m\\,s^{-2}}$, the current that lets the magnetic force hold the wire up against gravity is",
+    "options": [
+      "1 A",
+      "10 A",
+      "0.1 A",
+      "0.25 A"
+    ],
+    "answer": 0,
+    "explanation": "Per metre, $BIL = mg$ gives $I = \\frac{(m/L)g}{B} = \\frac{0.05 \\times 10}{0.5} = 1$ A."
+  },
+  {
+    "subject": "physics",
+    "topic": "Laws of Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Gas molecules of mass $5 \\times 10^{-26}$ kg strike a wall at right angles at 500 m/s and bounce back elastically. If $1 \\times 10^{24}$ molecules hit each square metre every second, the pressure on the wall is",
+    "options": [
+      "100 Pa",
+      "50 Pa",
+      "0.05 Pa",
+      "25 Pa"
+    ],
+    "answer": 1,
+    "explanation": "Each molecule's momentum changes by $2mv = 5 \\times 10^{-23}$ kg m/s, and force per area is this times the rate of hits: $5 \\times 10^{-23} \\times 10^{24} = 50$ Pa."
+  },
+  {
+    "subject": "physics",
+    "topic": "Laws of Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A horizontal water jet of cross-section $2\\ \\mathrm{cm^2}$ hits a wall at 10 m/s and comes to rest without splashing back. Taking the density of water as $1000\\ \\mathrm{kg\\,m^{-3}}$, the force on the wall is",
+    "options": [
+      "20 N",
+      "200 N",
+      "40 N",
+      "2 N"
+    ],
+    "answer": 0,
+    "explanation": "Mass hits the wall at $\\rho Av = 1000 \\times 2 \\times 10^{-4} \\times 10 = 2$ kg/s, each kilogram losing 10 m/s, so $F = \\rho Av^2 = 20$ N."
+  },
+  {
+    "subject": "physics",
+    "topic": "Laws of Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A simple pendulum with a period of 2 s on level ground is hung inside a van that accelerates horizontally at $7.5\\ \\mathrm{m\\,s^{-2}}$. Taking $g = 10\\ \\mathrm{m\\,s^{-2}}$, its period of small swings inside the van is about",
+    "options": [
+      "2.00 s",
+      "1.79 s",
+      "1.60 s",
+      "2.24 s"
+    ],
+    "answer": 1,
+    "explanation": "In the van's frame the effective gravity is $\\sqrt{10^2 + 7.5^2} = 12.5\\ \\mathrm{m\\,s^{-2}}$, so $T' = 2\\sqrt{\\frac{10}{12.5}} \\approx 1.79$ s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Laws of Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A 2 kg ball of density $500\\ \\mathrm{kg\\,m^{-3}}$ is held completely under water by a string tied to the bottom of a tank. Taking $g = 10\\ \\mathrm{m\\,s^{-2}}$ and ignoring drag, the ball's acceleration just after the string is cut is",
+    "options": [
+      "$10\\ \\mathrm{m\\,s^{-2}}$ upward",
+      "$10\\ \\mathrm{m\\,s^{-2}}$ downward",
+      "$5\\ \\mathrm{m\\,s^{-2}}$ upward",
+      "$20\\ \\mathrm{m\\,s^{-2}}$ upward"
+    ],
+    "answer": 0,
+    "explanation": "Its volume is $\\frac{2}{500} = 0.004\\ \\mathrm{m^3}$, so the buoyant force is $1000 \\times 0.004 \\times 10 = 40$ N against a weight of 20 N; $a = \\frac{40 - 20}{2} = 10\\ \\mathrm{m\\,s^{-2}}$ upward."
+  },
+  {
+    "subject": "physics",
+    "topic": "Laws of Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A uranium-238 nucleus at rest emits an alpha particle at $1.5 \\times 10^{7}$ m/s, leaving a thorium-234 nucleus. Taking masses in proportion to mass numbers, the recoil speed of the thorium nucleus is about",
+    "options": [
+      "$2.6 \\times 10^{5}$ m/s",
+      "$8.8 \\times 10^{8}$ m/s",
+      "$1.5 \\times 10^{7}$ m/s",
+      "$6.4 \\times 10^{4}$ m/s"
+    ],
+    "answer": 0,
+    "explanation": "Momentum stays zero, so $234\\,v = 4 \\times 1.5 \\times 10^7$ and $v = \\frac{6 \\times 10^7}{234} \\approx 2.6 \\times 10^5$ m/s, opposite to the alpha particle."
+  },
+  {
+    "subject": "physics",
+    "topic": "Laws of Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A 3 W laser beam falls normally on a black surface that absorbs it completely. Taking the speed of light as $3 \\times 10^{8}$ m/s, the force the beam exerts on the surface is",
+    "options": [
+      "$1 \\times 10^{-8}$ N",
+      "$1 \\times 10^{-6}$ N",
+      "$9 \\times 10^{8}$ N",
+      "$2 \\times 10^{-8}$ N"
+    ],
+    "answer": 0,
+    "explanation": "The beam carries momentum at the rate $\\frac{P}{c}$, all of which is absorbed, so $F = \\frac{3}{3 \\times 10^8} = 1 \\times 10^{-8}$ N."
+  },
+  {
+    "subject": "physics",
+    "topic": "Laws of Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A 10 g bullet moving at 400 m/s embeds itself in a 1.99 kg block resting on a smooth floor. The heat produced in the collision is",
+    "options": [
+      "796 J",
+      "800 J",
+      "400 J",
+      "4 J"
+    ],
+    "answer": 0,
+    "explanation": "Momentum gives the common speed $\\frac{0.01 \\times 400}{2} = 2$ m/s, so the kinetic energy falls from 800 J to $\\frac{1}{2} \\times 2 \\times 2^2 = 4$ J, and 796 J becomes heat."
+  },
+  {
+    "subject": "physics",
+    "topic": "Laws of Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Masses of 3 kg and 2 kg hang from the ends of a steel wire, 1 m long on each side and of cross-section $1\\ \\mathrm{mm^2}$, passing over a light frictionless pulley. Taking $g = 10\\ \\mathrm{m\\,s^{-2}}$ and $Y = 2 \\times 10^{11}$ Pa, while the masses move each 1 m length of wire is stretched by",
+    "options": [
+      "0.10 mm",
+      "0.12 mm",
+      "0.25 mm",
+      "0.15 mm"
+    ],
+    "answer": 1,
+    "explanation": "$a = \\frac{(3 - 2)10}{5} = 2\\ \\mathrm{m\\,s^{-2}}$ and $T = 2(10 + 2) = 24$ N, so $\\Delta l = \\frac{TL}{AY} = \\frac{24 \\times 1}{10^{-6} \\times 2 \\times 10^{11}} = 1.2 \\times 10^{-4}$ m."
+  },
+  {
+    "subject": "physics",
+    "topic": "Laws of Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Charges of 4 μC and 1 μC are held 10 cm apart. Compared with the force the 1 μC charge exerts on the 4 μC charge, the force the 4 μC charge exerts on the 1 μC charge is",
+    "options": [
+      "equal in size and opposite in direction",
+      "4 times as large",
+      "one quarter as large",
+      "16 times as large"
+    ],
+    "answer": 0,
+    "explanation": "By Newton's third law (and Coulomb's law, where $F \\propto q_1q_2$ for both), the two forces form an action–reaction pair: equal and opposite."
+  },
+  {
+    "subject": "physics",
+    "topic": "Laws of Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two small charged blocks, 2 μC on a 10 g block and 3 μC on a 30 g block, are released 30 cm apart on a smooth table. Taking $\\frac{1}{4\\pi\\varepsilon_0} = 9 \\times 10^9\\ \\mathrm{N\\,m^2\\,C^{-2}}$, the initial acceleration of the heavier block is",
+    "options": [
+      "$60\\ \\mathrm{m\\,s^{-2}}$",
+      "$15\\ \\mathrm{m\\,s^{-2}}$",
+      "$0.6\\ \\mathrm{m\\,s^{-2}}$",
+      "$20\\ \\mathrm{m\\,s^{-2}}$"
+    ],
+    "answer": 3,
+    "explanation": "$F = \\frac{9 \\times 10^9 \\times 2 \\times 10^{-6} \\times 3 \\times 10^{-6}}{0.3^2} = 0.6$ N acts on each block, so the 30 g block has $a = \\frac{0.6}{0.03} = 20\\ \\mathrm{m\\,s^{-2}}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Laws of Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A 500 kg rocket standing vertically ejects exhaust gas at 5 kg/s with a speed of 2000 m/s relative to it. Taking $g = 10\\ \\mathrm{m\\,s^{-2}}$, its initial upward acceleration is",
+    "options": [
+      "$30\\ \\mathrm{m\\,s^{-2}}$",
+      "$2\\ \\mathrm{m\\,s^{-2}}$",
+      "$10\\ \\mathrm{m\\,s^{-2}}$",
+      "$20\\ \\mathrm{m\\,s^{-2}}$"
+    ],
+    "answer": 2,
+    "explanation": "Thrust $= u\\frac{dm}{dt} = 2000 \\times 5 = 10^4$ N, and $a = \\frac{10^4 - 500 \\times 10}{500} = 10\\ \\mathrm{m\\,s^{-2}}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Friction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A 0.5 kg copper block sliding at 6 m/s on a rough floor comes to rest. If all the heat from friction stays in the block (specific heat 400 J/kg K), its temperature rises by",
+    "options": [
+      "0.09 K",
+      "0.45 K",
+      "0.0225 K",
+      "0.045 K"
+    ],
+    "answer": 3,
+    "explanation": "The heat is the lost kinetic energy $\\frac{1}{2} \\times 0.5 \\times 6^2 = 9$ J, so $\\Delta T = \\frac{9}{0.5 \\times 400} = 0.045$ K."
+  },
+  {
+    "subject": "physics",
+    "topic": "Friction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A 0.2 kg metal rod 0.5 m long lies across two horizontal rails in a vertical magnetic field of 0.4 T. The coefficient of static friction is 0.2. Taking $g = 10\\ \\mathrm{m\\,s^{-2}}$, the least current through the rod that makes it start to slide is",
+    "options": [
+      "0.4 A",
+      "1 A",
+      "2 A",
+      "5 A"
+    ],
+    "answer": 2,
+    "explanation": "Sliding starts when $BIL = \\mu mg$, so $I = \\frac{0.2 \\times 0.2 \\times 10}{0.4 \\times 0.5} = 2$ A."
+  },
+  {
+    "subject": "physics",
+    "topic": "Friction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A 1 kg block carrying 50 μC rests on a rough horizontal floor ($\\mu_k = 0.5$) when a horizontal electric field of $2 \\times 10^{5}$ N/C is switched on. Taking $g = 10\\ \\mathrm{m\\,s^{-2}}$, its acceleration once it is sliding is",
+    "options": [
+      "$10\\ \\mathrm{m\\,s^{-2}}$",
+      "$5\\ \\mathrm{m\\,s^{-2}}$",
+      "$15\\ \\mathrm{m\\,s^{-2}}$",
+      "$2.5\\ \\mathrm{m\\,s^{-2}}$"
+    ],
+    "answer": 1,
+    "explanation": "The electric force is $qE = 50 \\times 10^{-6} \\times 2 \\times 10^5 = 10$ N and friction is $0.5 \\times 10 = 5$ N, so $a = \\frac{10 - 5}{1} = 5\\ \\mathrm{m\\,s^{-2}}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Friction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A 0.5 kg block carrying $+20$ μC rests on a rough horizontal floor ($\\mu_s = 0.4$) in a uniform downward electric field of $1 \\times 10^{5}$ N/C. Taking $g = 10\\ \\mathrm{m\\,s^{-2}}$, the least horizontal force that will start it moving is",
+    "options": [
+      "0.8 N",
+      "2.8 N",
+      "2.0 N",
+      "1.2 N"
+    ],
+    "answer": 1,
+    "explanation": "The field pushes the block down with $qE = 2$ N, so the normal force is $5 + 2 = 7$ N and the limiting friction is $0.4 \\times 7 = 2.8$ N."
+  },
+  {
+    "subject": "physics",
+    "topic": "Friction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "An electric winch drags a 50 kg crate across a floor ($\\mu_k = 0.3$) at a steady 2 m/s. The winch motor runs on 220 V and draws 2 A. Taking $g = 10\\ \\mathrm{m\\,s^{-2}}$, the efficiency of the winch is about",
+    "options": [
+      "88%",
+      "68%",
+      "14%",
+      "34%"
+    ],
+    "answer": 1,
+    "explanation": "The pull equals friction, $0.3 \\times 500 = 150$ N, so the useful power is $150 \\times 2 = 300$ W against an input of $220 \\times 2 = 440$ W: $\\frac{300}{440} \\approx 68\\%$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Friction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A coin is placed 10 cm from the centre of a horizontal turntable, and the coefficient of static friction is 0.4. Taking $g = 10\\ \\mathrm{m\\,s^{-2}}$, the highest rate at which the turntable can spin without the coin slipping is about",
+    "options": [
+      "60 rev/min",
+      "380 rev/min",
+      "6 rev/min",
+      "19 rev/min"
+    ],
+    "answer": 0,
+    "explanation": "Friction gives the centripetal force: $\\mu mg = m\\omega^2 r$, so $\\omega = \\sqrt{\\frac{0.4 \\times 10}{0.1}} \\approx 6.3$ rad/s, which is $\\frac{6.3 \\times 60}{2\\pi} \\approx 60$ rev/min."
+  },
+  {
+    "subject": "physics",
+    "topic": "Friction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A plate of area $0.1\\ \\mathrm{m^2}$ slides at 0.2 m/s over a flat surface on an oil film 1 mm thick. If the viscosity of the oil is 0.5 Pa s, the force needed to keep it moving steadily is",
+    "options": [
+      "0.01 N",
+      "10 N",
+      "1 N",
+      "100 N"
+    ],
+    "answer": 1,
+    "explanation": "Viscous drag is $F = \\eta A\\frac{v}{d} = 0.5 \\times 0.1 \\times \\frac{0.2}{10^{-3}} = 10$ N."
+  },
+  {
+    "subject": "physics",
+    "topic": "Friction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A 2 kg block slides 4 m down a rough plane inclined at 30° at constant speed. Taking $g = 10\\ \\mathrm{m\\,s^{-2}}$, the heat produced by friction is",
+    "options": [
+      "80 J",
+      "20 J",
+      "40 J",
+      "69 J"
+    ],
+    "answer": 2,
+    "explanation": "At constant speed the kinetic energy does not change, so all the lost potential energy becomes heat: $mgh = 2 \\times 10 \\times 4\\sin 30^\\circ = 40$ J."
+  },
+  {
+    "subject": "physics",
+    "topic": "Friction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A block rests on a horizontal platform that oscillates to and fro horizontally in simple harmonic motion with amplitude 1 cm. If the coefficient of static friction is 0.4 and $g = 10\\ \\mathrm{m\\,s^{-2}}$, the highest frequency at which the block does not slip is about",
+    "options": [
+      "3.2 Hz",
+      "1.0 Hz",
+      "20 Hz",
+      "6.4 Hz"
+    ],
+    "answer": 0,
+    "explanation": "Friction must supply the largest acceleration $\\omega^2 A$, so $\\omega^2 \\times 0.01 \\le 0.4 \\times 10$, giving $\\omega = 20$ rad/s and $f = \\frac{20}{2\\pi} \\approx 3.2$ Hz."
+  },
+  {
+    "subject": "physics",
+    "topic": "Friction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A 50 g fridge magnet sticks to the vertical steel door of a refrigerator, with a coefficient of static friction of 0.25 between them. Taking $g = 10\\ \\mathrm{m\\,s^{-2}}$, the least magnetic attraction that keeps it from sliding down is",
+    "options": [
+      "0.125 N",
+      "0.2 N",
+      "0.5 N",
+      "2 N"
+    ],
+    "answer": 3,
+    "explanation": "The magnetic pull is the normal force, so $\\mu F \\ge mg$ gives $F \\ge \\frac{0.05 \\times 10}{0.25} = 2$ N."
+  },
+  {
+    "subject": "physics",
+    "topic": "Friction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "When a glass rod is rubbed with silk, the rod becomes positively charged because",
+    "options": [
+      "protons pass from the silk to the glass",
+      "friction creates new positive charges",
+      "electrons pass from the silk to the glass",
+      "electrons pass from the glass to the silk"
+    ],
+    "answer": 3,
+    "explanation": "Rubbing only moves charge from one body to the other; the glass loses electrons to the silk and is left with a net positive charge."
+  },
+  {
+    "subject": "physics",
+    "topic": "Friction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A block just begins to slide when a rough plane is tilted to 25° on the earth. If the same block and plane are taken to the Moon, where gravity is about one sixth as strong, the block will begin to slide at",
+    "options": [
+      "about 70°",
+      "about 41°",
+      "about 4°",
+      "25°"
+    ],
+    "answer": 3,
+    "explanation": "Sliding starts when $mg\\sin\\theta = \\mu mg\\cos\\theta$, that is $\\tan\\theta = \\mu$, which does not depend on $g$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Friction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "At the level of atoms, the force of friction between two touching surfaces is mainly due to",
+    "options": [
+      "electromagnetic forces between the atoms of the surfaces",
+      "gravitational attraction between the surfaces",
+      "nuclear forces between the surface nuclei",
+      "the weak nuclear force"
+    ],
+    "answer": 0,
+    "explanation": "Friction comes from electrical attractions and repulsions between the atoms and molecules at the points of contact, which are electromagnetic in origin."
+  },
+  {
+    "subject": "physics",
+    "topic": "Friction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A 0.4 kg rod of length 0.5 m is pulled at a steady 2 m/s along rough horizontal rails ($\\mu_k = 0.1$) in a vertical magnetic field of 1 T. The rails are joined by a 0.5 Ω resistor and have no other resistance. Taking $g = 10\\ \\mathrm{m\\,s^{-2}}$, the pulling force needed is",
+    "options": [
+      "0.6 N",
+      "1.4 N",
+      "0.4 N",
+      "1.0 N"
+    ],
+    "answer": 1,
+    "explanation": "The induced current is $\\frac{BLv}{R} = \\frac{1 \\times 0.5 \\times 2}{0.5} = 2$ A, giving a magnetic drag $BIL = 1$ N, and friction is $0.1 \\times 4 = 0.4$ N, so the pull is 1.4 N."
+  },
+  {
+    "subject": "physics",
+    "topic": "Friction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A 2 kg box is gently placed on a conveyor belt that keeps moving at 3 m/s, and it slips until friction brings it up to the belt's speed. The total energy the belt's motor supplies during the slipping is",
+    "options": [
+      "9 J",
+      "36 J",
+      "4.5 J",
+      "18 J"
+    ],
+    "answer": 3,
+    "explanation": "While friction $f$ speeds the box up over distance $s$, the belt moves $2s$; the box gains $\\frac{1}{2} \\times 2 \\times 3^2 = 9$ J and an equal 9 J becomes heat, so the motor supplies 18 J."
+  }
+]

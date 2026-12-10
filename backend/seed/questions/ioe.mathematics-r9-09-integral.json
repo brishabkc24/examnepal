@@ -1,0 +1,1442 @@
+[
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A scooter moves in a straight line with velocity $v(t) = 3t^2 + 2t$ m/s. How far does it travel between $t = 0$ and $t = 3$ s?",
+    "options": [
+      "27 m",
+      "33 m",
+      "54 m",
+      "36 m"
+    ],
+    "answer": 3,
+    "explanation": "Distance $= \\int_0^3 (3t^2 + 2t)\\,dt = \\left[t^3 + t^2\\right]_0^3 = 27 + 9 = 36$ m."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Water runs into a village storage tank at the rate $r(t) = 40 - 2t$ litres per minute. How much water enters during the first 10 minutes?",
+    "options": [
+      "380 litres",
+      "200 litres",
+      "300 litres",
+      "400 litres"
+    ],
+    "answer": 2,
+    "explanation": "Volume $= \\int_0^{10} (40 - 2t)\\,dt = \\left[40t - t^2\\right]_0^{10} = 400 - 100 = 300$ litres."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A spring of stiffness $200$ N/m is already stretched $0.1$ m beyond its natural length. The work needed to stretch it further, to $0.3$ m beyond natural length, is",
+    "options": [
+      "16 J",
+      "8 J",
+      "4 J",
+      "9 J"
+    ],
+    "answer": 1,
+    "explanation": "$W = \\int_{0.1}^{0.3} 200x\\,dx = 100\\left(0.3^2 - 0.1^2\\right) = 100 \\times 0.08 = 8$ J."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The marginal cost of making cement blocks is $MC = 50 + 0.4x$ rupees per block, where $x$ blocks are already made. By how much does the total cost rise when output goes from 100 to 200 blocks?",
+    "options": [
+      "Rs. 17000",
+      "Rs. 13000",
+      "Rs. 6000",
+      "Rs. 11000"
+    ],
+    "answer": 3,
+    "explanation": "Increase $= \\int_{100}^{200} (50 + 0.4x)\\,dx = 50(100) + 0.2\\left(200^2 - 100^2\\right) = 5000 + 6000 = $ Rs. 11000."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The temperature in a greenhouse $t$ hours after 6 a.m. is $T(t) = 20 + 6\\sin\\frac{\\pi t}{12}$ degrees Celsius. Its average value over $0 \\le t \\le 12$ is",
+    "options": [
+      "$20 + \\frac{12}{\\pi}$ °C",
+      "$20 + \\frac{24}{\\pi}$ °C",
+      "$20 + \\frac{6}{\\pi}$ °C",
+      "$26$ °C"
+    ],
+    "answer": 0,
+    "explanation": "Average $= \\frac{1}{12}\\int_0^{12} T\\,dt = 20 + \\frac{6}{12}\\cdot\\frac{12}{\\pi}\\left[-\\cos\\frac{\\pi t}{12}\\right]_0^{12} = 20 + \\frac{6}{\\pi}\\cdot 2 = 20 + \\frac{12}{\\pi}$ °C."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A metal rod lies along $0 \\le x \\le 2$ m and its density is $\\lambda(x) = 1 + x$ kg/m. How far from the end $x = 0$ is its centre of mass?",
+    "options": [
+      "$\\frac{7}{6}$ m",
+      "$1$ m",
+      "$\\frac{14}{3}$ m",
+      "$\\frac{4}{3}$ m"
+    ],
+    "answer": 0,
+    "explanation": "Mass $= \\int_0^2 (1 + x)\\,dx = 4$ kg and moment $= \\int_0^2 x(1 + x)\\,dx = 2 + \\frac{8}{3} = \\frac{14}{3}$. Centre of mass $= \\frac{14/3}{4} = \\frac{7}{6}$ m."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A gas expands at constant temperature so that $pV = 600$ J throughout. The work done by the gas as its volume grows from $0.002$ m³ to $0.006$ m³ is $\\int p\\,dV$, which equals",
+    "options": [
+      "$600\\ln 2$ J",
+      "$2400$ J",
+      "$300\\ln 3$ J",
+      "$600\\ln 3$ J"
+    ],
+    "answer": 3,
+    "explanation": "$W = \\int_{0.002}^{0.006} \\frac{600}{V}\\,dV = 600\\ln\\frac{0.006}{0.002} = 600\\ln 3$ J (about 659 J)."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A lift starts from rest and its acceleration is $a(t) = 6t$ m/s² for the first few seconds. Its velocity at $t = 4$ s is",
+    "options": [
+      "96 m/s",
+      "48 m/s",
+      "64 m/s",
+      "24 m/s"
+    ],
+    "answer": 1,
+    "explanation": "$v(t) = \\int_0^t 6s\\,ds = 3t^2$, so $v(4) = 3 \\times 16 = 48$ m/s."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A robot arm slides along a rail with velocity $v(t) = t^2 - 4t + 3$ m/s. Over $0 \\le t \\le 3$ s, the total distance it covers (not its displacement) is",
+    "options": [
+      "$0$ m",
+      "$\\frac{8}{3}$ m",
+      "$4$ m",
+      "$\\frac{4}{3}$ m"
+    ],
+    "answer": 1,
+    "explanation": "$v$ changes sign at $t = 1$. $\\int_0^1 v\\,dt = \\frac{4}{3}$ and $\\int_1^3 v\\,dt = -\\frac{4}{3}$, so the distance is $\\frac{4}{3} + \\frac{4}{3} = \\frac{8}{3}$ m while the displacement is 0."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A bacterial culture grows at the rate $500e^{0.2t}$ cells per hour. How many cells are added during the first 5 hours?",
+    "options": [
+      "$100(e - 1)$",
+      "$500(e - 1)$",
+      "$2500e$",
+      "$2500(e - 1)$"
+    ],
+    "answer": 3,
+    "explanation": "Increase $= \\int_0^5 500e^{0.2t}\\,dt = \\frac{500}{0.2}\\left(e^{1} - 1\\right) = 2500(e - 1) \\approx 4296$ cells."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The current in a wire is $i(t) = 4\\cos(50t)$ ampere. The charge that flows through it from $t = 0$ to $t = \\frac{\\pi}{100}$ s is",
+    "options": [
+      "0.08 C",
+      "2 C",
+      "0.16 C",
+      "0.04 C"
+    ],
+    "answer": 0,
+    "explanation": "$q = \\int_0^{\\pi/100} 4\\cos 50t\\,dt = \\frac{4}{50}\\sin\\frac{\\pi}{2} = 0.08$ C."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A shop's marginal revenue from selling handmade bags is $MR = 120 - 2x$ rupees, where $x$ is the number sold. With no revenue at $x = 0$, the total revenue from 30 bags is",
+    "options": [
+      "Rs. 3600",
+      "Rs. 60",
+      "Rs. 1800",
+      "Rs. 2700"
+    ],
+    "answer": 3,
+    "explanation": "$R(30) = \\int_0^{30} (120 - 2x)\\,dx = 3600 - 900 = $ Rs. 2700."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A variable force $F(x) = 3x^2 + 2$ newton pushes a crate along a floor from $x = 1$ m to $x = 3$ m. The work done is",
+    "options": [
+      "52 J",
+      "26 J",
+      "30 J",
+      "33 J"
+    ],
+    "answer": 2,
+    "explanation": "$W = \\int_1^3 (3x^2 + 2)\\,dx = \\left[x^3 + 2x\\right]_1^3 = 33 - 3 = 30$ J."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Oil leaks from a damaged drum at the rate $100e^{-0.1t}$ litres per hour, $t$ in hours. If the leak is never fixed, the total amount that ever leaks out is",
+    "options": [
+      "10000 litres",
+      "unbounded, since the leak never stops",
+      "100 litres",
+      "1000 litres"
+    ],
+    "answer": 3,
+    "explanation": "Total $= \\int_0^{\\infty} 100e^{-0.1t}\\,dt = \\frac{100}{0.1} = 1000$ litres; the improper integral converges because the rate dies away exponentially."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The power taken by a heater on an AC supply is $P(t) = P_0\\sin^2(\\omega t)$. Its average value over one full period $\\frac{2\\pi}{\\omega}$ is",
+    "options": [
+      "$\\frac{P_0}{2}$",
+      "$P_0$",
+      "$0$",
+      "$\\frac{P_0}{\\sqrt{2}}$"
+    ],
+    "answer": 0,
+    "explanation": "Using $\\sin^2\\theta = \\frac{1 - \\cos 2\\theta}{2}$, the cosine part averages to zero over a period, so the mean power is $\\frac{P_0}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "During a storm, snow piles up at the rate $\\frac{12}{t + 2}$ cm per hour, $t$ in hours. The depth that builds up from $t = 0$ to $t = 4$ is",
+    "options": [
+      "$12\\ln 2$ cm",
+      "$6\\ln 3$ cm",
+      "$12\\ln 3$ cm",
+      "$12\\ln 6$ cm"
+    ],
+    "answer": 2,
+    "explanation": "Depth $= \\int_0^4 \\frac{12}{t + 2}\\,dt = 12\\left[\\ln(t + 2)\\right]_0^4 = 12\\ln\\frac{6}{2} = 12\\ln 3$ cm."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A small hydropower share pays a steady stream of Rs. 20000 per year for 5 years. With continuous discounting at 10% per year, its present value $\\int_0^5 20000e^{-0.1t}\\,dt$ is",
+    "options": [
+      "Rs. $100000$",
+      "Rs. $20000\\left(1 - e^{-0.5}\\right)$",
+      "Rs. $200000\\left(1 - e^{-0.5}\\right)$",
+      "Rs. $200000e^{-0.5}$"
+    ],
+    "answer": 2,
+    "explanation": "$\\int_0^5 20000e^{-0.1t}\\,dt = \\frac{20000}{0.1}\\left(1 - e^{-0.5}\\right) = 200000\\left(1 - e^{-0.5}\\right) \\approx$ Rs. 78694."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A bowl is made by turning the curve $y = x^2$ (in dm) about the $y$-axis. Filled to the depth $y = 4$ dm, how much water does it hold?",
+    "options": [
+      "$16\\pi$ dm³",
+      "$4\\pi$ dm³",
+      "$\\frac{64\\pi}{5}$ dm³",
+      "$8\\pi$ dm³"
+    ],
+    "answer": 3,
+    "explanation": "Each level $y$ is a disc of radius $x = \\sqrt{y}$, so $V = \\pi\\int_0^4 y\\,dy = \\pi \\cdot 8 = 8\\pi$ dm³."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A traffic cone is modelled by rotating the line $y = \\frac{x}{2}$, $0 \\le x \\le 6$ (in dm), about the $x$-axis. Its volume by integration is",
+    "options": [
+      "$36\\pi$ dm³",
+      "$54\\pi$ dm³",
+      "$18\\pi$ dm³",
+      "$9\\pi$ dm³"
+    ],
+    "answer": 2,
+    "explanation": "$V = \\pi\\int_0^6 \\frac{x^2}{4}\\,dx = \\pi\\cdot\\frac{216}{12} = 18\\pi$ dm³, which matches $\\frac{1}{3}\\pi(3^2)(6)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A wooden bead is shaped by spinning one arch of $y = \\sin x$, $0 \\le x \\le \\pi$ (in cm), about the $x$-axis. The volume of the bead is",
+    "options": [
+      "$\\frac{\\pi^2}{2}$ cm³",
+      "$\\pi^2$ cm³",
+      "$\\frac{\\pi}{2}$ cm³",
+      "$2\\pi$ cm³"
+    ],
+    "answer": 0,
+    "explanation": "$V = \\pi\\int_0^{\\pi} \\sin^2 x\\,dx = \\pi\\cdot\\frac{\\pi}{2} = \\frac{\\pi^2}{2}$ cm³."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A vertical sluice gate 2 m wide holds back water 3 m deep, its top edge level with the surface. Taking $\\rho g = 9800$ N/m³, the total water force on the gate, $\\int_0^3 \\rho g \\cdot 2y\\,dy$, is",
+    "options": [
+      "44100 N",
+      "176400 N",
+      "88200 N",
+      "58800 N"
+    ],
+    "answer": 2,
+    "explanation": "Pressure at depth $y$ is $9800y$, acting on a strip of area $2\\,dy$. $F = 19600\\int_0^3 y\\,dy = 19600 \\times 4.5 = 88200$ N."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A cyclist brakes so that her velocity is $v(t) = 10 - 2t$ m/s until she stops. How far does she travel from the moment she starts braking?",
+    "options": [
+      "10 m",
+      "50 m",
+      "75 m",
+      "25 m"
+    ],
+    "answer": 3,
+    "explanation": "She stops when $10 - 2t = 0$, at $t = 5$ s. Distance $= \\int_0^5 (10 - 2t)\\,dt = 50 - 25 = 25$ m."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A stone dropped from a cliff has velocity $v = 9.8t$ m/s. Its average velocity over the first 4 seconds, $\\frac{1}{4}\\int_0^4 v\\,dt$, is",
+    "options": [
+      "39.2 m/s",
+      "9.8 m/s",
+      "19.6 m/s",
+      "78.4 m/s"
+    ],
+    "answer": 2,
+    "explanation": "$\\frac{1}{4}\\int_0^4 9.8t\\,dt = \\frac{1}{4}\\cdot 4.9 \\times 16 = 19.6$ m/s."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A chain 10 m long with mass 2 kg per metre hangs from the top of a well. Taking $g = 9.8$ m/s², the work needed to wind the whole chain up to the top is",
+    "options": [
+      "196 J",
+      "980 J",
+      "490 J",
+      "1960 J"
+    ],
+    "answer": 1,
+    "explanation": "The piece at depth $y$ (mass $2\\,dy$) is lifted $y$ metres, so $W = \\int_0^{10} 2(9.8)y\\,dy = 19.6 \\times 50 = 980$ J."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In a data model, the time (in hours) a customer spends at a cafe has density $f(x) = kx$ for $0 \\le x \\le 2$ and 0 elsewhere. The constant $k$ is",
+    "options": [
+      "$\\frac{1}{4}$",
+      "$2$",
+      "$1$",
+      "$\\frac{1}{2}$"
+    ],
+    "answer": 3,
+    "explanation": "The total probability must be 1: $\\int_0^2 kx\\,dx = 2k = 1$, so $k = \\frac{1}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Waiting times at a ticket counter follow the density $f(t) = \\frac{1}{5}e^{-t/5}$ for $t \\ge 0$ minutes. The mean waiting time $\\int_0^{\\infty} t\\,f(t)\\,dt$ is",
+    "options": [
+      "5 minutes",
+      "25 minutes",
+      "$\\frac{1}{5}$ minute",
+      "10 minutes"
+    ],
+    "answer": 0,
+    "explanation": "Integrating by parts, $\\int_0^{\\infty} \\frac{t}{5}e^{-t/5}\\,dt = \\left[-te^{-t/5}\\right]_0^{\\infty} + \\int_0^{\\infty} e^{-t/5}\\,dt = 0 + 5 = 5$ minutes."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The lifetime $T$ (in months) of a phone battery has density $f(t) = 0.1e^{-0.1t}$, $t \\ge 0$. The probability that a battery lasts more than 10 months is",
+    "options": [
+      "$e^{-1}$",
+      "$e^{-10}$",
+      "$0.1e^{-1}$",
+      "$1 - e^{-1}$"
+    ],
+    "answer": 0,
+    "explanation": "$P(T > 10) = \\int_{10}^{\\infty} 0.1e^{-0.1t}\\,dt = \\left[-e^{-0.1t}\\right]_{10}^{\\infty} = e^{-1} \\approx 0.37$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A ball is thrown straight up at 19.6 m/s, and its acceleration is $-9.8$ m/s². Integrating twice, its height above the launch point after 2 s is",
+    "options": [
+      "39.2 m",
+      "58.8 m",
+      "9.8 m",
+      "19.6 m"
+    ],
+    "answer": 3,
+    "explanation": "$v = 19.6 - 9.8t$ and $h = \\int_0^2 v\\,dt = 19.6(2) - 4.9(4) = 39.2 - 19.6 = 19.6$ m."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A workshop's power use rises through the morning as $P(t) = 2 + 0.5t$ kilowatt, $t$ in hours. The energy it uses from $t = 0$ to $t = 4$ is",
+    "options": [
+      "4 kWh",
+      "12 kWh",
+      "16 kWh",
+      "10 kWh"
+    ],
+    "answer": 1,
+    "explanation": "Energy $= \\int_0^4 (2 + 0.5t)\\,dt = 8 + 0.25(16) = 12$ kWh."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A flower bed is the region bounded by $y = x^2$, the $x$-axis and the lines $x = 0$ and $x = 3$ (in metres). Its area is",
+    "options": [
+      "6 m²",
+      "9 m²",
+      "27 m²",
+      "3 m²"
+    ],
+    "answer": 1,
+    "explanation": "Area $= \\int_0^3 x^2\\,dx = \\frac{27}{3} = 9$ m²."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The glass of an arched window fills the region under $y = 4 - x^2$ and above the $x$-axis (in feet). The area of glass is",
+    "options": [
+      "$\\frac{16}{3}$ ft²",
+      "$\\frac{32}{3}$ ft²",
+      "$16$ ft²",
+      "$8$ ft²"
+    ],
+    "answer": 1,
+    "explanation": "The arch meets the axis at $x = \\pm 2$. Area $= \\int_{-2}^{2} (4 - x^2)\\,dx = 16 - \\frac{16}{3} = \\frac{32}{3}$ ft²."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A brass badge is cut out as the region between $y = \\sqrt{x}$ and $y = \\frac{x^2}{8}$ (in cm). Its area is",
+    "options": [
+      "$\\frac{16}{3}$ cm²",
+      "$\\frac{8}{3}$ cm²",
+      "$4$ cm²",
+      "$2$ cm²"
+    ],
+    "answer": 1,
+    "explanation": "The curves meet where $x^{3/2} = 8$, at $x = 0$ and $x = 4$. Area $= \\int_0^4 \\left(\\sqrt{x} - \\frac{x^2}{8}\\right)dx = \\frac{16}{3} - \\frac{8}{3} = \\frac{8}{3}$ cm²."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "On a site plan, a hill's edge follows $y = 6x - x^2$ and a straight road follows $y = x$ (in units of 10 m). The area of the land enclosed between them, in square units, is",
+    "options": [
+      "$\\frac{125}{3}$",
+      "$\\frac{25}{2}$",
+      "$\\frac{125}{6}$",
+      "$\\frac{50}{3}$"
+    ],
+    "answer": 2,
+    "explanation": "They meet where $6x - x^2 = x$, at $x = 0$ and $x = 5$. Area $= \\int_0^5 (5x - x^2)\\,dx = \\frac{125}{2} - \\frac{125}{3} = \\frac{125}{6}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The velocity-time graph of a toy train is the line $v = 2t$ m/s. The area under this graph from $t = 0$ to $t = 5$ s gives the distance travelled, which is",
+    "options": [
+      "25 m",
+      "10 m",
+      "5 m",
+      "50 m"
+    ],
+    "answer": 0,
+    "explanation": "Area $= \\int_0^5 2t\\,dt = 25$ m, the triangle with base 5 and height 10."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The opening under a stone bridge is shaped like $y = 5\\sin\\frac{\\pi x}{20}$, $0 \\le x \\le 20$ (in metres), above the water line $y = 0$. The area of the opening is",
+    "options": [
+      "$\\frac{100}{\\pi}$ m²",
+      "$\\frac{200}{\\pi}$ m²",
+      "$100$ m²",
+      "$\\frac{400}{\\pi}$ m²"
+    ],
+    "answer": 1,
+    "explanation": "Area $= \\int_0^{20} 5\\sin\\frac{\\pi x}{20}\\,dx = 5\\cdot\\frac{20}{\\pi}\\left[-\\cos\\frac{\\pi x}{20}\\right]_0^{20} = \\frac{100}{\\pi}\\cdot 2 = \\frac{200}{\\pi}$ m²."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "An oval pond has the boundary $\\frac{x^2}{900} + \\frac{y^2}{400} = 1$ (in metres). Integrating, the surface area of the pond is",
+    "options": [
+      "$600\\pi$ m²",
+      "$50\\pi$ m²",
+      "$300\\pi$ m²",
+      "$1200\\pi$ m²"
+    ],
+    "answer": 0,
+    "explanation": "Area $= 4\\int_0^{30} 20\\sqrt{1 - \\frac{x^2}{900}}\\,dx = \\pi ab = \\pi(30)(20) = 600\\pi$ m²."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The cross-section of a dish antenna is the region bounded by the parabola $y^2 = 12x$ and its latus rectum (in dm). Its area is",
+    "options": [
+      "36 dm²",
+      "48 dm²",
+      "12 dm²",
+      "24 dm²"
+    ],
+    "answer": 3,
+    "explanation": "The latus rectum is $x = 3$. Area $= 2\\int_0^3 \\sqrt{12x}\\,dx = 2\\sqrt{12}\\cdot\\frac{2}{3}\\cdot 3^{3/2} = 24$ dm²."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A surveyor measures a stream's depth across its 8 m width: 0, 2, 3, 2 and 0 m at distances 0, 2, 4, 6 and 8 m from one bank. By the trapezoidal rule, the cross-sectional area of the water is",
+    "options": [
+      "7 m²",
+      "28 m²",
+      "14 m²",
+      "12 m²"
+    ],
+    "answer": 2,
+    "explanation": "With $h = 2$: area $\\approx 2\\left[\\frac{0 + 0}{2} + 2 + 3 + 2\\right] = 2 \\times 7 = 14$ m²."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A drain's depths are 0, 3, 4, 3 and 0 m at 0, 1, 2, 3 and 4 m across its width. Simpson's one-third rule gives its cross-sectional area as",
+    "options": [
+      "$\\frac{20}{3}$ m²",
+      "$\\frac{32}{3}$ m²",
+      "$10$ m²",
+      "$\\frac{16}{3}$ m²"
+    ],
+    "answer": 1,
+    "explanation": "With $h = 1$: area $\\approx \\frac{1}{3}\\left[0 + 4(3) + 2(4) + 4(3) + 0\\right] = \\frac{32}{3}$ m². (The trapezoidal rule would give 10 m².)"
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A sales chart shows the curve $y = e^x$. The area under it between $x = 0$ and $x = \\ln 4$ is",
+    "options": [
+      "$e^4 - 1$",
+      "$\\ln 4$",
+      "$4$",
+      "$3$"
+    ],
+    "answer": 3,
+    "explanation": "Area $= \\int_0^{\\ln 4} e^x\\,dx = e^{\\ln 4} - e^0 = 4 - 1 = 3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The supply curve for handmade lamps is $p = 20 + 0.5x$, where $p$ is the price in rupees and $x$ the number supplied, and the market price is Rs. 50. The producer surplus, the area between the price line and the supply curve, is",
+    "options": [
+      "Rs. 1800",
+      "Rs. 450",
+      "Rs. 2700",
+      "Rs. 900"
+    ],
+    "answer": 3,
+    "explanation": "At $p = 50$, $x = 60$. Surplus $= \\int_0^{60} (50 - 20 - 0.5x)\\,dx = 1800 - 900 = $ Rs. 900."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A corrugated sheet design uses the curves $y = \\sin x$ and $y = \\cos x$. The area of one lens between them, from $x = \\frac{\\pi}{4}$ to $x = \\frac{5\\pi}{4}$, is",
+    "options": [
+      "$4$",
+      "$2$",
+      "$2\\sqrt{2}$",
+      "$\\sqrt{2}$"
+    ],
+    "answer": 2,
+    "explanation": "On this interval $\\sin x \\ge \\cos x$. Area $= \\left[-\\cos x - \\sin x\\right]_{\\pi/4}^{5\\pi/4} = \\sqrt{2} - (-\\sqrt{2}) = 2\\sqrt{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A V-notch weir plate is the region between $y = |x|$ and the line $y = 2$ (in dm). The area of the notch is",
+    "options": [
+      "8 dm²",
+      "4 dm²",
+      "6 dm²",
+      "2 dm²"
+    ],
+    "answer": 1,
+    "explanation": "The lines meet at $x = \\pm 2$. Area $= \\int_{-2}^{2} (2 - |x|)\\,dx = 2\\int_0^2 (2 - x)\\,dx = 2 \\times 2 = 4$ dm²."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A round table top $x^2 + y^2 \\le 1$ (in metres) has a strip cut off along the straight line $x = \\frac{1}{2}$. The area of the piece cut off (where $x \\ge \\frac{1}{2}$) is",
+    "options": [
+      "$\\frac{\\pi}{3} - \\frac{\\sqrt{3}}{4}$ m²",
+      "$\\frac{\\pi}{3} - \\frac{\\sqrt{3}}{2}$ m²",
+      "$\\frac{2\\pi}{3} - \\frac{\\sqrt{3}}{4}$ m²",
+      "$\\frac{\\pi}{6} - \\frac{\\sqrt{3}}{4}$ m²"
+    ],
+    "answer": 0,
+    "explanation": "Area $= 2\\int_{1/2}^{1} \\sqrt{1 - x^2}\\,dx$, the segment with central angle $\\frac{2\\pi}{3}$: $\\frac{1}{2}\\left(\\frac{2\\pi}{3} - \\sin\\frac{2\\pi}{3}\\right) = \\frac{\\pi}{3} - \\frac{\\sqrt{3}}{4}$ m²."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The side panel of a wheelchair ramp is the region under $y = \\frac{x}{4}$ from $x = 0$ to $x = 8$ (in feet). Its area is",
+    "options": [
+      "2 ft²",
+      "8 ft²",
+      "16 ft²",
+      "4 ft²"
+    ],
+    "answer": 1,
+    "explanation": "Area $= \\int_0^8 \\frac{x}{4}\\,dx = \\frac{64}{8} = 8$ ft²."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "On a pressure-volume diagram, a gas follows $p = \\frac{3}{V}$ (kPa and m³). The work done, the area under the curve from $V = 1$ to $V = e$, is",
+    "options": [
+      "$3(e - 1)$ kJ",
+      "3 kJ",
+      "1 kJ",
+      "$3e$ kJ"
+    ],
+    "answer": 1,
+    "explanation": "Area $= \\int_1^e \\frac{3}{V}\\,dV = 3\\ln e = 3$ kJ."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A cam profile is the first-quadrant region between the line $y = 4x$ and the curve $y = x^3$. Its area is",
+    "options": [
+      "$2$",
+      "$12$",
+      "$4$",
+      "$8$"
+    ],
+    "answer": 2,
+    "explanation": "They meet at $x = 2$. Area $= \\int_0^2 (4x - x^3)\\,dx = 8 - 4 = 4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A plot of land lies under $y = \\sqrt{x}$ from $x = 0$ to $x = 4$ (in units of 10 m). A fence along $x = k$ splits it into two parts of equal area. Then $k$ is",
+    "options": [
+      "$2\\sqrt[3]{2}$",
+      "$2\\sqrt{2}$",
+      "$2$",
+      "$\\sqrt[3]{4}$"
+    ],
+    "answer": 0,
+    "explanation": "Total area $= \\frac{2}{3}(4)^{3/2} = \\frac{16}{3}$. Set $\\frac{2}{3}k^{3/2} = \\frac{8}{3}$, so $k^{3/2} = 4$ and $k = 4^{2/3} = 2\\sqrt[3]{2} \\approx 2.52$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A bus speeds up uniformly from rest to 20 m/s in 4 s, runs at 20 m/s for 10 s, then slows uniformly to rest in 6 s. The area under its speed-time graph, the distance covered, is",
+    "options": [
+      "260 m",
+      "400 m",
+      "200 m",
+      "300 m"
+    ],
+    "answer": 3,
+    "explanation": "The graph is a trapezium: $\\frac{1}{2}(20)(4) + 20(10) + \\frac{1}{2}(20)(6) = 40 + 200 + 60 = 300$ m."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A logo is the region bounded by $y = \\ln x$, the $x$-axis and the line $x = e$. Its area is",
+    "options": [
+      "$\\frac{1}{e}$",
+      "$e - 1$",
+      "$e$",
+      "$1$"
+    ],
+    "answer": 3,
+    "explanation": "Area $= \\int_1^e \\ln x\\,dx = \\left[x\\ln x - x\\right]_1^e = (e - e) - (0 - 1) = 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "An irrigation channel's cross-section lies between the line $y = x$ (water surface) and the curve $y = x^2 - 2x$ (bed). Its area is",
+    "options": [
+      "$\\frac{3}{2}$",
+      "$9$",
+      "$\\frac{27}{2}$",
+      "$\\frac{9}{2}$"
+    ],
+    "answer": 3,
+    "explanation": "They meet where $x^2 - 3x = 0$, at $x = 0$ and $x = 3$. Area $= \\int_0^3 (3x - x^2)\\,dx = \\frac{27}{2} - 9 = \\frac{9}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A strip of land is bounded by the $x$-axis, the $y$-axis and the curve $y = \\frac{1}{1 + x^2}$, running on without end to the right. Its total area is",
+    "options": [
+      "$\\frac{\\pi}{2}$",
+      "infinite",
+      "$\\pi$",
+      "$\\frac{\\pi}{4}$"
+    ],
+    "answer": 0,
+    "explanation": "$\\int_0^{\\infty} \\frac{dx}{1 + x^2} = \\lim_{b\\to\\infty} \\tan^{-1}b = \\frac{\\pi}{2}$, a finite area."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A shop sign is the region under $y = x^2 + 1$ from $x = 0$ to $x = 3$ (in feet). Its area is",
+    "options": [
+      "10 ft²",
+      "9 ft²",
+      "12 ft²",
+      "3 ft²"
+    ],
+    "answer": 2,
+    "explanation": "Area $= \\int_0^3 (x^2 + 1)\\,dx = 9 + 3 = 12$ ft²."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A fin on a heat sink is the region between $y = e^x$, $y = e^{-x}$ and the line $x = 1$. Its area is",
+    "options": [
+      "$e - \\frac{1}{e}$",
+      "$e + \\frac{1}{e}$",
+      "$e + \\frac{1}{e} - 2$",
+      "$e - \\frac{1}{e} - 2$"
+    ],
+    "answer": 2,
+    "explanation": "The curves meet at $x = 0$. Area $= \\int_0^1 (e^x - e^{-x})\\,dx = \\left[e^x + e^{-x}\\right]_0^1 = e + \\frac{1}{e} - 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In a country's income data, the Lorenz curve is $L(x) = x^2$. The Gini index is twice the area between the line of equality $y = x$ and the Lorenz curve on $[0, 1]$. It equals",
+    "options": [
+      "$\\frac{1}{3}$",
+      "$\\frac{1}{6}$",
+      "$\\frac{1}{2}$",
+      "$\\frac{2}{3}$"
+    ],
+    "answer": 0,
+    "explanation": "Area $= \\int_0^1 (x - x^2)\\,dx = \\frac{1}{2} - \\frac{1}{3} = \\frac{1}{6}$, so the Gini index is $2 \\times \\frac{1}{6} = \\frac{1}{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A wavy steel plate is cut along $y = x(x - 2)(x - 4)$ and the $x$-axis, for $0 \\le x \\le 4$. The total area of metal between the curve and the axis is",
+    "options": [
+      "$0$",
+      "$8$",
+      "$4$",
+      "$16$"
+    ],
+    "answer": 1,
+    "explanation": "With $F = \\frac{x^4}{4} - 2x^3 + 4x^2$, $\\int_0^2 y\\,dx = 4$ and $\\int_2^4 y\\,dx = -4$. The two pieces give area $4 + 4 = 8$, though the net integral is 0."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A lamp shade profile is the region between the curve $y = x^2$ ($x \\ge 0$) and the $y$-axis, from $y = 0$ to $y = 9$. Its area is",
+    "options": [
+      "$18$",
+      "$27$",
+      "$6$",
+      "$9$"
+    ],
+    "answer": 0,
+    "explanation": "Integrating along $y$: area $= \\int_0^9 \\sqrt{y}\\,dy = \\frac{2}{3}(27) = 18$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A car's speedometer reads 0, 8, 12 and 14 m/s at $t = 0$, 10, 20 and 30 s. Using the trapezoidal rule on these readings, the distance covered is about",
+    "options": [
+      "270 m",
+      "135 m",
+      "200 m",
+      "340 m"
+    ],
+    "answer": 0,
+    "explanation": "Distance $\\approx 10\\left[\\frac{0 + 14}{2} + 8 + 12\\right] = 10 \\times 27 = 270$ m."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A magnifying lens has the cross-section bounded by $y = x^2$ and $y = 2 - x^2$ (in cm). Its area is",
+    "options": [
+      "$2$ cm²",
+      "$\\frac{8}{3}$ cm²",
+      "$\\frac{4}{3}$ cm²",
+      "$4$ cm²"
+    ],
+    "answer": 1,
+    "explanation": "They meet where $x^2 = 1$. Area $= \\int_{-1}^{1} (2 - 2x^2)\\,dx = 4 - \\frac{4}{3} = \\frac{8}{3}$ cm²."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A tile pattern is the region under $y = \\cos x$ from $x = 0$ to $x = \\frac{\\pi}{2}$, above the $x$-axis. Its area is",
+    "options": [
+      "$1$",
+      "$2$",
+      "$\\frac{\\pi}{2}$",
+      "$0$"
+    ],
+    "answer": 0,
+    "explanation": "Area $= \\int_0^{\\pi/2} \\cos x\\,dx = \\sin\\frac{\\pi}{2} - \\sin 0 = 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A town's population grows as $\\frac{dP}{dt} = 0.05P$ with $P(0) = 2000$, $t$ in years. Its population after 20 years is",
+    "options": [
+      "$2000e$",
+      "$4000$",
+      "$3000$",
+      "$2000e^{0.05}$"
+    ],
+    "answer": 0,
+    "explanation": "The solution is $P = 2000e^{0.05t}$, so $P(20) = 2000e^{1} \\approx 5437$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A herd of yaks grows according to $\\frac{dN}{dt} = 0.04N$, $t$ in years. The time it takes the herd to double is",
+    "options": [
+      "$25\\ln 2$ years",
+      "$50\\ln 2$ years",
+      "$\\frac{\\ln 2}{25}$ years",
+      "$25$ years"
+    ],
+    "answer": 0,
+    "explanation": "$N = N_0e^{0.04t}$; doubling needs $e^{0.04t} = 2$, so $t = \\frac{\\ln 2}{0.04} = 25\\ln 2 \\approx 17.3$ years."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A radioactive tracer decays as $\\frac{dN}{dt} = -kN$ ($k > 0$) with $N = N_0$ at $t = 0$. The amount present at time $t$ is",
+    "options": [
+      "$N_0e^{kt}$",
+      "$\\frac{N_0}{1 + kt}$",
+      "$N_0e^{-kt}$",
+      "$N_0 - kt$"
+    ],
+    "answer": 2,
+    "explanation": "Separating, $\\frac{dN}{N} = -k\\,dt$, so $\\ln N = -kt + C$ and $N = N_0e^{-kt}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A cup of tea at 90 °C is left in a 20 °C room and cools by Newton's law, $\\frac{dT}{dt} = -k(T - 20)$. After 5 minutes it is at 55 °C. Its temperature after 10 minutes is",
+    "options": [
+      "27.5 °C",
+      "20 °C",
+      "45 °C",
+      "37.5 °C"
+    ],
+    "answer": 3,
+    "explanation": "$T - 20 = 70e^{-kt}$. The excess fell from 70 to 35 in 5 min, so it halves every 5 min; after 10 min it is 17.5, giving $T = 37.5$ °C."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A deposit of Rs. 50000 grows with continuous compounding, $\\frac{dA}{dt} = 0.08A$, $t$ in years. After 25 years the balance is",
+    "options": [
+      "Rs. $50000e^{2}$",
+      "Rs. $50000(1.08)^{25}$",
+      "Rs. $150000$",
+      "Rs. $50000e^{0.08}$"
+    ],
+    "answer": 0,
+    "explanation": "$A = 50000e^{0.08t}$, so $A(25) = 50000e^{2} \\approx$ Rs. 369453. The factor $(1.08)^{25}$ would be yearly, not continuous, compounding."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Water drains from a tank so that its depth obeys $\\frac{dh}{dt} = -0.2\\sqrt{h}$ ($h$ in m, $t$ in min). If the depth is 16 m at $t = 0$, the tank is empty after",
+    "options": [
+      "80 minutes",
+      "20 minutes",
+      "160 minutes",
+      "40 minutes"
+    ],
+    "answer": 3,
+    "explanation": "$\\frac{dh}{\\sqrt{h}} = -0.2\\,dt$ gives $2\\sqrt{h} = 8 - 0.2t$. Then $h = 0$ when $0.2t = 8$, i.e. $t = 40$ min."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Fish in a pond follow the logistic model $\\frac{dP}{dt} = 0.2P\\left(1 - \\frac{P}{1000}\\right)$. The population is growing fastest when $P$ equals",
+    "options": [
+      "250",
+      "1000",
+      "500",
+      "200"
+    ],
+    "answer": 2,
+    "explanation": "The rate $0.2P - 0.0002P^2$ is a downward parabola in $P$; its maximum is where $0.2 - 0.0004P = 0$, at $P = 500$, half the carrying capacity."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A parachutist's velocity obeys $\\frac{dv}{dt} = 10 - 0.5v$ (m/s). The terminal velocity, reached when the velocity stops changing, is",
+    "options": [
+      "10 m/s",
+      "5 m/s",
+      "20 m/s",
+      "15 m/s"
+    ],
+    "answer": 2,
+    "explanation": "Terminal velocity makes $\\frac{dv}{dt} = 0$: $10 - 0.5v = 0$, so $v = 20$ m/s."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A raindrop falling from rest has $\\frac{dv}{dt} = 9.8 - 0.2v$ (m/s). Its velocity at time $t$ is",
+    "options": [
+      "$49\\left(1 - e^{-0.2t}\\right)$",
+      "$49e^{-0.2t}$",
+      "$49\\left(1 - e^{-5t}\\right)$",
+      "$9.8\\left(1 - e^{-0.2t}\\right)$"
+    ],
+    "answer": 0,
+    "explanation": "Write $\\frac{dv}{dt} = -0.2(v - 49)$, so $v - 49 = Ce^{-0.2t}$. With $v(0) = 0$, $C = -49$ and $v = 49\\left(1 - e^{-0.2t}\\right)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In an RL circuit, $2\\frac{di}{dt} + 10i = 20$ with $i(0) = 0$ ($i$ in ampere, $t$ in seconds). The current at time $t$ is",
+    "options": [
+      "$10\\left(1 - e^{-5t}\\right)$",
+      "$2e^{-5t}$",
+      "$2\\left(1 - e^{-5t}\\right)$",
+      "$2\\left(1 - e^{-t/5}\\right)$"
+    ],
+    "answer": 2,
+    "explanation": "$\\frac{di}{dt} + 5i = 10$ has steady value $i = 2$ and solution $i = 2 + Ce^{-5t}$; $i(0) = 0$ gives $C = -2$, so $i = 2\\left(1 - e^{-5t}\\right)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A capacitor discharges through a resistor with $\\frac{dq}{dt} = -\\frac{q}{4}$, $t$ in seconds. The time for its charge to fall to half the starting value is",
+    "options": [
+      "$4\\ln 2$ s",
+      "8 s",
+      "2 s",
+      "$\\frac{\\ln 2}{4}$ s"
+    ],
+    "answer": 0,
+    "explanation": "$q = q_0e^{-t/4}$; setting $e^{-t/4} = \\frac{1}{2}$ gives $t = 4\\ln 2 \\approx 2.77$ s."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A 100-litre tank holds brine with 20 kg of dissolved salt. Pure water flows in at 5 L/min and the well-stirred mixture flows out at 5 L/min. The salt left after $t$ minutes is",
+    "options": [
+      "$20e^{-5t}$ kg",
+      "$(20 - t)$ kg",
+      "$20e^{-t/5}$ kg",
+      "$20e^{-t/20}$ kg"
+    ],
+    "answer": 3,
+    "explanation": "Salt leaves at $5 \\cdot \\frac{S}{100}$ kg/min, so $\\frac{dS}{dt} = -\\frac{S}{20}$ and $S = 20e^{-t/20}$ kg."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A 200-litre tank starts with pure water. Brine with 0.5 kg of salt per litre flows in at 4 L/min and the mixture flows out at 4 L/min. In the long run, the amount of salt in the tank approaches",
+    "options": [
+      "100 kg",
+      "200 kg",
+      "2 kg",
+      "50 kg"
+    ],
+    "answer": 0,
+    "explanation": "$\\frac{dS}{dt} = 2 - \\frac{4S}{200} = 2 - \\frac{S}{50}$, so $S = 100\\left(1 - e^{-t/50}\\right) \\to 100$ kg, the inflow concentration times the volume."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A car suspension is modelled by $2\\frac{d^2x}{dt^2} + 3\\frac{dx}{dt} + 8x = 0$. The order and degree of this differential equation are",
+    "options": [
+      "order 2, degree 2",
+      "order 1, degree 2",
+      "order 3, degree 1",
+      "order 2, degree 1"
+    ],
+    "answer": 3,
+    "explanation": "The highest derivative is $\\frac{d^2x}{dt^2}$, so the order is 2, and it appears to the first power, so the degree is 1."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A mass on a spring obeys $\\frac{d^2x}{dt^2} = -9x$, starting at $x = 0$ with velocity 6 m/s. The amplitude of its oscillation is",
+    "options": [
+      "2 m",
+      "3 m",
+      "18 m",
+      "6 m"
+    ],
+    "answer": 0,
+    "explanation": "The solution is $x = A\\sin 3t$ with $x'(0) = 3A = 6$, so $A = 2$ m."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A mountain road's profile has slope $\\frac{dy}{dx} = \\frac{x}{y}$ at every point $(x, y)$ and passes through $(0, 2)$. Its equation is",
+    "options": [
+      "$y^2 - x^2 = 4$",
+      "$x^2 + y^2 = 4$",
+      "$y = x + 2$",
+      "$y^2 = \\frac{x^2}{2} + 4$"
+    ],
+    "answer": 0,
+    "explanation": "Separating, $y\\,dy = x\\,dx$, so $y^2 - x^2 = C$. At $(0, 2)$, $C = 4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A medicine leaves the blood by first-order elimination, $\\frac{dC}{dt} = -kC$. The concentration falls from 60 mg/L to 45 mg/L in 2 hours. After 4 hours it is",
+    "options": [
+      "40 mg/L",
+      "30 mg/L",
+      "22.5 mg/L",
+      "33.75 mg/L"
+    ],
+    "answer": 3,
+    "explanation": "$C = 60e^{-kt}$ with $e^{-2k} = \\frac{3}{4}$. Then $C(4) = 60\\left(\\frac{3}{4}\\right)^2 = 33.75$ mg/L."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A motorboat cuts its engine at 10 m/s and then slows as $\\frac{dv}{dt} = -0.1v^2$. The distance it glides while its speed drops to 5 m/s is",
+    "options": [
+      "$10\\ln 2$ m",
+      "10 m",
+      "5 m",
+      "7.5 m"
+    ],
+    "answer": 0,
+    "explanation": "Write $\\frac{dv}{dt} = v\\frac{dv}{dx}$, so $\\frac{dv}{dx} = -0.1v$ and $v = 10e^{-0.1x}$. Speed 5 m/s gives $e^{-0.1x} = \\frac{1}{2}$, so $x = 10\\ln 2 \\approx 6.9$ m."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The demand $y$ for a product at price $x$ has constant elasticity, $\\frac{x}{y}\\frac{dy}{dx} = -2$, and $y = 100$ when $x = 1$. The demand function is",
+    "options": [
+      "$y = 100 - 2x$",
+      "$y = 100e^{-2x}$",
+      "$y = \\frac{100}{x^2}$",
+      "$y = \\frac{100}{\\sqrt{x}}$"
+    ],
+    "answer": 2,
+    "explanation": "$\\frac{dy}{y} = -2\\frac{dx}{x}$ gives $\\ln y = -2\\ln x + C$, so $y = \\frac{C'}{x^2}$; $y(1) = 100$ gives $y = \\frac{100}{x^2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A savings account earning 5% continuous interest starts with Rs. 20000, and Rs. 1000 per year is withdrawn continuously: $\\frac{dA}{dt} = 0.05A - 1000$. After 10 years the balance is",
+    "options": [
+      "Rs. $20000e^{0.5}$",
+      "Rs. 20000",
+      "Rs. $20000e^{0.5} - 10000$",
+      "Rs. 10000"
+    ],
+    "answer": 1,
+    "explanation": "$A = 20000 + Ce^{0.05t}$; $A(0) = 20000$ gives $C = 0$. The interest exactly covers the withdrawals, so the balance stays at Rs. 20000."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A sensor's temperature follows $\\frac{dT}{dt} + 0.3T = 6$. The integrating factor used to solve this linear equation is",
+    "options": [
+      "$e^{6t}$",
+      "$0.3t$",
+      "$e^{-0.3t}$",
+      "$e^{0.3t}$"
+    ],
+    "answer": 3,
+    "explanation": "For $\\frac{dT}{dt} + PT = Q$ the integrating factor is $e^{\\int P\\,dt} = e^{0.3t}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A pollutant builds up in a lake as $\\frac{dQ}{dt} + \\frac{Q}{10} = 2$ (tonnes, $t$ in days) with $Q(0) = 0$. The amount after 10 days is",
+    "options": [
+      "20 tonnes",
+      "$2\\left(1 - e^{-1}\\right)$ tonnes",
+      "$20e^{-1}$ tonnes",
+      "$20\\left(1 - e^{-1}\\right)$ tonnes"
+    ],
+    "answer": 3,
+    "explanation": "Multiplying by $e^{t/10}$: $Qe^{t/10} = 20e^{t/10} + C$, and $Q(0) = 0$ gives $Q = 20\\left(1 - e^{-t/10}\\right)$. At $t = 10$: $20\\left(1 - e^{-1}\\right) \\approx 12.6$ tonnes."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A curve through $(0, 1)$ is drawn so that the slope of its tangent at every point equals the sum of the point's coordinates. The curve is",
+    "options": [
+      "$y = e^x - x$",
+      "$y = e^x + x$",
+      "$y = 2e^x + x - 1$",
+      "$y = 2e^x - x - 1$"
+    ],
+    "answer": 3,
+    "explanation": "$\\frac{dy}{dx} - y = x$ with factor $e^{-x}$ gives $y = Ce^x - x - 1$; $y(0) = 1$ gives $C = 2$. Check: $y' = 2e^x - 1 = x + y$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A new mobile app spreads in a town of 1000 phone users as $\\frac{dN}{dt} = k(1000 - N)$ with $N(0) = 0$. If 500 users have it after 1 year, the number after 2 years is",
+    "options": [
+      "750",
+      "900",
+      "625",
+      "1000"
+    ],
+    "answer": 0,
+    "explanation": "$N = 1000\\left(1 - e^{-kt}\\right)$ with $e^{-k} = \\frac{1}{2}$. Then $N(2) = 1000\\left(1 - \\frac{1}{4}\\right) = 750$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A drone's position obeys $\\frac{ds}{dt} = 4t$ with $s = 3$ m at $t = 0$. Its position at time $t$ is",
+    "options": [
+      "$s = 4t + 3$",
+      "$s = 4t^2 + 3$",
+      "$s = 2t^2$",
+      "$s = 2t^2 + 3$"
+    ],
+    "answer": 3,
+    "explanation": "Integrating, $s = 2t^2 + C$, and $s(0) = 3$ gives $C = 3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Air pressure $p$ (kPa) at height $h$ (km) is modelled by $\\frac{dp}{dh} = -\\frac{p}{8}$ with $p = 100$ at sea level. The pressure at a height of 8 km is",
+    "options": [
+      "50 kPa",
+      "$\\frac{100}{e}$ kPa",
+      "12.5 kPa",
+      "$100e^{-8}$ kPa"
+    ],
+    "answer": 1,
+    "explanation": "$p = 100e^{-h/8}$, so $p(8) = 100e^{-1} \\approx 36.8$ kPa."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Charcoal from an old temple holds one quarter of the carbon-14 found in living wood. With a half-life of 5730 years for exponential decay, its age is about",
+    "options": [
+      "5730 years",
+      "2865 years",
+      "11460 years",
+      "17190 years"
+    ],
+    "answer": 2,
+    "explanation": "$N = N_0\\left(\\frac{1}{2}\\right)^{t/5730}$; one quarter means two half-lives, so $t = 2 \\times 5730 = 11460$ years."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Ripples on a pond form the circles $x^2 + y^2 = r^2$ with $r$ varying. The differential equation of this family, free of $r$, is",
+    "options": [
+      "$x\\frac{dy}{dx} + y = 0$",
+      "$\\frac{dy}{dx} = \\frac{y}{x}$",
+      "$x + y\\frac{dy}{dx} = 0$",
+      "$x - y\\frac{dy}{dx} = 0$"
+    ],
+    "answer": 2,
+    "explanation": "Differentiating $x^2 + y^2 = r^2$ gives $2x + 2y\\frac{dy}{dx} = 0$, i.e. $x + y\\frac{dy}{dx} = 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A path in a park satisfies $\\frac{dy}{dx} = \\frac{x + y}{x}$ for $x > 0$ and passes through $(1, 0)$. Its equation is",
+    "options": [
+      "$y = \\ln x$",
+      "$y = x\\ln x$",
+      "$y = x + \\ln x$",
+      "$y = x^2\\ln x$"
+    ],
+    "answer": 1,
+    "explanation": "Put $y = vx$: $v + xv' = 1 + v$, so $v' = \\frac{1}{x}$ and $v = \\ln x + C$. $y(1) = 0$ gives $C = 0$, so $y = x\\ln x$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A cake taken from a 180 °C oven into a 30 °C kitchen cools by Newton's law with $k = 0.1$ per minute. The time for it to reach 80 °C is",
+    "options": [
+      "$30\\ln 3$ minutes",
+      "$10\\ln 3$ minutes",
+      "$10\\ln 2$ minutes",
+      "$\\ln 3$ minutes"
+    ],
+    "answer": 1,
+    "explanation": "$T - 30 = 150e^{-0.1t}$. At 80 °C: $e^{-0.1t} = \\frac{50}{150} = \\frac{1}{3}$, so $t = 10\\ln 3 \\approx 11$ minutes."
+  }
+]

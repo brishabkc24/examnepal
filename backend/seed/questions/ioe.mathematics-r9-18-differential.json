@@ -1,0 +1,1442 @@
+[
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The function $g(x) = \\frac{e^{x^2} - \\cos x}{x^2}$ is defined for $x \\ne 0$. To make $g$ continuous at the origin, $g(0)$ should be set equal to",
+    "options": [
+      "$2$",
+      "$\\frac{1}{2}$",
+      "$\\frac{3}{2}$",
+      "$1$"
+    ],
+    "answer": 2,
+    "explanation": "$e^{x^2} \\approx 1 + x^2$ and $\\cos x \\approx 1 - \\frac{x^2}{2}$, so the numerator is about $\\frac{3}{2}x^2$ and the limit is $\\frac{3}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "If $f(x) = \\frac{\\sin 5x}{3x}$ for $x \\ne 0$ and $f(0) = k$, then $f$ is continuous at $0$ when $k$ equals",
+    "options": [
+      "$1$",
+      "$\\frac{3}{5}$",
+      "$\\frac{5}{3}$",
+      "$15$"
+    ],
+    "answer": 2,
+    "explanation": "$\\frac{\\sin 5x}{3x} = \\frac{5}{3}\\cdot\\frac{\\sin 5x}{5x} \\to \\frac{5}{3}$, so $k = \\frac{5}{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Let $h(x) = a\\sin\\frac{\\pi x}{2}$ for $x < 1$, $h(1) = b$ and $h(x) = x^2 + 2a - 3$ for $x > 1$. If $h$ is continuous at $x = 1$, then",
+    "options": [
+      "$a = 2,\\ b = 1$",
+      "$a = -2,\\ b = -2$",
+      "$a = 2,\\ b = 2$",
+      "$a = 1,\\ b = 1$"
+    ],
+    "answer": 2,
+    "explanation": "The left limit is $a$ and the right limit is $1 + 2a - 3 = 2a - 2$. Equating: $a = 2$, and then $b = 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $f(x) = \\frac{1 - \\cos 4x}{x^2}$ for $x \\ne 0$ is to be continuous at $0$, then $f(0)$ must be",
+    "options": [
+      "$4$",
+      "$16$",
+      "$8$",
+      "$2$"
+    ],
+    "answer": 2,
+    "explanation": "$1 - \\cos 4x = 2\\sin^2 2x$, so $\\frac{2\\sin^2 2x}{x^2} \\to 2 \\times 4 = 8$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The value of $k$ that makes $f(x) = (1 + 3x)^{1/x}$ for $x \\ne 0$, $f(0) = k$, continuous at $0$ is",
+    "options": [
+      "$e^3$",
+      "$1$",
+      "$3$",
+      "$e^{1/3}$"
+    ],
+    "answer": 0,
+    "explanation": "$\\lim_{x \\to 0}(1 + 3x)^{1/x} = e^{\\lim 3x/x} = e^3$, so $k = e^3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Let $k$ be a nonzero constant such that the ratio of $9^x - 1$ to $\\ln(1 + kx)$ approaches $\\ln 3$ as $x$ shrinks to zero. Find $k$.",
+    "options": [
+      "$2$",
+      "$\\frac{1}{2}$",
+      "$9$",
+      "$3$"
+    ],
+    "answer": 0,
+    "explanation": "$9^x - 1 \\approx 2x\\ln 3$ and $\\ln(1 + kx) \\approx kx$, so the limit is $\\frac{2\\ln 3}{k} = \\ln 3$ and $k = 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For a natural number $n$, $\\lim_{x \\to 0}\\frac{(1 + x)^n - 1 - nx}{x^2} = 21$. Then $n$ equals",
+    "options": [
+      "$8$",
+      "$6$",
+      "$7$",
+      "$21$"
+    ],
+    "answer": 2,
+    "explanation": "By the binomial expansion the limit is $\\binom{n}{2} = \\frac{n(n - 1)}{2}$, and $\\frac{7 \\times 6}{2} = 21$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "If $\\lim_{x \\to \\infty}\\frac{ax^2 + 3x}{2x^2 - 1} = 5$, then $a$ equals",
+    "options": [
+      "$\\frac{5}{2}$",
+      "$5$",
+      "$10$",
+      "$15$"
+    ],
+    "answer": 2,
+    "explanation": "Dividing by $x^2$, the limit is $\\frac{a}{2}$, so $a = 10$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Exactly one value of $a$ makes $\\lim_{x \\to 0}\\frac{\\ln(1 + x) - x + ax^2}{x^3}$ finite. That $a$ and the limit $L$ are",
+    "options": [
+      "$a = -\\frac{1}{2},\\ L = \\frac{1}{3}$",
+      "$a = \\frac{1}{2},\\ L = \\frac{1}{3}$",
+      "$a = \\frac{1}{2},\\ L = \\frac{1}{6}$",
+      "$a = \\frac{1}{2},\\ L = -\\frac{1}{3}$"
+    ],
+    "answer": 1,
+    "explanation": "$\\ln(1 + x) = x - \\frac{x^2}{2} + \\frac{x^3}{3} - \\dots$, so the numerator is $\\left(a - \\frac{1}{2}\\right)x^2 + \\frac{x^3}{3} + \\dots$. Thus $a = \\frac{1}{2}$ and $L = \\frac{1}{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "If $\\lim_{x \\to 0}(\\cos 2x)^{k/x^2} = e^{-6}$, then $k$ equals",
+    "options": [
+      "$\\frac{3}{2}$",
+      "$-3$",
+      "$6$",
+      "$3$"
+    ],
+    "answer": 3,
+    "explanation": "The log of the expression is $\\frac{k\\ln\\cos 2x}{x^2} \\to k \\times (-2)$, since $\\ln\\cos 2x \\approx -2x^2$. So $-2k = -6$ and $k = 3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "How many integer values of $k$ make $f(x) = \\frac{x + 1}{x^2 + kx + 4}$ continuous at every real $x$?",
+    "options": [
+      "$7$",
+      "$8$",
+      "$9$",
+      "$3$"
+    ],
+    "answer": 0,
+    "explanation": "The denominator must have no real root: $k^2 - 16 < 0$, so $-4 < k < 4$, giving the integers $-3$ to $3$, which is 7 values."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The limit $\\lim_{x \\to -1}\\frac{x^3 + px + q}{(x + 1)^2}$ is finite. Then",
+    "options": [
+      "$p = -3,\\ q = 2$",
+      "$p = 3,\\ q = 2$",
+      "$p = -3,\\ q = -2$",
+      "$p = -2,\\ q = -3$"
+    ],
+    "answer": 2,
+    "explanation": "$x = -1$ must be a double root: $-1 - p + q = 0$ and $3 + p = 0$, so $p = -3$, $q = -2$; indeed $x^3 - 3x - 2 = (x + 1)^2(x - 2)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The function $f(x) = ax + b$ for $x < 1$, $f(1) = 4$, $f(x) = ax^2 - b$ for $x > 1$ is continuous at $x = 1$. Then",
+    "options": [
+      "$a = 0,\\ b = 4$",
+      "$a = 4,\\ b = 0$",
+      "$a = 3,\\ b = 1$",
+      "$a = 2,\\ b = 2$"
+    ],
+    "answer": 1,
+    "explanation": "Both one-sided limits must equal 4: $a + b = 4$ and $a - b = 4$, so $a = 4$, $b = 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "If $\\lim_{x \\to 0}\\frac{\\sqrt{1 + kx} - 1}{x} = 3$, then $k$ equals",
+    "options": [
+      "$9$",
+      "$3$",
+      "$6$",
+      "$\\frac{3}{2}$"
+    ],
+    "answer": 2,
+    "explanation": "$\\sqrt{1 + kx} - 1 \\approx \\frac{kx}{2}$, so the limit is $\\frac{k}{2} = 3$ and $k = 6$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $\\lim_{x \\to 0}\\frac{x\\tan kx}{1 - \\cos 3x} = \\frac{2}{3}$, then $k$ equals",
+    "options": [
+      "$9$",
+      "$3$",
+      "$6$",
+      "$1$"
+    ],
+    "answer": 1,
+    "explanation": "$x\\tan kx \\approx kx^2$ and $1 - \\cos 3x \\approx \\frac{9x^2}{2}$, so the limit is $\\frac{2k}{9} = \\frac{2}{3}$ and $k = 3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For $f(x) = \\frac{\\ln(1 + 3x) - \\ln(1 - 2x)}{x}$, $x \\ne 0$, to be continuous at $0$, the value of $f(0)$ must be",
+    "options": [
+      "$5$",
+      "$-1$",
+      "$6$",
+      "$1$"
+    ],
+    "answer": 0,
+    "explanation": "$\\frac{\\ln(1 + 3x)}{x} \\to 3$ and $\\frac{\\ln(1 - 2x)}{x} \\to -2$, so the limit is $3 - (-2) = 5$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "If $a > 0$ and $\\lim_{x \\to a}\\frac{x^3 - a^3}{x - a} = 27$, then $a$ equals",
+    "options": [
+      "$\\sqrt{3}$",
+      "$1$",
+      "$3$",
+      "$9$"
+    ],
+    "answer": 2,
+    "explanation": "The limit is $3a^2 = 27$, so $a^2 = 9$ and $a = 3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Let $f(x) = \\frac{|x - 2|}{x - 2}$ for $x \\ne 2$ and $f(2) = k$. The value of $k$ for which $f$ is continuous at $x = 2$ is",
+    "options": [
+      "$k = 1$",
+      "$k = -1$",
+      "$k = 0$",
+      "no real value of $k$"
+    ],
+    "answer": 3,
+    "explanation": "The left limit is $-1$ and the right limit is $1$, so $\\lim_{x \\to 2} f(x)$ does not exist and no choice of $k$ works."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "As $x$ grows without bound, the gap between the cube root of $x^3 + kx^2$ and $x$ itself settles down to $2$. The constant $k$ is",
+    "options": [
+      "$6$",
+      "$3$",
+      "$\\frac{2}{3}$",
+      "$2$"
+    ],
+    "answer": 0,
+    "explanation": "$\\sqrt[3]{x^3 + kx^2} = x\\left(1 + \\frac{k}{x}\\right)^{1/3} \\approx x + \\frac{k}{3}$, so $\\frac{k}{3} = 2$ and $k = 6$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The set of all real $k$ for which $\\lim_{x \\to 0}\\frac{\\sin^2 kx}{x^2} = 9$ is",
+    "options": [
+      "$\\{9\\}$",
+      "$\\{-9, 9\\}$",
+      "$\\{-3, 3\\}$",
+      "$\\{3\\}$"
+    ],
+    "answer": 2,
+    "explanation": "The limit equals $k^2$, so $k^2 = 9$ and $k = \\pm 3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Let $f(x) = \\frac{\\tan 2x}{x}$ for $x < 0$, $f(0) = k$ and $f(x) = 3x + 2$ for $x > 0$. $f$ is continuous at $0$ when $k$ equals",
+    "options": [
+      "$3$",
+      "$\\frac{1}{2}$",
+      "$0$",
+      "$2$"
+    ],
+    "answer": 3,
+    "explanation": "The left limit is $2$ and the right limit is $2$, so $k = 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For $a > 0$, the function $\\frac{a^x - a^{-x}}{x}$ ($x \\ne 0$) becomes continuous at $0$ when given the value $2\\ln 3$ there. Then $a$ equals",
+    "options": [
+      "$\\frac{1}{3}$",
+      "$3$",
+      "$\\sqrt{3}$",
+      "$9$"
+    ],
+    "answer": 1,
+    "explanation": "$a^x - a^{-x} \\approx 2x\\ln a$, so the limit is $2\\ln a = 2\\ln 3$ and $a = 3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "If $\\lim_{x \\to 0}\\frac{ae^x - b\\cos x + ce^{-x}}{x\\sin x} = 2$, then $(a, b, c)$ is",
+    "options": [
+      "$(2, 4, 2)$",
+      "$(1, 2, 1)$",
+      "$(1, 2, -1)$",
+      "$(1, -2, 1)$"
+    ],
+    "answer": 1,
+    "explanation": "The numerator is $(a - b + c) + (a - c)x + \\frac{a + b + c}{2}x^2 + \\dots$ over $x^2$. So $a - b + c = 0$, $a = c$ and $\\frac{a + b + c}{2} = 2$, giving $a = c = 1$, $b = 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The least integer $b$ for which $g(x) = \\frac{1}{x^2 + bx + 9}$ is continuous at every real $x$ is",
+    "options": [
+      "$-3$",
+      "$-6$",
+      "$-9$",
+      "$-5$"
+    ],
+    "answer": 3,
+    "explanation": "The denominator must have no real root: $b^2 < 36$, so $-6 < b < 6$, and the least integer is $-5$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The function $f(x) = x^2$ for $x \\le c$ and $f(x) = 2x + 3$ for $x > c$ is continuous everywhere when",
+    "options": [
+      "$c = 3$ only",
+      "$c = 3$ or $c = -1$",
+      "no real $c$ works",
+      "$c = -3$ or $c = 1$"
+    ],
+    "answer": 1,
+    "explanation": "Only $x = c$ needs checking: $c^2 = 2c + 3$, so $(c - 3)(c + 1) = 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The limit $\\lim_{x \\to 0}\\frac{e^x - 1 - ax}{x^2}$ is finite only for one value of $a$. That value and the limit are",
+    "options": [
+      "$a = 1$, limit $\\frac{1}{2}$",
+      "$a = 0$, limit $\\frac{1}{2}$",
+      "$a = 2$, limit $\\frac{1}{2}$",
+      "$a = 1$, limit $1$"
+    ],
+    "answer": 0,
+    "explanation": "$e^x - 1 - ax = (1 - a)x + \\frac{x^2}{2} + \\dots$. The $x$ term must vanish, so $a = 1$, and then the limit is $\\frac{1}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "If $\\lim_{x \\to 0}\\frac{\\sin(kx^2)}{x\\tan 3x} = 2$, then $k$ equals",
+    "options": [
+      "$2$",
+      "$\\frac{3}{2}$",
+      "$6$",
+      "$\\frac{2}{3}$"
+    ],
+    "answer": 2,
+    "explanation": "$\\sin(kx^2) \\approx kx^2$ and $x\\tan 3x \\approx 3x^2$, so $\\frac{k}{3} = 2$ and $k = 6$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $\\lim_{x \\to 0}\\frac{\\tan kx - \\sin kx}{x^3} = 4$ and $k$ is real, then $k$ equals",
+    "options": [
+      "$\\sqrt[3]{4}$",
+      "$8$",
+      "$2$",
+      "$4$"
+    ],
+    "answer": 2,
+    "explanation": "$\\tan u - \\sin u \\approx \\frac{u^3}{2}$, so the limit is $\\frac{k^3}{2} = 4$, giving $k^3 = 8$ and $k = 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The equation $x^3 - 3x + k = 0$ has a root in the open interval $(0, 1)$ exactly when",
+    "options": [
+      "$0 < k < 2$",
+      "$0 < k < 3$",
+      "$k > 2$",
+      "$-2 < k < 0$"
+    ],
+    "answer": 0,
+    "explanation": "$f(x) = x^3 - 3x + k$ is decreasing on $(0, 1)$ since $f'(x) = 3x^2 - 3 < 0$ there. A root lies inside iff $f(0) = k > 0$ and $f(1) = k - 2 < 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For a certain $k$ the limit $\\lim_{x \\to 3}\\frac{x^2 - kx + 3}{x - 3}$ exists and is finite. The limit then equals",
+    "options": [
+      "$4$",
+      "$-2$",
+      "$6$",
+      "$2$"
+    ],
+    "answer": 3,
+    "explanation": "The numerator must vanish at 3: $12 - 3k = 0$, so $k = 4$. Then $\\frac{(x - 1)(x - 3)}{x - 3} \\to 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Let $f(x) = x^p\\sin\\frac{1}{x}$ for $x \\ne 0$ and $f(0) = 0$, where $p$ is real. $f$ is differentiable at $x = 0$ exactly when",
+    "options": [
+      "$p > 0$",
+      "$p > 2$",
+      "$p > 1$",
+      "$p \\ge 1$"
+    ],
+    "answer": 2,
+    "explanation": "$\\frac{f(h) - f(0)}{h} = h^{p - 1}\\sin\\frac{1}{h}$, which tends to 0 when $p - 1 > 0$ and has no limit when $p \\le 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The function $f(x) = (ax + b)e^x$ for $x < 0$ and $f(x) = \\cos x + 2x$ for $x \\ge 0$ is differentiable at $x = 0$. Then",
+    "options": [
+      "$a = 1,\\ b = 1$",
+      "$a = 2,\\ b = 1$",
+      "$a = 1,\\ b = 2$",
+      "$a = 0,\\ b = 1$"
+    ],
+    "answer": 0,
+    "explanation": "Continuity: $b = \\cos 0 = 1$. Slopes: the left derivative $(a + b)e^0 = a + b$ must equal $-\\sin 0 + 2 = 2$, so $a = 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The function $f(x) = ax^2 + 1$ for $x \\le 1$ and $f(x) = x^3 + b$ for $x > 1$ is differentiable at $x = 1$. Then",
+    "options": [
+      "$a = 3,\\ b = 3$",
+      "$a = \\frac{2}{3},\\ b = \\frac{2}{3}$",
+      "$a = \\frac{3}{2},\\ b = \\frac{3}{2}$",
+      "$a = \\frac{3}{2},\\ b = \\frac{1}{2}$"
+    ],
+    "answer": 2,
+    "explanation": "Equal slopes: $2a = 3$, so $a = \\frac{3}{2}$. Continuity: $a + 1 = 1 + b$, so $b = \\frac{3}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "If $y = x^n$ and $\\frac{d^2y}{dx^2} = 20x^3$, then $n$ equals",
+    "options": [
+      "$20$",
+      "$4$",
+      "$5$",
+      "$3$"
+    ],
+    "answer": 2,
+    "explanation": "$\\frac{d^2y}{dx^2} = n(n - 1)x^{n - 2}$; $n - 2 = 3$ gives $n = 5$, and $5 \\times 4 = 20$ agrees."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "If $f(x) = kx^3 - 4x + 1$ and $f'(2) = 20$, then $k$ equals",
+    "options": [
+      "$4$",
+      "$2$",
+      "$3$",
+      "$\\frac{5}{3}$"
+    ],
+    "answer": 1,
+    "explanation": "$f'(x) = 3kx^2 - 4$, so $12k - 4 = 20$ and $k = 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The values of $m$ for which $y = e^{mx}$ satisfies $y'' - 5y' + 6y = 0$ are",
+    "options": [
+      "$-1$ or $6$",
+      "$2$ or $3$",
+      "$-2$ or $-3$",
+      "$1$ or $6$"
+    ],
+    "answer": 1,
+    "explanation": "Substituting gives $(m^2 - 5m + 6)e^{mx} = 0$, so $(m - 2)(m - 3) = 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "If $y = A\\sin kx + B\\cos kx$ (with $A, B$ not both zero) satisfies $y'' + 16y = 0$ and $k > 0$, then $k$ equals",
+    "options": [
+      "$4$",
+      "$2$",
+      "$8$",
+      "$16$"
+    ],
+    "answer": 0,
+    "explanation": "$y'' = -k^2y$, so $16 - k^2 = 0$ and $k = 4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The function $f(x) = |x - 1| + |x - k|$ fails to be differentiable at exactly one real $x$ when",
+    "options": [
+      "$k = 2$",
+      "$k = 0$",
+      "$k = -1$",
+      "$k = 1$"
+    ],
+    "answer": 3,
+    "explanation": "Each term has a corner at its zero, so there are two corners unless they coincide. For $k = 1$, $f(x) = 2|x - 1|$ has the single corner $x = 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The function $f(x) = |x^2 - 4x + c|$ is differentiable at every real $x$ exactly when",
+    "options": [
+      "$c > 3$",
+      "$c > 4$",
+      "$c \\ge 4$",
+      "$c \\le 4$"
+    ],
+    "answer": 2,
+    "explanation": "Corners appear where $x^2 - 4x + c$ changes sign, i.e. when it has two distinct roots ($c < 4$). For $c = 4$ it is $(x - 2)^2 \\ge 0$, so $f$ is a smooth polynomial for all $c \\ge 4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $f(x) = x^3 + ax^2 + bx$ satisfies $f'(1) = 0$ and $f''(1) = 0$, then",
+    "options": [
+      "$a = -3,\\ b = 3$",
+      "$a = -3,\\ b = -3$",
+      "$a = -6,\\ b = 9$",
+      "$a = 3,\\ b = -3$"
+    ],
+    "answer": 0,
+    "explanation": "$f''(1) = 6 + 2a = 0$ gives $a = -3$; $f'(1) = 3 + 2a + b = 0$ gives $b = 3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $y = (1 + x)^k$ with $k > 0$ and $y''(0) = 12$, then $k$ equals",
+    "options": [
+      "$4$",
+      "$6$",
+      "$3$",
+      "$12$"
+    ],
+    "answer": 0,
+    "explanation": "$y''(0) = k(k - 1) = 12$, so $k = 4$ or $k = -3$; the positive value is 4."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "If $f(x) = \\ln(x^2 + k)$ and $f'(1) = \\frac{1}{2}$, then $k$ equals",
+    "options": [
+      "$2$",
+      "$3$",
+      "$1$",
+      "$4$"
+    ],
+    "answer": 1,
+    "explanation": "$f'(x) = \\frac{2x}{x^2 + k}$, so $\\frac{2}{1 + k} = \\frac{1}{2}$ and $k = 3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A parabola $y = ax^2 + bx$ goes through the point $(1, 3)$, and its tangent at that point is inclined with gradient $4$. The constants are",
+    "options": [
+      "$a = 1,\\ b = 2$",
+      "$a = 4,\\ b = -1$",
+      "$a = 3,\\ b = 0$",
+      "$a = 2,\\ b = 1$"
+    ],
+    "answer": 0,
+    "explanation": "$a + b = 3$ and $2a + b = 4$, so $a = 1$ and $b = 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For the curve $x = 3t^2 + 1$, $y = kt^3$, the value of $\\frac{dy}{dx}$ at $t = 2$ is $6$. Then $k$ equals",
+    "options": [
+      "$3$",
+      "$12$",
+      "$6$",
+      "$2$"
+    ],
+    "answer": 2,
+    "explanation": "$\\frac{dy}{dx} = \\frac{3kt^2}{6t} = \\frac{kt}{2}$, which is $k$ at $t = 2$, so $k = 6$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $y = \\sin kx$ and $\\frac{d^3y}{dx^3} = -27$ at $x = 0$, then the real number $k$ equals",
+    "options": [
+      "$-3$",
+      "$9$",
+      "$\\sqrt{3}$",
+      "$3$"
+    ],
+    "answer": 3,
+    "explanation": "$\\frac{d^3y}{dx^3} = -k^3\\cos kx$, which is $-k^3$ at 0, so $k^3 = 27$ and $k = 3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $f(x) = e^{kx}$ and $f'(0) + f''(0) = 6$, then $k$ equals",
+    "options": [
+      "$3$ only",
+      "$-2$ or $3$",
+      "$2$ or $-3$",
+      "$1$ or $-6$"
+    ],
+    "answer": 2,
+    "explanation": "$f'(0) = k$ and $f''(0) = k^2$, so $k^2 + k - 6 = 0$, i.e. $(k - 2)(k + 3) = 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The curve $x^2 + kxy + y^2 = 7$ passes through $(1, 2)$. The slope of the curve at that point is",
+    "options": [
+      "$-\\frac{4}{5}$",
+      "$-\\frac{5}{4}$",
+      "$-\\frac{1}{2}$",
+      "$\\frac{4}{5}$"
+    ],
+    "answer": 0,
+    "explanation": "$1 + 2k + 4 = 7$ gives $k = 1$. Differentiating: $2x + y + xy' + 2yy' = 0$, so at $(1, 2)$: $4 + 5y' = 0$ and $y' = -\\frac{4}{5}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The function $f(x) = ae^x + b$ for $x \\le 0$ and $f(x) = \\sin 2x + 3$ for $x > 0$ is differentiable at $x = 0$. Then",
+    "options": [
+      "$a = 2,\\ b = 1$",
+      "$a = 1,\\ b = 2$",
+      "$a = 2,\\ b = 3$",
+      "$a = 3,\\ b = 0$"
+    ],
+    "answer": 0,
+    "explanation": "Equal slopes at 0: $a = 2\\cos 0 = 2$. Continuity: $a + b = 3$, so $b = 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Let $f(x) = x^3 + kx$ with $k > 0$, and let $g$ be its inverse. If $g'(k + 1) = \\frac{1}{5}$, then $k$ equals",
+    "options": [
+      "$5$",
+      "$4$",
+      "$2$",
+      "$1$"
+    ],
+    "answer": 2,
+    "explanation": "$f(1) = 1 + k$, so $g(k + 1) = 1$ and $g'(k + 1) = \\frac{1}{f'(1)} = \\frac{1}{3 + k}$. Setting this to $\\frac{1}{5}$ gives $k = 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "If $\\frac{d^n}{dx^n}\\left(x^n\\right) = 720$, then $n$ equals",
+    "options": [
+      "$5$",
+      "$8$",
+      "$6$",
+      "$7$"
+    ],
+    "answer": 2,
+    "explanation": "The $n$th derivative of $x^n$ is $n!$, and $6! = 720$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "If $y = \\left(x + \\sqrt{1 + x^2}\\right)^m$ satisfies $(1 + x^2)\\frac{d^2y}{dx^2} + x\\frac{dy}{dx} = ky$, then $k$ equals",
+    "options": [
+      "$m^2$",
+      "$2m$",
+      "$-m^2$",
+      "$m$"
+    ],
+    "answer": 0,
+    "explanation": "$y' = \\frac{my}{\\sqrt{1 + x^2}}$, so $(1 + x^2)y'^2 = m^2y^2$. Differentiating and dividing by $2y'$ gives $(1 + x^2)y'' + xy' = m^2y$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The function $f(x) = x^2\\ln x$, $x > 0$, has its only stationary point at $x = e^k$. Then $k$ equals",
+    "options": [
+      "$-2$",
+      "$-1$",
+      "$-\\frac{1}{2}$",
+      "$\\frac{1}{2}$"
+    ],
+    "answer": 2,
+    "explanation": "$f'(x) = 2x\\ln x + x = x(2\\ln x + 1) = 0$ gives $\\ln x = -\\frac{1}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $f(x) = (x - 1)(x - 2)(x - k)$ and $f'(1) = 6$, then $k$ equals",
+    "options": [
+      "$6$",
+      "$7$",
+      "$-5$",
+      "$5$"
+    ],
+    "answer": 1,
+    "explanation": "Only the term with $(x - 1)$ differentiated survives at 1: $f'(1) = (1 - 2)(1 - k) = k - 1 = 6$, so $k = 7$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The slope of the curve $y = \\cos^2 x + k\\sin^2 x$ at the point where $x = \\frac{\\pi}{4}$ comes out to $3$. Which constant $k$ produces this slope?",
+    "options": [
+      "$-2$",
+      "$4$",
+      "$2$",
+      "$3$"
+    ],
+    "answer": 1,
+    "explanation": "$f'(x) = -\\sin 2x + k\\sin 2x = (k - 1)\\sin 2x$, which is $k - 1$ at $\\frac{\\pi}{4}$. So $k = 4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "If $f(x) = 2^{kx}$ and $f'(0) = \\ln 8$, then $k$ equals",
+    "options": [
+      "$8$",
+      "$\\ln 3$",
+      "$\\frac{1}{3}$",
+      "$3$"
+    ],
+    "answer": 3,
+    "explanation": "$f'(x) = k\\ln 2 \\cdot 2^{kx}$, so $f'(0) = k\\ln 2 = 3\\ln 2$ and $k = 3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $f(x) = \\frac{kx + 1}{x + 2}$ and $f'(0) = \\frac{5}{4}$, then $k$ equals",
+    "options": [
+      "$3$",
+      "$5$",
+      "$\\frac{5}{2}$",
+      "$2$"
+    ],
+    "answer": 0,
+    "explanation": "$f'(x) = \\frac{k(x + 2) - (kx + 1)}{(x + 2)^2} = \\frac{2k - 1}{(x + 2)^2}$, so $\\frac{2k - 1}{4} = \\frac{5}{4}$ and $k = 3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The function $f(x) = x|x - k|$ is differentiable at every real $x$ exactly when",
+    "options": [
+      "$k$ is any real number",
+      "no real $k$ works",
+      "$k = 0$",
+      "$k > 0$"
+    ],
+    "answer": 2,
+    "explanation": "At $x = k$ the right derivative is $2k - k = k$ and the left derivative is $-k$; they agree only for $k = 0$, and $x|x|$ is differentiable everywhere."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $y = e^{kx}\\cos x$ and $\\frac{d^2y}{dx^2} = 8$ at $x = 0$, then $k$ equals",
+    "options": [
+      "$\\pm 2\\sqrt{2}$",
+      "$\\pm\\sqrt{7}$",
+      "$3$ only",
+      "$3$ or $-3$"
+    ],
+    "answer": 3,
+    "explanation": "$y' = e^{kx}(k\\cos x - \\sin x)$ and $y'' = e^{kx}\\left((k^2 - 1)\\cos x - 2k\\sin x\\right)$, so $y''(0) = k^2 - 1 = 8$ and $k = \\pm 3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "If $f(x) = (2x + 1)^k$ and $f'(0) = 12$, then $k$ equals",
+    "options": [
+      "$4$",
+      "$6$",
+      "$12$",
+      "$3$"
+    ],
+    "answer": 1,
+    "explanation": "$f'(x) = 2k(2x + 1)^{k - 1}$, so $f'(0) = 2k = 12$ and $k = 6$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $\\frac{d}{dx}\\tan^{-1}(kx) = \\frac{2}{5}$ at $x = 1$, then $k$ equals",
+    "options": [
+      "$2$ or $\\frac{1}{2}$",
+      "$-2$ or $-\\frac{1}{2}$",
+      "$\\frac{5}{2}$",
+      "$2$ only"
+    ],
+    "answer": 0,
+    "explanation": "The derivative is $\\frac{k}{1 + k^2x^2}$, so $\\frac{k}{1 + k^2} = \\frac{2}{5}$, i.e. $2k^2 - 5k + 2 = 0$, giving $k = 2$ or $\\frac{1}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The function $f(x) = x^3 - 3kx$ is increasing on the whole real line exactly when",
+    "options": [
+      "$k \\ge 0$",
+      "$k < 0$",
+      "$k \\le 0$",
+      "$k \\le 1$"
+    ],
+    "answer": 2,
+    "explanation": "$f'(x) = 3x^2 - 3k \\ge 0$ for all $x$ needs $k \\le 0$; for $k = 0$, $f = x^3$ is still increasing."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The cubic $g(x) = 2x^3 + 3bx^2 + 24x - 5$ never decreases as $x$ grows. The possible values of $b$ fill the interval",
+    "options": [
+      "$[0, 4]$",
+      "$[-2, 2]$",
+      "$[-8, 8]$",
+      "$[-4, 4]$"
+    ],
+    "answer": 3,
+    "explanation": "$g'(x) = 6x^2 + 6bx + 24 \\ge 0$ for all $x$ needs $36b^2 - 576 \\le 0$, so $b^2 \\le 16$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The function $h(x) = 3\\sin x + 4\\cos x + kx$ is increasing for all real $x$ exactly when",
+    "options": [
+      "$k \\le -5$",
+      "$k \\ge 1$",
+      "$k \\ge 7$",
+      "$k \\ge 5$"
+    ],
+    "answer": 3,
+    "explanation": "$h'(x) = 3\\cos x - 4\\sin x + k$, and $3\\cos x - 4\\sin x$ has least value $-5$. So $h' \\ge 0$ everywhere needs $k \\ge 5$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The curve $y = ax^3 + bx^2$ has a turning point at $(1, 2)$. Then",
+    "options": [
+      "$a = -4,\\ b = 6$",
+      "$a = 6,\\ b = -4$",
+      "$a = 4,\\ b = -2$",
+      "$a = -2,\\ b = 3$"
+    ],
+    "answer": 0,
+    "explanation": "$a + b = 2$ and $y'(1) = 3a + 2b = 0$, so $a = -4$, $b = 6$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The function $f(x) = a\\ln x + bx^2 + x$ has extreme values at $x = 1$ and $x = 2$. Then",
+    "options": [
+      "$a = -\\frac{2}{3},\\ b = \\frac{1}{6}$",
+      "$a = \\frac{2}{3},\\ b = \\frac{1}{6}$",
+      "$a = -\\frac{1}{6},\\ b = -\\frac{2}{3}$",
+      "$a = -\\frac{2}{3},\\ b = -\\frac{1}{6}$"
+    ],
+    "answer": 3,
+    "explanation": "$f'(x) = \\frac{a}{x} + 2bx + 1$. Setting $f'(1) = 0$ and $f'(2) = 0$: $a + 2b + 1 = 0$ and $a + 8b + 2 = 0$, so $b = -\\frac{1}{6}$, $a = -\\frac{2}{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The line $y = 4x + c$ is a tangent to the parabola $y = x^2$. Then $c$ equals",
+    "options": [
+      "$-2$",
+      "$0$",
+      "$4$",
+      "$-4$"
+    ],
+    "answer": 3,
+    "explanation": "Slope $2x = 4$ gives the point $(2, 4)$; then $4 = 8 + c$ and $c = -4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The line $y = mx + 1$ touches the curve $y = x^2 + 2$ exactly when $m$ equals",
+    "options": [
+      "$\\pm 2$",
+      "$\\pm 1$",
+      "$\\pm 4$",
+      "$2$ only"
+    ],
+    "answer": 0,
+    "explanation": "$x^2 - mx + 1 = 0$ must have a double root: $m^2 - 4 = 0$, so $m = \\pm 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The line $y = kx$ is a tangent to the curve $y = \\ln x$. Then $k$ equals",
+    "options": [
+      "$\\frac{2}{e}$",
+      "$e$",
+      "$1$",
+      "$\\frac{1}{e}$"
+    ],
+    "answer": 3,
+    "explanation": "At the point of contact $x_0$: $k = \\frac{1}{x_0}$ and $kx_0 = \\ln x_0$, so $\\ln x_0 = 1$, $x_0 = e$ and $k = \\frac{1}{e}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A horizontal line $y = k$ meets the graph of $y = 2x^3 - 3x^2 - 12x$ at three separate points. All such $k$ make up the set",
+    "options": [
+      "$k > 7$",
+      "$-20 < k < 0$",
+      "$-20 < k < 7$",
+      "$-7 < k < 20$"
+    ],
+    "answer": 2,
+    "explanation": "$f(x) = 2x^3 - 3x^2 - 12x$ has $f'(x) = 6(x + 1)(x - 2)$, a local maximum $f(-1) = 7$ and a local minimum $f(2) = -20$. The line $y = k$ cuts the graph three times when $-20 < k < 7$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The equation $x^3 - 12x = k$ has exactly one real root exactly when",
+    "options": [
+      "$k > 16$ only",
+      "$k < -16$ or $k > 16$",
+      "$-16 < k < 16$",
+      "$k < -12$ or $k > 12$"
+    ],
+    "answer": 1,
+    "explanation": "$x^3 - 12x$ has a local maximum $16$ at $x = -2$ and a local minimum $-16$ at $x = 2$. The line $y = k$ meets the graph once only when it lies above 16 or below $-16$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Rolle's theorem applies to $f(x) = x^2 + kx$ on $[0, 2]$. The value of $k$ and the point $c$ given by the theorem are",
+    "options": [
+      "$k = 2,\\ c = -1$",
+      "$k = -2,\\ c = 2$",
+      "$k = -2,\\ c = 1$",
+      "$k = -4,\\ c = 2$"
+    ],
+    "answer": 2,
+    "explanation": "$f(0) = f(2)$ needs $0 = 4 + 2k$, so $k = -2$. Then $f'(c) = 2c - 2 = 0$ gives $c = 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For $f(x) = \\sqrt{x}$ on $[0, k]$, Lagrange's mean value theorem gives the point $c = 1$. Then $k$ equals",
+    "options": [
+      "$16$",
+      "$4$",
+      "$\\frac{1}{4}$",
+      "$2$"
+    ],
+    "answer": 1,
+    "explanation": "$\\frac{1}{2\\sqrt{c}} = \\frac{\\sqrt{k} - 0}{k} = \\frac{1}{\\sqrt{k}}$; with $c = 1$ this gives $\\sqrt{k} = 2$, so $k = 4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Rolle's theorem holds for $g(x) = x^3 + px^2 + qx$ on $[1, 2]$, and its conclusion is met at $x = \\frac{4}{3}$. Then",
+    "options": [
+      "$p = 5,\\ q = -8$",
+      "$p = -5,\\ q = 8$",
+      "$p = -5,\\ q = -8$",
+      "$p = -8,\\ q = 5$"
+    ],
+    "answer": 1,
+    "explanation": "$g(1) = g(2)$ gives $3p + q = -7$, and $g'\\left(\\frac{4}{3}\\right) = \\frac{16}{3} + \\frac{8p}{3} + q = 0$. Solving: $p = -5$, $q = 8$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A farmer fences three sides of a rectangular plot beside a straight river, using $k$ metres of fencing. The largest possible area is $800$ m$^2$. Then $k$ equals",
+    "options": [
+      "$160$",
+      "$40$",
+      "$80$",
+      "$56$"
+    ],
+    "answer": 2,
+    "explanation": "With width $x$ the area is $x(k - 2x)$, greatest at $x = \\frac{k}{4}$, giving $\\frac{k^2}{8} = 800$, so $k = 80$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $k > 0$ and the least value of $kx + \\frac{9}{x}$ for $x > 0$ is $12$, then $k$ equals",
+    "options": [
+      "$2$",
+      "$16$",
+      "$12$",
+      "$4$"
+    ],
+    "answer": 3,
+    "explanation": "By the derivative (or AM-GM) the minimum is $2\\sqrt{9k} = 6\\sqrt{k}$, so $\\sqrt{k} = 2$ and $k = 4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The curve $y = x^3 + kx^2 + 1$ has a point of inflection at $x = 2$. Then $k$ equals",
+    "options": [
+      "$6$",
+      "$-6$",
+      "$-12$",
+      "$-3$"
+    ],
+    "answer": 1,
+    "explanation": "$y'' = 6x + 2k$ changes sign at $x = -\\frac{k}{3}$, so $-\\frac{k}{3} = 2$ and $k = -6$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The function $f(x) = x^4 + kx^2$ has exactly one critical point exactly when",
+    "options": [
+      "$k \\ge 0$",
+      "$k > 0$",
+      "$k \\le 0$",
+      "$k < 0$"
+    ],
+    "answer": 0,
+    "explanation": "$f'(x) = 2x(2x^2 + k)$. The factor $2x^2 + k$ has no nonzero root when $k \\ge 0$, leaving only $x = 0$; for $k < 0$ there are three."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The curve $y = x^4 + kx^3 + 6x^2$ has no point of inflection exactly when",
+    "options": [
+      "$-16 \\le k \\le 16$",
+      "$-4 \\le k \\le 4$",
+      "$-2 \\le k \\le 2$",
+      "$k \\le -4$ or $k \\ge 4$"
+    ],
+    "answer": 1,
+    "explanation": "$y'' = 12x^2 + 6kx + 12$ must not change sign, so its discriminant $36k^2 - 576 \\le 0$, i.e. $|k| \\le 4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The radius of a circle grows at $k$ cm/s. When the radius is 5 cm the area grows at $20\\pi$ cm$^2$/s. Then $k$ equals",
+    "options": [
+      "$10$",
+      "$4$",
+      "$\\frac{1}{2}$",
+      "$2$"
+    ],
+    "answer": 3,
+    "explanation": "$\\frac{dA}{dt} = 2\\pi r\\frac{dr}{dt} = 10\\pi k = 20\\pi$, so $k = 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The largest area of a rectangle with fixed perimeter $P$ is $36$ square units. Then $P$ equals",
+    "options": [
+      "$36$",
+      "$12$",
+      "$144$",
+      "$24$"
+    ],
+    "answer": 3,
+    "explanation": "The area is greatest for a square of side $\\frac{P}{4}$, so $\\frac{P^2}{16} = 36$ and $P = 24$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The curves $y^2 = 4x$ and $xy = k$ cut at right angles. Then",
+    "options": [
+      "$k^2 = 16$",
+      "$k^2 = 8$",
+      "$k^2 = 64$",
+      "$k^2 = 32$"
+    ],
+    "answer": 3,
+    "explanation": "The slopes are $\\frac{2}{y}$ and $-\\frac{y}{x}$; their product $-\\frac{2}{x} = -1$ gives $x = 2$, $y^2 = 8$. So $k^2 = x^2y^2 = 4 \\times 8 = 32$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The tangent to $y = x^3 - kx$ at $x = 1$ is parallel to the $x$-axis. Then $k$ equals",
+    "options": [
+      "$3$",
+      "$-3$",
+      "$\\frac{1}{3}$",
+      "$1$"
+    ],
+    "answer": 0,
+    "explanation": "$y' = 3x^2 - k$, so $3 - k = 0$ and $k = 3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The normal to $y = x^2 + kx$ at the origin is the line $x + 2y = 0$. Then $k$ equals",
+    "options": [
+      "$-\\frac{1}{2}$",
+      "$-2$",
+      "$2$",
+      "$\\frac{1}{2}$"
+    ],
+    "answer": 2,
+    "explanation": "The normal has slope $-\\frac{1}{2}$, so the tangent slope $y'(0) = k$ must be $2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The function $f(x) = x^3 - 6x^2 + kx + 1$ has both a local maximum and a local minimum exactly when",
+    "options": [
+      "$k \\le 12$",
+      "$k < 12$",
+      "$k > 12$",
+      "$k < 4$"
+    ],
+    "answer": 1,
+    "explanation": "$f'(x) = 3x^2 - 12x + k$ needs two distinct roots: $144 - 12k > 0$, so $k < 12$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Over the whole real line, the smallest value reached by $e^x + ke^{-x}$, where $k$ is a positive constant, turns out to be $6$. Determine $k$.",
+    "options": [
+      "$6$",
+      "$9$",
+      "$36$",
+      "$3$"
+    ],
+    "answer": 1,
+    "explanation": "The derivative vanishes where $e^{2x} = k$, giving the minimum $2\\sqrt{k} = 6$, so $k = 9$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For $a > 0$, $f(x) = 2x^3 - 9ax^2 + 12a^2x + 1$ has a local maximum at $p$ and a local minimum at $q$. If $p^2 = q$, then $a$ equals",
+    "options": [
+      "$2$",
+      "$1$",
+      "$\\frac{1}{2}$",
+      "$3$"
+    ],
+    "answer": 0,
+    "explanation": "$f'(x) = 6(x - a)(x - 2a)$, so $p = a$ and $q = 2a$. Then $a^2 = 2a$ gives $a = 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The function $f(x) = (a + 2)x^3 - 3ax^2 + 9ax - 1$ is decreasing on the whole real line exactly when",
+    "options": [
+      "$a < -2$",
+      "$a \\ge 0$",
+      "$a \\le -3$",
+      "$-3 \\le a \\le 0$"
+    ],
+    "answer": 2,
+    "explanation": "$f'(x) = 3(a + 2)x^2 - 6ax + 9a \\le 0$ for all $x$ needs $a + 2 < 0$ and discriminant $36a^2 - 108a(a + 2) \\le 0$, i.e. $a(a + 3) \\ge 0$. Together: $a \\le -3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For $k > 0$, the least value of $f(x) = x^2 - 2kx + 5$ on $[0, 4]$ is $1$. Then $k$ equals",
+    "options": [
+      "$\\sqrt{6}$",
+      "$2$",
+      "$4$",
+      "$1$"
+    ],
+    "answer": 1,
+    "explanation": "If $0 < k \\le 4$ the minimum is $f(k) = 5 - k^2 = 1$, so $k = 2$ (a $k$ above 4 would need $f(4) = 21 - 8k = 1$, i.e. $k = 2.5$, a contradiction)."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For $k > 0$, the function $f(x) = x(x - k)^2$ has a local maximum at $x = 2$. Then $k$ equals",
+    "options": [
+      "$2$",
+      "$4$",
+      "$3$",
+      "$6$"
+    ],
+    "answer": 3,
+    "explanation": "$f'(x) = (x - k)(3x - k)$, with critical points $\\frac{k}{3}$ and $k$. For this rising cubic the maximum is at the smaller one, so $\\frac{k}{3} = 2$ and $k = 6$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The equation $x^3 + ax + 2 = 0$ has a repeated root. Then the real number $a$ equals",
+    "options": [
+      "$-27$",
+      "$3$",
+      "$-3$",
+      "$-1$"
+    ],
+    "answer": 2,
+    "explanation": "A repeated root also solves $3x^2 + a = 0$. Then $x^3 + ax + 2 = \\frac{2a}{3}x + 2 = 0$ gives $x = -\\frac{3}{a}$, and $3x^2 = -a$ gives $a^3 = -27$, so $a = -3$ (check: $(x - 1)^2(x + 2)$)."
+  }
+]

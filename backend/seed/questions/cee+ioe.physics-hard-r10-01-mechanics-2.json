@@ -1,0 +1,1442 @@
+[
+  {
+    "subject": "physics",
+    "topic": "Work, Energy and Power",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A particle moving along the x-axis has potential energy $U = \\frac{a}{x^2} - \\frac{b}{x}$ for $x > 0$, where $a$ and $b$ are positive constants. The potential energy at its position of stable equilibrium is",
+    "options": [
+      "$-\\frac{a}{4b^2}$",
+      "$-\\frac{b^2}{a}$",
+      "$-\\frac{b^2}{2a}$",
+      "$-\\frac{b^2}{4a}$"
+    ],
+    "answer": 3,
+    "explanation": "$\\frac{dU}{dx} = -\\frac{2a}{x^3} + \\frac{b}{x^2} = 0$ gives $x = \\frac{2a}{b}$, so $U = \\frac{ab^2}{4a^2} - \\frac{b^2}{2a} = -\\frac{b^2}{4a}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Work, Energy and Power",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A 2 kg body starts from rest at $x = 0$ and moves along a straight line under a single force. The graph of the force against $x$ is a straight line falling from 20 N at $x = 0$ to $-10$ N at $x = 6$ m. The greatest speed the body reaches in this stretch is",
+    "options": [
+      "$\\sqrt{10}$ m/s",
+      "$2\\sqrt{10}$ m/s",
+      "$\\sqrt{30}$ m/s",
+      "$4\\sqrt{5}$ m/s"
+    ],
+    "answer": 1,
+    "explanation": "$F = 20 - 5x$ is zero at $x = 4$ m, where the speed is greatest. The area under the graph up to there is $\\frac{1}{2} \\times 4 \\times 20 = 40$ J, so $v = \\sqrt{\\frac{2 \\times 40}{2}} = 2\\sqrt{10}$ m/s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Work, Energy and Power",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A vehicle starts from rest on a level road and its engine delivers a constant power; friction and air drag are negligible. The ratio of the distance it covers in the first $t$ seconds to the distance it covers in the first $4t$ seconds is",
+    "options": [
+      "1 : 8",
+      "1 : 2",
+      "1 : 16",
+      "1 : 4"
+    ],
+    "answer": 0,
+    "explanation": "$Pt = \\frac{1}{2}mv^2$ gives $v \\propto t^{1/2}$, so $s \\propto t^{3/2}$ and $s_1 : s_2 = 1 : 4^{3/2} = 1 : 8$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Work, Energy and Power",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A block of mass $m$ sliding with speed $v$ on a rough horizontal floor of friction coefficient $\\mu$ strikes a light horizontal spring of force constant $k$ fixed at its far end. The greatest compression of the spring is",
+    "options": [
+      "$\\frac{-\\mu mg + \\sqrt{\\mu^2 m^2 g^2 + kmv^2}}{k}$",
+      "$v\\sqrt{\\frac{m}{k}}$",
+      "$\\frac{\\mu mg + \\sqrt{\\mu^2 m^2 g^2 + kmv^2}}{k}$",
+      "$\\frac{-\\mu mg + \\sqrt{\\mu^2 m^2 g^2 + 2kmv^2}}{k}$"
+    ],
+    "answer": 0,
+    "explanation": "Energy gives $\\frac{1}{2}mv^2 = \\mu mgx + \\frac{1}{2}kx^2$, i.e. $kx^2 + 2\\mu mgx - mv^2 = 0$, whose positive root is $x = \\frac{-\\mu mg + \\sqrt{\\mu^2m^2g^2 + kmv^2}}{k}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Work, Energy and Power",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A force $\\vec{F} = (2y\\,\\hat{i} + 2x\\,\\hat{j})$ N, with $x$ and $y$ in metres, acts on a particle that moves from the origin to the point (2 m, 3 m) along any path. The work done by the force is",
+    "options": [
+      "10 J",
+      "12 J",
+      "6 J",
+      "24 J"
+    ],
+    "answer": 1,
+    "explanation": "$\\vec{F}$ is the gradient of $2xy$, so it is conservative and $W = [2xy]_{(0,0)}^{(2,3)} = 2 \\times 2 \\times 3 = 12$ J whatever the path."
+  },
+  {
+    "subject": "physics",
+    "topic": "Work, Energy and Power",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A block is pushed a distance $d$ up a rough incline of angle $\\theta$ at constant speed by a force parallel to the incline; the friction coefficient is $\\mu$. The ratio of the work done by the pushing force to the gain in the block's potential energy is",
+    "options": [
+      "$1 + \\mu\\tan\\theta$",
+      "$1 + \\mu\\cot\\theta$",
+      "$1 - \\mu\\cot\\theta$",
+      "$\\mu\\cot\\theta$"
+    ],
+    "answer": 1,
+    "explanation": "At constant speed the push is $mg\\sin\\theta + \\mu mg\\cos\\theta$, doing $mgd(\\sin\\theta + \\mu\\cos\\theta)$ of work, while the potential energy rises by $mgd\\sin\\theta$; the ratio is $1 + \\mu\\cot\\theta$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Work, Energy and Power",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For a body of mass $m$, the square root of its kinetic energy, $\\sqrt{K}$, is plotted against its momentum $p$. The graph is a straight line through the origin whose slope is",
+    "options": [
+      "$\\frac{1}{2m}$",
+      "$\\frac{1}{\\sqrt{2m}}$",
+      "$\\sqrt{2m}$",
+      "$\\frac{1}{\\sqrt{m}}$"
+    ],
+    "answer": 1,
+    "explanation": "$K = \\frac{p^2}{2m}$, so $\\sqrt{K} = \\frac{p}{\\sqrt{2m}}$, a straight line of slope $\\frac{1}{\\sqrt{2m}}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Work, Energy and Power",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "An electric pump draws water from a well of depth $h$ and delivers it through a pipe at speed $v$, lifting $\\mu$ kilograms each second. If the pump's efficiency is $\\eta$, its electrical input power is",
+    "options": [
+      "$\\frac{\\mu\\left(gh + \\frac{v^2}{2}\\right)}{\\eta}$",
+      "$\\frac{\\mu(gh + v^2)}{\\eta}$",
+      "$\\frac{\\mu gh}{\\eta}$",
+      "$\\eta\\mu\\left(gh + \\frac{v^2}{2}\\right)$"
+    ],
+    "answer": 0,
+    "explanation": "Each second the water gains $\\mu gh$ of potential energy and $\\frac{1}{2}\\mu v^2$ of kinetic energy; this useful output is $\\eta$ times the input, so input $= \\frac{\\mu(gh + v^2/2)}{\\eta}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Work, Energy and Power",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The graph of the potential energy of a 0.5 kg particle against $x$ is a straight line of slope $-6$ J/m from $x = 0$ to $x = 2$ m and is horizontal beyond that. If the particle is at rest at $x = 0$ and no other force acts, its speed at $x = 3$ m is",
+    "options": [
+      "$2\\sqrt{6}$ m/s",
+      "$4\\sqrt{3}$ m/s",
+      "$4\\sqrt{6}$ m/s",
+      "$6\\sqrt{2}$ m/s"
+    ],
+    "answer": 1,
+    "explanation": "$F = -\\frac{dU}{dx} = 6$ N acts only for the first 2 m, doing 12 J of work; after that the speed stays fixed. $\\frac{1}{2}(0.5)v^2 = 12$ gives $v = \\sqrt{48} = 4\\sqrt{3}$ m/s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Work, Energy and Power",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A 2000 kg truck climbs a slope with $\\sin\\theta = \\frac{1}{20}$ at a steady 10 m/s against a constant resistance of 500 N. Taking $g = 10\\ \\mathrm{m\\,s^{-2}}$, with the same engine power on a level road against the same resistance its greatest steady speed would be",
+    "options": [
+      "30 m/s",
+      "10 m/s",
+      "15 m/s",
+      "45 m/s"
+    ],
+    "answer": 0,
+    "explanation": "On the slope $P = (mg\\sin\\theta + f)v = (1000 + 500) \\times 10 = 15$ kW. On the level only the 500 N resistance remains, so $v = \\frac{15000}{500} = 30$ m/s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Work, Energy and Power",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A block slides from rest down a rough incline from a height $h$ and reaches the bottom with half the speed it would have had on a smooth incline of the same shape. The fraction of its initial potential energy that friction turns into heat is",
+    "options": [
+      "$\\frac{1}{2}$",
+      "$\\frac{3}{4}$",
+      "$1 - \\frac{1}{\\sqrt{2}}$",
+      "$\\frac{1}{4}$"
+    ],
+    "answer": 1,
+    "explanation": "Half the speed means a quarter of the kinetic energy, so only $\\frac{1}{4}mgh$ remains as kinetic energy and $\\frac{3}{4}mgh$ is lost to friction."
+  },
+  {
+    "subject": "physics",
+    "topic": "Work, Energy and Power",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two light springs of force constants $k$ and $3k$ are joined end to end and the combination is stretched by pulling its free ends apart. The ratio of the energy stored in the stiffer spring to that stored in the softer one is",
+    "options": [
+      "9 : 1",
+      "1 : 9",
+      "1 : 3",
+      "3 : 1"
+    ],
+    "answer": 2,
+    "explanation": "In series both springs carry the same tension $F$, and $U = \\frac{F^2}{2k}$, so $U \\propto \\frac{1}{k}$ and the stiffer spring stores $\\frac{1}{3}$ as much."
+  },
+  {
+    "subject": "physics",
+    "topic": "Work, Energy and Power",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A particle of mass $m$ is projected with speed $u$ at an angle $\\theta$ above the horizontal. A graph of the power delivered to it by gravity against time, while it is in the air, is a straight line that",
+    "options": [
+      "has slope $mg^2$ and passes through the origin",
+      "has slope $mg^2$ and meets the power axis at $-mgu\\sin\\theta$",
+      "has slope $-mg^2$ and meets the power axis at $mgu\\sin\\theta$",
+      "has slope $mg$ and meets the power axis at $-mu\\sin\\theta$"
+    ],
+    "answer": 1,
+    "explanation": "$P = \\vec{F}\\cdot\\vec{v} = -mg(u\\sin\\theta - gt) = mg^2t - mgu\\sin\\theta$, a straight line of slope $mg^2$ and intercept $-mgu\\sin\\theta$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Work, Energy and Power",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A bullet loses one-fifth of its speed while passing through a wooden plank. Assuming every plank offers the same constant resistance, the least number of such planks needed to stop the bullet is",
+    "options": [
+      "25",
+      "2",
+      "3",
+      "5"
+    ],
+    "answer": 2,
+    "explanation": "After one plank the kinetic energy is $\\left(\\frac{4}{5}\\right)^2 = \\frac{16}{25}$ of the start, so each plank removes $\\frac{9}{25}$ of it. $\\frac{25}{9} \\approx 2.8$, so the bullet stops inside the third plank."
+  },
+  {
+    "subject": "physics",
+    "topic": "Work, Energy and Power",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A lift of total mass $M$ starts from rest and moves upward with a constant acceleration $a$. The power delivered by the cable at time $t$ after the start is",
+    "options": [
+      "$\\frac{M(g + a)at}{2}$",
+      "$Mgat$",
+      "$M(g + a)at$",
+      "$Ma^2t$"
+    ],
+    "answer": 2,
+    "explanation": "The cable tension is $T = M(g + a)$ and the speed at time $t$ is $at$, so $P = Tv = M(g + a)at$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Work, Energy and Power",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A force $\\vec{F} = (-y\\,\\hat{i} + x\\,\\hat{j})$ N, with $x$ and $y$ in metres, acts on a particle that goes once anticlockwise round a circle of radius 2 m centred at the origin. The work done by the force is",
+    "options": [
+      "$4\\pi$ J",
+      "zero",
+      "$8\\pi$ J",
+      "$16\\pi$ J"
+    ],
+    "answer": 2,
+    "explanation": "On the circle $\\vec{F}$ is tangential with magnitude $r = 2$ N, so $W = 2 \\times 2\\pi r = 2 \\times 4\\pi = 8\\pi$ J; the force is not conservative, so the work round a closed path is not zero."
+  },
+  {
+    "subject": "physics",
+    "topic": "Work, Energy and Power",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A body moves along a straight line. The slope of the graph of its kinetic energy against its displacement gives",
+    "options": [
+      "its acceleration",
+      "its power",
+      "the net force on it",
+      "its momentum"
+    ],
+    "answer": 2,
+    "explanation": "By the work-energy theorem $dK = F\\,dx$, so $\\frac{dK}{dx}$ is the net force."
+  },
+  {
+    "subject": "physics",
+    "topic": "Work, Energy and Power",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A bob of mass $m$ hangs at rest on a light string of length $l$. A constant horizontal force of size $mg$ is then applied to the bob. The greatest angle the string makes with the vertical in the motion that follows is",
+    "options": [
+      "$45^\\circ$",
+      "$30^\\circ$",
+      "$60^\\circ$",
+      "$90^\\circ$"
+    ],
+    "answer": 3,
+    "explanation": "The bob stops again when the work of the force equals the gain in potential energy: $mgl\\sin\\theta = mgl(1 - \\cos\\theta)$, which gives $\\sin\\theta + \\cos\\theta = 1$, so $\\theta = 90^\\circ$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Collisions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A moving ball collides head-on and elastically with a ball at rest and loses three-quarters of its kinetic energy. The ratio of the mass of the ball at rest to that of the moving ball is",
+    "options": [
+      "3 or $\\frac{1}{3}$",
+      "2 or $\\frac{1}{2}$",
+      "3 only",
+      "4 or $\\frac{1}{4}$"
+    ],
+    "answer": 0,
+    "explanation": "The fraction passed on is $\\frac{4r}{(1 + r)^2} = \\frac{3}{4}$ with $r$ the mass ratio, giving $3r^2 - 10r + 3 = 0$, so $r = 3$ or $\\frac{1}{3}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Collisions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A ball is dropped from a height $h$ onto a hard floor; the coefficient of restitution is $e$. The total time it takes before it comes to rest is",
+    "options": [
+      "$\\sqrt{\\frac{2h}{g}}\\,\\frac{1 + e}{1 - e}$",
+      "$\\sqrt{\\frac{2h}{g}}\\,\\frac{1 + e^2}{1 - e^2}$",
+      "$\\sqrt{\\frac{2h}{g}}\\,\\frac{1}{1 - e}$",
+      "$\\sqrt{\\frac{2h}{g}}\\,\\frac{2}{1 - e}$"
+    ],
+    "answer": 0,
+    "explanation": "The first fall takes $t_0 = \\sqrt{2h/g}$ and the $n$th bounce lasts $2e^n t_0$, so the total is $t_0 + \\frac{2et_0}{1 - e} = t_0\\frac{1 + e}{1 - e}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Collisions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A bullet of mass $m$ moving horizontally embeds itself in a block of mass $M$ hanging at rest on a long string, and the pair swings up. The fraction of the bullet's kinetic energy that becomes potential energy of the pair at the top of the swing is",
+    "options": [
+      "$\\frac{1}{2}$",
+      "$\\frac{m}{2(m + M)}$",
+      "$\\frac{m^2}{(m + M)^2}$",
+      "$\\frac{m}{m + M}$"
+    ],
+    "answer": 3,
+    "explanation": "Just after impact $V = \\frac{mu}{m + M}$, so the kinetic energy is $\\frac{m^2u^2}{2(m + M)} = \\frac{m}{m + M}$ of $\\frac{1}{2}mu^2$, and all of it becomes potential energy at the top."
+  },
+  {
+    "subject": "physics",
+    "topic": "Collisions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A smooth sphere moving on a frictionless table makes an oblique elastic collision with an identical sphere at rest. After the collision the two spheres move off",
+    "options": [
+      "at right angles to each other",
+      "at $60^\\circ$ to each other",
+      "in opposite directions",
+      "at $45^\\circ$ to each other"
+    ],
+    "answer": 0,
+    "explanation": "Momentum gives $\\vec{u} = \\vec{v}_1 + \\vec{v}_2$ and energy gives $u^2 = v_1^2 + v_2^2$, which together force $\\vec{v}_1 \\cdot \\vec{v}_2 = 0$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Collisions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A 0.2 kg ball moving at 10 m/s hits a wall normally and rebounds at 6 m/s. During the 0.02 s of contact the force from the wall rises steadily from zero to a peak and then falls steadily back to zero, so its graph against time is a triangle. The peak force is",
+    "options": [
+      "160 N",
+      "320 N",
+      "40 N",
+      "80 N"
+    ],
+    "answer": 1,
+    "explanation": "Impulse $= 0.2 \\times (10 + 6) = 3.2$ N s equals the triangle's area $\\frac{1}{2} \\times 0.02 \\times F_{max}$, so $F_{max} = 320$ N."
+  },
+  {
+    "subject": "physics",
+    "topic": "Collisions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Two bodies of masses $m_1$ and $m_2$ moving along the same line with velocities $u_1$ and $u_2$ collide head-on with coefficient of restitution $e$. The loss of kinetic energy in the collision is",
+    "options": [
+      "$\\frac{m_1m_2(1 - e)^2(u_1 - u_2)^2}{2(m_1 + m_2)}$",
+      "$\\frac{m_1m_2(1 - e)(u_1 - u_2)^2}{2(m_1 + m_2)}$",
+      "$\\frac{m_1m_2(1 - e^2)(u_1 - u_2)^2}{2(m_1 + m_2)}$",
+      "$\\frac{m_1m_2(1 - e^2)(u_1 + u_2)^2}{2(m_1 + m_2)}$"
+    ],
+    "answer": 2,
+    "explanation": "In the centre-of-mass frame the kinetic energy is $\\frac{1}{2}\\frac{m_1m_2}{m_1 + m_2}(u_1 - u_2)^2$ and the relative speed is multiplied by $e$, so a fraction $1 - e^2$ of it is lost."
+  },
+  {
+    "subject": "physics",
+    "topic": "Collisions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A ball of mass $2m$ moving with speed $u$ collides head-on and elastically with a ball of mass $m$ at rest. The ratio of their speeds after the collision, heavier to lighter, is",
+    "options": [
+      "1 : 2",
+      "1 : 4",
+      "1 : 3",
+      "2 : 3"
+    ],
+    "answer": 1,
+    "explanation": "$v_1 = \\frac{2m - m}{3m}u = \\frac{u}{3}$ and $v_2 = \\frac{2 \\times 2m}{3m}u = \\frac{4u}{3}$, so the ratio is 1 : 4."
+  },
+  {
+    "subject": "physics",
+    "topic": "Collisions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A neutron makes a head-on elastic collision with a deuterium nucleus at rest, whose mass is taken as twice that of the neutron. The fraction of its kinetic energy that the neutron loses is",
+    "options": [
+      "$\\frac{8}{9}$",
+      "$\\frac{2}{3}$",
+      "$\\frac{1}{9}$",
+      "$\\frac{1}{3}$"
+    ],
+    "answer": 0,
+    "explanation": "The neutron keeps $\\left(\\frac{m - 2m}{m + 2m}\\right)^2 = \\frac{1}{9}$ of its kinetic energy, so it loses $\\frac{8}{9}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Collisions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A bullet of mass $m$ fired horizontally sticks in a bob of mass $M$ hanging at rest on a light inextensible string of length $l$. The least speed of the bullet for the bob to go round a complete vertical circle is",
+    "options": [
+      "$\\frac{M}{m}\\sqrt{5gl}$",
+      "$\\frac{m + M}{m}\\sqrt{2gl}$",
+      "$\\frac{m + M}{m}\\sqrt{5gl}$",
+      "$\\frac{m + M}{m}\\sqrt{4gl}$"
+    ],
+    "answer": 2,
+    "explanation": "The pair needs at least $\\sqrt{5gl}$ at the bottom of a string circle, and momentum gives that speed as $\\frac{mu}{m + M}$, so $u = \\frac{m + M}{m}\\sqrt{5gl}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Collisions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A block of mass $m$ moving with speed $v$ on a smooth floor hits a light spring of force constant $k$ attached to a block of mass $M$ at rest. The greatest compression of the spring is",
+    "options": [
+      "$v\\sqrt{\\frac{m}{k}}$",
+      "$v\\sqrt{\\frac{M}{k(m + M)}}$",
+      "$v\\sqrt{\\frac{m + M}{k}}$",
+      "$v\\sqrt{\\frac{mM}{k(m + M)}}$"
+    ],
+    "answer": 3,
+    "explanation": "At greatest compression both blocks share the speed $\\frac{mv}{m + M}$; the kinetic energy lost, $\\frac{1}{2}\\frac{mM}{m + M}v^2$, is stored as $\\frac{1}{2}kx^2$, giving $x = v\\sqrt{\\frac{mM}{k(m + M)}}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Collisions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A shell fired from level ground would have a horizontal range $R$. At the top of its path it bursts into two equal pieces, one of which falls vertically down from rest just after the burst. The other piece lands at a distance from the gun of",
+    "options": [
+      "$R$",
+      "$\\frac{3R}{2}$",
+      "$\\frac{5R}{4}$",
+      "$2R$"
+    ],
+    "answer": 1,
+    "explanation": "Momentum gives the other half a horizontal speed $2u$; it falls for the same time as the second half of the original flight, covering $2 \\times \\frac{R}{2} = R$ beyond the top, which was at $\\frac{R}{2}$, so it lands at $\\frac{3R}{2}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Collisions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A body at rest bursts into two pieces of masses $m$ and $2m$, and the total kinetic energy released is $E$. The kinetic energy of the lighter piece is",
+    "options": [
+      "$\\frac{E}{3}$",
+      "$\\frac{2E}{3}$",
+      "$\\frac{3E}{4}$",
+      "$\\frac{E}{2}$"
+    ],
+    "answer": 1,
+    "explanation": "Both pieces have equal momentum $p$, and $K = \\frac{p^2}{2m}$, so kinetic energies are in the ratio $2 : 1$ for $m : 2m$; the lighter piece gets $\\frac{2E}{3}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Collisions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A ball moving with speed $u$ hits an identical ball at rest head-on. After the collision the first ball keeps moving in the same direction at $\\frac{u}{4}$. The coefficient of restitution and the fraction of kinetic energy lost are",
+    "options": [
+      "$\\frac{1}{2}$ and $\\frac{3}{8}$",
+      "$\\frac{1}{2}$ and $\\frac{5}{8}$",
+      "$\\frac{1}{4}$ and $\\frac{5}{8}$",
+      "$\\frac{3}{4}$ and $\\frac{3}{8}$"
+    ],
+    "answer": 0,
+    "explanation": "Momentum gives the second ball $\\frac{3u}{4}$, so $e = \\frac{3u/4 - u/4}{u} = \\frac{1}{2}$. Final kinetic energy is $\\frac{1}{16} + \\frac{9}{16} = \\frac{5}{8}$ of the start, so $\\frac{3}{8}$ is lost."
+  },
+  {
+    "subject": "physics",
+    "topic": "Collisions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The graph of the momentum of a particle against time is a straight line inclined to the time axis. Its slope gives",
+    "options": [
+      "the kinetic energy of the particle",
+      "the net force on the particle, which is constant",
+      "the impulse on the particle, which is zero",
+      "the acceleration of the particle, which is increasing"
+    ],
+    "answer": 1,
+    "explanation": "By Newton's second law $\\vec{F} = \\frac{d\\vec{p}}{dt}$, so the slope is the net force, constant for a straight line."
+  },
+  {
+    "subject": "physics",
+    "topic": "Collisions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Sand falls steadily at $\\mu$ kilograms per second onto a horizontal conveyor belt kept moving at a constant speed $v$. The ratio of the power the motor supplies to keep the belt moving to the rate at which the sand gains kinetic energy is",
+    "options": [
+      "2 : 1",
+      "1 : 2",
+      "1 : 1",
+      "4 : 1"
+    ],
+    "answer": 0,
+    "explanation": "The belt must push with $F = \\mu v$, so the power is $\\mu v^2$, while the sand gains kinetic energy at $\\frac{1}{2}\\mu v^2$; the other half becomes heat as the sand slips before moving with the belt."
+  },
+  {
+    "subject": "physics",
+    "topic": "Collisions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A ball strikes a smooth horizontal floor with its velocity at $45^\\circ$ to the vertical. If the coefficient of restitution is $\\frac{1}{\\sqrt{3}}$, the ball rebounds at an angle to the vertical of",
+    "options": [
+      "$30^\\circ$",
+      "$60^\\circ$",
+      "$75^\\circ$",
+      "$45^\\circ$"
+    ],
+    "answer": 1,
+    "explanation": "The smooth floor leaves the horizontal component unchanged and multiplies the vertical one by $e$, so $\\tan\\theta' = \\frac{\\tan 45^\\circ}{e} = \\sqrt{3}$ and $\\theta' = 60^\\circ$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Collisions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A bullet of mass $m$ moving at speed $u$ passes through a block of mass $M$ resting on a smooth floor and comes out at $\\frac{u}{2}$. The kinetic energy turned into heat and other forms is",
+    "options": [
+      "$\\frac{mu^2}{8}\\left(3 + \\frac{m}{M}\\right)$",
+      "$\\frac{3mu^2}{8}$",
+      "$\\frac{mu^2}{4}\\left(1 - \\frac{m}{M}\\right)$",
+      "$\\frac{mu^2}{8}\\left(3 - \\frac{m}{M}\\right)$"
+    ],
+    "answer": 3,
+    "explanation": "The block moves off at $\\frac{mu}{2M}$. Loss $= \\frac{1}{2}mu^2 - \\frac{1}{8}mu^2 - \\frac{m^2u^2}{8M} = \\frac{mu^2}{8}\\left(3 - \\frac{m}{M}\\right)$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Collisions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A 1 kg ball moving at 6 m/s overtakes and collides head-on, elastically, with a 2 kg ball moving at 3 m/s in the same direction. Their velocities after the collision are",
+    "options": [
+      "3 m/s and 4.5 m/s, both forward",
+      "2 m/s and 5 m/s, both forward",
+      "2 m/s backward and 7 m/s forward",
+      "4 m/s and 4 m/s, both forward"
+    ],
+    "answer": 1,
+    "explanation": "$v_1 = \\frac{(1 - 2)6 + 2 \\times 2 \\times 3}{3} = 2$ m/s and $v_2 = \\frac{2 \\times 1 \\times 6 + (2 - 1)3}{3} = 5$ m/s; momentum is 12 kg m/s before and after, and the relative speed stays 3 m/s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Circular Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A stone tied to a string is whirled in a vertical circle so that its speed at the top is twice the least speed needed there. The ratio of the tension in the string at the bottom to that at the top is",
+    "options": [
+      "6 : 1",
+      "2 : 1",
+      "9 : 1",
+      "3 : 1"
+    ],
+    "answer": 3,
+    "explanation": "$v_{top}^2 = 4gl$ gives $T_{top} = 4mg - mg = 3mg$; then $v_{bottom}^2 = 4gl + 4gl = 8gl$ gives $T_{bottom} = 8mg + mg = 9mg$, so the ratio is 3 : 1."
+  },
+  {
+    "subject": "physics",
+    "topic": "Circular Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A road curve of radius $r$ is banked at an angle $\\theta$, and the friction coefficient between tyres and road is $\\mu$. The greatest speed at which a car can take the curve without skidding is",
+    "options": [
+      "$\\sqrt{\\frac{rg(\\mu + \\tan\\theta)}{1 - \\mu\\tan\\theta}}$",
+      "$\\sqrt{rg\\tan\\theta}$",
+      "$\\sqrt{\\frac{rg(\\tan\\theta - \\mu)}{1 + \\mu\\tan\\theta}}$",
+      "$\\sqrt{\\frac{rg(\\mu + \\tan\\theta)}{1 + \\mu\\tan\\theta}}$"
+    ],
+    "answer": 0,
+    "explanation": "At the top speed friction acts down the slope: $N\\sin\\theta + \\mu N\\cos\\theta = \\frac{mv^2}{r}$ and $N\\cos\\theta - \\mu N\\sin\\theta = mg$; dividing gives $v^2 = \\frac{rg(\\mu + \\tan\\theta)}{1 - \\mu\\tan\\theta}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Circular Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A bob of mass $m$ on a string of length $l$ moves as a conical pendulum with the string at $60^\\circ$ to the vertical. The tension in the string and the time for one revolution are",
+    "options": [
+      "$2mg$ and $2\\pi\\sqrt{\\frac{l}{2g}}$",
+      "$\\frac{2mg}{\\sqrt{3}}$ and $2\\pi\\sqrt{\\frac{\\sqrt{3}l}{2g}}$",
+      "$2mg$ and $2\\pi\\sqrt{\\frac{l}{g}}$",
+      "$\\frac{mg}{2}$ and $2\\pi\\sqrt{\\frac{l}{2g}}$"
+    ],
+    "answer": 0,
+    "explanation": "$T\\cos 60^\\circ = mg$ gives $T = 2mg$, and the period is $2\\pi\\sqrt{\\frac{l\\cos\\theta}{g}} = 2\\pi\\sqrt{\\frac{l}{2g}}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Circular Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A particle moves on a circle of radius 2 m. At an instant its speed is 4 m/s and its speed is increasing at 6 m/s². The magnitude of its acceleration at that instant is",
+    "options": [
+      "14 m/s²",
+      "10 m/s²",
+      "8 m/s²",
+      "6 m/s²"
+    ],
+    "answer": 1,
+    "explanation": "Centripetal $a_c = \\frac{4^2}{2} = 8$ m/s² and tangential $a_t = 6$ m/s² are at right angles, so $a = \\sqrt{8^2 + 6^2} = 10$ m/s²."
+  },
+  {
+    "subject": "physics",
+    "topic": "Circular Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A particle moves on a circle of radius $R$ with a speed that grows in proportion to the arc length $s$ it has covered, $v = ks$. Its total acceleration makes an angle of $45^\\circ$ with its velocity when $s$ equals",
+    "options": [
+      "$2R$",
+      "$R$",
+      "$\\sqrt{2}R$",
+      "$\\frac{R}{2}$"
+    ],
+    "answer": 1,
+    "explanation": "$a_t = \\frac{dv}{dt} = k\\frac{ds}{dt} = k^2s$ and $a_c = \\frac{v^2}{R} = \\frac{k^2s^2}{R}$. The angle is $45^\\circ$ when they are equal, i.e. $s = R$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Circular Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A particle starts from rest and moves on a circle with a constant tangential acceleration. When it has completed exactly one revolution, the ratio of its centripetal acceleration to its tangential acceleration is",
+    "options": [
+      "$8\\pi$",
+      "$\\pi$",
+      "$2\\pi$",
+      "$4\\pi$"
+    ],
+    "answer": 3,
+    "explanation": "After one revolution $v^2 = 2a_t(2\\pi r)$, so $a_c = \\frac{v^2}{r} = 4\\pi a_t$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Circular Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In a fairground rotor, people stand against the inside wall of a vertical cylinder of radius $r$ that spins about its axis, and then the floor drops away. If the friction coefficient between a person and the wall is $\\mu$, the least angular speed that keeps them from sliding down is",
+    "options": [
+      "$\\sqrt{\\frac{\\mu g}{r}}$",
+      "$\\sqrt{\\frac{g}{r}}$",
+      "$\\sqrt{\\frac{g}{\\mu r}}$",
+      "$\\sqrt{\\frac{gr}{\\mu}}$"
+    ],
+    "answer": 2,
+    "explanation": "The wall's normal force supplies the centripetal force, $N = m\\omega^2r$, and friction must hold the weight: $\\mu m\\omega^2 r \\ge mg$, so $\\omega \\ge \\sqrt{\\frac{g}{\\mu r}}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Circular Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A car moves at a speed $\\sqrt{\\frac{gR}{2}}$, first over the top of a hump and later through the bottom of a dip, both circular with radius $R$. The ratio of the normal force on the car at the top of the hump to that at the bottom of the dip is",
+    "options": [
+      "1 : 3",
+      "1 : 1",
+      "2 : 3",
+      "1 : 2"
+    ],
+    "answer": 0,
+    "explanation": "On the hump $N = m\\left(g - \\frac{v^2}{R}\\right) = \\frac{mg}{2}$; in the dip $N = m\\left(g + \\frac{v^2}{R}\\right) = \\frac{3mg}{2}$; the ratio is 1 : 3."
+  },
+  {
+    "subject": "physics",
+    "topic": "Circular Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A smooth bead is threaded on a circular wire ring of radius $R$, and the ring spins about its vertical diameter with angular speed $\\sqrt{\\frac{2g}{R}}$. Apart from the lowest and highest points, the bead can stay at rest relative to the ring only at a position where the line from the centre to the bead makes, with the downward vertical, an angle of",
+    "options": [
+      "$30^\\circ$",
+      "$90^\\circ$",
+      "$45^\\circ$",
+      "$60^\\circ$"
+    ],
+    "answer": 3,
+    "explanation": "The bead moves in a circle of radius $R\\sin\\theta$: $N\\sin\\theta = m\\omega^2R\\sin\\theta$ and $N\\cos\\theta = mg$, so $\\cos\\theta = \\frac{g}{\\omega^2R} = \\frac{1}{2}$ and $\\theta = 60^\\circ$ (the other solution, $\\sin\\theta = 0$, gives the lowest and highest points, which are excluded)."
+  },
+  {
+    "subject": "physics",
+    "topic": "Circular Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A small block slides from rest off the top of a smooth fixed hemisphere of radius $R$. Its speed at the moment it leaves the surface is",
+    "options": [
+      "$\\sqrt{\\frac{gR}{3}}$",
+      "$\\sqrt{\\frac{2gR}{3}}$",
+      "$\\sqrt{\\frac{gR}{2}}$",
+      "$\\sqrt{gR}$"
+    ],
+    "answer": 1,
+    "explanation": "It leaves when $N = 0$: $mg\\cos\\theta = \\frac{mv^2}{R}$, while energy gives $v^2 = 2gR(1 - \\cos\\theta)$. Together $\\cos\\theta = \\frac{2}{3}$, so $v^2 = \\frac{2gR}{3}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Circular Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A bob of mass $m$ on a string of length $l$ moves in a vertical circle. The graph of the tension in the string against the height of the bob above the lowest point is a straight line of slope",
+    "options": [
+      "$-\\frac{5mg}{l}$",
+      "$-\\frac{2mg}{l}$",
+      "$-\\frac{mg}{l}$",
+      "$-\\frac{3mg}{l}$"
+    ],
+    "answer": 3,
+    "explanation": "At height $h$, $v^2 = v_0^2 - 2gh$ and the weight's component along the string gives $T = \\frac{mv^2}{l} + mg\\left(1 - \\frac{h}{l}\\right) = \\frac{mv_0^2}{l} + mg - \\frac{3mgh}{l}$, so the slope is $-\\frac{3mg}{l}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Circular Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "On a flat road the greatest safe speed round a curve is limited by friction. If the radius of the curve is doubled and the friction coefficient falls to half because of rain, the greatest safe speed",
+    "options": [
+      "becomes $\\sqrt{2}$ times",
+      "becomes half",
+      "stays the same",
+      "doubles"
+    ],
+    "answer": 2,
+    "explanation": "$v_{max} = \\sqrt{\\mu rg}$, and the product $\\mu r$ is unchanged, so the speed is unchanged."
+  },
+  {
+    "subject": "physics",
+    "topic": "Circular Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A small ball enters a smooth vertical circular loop of radius $R$ at its lowest point, moving on the inside of the track with speed $\\sqrt{3gR}$. It loses contact with the track at a height above the lowest point of",
+    "options": [
+      "$\\frac{3R}{2}$",
+      "$\\frac{5R}{3}$",
+      "$R$",
+      "$\\frac{4R}{3}$"
+    ],
+    "answer": 3,
+    "explanation": "At an angle $\\theta$ above the horizontal through the centre, $v^2 = 3gR - 2gR(1 + \\sin\\theta)$ and contact is lost when $\\frac{v^2}{R} = g\\sin\\theta$, giving $\\sin\\theta = \\frac{1}{3}$ and a height $R\\left(1 + \\frac{1}{3}\\right) = \\frac{4R}{3}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Circular Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two runners start together from the same point and run round a circular track in the same direction at steady speeds, taking times $T_1$ and $T_2$ per lap, with $T_1 < T_2$. The faster runner first catches up with the slower after a time",
+    "options": [
+      "$T_2 - T_1$",
+      "$\\frac{T_1 + T_2}{2}$",
+      "$\\frac{T_1T_2}{T_1 + T_2}$",
+      "$\\frac{T_1T_2}{T_2 - T_1}$"
+    ],
+    "answer": 3,
+    "explanation": "The relative angular speed is $\\frac{2\\pi}{T_1} - \\frac{2\\pi}{T_2}$, and they meet when this has covered $2\\pi$: $t = \\frac{T_1T_2}{T_2 - T_1}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Circular Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A puck on a smooth horizontal table is tied to a string that passes through a small hole in the table to a block of twice the puck's mass hanging at rest below. If the puck moves in a circle of radius $r$ about the hole, its angular speed is",
+    "options": [
+      "$\\sqrt{\\frac{2g}{r}}$",
+      "$\\sqrt{\\frac{g}{2r}}$",
+      "$\\sqrt{\\frac{3g}{r}}$",
+      "$\\sqrt{\\frac{g}{r}}$"
+    ],
+    "answer": 0,
+    "explanation": "The tension equals the hanging weight $2mg$ and supplies the centripetal force: $2mg = m\\omega^2r$, so $\\omega = \\sqrt{\\frac{2g}{r}}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Circular Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A small ball is to go round a vertical circle of radius $l$, once fixed to a light rigid rod and once tied to a light string. The ratio of the least speed needed at the bottom with the rod to that with the string is",
+    "options": [
+      "$2 : \\sqrt{5}$",
+      "$\\sqrt{2} : \\sqrt{5}$",
+      "$4 : 5$",
+      "$1 : \\sqrt{5}$"
+    ],
+    "answer": 0,
+    "explanation": "A rod can hold the ball at the top with zero speed, so $v^2 = 4gl$; a string needs $\\sqrt{gl}$ at the top, so $v^2 = 5gl$. The ratio is $\\sqrt{4} : \\sqrt{5} = 2 : \\sqrt{5}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Circular Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A particle moves on a circle with its speed steadily increasing. Which statement about its acceleration is correct?",
+    "options": [
+      "Its part towards the centre stays constant",
+      "It has one part along the velocity and another towards the centre",
+      "It points exactly along the velocity",
+      "It points exactly towards the centre"
+    ],
+    "answer": 1,
+    "explanation": "The growing speed needs a tangential part $\\frac{dv}{dt}$, and the turning needs a centripetal part $\\frac{v^2}{r}$, which grows as $v$ grows."
+  },
+  {
+    "subject": "physics",
+    "topic": "Circular Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A particle moves round a circle of radius $r$ at constant speed $v$. Over one quarter of a revolution, the magnitude of its change in velocity and the magnitude of its average acceleration are",
+    "options": [
+      "$\\sqrt{2}v$ and $\\frac{v^2}{r}$",
+      "$2v$ and $\\frac{4v^2}{\\pi r}$",
+      "$\\sqrt{2}v$ and $\\frac{2\\sqrt{2}v^2}{\\pi r}$",
+      "$\\sqrt{2}v$ and $\\frac{\\sqrt{2}v^2}{\\pi r}$"
+    ],
+    "answer": 2,
+    "explanation": "The velocity turns through $90^\\circ$, so $|\\Delta\\vec{v}| = \\sqrt{2}v$. The time is $\\frac{\\pi r}{2v}$, so the average acceleration is $\\frac{\\sqrt{2}v \\times 2v}{\\pi r} = \\frac{2\\sqrt{2}v^2}{\\pi r}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Rotational Dynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A solid cylinder is to roll without slipping down an incline of angle $\\theta$. The least coefficient of static friction that allows this is",
+    "options": [
+      "$\\frac{\\tan\\theta}{3}$",
+      "$\\frac{2\\tan\\theta}{3}$",
+      "$\\frac{2\\tan\\theta}{7}$",
+      "$\\frac{\\tan\\theta}{2}$"
+    ],
+    "answer": 0,
+    "explanation": "With $a = \\frac{2}{3}g\\sin\\theta$, friction $f = mg\\sin\\theta - ma = \\frac{1}{3}mg\\sin\\theta$, and $f \\le \\mu mg\\cos\\theta$ gives $\\mu \\ge \\frac{\\tan\\theta}{3}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Rotational Dynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For a body rolling without slipping, the rotational kinetic energy is $\\frac{2}{7}$ of its total kinetic energy. The body is a",
+    "options": [
+      "uniform disc",
+      "thin ring",
+      "solid sphere",
+      "thin hollow sphere"
+    ],
+    "answer": 2,
+    "explanation": "The fraction is $\\frac{k^2/R^2}{1 + k^2/R^2}$; with $\\frac{k^2}{R^2} = \\frac{2}{5}$ for a solid sphere it is $\\frac{2/5}{7/5} = \\frac{2}{7}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Rotational Dynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A uniform disc of mass $M$ spins freely about its fixed vertical axis. A small lump of putty of mass $m$ is dropped gently onto it and sticks at its rim. The fraction of the disc's kinetic energy that is lost is",
+    "options": [
+      "$\\frac{m}{M + m}$",
+      "$\\frac{M}{M + 2m}$",
+      "$\\frac{2m}{M + 2m}$",
+      "$\\frac{2m}{M}$"
+    ],
+    "answer": 2,
+    "explanation": "Angular momentum is kept, so $K = \\frac{L^2}{2I}$ falls in the ratio $\\frac{I_0}{I'} = \\frac{MR^2/2}{MR^2/2 + mR^2} = \\frac{M}{M + 2m}$; the fraction lost is $\\frac{2m}{M + 2m}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Rotational Dynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The graph of the angular velocity of a flywheel of moment of inertia 2 kg m² against time is a straight line rising from 10 rad/s to 30 rad/s in 5 s. The torque on it and the angle it turns through in those 5 s are",
+    "options": [
+      "8 N m and 100 rad",
+      "4 N m and 50 rad",
+      "12 N m and 100 rad",
+      "8 N m and 150 rad"
+    ],
+    "answer": 0,
+    "explanation": "The slope gives $\\alpha = \\frac{20}{5} = 4\\ \\mathrm{rad\\,s^{-2}}$, so $\\tau = 2 \\times 4 = 8$ N m; the area under the graph is $\\frac{1}{2}(10 + 30) \\times 5 = 100$ rad."
+  },
+  {
+    "subject": "physics",
+    "topic": "Rotational Dynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A light string wound round a uniform disc-shaped pulley of mass $M$, free to turn about its fixed axle, carries a block of mass $m$ hanging from its free end. The acceleration of the block is",
+    "options": [
+      "$\\frac{mg}{2m + M}$",
+      "$\\frac{2mg}{2m + M}$",
+      "$\\frac{2mg}{m + 2M}$",
+      "$\\frac{mg}{m + M}$"
+    ],
+    "answer": 1,
+    "explanation": "$mg - T = ma$ and $TR = \\frac{1}{2}MR^2\\frac{a}{R}$ give $T = \\frac{Ma}{2}$, so $a = \\frac{mg}{m + M/2} = \\frac{2mg}{2m + M}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Rotational Dynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A uniform rod of length $L$, pivoted freely at one end, is held horizontal and released. At the instant of release, the linear acceleration of its free end is",
+    "options": [
+      "$g$",
+      "$\\frac{3g}{4}$",
+      "$\\frac{2g}{3}$",
+      "$\\frac{3g}{2}$"
+    ],
+    "answer": 3,
+    "explanation": "$\\tau = \\frac{MgL}{2}$ and $I = \\frac{ML^2}{3}$ give $\\alpha = \\frac{3g}{2L}$, so the free end accelerates at $\\alpha L = \\frac{3g}{2}$, more than $g$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Rotational Dynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A uniform rod of mass $M$ and length $L$ hangs at rest from a frictionless pivot at its top end. A small ball of mass $m$ moving horizontally with speed $v$ strikes its lower end and sticks there. The angular speed of the rod just after impact is",
+    "options": [
+      "$\\frac{3mv}{ML}$",
+      "$\\frac{12mv}{(M + 12m)L}$",
+      "$\\frac{3mv}{(M + 3m)L}$",
+      "$\\frac{mv}{(M + m)L}$"
+    ],
+    "answer": 2,
+    "explanation": "Angular momentum about the pivot is kept: $mvL = \\left(\\frac{ML^2}{3} + mL^2\\right)\\omega$, so $\\omega = \\frac{3mv}{(M + 3m)L}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Rotational Dynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For a uniform disc, the ratio of its moment of inertia about a tangent lying in its plane to that about a tangent perpendicular to its plane is",
+    "options": [
+      "6 : 5",
+      "3 : 5",
+      "5 : 6",
+      "1 : 2"
+    ],
+    "answer": 2,
+    "explanation": "In the plane: $\\frac{1}{4}MR^2 + MR^2 = \\frac{5}{4}MR^2$. Perpendicular: $\\frac{1}{2}MR^2 + MR^2 = \\frac{3}{2}MR^2$. The ratio is 5 : 6."
+  },
+  {
+    "subject": "physics",
+    "topic": "Rotational Dynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The moment of inertia of a thin uniform rectangular plate of mass $M$ and sides $a$ and $b$, about an axis perpendicular to the plate through one corner, is",
+    "options": [
+      "$\\frac{M(a^2 + b^2)}{12}$",
+      "$\\frac{M(a^2 + b^2)}{6}$",
+      "$\\frac{M(a^2 + b^2)}{3}$",
+      "$\\frac{M(a^2 + b^2)}{4}$"
+    ],
+    "answer": 2,
+    "explanation": "About the centre $I = \\frac{M(a^2 + b^2)}{12}$; the corner is $\\frac{\\sqrt{a^2 + b^2}}{2}$ away, so $I = \\frac{M(a^2 + b^2)}{12} + \\frac{M(a^2 + b^2)}{4} = \\frac{M(a^2 + b^2)}{3}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Rotational Dynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A solid sphere and a thin ring of the same mass roll without slipping at the same speed on a level floor. The ratio of the total kinetic energy of the sphere to that of the ring is",
+    "options": [
+      "7 : 5",
+      "7 : 10",
+      "2 : 5",
+      "10 : 7"
+    ],
+    "answer": 1,
+    "explanation": "$K = \\frac{1}{2}mv^2\\left(1 + \\frac{k^2}{R^2}\\right)$: $\\frac{7}{10}mv^2$ for the sphere and $mv^2$ for the ring, a ratio of 7 : 10."
+  },
+  {
+    "subject": "physics",
+    "topic": "Rotational Dynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A thin ring rolling without slipping at speed $v$ comes to an incline of angle $\\theta$ and rolls up it. The distance it travels up the incline before stopping is",
+    "options": [
+      "$\\frac{v^2}{2g\\sin\\theta}$",
+      "$\\frac{3v^2}{4g\\sin\\theta}$",
+      "$\\frac{7v^2}{10g\\sin\\theta}$",
+      "$\\frac{v^2}{g\\sin\\theta}$"
+    ],
+    "answer": 3,
+    "explanation": "A rolling ring has $K = \\frac{1}{2}mv^2 + \\frac{1}{2}mR^2\\frac{v^2}{R^2} = mv^2$; this equals $mgs\\sin\\theta$, so $s = \\frac{v^2}{g\\sin\\theta}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Rotational Dynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The slope of the graph of the angular momentum of a rotating body against time gives",
+    "options": [
+      "its moment of inertia",
+      "its angular acceleration",
+      "the torque on it",
+      "its power"
+    ],
+    "answer": 2,
+    "explanation": "$\\vec{\\tau} = \\frac{d\\vec{L}}{dt}$, so the slope of an angular momentum-time graph is the torque."
+  },
+  {
+    "subject": "physics",
+    "topic": "Rotational Dynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A constant torque takes a wheel of moment of inertia 0.5 kg m² from rest to 600 rev/min in 10 s. The average power delivered to it over that time is",
+    "options": [
+      "$10\\pi^2$ W",
+      "$40\\pi^2$ W",
+      "$20\\pi^2$ W",
+      "$5\\pi^2$ W"
+    ],
+    "answer": 0,
+    "explanation": "$\\omega = 600 \\times \\frac{2\\pi}{60} = 20\\pi$ rad/s, so the wheel gains $\\frac{1}{2} \\times 0.5 \\times (20\\pi)^2 = 100\\pi^2$ J, and the average power is $\\frac{100\\pi^2}{10} = 10\\pi^2$ W."
+  },
+  {
+    "subject": "physics",
+    "topic": "Rotational Dynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A block slides down a smooth incline, and a solid cylinder rolls without slipping down an identical incline from the same height, both starting from rest. The ratio of the cylinder's time to reach the bottom to the block's time is",
+    "options": [
+      "$\\frac{3}{2}$",
+      "$\\sqrt{\\frac{2}{3}}$",
+      "$\\sqrt{\\frac{7}{5}}$",
+      "$\\sqrt{\\frac{3}{2}}$"
+    ],
+    "answer": 3,
+    "explanation": "The block accelerates at $g\\sin\\theta$ and the cylinder at $\\frac{2}{3}g\\sin\\theta$. For the same distance $t \\propto \\frac{1}{\\sqrt{a}}$, so the ratio is $\\sqrt{\\frac{3}{2}}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Rotational Dynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A string wound round a solid cylinder of mass $M$ lying on a rough horizontal floor leaves from the top of the cylinder and is pulled horizontally with a force $F$. If the cylinder rolls without slipping, the acceleration of its centre is",
+    "options": [
+      "$\\frac{F}{M}$",
+      "$\\frac{2F}{M}$",
+      "$\\frac{2F}{3M}$",
+      "$\\frac{4F}{3M}$"
+    ],
+    "answer": 3,
+    "explanation": "With friction $f$ forward, $F + f = Ma$ and $(F - f)R = \\frac{1}{2}MR^2\\frac{a}{R}$, so $F - f = \\frac{Ma}{2}$. Adding gives $2F = \\frac{3Ma}{2}$, so $a = \\frac{4F}{3M}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Rotational Dynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A light string is wound round a uniform disc of mass $m$; its free end is held fixed and the disc is let go, so it falls as the string unwinds. The tension in the string is",
+    "options": [
+      "$mg$",
+      "$\\frac{2mg}{3}$",
+      "$\\frac{mg}{3}$",
+      "$\\frac{mg}{2}$"
+    ],
+    "answer": 2,
+    "explanation": "$mg - T = ma$ and $TR = \\frac{1}{2}mR^2\\frac{a}{R}$ give $a = \\frac{2g}{3}$ and $T = \\frac{ma}{2} = \\frac{mg}{3}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Rotational Dynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A particle of mass $m$ has angular momentum of magnitude $L$ about a fixed point. The rate at which the line joining the point to the particle sweeps out area is",
+    "options": [
+      "$\\frac{mL}{2}$",
+      "$\\frac{L}{m}$",
+      "$\\frac{2L}{m}$",
+      "$\\frac{L}{2m}$"
+    ],
+    "answer": 3,
+    "explanation": "In time $dt$ the line sweeps $dA = \\frac{1}{2}|\\vec{r} \\times \\vec{v}\\,dt|$, so $\\frac{dA}{dt} = \\frac{|\\vec{r} \\times m\\vec{v}|}{2m} = \\frac{L}{2m}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Rotational Dynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Suppose the Earth, taken as a uniform sphere, contracted to half its present radius with no change in mass. The new length of the day and the factor by which its rotational kinetic energy changes would be",
+    "options": [
+      "12 h, and 2 times larger",
+      "6 h, and 2 times larger",
+      "6 h, and 4 times larger",
+      "24 h, and unchanged"
+    ],
+    "answer": 2,
+    "explanation": "$I \\propto R^2$ falls to $\\frac{1}{4}$, so with $L$ conserved $\\omega$ rises 4 times and the day becomes $\\frac{24}{4} = 6$ h; $K = \\frac{L^2}{2I}$ becomes 4 times larger."
+  },
+  {
+    "subject": "physics",
+    "topic": "Gravitation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Taking the Earth as a uniform sphere of radius $R$, the height above the surface at which $g$ has the same value as at a depth $\\frac{R}{2}$ below the surface is",
+    "options": [
+      "$(\\sqrt{2} - 1)R$",
+      "$\\frac{R}{2}$",
+      "$(\\sqrt{2} + 1)R$",
+      "$\\frac{R}{4}$"
+    ],
+    "answer": 0,
+    "explanation": "At depth $\\frac{R}{2}$, $g' = g\\left(1 - \\frac{1}{2}\\right) = \\frac{g}{2}$. Then $g\\frac{R^2}{(R + h)^2} = \\frac{g}{2}$ gives $R + h = \\sqrt{2}R$, so $h = (\\sqrt{2} - 1)R$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Gravitation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A planet has twice the radius of the Earth and half its mean density. The escape speed from its surface is how many times that from the Earth?",
+    "options": [
+      "2",
+      "$\\sqrt{2}$",
+      "$2\\sqrt{2}$",
+      "1"
+    ],
+    "answer": 1,
+    "explanation": "$v_e = \\sqrt{\\frac{2GM}{R}} = R\\sqrt{\\frac{8\\pi G\\rho}{3}}$, so $v_e \\propto R\\sqrt{\\rho}$ and the factor is $2 \\times \\frac{1}{\\sqrt{2}} = \\sqrt{2}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Gravitation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A satellite of mass $m$ circles a planet of mass $M$ in an orbit of radius $r$. The least energy needed to move it into a circular orbit of radius $2r$ is",
+    "options": [
+      "$\\frac{GMm}{r}$",
+      "$\\frac{GMm}{2r}$",
+      "$\\frac{GMm}{8r}$",
+      "$\\frac{GMm}{4r}$"
+    ],
+    "answer": 3,
+    "explanation": "Orbital energy is $-\\frac{GMm}{2r}$, so the change is $-\\frac{GMm}{4r} - \\left(-\\frac{GMm}{2r}\\right) = \\frac{GMm}{4r}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Gravitation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "One satellite orbits just above the Earth's surface and another at a height of $3R$ above it, where $R$ is the Earth's radius. The period of the higher satellite is how many times that of the lower one?",
+    "options": [
+      "$3\\sqrt{3}$",
+      "16",
+      "4",
+      "8"
+    ],
+    "answer": 3,
+    "explanation": "The orbit radii are $R$ and $4R$, and $T \\propto r^{3/2}$, so the ratio is $4^{3/2} = 8$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Gravitation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For the planets of the solar system, $\\log T$ is plotted against $\\log r$, where $T$ is the orbital period and $r$ the mean orbital radius. The points lie on a straight line of slope",
+    "options": [
+      "$\\frac{3}{2}$",
+      "2",
+      "3",
+      "$\\frac{2}{3}$"
+    ],
+    "answer": 0,
+    "explanation": "Kepler's third law $T^2 \\propto r^3$ gives $\\log T = \\frac{3}{2}\\log r + \\text{constant}$, a straight line of slope $\\frac{3}{2}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Gravitation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Taking the Earth as a uniform sphere of radius $R$, at which two distances from its centre is the acceleration due to gravity one-quarter of its surface value?",
+    "options": [
+      "$\\frac{R}{2}$ and $4R$",
+      "$\\frac{R}{2}$ and $2R$",
+      "$\\frac{R}{4}$ and $4R$",
+      "$\\frac{R}{4}$ and $2R$"
+    ],
+    "answer": 3,
+    "explanation": "Inside, $g$ grows in proportion to $r$, so $g = \\frac{g_s}{4}$ at $r = \\frac{R}{4}$; outside it falls as $\\frac{1}{r^2}$, so $\\frac{R^2}{r^2} = \\frac{1}{4}$ gives $r = 2R$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Gravitation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A satellite of mass $m$ moves in a circular orbit of radius $r$ round a planet of mass $M$. The least extra kinetic energy that must be given to it so that it escapes the planet's pull is",
+    "options": [
+      "$\\frac{GMm}{2r}$",
+      "$\\frac{GMm}{4r}$",
+      "$\\frac{2GMm}{r}$",
+      "$\\frac{GMm}{r}$"
+    ],
+    "answer": 0,
+    "explanation": "Its total energy is $-\\frac{GMm}{2r}$ and it must reach zero, so $\\frac{GMm}{2r}$ extra is needed, equal to its orbital kinetic energy."
+  },
+  {
+    "subject": "physics",
+    "topic": "Gravitation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Taking $g = 9.8\\ \\mathrm{m\\,s^{-2}}$ and the Earth's radius as 6400 km, about how many times faster than now would the Earth have to spin for a body at the equator to feel weightless?",
+    "options": [
+      "4",
+      "34",
+      "289",
+      "17"
+    ],
+    "answer": 3,
+    "explanation": "Weightlessness needs $\\omega^2R = g$, so $\\omega = \\sqrt{\\frac{9.8}{6.4 \\times 10^6}} \\approx 1.24 \\times 10^{-3}$ rad/s, against the present $\\frac{2\\pi}{86400} \\approx 7.27 \\times 10^{-5}$ rad/s, about 17 times."
+  },
+  {
+    "subject": "physics",
+    "topic": "Gravitation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Taking the Earth as a uniform sphere of mass $M$ and radius $R$, the work needed to lift a body of mass $m$ slowly from the Earth's centre to its surface through a narrow tunnel is",
+    "options": [
+      "$\\frac{GMm}{4R}$",
+      "$\\frac{GMm}{R}$",
+      "$\\frac{GMm}{2R}$",
+      "$\\frac{3GMm}{2R}$"
+    ],
+    "answer": 2,
+    "explanation": "The potential is $-\\frac{3GM}{2R}$ at the centre and $-\\frac{GM}{R}$ at the surface, so $W = m\\left(-\\frac{GM}{R} + \\frac{3GM}{2R}\\right) = \\frac{GMm}{2R}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Gravitation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A body is thrown straight up from the Earth's surface with half the escape speed. Ignoring air resistance, the greatest height it reaches, in terms of the Earth's radius $R$, is",
+    "options": [
+      "$\\frac{R}{2}$",
+      "$R$",
+      "$\\frac{R}{3}$",
+      "$\\frac{R}{4}$"
+    ],
+    "answer": 2,
+    "explanation": "$\\frac{1}{2}m\\frac{v_e^2}{4} = \\frac{GMm}{4R} = GMm\\left(\\frac{1}{R} - \\frac{1}{r}\\right)$ gives $r = \\frac{4R}{3}$, so $h = \\frac{R}{3}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Gravitation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For a satellite in a circular orbit, its kinetic energy, potential energy and total energy are in the ratio",
+    "options": [
+      "$1 : -2 : -1$",
+      "$1 : 2 : 3$",
+      "$2 : -1 : 1$",
+      "$1 : -1 : -2$"
+    ],
+    "answer": 0,
+    "explanation": "$K = \\frac{GMm}{2r}$, $U = -\\frac{GMm}{r}$ and $E = K + U = -\\frac{GMm}{2r}$, giving $1 : -2 : -1$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Gravitation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Because of the Earth's rotation, the effective value of $g$ at a place is reduced below its value at the poles. The ratio of this reduction at latitude $60^\\circ$ to that at the equator is",
+    "options": [
+      "1 : 4",
+      "$\\sqrt{3} : 2$",
+      "1 : 2",
+      "3 : 4"
+    ],
+    "answer": 0,
+    "explanation": "The reduction is $\\omega^2R\\cos^2\\lambda$, and $\\cos^2 60^\\circ = \\frac{1}{4}$ while $\\cos^2 0^\\circ = 1$, so the ratio is 1 : 4."
+  },
+  {
+    "subject": "physics",
+    "topic": "Gravitation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Three equal masses $m$ sit at the corners of an equilateral triangle of side $a$ and move round its centre in a circle under their mutual gravity alone, keeping the triangle's shape. The speed of each mass is",
+    "options": [
+      "$\\sqrt{\\frac{2Gm}{a}}$",
+      "$\\sqrt{\\frac{Gm}{a}}$",
+      "$\\sqrt{\\frac{\\sqrt{3}Gm}{a}}$",
+      "$\\sqrt{\\frac{Gm}{\\sqrt{3}a}}$"
+    ],
+    "answer": 1,
+    "explanation": "The net pull on each mass is $2\\frac{Gm^2}{a^2}\\cos 30^\\circ = \\frac{\\sqrt{3}Gm^2}{a^2}$ towards the centre, and the radius is $\\frac{a}{\\sqrt{3}}$, so $\\frac{mv^2\\sqrt{3}}{a} = \\frac{\\sqrt{3}Gm^2}{a^2}$ and $v = \\sqrt{\\frac{Gm}{a}}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Gravitation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A thin uniform ring of mass $M$ and radius $R$ produces a gravitational field along its axis. The field is strongest at a distance from the centre of the ring of",
+    "options": [
+      "$\\sqrt{2}R$",
+      "$R$",
+      "$\\frac{R}{\\sqrt{2}}$",
+      "$\\frac{R}{2}$"
+    ],
+    "answer": 2,
+    "explanation": "On the axis $E = \\frac{GMx}{(R^2 + x^2)^{3/2}}$; setting $\\frac{dE}{dx} = 0$ gives $R^2 + x^2 = 3x^2$, so $x = \\frac{R}{\\sqrt{2}}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Gravitation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A satellite moves in a circular orbit whose radius is one-quarter that of a geostationary orbit. Its period is",
+    "options": [
+      "6 h",
+      "1.5 h",
+      "12 h",
+      "3 h"
+    ],
+    "answer": 3,
+    "explanation": "$T \\propto r^{3/2}$, so $T = 24 \\times \\left(\\frac{1}{4}\\right)^{3/2} = \\frac{24}{8} = 3$ h."
+  },
+  {
+    "subject": "physics",
+    "topic": "Gravitation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Four particles, each of mass $m$, are placed at the corners of a square of side $a$. The gravitational potential energy of the system is",
+    "options": [
+      "$-\\frac{4Gm^2}{a}$",
+      "$-\\frac{(2 + \\sqrt{2})Gm^2}{a}$",
+      "$-\\frac{(4 + \\sqrt{2})Gm^2}{a}$",
+      "$-\\frac{(4 + 2\\sqrt{2})Gm^2}{a}$"
+    ],
+    "answer": 2,
+    "explanation": "There are four side pairs, each $-\\frac{Gm^2}{a}$, and two diagonal pairs, each $-\\frac{Gm^2}{\\sqrt{2}a}$, totalling $-\\frac{(4 + \\sqrt{2})Gm^2}{a}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Gravitation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A planet moves round the Sun in an ellipse of eccentricity $e$. The ratio of its speed at the nearest point to its speed at the farthest point is",
+    "options": [
+      "$\\left(\\frac{1 + e}{1 - e}\\right)^2$",
+      "$\\frac{1 - e}{1 + e}$",
+      "$\\sqrt{\\frac{1 + e}{1 - e}}$",
+      "$\\frac{1 + e}{1 - e}$"
+    ],
+    "answer": 3,
+    "explanation": "Angular momentum is kept, so $v_pr_p = v_ar_a$. With $r_p = a(1 - e)$ and $r_a = a(1 + e)$, $\\frac{v_p}{v_a} = \\frac{1 + e}{1 - e}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Gravitation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The period of a satellite orbiting just above the surface of a uniform planet of mean density $\\rho$ is",
+    "options": [
+      "$2\\pi\\sqrt{\\frac{3}{G\\rho}}$",
+      "$\\sqrt{\\frac{3\\pi}{G\\rho}}$",
+      "$\\sqrt{\\frac{4\\pi}{3G\\rho}}$",
+      "$\\sqrt{\\frac{\\pi}{G\\rho}}$"
+    ],
+    "answer": 1,
+    "explanation": "$T = 2\\pi\\sqrt{\\frac{R^3}{GM}}$ with $M = \\frac{4}{3}\\pi R^3\\rho$ gives $T = 2\\pi\\sqrt{\\frac{3}{4\\pi G\\rho}} = \\sqrt{\\frac{3\\pi}{G\\rho}}$, independent of the radius."
+  }
+]

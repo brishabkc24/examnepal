@@ -1,0 +1,1442 @@
+[
+  {
+    "subject": "aptitude",
+    "topic": "Averages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A tea stall sold 40 cups on Sunday and 4 more cups each day than the day before, up to Saturday. What was the average number of cups sold a day that week?",
+    "options": [
+      "52",
+      "56",
+      "54",
+      "50"
+    ],
+    "answer": 0,
+    "explanation": "The daily sales 40, 44, ..., 64 form an arithmetic progression, so the average is the middle (Wednesday) value, $\\frac{40 + 64}{2} = 52$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Averages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "What is the average of the first 20 odd multiples of 3?",
+    "options": [
+      "61.5",
+      "57",
+      "60",
+      "63"
+    ],
+    "answer": 2,
+    "explanation": "They are 3, 9, 15, ..., 117, an arithmetic progression, so the average is $\\frac{3 + 117}{2} = 60$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Averages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A batter averaged 36 runs per innings. In his next innings he was out for 0, and his average fell to 33. How many innings had he played before that duck?",
+    "options": [
+      "12",
+      "11",
+      "10",
+      "33"
+    ],
+    "answer": 1,
+    "explanation": "If he had played n innings, $36n = 33(n + 1)$, so $3n = 33$ and $n = 11$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Averages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The average of ten numbers is 50. Each number is multiplied by 3 and then 4 is subtracted from it. What is the new average?",
+    "options": [
+      "150",
+      "142",
+      "154",
+      "146"
+    ],
+    "answer": 3,
+    "explanation": "The average goes through the same steps as each number: $3 \\times 50 - 4 = 146$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Averages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A phone's battery level was noted at 9 a.m. on each of seven days. The average of the first four readings was 62%, of the last four 58%, and of all seven 60%. What was the reading on the fourth day?",
+    "options": [
+      "58%",
+      "62%",
+      "64%",
+      "60%"
+    ],
+    "answer": 3,
+    "explanation": "The fourth day is counted in both groups: $4 \\times 62 + 4 \\times 58 - 7 \\times 60 = 248 + 232 - 420 = 60$, so the reading was 60%."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Averages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A shop tracks a 3-day moving average of its sales. The average for Monday to Wednesday was 300 items and for Tuesday to Thursday 320 items. Monday's sales were 250 items. What were Thursday's sales?",
+    "options": [
+      "270",
+      "330",
+      "310",
+      "320"
+    ],
+    "answer": 2,
+    "explanation": "The two windows share Tuesday and Wednesday, so Thursday $-$ Monday $= 3 \\times (320 - 300) = 60$, giving Thursday $= 250 + 60 = 310$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Averages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The house numbers of 11 houses on a lane have a mean of 23. House number 7 is pulled down. What is the mean house number of the houses left?",
+    "options": [
+      "24",
+      "23.6",
+      "24.6",
+      "25.6"
+    ],
+    "answer": 2,
+    "explanation": "The total is $11 \\times 23 = 253$; without house 7 it is 246, and $246 \\div 10 = 24.6$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Averages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A course grade counts assignments 20%, the mid-term 30% and the final exam 50%. A student scored 80 in assignments and 65 in the mid-term. What must she score in the final to get an overall 75?",
+    "options": [
+      "77",
+      "79",
+      "80",
+      "75"
+    ],
+    "answer": 1,
+    "explanation": "$0.2 \\times 80 + 0.3 \\times 65 = 35.5$, so $0.5x = 75 - 35.5 = 39.5$ and $x = 79$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Averages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Every three-digit number whose digits are each 1, 2 or 3 (digits may repeat) is written down. What is the average of these numbers?",
+    "options": [
+      "222",
+      "233",
+      "200",
+      "211"
+    ],
+    "answer": 0,
+    "explanation": "There are 27 such numbers and each place holds 1, 2 and 3 equally often, so every digit averages 2 and the average number is 222."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Averages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A cyclist rides three equal stretches of road at 20 km/h, 30 km/h and 60 km/h. What is her average speed for the whole ride?",
+    "options": [
+      "36.67 km/h",
+      "40 km/h",
+      "33.33 km/h",
+      "30 km/h"
+    ],
+    "answer": 3,
+    "explanation": "For equal distances d, the time is $\\frac{d}{20} + \\frac{d}{30} + \\frac{d}{60} = \\frac{d}{10}$, so the average speed is $\\frac{3d}{d/10} = 30$ km/h."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Averages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The average of nine consecutive even numbers is 0. What is the largest of them?",
+    "options": [
+      "8",
+      "16",
+      "4",
+      "9"
+    ],
+    "answer": 0,
+    "explanation": "Nine consecutive even numbers centred on 0 run from $-8$ to 8, so the largest is 8."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Averages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The average of 25 readings was worked out as 48. Later it was found that a reading of 73 had been copied as 37 and a reading of 19 had been copied as 91. What is the correct average?",
+    "options": [
+      "49.44",
+      "48.72",
+      "47.28",
+      "46.56"
+    ],
+    "answer": 3,
+    "explanation": "The correct total is $1200 + (73 - 37) - (91 - 19) = 1200 + 36 - 72 = 1164$, and $1164 \\div 25 = 46.56$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Averages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The average of five temperature readings is 20 °C. If every reading is converted to degrees Fahrenheit, what is their average?",
+    "options": [
+      "36 °F",
+      "64 °F",
+      "52 °F",
+      "68 °F"
+    ],
+    "answer": 3,
+    "explanation": "The conversion $F = \\frac{9}{5}C + 32$ is linear, so the average converts the same way: $\\frac{9}{5} \\times 20 + 32 = 68$ °F."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Averages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In a quiz, the boys averaged 62 points, the girls 70 points and the whole class 65 points. What is the ratio of the number of boys to the number of girls?",
+    "options": [
+      "3 : 5",
+      "5 : 3",
+      "5 : 8",
+      "8 : 5"
+    ],
+    "answer": 1,
+    "explanation": "By alligation, boys : girls $= (70 - 65) : (65 - 62) = 5 : 3$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Averages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "By how much does the average of the first 100 natural numbers exceed the average of the first 60 natural numbers?",
+    "options": [
+      "40",
+      "19.5",
+      "20",
+      "20.5"
+    ],
+    "answer": 2,
+    "explanation": "The averages are $\\frac{101}{2} = 50.5$ and $\\frac{61}{2} = 30.5$, which differ by 20."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Averages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Five different positive whole numbers have a mean of 10. What is the greatest possible value of the largest of them?",
+    "options": [
+      "36",
+      "46",
+      "41",
+      "40"
+    ],
+    "answer": 3,
+    "explanation": "The total is 50. Making the other four as small as possible (1, 2, 3, 4, total 10) leaves $50 - 10 = 40$ for the largest."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Averages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Thirty students averaged 64 marks. Without the top scorer, the other 29 averaged 63. Without both the top and the bottom scorer, the remaining 28 averaged 64. What did the bottom scorer get?",
+    "options": [
+      "37",
+      "35",
+      "31",
+      "93"
+    ],
+    "answer": 1,
+    "explanation": "The 29 total $29 \\times 63 = 1827$; the 28 total $28 \\times 64 = 1792$; so the bottom scorer got $1827 - 1792 = 35$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Averages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The average of a number x and its reciprocal $\\frac{1}{x}$ is 1.25, and x is greater than 1. What is x?",
+    "options": [
+      "1.25",
+      "2",
+      "4",
+      "2.5"
+    ],
+    "answer": 1,
+    "explanation": "$x + \\frac{1}{x} = 2.5$ gives $2x^2 - 5x + 2 = 0$, so $x = 2$ or $\\frac{1}{2}$; since $x > 1$, $x = 2$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Averages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A runner's first lap takes 60 seconds. Each later lap takes 2 seconds more than the average of all the laps before it. How long does the third lap take?",
+    "options": [
+      "62 seconds",
+      "63 seconds",
+      "64 seconds",
+      "63.5 seconds"
+    ],
+    "answer": 1,
+    "explanation": "Lap 2 takes $60 + 2 = 62$ s. The average of the first two laps is 61 s, so lap 3 takes $61 + 2 = 63$ s."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Averages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "What is the average of the ten numbers 1, 2, 4, 8, ..., 512, where each number is double the one before?",
+    "options": [
+      "51.2",
+      "256.5",
+      "102.4",
+      "102.3"
+    ],
+    "answer": 3,
+    "explanation": "Their sum is $2^{10} - 1 = 1023$, so the average is $1023 \\div 10 = 102.3$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Averages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The average of the first few odd natural numbers 1, 3, 5, ... is 37. What is their sum?",
+    "options": [
+      "2738",
+      "1406",
+      "1332",
+      "1369"
+    ],
+    "answer": 3,
+    "explanation": "The average of the first k odd numbers is k, so $k = 37$, and their sum is $k^2 = 37^2 = 1369$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Averages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A teacher adds 5 bonus marks to the score of each girl in a class of 30 students, 12 of whom are girls. By how much does the class average rise?",
+    "options": [
+      "2.5 marks",
+      "5 marks",
+      "0.4 marks",
+      "2 marks"
+    ],
+    "answer": 3,
+    "explanation": "The class total rises by $12 \\times 5 = 60$ marks, so the average rises by $60 \\div 30 = 2$ marks."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Averages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Seven numbers have an average of 18. Adding an eighth number raises the average by 2, and then adding a ninth number raises it by a further 2. What is the sum of the two numbers added?",
+    "options": [
+      "68",
+      "40",
+      "72",
+      "76"
+    ],
+    "answer": 2,
+    "explanation": "The ninth number brings the total to $9 \\times 22 = 198$ from $7 \\times 18 = 126$, so the two added numbers sum to $198 - 126 = 72$ (they are 34 and 38)."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Averages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A delivery rider covers 30 km at 40 km/h, waits 15 minutes at a shop, and then covers another 30 km at 60 km/h. What is his average speed for the whole trip, including the wait?",
+    "options": [
+      "50 km/h",
+      "40 km/h",
+      "45 km/h",
+      "48 km/h"
+    ],
+    "answer": 1,
+    "explanation": "The time is $0.75 + 0.25 + 0.5 = 1.5$ hours for 60 km, so the average speed is $60 \\div 1.5 = 40$ km/h."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Averages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A two-digit number and the number formed by reversing its digits have an average of 66. The tens digit is 2 more than the units digit. What is the number?",
+    "options": [
+      "84",
+      "75",
+      "66",
+      "57"
+    ],
+    "answer": 1,
+    "explanation": "The two numbers add to $11(a + b) = 132$, so $a + b = 12$; with $a - b = 2$, $a = 7$ and $b = 5$, giving 75."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Averages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Five parcels are weighed two at a time in every possible pair, giving 10 weighings whose average is 18 kg. What is the average weight of one parcel?",
+    "options": [
+      "18 kg",
+      "9 kg",
+      "7.2 kg",
+      "36 kg"
+    ],
+    "answer": 1,
+    "explanation": "Each parcel appears in 4 of the 10 pairs, so the pair weights total $4 \\times$ (sum of parcels) $= 180$; the parcels total 45 kg and average 9 kg."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Averages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Four numbers form an arithmetic progression with common difference 6, and their average is 25. What is the largest number?",
+    "options": [
+      "37",
+      "31",
+      "34",
+      "40"
+    ],
+    "answer": 2,
+    "explanation": "The average of 4 terms is $a + 9 = 25$, so $a = 16$ and the largest is $16 + 18 = 34$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Averages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "On a feedback form, ratings 1, 2, 3, 4 and 5 were chosen by 4, 6, 10, 12 and 8 people respectively. What is the mean rating?",
+    "options": [
+      "3.35",
+      "3",
+      "3.25",
+      "3.5"
+    ],
+    "answer": 0,
+    "explanation": "The weighted total is $4 + 12 + 30 + 48 + 40 = 134$ from 40 people, so the mean is $134 \\div 40 = 3.35$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Averages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A car's fuel use averaged 15 km per litre over its first 300 km. How many more kilometres must it run at 20 km per litre to bring the overall average to 16 km per litre?",
+    "options": [
+      "150 km",
+      "80 km",
+      "100 km",
+      "120 km"
+    ],
+    "answer": 2,
+    "explanation": "The first 300 km used 20 litres. With x more km, $\\frac{300 + x}{20 + x/20} = 16$ gives $300 + x = 320 + 0.8x$, so $x = 100$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Averages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "What is the average of the 100 numbers 1, $-2$, 3, $-4$, ..., 99, $-100$?",
+    "options": [
+      "$-1$",
+      "0.5",
+      "$-0.5$",
+      "0"
+    ],
+    "answer": 2,
+    "explanation": "The numbers pair as $(1 - 2) + (3 - 4) + \\dots$, giving 50 pairs of $-1$, a total of $-50$, so the average is $-50 \\div 100 = -0.5$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Averages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "What is the average of the cubes of the first 8 natural numbers?",
+    "options": [
+      "182.25",
+      "128",
+      "162",
+      "144"
+    ],
+    "answer": 2,
+    "explanation": "$1^3 + 2^3 + \\dots + 8^3 = \\left(\\frac{8 \\times 9}{2}\\right)^2 = 1296$, and $1296 \\div 8 = 162$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Mixtures and Alligation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A school canteen has 60 litres of lemonade that is 15% lemon juice. How much plain water must be added so that lemon juice makes up 12% of it?",
+    "options": [
+      "12 litres",
+      "15 litres",
+      "9 litres",
+      "18 litres"
+    ],
+    "answer": 1,
+    "explanation": "The juice is $0.15 \\times 60 = 9$ litres; for it to be 12%, the total must be $9 \\div 0.12 = 75$ litres, so add 15 litres."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Mixtures and Alligation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In what ratio must chilli powder costing Rs. 640 per kg be mixed with chilli powder costing Rs. 880 per kg so that the mixture costs Rs. 720 per kg?",
+    "options": [
+      "3 : 2",
+      "3 : 1",
+      "1 : 2",
+      "2 : 1"
+    ],
+    "answer": 3,
+    "explanation": "By alligation, cheaper : dearer $= (880 - 720) : (720 - 640) = 160 : 80 = 2 : 1$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Mixtures and Alligation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A bottle holds 80 ml of pure alcohol. Three times, 20 ml is poured out and the bottle is topped up with water. How much alcohol is left in it?",
+    "options": [
+      "20 ml",
+      "33.75 ml",
+      "45 ml",
+      "35 ml"
+    ],
+    "answer": 1,
+    "explanation": "Each round keeps $\\frac{3}{4}$ of the alcohol, so $80 \\times \\left(\\frac{3}{4}\\right)^3 = 80 \\times \\frac{27}{64} = 33.75$ ml remain."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Mixtures and Alligation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A goldsmith melts 30 g of 22-carat gold together with 20 g of 18-carat gold. What is the carat value of the result?",
+    "options": [
+      "20 carat",
+      "21 carat",
+      "20.4 carat",
+      "20.8 carat"
+    ],
+    "answer": 2,
+    "explanation": "The weighted average is $\\frac{30 \\times 22 + 20 \\times 18}{50} = \\frac{1020}{50} = 20.4$ carat."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Mixtures and Alligation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two flasks of the same size are full of sugar syrup, one with sugar and water in the ratio 2 : 3 and the other 1 : 4. Both are emptied into one jug. What is the ratio of sugar to water in the jug?",
+    "options": [
+      "3 : 7",
+      "1 : 2",
+      "3 : 4",
+      "2 : 7"
+    ],
+    "answer": 0,
+    "explanation": "Sugar makes up $\\frac{2}{5}$ and $\\frac{1}{5}$ of equal volumes, so the mixture is $\\frac{1}{2}\\left(\\frac{2}{5} + \\frac{1}{5}\\right) = \\frac{3}{10}$ sugar, a ratio of 3 : 7."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Mixtures and Alligation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A florist makes a bouquet of 15 flowers from roses at Rs. 40 each and lilies at Rs. 90 each, and the flowers cost Rs. 850 in all. How many roses are in it?",
+    "options": [
+      "5",
+      "9",
+      "10",
+      "12"
+    ],
+    "answer": 2,
+    "explanation": "With r roses, $40r + 90(15 - r) = 850$, so $1350 - 50r = 850$ and $r = 10$ (with 5 lilies)."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Mixtures and Alligation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "How many kg of an alloy that is 30% copper must be melted with 12 kg of an alloy that is 75% copper to get an alloy that is 50% copper?",
+    "options": [
+      "15 kg",
+      "18 kg",
+      "9.6 kg",
+      "12 kg"
+    ],
+    "answer": 0,
+    "explanation": "By alligation, 30% alloy : 75% alloy $= (75 - 50) : (50 - 30) = 5 : 4$, so $\\frac{5}{4} \\times 12 = 15$ kg."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Mixtures and Alligation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A tuition centre charges Rs. 1,500 a month for its morning batch and Rs. 2,100 for its evening batch. Its 60 students pay an average of Rs. 1,740. How many are in the morning batch?",
+    "options": [
+      "30",
+      "24",
+      "40",
+      "36"
+    ],
+    "answer": 3,
+    "explanation": "Morning : evening $= (2100 - 1740) : (1740 - 1500) = 360 : 240 = 3 : 2$, so the morning batch has $\\frac{3}{5} \\times 60 = 36$ students."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Mixtures and Alligation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Sea water is 5% salt by weight. How much water must evaporate from 60 kg of it to leave brine that is 8% salt?",
+    "options": [
+      "22.5 kg",
+      "37.5 kg",
+      "20 kg",
+      "24 kg"
+    ],
+    "answer": 0,
+    "explanation": "The salt is $0.05 \\times 60 = 3$ kg; at 8% the brine weighs $3 \\div 0.08 = 37.5$ kg, so $60 - 37.5 = 22.5$ kg evaporates."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Mixtures and Alligation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A 20-litre can is full of petrol. First 4 litres are drawn out and replaced with kerosene; then 5 litres of the mixture are drawn out and replaced with kerosene. How much petrol is now in the can?",
+    "options": [
+      "12 litres",
+      "11 litres",
+      "10.24 litres",
+      "13 litres"
+    ],
+    "answer": 0,
+    "explanation": "After the first step there are 16 litres of petrol; drawing 5 of 20 litres keeps $\\frac{15}{20}$ of it, so $16 \\times \\frac{3}{4} = 12$ litres."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Mixtures and Alligation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A trail mix is made of peanuts at Rs. 200 per kg, cashews at Rs. 1,000 per kg and raisins at Rs. 500 per kg in the ratio 5 : 1 : 2 by weight. What does the mix cost per kg?",
+    "options": [
+      "Rs. 566.67",
+      "Rs. 375",
+      "Rs. 400",
+      "Rs. 350"
+    ],
+    "answer": 1,
+    "explanation": "Eight kg cost $5 \\times 200 + 1000 + 2 \\times 500 = 3000$ rupees, so one kg costs $3000 \\div 8 = 375$ rupees."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Mixtures and Alligation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In what ratio must rice at Rs. 50 per kg be mixed with rice at Rs. 70 per kg so that selling the mixture at Rs. 66 per kg gives a 10% profit?",
+    "options": [
+      "2 : 1",
+      "1 : 2",
+      "1 : 1",
+      "4 : 3"
+    ],
+    "answer": 2,
+    "explanation": "The cost price must be $66 \\div 1.1 = 60$, and alligation gives $(70 - 60) : (60 - 50) = 1 : 1$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Mixtures and Alligation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A traveller covers 130 km in 4 hours, partly by bus at 50 km/h and the rest by bicycle at 15 km/h. How far does he ride the bicycle?",
+    "options": [
+      "30 km",
+      "40 km",
+      "45 km",
+      "100 km"
+    ],
+    "answer": 0,
+    "explanation": "If t hours are by bus, $50t + 15(4 - t) = 130$, so $35t = 70$ and $t = 2$; the bicycle covers $15 \\times 2 = 30$ km."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Mixtures and Alligation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A 30% acid solution and a 70% acid solution are mixed to make 40 litres of a 45% solution. How many litres of the 30% solution are used?",
+    "options": [
+      "24 litres",
+      "20 litres",
+      "15 litres",
+      "25 litres"
+    ],
+    "answer": 3,
+    "explanation": "By alligation, 30% : 70% $= (70 - 45) : (45 - 30) = 25 : 15 = 5 : 3$, so $\\frac{5}{8} \\times 40 = 25$ litres."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Mixtures and Alligation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "An epoxy glue needs resin and hardener in the ratio 2 : 1 by volume. A cup holds 50 ml of a mix with resin and hardener in the ratio 3 : 2. How much resin must be added to fix it?",
+    "options": [
+      "10 ml",
+      "20 ml",
+      "5 ml",
+      "15 ml"
+    ],
+    "answer": 0,
+    "explanation": "The cup has 30 ml resin and 20 ml hardener; 20 ml hardener needs 40 ml resin, so 10 ml more resin is added."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Mixtures and Alligation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Three jugs of fruit punch are poured together: 2 litres that is 20% juice, 3 litres that is 50% juice and 5 litres that is 80% juice. What percentage of the mixture is juice?",
+    "options": [
+      "62%",
+      "55%",
+      "59%",
+      "50%"
+    ],
+    "answer": 2,
+    "explanation": "The juice is $0.4 + 1.5 + 4 = 5.9$ litres in 10 litres, which is 59%."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Mixtures and Alligation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "From a tank of 40 litres of pure milk, some litres are taken out and replaced with water; then the same number of litres of the mixture is taken out and replaced with water. 22.5 litres of milk remain. How many litres were taken out each time?",
+    "options": [
+      "12 litres",
+      "8 litres",
+      "17.5 litres",
+      "10 litres"
+    ],
+    "answer": 3,
+    "explanation": "$40\\left(1 - \\frac{x}{40}\\right)^2 = 22.5$ gives $\\left(1 - \\frac{x}{40}\\right)^2 = \\frac{9}{16}$, so $1 - \\frac{x}{40} = \\frac{3}{4}$ and $x = 10$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Mixtures and Alligation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A concrete mix uses cement, sand and gravel in the ratio 1 : 2 : 4 by volume. How much sand goes into 3.5 cubic metres of the dry mix?",
+    "options": [
+      "1 cubic metre",
+      "1.5 cubic metres",
+      "0.5 cubic metre",
+      "2 cubic metres"
+    ],
+    "answer": 0,
+    "explanation": "Sand is $\\frac{2}{7}$ of the mix, and $\\frac{2}{7} \\times 3.5 = 1$ cubic metre."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Mixtures and Alligation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "One litre of 10% salt water and one litre of 40% salt water are poured into a tub. How many litres of 20% salt water must be added so that the tub holds 22% salt water?",
+    "options": [
+      "4 litres",
+      "3 litres",
+      "1.5 litres",
+      "2 litres"
+    ],
+    "answer": 1,
+    "explanation": "Salt: $0.1 + 0.4 + 0.2x = 0.22(2 + x)$, so $0.5 + 0.2x = 0.44 + 0.22x$, giving $0.02x = 0.06$ and $x = 3$ litres."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Mixtures and Alligation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A bag holds 60 coins, all of Rs. 1 or Rs. 5, worth Rs. 180 in all. How many Rs. 5 coins are there?",
+    "options": [
+      "24",
+      "30",
+      "20",
+      "36"
+    ],
+    "answer": 1,
+    "explanation": "If y coins are Rs. 5, then $5y + (60 - y) = 180$, so $4y = 120$ and $y = 30$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Mixtures and Alligation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A car radiator holds 12 litres of coolant that is 25% antifreeze. How much must be drained and replaced with pure antifreeze to make it 50% antifreeze?",
+    "options": [
+      "4 litres",
+      "6 litres",
+      "3 litres",
+      "4.5 litres"
+    ],
+    "answer": 0,
+    "explanation": "With x litres replaced, $0.25(12 - x) + x = 6$, so $3 + 0.75x = 6$ and $x = 4$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Mixtures and Alligation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "200 g of syrup is 10% sugar. How much sugar must be stirred in to make it 20% sugar?",
+    "options": [
+      "22.5 g",
+      "20 g",
+      "25 g",
+      "40 g"
+    ],
+    "answer": 2,
+    "explanation": "With x g added, $20 + x = 0.2(200 + x)$, so $0.8x = 20$ and $x = 25$ g."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Mixtures and Alligation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Two batches of soil are mixed in the ratio 2 : 1 by weight. The first is 12% clay and the second 30% clay. What percentage of the mixture is clay?",
+    "options": [
+      "24%",
+      "18%",
+      "21%",
+      "20%"
+    ],
+    "answer": 1,
+    "explanation": "$\\frac{2 \\times 12 + 1 \\times 30}{3} = \\frac{54}{3} = 18\\%$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Mixtures and Alligation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A grocer blends 10 kg of tea at Rs. 300 per kg and 15 kg at Rs. 400 per kg with some tea at Rs. 500 per kg, and the blend costs Rs. 420 per kg. How many kg of the Rs. 500 tea are used?",
+    "options": [
+      "15 kg",
+      "18.75 kg",
+      "20 kg",
+      "25 kg"
+    ],
+    "answer": 1,
+    "explanation": "$3000 + 6000 + 500x = 420(25 + x)$ gives $80x = 1500$, so $x = 18.75$ kg."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Mixtures and Alligation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "One cement mix has cement and sand in the ratio 1 : 3 by weight and another 1 : 5. How many kg of the first must be used to make 24 kg of a mix in the ratio 1 : 4?",
+    "options": [
+      "12 kg",
+      "14.4 kg",
+      "9.6 kg",
+      "8 kg"
+    ],
+    "answer": 2,
+    "explanation": "Cement fractions are $\\frac{1}{4}$, $\\frac{1}{6}$ and target $\\frac{1}{5}$, so first : second $= \\left(\\frac{1}{5} - \\frac{1}{6}\\right) : \\left(\\frac{1}{4} - \\frac{1}{5}\\right) = 2 : 3$, giving $\\frac{2}{5} \\times 24 = 9.6$ kg."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Mixtures and Alligation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A drink has orange and pineapple juice in the ratio 5 : 3. After 12 litres of pineapple juice are added, the ratio becomes 5 : 6. How much orange juice is in the drink?",
+    "options": [
+      "20 litres",
+      "15 litres",
+      "32 litres",
+      "25 litres"
+    ],
+    "answer": 0,
+    "explanation": "With orange $5k$ and pineapple $3k$, $\\frac{5k}{3k + 12} = \\frac{5}{6}$ gives $k = 4$, so there are 20 litres of orange juice."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Mixtures and Alligation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "4 litres of honey are mixed with some water so that honey makes up 32% of the mixture. How much water is used?",
+    "options": [
+      "9 litres",
+      "8 litres",
+      "12.5 litres",
+      "8.5 litres"
+    ],
+    "answer": 3,
+    "explanation": "The mixture is $4 \\div 0.32 = 12.5$ litres, so the water is $12.5 - 4 = 8.5$ litres."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Mixtures and Alligation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two bottles of equal size hold juice concentrate, one three-quarters full and the other half full. Both are filled to the brim with water and emptied into a jug. What fraction of the jug's contents is concentrate?",
+    "options": [
+      "$\\frac{5}{4}$",
+      "$\\frac{5}{8}$",
+      "$\\frac{3}{8}$",
+      "$\\frac{1}{2}$"
+    ],
+    "answer": 1,
+    "explanation": "With bottles of size 1, the jug holds $\\frac{3}{4} + \\frac{1}{2} = \\frac{5}{4}$ of concentrate in 2 units, which is $\\frac{5}{8}$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Mixtures and Alligation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Oils costing Rs. 180 and Rs. 240 per litre are mixed in the ratio 2 : 3, and the mixture is sold at Rs. 234 per litre. What is the profit percentage?",
+    "options": [
+      "7.69%",
+      "$8\\frac{1}{3}\\%$",
+      "8%",
+      "10%"
+    ],
+    "answer": 1,
+    "explanation": "The cost is $\\frac{360 + 720}{5} = 216$ rupees a litre, so the profit is $\\frac{18}{216} = \\frac{1}{12}$, or $8\\frac{1}{3}\\%$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Mixtures and Alligation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Each wash cycle drains one-third of the water in a tank and refills it with clean water. The dye level starts at 81 parts per million. After how many cycles does it fall to 16 parts per million?",
+    "options": [
+      "5",
+      "4",
+      "3",
+      "6"
+    ],
+    "answer": 1,
+    "explanation": "Each cycle keeps $\\frac{2}{3}$ of the dye, and $81 \\times \\left(\\frac{2}{3}\\right)^4 = 81 \\times \\frac{16}{81} = 16$, so 4 cycles."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Ages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A grandmother is 7 times as old as her granddaughter. In 9 years she will be only 4 times as old. How old is the grandmother now?",
+    "options": [
+      "63 years",
+      "72 years",
+      "56 years",
+      "70 years"
+    ],
+    "answer": 0,
+    "explanation": "$7x + 9 = 4(x + 9)$ gives $3x = 27$, so the granddaughter is 9 and the grandmother $7 \\times 9 = 63$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Ages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The ages of the four members of a family add up to 96 years today. The youngest child is 3. What was the total of their ages 5 years ago?",
+    "options": [
+      "81 years",
+      "91 years",
+      "78 years",
+      "76 years"
+    ],
+    "answer": 2,
+    "explanation": "Five years ago the youngest was not yet born, so only three members count: $96 - 3 - 3 \\times 5 = 78$ years."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Ages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Two brothers' ages differ by 4 years and multiply to 192. How old is the elder brother?",
+    "options": [
+      "12 years",
+      "18 years",
+      "14 years",
+      "16 years"
+    ],
+    "answer": 3,
+    "explanation": "$x(x + 4) = 192$ gives $x = 12$, so the elder is 16."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Ages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Reversing the digits of Raju's age gives his father's age, and the father is 27 years older. The digits of the ages add up to 5. How old is Raju?",
+    "options": [
+      "23 years",
+      "32 years",
+      "14 years",
+      "41 years"
+    ],
+    "answer": 2,
+    "explanation": "The difference is $9(a - b) = 27$, so the digits differ by 3 and add to 5: they are 4 and 1, so Raju is 14 and his father 41."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Ages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Sita's mother was 28 when Sita was born. Today the mother's age is 2 more than twice Sita's age. How old is the mother?",
+    "options": [
+      "56 years",
+      "54 years",
+      "52 years",
+      "58 years"
+    ],
+    "answer": 1,
+    "explanation": "$s + 28 = 2s + 2$ gives $s = 26$, so the mother is $26 + 28 = 54$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Ages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A child was born on 29 February 2008. How many times has the exact date 29 February come round after her birth, up to 1 March 2028?",
+    "options": [
+      "6",
+      "20",
+      "4",
+      "5"
+    ],
+    "answer": 3,
+    "explanation": "29 February falls only in leap years: 2012, 2016, 2020, 2024 and 2028, which is 5 times."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Ages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Three years ago the five members of a family had an average age of 20. A baby has since been born, and the average age of the six members is now 19.5. How old is the baby?",
+    "options": [
+      "1 year",
+      "4.5 years",
+      "3 years",
+      "2 years"
+    ],
+    "answer": 3,
+    "explanation": "The five now total $100 + 15 = 115$ years and the six total $6 \\times 19.5 = 117$, so the baby is 2."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Ages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The ages of two neighbours are in the ratio 5 : 7. Six years ago the ratio was 2 : 3. What is the sum of their present ages?",
+    "options": [
+      "72 years",
+      "66 years",
+      "60 years",
+      "84 years"
+    ],
+    "answer": 0,
+    "explanation": "$\\frac{5k - 6}{7k - 6} = \\frac{2}{3}$ gives $k = 6$, so the ages are 30 and 42, adding to 72."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Ages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Three siblings were born exactly 3 years apart, and their ages now add up to 45. How old is the youngest?",
+    "options": [
+      "15 years",
+      "13 years",
+      "9 years",
+      "12 years"
+    ],
+    "answer": 3,
+    "explanation": "The middle sibling's age is the average, $45 \\div 3 = 15$, so the youngest is $15 - 3 = 12$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Ages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A class of 30 students has an average age of 14. When the teacher and an assistant are included, the average age becomes 15.5. The assistant is 12 years younger than the teacher. How old is the teacher?",
+    "options": [
+      "38 years",
+      "50 years",
+      "44 years",
+      "32 years"
+    ],
+    "answer": 2,
+    "explanation": "The two adults total $32 \\times 15.5 - 30 \\times 14 = 496 - 420 = 76$ years, so $t + (t - 12) = 76$ and $t = 44$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Ages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In 2026 a child's age in years equals the sum of the digits of the year she was born. In which year was she born?",
+    "options": [
+      "2019",
+      "2003",
+      "2013",
+      "2021"
+    ],
+    "answer": 3,
+    "explanation": "For birth year 2021 the age in 2026 is 5 and $2 + 0 + 2 + 1 = 5$; checking 2019, 2013 and 2003 gives ages 7, 13 and 23 against digit sums 12, 6 and 5."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Ages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A mother has a pair of twins and a set of triplets. The twins are 2 years older than the triplets, and the five children's ages add up to 34. How old are the twins?",
+    "options": [
+      "8 years",
+      "7 years",
+      "10 years",
+      "6 years"
+    ],
+    "answer": 0,
+    "explanation": "With triplets aged y, $2(y + 2) + 3y = 34$, so $5y = 30$, $y = 6$ and the twins are 8."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Ages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A is 9 years older than B. Ten years from now, A will be twice as old as B was ten years ago. How old is B now?",
+    "options": [
+      "38 years",
+      "39 years",
+      "29 years",
+      "48 years"
+    ],
+    "answer": 1,
+    "explanation": "$(B + 9) + 10 = 2(B - 10)$ gives $B + 19 = 2B - 20$, so $B = 39$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Ages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The ages of three cousins are in the ratio 3 : 4 : 5 and add up to 84 years. How many years older is the eldest than the youngest?",
+    "options": [
+      "14 years",
+      "7 years",
+      "12 years",
+      "21 years"
+    ],
+    "answer": 0,
+    "explanation": "One part is $84 \\div 12 = 7$ years, and the eldest is $5 - 3 = 2$ parts older, which is 14 years."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Ages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A man's age in years is a perfect square now, and in 2 years it will be a perfect cube. He is under 100. How old is he?",
+    "options": [
+      "16 years",
+      "27 years",
+      "25 years",
+      "36 years"
+    ],
+    "answer": 2,
+    "explanation": "Among the squares under 100, only 25 is followed two years later by a cube, $27 = 3^3$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Ages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A teacher is exactly as old as her three students put together. In 10 years her age will be two-thirds of their combined age. How old is the teacher now?",
+    "options": [
+      "40 years",
+      "30 years",
+      "20 years",
+      "45 years"
+    ],
+    "answer": 1,
+    "explanation": "The students' total gains 30 years in 10 years, so $T + 10 = \\frac{2}{3}(T + 30)$, giving $\\frac{T}{3} = 10$ and $T = 30$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Ages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A tree was planted when a girl was 4 years old. Today she is three times as old as the tree. How old will she be when she is exactly twice as old as the tree?",
+    "options": [
+      "8 years",
+      "12 years",
+      "10 years",
+      "9 years"
+    ],
+    "answer": 0,
+    "explanation": "From $g = 3(g - 4)$ the girl is 6 and the tree 2; the gap is always 4 years, so she is twice the tree's age when the tree is 4 and she is 8."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Ages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two cousins differ in age by 6 years, and one-third of the elder's age equals half of the younger's age. How old is the elder cousin?",
+    "options": [
+      "24 years",
+      "18 years",
+      "15 years",
+      "12 years"
+    ],
+    "answer": 1,
+    "explanation": "$\\frac{e}{3} = \\frac{y}{2}$ gives $e = 1.5y$, and $e - y = 0.5y = 6$, so $y = 12$ and $e = 18$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Ages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A child is 3 years and 8 months old today. How many months are left until her fifth birthday?",
+    "options": [
+      "16 months",
+      "18 months",
+      "20 months",
+      "14 months"
+    ],
+    "answer": 0,
+    "explanation": "Five years is 60 months and she is $3 \\times 12 + 8 = 44$ months old, so $60 - 44 = 16$ months remain."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Ages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "When a couple married, their ages were in the ratio 6 : 5. Eight years later the ratio was 8 : 7. How many years after the marriage will the ratio be 10 : 9?",
+    "options": [
+      "8 years",
+      "20 years",
+      "12 years",
+      "16 years"
+    ],
+    "answer": 3,
+    "explanation": "$\\frac{6k + 8}{5k + 8} = \\frac{8}{7}$ gives $k = 4$, so they married at 24 and 20; $\\frac{24 + n}{20 + n} = \\frac{10}{9}$ gives $n = 16$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Ages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The average age of a cricket team of 11 players is 26. Leaving out the captain, aged 32, and the wicket-keeper, aged 29, what is the average age of the other nine?",
+    "options": [
+      "25 years",
+      "25.5 years",
+      "24 years",
+      "24.5 years"
+    ],
+    "answer": 0,
+    "explanation": "The total $11 \\times 26 = 286$ minus $32 + 29 = 61$ is 225, and $225 \\div 9 = 25$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Ages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A mother is three times as old as her daughter, and she was 30 when the daughter was born. In how many years will the mother be exactly twice the daughter's age?",
+    "options": [
+      "20 years",
+      "30 years",
+      "15 years",
+      "10 years"
+    ],
+    "answer": 2,
+    "explanation": "$3d - d = 30$ gives $d = 15$ and mother 45; the gap stays 30, so she is twice as old when the daughter is 30, which is 15 years from now."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Ages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A grandfather's age in years equals his grandson's age in months, and the grandfather is 66 years older than the grandson. How old is the grandfather?",
+    "options": [
+      "60 years",
+      "66 years",
+      "78 years",
+      "72 years"
+    ],
+    "answer": 3,
+    "explanation": "If the grandson is g years old, the grandfather is 12g years, so $12g - g = 66$, $g = 6$ and the grandfather is 72."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Ages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two friends were born one year apart. Next year the product of their ages will be 42 more than the product of their ages now. How old is the elder friend now?",
+    "options": [
+      "21 years",
+      "20 years",
+      "41 years",
+      "22 years"
+    ],
+    "answer": 0,
+    "explanation": "$(a + 1)(b + 1) - ab = a + b + 1 = 42$, so $a + b = 41$; with a difference of 1 the ages are 20 and 21."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Ages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A woman's age in 2030 will be twice her age in 2010. In which year was she born?",
+    "options": [
+      "1995",
+      "2000",
+      "1990",
+      "1980"
+    ],
+    "answer": 2,
+    "explanation": "$2030 - Y = 2(2010 - Y)$ gives $Y = 1990$; she is 20 in 2010 and 40 in 2030."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Ages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A coin was minted when a collector was 15 years old. The coin's age is now three-quarters of the collector's age. How old is the coin?",
+    "options": [
+      "45 years",
+      "60 years",
+      "40 years",
+      "15 years"
+    ],
+    "answer": 0,
+    "explanation": "$m - 15 = \\frac{3}{4}m$ gives $m = 60$, so the coin is $60 - 15 = 45$ years old."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Ages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The ages of a brother and sister add up to 20, and the difference of the squares of their ages is 80. How old is the younger one?",
+    "options": [
+      "8 years",
+      "12 years",
+      "6 years",
+      "10 years"
+    ],
+    "answer": 0,
+    "explanation": "$a^2 - b^2 = (a + b)(a - b) = 20(a - b) = 80$, so $a - b = 4$, giving ages 12 and 8."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Ages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Of a woman's life so far, one-quarter was childhood, one-fifth was student life, one-third was working life, and the last 13 years have been retirement. How old is she?",
+    "options": [
+      "65 years",
+      "52 years",
+      "60 years",
+      "78 years"
+    ],
+    "answer": 2,
+    "explanation": "$\\frac{1}{4} + \\frac{1}{5} + \\frac{1}{3} = \\frac{47}{60}$, so 13 years is $\\frac{13}{60}$ of her age, which is 60."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Ages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A mother's and son's ages are in the ratio 7 : 2, and she is 25 years older. What was the sum of their ages 5 years ago?",
+    "options": [
+      "45 years",
+      "30 years",
+      "40 years",
+      "35 years"
+    ],
+    "answer": 3,
+    "explanation": "$7k - 2k = 25$ gives $k = 5$, so the ages are 35 and 10, totalling 45 now and $45 - 10 = 35$ five years ago."
+  }
+]

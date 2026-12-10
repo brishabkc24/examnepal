@@ -47,20 +47,24 @@ Android project's `strings.xml`. The Android app id is `app.exam.prep`.
 
 ## The question bank
 
-46,736 questions ship in `backend/seed/questions/`:
+73,103 questions ship in `backend/seed/questions/`, and the app counts 99,673 because BSc Nursing sits the same paper as CEE and shares its questions:
 
 | Exam | Questions |
 | --- | --- |
-| CEE Medical | 17,031 (zoology 3,189, botany 3,190, chemistry 4,101, physics 4,102, mental agility 2,449) |
-| IOE Entrance | 17,080 (mathematics 5,800, physics 4,107, chemistry 4,103, English 3,070) |
-| Loksewa | 5,601, all in Nepali (Nepal GK 1,804, constitution 1,077, world GK 1,358, IQ 1,362) |
-| Job Interviews | 7,024 (425 HR cards, 1,220 CS cards, 5,379 aptitude questions) |
+| CEE Medical | 26,570 (zoology 4,808, botany 4,810, chemistry 6,801, physics 6,802, mental agility 3,349) |
+| BSc Nursing | 26,570, the same questions as CEE (see below) |
+| IOE Entrance | 26,440 (mathematics 8,590, physics 6,807, chemistry 6,803, English 4,240) |
+| Loksewa | 9,469, all in Nepali (Nepal GK 3,154, constitution 1,885, world GK 2,438, IQ 1,992) |
+| Job Interviews | 10,624 (605 HR cards, 1,670 CS cards, 8,349 aptitude questions) |
 
 The mental agility questions include 359 "count the shapes" problems with line
 drawings (see Drawings in `backend/seed/FORMAT.md`).
 
 Physics and chemistry are shared: files named `cee+ioe.*.json` load into both
-exams, because the two entrance exams share the NEB syllabus. Every file passes
+exams, because the two entrance exams share the NEB syllabus. BSc Nursing is
+shared whole: its entry in `catalog.json` says `"questions_from": "cee"`, so
+every CEE file is loaded into it too, and it has its own page, mock tests and
+top-scorers board. Every file passes
 `backend/tools/check_bank.py` and `frontend/scripts/check-formulas.mjs`, and
 every calculated answer was checked by program when it was written. The format
 and the checks are described in `backend/seed/FORMAT.md`. Add questions by
@@ -78,6 +82,11 @@ hand: of some 210 questions flagged, 3 answers were corrected, about 48 question
 reworded and 5 deleted. Among those 20,113, the Loksewa questions on Nepal's history, culture and
 constitution are the likeliest to hold a mistake; report one through the admin
 page and it can be fixed or hidden there.
+
+A further 26,367 (also December 2026) were written and checked the same way,
+with the options of each question shuffled before the blind answer so the
+position of the right option gives nothing away: of 181 questions flagged, 5
+answers were corrected, 64 questions reworded and 3 deleted.
 
 Exams, subjects and mock tests are listed in `backend/seed/catalog.json`, which
 the server reads at every start. A mock test is hidden from students until each

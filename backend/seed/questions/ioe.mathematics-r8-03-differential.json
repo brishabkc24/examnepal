@@ -1,0 +1,1442 @@
+[
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "If $x$ is measured in degrees, $\\lim_{x \\to 0} \\frac{\\sin x}{x}$ equals",
+    "options": [
+      "$1$",
+      "$\\frac{\\pi}{180}$",
+      "$\\frac{180}{\\pi}$",
+      "$0$"
+    ],
+    "answer": 1,
+    "explanation": "$x^\\circ = \\frac{\\pi x}{180}$ radians, so $\\frac{\\sin(\\pi x/180)}{x} \\to \\frac{\\pi}{180}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Approaching $x = 5$ from below, the ratio $\\frac{|x - 5|}{5 - x}$ tends to",
+    "options": [
+      "not defined",
+      "$0$",
+      "$-1$",
+      "$1$"
+    ],
+    "answer": 3,
+    "explanation": "For $x < 5$, $|x - 5| = 5 - x$, so the ratio equals $1$ all the way up to $5$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "As $x \\to 0^+$, the product $x^3 \\ln x$ approaches",
+    "options": [
+      "$0$",
+      "$-\\frac{1}{3}$",
+      "$-\\infty$",
+      "$1$"
+    ],
+    "answer": 0,
+    "explanation": "$\\frac{\\ln x}{x^{-3}}$ by L'Hospital's rule gives $\\frac{1/x}{-3x^{-4}} = -\\frac{x^3}{3} \\to 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "As $x$ grows without bound, $x \\sin\\frac{1}{x}$ approaches",
+    "options": [
+      "$1$",
+      "no single value",
+      "$0$",
+      "$\\infty$"
+    ],
+    "answer": 0,
+    "explanation": "Put $t = \\frac{1}{x} \\to 0^+$: the expression is $\\frac{\\sin t}{t} \\to 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Why does $\\lim_{x \\to 0}\\cos\\frac{1}{x}$ fail to exist?",
+    "options": [
+      "The two one-sided limits are finite but unequal",
+      "The values grow without bound",
+      "The values keep swinging between $-1$ and $1$",
+      "The function is not defined at $x = 0$"
+    ],
+    "answer": 2,
+    "explanation": "As $x \\to 0$, $\\frac{1}{x}$ runs through all of $2n\\pi$ and $(2n + 1)\\pi$, so $\\cos\\frac{1}{x}$ hits $1$ and $-1$ arbitrarily close to $0$ and settles nowhere."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "As the whole number $n$ grows, $\\left(\\frac{n - 3}{n + 1}\\right)^{n}$ settles at",
+    "options": [
+      "$e^{-3}$",
+      "$e^{-2}$",
+      "$e^{-4}$",
+      "$e^{4}$"
+    ],
+    "answer": 2,
+    "explanation": "$\\frac{n - 3}{n + 1} = 1 - \\frac{4}{n + 1}$, so the limit is $e^{\\lim -4n/(n + 1)} = e^{-4}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "$\\lim_{x \\to 0} \\frac{e^{3x} - 1}{\\ln(1 + 5x)}$ equals",
+    "options": [
+      "$1$",
+      "$\\frac{5}{3}$",
+      "$15$",
+      "$\\frac{3}{5}$"
+    ],
+    "answer": 3,
+    "explanation": "Near $0$, $e^{3x} - 1 \\approx 3x$ and $\\ln(1 + 5x) \\approx 5x$, so the ratio tends to $\\frac{3}{5}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The size of the jump of $\\lfloor x \\rfloor$ at $x = -1$, computed as right-hand limit minus left-hand limit, is",
+    "options": [
+      "$2$",
+      "$1$",
+      "$0$",
+      "$-1$"
+    ],
+    "answer": 1,
+    "explanation": "Just right of $-1$ the value is $-1$; just left it is $-2$. The difference is $-1 - (-2) = 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "$\\lim_{x \\to \\infty} \\frac{\\lfloor x \\rfloor}{x}$ equals",
+    "options": [
+      "$\\infty$",
+      "It does not exist",
+      "$1$",
+      "$0$"
+    ],
+    "answer": 2,
+    "explanation": "$x - 1 < \\lfloor x \\rfloor \\le x$ gives $1 - \\frac{1}{x} < \\frac{\\lfloor x \\rfloor}{x} \\le 1$, so the limit is $1$ by squeezing."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "When $x$ becomes a huge negative number, the ratio $\\frac{3x - 2}{\\sqrt{4x^2 + 7}}$ settles near",
+    "options": [
+      "$\\frac{3}{4}$",
+      "$-\\frac{3}{2}$",
+      "$\\frac{3}{2}$",
+      "$-\\frac{3}{4}$"
+    ],
+    "answer": 1,
+    "explanation": "For $x < 0$, $\\sqrt{4x^2 + 7} \\approx 2|x| = -2x$, so the ratio tends to $\\frac{3x}{-2x} = -\\frac{3}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For very large negative $x$, the expression $\\sqrt{x^2 - 6x + 2} + x$ settles near",
+    "options": [
+      "$-3$",
+      "$0$",
+      "$3$",
+      "$6$"
+    ],
+    "answer": 2,
+    "explanation": "Put $x = -t$: $\\sqrt{t^2 + 6t + 2} - t = \\frac{6t + 2}{\\sqrt{t^2 + 6t + 2} + t} \\to \\frac{6}{2} = 3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "$\\lim_{x \\to 0}\\frac{1 - \\cos 6x}{x \\sin 2x}$ equals",
+    "options": [
+      "$3$",
+      "$9$",
+      "$6$",
+      "$18$"
+    ],
+    "answer": 1,
+    "explanation": "$1 - \\cos 6x \\approx \\frac{36x^2}{2} = 18x^2$ and $x\\sin 2x \\approx 2x^2$, so the limit is $9$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which function has a discontinuity somewhere in $(0, 1)$?",
+    "options": [
+      "$\\frac{1}{x - 2}$",
+      "$\\lfloor 3x \\rfloor$",
+      "$\\left|x - \\frac{1}{2}\\right|$",
+      "$\\tan x$"
+    ],
+    "answer": 1,
+    "explanation": "$\\lfloor 3x \\rfloor$ jumps at $x = \\frac{1}{3}$ and $\\frac{2}{3}$. $\\tan x$ breaks only at $\\frac{\\pi}{2} > 1$, and $\\frac{1}{x - 2}$ only at $2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $g(x) = \\frac{\\ln(1 + 4x)}{\\sin 2x}$ for $x \\ne 0$ is continuous at $x = 0$, then $g(0)$ must be",
+    "options": [
+      "$8$",
+      "$\\frac{1}{2}$",
+      "$4$",
+      "$2$"
+    ],
+    "answer": 3,
+    "explanation": "Near $0$, $\\ln(1 + 4x) \\approx 4x$ and $\\sin 2x \\approx 2x$, so the limit, and hence $g(0)$, is $2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For $f(x) = (1 + 2x)^{1/x}$ ($x \\ne 0$) to be continuous at $x = 0$, $f(0)$ must be",
+    "options": [
+      "$e^{1/2}$",
+      "$e$",
+      "$e^2$",
+      "$1$"
+    ],
+    "answer": 2,
+    "explanation": "$\\lim_{x \\to 0} (1 + 2x)^{1/x} = e^{\\lim 2x/x} = e^2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "At $x = 3$, the function $f(x) = \\frac{x^2 - 9}{x - 3}$ has",
+    "options": [
+      "a removable discontinuity",
+      "an infinite discontinuity",
+      "a jump discontinuity",
+      "no discontinuity"
+    ],
+    "answer": 0,
+    "explanation": "$f$ is undefined at $3$, but $f(x) = x + 3 \\to 6$, so the limit exists and defining $f(3) = 6$ removes the break."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "At $x = 0$, the function $f(x) = \\frac{1}{1 + e^{1/x}}$ ($x \\ne 0$) has",
+    "options": [
+      "an infinite discontinuity",
+      "a removable discontinuity",
+      "a jump discontinuity",
+      "a continuous extension"
+    ],
+    "answer": 2,
+    "explanation": "As $x \\to 0^+$, $e^{1/x} \\to \\infty$ and $f \\to 0$; as $x \\to 0^-$, $e^{1/x} \\to 0$ and $f \\to 1$. The one-sided limits are finite but unequal."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "$\\lim_{x \\to 2}\\frac{x^5 - 32}{x^3 - 8}$ equals",
+    "options": [
+      "$\\frac{5}{3}$",
+      "$\\frac{20}{3}$",
+      "$\\frac{10}{3}$",
+      "$4$"
+    ],
+    "answer": 1,
+    "explanation": "Divide $\\frac{x^5 - 2^5}{x - 2} \\to 5 \\cdot 2^4 = 80$ by $\\frac{x^3 - 2^3}{x - 2} \\to 3 \\cdot 2^2 = 12$: $\\frac{80}{12} = \\frac{20}{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "$\\lim_{x \\to 0}\\frac{x - \\tan^{-1}x}{x^3}$ equals",
+    "options": [
+      "$0$",
+      "$\\frac{1}{3}$",
+      "$\\frac{1}{6}$",
+      "$-\\frac{1}{3}$"
+    ],
+    "answer": 1,
+    "explanation": "$\\tan^{-1}x = x - \\frac{x^3}{3} + \\dots$, so $x - \\tan^{-1}x \\approx \\frac{x^3}{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Taking $h = x - \\frac{\\pi}{2}$ helps to find $\\lim_{x \\to \\pi/2}\\frac{\\cos x}{x - \\pi/2}$. The limit is",
+    "options": [
+      "$0$",
+      "$\\frac{\\pi}{2}$",
+      "$-1$",
+      "$1$"
+    ],
+    "answer": 2,
+    "explanation": "With $h = x - \\frac{\\pi}{2}$, $\\cos x = -\\sin h$, so the ratio is $-\\frac{\\sin h}{h} \\to -1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The one-sided limit of $(\\sin x)^{x}$ as $x$ shrinks to zero through positive values is",
+    "options": [
+      "$e$",
+      "$\\frac{1}{e}$",
+      "$1$",
+      "$0$"
+    ],
+    "answer": 2,
+    "explanation": "$x\\ln\\sin x = x\\ln x + x\\ln\\frac{\\sin x}{x} \\to 0 + 0$, so the limit is $e^0 = 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "As $n$ runs through the positive integers, $n\\left(\\sqrt[n]{7} - 1\\right)$ converges to",
+    "options": [
+      "$7$",
+      "$0$",
+      "$\\log_7 e$",
+      "$\\ln 7$"
+    ],
+    "answer": 3,
+    "explanation": "With $h = \\frac{1}{n} \\to 0$, the expression is $\\frac{7^h - 1}{h} \\to \\ln 7$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Factorising the numerator first, $\\lim_{x \\to 0}\\frac{6^x - 2^x - 3^x + 1}{x^2}$ comes out as",
+    "options": [
+      "$\\ln 6$",
+      "$1$",
+      "$\\ln\\frac{3}{2}$",
+      "$\\ln 2 \\cdot \\ln 3$"
+    ],
+    "answer": 3,
+    "explanation": "The numerator factors as $(2^x - 1)(3^x - 1)$, and each factor over $x$ tends to $\\ln 2$ and $\\ln 3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Exactly one of these claims about a function $f$ at a point $c$ is false. Which one?",
+    "options": [
+      "If $f$ is continuous at $c$, then $f$ is differentiable at $c$",
+      "If $\\lim_{x \\to c} f(x)$ does not exist, then $f$ is not continuous at $c$",
+      "If $f$ is differentiable at $c$, then $\\lim_{x \\to c} f(x) = f(c)$",
+      "If $f$ is differentiable at $c$, then $f$ is continuous at $c$"
+    ],
+    "answer": 0,
+    "explanation": "Continuity does not give differentiability: $|x|$ is continuous at $0$ but has a corner there. The other three claims are true."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Using the series of sine, $\\lim_{x \\to 0}\\frac{\\sin 2x - 2\\sin x}{x^3}$ works out to",
+    "options": [
+      "$0$",
+      "$-1$",
+      "$1$",
+      "$-\\frac{1}{2}$"
+    ],
+    "answer": 1,
+    "explanation": "$\\sin 2x \\approx 2x - \\frac{8x^3}{6}$ and $2\\sin x \\approx 2x - \\frac{2x^3}{6}$; the difference is $-x^3$, giving $-1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Comparing leading terms, $\\lim_{x \\to \\infty}\\frac{(2x - 1)^3}{(1 - x)^3 + 5x^2}$ is",
+    "options": [
+      "$-8$",
+      "$-2$",
+      "$0$",
+      "$8$"
+    ],
+    "answer": 0,
+    "explanation": "The leading terms are $8x^3$ on top and $-x^3$ below, so the limit is $\\frac{8}{-1} = -8$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "After rationalising the numerator, $\\lim_{x \\to 3}\\frac{\\sqrt{x + 6} - 3}{x - 3}$ is found to be",
+    "options": [
+      "$\\frac{1}{3}$",
+      "$6$",
+      "$\\frac{1}{6}$",
+      "$0$"
+    ],
+    "answer": 2,
+    "explanation": "Rationalise: $\\frac{x - 3}{(x - 3)(\\sqrt{x + 6} + 3)} = \\frac{1}{\\sqrt{x + 6} + 3} \\to \\frac{1}{6}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "$\\lim_{x \\to 0}\\left(\\cos 2x\\right)^{3/x^2}$ equals",
+    "options": [
+      "$e^{-3/2}$",
+      "$e^{6}$",
+      "$e^{-3}$",
+      "$e^{-6}$"
+    ],
+    "answer": 3,
+    "explanation": "$\\ln\\cos 2x \\approx -\\frac{(2x)^2}{2} = -2x^2$; times $\\frac{3}{x^2}$ gives $-6$, so the limit is $e^{-6}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The right-hand and left-hand limits of $\\frac{x^2 - 4}{|x - 2|}$ at $x = 2$ are, in that order,",
+    "options": [
+      "$0$ and $0$",
+      "$-4$ and $4$",
+      "$4$ and $-4$",
+      "$4$ and $4$"
+    ],
+    "answer": 2,
+    "explanation": "For $x > 2$ the ratio is $x + 2 \\to 4$; for $x < 2$ it is $-(x + 2) \\to -4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "If $x$ is in degrees, $\\frac{d}{dx}(\\sin x^\\circ)$ equals",
+    "options": [
+      "$-\\frac{\\pi}{180}\\cos x^\\circ$",
+      "$\\cos x^\\circ$",
+      "$\\frac{180}{\\pi}\\cos x^\\circ$",
+      "$\\frac{\\pi}{180}\\cos x^\\circ$"
+    ],
+    "answer": 3,
+    "explanation": "$\\sin x^\\circ = \\sin\\frac{\\pi x}{180}$, so by the chain rule the derivative is $\\frac{\\pi}{180}\\cos x^\\circ$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "$\\frac{d}{dx}(\\cot x)$ equals",
+    "options": [
+      "$-\\csc^2 x$",
+      "$\\sec^2 x$",
+      "$-\\sec^2 x$",
+      "$\\csc^2 x$"
+    ],
+    "answer": 0,
+    "explanation": "$\\cot x = \\frac{\\cos x}{\\sin x}$; the quotient rule gives $\\frac{-\\sin^2 x - \\cos^2 x}{\\sin^2 x} = -\\csc^2 x$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "$\\frac{d}{dx}(\\cos^{-1} x)$ for $|x| < 1$ equals",
+    "options": [
+      "$\\frac{1}{\\sqrt{x^2 - 1}}$",
+      "$-\\frac{1}{\\sqrt{1 - x^2}}$",
+      "$\\frac{1}{\\sqrt{1 - x^2}}$",
+      "$-\\frac{1}{1 + x^2}$"
+    ],
+    "answer": 1,
+    "explanation": "$\\cos^{-1} x = \\frac{\\pi}{2} - \\sin^{-1} x$, so its derivative is $-\\frac{1}{\\sqrt{1 - x^2}}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "$\\frac{d}{dx}\\left(\\log_2 x^3\\right)$ for $x > 0$ equals",
+    "options": [
+      "$\\frac{3}{x}$",
+      "$\\frac{1}{3x\\ln 2}$",
+      "$\\frac{3}{x \\ln 2}$",
+      "$\\frac{3\\ln 2}{x}$"
+    ],
+    "answer": 2,
+    "explanation": "$\\log_2 x^3 = \\frac{3\\ln x}{\\ln 2}$, whose derivative is $\\frac{3}{x\\ln 2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "At $x = 0$, the function $\\sqrt{1 - \\cos x}$ is",
+    "options": [
+      "discontinuous",
+      "continuous but not differentiable",
+      "differentiable with derivative $\\frac{1}{\\sqrt{2}}$",
+      "differentiable with derivative $0$"
+    ],
+    "answer": 1,
+    "explanation": "$\\sqrt{1 - \\cos x} = \\sqrt{2}\\left|\\sin\\frac{x}{2}\\right|$, which has one-sided slopes $\\pm\\frac{1}{\\sqrt{2}}$ at $0$: a corner."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For $x > 1$, $\\frac{d}{dx}\\left(\\sec^{-1}x + \\csc^{-1}x\\right)$ equals",
+    "options": [
+      "$0$",
+      "$\\frac{2}{x\\sqrt{x^2 - 1}}$",
+      "$1$",
+      "$\\frac{\\pi}{2}$"
+    ],
+    "answer": 0,
+    "explanation": "$\\sec^{-1}x + \\csc^{-1}x = \\frac{\\pi}{2}$ for $|x| \\ge 1$, a constant, so the derivative is $0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Logarithmic differentiation of $y = x^{\\sin x}$ gives the slope at $x = \\frac{\\pi}{2}$ as",
+    "options": [
+      "$0$",
+      "$\\frac{2}{\\pi}$",
+      "$1$",
+      "$\\frac{\\pi}{2}$"
+    ],
+    "answer": 2,
+    "explanation": "$\\frac{y'}{y} = \\cos x\\ln x + \\frac{\\sin x}{x}$, which is $\\frac{2}{\\pi}$ at $\\frac{\\pi}{2}$; with $y = \\frac{\\pi}{2}$ there, $y' = 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The slope of $y = e^{\\sin x}$ at $x = \\pi$ is",
+    "options": [
+      "$-e$",
+      "$0$",
+      "$1$",
+      "$-1$"
+    ],
+    "answer": 3,
+    "explanation": "$y' = \\cos x \\cdot e^{\\sin x}$; at $\\pi$ this is $(-1)e^0 = -1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Treating $x^2$ as the independent variable, the rate of change of $x^3$ at $x = 4$ is",
+    "options": [
+      "$\\frac{2}{3}$",
+      "$12$",
+      "$6$",
+      "$48$"
+    ],
+    "answer": 2,
+    "explanation": "$\\frac{d(x^3)}{d(x^2)} = \\frac{3x^2}{2x} = \\frac{3x}{2}$, which is $6$ at $x = 4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For the astroid-type curve $x = 2\\cos^3\\theta$, $y = 2\\sin^3\\theta$, the gradient at $\\theta = \\frac{\\pi}{4}$ is",
+    "options": [
+      "$1$",
+      "$-\\sqrt{2}$",
+      "$-1$",
+      "$0$"
+    ],
+    "answer": 2,
+    "explanation": "$\\frac{dy}{dx} = \\frac{6\\sin^2\\theta\\cos\\theta}{-6\\cos^2\\theta\\sin\\theta} = -\\tan\\theta = -1$ at $\\frac{\\pi}{4}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Given $x = e^t$ and $y = t^2$, find $\\frac{d^2y}{dx^2}$ when $t = 0$ (remember to divide by $\\frac{dx}{dt}$ a second time).",
+    "options": [
+      "$0$",
+      "$-2$",
+      "$2$",
+      "$1$"
+    ],
+    "answer": 2,
+    "explanation": "$\\frac{dy}{dx} = 2te^{-t}$; then $\\frac{d^2y}{dx^2} = \\frac{2e^{-t}(1 - t)}{e^t}$, which is $2$ at $t = 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For the curve $x^2y = 8$, the slope at $(2, 2)$ is",
+    "options": [
+      "$-4$",
+      "$-2$",
+      "$-\\frac{1}{2}$",
+      "$2$"
+    ],
+    "answer": 1,
+    "explanation": "$2xy + x^2y' = 0$ gives $y' = -\\frac{2y}{x} = -2$ at $(2, 2)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "On the ellipse $x^2 + 4y^2 = 8$, the value of $\\frac{d^2y}{dx^2}$ at $(2, 1)$ is",
+    "options": [
+      "$-\\frac{1}{2}$",
+      "$-\\frac{1}{8}$",
+      "$-\\frac{1}{4}$",
+      "$\\frac{1}{2}$"
+    ],
+    "answer": 0,
+    "explanation": "$y' = -\\frac{x}{4y}$ and $y'' = -\\frac{x^2 + 4y^2}{16y^3}$; at $(2, 1)$ this is $-\\frac{8}{16} = -\\frac{1}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The $n$th derivative of $e^{2x}$ is",
+    "options": [
+      "$2^n e^{2x}$",
+      "$e^{2x}$",
+      "$2n e^{2x}$",
+      "$n e^{2x}$"
+    ],
+    "answer": 0,
+    "explanation": "Each differentiation multiplies by $2$, so after $n$ steps the factor is $2^n$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The 99th derivative of $\\sin x$ is",
+    "options": [
+      "$-\\cos x$",
+      "$\\sin x$",
+      "$\\cos x$",
+      "$-\\sin x$"
+    ],
+    "answer": 0,
+    "explanation": "Derivatives of $\\sin x$ repeat every 4: $\\cos x, -\\sin x, -\\cos x, \\sin x$. Since $99 = 4 \\times 24 + 3$, the 99th is the third, $-\\cos x$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For $x < 0$, $\\frac{d}{dx}\\ln|x|$ equals",
+    "options": [
+      "$\\frac{1}{x}$",
+      "$-\\frac{1}{x}$",
+      "$-\\frac{1}{x^2}$",
+      "$\\frac{1}{x^2}$"
+    ],
+    "answer": 0,
+    "explanation": "For $x < 0$, $\\ln|x| = \\ln(-x)$, whose derivative is $\\frac{-1}{-x} = \\frac{1}{x}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For $x \\ne 0$, $\\frac{d}{dx}\\tan^{-1}\\left(\\frac{1}{x}\\right)$ equals",
+    "options": [
+      "$-\\frac{x^2}{1 + x^2}$",
+      "$\\frac{1}{1 + x^2}$",
+      "$\\frac{x^2}{1 + x^2}$",
+      "$-\\frac{1}{1 + x^2}$"
+    ],
+    "answer": 3,
+    "explanation": "Chain rule: $\\frac{1}{1 + 1/x^2} \\cdot \\left(-\\frac{1}{x^2}\\right) = -\\frac{1}{x^2 + 1}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For $x < 0$, $\\frac{d}{dx}\\cos^{-1}\\left(\\frac{1 - x^2}{1 + x^2}\\right)$ equals",
+    "options": [
+      "$-\\frac{2}{1 + x^2}$",
+      "$\\frac{1}{1 + x^2}$",
+      "$0$",
+      "$\\frac{2}{1 + x^2}$"
+    ],
+    "answer": 0,
+    "explanation": "The value must lie in $[0, \\pi]$, so for $x < 0$ the expression equals $-2\\tan^{-1}x$, whose derivative is $-\\frac{2}{1 + x^2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The left-hand derivative of $f(x) = |x - 2|$ at $x = 2$ is",
+    "options": [
+      "$-1$",
+      "$0$",
+      "$1$",
+      "It does not exist"
+    ],
+    "answer": 0,
+    "explanation": "For $x < 2$, $f(x) = 2 - x$, whose slope is $-1$; so the left-hand derivative is $-1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For $f(x) = x\\lfloor x \\rfloor$, the value of $f'(2.5)$ is",
+    "options": [
+      "$2.5$",
+      "$4.5$",
+      "$0$",
+      "$2$"
+    ],
+    "answer": 3,
+    "explanation": "On $[2, 3)$, $\\lfloor x \\rfloor = 2$, so $f(x) = 2x$ and $f'(2.5) = 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $f(x) = x^2$, then $\\lim_{h \\to 0}\\frac{f(2 + 3h) - f(2)}{h}$ equals",
+    "options": [
+      "$4$",
+      "$3$",
+      "$6$",
+      "$12$"
+    ],
+    "answer": 3,
+    "explanation": "The limit is $3f'(2) = 3 \\times 4 = 12$; directly, $\\frac{12h + 9h^2}{h} \\to 12$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $f'(3) = 4$, then $\\lim_{h \\to 0}\\frac{f(3 + 2h) - f(3 - 5h)}{h}$ equals",
+    "options": [
+      "$28$",
+      "$4$",
+      "$-12$",
+      "$7$"
+    ],
+    "answer": 0,
+    "explanation": "Add and subtract $f(3)$: the limit is $2f'(3) + 5f'(3) = 7 \\times 4 = 28$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "$\\frac{d}{dx}(\\pi^x)$ equals",
+    "options": [
+      "$\\frac{\\pi^x}{\\ln \\pi}$",
+      "$\\pi^x$",
+      "$x\\pi^{x - 1}$",
+      "$\\pi^x \\ln \\pi$"
+    ],
+    "answer": 3,
+    "explanation": "For a constant base $a > 0$, $\\frac{d}{dx}a^x = a^x \\ln a$; here $a = \\pi$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Simplify before differentiating: the derivative of $\\ln e^{x^2}$ is",
+    "options": [
+      "$2x$",
+      "$x^2$",
+      "$\\frac{1}{x^2}$",
+      "$2xe^{x^2}$"
+    ],
+    "answer": 0,
+    "explanation": "$\\ln e^{x^2} = x^2$, so the derivative is $2x$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "$\\frac{d}{dx}\\ln\\left(\\tan\\frac{x}{2}\\right)$ equals",
+    "options": [
+      "$\\frac{1}{2}\\sec^2\\frac{x}{2}$",
+      "$\\cot x$",
+      "$\\csc x$",
+      "$\\sec x$"
+    ],
+    "answer": 2,
+    "explanation": "$\\frac{\\frac{1}{2}\\sec^2(x/2)}{\\tan(x/2)} = \\frac{1}{2\\sin(x/2)\\cos(x/2)} = \\frac{1}{\\sin x}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The gradient of $y = \\ln(x^2 + e)$ where $x = \\sqrt{e}$ is",
+    "options": [
+      "$\\frac{1}{\\sqrt{e}}$",
+      "$\\sqrt{e}$",
+      "$\\frac{1}{e}$",
+      "$\\frac{2}{\\sqrt{e}}$"
+    ],
+    "answer": 0,
+    "explanation": "$\\frac{dy}{dx} = \\frac{2x}{x^2 + e} = \\frac{2\\sqrt{e}}{2e} = \\frac{1}{\\sqrt{e}}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "At which of these points is $f(x) = |\\cos x|$ NOT differentiable?",
+    "options": [
+      "$x = \\frac{\\pi}{2}$",
+      "$x = 0$",
+      "$x = \\frac{\\pi}{4}$",
+      "$x = \\pi$"
+    ],
+    "answer": 0,
+    "explanation": "$|\\cos x|$ has a corner where $\\cos x = 0$ and changes sign: at $\\frac{\\pi}{2}$ the one-sided slopes are $-1$ and $1$. At the other points $\\cos x \\ne 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "If $f(x) = x^2 \\sin\\frac{1}{x}$ for $x \\ne 0$ and $f(0) = 0$, then $f'(0)$",
+    "options": [
+      "equals $0$",
+      "is infinite",
+      "does not exist",
+      "equals $1$"
+    ],
+    "answer": 0,
+    "explanation": "$f'(0) = \\lim_{h \\to 0}\\frac{h^2 \\sin(1/h)}{h} = \\lim h \\sin\\frac{1}{h} = 0$ by squeezing."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "$\\frac{d}{dx}(\\log_x 2)$ for $x > 1$ equals",
+    "options": [
+      "$\\frac{1}{x \\ln 2}$",
+      "$\\frac{\\ln 2}{x(\\ln x)^2}$",
+      "$-\\frac{1}{x \\ln 2}$",
+      "$-\\frac{\\ln 2}{x(\\ln x)^2}$"
+    ],
+    "answer": 3,
+    "explanation": "$\\log_x 2 = \\frac{\\ln 2}{\\ln x}$, so the derivative is $-\\frac{\\ln 2}{(\\ln x)^2} \\cdot \\frac{1}{x}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "If $f(x) = px^2$ for $x \\le 2$ and $f(x) = 4x + q$ for $x > 2$ is differentiable at $x = 2$, then $q$ equals",
+    "options": [
+      "$4$",
+      "$-8$",
+      "$0$",
+      "$-4$"
+    ],
+    "answer": 3,
+    "explanation": "Equal slopes: $4p = 4$, so $p = 1$. Continuity: $4p = 8 + q$, so $q = -4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The polynomial $(x - 1)^5 + 2$ has a stationary point at $x = 1$. That point is",
+    "options": [
+      "neither a maximum nor a minimum",
+      "a local maximum",
+      "an absolute minimum",
+      "a local minimum"
+    ],
+    "answer": 0,
+    "explanation": "$f'(x) = 5(x - 1)^4$ is $0$ at $1$ but positive on both sides, so $f$ keeps rising: no extremum."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The maximum value of $\\sin x + \\cos x$ is",
+    "options": [
+      "$1$",
+      "$2$",
+      "$\\sqrt{2}$",
+      "$\\frac{1}{\\sqrt{2}}$"
+    ],
+    "answer": 2,
+    "explanation": "$\\sin x + \\cos x = \\sqrt{2}\\sin\\left(x + \\frac{\\pi}{4}\\right)$, whose largest value is $\\sqrt{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For $x < 0$, the function $f(x) = x + \\frac{1}{x}$ has",
+    "options": [
+      "a local maximum value $2$",
+      "a local minimum value $2$",
+      "a local minimum value $-2$",
+      "a local maximum value $-2$"
+    ],
+    "answer": 3,
+    "explanation": "$f'(x) = 1 - \\frac{1}{x^2} = 0$ at $x = -1$, and $f''(-1) = \\frac{2}{(-1)^3} < 0$, so there is a maximum $f(-1) = -2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The side of a square sheet grows at $3$ mm/s. When the side is $0.2$ m, its area grows at",
+    "options": [
+      "$1.2$ cm$^2$/s",
+      "$0.12$ cm$^2$/s",
+      "$12$ cm$^2$/s",
+      "$120$ cm$^2$/s"
+    ],
+    "answer": 2,
+    "explanation": "$\\frac{dA}{dt} = 2s\\frac{ds}{dt} = 2 \\times 200 \\times 3 = 1200$ mm$^2$/s $= 12$ cm$^2$/s."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A sphere's volume grows at $36\\pi$ cm$^3$/s. When its radius is $3$ cm, the radius grows at",
+    "options": [
+      "$10$ mm/s",
+      "$0.1$ mm/s",
+      "$1$ mm/s",
+      "$100$ mm/s"
+    ],
+    "answer": 0,
+    "explanation": "$\\frac{dV}{dt} = 4\\pi r^2\\frac{dr}{dt}$ gives $36\\pi = 36\\pi\\frac{dr}{dt}$, so $\\frac{dr}{dt} = 1$ cm/s $= 10$ mm/s."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The slope of the normal to $y = x^3$ at $(1, 1)$ is",
+    "options": [
+      "$\\frac{1}{3}$",
+      "$-3$",
+      "$3$",
+      "$-\\frac{1}{3}$"
+    ],
+    "answer": 3,
+    "explanation": "The tangent slope is $3x^2 = 3$; the normal slope is its negative reciprocal, $-\\frac{1}{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The tangent to $y = x^2 - 4x + 5$ is parallel to the $x$-axis at",
+    "options": [
+      "$(1, 2)$",
+      "$(4, 5)$",
+      "$(2, 1)$",
+      "$(2, 5)$"
+    ],
+    "answer": 2,
+    "explanation": "$y' = 2x - 4 = 0$ at $x = 2$, where $y = 4 - 8 + 5 = 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "At which point of the curve $x = y^2 - 4y$ is the tangent vertical?",
+    "options": [
+      "$(2, -4)$",
+      "$(0, 0)$",
+      "$(0, 4)$",
+      "$(-4, 2)$"
+    ],
+    "answer": 3,
+    "explanation": "$\\frac{dx}{dy} = 2y - 4 = 0$ at $y = 2$, where $x = 4 - 8 = -4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Rolle's theorem does NOT apply to which of these?",
+    "options": [
+      "$x(x - 2)$ on $[0, 2]$",
+      "$|x|$ on $[-1, 1]$",
+      "$x^2$ on $[-1, 1]$",
+      "$\\sin x$ on $[0, \\pi]$"
+    ],
+    "answer": 1,
+    "explanation": "$|x|$ is not differentiable at $0$, inside $(-1, 1)$. The others are differentiable with equal end values."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For $f(x) = \\sin x + \\cos x$ on $\\left[0, \\frac{\\pi}{2}\\right]$, Rolle's theorem gives $c$ equal to",
+    "options": [
+      "$\\frac{\\pi}{4}$",
+      "$\\frac{\\pi}{6}$",
+      "$\\frac{\\pi}{8}$",
+      "$\\frac{\\pi}{3}$"
+    ],
+    "answer": 0,
+    "explanation": "$f(0) = f(\\frac{\\pi}{2}) = 1$, and $f'(c) = \\cos c - \\sin c = 0$ gives $c = \\frac{\\pi}{4}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For $f(x) = \\sqrt{x}$ on $[1, 9]$, the mean value theorem gives $c$ equal to",
+    "options": [
+      "$2$",
+      "$3$",
+      "$4$",
+      "$5$"
+    ],
+    "answer": 2,
+    "explanation": "$\\frac{3 - 1}{9 - 1} = \\frac{1}{4} = \\frac{1}{2\\sqrt{c}}$, so $\\sqrt{c} = 2$ and $c = 4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For $f(x) = e^x$ on $[0, 1]$, the mean value theorem gives $c$ equal to",
+    "options": [
+      "$\\frac{1}{2}$",
+      "$\\ln(e - 1)$",
+      "$e - 1$",
+      "$\\ln\\frac{e}{2}$"
+    ],
+    "answer": 1,
+    "explanation": "$e^c = \\frac{e - 1}{1}$, so $c = \\ln(e - 1) \\approx 0.54$, which lies in $(0, 1)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The function $f(x) = e^{-x}$ is decreasing on",
+    "options": [
+      "$(-\\infty, 0)$ only",
+      "no interval",
+      "the whole real line",
+      "$(0, \\infty)$ only"
+    ],
+    "answer": 2,
+    "explanation": "$f'(x) = -e^{-x} < 0$ for every real $x$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The function $f(x) = x^3 - 3x$ is decreasing on",
+    "options": [
+      "$(-\\infty, -1)$",
+      "$(-1, 1)$",
+      "$(1, \\infty)$",
+      "$(0, 3)$"
+    ],
+    "answer": 1,
+    "explanation": "$f'(x) = 3(x^2 - 1) < 0$ exactly when $-1 < x < 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which of these functions is NOT monotonic on the whole real line?",
+    "options": [
+      "$e^x$",
+      "$x^3$",
+      "$x + \\sin x$",
+      "$x^2$"
+    ],
+    "answer": 3,
+    "explanation": "$x^2$ decreases for $x < 0$ and increases for $x > 0$. The others have derivatives $3x^2$, $e^x$ and $1 + \\cos x$, never negative."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The point of inflection of $y = x^3 - 6x^2 + 5$ is at",
+    "options": [
+      "$x = 6$",
+      "$x = 2$",
+      "$x = 0$",
+      "$x = 4$"
+    ],
+    "answer": 1,
+    "explanation": "$y'' = 6x - 12$ is $0$ at $x = 2$ and changes sign there."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The maximum value of $xe^{-x}$ is",
+    "options": [
+      "$\\frac{1}{e}$",
+      "$\\frac{2}{e^2}$",
+      "$e$",
+      "$1$"
+    ],
+    "answer": 0,
+    "explanation": "$\\frac{d}{dx}(xe^{-x}) = (1 - x)e^{-x} = 0$ at $x = 1$, a maximum, with value $e^{-1}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For $x > 0$, the maximum value of $x^{1/x}$ is",
+    "options": [
+      "$e^{1/e}$",
+      "$1$",
+      "$\\left(\\frac{1}{e}\\right)^e$",
+      "$e$"
+    ],
+    "answer": 0,
+    "explanation": "$\\ln y = \\frac{\\ln x}{x}$ has derivative $\\frac{1 - \\ln x}{x^2}$, zero at $x = e$ and changing from positive to negative; the maximum is $e^{1/e}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For $x > 0$, the minimum value of $x^x$ is",
+    "options": [
+      "$\\frac{1}{e}$",
+      "$e^{-1/e}$",
+      "$e^{-e}$",
+      "$1$"
+    ],
+    "answer": 1,
+    "explanation": "$\\frac{d}{dx}(x \\ln x) = \\ln x + 1 = 0$ at $x = \\frac{1}{e}$, a minimum; the value is $\\left(\\frac{1}{e}\\right)^{1/e} = e^{-1/e}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The largest area of a rectangle with perimeter $40$ cm, in square metres, is",
+    "options": [
+      "$0.001$",
+      "$0.01$",
+      "$0.1$",
+      "$1$"
+    ],
+    "answer": 1,
+    "explanation": "For a fixed perimeter the square is best: side $10$ cm, area $100$ cm$^2$ $= 0.01$ m$^2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A $5$ m ladder leans on a wall; its foot slides away at $0.6$ m/s. When the foot is $3$ m from the wall, the rate of change of the top's height is",
+    "options": [
+      "$-0.8$ m/s",
+      "$-0.6$ m/s",
+      "$-0.45$ m/s",
+      "$0.45$ m/s"
+    ],
+    "answer": 2,
+    "explanation": "$x^2 + y^2 = 25$ gives $x\\dot{x} + y\\dot{y} = 0$; with $x = 3$, $y = 4$: $\\dot{y} = -\\frac{3 \\times 0.6}{4} = -0.45$ m/s (the top falls)."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A particle moves with $s = t^3 - 6t^2 + 9t$. It is momentarily at rest when",
+    "options": [
+      "$t = 0$ and $t = 3$",
+      "$t = 2$ only",
+      "$t = 1$ and $t = 3$",
+      "$t = 3$ only"
+    ],
+    "answer": 2,
+    "explanation": "$v = 3t^2 - 12t + 9 = 3(t - 1)(t - 3)$, which is zero at $t = 1$ and $t = 3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A body moves with $s = 5t - t^2$ ($s$ in metres, $t$ in seconds). Its speed at $t = 1$ s is",
+    "options": [
+      "$1.08$ km/h",
+      "$0.83$ km/h",
+      "$10.8$ km/h",
+      "$3$ km/h"
+    ],
+    "answer": 2,
+    "explanation": "$v = 5 - 2t = 3$ m/s at $t = 1$, and $3 \\times 3.6 = 10.8$ km/h."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Using differentials, $\\sqrt{25.1}$ is approximately",
+    "options": [
+      "$5.001$",
+      "$5.1$",
+      "$5.01$",
+      "$5.02$"
+    ],
+    "answer": 2,
+    "explanation": "$\\sqrt{25 + 0.1} \\approx 5 + \\frac{0.1}{2 \\times 5} = 5.01$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "To find a sphere's volume with at most $0.6\\%$ error, its radius must be measured within about",
+    "options": [
+      "$0.2\\%$",
+      "$1.8\\%$",
+      "$0.6\\%$",
+      "$0.3\\%$"
+    ],
+    "answer": 0,
+    "explanation": "$V \\propto r^3$, so $\\frac{dV}{V} = 3\\frac{dr}{r}$; $3\\frac{dr}{r} = 0.6\\%$ gives $0.2\\%$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Using differentials with $\\cos 30^\\circ \\approx 0.866$, $\\sin 31^\\circ$ is approximately",
+    "options": [
+      "$0.530$",
+      "$0.509$",
+      "$0.518$",
+      "$0.515$"
+    ],
+    "answer": 3,
+    "explanation": "$1^\\circ = \\frac{\\pi}{180} \\approx 0.01745$ rad, so $\\sin 31^\\circ \\approx 0.5 + 0.866 \\times 0.01745 \\approx 0.515$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "On the exponential curve $y = e^{x/3}$, how long is the subtangent at a general point?",
+    "options": [
+      "$\\frac{1}{3}$",
+      "$3$",
+      "$e^{x/3}$",
+      "$3e^{x/3}$"
+    ],
+    "answer": 1,
+    "explanation": "Subtangent $= \\frac{y}{y'} = \\frac{e^{x/3}}{\\frac{1}{3}e^{x/3}} = 3$, the same everywhere."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For $f(x) = x^4$, at $x = 0$",
+    "options": [
+      "$f$ has a local maximum",
+      "$x = 0$ is not a critical point",
+      "there is a point of inflection",
+      "$f$ has a local minimum although $f''(0) = 0$"
+    ],
+    "answer": 3,
+    "explanation": "$f'(0) = f''(0) = 0$, so the second-derivative test fails, but $f(x) = x^4 \\ge 0 = f(0)$: a minimum."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Where the graph of $|x - 2| + 1$ has its sharp corner, at $x = 2$, the function has",
+    "options": [
+      "no extremum",
+      "a local maximum",
+      "a local minimum, though $f'(2)$ does not exist",
+      "a critical point with $f'(2) = 0$"
+    ],
+    "answer": 2,
+    "explanation": "$f(x) \\ge 1 = f(2)$ for all $x$, so $2$ is a minimum, but the slopes there are $-1$ and $1$, so $f'(2)$ is undefined."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The tangent to $y = e^x$ at $x = 0$ is",
+    "options": [
+      "$y = x + 1$",
+      "$y = ex$",
+      "$y = x$",
+      "$y = 1$"
+    ],
+    "answer": 0,
+    "explanation": "At $x = 0$, $y = 1$ and $y' = e^0 = 1$, so the tangent is $y - 1 = x$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The angle between the curves $y = x^2$ and $x = y^2$ at the origin is",
+    "options": [
+      "$90^\\circ$",
+      "$0^\\circ$",
+      "$60^\\circ$",
+      "$45^\\circ$"
+    ],
+    "answer": 0,
+    "explanation": "At the origin $y = x^2$ has tangent $y = 0$ and $x = y^2$ has tangent $x = 0$; these lines are perpendicular."
+  }
+]

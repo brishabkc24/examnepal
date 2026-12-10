@@ -1,0 +1,1442 @@
+[
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Ratios and Identities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For which real values of the parameter $\\lambda$ is $5\\cos 2x - 12\\sin 2x \\le \\lambda$ true for every real $x$?",
+    "options": [
+      "$\\lambda \\ge 12$",
+      "$\\lambda \\ge 13$",
+      "$\\lambda \\ge 17$",
+      "$\\lambda \\ge 7$"
+    ],
+    "answer": 1,
+    "explanation": "$5\\cos 2x - 12\\sin 2x$ has greatest value $\\sqrt{25 + 144} = 13$, reached for some $x$. So the bound holds for all $x$ exactly when $\\lambda \\ge 13$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Ratios and Identities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Choose the full set of parameter values $p$ for which $\\sin^2 x + \\cos^4 x = p$ is solvable over the reals.",
+    "options": [
+      "$\\left[\\frac{1}{2}, 1\\right]$",
+      "$\\left[\\frac{3}{4}, \\frac{5}{4}\\right]$",
+      "$\\left[\\frac{3}{4}, 1\\right]$",
+      "$[0, 1]$"
+    ],
+    "answer": 2,
+    "explanation": "With $t = \\cos^2 x \\in [0, 1]$, $\\sin^2 x + \\cos^4 x = 1 - t + t^2 = \\left(t - \\frac{1}{2}\\right)^2 + \\frac{3}{4}$. On $[0, 1]$ this runs from $\\frac{3}{4}$ (at $t = \\frac{1}{2}$) up to $1$ (at $t = 0$ or $1$)."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Ratios and Identities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $\\frac{\\sin 3x}{\\sin x} - \\frac{\\cos 3x}{\\cos x} = k$ for every $x$ at which both fractions are defined, then $k$ equals",
+    "options": [
+      "$2$",
+      "$4$",
+      "$1$",
+      "$3$"
+    ],
+    "answer": 0,
+    "explanation": "Over a common denominator the numerator is $\\sin 3x\\cos x - \\cos 3x\\sin x = \\sin 2x$, so the expression is $\\frac{\\sin 2x}{\\sin x\\cos x} = 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Ratios and Identities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The value of $k$ for which $\\cos^4 x - \\sin^4 x + k\\sin^2 x$ does not depend on $x$ is",
+    "options": [
+      "$0$",
+      "$2$",
+      "$-2$",
+      "$1$"
+    ],
+    "answer": 1,
+    "explanation": "$\\cos^4 x - \\sin^4 x = \\cos^2 x - \\sin^2 x = 1 - 2\\sin^2 x$, so the expression is $1 + (k - 2)\\sin^2 x$, which is constant only for $k = 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Ratios and Identities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For what value of $k$ is $\\sin^6 x + \\cos^6 x + k\\sin^2 x\\cos^2 x$ the same for every real $x$?",
+    "options": [
+      "$-3$",
+      "$2$",
+      "$1$",
+      "$3$"
+    ],
+    "answer": 3,
+    "explanation": "$\\sin^6 x + \\cos^6 x = 1 - 3\\sin^2 x\\cos^2 x$, so the expression is $1 + (k - 3)\\sin^2 x\\cos^2 x$. It is constant (equal to 1) only when $k = 3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Ratios and Identities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "If $\\tan x + \\cot x = k\\csc 2x$ for every admissible $x$, then $k$ equals",
+    "options": [
+      "$4$",
+      "$2$",
+      "$1$",
+      "$\\frac{1}{2}$"
+    ],
+    "answer": 1,
+    "explanation": "$\\tan x + \\cot x = \\frac{\\sin^2 x + \\cos^2 x}{\\sin x\\cos x} = \\frac{2}{\\sin 2x} = 2\\csc 2x$, so $k = 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Ratios and Identities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "$A$ and $B$ are acute angles with $\\tan A = \\frac{2}{5}$ and $A + B = \\frac{\\pi}{4}$. The value of $\\tan B$ is",
+    "options": [
+      "$\\frac{3}{5}$",
+      "$\\frac{7}{3}$",
+      "$\\frac{3}{7}$",
+      "$\\frac{2}{7}$"
+    ],
+    "answer": 2,
+    "explanation": "$\\tan(A + B) = 1$ gives $\\frac{2/5 + t}{1 - 2t/5} = 1$, so $\\frac{2}{5} + t = 1 - \\frac{2t}{5}$, $\\frac{7t}{5} = \\frac{3}{5}$ and $t = \\frac{3}{7}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Ratios and Identities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The equation $\\sin^2 x - 3\\sin x + 2 = a$ has a real solution $x$ if and only if",
+    "options": [
+      "$-\\frac{1}{4} \\le a \\le 6$",
+      "$-\\frac{1}{4} \\le a \\le 0$",
+      "$0 \\le a \\le 2$",
+      "$0 \\le a \\le 6$"
+    ],
+    "answer": 3,
+    "explanation": "With $t = \\sin x \\in [-1, 1]$, $f(t) = \\left(t - \\frac{3}{2}\\right)^2 - \\frac{1}{4}$ is decreasing on $[-1, 1]$ because its vertex is at $t = \\frac{3}{2}$. So $f$ runs from $f(1) = 0$ to $f(-1) = 6$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Ratios and Identities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Suppose $\\tan\\theta = p$ where $\\theta$ lies in the third quadrant. Then $\\sin\\theta$, written in terms of $p$, is",
+    "options": [
+      "$\\frac{p}{\\sqrt{1 + p^2}}$",
+      "$-\\frac{1}{\\sqrt{1 + p^2}}$",
+      "$\\frac{1}{\\sqrt{1 + p^2}}$",
+      "$-\\frac{p}{\\sqrt{1 + p^2}}$"
+    ],
+    "answer": 3,
+    "explanation": "In the third quadrant $\\tan\\theta = p > 0$ while sine is negative. Since $|\\sin\\theta| = \\frac{|\\tan\\theta|}{\\sqrt{1 + \\tan^2\\theta}}$, $\\sin\\theta = -\\frac{p}{\\sqrt{1 + p^2}}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Ratios and Identities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The set of all real $a$ for which $a\\sin x + 6\\cos x \\le 10$ holds for every real $x$ is",
+    "options": [
+      "$[-4, 4]$",
+      "$[0, 8]$",
+      "$[-8, 8]$",
+      "$[-10, 10]$"
+    ],
+    "answer": 2,
+    "explanation": "The greatest value of $a\\sin x + 6\\cos x$ is $\\sqrt{a^2 + 36}$. We need $\\sqrt{a^2 + 36} \\le 10$, so $a^2 \\le 64$ and $-8 \\le a \\le 8$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Ratios and Identities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two angles satisfy $\\sin(A + B) = 3\\sin(A - B)$, with $\\cos A\\cos B \\ne 0$. If $\\tan A = m\\tan B$, the number $m$ is",
+    "options": [
+      "$2$",
+      "$3$",
+      "$4$",
+      "$\\frac{1}{2}$"
+    ],
+    "answer": 0,
+    "explanation": "Expanding, $\\sin A\\cos B + \\cos A\\sin B = 3\\sin A\\cos B - 3\\cos A\\sin B$, so $4\\cos A\\sin B = 2\\sin A\\cos B$. Dividing by $\\cos A\\cos B$ gives $\\tan A = 2\\tan B$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Ratios and Identities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $\\cos(\\alpha + \\beta) = k\\cos(\\alpha - \\beta)$ with $k \\ne -1$, then $\\tan\\alpha\\tan\\beta$ equals",
+    "options": [
+      "$k$",
+      "$\\frac{1 - k}{1 + k}$",
+      "$\\frac{k - 1}{k + 1}$",
+      "$\\frac{1 + k}{1 - k}$"
+    ],
+    "answer": 1,
+    "explanation": "Expanding, $\\cos\\alpha\\cos\\beta - \\sin\\alpha\\sin\\beta = k\\cos\\alpha\\cos\\beta + k\\sin\\alpha\\sin\\beta$, so $(1 - k)\\cos\\alpha\\cos\\beta = (1 + k)\\sin\\alpha\\sin\\beta$ and $\\tan\\alpha\\tan\\beta = \\frac{1 - k}{1 + k}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Ratios and Identities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Writing $\\cos x - \\sin x$ as $\\sqrt{2}\\cos(x + \\alpha)$ with $0 < \\alpha < \\frac{\\pi}{2}$ needs $\\alpha$ to be",
+    "options": [
+      "$\\frac{\\pi}{3}$",
+      "$\\frac{\\pi}{4}$",
+      "$\\frac{\\pi}{6}$",
+      "$\\frac{\\pi}{8}$"
+    ],
+    "answer": 1,
+    "explanation": "$\\sqrt{2}\\cos(x + \\alpha) = \\sqrt{2}\\cos\\alpha\\cos x - \\sqrt{2}\\sin\\alpha\\sin x$. Matching gives $\\cos\\alpha = \\sin\\alpha = \\frac{1}{\\sqrt{2}}$, so $\\alpha = \\frac{\\pi}{4}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Ratios and Identities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Determine every real $m$ for which some angle $x$ satisfies $\\cos^2 x - \\sin^2 x = m^2$.",
+    "options": [
+      "$0 \\le m \\le 1$",
+      "every real $m$",
+      "$-1 \\le m \\le 1$",
+      "$-\\sqrt{2} \\le m \\le \\sqrt{2}$"
+    ],
+    "answer": 2,
+    "explanation": "The left side is $\\cos 2x$, which takes every value in $[-1, 1]$. Since $m^2 \\ge 0$, we need $m^2 \\le 1$, i.e. $-1 \\le m \\le 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Ratios and Identities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The largest constant $k$ such that $9\\tan^2 x + 4\\cot^2 x \\ge k$ for every admissible $x$ is",
+    "options": [
+      "$12$",
+      "$13$",
+      "$6$",
+      "$36$"
+    ],
+    "answer": 0,
+    "explanation": "By AM-GM, $9\\tan^2 x + 4\\cot^2 x \\ge 2\\sqrt{36} = 12$, with equality when $\\tan^2 x = \\frac{2}{3}$. So the least value, and the largest such $k$, is 12."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Ratios and Identities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "If $\\sec x - \\tan x = k$ where $k > 0$, then $\\sin x$ equals",
+    "options": [
+      "$\\frac{k^2 - 1}{k^2 + 1}$",
+      "$\\frac{2k}{1 + k^2}$",
+      "$\\frac{1 + k^2}{1 - k^2}$",
+      "$\\frac{1 - k^2}{1 + k^2}$"
+    ],
+    "answer": 3,
+    "explanation": "Since $\\sec^2 x - \\tan^2 x = 1$, $\\sec x + \\tan x = \\frac{1}{k}$. Then $\\sec x = \\frac{1 + k^2}{2k}$ and $\\tan x = \\frac{1 - k^2}{2k}$, so $\\sin x = \\frac{\\tan x}{\\sec x} = \\frac{1 - k^2}{1 + k^2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Ratios and Identities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The set of values of $k$ for which $\\cos 2x + 2\\sin x = k$ has a real solution is",
+    "options": [
+      "$[-3, 3]$",
+      "$\\left[-3, \\frac{3}{2}\\right]$",
+      "$[-3, 1]$",
+      "$\\left[-1, \\frac{3}{2}\\right]$"
+    ],
+    "answer": 1,
+    "explanation": "With $t = \\sin x$, $k = 1 - 2t^2 + 2t$ on $[-1, 1]$. The vertex $t = \\frac{1}{2}$ gives the greatest value $\\frac{3}{2}$, and $t = -1$ gives the least value $1 - 2 - 2 = -3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Ratios and Identities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "An angle $\\theta$ makes $3\\sin\\theta + 4\\cos\\theta$ reach its greatest possible value, 5. At that angle $\\tan\\theta$ is",
+    "options": [
+      "$\\frac{4}{3}$",
+      "$\\frac{3}{4}$",
+      "$\\frac{3}{5}$",
+      "$1$"
+    ],
+    "answer": 1,
+    "explanation": "$3\\sin\\theta + 4\\cos\\theta = 5\\left(\\frac{3}{5}\\sin\\theta + \\frac{4}{5}\\cos\\theta\\right)$ equals 5 only when $\\sin\\theta = \\frac{3}{5}$ and $\\cos\\theta = \\frac{4}{5}$, so $\\tan\\theta = \\frac{3}{4}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The equation $k\\sin x + 3\\cos x = 5$ has a real solution if and only if",
+    "options": [
+      "$|k| \\le 4$",
+      "$k \\ge 4$",
+      "$|k| \\ge 2$",
+      "$|k| \\ge 4$"
+    ],
+    "answer": 3,
+    "explanation": "The greatest value of $k\\sin x + 3\\cos x$ is $\\sqrt{k^2 + 9}$, so we need $\\sqrt{k^2 + 9} \\ge 5$, that is $k^2 \\ge 16$, or $|k| \\ge 4$ (negative $k$ works too)."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "How many values of $x$ in $[0, 2\\pi]$ satisfy $\\sin 2x = \\cos x$?",
+    "options": [
+      "$6$",
+      "$4$",
+      "$3$",
+      "$2$"
+    ],
+    "answer": 1,
+    "explanation": "$2\\sin x\\cos x - \\cos x = 0$ gives $\\cos x = 0$ ($x = \\frac{\\pi}{2}, \\frac{3\\pi}{2}$) or $\\sin x = \\frac{1}{2}$ ($x = \\frac{\\pi}{6}, \\frac{5\\pi}{6}$): four values."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Count the roots in the closed interval $[0, 2\\pi]$ of $\\cot x - \\csc x = 2\\sin x$.",
+    "options": [
+      "$0$",
+      "$3$",
+      "$1$",
+      "$2$"
+    ],
+    "answer": 0,
+    "explanation": "Both sides need $\\sin x \\ne 0$. Multiplying by $\\sin x$: $\\cos x - 1 = 2 - 2\\cos^2 x$, so $(2\\cos x + 3)(\\cos x - 1) = 0$. The only possibility $\\cos x = 1$ forces $\\sin x = 0$, which is excluded, so there are no roots."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Count the angles $x$ with $0 \\le x \\le 2\\pi$ for which $2\\sin^2 x + 5\\cos x + 1 = 0$.",
+    "options": [
+      "$2$",
+      "$4$",
+      "$1$",
+      "$3$"
+    ],
+    "answer": 0,
+    "explanation": "Using $\\sin^2 x = 1 - \\cos^2 x$: $2\\cos^2 x - 5\\cos x - 3 = 0$, so $(2\\cos x + 1)(\\cos x - 3) = 0$. Only $\\cos x = -\\frac{1}{2}$ is possible, giving $\\frac{2\\pi}{3}$ and $\\frac{4\\pi}{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The equation $\\cos 2x + a\\sin x = 3a - 17$ has a real solution if and only if",
+    "options": [
+      "$6 \\le a \\le 8$",
+      "$4 \\le a \\le 6$",
+      "$2 \\le a \\le 6$",
+      "$4 \\le a \\le 8$"
+    ],
+    "answer": 3,
+    "explanation": "With $s = \\sin x$: $2s^2 - as + 3a - 18 = 0$, which factors as $(s - 3)(2s - a + 6) = 0$. $s = 3$ is impossible, so we need $-1 \\le \\frac{a - 6}{2} \\le 1$, i.e. $4 \\le a \\le 8$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "On the interval $[0, \\pi]$, at how many points does $\\cos 3x$ equal $\\cos x$?",
+    "options": [
+      "$3$",
+      "$2$",
+      "$5$",
+      "$4$"
+    ],
+    "answer": 0,
+    "explanation": "$\\cos 3x - \\cos x = -2\\sin 2x\\sin x = 0$. $\\sin x = 0$ gives $0, \\pi$ and $\\sin 2x = 0$ gives $0, \\frac{\\pi}{2}, \\pi$, so the distinct points are $0, \\frac{\\pi}{2}, \\pi$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For nonzero real $k$, the equation $\\sin x = \\frac{k^2 + 1}{2k}$ has a real solution",
+    "options": [
+      "only when $|k| \\ge 1$",
+      "only when $|k| \\le 1$",
+      "only when $k = \\pm 1$",
+      "for every nonzero $k$"
+    ],
+    "answer": 2,
+    "explanation": "$|k^2 + 1| \\ge 2|k|$ always, since $(|k| - 1)^2 \\ge 0$, so $\\left|\\frac{k^2 + 1}{2k}\\right| \\ge 1$ with equality only at $|k| = 1$. A sine can reach $\\pm 1$ but not beyond, so $k = \\pm 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The equation $\\cos x = 2k - 3$ has a real solution exactly when",
+    "options": [
+      "$1 \\le k \\le 3$",
+      "$1 \\le k \\le 2$",
+      "$2 \\le k \\le 3$",
+      "$-1 \\le k \\le 1$"
+    ],
+    "answer": 1,
+    "explanation": "We need $-1 \\le 2k - 3 \\le 1$, so $2 \\le 2k \\le 4$ and $1 \\le k \\le 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Within $[-\\pi, \\pi]$, count the solutions of $\\tan^2 x = 3$.",
+    "options": [
+      "$2$",
+      "$6$",
+      "$4$",
+      "$3$"
+    ],
+    "answer": 2,
+    "explanation": "$\\tan x = \\pm\\sqrt{3}$ gives $x = \\pm\\frac{\\pi}{3}$ and $x = \\pm\\frac{2\\pi}{3}$ in $[-\\pi, \\pi]$: four solutions."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "How many values of $x$ in $[0, 3\\pi]$ satisfy $2\\cos^2 x + 3\\cos x - 2 = 0$?",
+    "options": [
+      "$4$",
+      "$6$",
+      "$3$",
+      "$2$"
+    ],
+    "answer": 2,
+    "explanation": "$(2\\cos x - 1)(\\cos x + 2) = 0$, and $\\cos x = -2$ is impossible. $\\cos x = \\frac{1}{2}$ gives $\\frac{\\pi}{3}, \\frac{5\\pi}{3}, \\frac{7\\pi}{3}$ in $[0, 3\\pi]$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For how many integers $k$ does $\\sin x + \\sqrt{3}\\cos x = \\frac{k}{3}$ have a real solution?",
+    "options": [
+      "$7$",
+      "$12$",
+      "$13$",
+      "$6$"
+    ],
+    "answer": 2,
+    "explanation": "$\\sin x + \\sqrt{3}\\cos x = 2\\sin\\left(x + \\frac{\\pi}{3}\\right)$ takes every value in $[-2, 2]$. So $|k| \\le 6$, giving the 13 integers from $-6$ to $6$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Find the parameter $k$ if $x = \\frac{\\pi}{6}$ is a root of $2\\cos^2 x + k\\sin x - 3 = 0$.",
+    "options": [
+      "$3$",
+      "$6$",
+      "$-3$",
+      "$2$"
+    ],
+    "answer": 0,
+    "explanation": "At $x = \\frac{\\pi}{6}$, $\\cos^2 x = \\frac{3}{4}$ and $\\sin x = \\frac{1}{2}$, so $\\frac{3}{2} + \\frac{k}{2} - 3 = 0$ and $k = 3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The equation $\\sin^2 x + \\sin x + k = 0$ has a real solution if and only if $k$ lies in",
+    "options": [
+      "$\\left[-\\frac{1}{4}, 2\\right]$",
+      "$[-2, 0]$",
+      "$\\left[0, \\frac{1}{4}\\right]$",
+      "$\\left[-2, \\frac{1}{4}\\right]$"
+    ],
+    "answer": 3,
+    "explanation": "$k = -(s^2 + s)$ with $s = \\sin x \\in [-1, 1]$. On this interval $s^2 + s$ runs from $-\\frac{1}{4}$ (at $s = -\\frac{1}{2}$) to $2$ (at $s = 1$), so $k$ runs over $\\left[-2, \\frac{1}{4}\\right]$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "How many distinct roots does $\\cos 4x + \\cos 2x = 0$ have with $0 \\le x \\le \\pi$?",
+    "options": [
+      "$4$",
+      "$3$",
+      "$5$",
+      "$2$"
+    ],
+    "answer": 1,
+    "explanation": "$\\cos 4x + \\cos 2x = 2\\cos 3x\\cos x$. $\\cos 3x = 0$ gives $\\frac{\\pi}{6}, \\frac{\\pi}{2}, \\frac{5\\pi}{6}$ and $\\cos x = 0$ gives $\\frac{\\pi}{2}$ again, so there are 3 distinct roots."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The equation $\\tan x + \\cot x = k$ has a real solution exactly when",
+    "options": [
+      "$|k| \\le 2$",
+      "$k \\ge 2$",
+      "$k$ is any real number",
+      "$|k| \\ge 2$"
+    ],
+    "answer": 3,
+    "explanation": "$\\tan x + \\cot x = \\frac{2}{\\sin 2x}$, and $\\sin 2x$ takes every nonzero value in $[-1, 1]$, so the expression takes exactly the values with $|k| \\ge 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Find every real parameter $b$ such that $\\cos^2 x + \\sin x + b = 0$ has real roots.",
+    "options": [
+      "$-\\frac{5}{4} \\le b \\le 1$",
+      "$-1 \\le b \\le \\frac{5}{4}$",
+      "$-1 \\le b \\le 1$",
+      "$-\\frac{5}{4} \\le b \\le -1$"
+    ],
+    "answer": 0,
+    "explanation": "With $s = \\sin x \\in [-1, 1]$, $b = s^2 - s - 1$. Its least value is $-\\frac{5}{4}$ at $s = \\frac{1}{2}$ and its greatest is $1$ at $s = -1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In the open interval $(0, 2\\pi)$, the equation $\\sin 2x + \\sin x = 0$ has how many roots?",
+    "options": [
+      "$3$",
+      "$5$",
+      "$4$",
+      "$2$"
+    ],
+    "answer": 0,
+    "explanation": "$\\sin x(2\\cos x + 1) = 0$. In $(0, 2\\pi)$, $\\sin x = 0$ gives only $\\pi$, and $\\cos x = -\\frac{1}{2}$ gives $\\frac{2\\pi}{3}, \\frac{4\\pi}{3}$: three roots."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "If $x = \\frac{\\pi}{4}$ is a solution of $\\tan^2 x - k\\tan x + 2 = 0$, then $k$ equals",
+    "options": [
+      "$-3$",
+      "$1$",
+      "$2$",
+      "$3$"
+    ],
+    "answer": 3,
+    "explanation": "$\\tan\\frac{\\pi}{4} = 1$, so $1 - k + 2 = 0$ and $k = 3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Inverse Trigonometric Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The expression $\\sin^{-1}(2k - 1)$ is defined exactly when",
+    "options": [
+      "$-1 \\le k \\le 1$",
+      "$0 \\le k \\le \\frac{1}{2}$",
+      "$-1 \\le k \\le 0$",
+      "$0 \\le k \\le 1$"
+    ],
+    "answer": 3,
+    "explanation": "We need $-1 \\le 2k - 1 \\le 1$, so $0 \\le 2k \\le 2$ and $0 \\le k \\le 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Inverse Trigonometric Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The function $\\cos^{-1}\\left(\\log_3 \\frac{x}{2}\\right)$ is defined exactly for",
+    "options": [
+      "$\\frac{1}{3} \\le x \\le 3$",
+      "$\\frac{2}{3} \\le x \\le 6$",
+      "$\\frac{1}{6} \\le x \\le \\frac{3}{2}$",
+      "$0 < x \\le 6$"
+    ],
+    "answer": 1,
+    "explanation": "We need $-1 \\le \\log_3\\frac{x}{2} \\le 1$, so $\\frac{1}{3} \\le \\frac{x}{2} \\le 3$, giving $\\frac{2}{3} \\le x \\le 6$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Inverse Trigonometric Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Find the real number $p$ such that $\\tan^{-1} p - \\tan^{-1}\\frac{1}{2} = \\frac{\\pi}{4}$.",
+    "options": [
+      "$2$",
+      "$3$",
+      "$\\frac{1}{3}$",
+      "$-3$"
+    ],
+    "answer": 1,
+    "explanation": "Taking tangents, $\\frac{p - 1/2}{1 + p/2} = 1$, so $p - \\frac{1}{2} = 1 + \\frac{p}{2}$ and $p = 3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Inverse Trigonometric Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The set of values of $k$ for which $(\\tan^{-1} x)^2 + (\\cot^{-1} x)^2 = k$ has a real solution is",
+    "options": [
+      "$\\left[\\frac{\\pi^2}{8}, \\frac{\\pi^2}{4}\\right)$",
+      "$\\left[\\frac{\\pi^2}{8}, \\frac{5\\pi^2}{4}\\right]$",
+      "$\\left[\\frac{\\pi^2}{8}, \\frac{5\\pi^2}{4}\\right)$",
+      "$\\left[\\frac{\\pi^2}{16}, \\frac{5\\pi^2}{4}\\right)$"
+    ],
+    "answer": 2,
+    "explanation": "With $t = \\tan^{-1}x \\in \\left(-\\frac{\\pi}{2}, \\frac{\\pi}{2}\\right)$, $\\cot^{-1}x = \\frac{\\pi}{2} - t$ and the sum is $2\\left(t - \\frac{\\pi}{4}\\right)^2 + \\frac{\\pi^2}{8}$. The least value $\\frac{\\pi^2}{8}$ occurs at $t = \\frac{\\pi}{4}$; as $t \\to -\\frac{\\pi}{2}$ it tends to $\\frac{5\\pi^2}{4}$ without reaching it."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Inverse Trigonometric Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For which real $x$ is $\\tan^{-1} x$ bigger than $\\cot^{-1} x$?",
+    "options": [
+      "$x > 1$",
+      "$x > 0$",
+      "$x < 1$",
+      "$0 < x < 1$"
+    ],
+    "answer": 0,
+    "explanation": "Since $\\cot^{-1} x = \\frac{\\pi}{2} - \\tan^{-1} x$, the condition is $\\tan^{-1} x > \\frac{\\pi}{4}$, and as $\\tan^{-1}$ is increasing this means $x > 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Inverse Trigonometric Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The equation $\\cos^{-1}(\\cos x) = x$ holds exactly when $x$ lies in",
+    "options": [
+      "$\\left[-\\frac{\\pi}{2}, \\frac{\\pi}{2}\\right]$",
+      "$[0, 2\\pi]$",
+      "$[-\\pi, \\pi]$",
+      "$[0, \\pi]$"
+    ],
+    "answer": 3,
+    "explanation": "$\\cos^{-1}$ always returns a value in $[0, \\pi]$, and on that interval it undoes $\\cos$. So the equation holds exactly for $x \\in [0, \\pi]$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Inverse Trigonometric Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The equation $\\tan^{-1} x + \\tan^{-1}\\frac{1}{x} = -\\frac{\\pi}{2}$ holds exactly when",
+    "options": [
+      "$x > 0$",
+      "$x < 0$",
+      "$x \\ne 0$",
+      "$|x| < 1$"
+    ],
+    "answer": 1,
+    "explanation": "For $x > 0$ both angles are positive and the sum is $\\frac{\\pi}{2}$; for $x < 0$ both are negative and the sum is $-\\frac{\\pi}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Inverse Trigonometric Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The identity $2\\tan^{-1} x = \\sin^{-1}\\frac{2x}{1 + x^2}$ is true exactly when $x$ lies in",
+    "options": [
+      "$(-\\infty, \\infty)$",
+      "$[1, \\infty)$",
+      "$[0, \\infty)$",
+      "$[-1, 1]$"
+    ],
+    "answer": 3,
+    "explanation": "With $x = \\tan\\theta$ the right side is $\\sin^{-1}(\\sin 2\\theta)$, which equals $2\\theta$ only when $2\\theta \\in \\left[-\\frac{\\pi}{2}, \\frac{\\pi}{2}\\right]$, i.e. $|\\theta| \\le \\frac{\\pi}{4}$, which means $-1 \\le x \\le 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Inverse Trigonometric Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "If $\\sin^{-1}\\frac{5}{13} + \\sin^{-1} k = \\frac{\\pi}{2}$, then $k$ equals",
+    "options": [
+      "$\\frac{5}{13}$",
+      "$-\\frac{12}{13}$",
+      "$\\frac{5}{12}$",
+      "$\\frac{12}{13}$"
+    ],
+    "answer": 3,
+    "explanation": "$\\sin^{-1} k = \\frac{\\pi}{2} - \\sin^{-1}\\frac{5}{13} = \\cos^{-1}\\frac{5}{13}$, so $k = \\sqrt{1 - \\frac{25}{169}} = \\frac{12}{13}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Inverse Trigonometric Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The identity $2\\sin^{-1} x = \\sin^{-1}\\left(2x\\sqrt{1 - x^2}\\right)$ holds exactly when $x$ lies in",
+    "options": [
+      "$[-1, 1]$",
+      "$\\left[\\frac{1}{\\sqrt{2}}, 1\\right]$",
+      "$\\left[-\\frac{1}{\\sqrt{2}}, \\frac{1}{\\sqrt{2}}\\right]$",
+      "$\\left[0, \\frac{1}{\\sqrt{2}}\\right]$"
+    ],
+    "answer": 2,
+    "explanation": "With $x = \\sin\\theta$, $\\theta \\in \\left[-\\frac{\\pi}{2}, \\frac{\\pi}{2}\\right]$, the right side is $\\sin^{-1}(\\sin 2\\theta)$, equal to $2\\theta$ only if $|2\\theta| \\le \\frac{\\pi}{2}$. So $|\\theta| \\le \\frac{\\pi}{4}$, i.e. $|x| \\le \\frac{1}{\\sqrt{2}}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Inverse Trigonometric Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "If $\\tan^{-1}\\frac{1}{k} - \\tan^{-1}\\frac{1}{k + 1} = \\tan^{-1}\\frac{1}{7}$ for a positive integer $k$, then $k$ equals",
+    "options": [
+      "$3$",
+      "$2$",
+      "$6$",
+      "$1$"
+    ],
+    "answer": 1,
+    "explanation": "The difference is $\\tan^{-1}\\frac{\\frac{1}{k} - \\frac{1}{k+1}}{1 + \\frac{1}{k(k+1)}} = \\tan^{-1}\\frac{1}{k^2 + k + 1}$. So $k^2 + k + 1 = 7$, giving $k = 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Inverse Trigonometric Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which values can $k$ take if $\\cos^{-1} x - \\sin^{-1} x = k$ for some real $x$?",
+    "options": [
+      "$\\left[-\\frac{\\pi}{2}, \\frac{\\pi}{2}\\right]$",
+      "$[-\\pi, \\pi]$",
+      "$\\left[-\\frac{\\pi}{2}, \\frac{3\\pi}{2}\\right]$",
+      "$[0, \\pi]$"
+    ],
+    "answer": 2,
+    "explanation": "$\\cos^{-1}x - \\sin^{-1}x = \\frac{\\pi}{2} - 2\\sin^{-1}x$, and $\\sin^{-1}x$ runs over $\\left[-\\frac{\\pi}{2}, \\frac{\\pi}{2}\\right]$. So $k$ runs from $\\frac{\\pi}{2} - \\pi = -\\frac{\\pi}{2}$ to $\\frac{\\pi}{2} + \\pi = \\frac{3\\pi}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Inverse Trigonometric Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A negative number $p$ satisfies $\\cos\\left(\\tan^{-1} p\\right) = \\frac{12}{13}$. What is $p$?",
+    "options": [
+      "$-\\frac{5}{13}$",
+      "$-\\frac{5}{12}$",
+      "$-\\frac{12}{5}$",
+      "$\\frac{5}{12}$"
+    ],
+    "answer": 1,
+    "explanation": "$\\cos(\\tan^{-1}p) = \\frac{1}{\\sqrt{1 + p^2}} = \\frac{12}{13}$, so $1 + p^2 = \\frac{169}{144}$ and $p^2 = \\frac{25}{144}$. Being negative, $p = -\\frac{5}{12}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Inverse Trigonometric Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The least positive integer $n$ for which $\\sin^{-1}(\\sin n) \\ne n$ (with $n$ in radians) is",
+    "options": [
+      "$2$",
+      "$1$",
+      "$3$",
+      "$4$"
+    ],
+    "answer": 0,
+    "explanation": "$\\sin^{-1}(\\sin n) = n$ only when $n \\in \\left[-\\frac{\\pi}{2}, \\frac{\\pi}{2}\\right]$, and $\\frac{\\pi}{2} \\approx 1.57$. So $n = 1$ works and $n = 2$ is the first that fails."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Inverse Trigonometric Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "How many integers $x$ make both $\\sin^{-1}\\frac{x}{3}$ and $\\cos^{-1}\\frac{x - 1}{2}$ defined?",
+    "options": [
+      "$7$",
+      "$5$",
+      "$4$",
+      "$6$"
+    ],
+    "answer": 1,
+    "explanation": "The first needs $-3 \\le x \\le 3$ and the second needs $-2 \\le x - 1 \\le 2$, i.e. $-1 \\le x \\le 3$. Together $-1 \\le x \\le 3$, which holds 5 integers."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Inverse Trigonometric Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $2\\tan^{-1}\\frac{1}{2} = \\cos^{-1} m$, then the number $m$ is",
+    "options": [
+      "$\\frac{3}{4}$",
+      "$\\frac{4}{5}$",
+      "$\\frac{1}{2}$",
+      "$\\frac{3}{5}$"
+    ],
+    "answer": 3,
+    "explanation": "With $\\tan\\theta = \\frac{1}{2}$, $\\cos 2\\theta = \\frac{1 - \\tan^2\\theta}{1 + \\tan^2\\theta} = \\frac{3/4}{5/4} = \\frac{3}{5}$, and $2\\theta$ lies in $[0, \\pi]$, so $m = \\frac{3}{5}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Inverse Trigonometric Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The inequality $\\cos^{-1} x < \\cos^{-1}(x^2)$ holds exactly when $x$ lies in",
+    "options": [
+      "$(-1, 1)$",
+      "$(0, 1)$",
+      "$[-1, 1]$",
+      "$(-1, 0)$"
+    ],
+    "answer": 1,
+    "explanation": "$\\cos^{-1}$ is decreasing on $[-1, 1]$, so the inequality means $x > x^2$, i.e. $x(1 - x) > 0$, which gives $0 < x < 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Inverse Trigonometric Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Which real numbers $x$ satisfy $\\tan^{-1}\\frac{x}{2} + \\tan^{-1}\\frac{x}{3} = \\frac{\\pi}{4}$?",
+    "options": [
+      "$1$ only",
+      "$-6$ only",
+      "$1$ and $-6$",
+      "$6$ only"
+    ],
+    "answer": 0,
+    "explanation": "Taking tangents, $\\frac{5x/6}{1 - x^2/6} = 1$, so $x^2 + 5x - 6 = 0$ and $x = 1$ or $-6$. For $x = -6$ both angles are negative and the sum is $-\\frac{3\\pi}{4}$, so only $x = 1$ works."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Properties of Triangles",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A triangle $ABC$ has $a = 4$ and $b = 5$. Its angle $C$ is obtuse exactly when $c$ lies in",
+    "options": [
+      "$(1, \\sqrt{41})$",
+      "$(3, 9)$",
+      "$(\\sqrt{41}, 9)$",
+      "$(\\sqrt{41}, \\infty)$"
+    ],
+    "answer": 2,
+    "explanation": "$C$ is obtuse when $c^2 > a^2 + b^2 = 41$, and a triangle needs $c < a + b = 9$. So $\\sqrt{41} < c < 9$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Properties of Triangles",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For how many integers $c$ is the triangle with sides 3, 7 and $c$ acute-angled?",
+    "options": [
+      "$2$",
+      "$3$",
+      "$1$",
+      "$5$"
+    ],
+    "answer": 2,
+    "explanation": "A triangle needs $4 < c < 10$. If $c \\le 7$ we need $49 < 9 + c^2$, so $c \\ge 7$; if $c > 7$ we need $c^2 < 58$, so $c \\le 7$. Only $c = 7$ works."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Properties of Triangles",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In triangle $ABC$, $a = 2$, $b = \\sqrt{6}$ and $A = 45^\\circ$. How many different triangles fit these data?",
+    "options": [
+      "$2$",
+      "$1$",
+      "$0$",
+      "infinitely many"
+    ],
+    "answer": 0,
+    "explanation": "$\\sin B = \\frac{b\\sin A}{a} = \\frac{\\sqrt{6}\\cdot\\frac{\\sqrt{2}}{2}}{2} = \\frac{\\sqrt{3}}{2}$, so $B = 60^\\circ$ or $120^\\circ$. Both leave room for $C$ ($45^\\circ + 120^\\circ < 180^\\circ$), so two triangles."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Properties of Triangles",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In triangle $ABC$, $A = 30^\\circ$ and $b = 10$. Exactly two triangles are possible when $a$ lies in",
+    "options": [
+      "$(0, 5)$",
+      "$[5, 10]$",
+      "$(10, \\infty)$",
+      "$(5, 10)$"
+    ],
+    "answer": 3,
+    "explanation": "The ambiguous case gives two triangles when $b\\sin A < a < b$. Here $b\\sin A = 5$, so $5 < a < 10$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Properties of Triangles",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Two sides of a triangle are 6 and 10 and the angle between them is $120^\\circ$. The third side is",
+    "options": [
+      "$2\\sqrt{34}$",
+      "$16$",
+      "$2\\sqrt{19}$",
+      "$14$"
+    ],
+    "answer": 3,
+    "explanation": "By the cosine rule, $c^2 = 36 + 100 - 2\\cdot 6\\cdot 10\\cos 120^\\circ = 136 + 60 = 196$, so $c = 14$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Properties of Triangles",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In triangle $ABC$, $a = 6$, $b = 8$ and the area is $12\\sqrt{3}$. The possible values of $C$ are",
+    "options": [
+      "$120^\\circ$ only",
+      "$60^\\circ$ only",
+      "$60^\\circ$ or $120^\\circ$",
+      "$30^\\circ$ or $150^\\circ$"
+    ],
+    "answer": 2,
+    "explanation": "Area $= \\frac{1}{2}ab\\sin C = 24\\sin C = 12\\sqrt{3}$, so $\\sin C = \\frac{\\sqrt{3}}{2}$. Both $60^\\circ$ and $120^\\circ$ have this sine and both are possible."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Properties of Triangles",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In triangle $PQR$ the sides satisfy $p^2 + q^2 + pq = r^2$. The angle $R$ is",
+    "options": [
+      "$150^\\circ$",
+      "$60^\\circ$",
+      "$120^\\circ$",
+      "$135^\\circ$"
+    ],
+    "answer": 2,
+    "explanation": "$\\cos R = \\frac{p^2 + q^2 - r^2}{2pq} = \\frac{-pq}{2pq} = -\\frac{1}{2}$, so $R = 120^\\circ$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Properties of Triangles",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The angles of triangle $XYZ$ are in the ratio $1 : 1 : 4$. The ratio of its longest side to its perimeter is",
+    "options": [
+      "$\\frac{\\sqrt{3}}{2 + \\sqrt{3}}$",
+      "$\\frac{2}{3}$",
+      "$\\frac{1}{2 + \\sqrt{3}}$",
+      "$\\frac{\\sqrt{3}}{4}$"
+    ],
+    "answer": 0,
+    "explanation": "The angles are $30^\\circ, 30^\\circ, 120^\\circ$, so the sides are in the ratio $\\sin 30^\\circ : \\sin 30^\\circ : \\sin 120^\\circ = 1 : 1 : \\sqrt{3}$. The longest side over the perimeter is $\\frac{\\sqrt{3}}{2 + \\sqrt{3}}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Properties of Triangles",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In triangle $ABC$, $A = 120^\\circ$. If $(a + b + c)(b + c - a) = \\lambda bc$, then $\\lambda$ equals",
+    "options": [
+      "$2$",
+      "$1$",
+      "$3$",
+      "$\\frac{1}{2}$"
+    ],
+    "answer": 1,
+    "explanation": "$(b + c)^2 - a^2 = b^2 + c^2 - a^2 + 2bc = 2bc\\cos A + 2bc$. With $\\cos A = -\\frac{1}{2}$ this is $bc$, so $\\lambda = 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Properties of Triangles",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The area of a triangle with sides 7, 8 and 9 is $k\\sqrt{5}$. The value of $k$ is",
+    "options": [
+      "$6$",
+      "$24$",
+      "$18$",
+      "$12$"
+    ],
+    "answer": 3,
+    "explanation": "$s = 12$, so by Heron's formula the area is $\\sqrt{12\\cdot 5\\cdot 4\\cdot 3} = \\sqrt{720} = 12\\sqrt{5}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Properties of Triangles",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In triangle $LMN$, $l = 5$, $m = 6$ and $\\cos N = \\frac{1}{5}$. Find the length $n$.",
+    "options": [
+      "$6$",
+      "$\\sqrt{73}$",
+      "$7$",
+      "$\\sqrt{61}$"
+    ],
+    "answer": 2,
+    "explanation": "By the cosine rule, $n^2 = l^2 + m^2 - 2lm\\cos N = 25 + 36 - 12 = 49$, so $n = 7$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Properties of Triangles",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For which value of $x$ is the triangle with sides $x$, $x + 1$ and $x + 2$ right-angled?",
+    "options": [
+      "$5$",
+      "$4$",
+      "$2$",
+      "$3$"
+    ],
+    "answer": 3,
+    "explanation": "The longest side is $x + 2$, so $x^2 + (x + 1)^2 = (x + 2)^2$, giving $x^2 - 2x - 3 = 0$ and $x = 3$ (the 3-4-5 triangle)."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Properties of Triangles",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The numbers $x$, $x + 1$ and $x + 2$ are the sides of an obtuse-angled triangle exactly when",
+    "options": [
+      "$0 < x < 3$",
+      "$x > 3$",
+      "$x > 1$",
+      "$1 < x < 3$"
+    ],
+    "answer": 3,
+    "explanation": "A triangle needs $x + (x + 1) > x + 2$, i.e. $x > 1$. The largest angle is obtuse when $(x + 2)^2 > x^2 + (x + 1)^2$, i.e. $x^2 - 2x - 3 < 0$, so $-1 < x < 3$. Together $1 < x < 3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Properties of Triangles",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In triangle $ABC$ the circumradius is 5 and $a = 5$. Then $A$ is",
+    "options": [
+      "$30^\\circ$ only",
+      "$30^\\circ$ or $150^\\circ$",
+      "$60^\\circ$ or $120^\\circ$",
+      "$45^\\circ$"
+    ],
+    "answer": 1,
+    "explanation": "$a = 2R\\sin A$ gives $\\sin A = \\frac{5}{10} = \\frac{1}{2}$, so $A$ can be $30^\\circ$ or $150^\\circ$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Properties of Triangles",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In triangle $ABC$, $a = 3$ and $b = 4$ while angle $C$ may vary. Then $c > 5$ exactly when",
+    "options": [
+      "$90^\\circ < C < 180^\\circ$",
+      "$60^\\circ < C < 180^\\circ$",
+      "$0^\\circ < C < 90^\\circ$",
+      "$45^\\circ < C < 135^\\circ$"
+    ],
+    "answer": 0,
+    "explanation": "$c^2 = 9 + 16 - 24\\cos C = 25 - 24\\cos C$, which exceeds 25 exactly when $\\cos C < 0$, that is when $C$ is obtuse."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Properties of Triangles",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In triangle $ABC$, $B = 45^\\circ$, $C = 75^\\circ$ and the side $a = 6$. The side $b$ is",
+    "options": [
+      "$6\\sqrt{2}$",
+      "$\\sqrt{6}$",
+      "$2\\sqrt{6}$",
+      "$3\\sqrt{2}$"
+    ],
+    "answer": 2,
+    "explanation": "$A = 180^\\circ - 45^\\circ - 75^\\circ = 60^\\circ$. By the sine rule, $b = \\frac{a\\sin B}{\\sin A} = \\frac{6\\cdot\\frac{\\sqrt{2}}{2}}{\\frac{\\sqrt{3}}{2}} = \\frac{6\\sqrt{2}}{\\sqrt{3}} = 2\\sqrt{6}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Properties of Triangles",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For every triangle $ABC$, the value of $\\cos A + \\cos B + \\cos C$ lies in",
+    "options": [
+      "$\\left(1, \\frac{3}{2}\\right]$",
+      "$(-1, 3)$",
+      "$\\left[1, \\frac{3}{2}\\right]$",
+      "$\\left(0, \\frac{3}{2}\\right]$"
+    ],
+    "answer": 0,
+    "explanation": "$\\cos A + \\cos B + \\cos C = 1 + \\frac{r}{R}$, and $0 < \\frac{r}{R} \\le \\frac{1}{2}$ with equality only for an equilateral triangle. So the sum lies in $\\left(1, \\frac{3}{2}\\right]$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Properties of Triangles",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In triangle $ABC$, $b + c = 3a$. If the exradius opposite $A$ is $r_1 = kr$, where $r$ is the inradius, then $k$ equals",
+    "options": [
+      "$4$",
+      "$3$",
+      "$2$",
+      "$\\frac{3}{2}$"
+    ],
+    "answer": 2,
+    "explanation": "$r_1 = \\frac{\\Delta}{s - a}$ and $r = \\frac{\\Delta}{s}$, so $k = \\frac{s}{s - a}$. From $b + c = 3a$, $2s = 4a$, so $s = 2a$ and $k = \\frac{2a}{a} = 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Heights and Distances",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A vertical pole 12 m tall casts a shadow $k$ m long when the sun's elevation is $60^\\circ$. The value of $k$ is",
+    "options": [
+      "$6$",
+      "$24$",
+      "$12\\sqrt{3}$",
+      "$4\\sqrt{3}$"
+    ],
+    "answer": 3,
+    "explanation": "$\\tan 60^\\circ = \\frac{12}{k}$, so $k = \\frac{12}{\\sqrt{3}} = 4\\sqrt{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Heights and Distances",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "From a point on level ground the elevation of a tower's top is $\\theta$. After walking 20 m towards the tower it is $2\\theta$. If the tower is $10\\sqrt{3}$ m tall, $\\theta$ equals",
+    "options": [
+      "$45^\\circ$",
+      "$60^\\circ$",
+      "$15^\\circ$",
+      "$30^\\circ$"
+    ],
+    "answer": 3,
+    "explanation": "The angle at the top in the first triangle is $2\\theta - \\theta = \\theta$, so the second point is 20 m from the top. Then $10\\sqrt{3} = 20\\sin 2\\theta$, $\\sin 2\\theta = \\frac{\\sqrt{3}}{2}$, and as $2\\theta$ is an acute elevation, $2\\theta = 60^\\circ$ and $\\theta = 30^\\circ$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Heights and Distances",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The top of a 30 m tower is seen at elevation $45^\\circ$ from a point $A$ on level ground, and at $60^\\circ$ from a point $B$ that is $k$ m nearer the tower on the same line. The value of $k$ is",
+    "options": [
+      "$30\\sqrt{3} - 30$",
+      "$30 - 10\\sqrt{3}$",
+      "$10\\sqrt{3}$",
+      "$30 - 15\\sqrt{3}$"
+    ],
+    "answer": 1,
+    "explanation": "$A$ is $30\\cot 45^\\circ = 30$ m from the foot and $B$ is $30\\cot 60^\\circ = 10\\sqrt{3}$ m from it, so $k = 30 - 10\\sqrt{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Heights and Distances",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "From the top of a cliff of height $h$, the depressions of two boats in line with its foot, on the same side, are $45^\\circ$ and $30^\\circ$. If the boats are 50 m apart, $h$ equals",
+    "options": [
+      "$25(\\sqrt{3} - 1)$ m",
+      "$50(\\sqrt{3} + 1)$ m",
+      "$50\\sqrt{3}$ m",
+      "$25(\\sqrt{3} + 1)$ m"
+    ],
+    "answer": 3,
+    "explanation": "The boats are $h$ and $h\\sqrt{3}$ from the foot, so $h(\\sqrt{3} - 1) = 50$ and $h = \\frac{50}{\\sqrt{3} - 1} = 25(\\sqrt{3} + 1)$ m."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Heights and Distances",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A 10 m ladder leans against a vertical wall and reaches $5\\sqrt{2}$ m up the wall. The angle it makes with the ground is",
+    "options": [
+      "$45^\\circ$",
+      "$30^\\circ$",
+      "$60^\\circ$",
+      "$75^\\circ$"
+    ],
+    "answer": 0,
+    "explanation": "$\\sin\\theta = \\frac{5\\sqrt{2}}{10} = \\frac{1}{\\sqrt{2}}$, so $\\theta = 45^\\circ$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Heights and Distances",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "From a point on level ground the elevation of a tower's top has tangent $\\frac{3}{4}$. After walking 7 m towards the tower, the tangent becomes $\\frac{4}{3}$. The height of the tower is",
+    "options": [
+      "$21$ m",
+      "$9$ m",
+      "$16$ m",
+      "$12$ m"
+    ],
+    "answer": 3,
+    "explanation": "If the first point is $d$ m away, $h = \\frac{3}{4}d = \\frac{4}{3}(d - 7)$, so $9d = 16d - 112$ and $d = 16$. Then $h = 12$ m."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Heights and Distances",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A ship sails straight towards a lighthouse whose lamp is 50 m above sea level. Seen from the lamp, the ship's depression grows from $30^\\circ$ to $45^\\circ$. How far did the ship sail meanwhile?",
+    "options": [
+      "$50(\\sqrt{3} - 1)$ m",
+      "$50(\\sqrt{3} + 1)$ m",
+      "$\\frac{50}{\\sqrt{3}}$ m",
+      "$50\\sqrt{3}$ m"
+    ],
+    "answer": 0,
+    "explanation": "The ship was $50\\cot 30^\\circ = 50\\sqrt{3}$ m away and ends $50\\cot 45^\\circ = 50$ m away, so it sailed $50\\sqrt{3} - 50 = 50(\\sqrt{3} - 1)$ m."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Heights and Distances",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A 10 m tower stands at the centre of a circular field. Points $A$ and $B$ on the boundary see its top at elevation $30^\\circ$, and the arc $AB$ subtends $60^\\circ$ at the centre. The distance $AB$ is",
+    "options": [
+      "$10$ m",
+      "$10\\sqrt{3}$ m",
+      "$20\\sqrt{3}$ m",
+      "$5\\sqrt{3}$ m"
+    ],
+    "answer": 1,
+    "explanation": "The radius is $10\\cot 30^\\circ = 10\\sqrt{3}$ m. A chord subtending $60^\\circ$ at the centre forms an equilateral triangle with two radii, so $AB = 10\\sqrt{3}$ m."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Heights and Distances",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A boy whose eyes are 1.5 m above the ground stands 10 m from a pole and sees its tip at an elevation of $60^\\circ$. The pole's height is",
+    "options": [
+      "$(1.5 + 10\\sqrt{3})$ m",
+      "$(10\\sqrt{3} - 1.5)$ m",
+      "$10\\sqrt{3}$ m",
+      "$11.5$ m"
+    ],
+    "answer": 0,
+    "explanation": "The tip is $10\\tan 60^\\circ = 10\\sqrt{3}$ m above eye level, and the eyes are 1.5 m up, so the pole is $1.5 + 10\\sqrt{3}$ m tall."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Heights and Distances",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A tower's shadow is $k$ times as long when the sun's elevation is $30^\\circ$ as when it is $60^\\circ$. The value of $k$ is",
+    "options": [
+      "$\\sqrt{3}$",
+      "$\\frac{1}{3}$",
+      "$2$",
+      "$3$"
+    ],
+    "answer": 3,
+    "explanation": "A shadow is $h\\cot\\theta$, so $k = \\frac{\\cot 30^\\circ}{\\cot 60^\\circ} = \\frac{\\sqrt{3}}{1/\\sqrt{3}} = 3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Heights and Distances",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A 10 m flagstaff stands on a vertical tower. From a point on the ground, the tangent of the elevation of the tower's top is $\\frac{1}{2}$ and that of the flagstaff's top is $\\frac{3}{4}$. The height of the tower is",
+    "options": [
+      "$10$ m",
+      "$20$ m",
+      "$40$ m",
+      "$30$ m"
+    ],
+    "answer": 1,
+    "explanation": "If the point is $d$ m away, $\\frac{h}{d} = \\frac{1}{2}$ and $\\frac{h + 10}{d} = \\frac{3}{4}$. Subtracting, $\\frac{10}{d} = \\frac{1}{4}$, so $d = 40$ and $h = 20$ m."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Heights and Distances",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A kite on a 100 m straight string flies $50\\sqrt{3}$ m above the ground. The angle the string makes with the ground is",
+    "options": [
+      "$30^\\circ$",
+      "$45^\\circ$",
+      "$75^\\circ$",
+      "$60^\\circ$"
+    ],
+    "answer": 3,
+    "explanation": "$\\sin\\theta = \\frac{50\\sqrt{3}}{100} = \\frac{\\sqrt{3}}{2}$, so $\\theta = 60^\\circ$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Heights and Distances",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "An 18 m tree snaps at height $k$ m and its top touches the ground, the broken part making $30^\\circ$ with the ground. The value of $k$ is",
+    "options": [
+      "$12$",
+      "$6$",
+      "$9$",
+      "$6\\sqrt{3}$"
+    ],
+    "answer": 1,
+    "explanation": "If the broken part has length $L$, then $k = L\\sin 30^\\circ = \\frac{L}{2}$, so $L = 2k$. From $k + L = 18$, $3k = 18$ and $k = 6$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Heights and Distances",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A 20 m flagstaff stands on a building. From a point on the ground, the elevations of the flagstaff's bottom and top are $45^\\circ$ and $60^\\circ$. The height of the building is",
+    "options": [
+      "$20\\sqrt{3}$ m",
+      "$10(\\sqrt{3} - 1)$ m",
+      "$10\\sqrt{3}$ m",
+      "$10(\\sqrt{3} + 1)$ m"
+    ],
+    "answer": 3,
+    "explanation": "The $45^\\circ$ elevation puts the point $h$ m from the building, so $h + 20 = h\\sqrt{3}$. Then $h = \\frac{20}{\\sqrt{3} - 1} = 10(\\sqrt{3} + 1)$ m."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Heights and Distances",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Points $A$ and $B$ lie on opposite sides of a $15\\sqrt{3}$ m tower, in line with its foot, and see its top at elevations $30^\\circ$ and $60^\\circ$. The distance $AB$ is",
+    "options": [
+      "$45$ m",
+      "$40\\sqrt{3}$ m",
+      "$60$ m",
+      "$30$ m"
+    ],
+    "answer": 2,
+    "explanation": "$A$ is $15\\sqrt{3}\\cot 30^\\circ = 45$ m from the foot and $B$ is $15\\sqrt{3}\\cot 60^\\circ = 15$ m from it, on the other side, so $AB = 60$ m."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Heights and Distances",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A balloon rises straight up from a launch spot 100 m from an observer $P$ on level ground. Its elevation from $P$ grows from $45^\\circ$ to $60^\\circ$ in 20 seconds. Its steady speed is",
+    "options": [
+      "$5\\sqrt{3}$ m/s",
+      "$10(\\sqrt{3} - 1)$ m/s",
+      "$5(\\sqrt{3} - 1)$ m/s",
+      "$5(\\sqrt{3} + 1)$ m/s"
+    ],
+    "answer": 2,
+    "explanation": "Its heights are $100\\tan 45^\\circ = 100$ m and $100\\tan 60^\\circ = 100\\sqrt{3}$ m, so it rose $100(\\sqrt{3} - 1)$ m in 20 s, a speed of $5(\\sqrt{3} - 1)$ m/s."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Heights and Distances",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "From points 3 m and 27 m from the foot of a tower, on one line through it, the elevations of its top are complementary. The height of the tower is",
+    "options": [
+      "$9$ m",
+      "$15$ m",
+      "$12$ m",
+      "$81$ m"
+    ],
+    "answer": 0,
+    "explanation": "$\\tan\\theta = \\frac{h}{3}$ and $\\tan(90^\\circ - \\theta) = \\frac{h}{27}$; their product is 1, so $h^2 = 81$ and $h = 9$ m."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Heights and Distances",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The top of a $10\\sqrt{3}$ m tower is seen from a point $P$ on level ground at elevation $60^\\circ$. The distance of $P$ from the foot of the tower is",
+    "options": [
+      "$30$ m",
+      "$10$ m",
+      "$20$ m",
+      "$10\\sqrt{3}$ m"
+    ],
+    "answer": 1,
+    "explanation": "Distance $= 10\\sqrt{3}\\cot 60^\\circ = \\frac{10\\sqrt{3}}{\\sqrt{3}} = 10$ m."
+  }
+]

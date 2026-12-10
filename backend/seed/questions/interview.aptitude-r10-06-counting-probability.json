@@ -1,0 +1,1442 @@
+[
+  {
+    "subject": "aptitude",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Without working out either value, which is larger: ${}^{20}C_{7}$ or ${}^{20}C_{12}$?",
+    "options": [
+      "${}^{20}C_{12}$ is larger",
+      "${}^{20}C_{12}$ is exactly twice ${}^{20}C_{7}$",
+      "They are equal",
+      "${}^{20}C_{7}$ is larger"
+    ],
+    "answer": 0,
+    "explanation": "${}^{20}C_{12} = {}^{20}C_{8}$, and ${}^{20}C_{8} = {}^{20}C_{7} \\times \\frac{13}{8}$, so ${}^{20}C_{12}$ is larger (but not double)."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For some $n$ and $r$, ${}^{n}C_{r} = 56$ and ${}^{n}P_{r} = 336$. What is $n$?",
+    "options": [
+      "8",
+      "7",
+      "6",
+      "9"
+    ],
+    "answer": 0,
+    "explanation": "${}^{n}P_{r} = r! \\times {}^{n}C_{r}$, so $r! = 6$ and $r = 3$; then ${}^{n}C_{3} = 56$ gives $n = 8$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "If ${}^{n}P_{2} = 132$, then $n$ equals",
+    "options": [
+      "13",
+      "66",
+      "11",
+      "12"
+    ],
+    "answer": 3,
+    "explanation": "$n(n-1) = 132 = 12 \\times 11$, so $n = 12$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "If ${}^{n}C_{2} = 105$, then $n$ equals",
+    "options": [
+      "14",
+      "21",
+      "15",
+      "16"
+    ],
+    "answer": 2,
+    "explanation": "$\\frac{n(n-1)}{2} = 105$ gives $n(n-1) = 210 = 15 \\times 14$, so $n = 15$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A convex polygon has 54 diagonals. How many sides does it have?",
+    "options": [
+      "12",
+      "11",
+      "9",
+      "14"
+    ],
+    "answer": 0,
+    "explanation": "A polygon with $n$ sides has $\\frac{n(n-3)}{2}$ diagonals; $n(n-3) = 108 = 12 \\times 9$, so $n = 12$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In a chess club tournament every player plays every other player once, and 66 games are played. If 2 more players had joined, how many games would have been played?",
+    "options": [
+      "78",
+      "182",
+      "68",
+      "91"
+    ],
+    "answer": 3,
+    "explanation": "${}^{n}C_{2} = 66$ gives $n = 12$; with 14 players there are ${}^{14}C_{2} = 91$ games."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Compare the number of different arrangements of all the letters of LEVEL with that of RADAR.",
+    "options": [
+      "LEVEL has twice as many",
+      "LEVEL has more",
+      "They are equal",
+      "RADAR has more"
+    ],
+    "answer": 2,
+    "explanation": "Each word has 5 letters with two letters repeated twice, so each gives $\\frac{5!}{2!\\,2!} = 30$ arrangements."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which is larger: the number of ways to line up 5 different people in a row, or the number of subsets (including the empty set) of a set with 7 elements?",
+    "options": [
+      "The subsets, by 28",
+      "They are equal",
+      "The subsets, by 8",
+      "The line-ups, by 8"
+    ],
+    "answer": 2,
+    "explanation": "Line-ups: $5! = 120$; subsets: $2^7 = 128$. The subsets are more by 8."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The value of $10!$ is closest to",
+    "options": [
+      "36 billion",
+      "360 million",
+      "36 thousand",
+      "3.6 million"
+    ],
+    "answer": 3,
+    "explanation": "$10! = 3\\,628\\,800$, which is about 3.6 million."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "How many digits does $15!$ have?",
+    "options": [
+      "13",
+      "12",
+      "11",
+      "15"
+    ],
+    "answer": 0,
+    "explanation": "$10! \\approx 3.63 \\times 10^{6}$ and $11 \\times 12 \\times 13 \\times 14 \\times 15 = 360360$, so $15! \\approx 1.3 \\times 10^{12}$, a 13-digit number."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A pair of students can be chosen from a group in 45 ways. In how many ways can a group of 3 students be chosen from the same group?",
+    "options": [
+      "240",
+      "90",
+      "120",
+      "720"
+    ],
+    "answer": 2,
+    "explanation": "${}^{n}C_{2} = 45$ gives $n = 10$, and then ${}^{10}C_{3} = 120$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A set of different books can be arranged on a shelf in 5,040 ways. How many books are there?",
+    "options": [
+      "7",
+      "8",
+      "6",
+      "9"
+    ],
+    "answer": 0,
+    "explanation": "$7! = 5040$, so there are 7 books."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A coach can either pick the 3 players who will sit out from a squad of 10, or pick the 7 who will play. How do the numbers of possible choices compare?",
+    "options": [
+      "Both are equal",
+      "The first is $\\frac{3}{7}$ of the second",
+      "Picking the 7 who play gives more",
+      "Picking the 3 who sit out gives more"
+    ],
+    "answer": 0,
+    "explanation": "Choosing 3 to leave out fixes the 7 who play, so ${}^{10}C_{3} = {}^{10}C_{7} = 120$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A number of points lie in a plane, no three on a line, and 28 straight lines can be drawn by joining them in pairs. How many triangles can be formed with these points as corners?",
+    "options": [
+      "84",
+      "28",
+      "336",
+      "56"
+    ],
+    "answer": 3,
+    "explanation": "${}^{n}C_{2} = 28$ gives $n = 8$, so the number of triangles is ${}^{8}C_{3} = 56$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Compare: the number of ways to seat 6 people around a round table, and the number of ways to seat 5 people in a row of 5 chairs.",
+    "options": [
+      "The round table gives 6 times as many",
+      "The row gives more",
+      "The round table gives more",
+      "They are equal"
+    ],
+    "answer": 3,
+    "explanation": "Round table: $(6-1)! = 120$; row: $5! = 120$. They are equal."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "How many times as many ways are there to seat 6 people around a round table as to string 6 different beads into a necklace (which can be turned over)?",
+    "options": [
+      "3",
+      "6",
+      "2",
+      "12"
+    ],
+    "answer": 2,
+    "explanation": "Round table: $5! = 120$; necklace: $\\frac{5!}{2} = 60$, because flipping the necklace gives the same one. So the ratio is 2."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "If ${}^{n}P_{r} = 24 \\times {}^{n}C_{r}$, then $r$ equals",
+    "options": [
+      "5",
+      "24",
+      "4",
+      "3"
+    ],
+    "answer": 2,
+    "explanation": "${}^{n}P_{r} = r! \\times {}^{n}C_{r}$, so $r! = 24$ and $r = 4$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If ${}^{n}P_{4} = 20 \\times {}^{n}P_{2}$, then $n$ equals",
+    "options": [
+      "6",
+      "9",
+      "7",
+      "8"
+    ],
+    "answer": 2,
+    "explanation": "${}^{n}P_{4} = {}^{n}P_{2} \\times (n-2)(n-3)$, so $(n-2)(n-3) = 20 = 5 \\times 4$, giving $n = 7$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "If ${}^{2n}C_{3} : {}^{n}C_{3} = 11 : 1$, then $n$ equals",
+    "options": [
+      "5",
+      "6",
+      "8",
+      "7"
+    ],
+    "answer": 1,
+    "explanation": "The ratio simplifies to $\\frac{4(2n-1)}{n-2} = 11$, so $8n - 4 = 11n - 22$ and $n = 6$ (check: $220 : 20$)."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The number of different 5-card hands that can be dealt from a standard pack of 52 cards is closest to",
+    "options": [
+      "311 million",
+      "260 million",
+      "2.6 million",
+      "26 thousand"
+    ],
+    "answer": 2,
+    "explanation": "${}^{52}C_{5} = 2\\,598\\,960$, about 2.6 million; 311 million is ${}^{52}P_{5}$, which wrongly counts order."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "What is the smallest whole number $n$ for which $n!$ is more than one million?",
+    "options": [
+      "12",
+      "8",
+      "9",
+      "10"
+    ],
+    "answer": 3,
+    "explanation": "$9! = 362\\,880$ is below a million, while $10! = 3\\,628\\,800$ is above it."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "What is the smallest number of people needed so that, if each pair shakes hands once, there are more than 100 handshakes?",
+    "options": [
+      "20",
+      "14",
+      "15",
+      "50"
+    ],
+    "answer": 2,
+    "explanation": "${}^{14}C_{2} = 91$ is too few, while ${}^{15}C_{2} = 105$ is more than 100."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Among 4-digit PINs (digits 0 to 9, a leading 0 allowed), which are more: PINs with all four digits different, or PINs with at least one digit repeated?",
+    "options": [
+      "At least one repeat, by 80",
+      "All different, by 1,040",
+      "They are equal",
+      "All different, by 80"
+    ],
+    "answer": 3,
+    "explanation": "All different: $10 \\times 9 \\times 8 \\times 7 = 5040$; with a repeat: $10000 - 5040 = 4960$. All-different PINs are more by 80."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "League X has 10 teams and every pair of teams meets once. League Y has 7 teams and every pair meets twice. Which league has more matches?",
+    "options": [
+      "League Y, by 39",
+      "They have the same number",
+      "League Y, by 3",
+      "League X, by 3"
+    ],
+    "answer": 3,
+    "explanation": "League X: ${}^{10}C_{2} = 45$ matches. League Y: $2 \\times {}^{7}C_{2} = 42$ matches. League X has 3 more."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A set of 5 horizontal parallel lines is cut by a set of $k$ vertical parallel lines, and together they form 60 rectangles. What is $k$?",
+    "options": [
+      "4",
+      "5",
+      "12",
+      "6"
+    ],
+    "answer": 0,
+    "explanation": "Rectangles $= {}^{5}C_{2} \\times {}^{k}C_{2} = 10 \\times {}^{k}C_{2} = 60$, so ${}^{k}C_{2} = 6$ and $k = 4$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Compare the number of arrangements of all the letters of MANGO with that of APPLE.",
+    "options": [
+      "MANGO has twice as many",
+      "MANGO has four times as many",
+      "They are equal",
+      "APPLE has twice as many"
+    ],
+    "answer": 0,
+    "explanation": "MANGO has 5 different letters: $5! = 120$. APPLE repeats P: $\\frac{5!}{2!} = 60$. So MANGO has twice as many."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Three consecutive values ${}^{n}C_{r-1}$, ${}^{n}C_{r}$, ${}^{n}C_{r+1}$ are 120, 210 and 252. What is $r$?",
+    "options": [
+      "3",
+      "6",
+      "5",
+      "4"
+    ],
+    "answer": 3,
+    "explanation": "$\\frac{{}^{n}C_{r}}{{}^{n}C_{r-1}} = \\frac{n-r+1}{r} = \\frac{7}{4}$ and $\\frac{n-r}{r+1} = \\frac{6}{5}$; solving gives $n = 10$, $r = 4$ (indeed ${}^{10}C_{3}, {}^{10}C_{4}, {}^{10}C_{5}$)."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "From 9 people, which can be done in more ways: forming a 3-member committee, or choosing a chairperson and a deputy?",
+    "options": [
+      "Chairperson and deputy, by 72",
+      "The committee, by 12",
+      "They are equal",
+      "Chairperson and deputy, by 12"
+    ],
+    "answer": 1,
+    "explanation": "Committee: ${}^{9}C_{3} = 84$; chair and deputy: ${}^{9}P_{2} = 72$. The committee wins by 12."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "From 8 people, a president and a secretary are to be chosen. From 11 people, a 2-member committee is to be chosen. Which can be done in more ways?",
+    "options": [
+      "The committee, by 1",
+      "They are equal",
+      "President and secretary, by 1",
+      "President and secretary, by 28"
+    ],
+    "answer": 2,
+    "explanation": "${}^{8}P_{2} = 56$ and ${}^{11}C_{2} = 55$, so the posts can be filled in one more way."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A shop has $n$ different fruits. A customer can buy at least one of them (at most one of each kind) in 127 ways. What is $n$?",
+    "options": [
+      "6",
+      "7",
+      "8",
+      "9"
+    ],
+    "answer": 1,
+    "explanation": "Choices with at least one fruit number $2^{n} - 1 = 127$, so $2^{n} = 128$ and $n = 7$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A number of the form $2^{a} \\times 9$ has exactly 15 positive divisors. What is $a$?",
+    "options": [
+      "4",
+      "3",
+      "6",
+      "5"
+    ],
+    "answer": 0,
+    "explanation": "$2^{a} \\times 3^{2}$ has $(a+1)(2+1)$ divisors, so $3(a+1) = 15$ and $a = 4$ (the number is 144)."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which has more positive divisors, 360 or 1000, and by how many?",
+    "options": [
+      "360, by 4",
+      "1000, by 8",
+      "360, by 8",
+      "They have the same number"
+    ],
+    "answer": 2,
+    "explanation": "$360 = 2^3 \\cdot 3^2 \\cdot 5$ has $4 \\cdot 3 \\cdot 2 = 24$ divisors; $1000 = 2^3 \\cdot 5^3$ has $4 \\cdot 4 = 16$. So 360 has 8 more."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Four boys and three girls stand in a row. Compare the arrangements in which all three girls stand together with those in which no two girls stand together.",
+    "options": [
+      "They are equal",
+      "All girls together has twice as many",
+      "No two girls together has three times as many",
+      "No two girls together has twice as many"
+    ],
+    "answer": 3,
+    "explanation": "Girls together: $5! \\times 3! = 720$. No two together: place boys in $4! = 24$ ways, then girls in 3 of the 5 gaps in ${}^{5}P_{3} = 60$ ways, giving 1440, which is twice 720."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The letters of one of these words can be arranged in exactly 180 different ways. Which word is it?",
+    "options": [
+      "PEPPER",
+      "LETTER",
+      "CANNON",
+      "BANANA"
+    ],
+    "answer": 1,
+    "explanation": "LETTER has 6 letters with E and T each twice: $\\frac{6!}{2!\\,2!} = 180$. BANANA and PEPPER give 60, CANNON gives 120."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which word's letters can be arranged in fewer different ways, GEESE or TEETH, and by how many?",
+    "options": [
+      "TEETH, by 10",
+      "GEESE, by 40",
+      "Both give the same number",
+      "GEESE, by 10"
+    ],
+    "answer": 3,
+    "explanation": "GEESE has E three times: $\\frac{5!}{3!} = 20$. TEETH has T and E twice each: $\\frac{5!}{2!\\,2!} = 30$. GEESE has 10 fewer."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Given that ${}^{100}C_{2} = 4950$, what is ${}^{100}C_{98}$?",
+    "options": [
+      "4950",
+      "100",
+      "161700",
+      "9900"
+    ],
+    "answer": 0,
+    "explanation": "Choosing 98 of 100 is the same as leaving out 2, so ${}^{100}C_{98} = {}^{100}C_{2} = 4950$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Compare ${}^{12}C_{5} + {}^{12}C_{6}$ with ${}^{13}C_{6}$.",
+    "options": [
+      "${}^{13}C_{6}$ is larger",
+      "They are equal",
+      "${}^{13}C_{6}$ is twice the sum",
+      "The sum is larger"
+    ],
+    "answer": 1,
+    "explanation": "By Pascal's rule ${}^{n}C_{r-1} + {}^{n}C_{r} = {}^{n+1}C_{r}$, so ${}^{12}C_{5} + {}^{12}C_{6} = {}^{13}C_{6}$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If ${}^{n}C_{1} + {}^{n}C_{3} + {}^{n}C_{5} + \\dots = 64$, then $n$ equals",
+    "options": [
+      "32",
+      "8",
+      "7",
+      "6"
+    ],
+    "answer": 2,
+    "explanation": "The sum of the odd-numbered terms is half of $2^{n}$, that is $2^{n-1} = 64$, so $n = 7$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The number of ways to choose 6 numbers from the numbers 1 to 49 (order not mattering) is closest to",
+    "options": [
+      "14 million",
+      "10 billion",
+      "140 million",
+      "1.4 million"
+    ],
+    "answer": 0,
+    "explanation": "${}^{49}C_{6} = 13\\,983\\,816$, about 14 million; 10 billion would be ${}^{49}P_{6}$, which counts order."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Which are more: three-digit numbers whose digits strictly increase from left to right, or three-digit numbers whose digits strictly decrease?",
+    "options": [
+      "Decreasing, by 84",
+      "Decreasing, by 36",
+      "Increasing, by 36",
+      "They are equal"
+    ],
+    "answer": 1,
+    "explanation": "Increasing digits cannot use 0, so there are ${}^{9}C_{3} = 84$; decreasing digits may end in 0, so there are ${}^{10}C_{3} = 120$. The difference is 36."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A class has 6 boys. One boy and one girl can be chosen from the class in 48 ways. In how many ways can two girls be chosen?",
+    "options": [
+      "56",
+      "28",
+      "15",
+      "64"
+    ],
+    "answer": 1,
+    "explanation": "$6 \\times g = 48$ gives $g = 8$ girls, and ${}^{8}C_{2} = 28$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "On a street grid, trip A needs 4 moves right and 4 moves up, and trip B needs 3 moves right and 5 moves up. Moving only right or up, which trip has more shortest routes?",
+    "options": [
+      "They are equal, as both have 8 moves",
+      "Trip A, by 14",
+      "Trip B, by 14",
+      "Trip A, by 4"
+    ],
+    "answer": 1,
+    "explanation": "Trip A: ${}^{8}C_{4} = 70$ routes; trip B: ${}^{8}C_{3} = 56$ routes. Trip A has 14 more."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The number of shortest routes on a grid from one corner to the opposite corner of a 10 by 10 block of squares (moving only right or up) is closest to",
+    "options": [
+      "20 thousand",
+      "185 thousand",
+      "1 million",
+      "3.6 million"
+    ],
+    "answer": 1,
+    "explanation": "A route is 20 moves of which 10 are right, so there are ${}^{20}C_{10} = 184\\,756$ routes, about 185 thousand."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Some identical sweets are shared among 3 children, a child may get none, and this can be done in 28 ways. How many sweets are there?",
+    "options": [
+      "7",
+      "8",
+      "5",
+      "6"
+    ],
+    "answer": 3,
+    "explanation": "$n$ identical items into 3 groups gives ${}^{n+2}C_{2}$ ways; ${}^{n+2}C_{2} = 28$ gives $n + 2 = 8$, so $n = 6$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Situation P: 5 different letters are each dropped into one of 3 different post boxes. Situation Q: 3 different letters are each dropped into one of 5 different post boxes. Which situation has more possible outcomes?",
+    "options": [
+      "P, by 18",
+      "They are equal",
+      "P, by 118",
+      "Q, by 118"
+    ],
+    "answer": 2,
+    "explanation": "P: each of 5 letters has 3 choices, $3^5 = 243$. Q: each of 3 letters has 5 choices, $5^3 = 125$. P is larger by 118."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Two fair dice are rolled. Which is more likely: a total of 7 or a total of 8?",
+    "options": [
+      "A total of 8, by $\\frac{1}{36}$",
+      "A total of 7, by $\\frac{1}{36}$",
+      "They are equally likely",
+      "A total of 7, by $\\frac{1}{6}$"
+    ],
+    "answer": 1,
+    "explanation": "A total of 7 comes in 6 ways and 8 in 5 ways out of 36, so 7 is more likely by $\\frac{1}{36}$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which is more likely: at least one head when a fair coin is tossed 3 times, or at least one six when a fair die is rolled 6 times?",
+    "options": [
+      "They are equally likely",
+      "Both are about one half",
+      "At least one six in 6 rolls",
+      "At least one head in 3 tosses"
+    ],
+    "answer": 3,
+    "explanation": "At least one head: $1 - \\frac{1}{8} = 0.875$. At least one six: $1 - (\\frac{5}{6})^6 \\approx 1 - 0.33 = 0.67$. The coin event is more likely."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The value of $\\left(\\frac{5}{6}\\right)^{12}$, the probability of no six in 12 rolls of a fair die, is closest to",
+    "options": [
+      "0.02",
+      "0.30",
+      "0.50",
+      "0.11"
+    ],
+    "answer": 3,
+    "explanation": "$(\\frac{5}{6})^{6} \\approx 0.335$, and squaring gives about $0.112$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A bag has 5 red balls and some blue balls. The probability of drawing a red ball is $\\frac{1}{3}$. How many blue balls are there?",
+    "options": [
+      "10",
+      "15",
+      "8",
+      "5"
+    ],
+    "answer": 0,
+    "explanation": "5 red balls are one third of the bag, so there are 15 balls and $15 - 5 = 10$ are blue."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A box has some red marbles and 4 white marbles. Two marbles are drawn together, and the chance that both are white is $\\frac{2}{15}$. How many red marbles are there?",
+    "options": [
+      "4",
+      "5",
+      "8",
+      "6"
+    ],
+    "answer": 3,
+    "explanation": "$\\frac{{}^{4}C_{2}}{{}^{n}C_{2}} = \\frac{6}{{}^{n}C_{2}} = \\frac{2}{15}$ gives ${}^{n}C_{2} = 45$, so $n = 10$ marbles and $10 - 4 = 6$ are red."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two cards are drawn from a standard pack of 52. Is getting two aces more likely when the first card is put back before the second draw, or when it is not?",
+    "options": [
+      "Not put back, by a factor of 2",
+      "Equally likely either way",
+      "When the card is not put back",
+      "When the card is put back"
+    ],
+    "answer": 3,
+    "explanation": "Put back: $\\frac{4}{52} \\times \\frac{4}{52} = \\frac{1}{169}$; not put back: $\\frac{4}{52} \\times \\frac{3}{51} = \\frac{1}{221}$. Putting it back is more likely."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Three cards are dealt from a well-shuffled standard pack. The probability that all three are hearts is closest to",
+    "options": [
+      "6.25%",
+      "1.6%",
+      "25%",
+      "1.3%"
+    ],
+    "answer": 3,
+    "explanation": "$\\frac{13}{52} \\times \\frac{12}{51} \\times \\frac{11}{50} = \\frac{1716}{132600} \\approx 0.013$; 1.6% would be $(\\frac{1}{4})^3$, which wrongly assumes replacement."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Events A and B are independent, $P(A) = 0.5$ and $P(A \\cup B) = 0.8$. What is $P(B)$?",
+    "options": [
+      "0.5",
+      "0.4",
+      "0.6",
+      "0.3"
+    ],
+    "answer": 2,
+    "explanation": "$P(A \\cup B) = P(A) + P(B) - P(A)P(B)$, so $0.8 = 0.5 + 0.5\\,P(B)$ and $P(B) = 0.6$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which is more likely: a doublet (both dice the same) when two dice are rolled, or all three coins showing the same face when three coins are tossed?",
+    "options": [
+      "Three coins alike, by $\\frac{1}{6}$",
+      "Three coins alike, by $\\frac{1}{12}$",
+      "A doublet, by $\\frac{1}{12}$",
+      "They are equally likely"
+    ],
+    "answer": 1,
+    "explanation": "A doublet: $\\frac{6}{36} = \\frac{1}{6}$. Three coins alike: $\\frac{2}{8} = \\frac{1}{4}$. The difference is $\\frac{1}{4} - \\frac{1}{6} = \\frac{1}{12}$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A fair coin is tossed $n$ times and the probability of at least one head is $\\frac{63}{64}$. What is $n$?",
+    "options": [
+      "6",
+      "8",
+      "7",
+      "5"
+    ],
+    "answer": 0,
+    "explanation": "$1 - \\frac{1}{2^{n}} = \\frac{63}{64}$ gives $2^{n} = 64$, so $n = 6$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "What is the smallest number of tosses of a fair coin that makes the chance of at least one head greater than 0.99?",
+    "options": [
+      "7",
+      "10",
+      "100",
+      "6"
+    ],
+    "answer": 0,
+    "explanation": "We need $\\frac{1}{2^{n}} < 0.01$, i.e. $2^{n} > 100$; $2^6 = 64$ is too small and $2^7 = 128$ works."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "What is the smallest number of rolls of a fair die that makes the chance of at least one six greater than one half?",
+    "options": [
+      "6",
+      "4",
+      "3",
+      "5"
+    ],
+    "answer": 1,
+    "explanation": "Three rolls give $1 - \\frac{125}{216} \\approx 0.42$; four rolls give $1 - \\frac{625}{1296} \\approx 0.52$, the first above one half."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In a room of 23 people (birthdays spread evenly over 365 days), the probability that at least two share a birthday is closest to",
+    "options": [
+      "0.9",
+      "0.5",
+      "0.25",
+      "0.06"
+    ],
+    "answer": 1,
+    "explanation": "The chance that all 23 differ is $\\frac{365 \\times 364 \\times \\dots \\times 343}{365^{23}} \\approx 0.49$, so a shared birthday has probability about 0.51."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Which is more likely with a fair coin: exactly 2 heads in 4 tosses, or exactly 3 heads in 6 tosses?",
+    "options": [
+      "3 heads in 6 tosses",
+      "2 heads in 4 tosses",
+      "3 heads in 6 tosses, by $\\frac{1}{16}$",
+      "They are equally likely, as both are half the tosses"
+    ],
+    "answer": 1,
+    "explanation": "$\\frac{{}^{4}C_{2}}{16} = \\frac{6}{16} = \\frac{3}{8}$ while $\\frac{{}^{6}C_{3}}{64} = \\frac{20}{64} = \\frac{5}{16}$, so 2 heads in 4 tosses is more likely."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A fair coin is tossed 5 times. The probability of exactly $k$ heads is $\\frac{5}{16}$. Which of these could $k$ be?",
+    "options": [
+      "1",
+      "0",
+      "2",
+      "5"
+    ],
+    "answer": 2,
+    "explanation": "$\\frac{{}^{5}C_{k}}{32} = \\frac{5}{16}$ needs ${}^{5}C_{k} = 10$, true for $k = 2$ (or 3); $k = 1$ gives $\\frac{5}{32}$ and $k = 0$ or 5 gives $\\frac{1}{32}$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The odds against an event are 9 : 11. Which is more likely, the event happening or not happening?",
+    "options": [
+      "Happening, with probability 0.55",
+      "Not happening, with probability 0.55",
+      "Both are equally likely",
+      "Happening, with probability 0.45"
+    ],
+    "answer": 0,
+    "explanation": "Odds against of 9 : 11 mean 11 chances for and 9 against, so the event has probability $\\frac{11}{20} = 0.55$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which is the more likely event: one with odds in favour of 2 : 3, or one with probability 0.45?",
+    "options": [
+      "The event with odds 2 : 3",
+      "The event with probability 0.45",
+      "Cannot be compared",
+      "They are equally likely"
+    ],
+    "answer": 1,
+    "explanation": "Odds of 2 : 3 in favour mean a probability of $\\frac{2}{5} = 0.4$, which is less than 0.45."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The probability that a fair coin shows heads on all of 10 tosses is about",
+    "options": [
+      "1 in 100",
+      "1 in 20",
+      "1 in 10,000",
+      "1 in 1,000"
+    ],
+    "answer": 3,
+    "explanation": "$(\\frac{1}{2})^{10} = \\frac{1}{1024}$, about 1 in 1,000."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two fair dice are rolled. Compare the chance of a total of 10 or more with the chance of a total of 4 or less.",
+    "options": [
+      "10 or more is more likely",
+      "4 or less is more likely",
+      "10 or more is twice as likely",
+      "They are equal"
+    ],
+    "answer": 3,
+    "explanation": "Totals 10, 11, 12 come in $3 + 2 + 1 = 6$ ways, and totals 2, 3, 4 in $1 + 2 + 3 = 6$ ways, so both are $\\frac{1}{6}$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two fair dice are rolled and the chance of getting a total of $k$ is $\\frac{1}{12}$. Which of these is $k$?",
+    "options": [
+      "6",
+      "4",
+      "5",
+      "7"
+    ],
+    "answer": 1,
+    "explanation": "$\\frac{1}{12} = \\frac{3}{36}$, so the total must come in 3 ways; a total of 4 does (1+3, 2+2, 3+1), while 5, 6, 7 come in 4, 5, 6 ways."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "One card is drawn from a standard pack. Which is more likely: a king or a heart, or a face card (jack, queen or king)?",
+    "options": [
+      "A king or a heart, by $\\frac{1}{13}$",
+      "A face card, by $\\frac{1}{13}$",
+      "They are equally likely",
+      "A king or a heart, by $\\frac{1}{4}$"
+    ],
+    "answer": 0,
+    "explanation": "King or heart: $13 + 4 - 1 = 16$ cards; face cards: 12. The difference is $\\frac{4}{52} = \\frac{1}{13}$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "One card is drawn from a standard pack, and the probability of the event is $\\frac{7}{13}$. Which event is it?",
+    "options": [
+      "A red card or a king",
+      "A red card or a spade",
+      "A red card or a face card",
+      "A red card or a heart"
+    ],
+    "answer": 0,
+    "explanation": "$\\frac{7}{13} = \\frac{28}{52}$. Red or king is $26 + 2 = 28$ cards (the two black kings); red or heart is 26, red or face card is 32, red or spade is 39."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A string has 10 bulbs, and each fails on its own with probability 0.05. The probability that at least one bulb fails is closest to",
+    "options": [
+      "0.05",
+      "0.50",
+      "0.60",
+      "0.40"
+    ],
+    "answer": 3,
+    "explanation": "No bulb fails with probability $0.95^{10} \\approx 0.60$, so at least one fails with probability about 0.40 (not $10 \\times 0.05 = 0.5$)."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Ram hits a target with probability $\\frac{1}{2}$ per shot and fires 2 shots. Shyam hits with probability $\\frac{1}{3}$ per shot and fires 3 shots. Who is more likely to hit the target at least once?",
+    "options": [
+      "Neither, as both are below one half",
+      "Ram",
+      "Shyam",
+      "Equally likely, as both expect one hit"
+    ],
+    "answer": 1,
+    "explanation": "Ram: $1 - (\\frac{1}{2})^2 = \\frac{3}{4}$. Shyam: $1 - (\\frac{2}{3})^3 = \\frac{19}{27} \\approx 0.70$. Ram is more likely."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two independent events each have probability $p$, and the probability that at least one of them happens is 0.64. What is $p$?",
+    "options": [
+      "0.6",
+      "0.4",
+      "0.32",
+      "0.8"
+    ],
+    "answer": 1,
+    "explanation": "$(1 - p)^2 = 1 - 0.64 = 0.36$, so $1 - p = 0.6$ and $p = 0.4$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which is more likely: at least one tail when two coins are tossed, or a number greater than 1 on one roll of a die?",
+    "options": [
+      "They are equally likely",
+      "At least one tail, by $\\frac{1}{12}$",
+      "A number greater than 1, by $\\frac{1}{12}$",
+      "A number greater than 1, by $\\frac{1}{6}$"
+    ],
+    "answer": 2,
+    "explanation": "At least one tail: $\\frac{3}{4}$; greater than 1: $\\frac{5}{6}$. The die event is larger by $\\frac{5}{6} - \\frac{3}{4} = \\frac{1}{12}$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A three-digit number is chosen at random. What is the exact probability that it is divisible by 7?",
+    "options": [
+      "$\\frac{1}{7}$",
+      "$\\frac{32}{225}$",
+      "$\\frac{9}{64}$",
+      "$\\frac{1}{8}$"
+    ],
+    "answer": 1,
+    "explanation": "Multiples of 7 from 100 to 999 run from 105 to 994: $142 - 14 = 128$ numbers, and $\\frac{128}{900} = \\frac{32}{225}$, a little less than $\\frac{1}{7}$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Compare the probability that a leap year has 53 Sundays with the probability that a non-leap year has 53 Sundays.",
+    "options": [
+      "They are equal",
+      "The leap year's is larger by $\\frac{2}{7}$",
+      "The leap year's is twice as large",
+      "The non-leap year's is twice as large"
+    ],
+    "answer": 2,
+    "explanation": "A leap year has 2 extra days, giving $\\frac{2}{7}$; a non-leap year has 1 extra day, giving $\\frac{1}{7}$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A fair die is rolled. The probability that the number shown is a multiple of $k$ is $\\frac{1}{3}$. What is $k$?",
+    "options": [
+      "2",
+      "3",
+      "6",
+      "4"
+    ],
+    "answer": 1,
+    "explanation": "Multiples of 3 on a die are 3 and 6, giving $\\frac{2}{6} = \\frac{1}{3}$; $k = 2$ gives $\\frac{1}{2}$, and 4 or 6 give $\\frac{1}{6}$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A family has two children (each equally likely a boy or a girl). Compare P(both boys | at least one is a boy) with P(both boys | the elder is a boy).",
+    "options": [
+      "The second is larger",
+      "The first is larger",
+      "They are equal",
+      "Both equal $\\frac{1}{4}$"
+    ],
+    "answer": 0,
+    "explanation": "Given at least one boy, the cases BB, BG, GB leave $\\frac{1}{3}$; given the elder is a boy, BB and BG leave $\\frac{1}{2}$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Five people are picked at random, and each is equally likely to be born in any of the 12 months. The probability that no two share a birth month is closest to",
+    "options": [
+      "0.80",
+      "0.62",
+      "0.38",
+      "0.58"
+    ],
+    "answer": 2,
+    "explanation": "$\\frac{12 \\times 11 \\times 10 \\times 9 \\times 8}{12^5} = \\frac{95040}{248832} \\approx 0.38$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A box of 10 bulbs contains some defective ones. Two bulbs are picked together, and the chance that both work is $\\frac{1}{3}$. How many bulbs are defective?",
+    "options": [
+      "4",
+      "6",
+      "5",
+      "3"
+    ],
+    "answer": 0,
+    "explanation": "$\\frac{{}^{g}C_{2}}{{}^{10}C_{2}} = \\frac{1}{3}$ gives ${}^{g}C_{2} = 15$, so $g = 6$ good bulbs and 4 defective."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Bag A has 3 red and 5 blue balls; bag B has 4 red and 7 blue balls. From which bag is a red ball more likely on one draw?",
+    "options": [
+      "Bag B, by $\\frac{1}{88}$",
+      "Bag A, by $\\frac{1}{11}$",
+      "Bag A, by $\\frac{1}{88}$",
+      "Equally likely"
+    ],
+    "answer": 2,
+    "explanation": "Bag A: $\\frac{3}{8} = \\frac{33}{88}$; bag B: $\\frac{4}{11} = \\frac{32}{88}$. Bag A is ahead by $\\frac{1}{88}$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A bag has 2 red and 4 blue balls. How many more red balls must be added so that, when two balls are drawn together, the chance that both are red is $\\frac{1}{3}$?",
+    "options": [
+      "3",
+      "4",
+      "6",
+      "2"
+    ],
+    "answer": 1,
+    "explanation": "With $r$ red balls, $\\frac{{}^{r}C_{2}}{{}^{r+4}C_{2}} = \\frac{1}{3}$ gives $r^2 - 5r - 6 = 0$, so $r = 6$; that is $6 - 2 = 4$ more red balls."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Which is more likely: a total of 9 with two fair dice, or a total of 10 with three fair dice?",
+    "options": [
+      "They are equally likely",
+      "A total of 9 with two dice",
+      "A total of 9 with two dice, by $\\frac{1}{72}$",
+      "A total of 10 with three dice"
+    ],
+    "answer": 3,
+    "explanation": "Two dice: 4 ways in 36, i.e. $\\frac{1}{9}$. Three dice: 27 ways in 216, i.e. $\\frac{1}{8}$. Three dice is more likely."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A fair coin is tossed 10 times. The probability of exactly 5 heads is closest to",
+    "options": [
+      "0.05",
+      "0.25",
+      "0.50",
+      "0.10"
+    ],
+    "answer": 1,
+    "explanation": "${}^{10}C_{5} = 252$ out of $2^{10} = 1024$ outcomes, so the probability is about 0.246."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Events A and B are independent, $P(A) = 0.3$ and $P(A \\cap B) = 0.12$. What is $P(B)$?",
+    "options": [
+      "0.36",
+      "0.42",
+      "0.18",
+      "0.4"
+    ],
+    "answer": 3,
+    "explanation": "For independent events $P(A \\cap B) = P(A)P(B)$, so $P(B) = \\frac{0.12}{0.3} = 0.4$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Events A and B are mutually exclusive, $P(A) = 0.35$ and $P(A \\cup B) = 0.6$. What is $P(B)$?",
+    "options": [
+      "0.25",
+      "about 0.38",
+      "0.95",
+      "0.6"
+    ],
+    "answer": 0,
+    "explanation": "For mutually exclusive events $P(A \\cup B) = P(A) + P(B)$, so $P(B) = 0.6 - 0.35 = 0.25$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two fair dice are rolled. Which is more likely: the product of the numbers is even, or the sum of the numbers is even?",
+    "options": [
+      "The product is even, by $\\frac{1}{4}$",
+      "The product is even, by $\\frac{1}{2}$",
+      "They are equally likely",
+      "The sum is even, by $\\frac{1}{4}$"
+    ],
+    "answer": 0,
+    "explanation": "The product is odd only when both are odd ($\\frac{1}{4}$), so it is even with probability $\\frac{3}{4}$; the sum is even with probability $\\frac{1}{2}$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A two-digit number is chosen at random. What is the probability that it is a perfect square?",
+    "options": [
+      "$\\frac{1}{10}$",
+      "$\\frac{7}{90}$",
+      "$\\frac{1}{15}$",
+      "$\\frac{1}{9}$"
+    ],
+    "answer": 2,
+    "explanation": "The two-digit squares are 16, 25, 36, 49, 64, 81: 6 out of 90 numbers, which is $\\frac{1}{15}$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A number is picked at random from 1 to $N$, and the probability that it is a perfect square is exactly $\\frac{1}{10}$. Which of these is $N$?",
+    "options": [
+      "120",
+      "60",
+      "90",
+      "40"
+    ],
+    "answer": 2,
+    "explanation": "Up to 90 there are 9 squares ($1$ to $81$), and $\\frac{9}{90} = \\frac{1}{10}$; 40, 60 and 120 give $\\frac{6}{40}$, $\\frac{7}{60}$ and $\\frac{10}{120}$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A family has three children. Which is more likely: all three of the same gender, or exactly two girls?",
+    "options": [
+      "Exactly two girls, by $\\frac{1}{8}$",
+      "Exactly two girls, by $\\frac{1}{4}$",
+      "All the same gender, by $\\frac{1}{8}$",
+      "They are equally likely"
+    ],
+    "answer": 0,
+    "explanation": "All the same: GGG or BBB, $\\frac{2}{8}$. Exactly two girls: $\\frac{3}{8}$. Two girls is ahead by $\\frac{1}{8}$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two fair dice are rolled and the probability that both show a number no greater than $k$ is $\\frac{4}{9}$. What is $k$?",
+    "options": [
+      "2",
+      "4",
+      "3",
+      "5"
+    ],
+    "answer": 1,
+    "explanation": "$(\\frac{k}{6})^2 = \\frac{4}{9}$ gives $\\frac{k}{6} = \\frac{2}{3}$, so $k = 4$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Three independent events each have probability 0.1. The probability that at least one of them happens is",
+    "options": [
+      "0.729",
+      "0.3",
+      "0.1",
+      "0.271"
+    ],
+    "answer": 3,
+    "explanation": "None happens with probability $0.9^3 = 0.729$, so at least one happens with probability $0.271$, a little under $3 \\times 0.1$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two people are picked at random from 5 men and 5 women. Which is more likely: one man and one woman, or two people of the same gender?",
+    "options": [
+      "They are equally likely",
+      "Same gender, by $\\frac{1}{9}$",
+      "One of each, by $\\frac{1}{9}$",
+      "One of each, by $\\frac{1}{5}$"
+    ],
+    "answer": 2,
+    "explanation": "One of each: $\\frac{5 \\times 5}{{}^{10}C_{2}} = \\frac{25}{45} = \\frac{5}{9}$; same gender: $\\frac{20}{45} = \\frac{4}{9}$. The difference is $\\frac{1}{9}$."
+  }
+]

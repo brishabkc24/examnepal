@@ -1,0 +1,1442 @@
+[
+  {
+    "subject": "physics",
+    "topic": "Units and Measurement",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which statement about the SI base quantities is correct?",
+    "options": [
+      "Luminous intensity is an SI base quantity, measured in candela.",
+      "Electric charge is an SI base quantity, measured in coulomb.",
+      "Force is an SI base quantity, because Newton's laws define it directly.",
+      "Temperature is a derived quantity whose SI unit is the degree Celsius."
+    ],
+    "answer": 0,
+    "explanation": "The seven base quantities are length, mass, time, electric current, temperature, amount of substance and luminous intensity, the last measured in candela. Force and charge (ampere second) are derived, and the SI unit of temperature is the kelvin."
+  },
+  {
+    "subject": "physics",
+    "topic": "Units and Measurement",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which statement about the method of dimensions is correct?",
+    "options": [
+      "Dimensional analysis can find the value of the factor $\\frac{1}{2}$ in $s = \\frac{1}{2}at^2$.",
+      "An equation can be dimensionally correct and still be physically wrong, because pure-number factors cannot be checked by dimensions.",
+      "Any equation that is dimensionally correct must be physically correct.",
+      "Dimensional analysis can derive a relation that contains the sine or the exponential of a quantity."
+    ],
+    "answer": 1,
+    "explanation": "Dimensions say nothing about pure numbers, so $s = at^2$ passes the test as well as $s = \\frac{1}{2}at^2$. For the same reason the method cannot fix constants or handle trigonometric and exponential functions."
+  },
+  {
+    "subject": "physics",
+    "topic": "Units and Measurement",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about significant figures is correct?",
+    "options": [
+      "A length written as 0.04050 m has four significant figures.",
+      "The number 3.200 has two significant figures, because zeros after the last non-zero digit never count.",
+      "The mass 0.0072 kg has four significant figures, because its leading zeros count.",
+      "Rewriting a length of 4.50 cm as 45.0 mm changes the number of significant figures."
+    ],
+    "answer": 0,
+    "explanation": "Leading zeros only place the decimal point, while a trailing zero after a decimal point is measured, so 0.04050 has the four figures 4, 0, 5, 0. A change of unit never changes the number of significant figures."
+  },
+  {
+    "subject": "physics",
+    "topic": "Units and Measurement",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A quantity is found from $Q = \\frac{a^2 b}{c}$, where $a$, $b$ and $c$ are measured with percentage errors of 1%, 2% and 3%. Which statement is correct?",
+    "options": [
+      "The maximum percentage error in $Q$ is 7%.",
+      "The maximum percentage error in $Q$ is 6%, because each percentage error is counted once whatever its power.",
+      "The absolute error in $Q$ is simply the sum of the absolute errors in $a$, $b$ and $c$.",
+      "The maximum percentage error in $Q$ is 1%, because the error of a quantity in the denominator is subtracted."
+    ],
+    "answer": 0,
+    "explanation": "Percentage errors add, each multiplied by its power, whether the quantity is in the numerator or the denominator: $2(1\\%) + 2\\% + 3\\% = 7\\%$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Units and Measurement",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about the dimensions of physical quantities is correct?",
+    "options": [
+      "The gravitational constant $G$ is dimensionless, because it is a universal constant.",
+      "Planck's constant has the same dimensions as angular momentum, $[\\mathrm{ML^2T^{-1}}]$.",
+      "Work and torque have the same dimensions, so they are the same physical quantity and both are measured in joules.",
+      "Strain has the dimensions of length, $[\\mathrm{L}]$, because it measures a change in length."
+    ],
+    "answer": 1,
+    "explanation": "From $E = h\\nu$, $[h] = [\\mathrm{ML^2T^{-2}}]/[\\mathrm{T^{-1}}] = [\\mathrm{ML^2T^{-1}}]$, the same as $mvr$. Strain is a ratio of lengths, $G$ has dimensions $[\\mathrm{M^{-1}L^3T^{-2}}]$, and torque is written in N m, not joules, though it shares the dimensions of work."
+  },
+  {
+    "subject": "physics",
+    "topic": "Units and Measurement",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which statement about accuracy and precision is correct?",
+    "options": [
+      "Accuracy depends only on the least count of the instrument.",
+      "A set of readings can be very precise and yet inaccurate if the instrument has a zero error.",
+      "Readings that agree closely with one another must be close to the true value.",
+      "Taking the mean of many readings removes a systematic error."
+    ],
+    "answer": 1,
+    "explanation": "Precision is how closely readings agree with each other; accuracy is how close they are to the true value. A zero error shifts every reading by the same amount, so averaging cannot remove it and the readings stay precise but wrong."
+  },
+  {
+    "subject": "physics",
+    "topic": "Units and Measurement",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about a vernier calliper is correct?",
+    "options": [
+      "Putting more vernier divisions over the same main-scale length gives a larger least count.",
+      "If 10 vernier divisions equal 9 main-scale divisions of 1 mm each, the least count is 0.1 mm.",
+      "The least count of a vernier calliper is the length of one vernier division.",
+      "A negative zero error is corrected by subtracting its size from the observed reading."
+    ],
+    "answer": 1,
+    "explanation": "Least count = 1 MSD $-$ 1 VSD $= 1 - 0.9 = 0.1$ mm. A negative zero error is added to the reading, and more vernier divisions make the least count smaller."
+  },
+  {
+    "subject": "physics",
+    "topic": "Units and Measurement",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The speed $v$ of waves on deep water is thought to depend on the wavelength $\\lambda$, the density $\\rho$ of water and the acceleration due to gravity $g$. Which statement is correct?",
+    "options": [
+      "Dimensional analysis gives $v \\propto \\sqrt{g\\lambda}$, so the speed does not depend on the density.",
+      "Dimensional analysis gives $v \\propto \\sqrt{\\rho g\\lambda}$, since every listed quantity must appear in the result.",
+      "The relation cannot be found, because mass appears in only one of the three quantities.",
+      "Dimensional analysis gives $v \\propto g\\lambda$, because the powers in such a relation must be whole numbers."
+    ],
+    "answer": 0,
+    "explanation": "Writing $v = k g^a \\lambda^b \\rho^c$: mass gives $c = 0$, time gives $-2a = -1$ so $a = \\frac{1}{2}$, and length gives $a + b - 3c = 1$ so $b = \\frac{1}{2}$. Mass appearing only in $\\rho$ simply forces its power to zero."
+  },
+  {
+    "subject": "physics",
+    "topic": "Units and Measurement",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which statement about units is correct?",
+    "options": [
+      "One kilowatt hour equals $3.6 \\times 10^{6}$ J, so it is a unit of energy.",
+      "The light-year is a unit of time.",
+      "One newton equals one $\\mathrm{kg\\,m\\,s^{-1}}$.",
+      "The kilowatt hour is a unit of power, because it contains the kilowatt."
+    ],
+    "answer": 0,
+    "explanation": "$1\\ \\mathrm{kWh} = 1000\\ \\mathrm{W} \\times 3600\\ \\mathrm{s} = 3.6 \\times 10^6$ J. A light-year is a distance, and $1\\ \\mathrm{N} = 1\\ \\mathrm{kg\\,m\\,s^{-2}}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Units and Measurement",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In finding $g$ from $g = \\frac{4\\pi^2 L}{T^2}$, the length of a pendulum is measured as 1.000 m with a possible error of 1 mm, and the time for 20 oscillations as 40.0 s with a possible error of 0.2 s. Which statement is correct?",
+    "options": [
+      "The maximum percentage error in $g$ is 1.1%.",
+      "The maximum percentage error in $g$ is 0.6%, since the percentage errors in $L$ and $T$ simply add.",
+      "The maximum percentage error in $g$ is 0.9%, since the error in $T$ is subtracted because $T$ is in the denominator.",
+      "Timing 20 oscillations instead of one leaves the percentage error in $T$ unchanged, because the same stopwatch is used."
+    ],
+    "answer": 0,
+    "explanation": "The errors are $\\frac{0.001}{1} = 0.1\\%$ in $L$ and $\\frac{0.2}{40} = 0.5\\%$ in $T$, so the error in $g$ is $0.1\\% + 2(0.5\\%) = 1.1\\%$. Timing many oscillations spreads the same reading error over a longer time and lowers the percentage error."
+  },
+  {
+    "subject": "physics",
+    "topic": "Units and Measurement",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which statement about the radian and the steradian is correct?",
+    "options": [
+      "The steradian is one of the seven SI base units.",
+      "Both are dimensionless, as the radian is a ratio of two lengths and the steradian a ratio of an area to a length squared.",
+      "The radian has the dimension of length, because it is defined using an arc length.",
+      "A whole sphere subtends $2\\pi$ steradian at its centre."
+    ],
+    "answer": 1,
+    "explanation": "An angle in radians is arc divided by radius and a solid angle is area divided by radius squared, so both are pure numbers. A sphere subtends $4\\pi$ sr, and both units are derived units."
+  },
+  {
+    "subject": "physics",
+    "topic": "Units and Measurement",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about the principle of homogeneity of dimensions is correct?",
+    "options": [
+      "The equation $v = u + at^2$ passes the test of homogeneity.",
+      "Two quantities can be added or subtracted only if they have the same dimensions.",
+      "Quantities with different dimensions can be multiplied but never divided.",
+      "The angle inside $\\sin\\theta$ may carry dimensions as long as the two sides of the equation match."
+    ],
+    "answer": 1,
+    "explanation": "Every term added in an equation must have the same dimensions. Unlike quantities may be multiplied or divided freely, the argument of a sine must be dimensionless, and $at^2$ has the dimension of length, not velocity."
+  },
+  {
+    "subject": "physics",
+    "topic": "Units and Measurement",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The speed of a particle varies with time as $v = \\alpha t + \\frac{\\beta}{t + \\gamma}$, where $\\alpha$, $\\beta$ and $\\gamma$ are constants. Which statement is correct?",
+    "options": [
+      "The constant $\\gamma$ is dimensionless, because a constant added to a quantity carries no dimensions.",
+      "The constant $\\beta$ has the dimensions of length, $[\\mathrm{L}]$.",
+      "The constant $\\beta$ has the same dimensions as $\\alpha$, because constants in one equation must share dimensions.",
+      "The constant $\\alpha$ has the dimensions of velocity, $[\\mathrm{LT^{-1}}]$, the same as $v$."
+    ],
+    "answer": 1,
+    "explanation": "$\\gamma$ is added to $t$, so $[\\gamma] = [\\mathrm{T}]$, and $\\alpha t$ must be a speed, so $[\\alpha] = [\\mathrm{LT^{-2}}]$. Then $[\\beta] = [v][t] = [\\mathrm{LT^{-1}}][\\mathrm{T}] = [\\mathrm{L}]$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Units and Measurement",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which statement about writing SI units is correct?",
+    "options": [
+      "A unit named after a person has a symbol starting with a capital letter, such as N, but its name is written in small letters, such as newton.",
+      "The prefixes m and M mean the same, so 1 mm equals 1 Mm.",
+      "The SI unit of temperature is written as °K.",
+      "Unit symbols take a plural s, so five kilograms is written 5 kgs."
+    ],
+    "answer": 0,
+    "explanation": "Symbols such as N, Pa and K honour people and are capitalised, while the spelt-out names are not. Symbols never take a plural s, m means $10^{-3}$ and M means $10^{6}$, and the kelvin is written K without a degree sign."
+  },
+  {
+    "subject": "physics",
+    "topic": "Units and Measurement",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A screw gauge has a pitch of 0.5 mm and 50 divisions on its circular scale. Which statement is correct?",
+    "options": [
+      "A positive zero error is added to the observed reading.",
+      "Its least count is 0.01 mm.",
+      "Its least count is 0.5 mm, equal to its pitch.",
+      "Backlash error is avoided by turning the screw back and forth during a measurement."
+    ],
+    "answer": 1,
+    "explanation": "Least count = pitch / number of circular divisions $= \\frac{0.5}{50} = 0.01$ mm. Backlash is avoided by turning the screw one way only, and a positive zero error is subtracted."
+  },
+  {
+    "subject": "physics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which statement about scalars and vectors is correct?",
+    "options": [
+      "Every quantity that has a direction is a vector.",
+      "Electric current has a direction but is a scalar, because currents do not add by the law of vector addition.",
+      "Pressure is a vector, because it acts in a particular direction on a surface.",
+      "Work is a vector, because it is formed from force and displacement, which are vectors."
+    ],
+    "answer": 1,
+    "explanation": "A vector must have magnitude and direction and also obey vector addition. Currents meeting at a junction simply add, pressure acts equally in all directions, and work is the scalar product $\\vec F \\cdot \\vec s$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two forces of 6 N and 8 N act at a point. Which statement is correct?",
+    "options": [
+      "Their resultant can have any value from 2 N to 14 N, depending on the angle between them.",
+      "Their resultant is largest when they act at right angles.",
+      "Their resultant is always 10 N, since $6^2 + 8^2 = 10^2$.",
+      "Their resultant can be zero if they act in opposite directions."
+    ],
+    "answer": 0,
+    "explanation": "The resultant lies between $8 - 6 = 2$ N (opposite) and $8 + 6 = 14$ N (same direction); 10 N is only the value at 90°. Unequal forces can never cancel."
+  },
+  {
+    "subject": "physics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about adding vectors is correct?",
+    "options": [
+      "The magnitude of $\\vec A + \\vec B$ is always $|\\vec A| + |\\vec B|$.",
+      "Three vectors of unequal magnitudes can add to zero if they can form the sides of a closed triangle.",
+      "Two vectors of unequal magnitudes can add to zero.",
+      "Vector addition is not commutative, so $\\vec A + \\vec B$ differs from $\\vec B + \\vec A$."
+    ],
+    "answer": 1,
+    "explanation": "Vectors drawn head to tail that close a triangle have zero resultant, which needs each magnitude to be less than the sum of the other two. Two vectors cancel only if they are equal and opposite, and addition is commutative."
+  },
+  {
+    "subject": "physics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about the scalar (dot) product of two non-zero vectors is correct?",
+    "options": [
+      "If $\\vec A \\cdot \\vec B = 0$, the two vectors are perpendicular.",
+      "The dot product can never be negative, because magnitudes are positive.",
+      "The dot product is largest when the vectors are perpendicular.",
+      "The dot product is a vector along the larger of the two vectors."
+    ],
+    "answer": 0,
+    "explanation": "$\\vec A \\cdot \\vec B = AB\\cos\\theta$ is a scalar that is zero at 90°, largest at 0° and negative for angles beyond 90°."
+  },
+  {
+    "subject": "physics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about the vector (cross) product is correct?",
+    "options": [
+      "$\\vec A \\times \\vec B = -(\\vec B \\times \\vec A)$.",
+      "$\\vec A \\times \\vec B$ lies in the plane containing $\\vec A$ and $\\vec B$.",
+      "The magnitude of $\\vec A \\times \\vec B$ is $AB\\cos\\theta$.",
+      "The cross product of a vector with itself is $A^2$."
+    ],
+    "answer": 0,
+    "explanation": "The cross product has magnitude $AB\\sin\\theta$ and points at right angles to both vectors; reversing the order reverses its direction. For a vector with itself $\\sin 0 = 0$, so the product is the zero vector."
+  },
+  {
+    "subject": "physics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For $\\vec A = 3\\hat i + 4\\hat j$ and $\\vec B = 4\\hat i - 3\\hat j$, which statement is correct?",
+    "options": [
+      "$\\vec A \\times \\vec B$ is zero, because $\\vec A \\cdot \\vec B$ is zero.",
+      "$|\\vec A + \\vec B| = 10$, since two vectors of magnitude 5 add to 10.",
+      "The vectors are perpendicular, and $|\\vec A + \\vec B| = 5\\sqrt{2}$.",
+      "The vectors are parallel, because they have equal magnitudes."
+    ],
+    "answer": 2,
+    "explanation": "$\\vec A \\cdot \\vec B = 12 - 12 = 0$, so they are perpendicular, and $\\vec A + \\vec B = 7\\hat i + \\hat j$ has magnitude $\\sqrt{50} = 5\\sqrt2$. Their cross product is $-25\\hat k$, not zero."
+  },
+  {
+    "subject": "physics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which statement about unit vectors is correct?",
+    "options": [
+      "A unit vector has a magnitude of one metre.",
+      "A unit vector has magnitude 1 and no unit; it only shows a direction.",
+      "The unit vector along $\\vec A$ is found by multiplying $\\vec A$ by its magnitude.",
+      "$\\hat i + \\hat j$ is a unit vector, because it is made of unit vectors."
+    ],
+    "answer": 1,
+    "explanation": "$\\hat A = \\frac{\\vec A}{|\\vec A|}$ is a pure number of size 1. $\\hat i + \\hat j$ has magnitude $\\sqrt2$, so it is not a unit vector."
+  },
+  {
+    "subject": "physics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A force of 20 N acts at 30° above the horizontal. Which statement is correct?",
+    "options": [
+      "Its horizontal component is 10 N, because the sine of the angle goes with the horizontal.",
+      "One of its components can be larger than 20 N.",
+      "Its two components add up to 20 N, as components must sum to the original magnitude.",
+      "Its horizontal component is $10\\sqrt3$ N and its vertical component is 10 N."
+    ],
+    "answer": 3,
+    "explanation": "Horizontal $= 20\\cos 30° = 10\\sqrt3 \\approx 17.3$ N and vertical $= 20\\sin 30° = 10$ N. Components combine as $\\sqrt{17.3^2 + 10^2} = 20$ N, and none can exceed the vector itself."
+  },
+  {
+    "subject": "physics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Two vectors, each of magnitude $P$, act at a point. Which statement is correct?",
+    "options": [
+      "Their resultant bisects the angle between them only when they are perpendicular.",
+      "When the angle between them is 120°, their resultant also has magnitude $P$.",
+      "When the angle between them is 60°, their resultant is $P$.",
+      "When the angle between them is 90°, their resultant is $2P$."
+    ],
+    "answer": 1,
+    "explanation": "$R = \\sqrt{P^2 + P^2 + 2P^2\\cos\\theta}$, which gives $P$ at 120°, $\\sqrt2 P$ at 90° and $\\sqrt3 P$ at 60°. For equal vectors the resultant always bisects the angle."
+  },
+  {
+    "subject": "physics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A car goes round a bend at a steady speed of 10 m/s and its direction of motion turns through 90°. Which statement is correct?",
+    "options": [
+      "The magnitude of its change in velocity is $10\\sqrt2$ m/s.",
+      "Its change in velocity points along its final direction of motion.",
+      "Its change in velocity is zero, because its speed has not changed.",
+      "Its change in velocity is 20 m/s."
+    ],
+    "answer": 0,
+    "explanation": "$\\Delta\\vec v = \\vec v_2 - \\vec v_1$ for two perpendicular velocities of 10 m/s has magnitude $\\sqrt{10^2 + 10^2} = 10\\sqrt2$ m/s, pointing between the final direction and the reverse of the first. 20 m/s would need a full reversal."
+  },
+  {
+    "subject": "physics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about the difference $\\vec A - \\vec B$ of two non-zero vectors is correct?",
+    "options": [
+      "$\\vec A - \\vec B$ always has the same direction as $\\vec A$.",
+      "$|\\vec A - \\vec B|$ is always smaller than $|\\vec A|$.",
+      "$|\\vec A - \\vec B|$ can be larger than $|\\vec A + \\vec B|$.",
+      "$\\vec A - \\vec B = \\vec B - \\vec A$."
+    ],
+    "answer": 2,
+    "explanation": "$|\\vec A - \\vec B|^2 = A^2 + B^2 - 2AB\\cos\\theta$, which exceeds $|\\vec A + \\vec B|^2$ whenever the angle is more than 90°. Subtraction is not commutative: $\\vec B - \\vec A = -(\\vec A - \\vec B)$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Which statement about the vector $\\vec P = \\hat i + \\hat j + \\hat k$ is correct?",
+    "options": [
+      "It makes an angle of 45° with each axis, because it lies midway between them.",
+      "The cosines of its angles with the three axes add up to 1.",
+      "It makes equal angles with the three axes, each angle having cosine $\\frac{1}{\\sqrt3}$.",
+      "Its magnitude is 3, the sum of its components."
+    ],
+    "answer": 2,
+    "explanation": "$|\\vec P| = \\sqrt{1 + 1 + 1} = \\sqrt3$, so each direction cosine is $\\frac{1}{\\sqrt3}$ (about 54.7°). It is the squares of the direction cosines that add up to 1."
+  },
+  {
+    "subject": "physics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which statement about multiplying a vector by a scalar is correct?",
+    "options": [
+      "Multiplying a vector by a negative number makes its magnitude negative.",
+      "Multiplying a vector by a scalar turns it into a scalar.",
+      "Multiplying a vector by a scalar that has a unit, such as mass, leaves the unit of the vector unchanged.",
+      "Multiplying a vector by $-2$ doubles its magnitude and reverses its direction."
+    ],
+    "answer": 3,
+    "explanation": "$-2\\vec A$ has magnitude $2|\\vec A|$ and points opposite to $\\vec A$; magnitudes are never negative. The product is still a vector, and its unit changes, as mass times velocity gives momentum in kg m/s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A body is in equilibrium under three non-parallel forces. Which statement is correct?",
+    "options": [
+      "The three forces lie in one plane, and each is equal and opposite to the resultant of the other two.",
+      "The three forces must act along one straight line.",
+      "The largest force must be greater than the sum of the other two.",
+      "The three forces must be equal in magnitude."
+    ],
+    "answer": 0,
+    "explanation": "Zero resultant means the forces form a closed triangle, which lies in a plane, so each balances the resultant of the other two. A closed triangle needs each side to be less than the sum of the other two, not equal sides."
+  },
+  {
+    "subject": "physics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For the vector $\\vec A = 2\\hat i + 3\\hat j + 6\\hat k$, which statement is correct?",
+    "options": [
+      "Its component along $\\hat i + \\hat j$ is 5, found by adding its x and y components.",
+      "Its magnitude is 49.",
+      "It makes a larger angle with the z-axis than with the x-axis.",
+      "Its magnitude is 7, and its component along $\\hat i + \\hat j$ is $\\frac{5}{\\sqrt2}$."
+    ],
+    "answer": 3,
+    "explanation": "$|\\vec A| = \\sqrt{4 + 9 + 36} = 7$, and the component along $\\hat i + \\hat j$ is $\\frac{\\vec A \\cdot (\\hat i + \\hat j)}{|\\hat i + \\hat j|} = \\frac{5}{\\sqrt2}$. With $\\cos = \\frac{6}{7}$ for the z-axis and $\\frac{2}{7}$ for the x-axis, its angle with the z-axis is the smaller."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinematics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which statement about distance and displacement is correct?",
+    "options": [
+      "The distance travelled can be smaller than the magnitude of the displacement.",
+      "Distance and displacement are equal in size for every motion along a straight line.",
+      "The displacement of a body can be zero even when the distance it has travelled is large.",
+      "Displacement is always positive."
+    ],
+    "answer": 2,
+    "explanation": "A runner who completes a lap ends where she started, so her displacement is zero though she ran far. Distance is never less than the size of displacement, displacement can be negative, and on a line they differ if the body turns back."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinematics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about velocity and acceleration is correct?",
+    "options": [
+      "A body moving at constant speed always has zero acceleration.",
+      "The acceleration of a body always points in its direction of motion.",
+      "A body can have zero velocity at an instant while its acceleration is not zero.",
+      "A negative acceleration always means the body is slowing down."
+    ],
+    "answer": 2,
+    "explanation": "A ball at the top of its flight is momentarily at rest yet still accelerates at $g$ downward. A body on a circle at constant speed accelerates, and a negative acceleration speeds up a body already moving in the negative direction."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinematics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A cyclist rides 6 km at 12 km/h and then another 6 km at 6 km/h in the same direction. Which statement is correct?",
+    "options": [
+      "Her average velocity would still be 8 km/h if she rode the second 6 km back towards the start.",
+      "Her average speed is 9 km/h, the mean of the two speeds.",
+      "Her average speed for the whole ride is 8 km/h.",
+      "Her average speed would be the same if she had ridden for equal times, instead of equal distances, at the two speeds."
+    ],
+    "answer": 2,
+    "explanation": "Total time $= \\frac{6}{12} + \\frac{6}{6} = 1.5$ h, so average speed $= \\frac{12}{1.5} = 8$ km/h. Equal times would give 9 km/h, and riding back would make her displacement, and so average velocity, zero."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinematics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The displacement-time graph of a body moving along a straight road is a curve that grows steeper as time goes on. Which statement is correct?",
+    "options": [
+      "The body's velocity is increasing.",
+      "The body is moving at a constant velocity, because the graph is a smooth curve.",
+      "The steepness of the curve at a point gives the body's acceleration at that instant.",
+      "The body must be moving along a curved path."
+    ],
+    "answer": 0,
+    "explanation": "The slope of a displacement-time graph is the velocity, so a slope that keeps growing means a growing velocity. The graph's shape describes how position changes with time, not the shape of the path, and acceleration is the slope of the velocity-time graph."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinematics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A car moving at 20 m/s brakes with a uniform retardation and stops in 40 m. Which statement is correct?",
+    "options": [
+      "It stops in 2 s, the distance divided by its starting speed.",
+      "It covers the first 20 m of its stopping distance in less than half of its stopping time.",
+      "Its speed after the first 20 m is 10 m/s, half its starting speed.",
+      "Its retardation is 10 $\\mathrm{m\\,s^{-2}}$."
+    ],
+    "answer": 1,
+    "explanation": "$a = \\frac{20^2}{2 \\times 40} = 5\\ \\mathrm{m\\,s^{-2}}$ and $t = \\frac{20}{5} = 4$ s. After 20 m, $v = \\sqrt{400 - 200} \\approx 14.1$ m/s, reached at $\\frac{20 - 14.1}{5} \\approx 1.2$ s, which is less than 2 s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinematics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Ignoring air resistance, which statement about free fall near the Earth's surface is correct?",
+    "options": [
+      "A heavier body falls with a larger acceleration.",
+      "A heavy stone and a light stone dropped together from the same height reach the ground together.",
+      "A ball thrown straight up has zero acceleration at its highest point.",
+      "The acceleration of a falling body grows as it falls."
+    ],
+    "answer": 1,
+    "explanation": "Every body near the surface falls with the same constant acceleration $g$, whatever its mass, and $g$ still acts at the top of the flight where only the velocity is zero."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinematics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A ball is thrown vertically upward at 30 m/s. Taking $g = 10\\ \\mathrm{m\\,s^{-2}}$ and ignoring air resistance, which statement is correct?",
+    "options": [
+      "It takes longer to come down than to go up.",
+      "It returns to the thrower's hand after 6 s, moving at 30 m/s.",
+      "It rises to a height of 90 m.",
+      "Its velocity after 4 s is 10 m/s upward."
+    ],
+    "answer": 1,
+    "explanation": "It rises for $\\frac{30}{10} = 3$ s to $\\frac{30^2}{2 \\times 10} = 45$ m and falls back in another 3 s with the same speed. At 4 s its velocity is $30 - 40 = -10$ m/s, that is 10 m/s downward."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinematics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A body starts from rest and moves with a uniform acceleration. Which statement is correct?",
+    "options": [
+      "The distance it covers in the $n$th second equals its speed at the end of $n$ seconds.",
+      "The distances it covers in the 1st, 2nd and 3rd seconds are in the ratio 1 : 3 : 5.",
+      "The distances it covers in the 1st, 2nd and 3rd seconds are in the ratio 1 : 4 : 9.",
+      "The distances it covers in the 1st, 2nd and 3rd seconds are in the ratio 1 : 2 : 3."
+    ],
+    "answer": 1,
+    "explanation": "$s_n = \\frac{a}{2}(2n - 1)$ gives $\\frac{a}{2}, \\frac{3a}{2}, \\frac{5a}{2}$, in the ratio 1 : 3 : 5. The ratio 1 : 4 : 9 is for total distances, and the speed after $n$ s is $an$, not $\\frac{a}{2}(2n - 1)$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinematics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two trains run on parallel tracks at 72 km/h and 54 km/h. Which statement is correct?",
+    "options": [
+      "The velocity of the faster train relative to the slower is equal to the velocity of the slower relative to the faster.",
+      "If they move in the same direction, the faster train gains on the slower at 18 m/s.",
+      "If they move in opposite directions, each sees the other approaching at 35 m/s.",
+      "If they move in the same direction, the relative velocity between them is 126 km/h."
+    ],
+    "answer": 2,
+    "explanation": "In opposite directions the speeds add: $126$ km/h $= 126 \\times \\frac{5}{18} = 35$ m/s. In the same direction they subtract to 18 km/h, which is 5 m/s, and the two relative velocities are equal and opposite."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinematics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Rain falls vertically at 4 m/s and a man walks due east at 3 m/s. Which statement is correct?",
+    "options": [
+      "To the man the rain still falls vertically, because his own motion is horizontal.",
+      "To the man the rain falls at 7 m/s.",
+      "To the man the rain seems to come from behind him, from the west.",
+      "To the man the rain falls at 5 m/s, slanting towards him from the east, so he should tilt his umbrella forward."
+    ],
+    "answer": 3,
+    "explanation": "The rain's velocity relative to him is $\\vec v_r - \\vec v_m$: 4 m/s down and 3 m/s westward, of magnitude $\\sqrt{4^2 + 3^2} = 5$ m/s. Moving westward means it comes at him from the front."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinematics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The position of a particle moving along the x-axis is $x = 2t^3 - 6t^2 + 4$, with $x$ in metres and $t$ in seconds. Which statement is correct?",
+    "options": [
+      "Its velocity is zero at $t = 2$ s, so its acceleration is also zero then.",
+      "Its initial velocity is 4 m/s, the constant term in $x$.",
+      "It is at rest at $t = 1$ s, because its acceleration is zero then.",
+      "Its acceleration is zero at $t = 1$ s, when its velocity is $-6$ m/s."
+    ],
+    "answer": 3,
+    "explanation": "$v = 6t^2 - 12t$ and $a = 12t - 12$, so $a = 0$ at $t = 1$ s, where $v = 6 - 12 = -6$ m/s. At $t = 2$ s, $v = 0$ but $a = 12\\ \\mathrm{m\\,s^{-2}}$, and the initial velocity is 0."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinematics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which statement about motion with a uniform velocity along a straight line is correct?",
+    "options": [
+      "Its displacement-time graph is a horizontal straight line.",
+      "Its acceleration-time graph is a sloping straight line.",
+      "Its displacement-time graph is a curve that bends upward.",
+      "Its velocity-time graph is a horizontal straight line."
+    ],
+    "answer": 3,
+    "explanation": "Uniform velocity means the velocity is constant, so the velocity-time graph is flat, the displacement-time graph is a sloping straight line and the acceleration is zero throughout."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinematics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about average and instantaneous velocity is correct?",
+    "options": [
+      "Average velocity always has the same size as average speed.",
+      "Instantaneous speed can differ from the magnitude of the instantaneous velocity.",
+      "For any motion, the average velocity over an interval equals the mean of the initial and final velocities.",
+      "For uniformly accelerated motion, the average velocity over an interval equals the mean of the initial and final velocities."
+    ],
+    "answer": 3,
+    "explanation": "With uniform acceleration $v$ changes linearly with time, so $\\bar v = \\frac{u + v}{2}$; this fails when the acceleration varies. Over a very short time distance and displacement match, so instantaneous speed always equals the size of instantaneous velocity."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinematics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A stone dropped from rest from a height $h$ takes a time $t$ to reach the ground. Ignoring air resistance, which statement is correct?",
+    "options": [
+      "It covers the first half of the height in half the time $t$.",
+      "Its speed on reaching the ground is proportional to $h$.",
+      "Dropped from a height $2h$, it would take a time $2t$.",
+      "Dropped from a height $4h$, it would take a time $2t$."
+    ],
+    "answer": 3,
+    "explanation": "From $h = \\frac{1}{2}gt^2$, $t \\propto \\sqrt h$, so four times the height doubles the time. It covers only a quarter of the height in $\\frac{t}{2}$, and its landing speed $\\sqrt{2gh}$ grows as $\\sqrt h$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinematics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Ball A is dropped from the top of an 80 m tower at the same instant that ball B is thrown straight up from the foot of the tower at 40 m/s along the same vertical line. Taking $g = 10\\ \\mathrm{m\\,s^{-2}}$, which statement is correct?",
+    "options": [
+      "Because gravity slows ball B, they take longer than 2 s to meet.",
+      "At the moment they meet, ball B is moving faster than ball A.",
+      "The balls meet after 2 s at a height of 60 m above the ground.",
+      "The balls meet halfway up the tower, 40 m above the ground."
+    ],
+    "answer": 2,
+    "explanation": "Both have the same acceleration, so relative to each other they close at a steady 40 m/s and meet after $\\frac{80}{40} = 2$ s. A has fallen $\\frac{1}{2} \\times 10 \\times 2^2 = 20$ m, so they meet 60 m up, each moving at 20 m/s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Projectile Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For a projectile moving with no air resistance, which statement is correct?",
+    "options": [
+      "Its velocity is zero at the highest point.",
+      "Its acceleration at the highest point is horizontal.",
+      "The horizontal component of its velocity stays the same throughout the flight.",
+      "Its acceleration is greatest just after it is launched."
+    ],
+    "answer": 2,
+    "explanation": "The only force is gravity, which is vertical, so the horizontal velocity never changes and the acceleration is $g$ downward at every point. At the top only the vertical velocity is zero."
+  },
+  {
+    "subject": "physics",
+    "topic": "Projectile Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two balls are thrown from level ground with the same speed, one at 30° and the other at 60° above the horizontal. Ignoring air resistance, which statement is correct?",
+    "options": [
+      "Both balls land the same distance away.",
+      "Both balls rise to the same maximum height.",
+      "Both balls stay in the air for the same time.",
+      "The ball thrown at 60° goes farther, because it is thrown more steeply."
+    ],
+    "answer": 0,
+    "explanation": "$R = \\frac{u^2\\sin 2\\theta}{g}$ and $\\sin 60° = \\sin 120°$, so the ranges are equal. The 60° ball has the larger vertical velocity, so it goes higher and stays up longer."
+  },
+  {
+    "subject": "physics",
+    "topic": "Projectile Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about the horizontal range of a projectile on level ground is correct?",
+    "options": [
+      "Doubling the launch speed at the same angle doubles the range.",
+      "The range does not depend on the value of $g$.",
+      "For a fixed launch speed $u$, the range is greatest at 45°, and this greatest range is $\\frac{u^2}{g}$.",
+      "For a fixed launch speed, the range is greatest when the body is launched straight up."
+    ],
+    "answer": 2,
+    "explanation": "$R = \\frac{u^2\\sin 2\\theta}{g}$ is largest when $\\sin 2\\theta = 1$, at 45°. The range grows as $u^2$, so doubling $u$ makes it four times as long, and it falls as $g$ rises."
+  },
+  {
+    "subject": "physics",
+    "topic": "Projectile Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A ball leaves the flat roof of a building 80 m tall moving horizontally at 20 m/s. Taking $g = 10\\ \\mathrm{m\\,s^{-2}}$ and ignoring air resistance, which statement is correct?",
+    "options": [
+      "It takes longer to reach the ground than a ball dropped from the roof, because it also moves sideways.",
+      "It hits the ground at 60 m/s, the sum of its horizontal speed and its final vertical speed of 40 m/s.",
+      "Its horizontal velocity falls to zero just as it reaches the ground.",
+      "It hits the ground 4 s later, 80 m from the foot of the building."
+    ],
+    "answer": 3,
+    "explanation": "Fall time $t = \\sqrt{\\frac{2 \\times 80}{10}} = 4$ s, the same as for a dropped ball, so it lands $20 \\times 4 = 80$ m out. Its landing speed is $\\sqrt{20^2 + 40^2} \\approx 44.7$ m/s, with the 20 m/s horizontal part unchanged."
+  },
+  {
+    "subject": "physics",
+    "topic": "Projectile Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about the path of a projectile near the Earth, with no air resistance, is correct?",
+    "options": [
+      "A ball dropped from a moving train is seen by a person on the ground to fall straight down.",
+      "The path is an arc of a circle.",
+      "The path is a parabola only when the launch angle is 45°.",
+      "The path is a parabola, because the horizontal motion is uniform while the vertical motion is uniformly accelerated."
+    ],
+    "answer": 3,
+    "explanation": "Eliminating $t$ from $x = u_x t$ and $y = u_y t - \\frac{1}{2}gt^2$ gives $y$ as a quadratic in $x$, a parabola for every launch angle other than vertical. A ball dropped from a train keeps the train's forward speed, so the ground observer sees a parabola."
+  },
+  {
+    "subject": "physics",
+    "topic": "Projectile Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A projectile on level ground has a horizontal range equal to four times its maximum height. Which statement is correct?",
+    "options": [
+      "It was launched at the angle whose tangent is 4.",
+      "It was launched at 45° to the horizontal.",
+      "The range is four times the maximum height for every launch angle.",
+      "This cannot happen, because the range is always less than twice the maximum height."
+    ],
+    "answer": 1,
+    "explanation": "Setting $\\frac{u^2\\sin 2\\theta}{g} = 4 \\times \\frac{u^2\\sin^2\\theta}{2g}$ gives $2\\sin\\theta\\cos\\theta = 2\\sin^2\\theta$, so $\\tan\\theta = 1$ and $\\theta = 45°$. In general $\\frac{R}{H} = \\frac{4}{\\tan\\theta}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Projectile Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A body is projected with kinetic energy $E$ at 60° above the horizontal. Ignoring air resistance, which statement is correct?",
+    "options": [
+      "Its kinetic energy at the highest point is $E$, because energy is conserved.",
+      "Its kinetic energy at the highest point is zero, because it stops there.",
+      "Its kinetic energy at the highest point is $\\frac{E}{4}$.",
+      "Its kinetic energy at the highest point is $\\frac{E}{2}$, because $\\cos 60° = \\frac{1}{2}$."
+    ],
+    "answer": 2,
+    "explanation": "At the top only the horizontal velocity $u\\cos 60° = \\frac{u}{2}$ remains, so the kinetic energy is $E\\cos^2 60° = \\frac{E}{4}$. The rest has become potential energy."
+  },
+  {
+    "subject": "physics",
+    "topic": "Projectile Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about the time of flight of a projectile on level ground is correct?",
+    "options": [
+      "Doubling the launch speed at the same angle leaves the time of flight unchanged.",
+      "It depends only on the vertical component of the launch velocity.",
+      "It depends on the horizontal component of the launch velocity.",
+      "The time taken to rise is longer than the time taken to fall back."
+    ],
+    "answer": 1,
+    "explanation": "$T = \\frac{2u\\sin\\theta}{g}$ involves only the vertical component $u\\sin\\theta$, so doubling $u$ doubles $T$. Without air resistance the rise and the fall take equal times."
+  },
+  {
+    "subject": "physics",
+    "topic": "Projectile Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A projectile is fired from level ground at 50 m/s at 37° above the horizontal. Taking $\\sin 37° = 0.6$, $\\cos 37° = 0.8$ and $g = 10\\ \\mathrm{m\\,s^{-2}}$, which statement is correct?",
+    "options": [
+      "Its maximum height is 125 m.",
+      "Its horizontal range is 120 m.",
+      "Its speed at $t = 1$ s is the same as its speed at $t = 4$ s.",
+      "Its velocity is horizontal at $t = 3$ s, when it is 45 m above the ground."
+    ],
+    "answer": 3,
+    "explanation": "With $u_y = 30$ m/s and $u_x = 40$ m/s, it rises for 3 s to $\\frac{30^2}{20} = 45$ m and lands at 6 s, $40 \\times 6 = 240$ m away. Speeds match at times symmetric about 3 s, such as 1 s and 5 s, not 1 s and 4 s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Projectile Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "From the edge of a table, ball X is pushed off horizontally at the same instant that ball Y is dropped from the same height. Ignoring air resistance, which statement is correct?",
+    "options": [
+      "Both balls reach the floor at the same time.",
+      "Ball X lands later, because it travels a longer path.",
+      "Both balls land with the same speed.",
+      "Ball X lands earlier, because it is moving faster."
+    ],
+    "answer": 0,
+    "explanation": "Both start with zero vertical velocity and fall with the same $g$, so they take the same time. Ball X also keeps its horizontal velocity, so it lands faster than Y."
+  },
+  {
+    "subject": "physics",
+    "topic": "Projectile Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A projectile moves in a vertical plane along the path $y = \\sqrt3\\,x - \\frac{x^2}{20}$, with $x$ and $y$ in metres and $g = 10\\ \\mathrm{m\\,s^{-2}}$. Which statement is correct?",
+    "options": [
+      "Its horizontal range is $10\\sqrt3$ m.",
+      "It was launched at 60° to the horizontal at 20 m/s.",
+      "It was launched at 30° to the horizontal.",
+      "It reaches its maximum height at $x = 20\\sqrt3$ m."
+    ],
+    "answer": 1,
+    "explanation": "Comparing with $y = x\\tan\\theta - \\frac{gx^2}{2u^2\\cos^2\\theta}$ gives $\\tan\\theta = \\sqrt3$, so $\\theta = 60°$, and $\\frac{10}{2u^2 \\times \\frac{1}{4}} = \\frac{1}{20}$, so $u = 20$ m/s. Setting $y = 0$ gives a range of $20\\sqrt3$ m, so the top is at $x = 10\\sqrt3$ m."
+  },
+  {
+    "subject": "physics",
+    "topic": "Projectile Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A boy in a train moving at a steady velocity on a straight level track throws a ball straight up. Ignoring air resistance, which statement is correct?",
+    "options": [
+      "The ball falls back into his hand, and a person on the platform sees it move along a parabola.",
+      "Whether the ball returns to his hand depends on how high he throws it.",
+      "A person on the platform sees the ball go straight up and come straight down.",
+      "The ball lands behind him, because the train moves forward while the ball is in the air."
+    ],
+    "answer": 0,
+    "explanation": "The ball keeps the train's forward velocity throughout, so it stays above the boy however high it goes. To the platform observer it has a horizontal velocity and a vertical one, which gives a parabola."
+  },
+  {
+    "subject": "physics",
+    "topic": "Projectile Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Two projectiles launched with the same speed from level ground have the same range $R$ at launch angles $\\theta$ and $(90° - \\theta)$, and their maximum heights are $H_1$ and $H_2$. Which statement is correct?",
+    "options": [
+      "$H_1 = H_2$, because they have the same range.",
+      "$R = H_1 + H_2$.",
+      "Both projectiles stay in the air for the same time.",
+      "$R = 4\\sqrt{H_1 H_2}$."
+    ],
+    "answer": 3,
+    "explanation": "$H_1H_2 = \\frac{u^2\\sin^2\\theta}{2g} \\cdot \\frac{u^2\\cos^2\\theta}{2g} = \\frac{1}{16}\\left(\\frac{u^2\\sin 2\\theta}{g}\\right)^2 = \\frac{R^2}{16}$. The steeper one rises higher and stays up longer."
+  },
+  {
+    "subject": "physics",
+    "topic": "Projectile Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A projectile is launched from level ground at an angle $\\theta$ above the horizontal. Ignoring air resistance, which statement is correct?",
+    "options": [
+      "Its landing velocity is at right angles to its launch velocity for every value of $\\theta$.",
+      "It lands with its launch speed, moving at the angle $\\theta$ below the horizontal.",
+      "It lands moving vertically downward.",
+      "It lands faster than it was launched, because gravity speeds it up all the way."
+    ],
+    "answer": 1,
+    "explanation": "The horizontal velocity is unchanged and the vertical velocity returns to the same size, reversed, so the speed and angle match those at launch. The two velocities are perpendicular only when $\\theta = 45°$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Projectile Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about the angle between the velocity and the acceleration of a projectile, with no air resistance, is correct?",
+    "options": [
+      "The velocity and the acceleration always point in the same direction.",
+      "The angle between the velocity and the acceleration stays constant during the flight.",
+      "At the highest point the velocity and the acceleration are at right angles.",
+      "The velocity and the acceleration are at right angles throughout the flight."
+    ],
+    "answer": 2,
+    "explanation": "The acceleration is always $g$ downward, while the velocity turns from upward-slanting to downward-slanting. At the top the velocity is horizontal, so the angle is 90° there and only there."
+  },
+  {
+    "subject": "physics",
+    "topic": "Laws of Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which statement about inertia is correct?",
+    "options": [
+      "Inertia is a force that keeps a moving body moving.",
+      "A moving body has more inertia than the same body at rest.",
+      "Mass is the measure of a body's inertia, so a loaded truck is harder to start or stop than an empty one.",
+      "A body floating weightless in space has no inertia."
+    ],
+    "answer": 2,
+    "explanation": "Inertia is the resistance to a change in motion and depends only on mass, not on speed or weight. It is a property of the body, not a force."
+  },
+  {
+    "subject": "physics",
+    "topic": "Laws of Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which statement about Newton's first law of motion is correct?",
+    "options": [
+      "A steady force is needed to keep a body moving at a constant velocity.",
+      "If a body is at rest, no forces at all are acting on it.",
+      "The first law holds as it stands for observations made from inside a car that is speeding up.",
+      "A body moving at a constant velocity needs no net force to keep moving."
+    ],
+    "answer": 3,
+    "explanation": "A net force is needed only to change velocity. A resting body may have balanced forces on it, and the law holds only in inertial frames, not in an accelerating car."
+  },
+  {
+    "subject": "physics",
+    "topic": "Laws of Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about action and reaction forces is correct?",
+    "options": [
+      "The reaction force appears a moment after the action force.",
+      "The weight of a book and the upward push of the table on it form an action-reaction pair.",
+      "Action and reaction act on different bodies, so they never cancel each other.",
+      "Action and reaction always cancel, because they are equal and opposite."
+    ],
+    "answer": 2,
+    "explanation": "Forces cancel only when they act on the same body; a third-law pair acts on two bodies, at the same instant. The table's push balances the weight, but the weight's partner is the book's pull on the Earth."
+  },
+  {
+    "subject": "physics",
+    "topic": "Laws of Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A horse pulls a cart along a level road and both speed up. Which statement is correct?",
+    "options": [
+      "The pair cannot move, because the horse's pull and the cart's pull are equal and opposite.",
+      "The horse and cart speed up because of the internal force between them alone.",
+      "The horse pulls the cart harder than the cart pulls the horse.",
+      "The horse speeds up because the ground pushes it forward harder than the cart pulls it back."
+    ],
+    "answer": 3,
+    "explanation": "The pulls between horse and cart are an equal third-law pair on different bodies. The horse accelerates because the forward friction from the ground on its hooves exceeds the cart's backward pull, and only external forces can speed up the pair."
+  },
+  {
+    "subject": "physics",
+    "topic": "Laws of Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about impulse is correct?",
+    "options": [
+      "A fielder draws his hands back while catching a fast ball to lengthen the time of impact, which lowers the force for the same change in momentum.",
+      "The SI unit of impulse is N/s.",
+      "A larger force always gives a larger impulse.",
+      "Drawing the hands back lowers the change in momentum of the ball."
+    ],
+    "answer": 0,
+    "explanation": "Impulse $F\\Delta t$ equals the change in momentum, which is fixed by the catch, so a longer $\\Delta t$ means a smaller $F$. Impulse is measured in N s and depends on the time as well as the force."
+  },
+  {
+    "subject": "physics",
+    "topic": "Laws of Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A 50 kg person stands on a weighing scale in a lift. Taking $g = 10\\ \\mathrm{m\\,s^{-2}}$, which statement is correct?",
+    "options": [
+      "When the lift accelerates downward at $2\\ \\mathrm{m\\,s^{-2}}$, the scale reads 400 N.",
+      "When the lift slows down while moving downward, the scale reads less than 500 N.",
+      "When the lift moves up at a steady 2 m/s, the scale reads 600 N.",
+      "If the lift falls freely, the scale still reads 500 N, because the person's mass is unchanged."
+    ],
+    "answer": 0,
+    "explanation": "$N = m(g - a) = 50 \\times 8 = 400$ N for a downward acceleration. Steady motion gives 500 N, slowing while going down means an upward acceleration and a reading above 500 N, and in free fall the reading is zero."
+  },
+  {
+    "subject": "physics",
+    "topic": "Laws of Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Blocks of 2 kg and 3 kg touch each other on a smooth horizontal floor, and a horizontal push of 20 N is applied to the 2 kg block. Which statement is correct?",
+    "options": [
+      "The 2 kg block pushes on the 3 kg block with a force of 12 N.",
+      "The 2 kg block pushes on the 3 kg block with the full 20 N, because a push is passed on whole.",
+      "The 3 kg block has a smaller acceleration than the 2 kg block.",
+      "The force between the blocks would be the same if the 20 N push were applied to the 3 kg block instead."
+    ],
+    "answer": 0,
+    "explanation": "Both blocks share $a = \\frac{20}{5} = 4\\ \\mathrm{m\\,s^{-2}}$, so the contact force is $3 \\times 4 = 12$ N. Pushing on the 3 kg block instead gives $2 \\times 4 = 8$ N."
+  },
+  {
+    "subject": "physics",
+    "topic": "Laws of Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A gun of mass 4 kg, at rest, fires a 20 g bullet at 400 m/s. Which statement is correct?",
+    "options": [
+      "The gun recoils at 2 m/s, and the total momentum of the gun and bullet stays zero.",
+      "The gun recoils at 400 m/s, because the reaction is equal and opposite.",
+      "The gun gets the same kinetic energy as the bullet.",
+      "The bullet's momentum is larger than the gun's momentum."
+    ],
+    "answer": 0,
+    "explanation": "$4v = 0.02 \\times 400$ gives $v = 2$ m/s, so the momenta are equal and opposite. The kinetic energies are very different: 1600 J for the bullet but only 8 J for the gun."
+  },
+  {
+    "subject": "physics",
+    "topic": "Laws of Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about Newton's second law is correct?",
+    "options": [
+      "A body always moves in the direction of the net force on it.",
+      "When two forces act on a body, it accelerates along the larger one.",
+      "A net force on a moving body can change its speed but never its direction.",
+      "A body's acceleration always points along the net force on it, which need not be its direction of motion."
+    ],
+    "answer": 3,
+    "explanation": "$\\vec F = m\\vec a$ fixes the direction of the acceleration, not of the velocity; a projectile moves sideways while the force on it is downward. The acceleration follows the resultant of all the forces, and a sideways force turns a body without changing its speed."
+  },
+  {
+    "subject": "physics",
+    "topic": "Laws of Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Masses of 3 kg and 5 kg hang from the two ends of a light string passing over a light, frictionless pulley. Taking $g = 10\\ \\mathrm{m\\,s^{-2}}$, which statement is correct?",
+    "options": [
+      "The acceleration is $4\\ \\mathrm{m\\,s^{-2}}$, as the net force of 20 N moves only the 5 kg mass.",
+      "The tension in the string is 30 N, the weight of the lighter mass.",
+      "The tension in the string is 37.5 N.",
+      "The tension in the string is 50 N, the weight of the heavier mass."
+    ],
+    "answer": 2,
+    "explanation": "The net force of 20 N moves the whole 8 kg, so $a = 2.5\\ \\mathrm{m\\,s^{-2}}$. For the 3 kg mass $T - 30 = 3 \\times 2.5$, giving $T = 37.5$ N, between the two weights."
+  },
+  {
+    "subject": "physics",
+    "topic": "Laws of Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about momentum is correct?",
+    "options": [
+      "Momentum is a scalar, because it is the product of mass and speed.",
+      "Of two bodies with equal momenta, the lighter one has the smaller kinetic energy.",
+      "Of two bodies with equal kinetic energies, the heavier one has the larger momentum.",
+      "Two bodies with equal kinetic energies must have equal momenta."
+    ],
+    "answer": 2,
+    "explanation": "From $p = \\sqrt{2mK}$, equal $K$ gives the larger $p$ to the larger $m$. From $K = \\frac{p^2}{2m}$, equal $p$ gives the larger $K$ to the lighter body, and momentum $m\\vec v$ is a vector."
+  },
+  {
+    "subject": "physics",
+    "topic": "Laws of Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Passengers standing in a bus lurch forward when the bus brakes suddenly. Which statement is correct?",
+    "options": [
+      "This is an example of Newton's third law.",
+      "A forward force from the bus pushes the passengers.",
+      "Their bodies tend to keep moving forward by inertia while their feet are slowed with the bus.",
+      "This happens because the passengers have less inertia than the bus."
+    ],
+    "answer": 2,
+    "explanation": "Friction slows their feet with the floor, but their upper bodies, by inertia, continue at the old speed. No forward force acts on them; this is the first law at work."
+  },
+  {
+    "subject": "physics",
+    "topic": "Laws of Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A block is released from rest at the top of a smooth plane 10 m long, inclined at 30° to the horizontal. Taking $g = 10\\ \\mathrm{m\\,s^{-2}}$, which statement is correct?",
+    "options": [
+      "Its acceleration down the plane is $10\\ \\mathrm{m\\,s^{-2}}$.",
+      "A heavier block would slide down the plane faster.",
+      "A steeper smooth plane of the same height would give it a higher speed at the bottom.",
+      "It reaches the bottom after 2 s with a speed of 10 m/s."
+    ],
+    "answer": 3,
+    "explanation": "$a = g\\sin 30° = 5\\ \\mathrm{m\\,s^{-2}}$, so $t = \\sqrt{\\frac{2 \\times 10}{5}} = 2$ s and $v = 5 \\times 2 = 10$ m/s, independent of mass. The speed at the bottom is $\\sqrt{2gh}$, which depends only on the 5 m height."
+  },
+  {
+    "subject": "physics",
+    "topic": "Laws of Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which statement about mass and weight is correct?",
+    "options": [
+      "An astronaut's mass is the same on the Moon as on the Earth, but her weight there is smaller.",
+      "Weight is measured in kilograms.",
+      "An astronaut's mass is smaller on the Moon than on the Earth.",
+      "A spring balance and a beam balance give the same reading on the Moon as on the Earth."
+    ],
+    "answer": 0,
+    "explanation": "Mass is the amount of matter and does not change, while weight $mg$ falls with the Moon's smaller $g$ and is measured in newtons. A spring balance reads weight and so reads less, while a beam balance compares masses and reads the same."
+  },
+  {
+    "subject": "physics",
+    "topic": "Laws of Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A shell at rest explodes into two pieces of masses $m$ and $2m$. Which statement is correct?",
+    "options": [
+      "Momentum is not conserved in an explosion, because energy is released.",
+      "The two pieces move off with equal speeds.",
+      "The lighter piece moves off at twice the speed of the heavier piece, in the opposite direction.",
+      "The two pieces get equal kinetic energies."
+    ],
+    "answer": 2,
+    "explanation": "No external force acts, so $mv_1 = 2mv_2$ and $v_1 = 2v_2$, in opposite directions. The kinetic energies are in the ratio 2 : 1 in favour of the lighter piece; the released energy changes the kinetic energy, not the total momentum."
+  },
+  {
+    "subject": "physics",
+    "topic": "Friction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Comparing static and kinetic friction between the same pair of surfaces, which statement is correct?",
+    "options": [
+      "Kinetic friction is usually a little smaller than limiting static friction.",
+      "Friction acts only when a body is sliding.",
+      "Friction always opposes motion, so it can never be the force that makes a body move.",
+      "Kinetic friction is greater than limiting static friction, because the body is moving."
+    ],
+    "answer": 0,
+    "explanation": "It takes more force to start a body sliding than to keep it sliding, so $\\mu_k < \\mu_s$. Static friction acts on bodies at rest too, and it is the force that drives a walking person or a car forward."
+  },
+  {
+    "subject": "physics",
+    "topic": "Friction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about the laws of limiting friction is correct?",
+    "options": [
+      "Within wide limits, limiting friction does not depend on the apparent area of contact.",
+      "The coefficient of friction is measured in newtons.",
+      "A wide tyre has more limiting friction than a narrow one, because its area of contact is larger.",
+      "Limiting friction depends on the weight of the body, whatever the normal reaction."
+    ],
+    "answer": 0,
+    "explanation": "Limiting friction is $\\mu N$, set by the normal reaction and the nature of the surfaces, not by the apparent area. $\\mu$ is a ratio of forces with no unit, and $N$ differs from the weight on a slope or when a body is pulled at an angle."
+  },
+  {
+    "subject": "physics",
+    "topic": "Friction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A 5 kg box rests on a floor where the coefficient of static friction is 0.4, and a horizontal push of 12 N is applied. Taking $g = 10\\ \\mathrm{m\\,s^{-2}}$, which statement is correct?",
+    "options": [
+      "The friction on the box is 20 N, because friction always equals $\\mu N$.",
+      "The box moves, because any push on a body sets it moving.",
+      "The friction on the box acts in the direction of the push.",
+      "The box stays at rest, and the friction on it is 12 N."
+    ],
+    "answer": 3,
+    "explanation": "Limiting friction is $0.4 \\times 50 = 20$ N, more than the 12 N push, so the box stays put. Static friction adjusts itself to balance the push exactly, acting opposite to it."
+  },
+  {
+    "subject": "physics",
+    "topic": "Friction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which statement about friction when a person walks is correct?",
+    "options": [
+      "Friction from the ground on the foot acts backward and only opposes walking.",
+      "A person could walk forward on a perfectly frictionless floor using muscle force alone.",
+      "Walking on ice is hard because ice gives a large friction.",
+      "Friction from the ground on the foot acts forward and drives the person ahead."
+    ],
+    "answer": 3,
+    "explanation": "The foot pushes backward on the ground, and static friction from the ground pushes the foot forward. Ice gives very little friction, and with none at all the foot would just slip."
+  },
+  {
+    "subject": "physics",
+    "topic": "Friction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A block resting on a board just begins to slide when one end of the board is raised until it makes 30° with the horizontal. Which statement is correct?",
+    "options": [
+      "A heavier block of the same material would begin to slide at a smaller angle.",
+      "The coefficient of static friction is 0.5, equal to $\\sin 30°$.",
+      "The coefficient of static friction between the block and the board is $\\frac{1}{\\sqrt3}$.",
+      "When the board is at 20°, there is no friction on the block, because it is not sliding."
+    ],
+    "answer": 2,
+    "explanation": "At the angle of repose $mg\\sin\\theta = \\mu mg\\cos\\theta$, so $\\mu = \\tan 30° = \\frac{1}{\\sqrt3}$, and the mass cancels. At 20° static friction of $mg\\sin 20°$ holds the block."
+  },
+  {
+    "subject": "physics",
+    "topic": "Friction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A heavy box is to be dragged across a rough floor with a rope. Which statement is correct?",
+    "options": [
+      "Pulling at an angle never helps, because part of the force is wasted in the vertical direction.",
+      "The normal reaction from the floor always equals the weight of the box.",
+      "Pushing the box down at an angle is easier than pulling it up at the same angle.",
+      "Pulling the rope at a small angle above the horizontal can need less force than pulling horizontally, because it lowers the normal reaction."
+    ],
+    "answer": 3,
+    "explanation": "The upward part of the pull reduces $N$ and with it the friction $\\mu N$, which can more than make up for the smaller horizontal part. Pushing down at an angle raises $N$ and the friction."
+  },
+  {
+    "subject": "physics",
+    "topic": "Friction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A 10 kg block on a horizontal floor is pulled by a horizontal force of 50 N, and the coefficient of kinetic friction is 0.2. Taking $g = 10\\ \\mathrm{m\\,s^{-2}}$, which statement is correct?",
+    "options": [
+      "Its acceleration is $5\\ \\mathrm{m\\,s^{-2}}$, because friction stops acting once the block is moving.",
+      "Its acceleration while sliding is $3\\ \\mathrm{m\\,s^{-2}}$.",
+      "If the pull is removed, it keeps sliding at a constant speed.",
+      "If it slid twice as fast, the friction on it would double."
+    ],
+    "answer": 1,
+    "explanation": "Kinetic friction $= 0.2 \\times 100 = 20$ N, so $a = \\frac{50 - 20}{10} = 3\\ \\mathrm{m\\,s^{-2}}$. Without the pull it slows at $2\\ \\mathrm{m\\,s^{-2}}$, and kinetic friction hardly depends on speed."
+  },
+  {
+    "subject": "physics",
+    "topic": "Friction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which statement about rolling friction is correct?",
+    "options": [
+      "Rolling friction is generally larger than sliding friction.",
+      "A lubricant increases the friction between moving parts.",
+      "Rolling friction is generally much smaller than sliding friction, which is why ball bearings are used in machines.",
+      "Ball bearings work by increasing the area of contact between moving parts."
+    ],
+    "answer": 2,
+    "explanation": "A rolling ball touches the surface over a tiny area that does not rub along it, so the resistance is far less than when surfaces slide. Lubricants and bearings both reduce friction."
+  },
+  {
+    "subject": "physics",
+    "topic": "Friction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A car with locked wheels skids to rest on a level road. Taking the coefficient of kinetic friction as constant, which statement is correct?",
+    "options": [
+      "The time taken to stop does not depend on the starting speed.",
+      "Doubling the car's speed makes its skidding distance four times as long.",
+      "Doubling the car's speed doubles its skidding distance.",
+      "A heavier car of the same kind skids a longer distance from the same speed."
+    ],
+    "answer": 1,
+    "explanation": "The retardation is $\\mu g$, whatever the mass, so $s = \\frac{v^2}{2\\mu g}$ grows as $v^2$. The stopping time $\\frac{v}{\\mu g}$ grows with speed."
+  },
+  {
+    "subject": "physics",
+    "topic": "Friction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A 3 kg book lies on a 6 kg trolley that can roll on a smooth floor. The coefficient of static friction between book and trolley is 0.4, and a horizontal pull is applied to the trolley. Taking $g = 10\\ \\mathrm{m\\,s^{-2}}$, which statement is correct?",
+    "options": [
+      "The friction on the book acts backward, opposite to the motion.",
+      "The book can never slip, because the floor is smooth.",
+      "The largest pull that moves the two together without the book slipping is 36 N.",
+      "The largest pull without slipping is 12 N, the limiting friction on the book."
+    ],
+    "answer": 2,
+    "explanation": "Friction is the only horizontal force on the book, so it acts forward and gives at most $\\mu g = 4\\ \\mathrm{m\\,s^{-2}}$. Moving 9 kg together at $4\\ \\mathrm{m\\,s^{-2}}$ needs $9 \\times 4 = 36$ N."
+  },
+  {
+    "subject": "physics",
+    "topic": "Friction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about the angle of friction between two surfaces is correct?",
+    "options": [
+      "The angle of friction is the angle between the friction force and the surface.",
+      "The angle of friction is measured between the resultant contact force and the surface.",
+      "The angle of friction grows when a heavier body is placed on the same surface.",
+      "The tangent of the angle of friction equals the coefficient of static friction, so it equals the angle of repose for the same surfaces."
+    ],
+    "answer": 3,
+    "explanation": "At limiting friction the resultant of $N$ and $f$ makes an angle $\\lambda$ with the normal where $\\tan\\lambda = \\frac{f}{N} = \\mu_s$, which is also the tangent of the angle of repose. Since $f$ and $N$ scale together, the weight does not change it."
+  },
+  {
+    "subject": "physics",
+    "topic": "Friction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A 4 kg block is placed on a rough plane inclined at 37° to the horizontal, where the coefficient of static friction is 0.5. Taking $\\sin 37° = 0.6$, $\\cos 37° = 0.8$ and $g = 10\\ \\mathrm{m\\,s^{-2}}$, which statement is correct?",
+    "options": [
+      "The block stays at rest on its own, because friction always matches the pull of gravity along the plane.",
+      "The least force along the plane that stops the block sliding down is 8 N.",
+      "The force along the plane needed to just start it moving up is the same as the least force needed to hold it.",
+      "The least force along the plane needed to hold it is 24 N, because friction does not act on a block at rest."
+    ],
+    "answer": 1,
+    "explanation": "The pull down the plane is $40 \\times 0.6 = 24$ N but friction can give at most $0.5 \\times 32 = 16$ N, so the block slides unaided and needs $24 - 16 = 8$ N to hold it. To start it upward, friction acts down the plane and $24 + 16 = 40$ N is needed."
+  },
+  {
+    "subject": "physics",
+    "topic": "Friction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A box lies on the floor of a lorry that is speeding up along a level road, and the box does not slip. Which statement is correct?",
+    "options": [
+      "The friction on the box always equals $\\mu_s mg$.",
+      "No friction acts on the box, because it is at rest relative to the lorry.",
+      "The friction on the box acts backward, opposite to the motion.",
+      "The friction on the box acts forward, in the direction of the lorry's acceleration."
+    ],
+    "answer": 3,
+    "explanation": "The box speeds up with the lorry, and the only horizontal force on it is friction, so friction must point forward with size $ma$. That value is at most $\\mu_s mg$, reached only just before slipping."
+  },
+  {
+    "subject": "physics",
+    "topic": "Friction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about the cause of friction between two solid surfaces is correct?",
+    "options": [
+      "The more highly two surfaces are polished, the smaller the friction always becomes.",
+      "Friction is caused by gravity, so two surfaces pressed together in deep space would have none.",
+      "Friction comes mainly from the interlocking and sticking of tiny bumps at the few points where the surfaces truly touch.",
+      "The true area of contact between two surfaces equals their apparent area of contact."
+    ],
+    "answer": 2,
+    "explanation": "Real surfaces touch only at small high points, where they bond and interlock. Very smooth, clean surfaces can bond more strongly and show more friction, and pressing surfaces together by any means gives friction, gravity or not."
+  },
+  {
+    "subject": "physics",
+    "topic": "Friction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A 5 kg block on a rough horizontal floor is pulled by a rope with a force of 30 N at 37° above the horizontal; the coefficient of kinetic friction is 0.25. Taking $\\sin 37° = 0.6$, $\\cos 37° = 0.8$ and $g = 10\\ \\mathrm{m\\,s^{-2}}$, which statement is correct?",
+    "options": [
+      "The friction on the block is 12.5 N, because friction is $\\mu$ times the weight.",
+      "The normal reaction on the block is 68 N, because the rope pulls it into the floor.",
+      "The block's acceleration is $4.8\\ \\mathrm{m\\,s^{-2}}$, because friction stops acting once the rope lifts part of the weight.",
+      "The block's acceleration is $3.2\\ \\mathrm{m\\,s^{-2}}$."
+    ],
+    "answer": 3,
+    "explanation": "$N = 50 - 30 \\times 0.6 = 32$ N, so friction $= 0.25 \\times 32 = 8$ N. The forward pull is $30 \\times 0.8 = 24$ N, so $a = \\frac{24 - 8}{5} = 3.2\\ \\mathrm{m\\,s^{-2}}$."
+  }
+]

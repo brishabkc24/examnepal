@@ -4,8 +4,10 @@
 it is read at every start and the tables are brought in line with it.
 `seed/questions/<exam>.json` holds starter questions, and later batches sit beside
 it as `<exam>.<anything>.json`. A file named for two exams, `cee+ioe.physics-1.json`,
-is loaded into both. A question already in the database is left alone, so the
-files can be loaded any number of times.
+is loaded into both. An exam whose catalog entry says `"questions_from": "cee"` sits the
+same paper as that exam: it has no files of its own and every file of the other exam is
+loaded into it too. A question already in the database is left alone, so the files can
+be loaded any number of times.
 
 The same checks guard questions typed or pasted into the admin page.
 """
@@ -196,16 +198,34 @@ def sync_catalog(db: Session, seed_dir: Path = SEED_DIR) -> None:
     db.flush()
 
 
+def exams_sharing(seed_dir: Path = SEED_DIR) -> dict[str, list[str]]:
+    """For each exam, the exams that draw on its question files (`questions_from` in catalog.json)."""
+    file = seed_dir / "catalog.json"
+    sharing: dict[str, list[str]] = {}
+    if file.is_file():
+        for entry in json.loads(file.read_text(encoding="utf-8"))["tracks"]:
+            if entry.get("questions_from"):
+                sharing.setdefault(entry["questions_from"], []).append(entry["slug"])
+    return sharing
+
+
+def exams_of_file(name: str, sharing: dict[str, list[str]]) -> list[str]:
+    """ioe.json and ioe.physics-2.json belong to ioe; cee+ioe.physics-1.json to both exams;
+    and each also belongs to the exams that draw on those."""
+    named = name.split(".", 1)[0].split("+")
+    return named + [other for slug in named for other in sharing.get(slug, []) if other not in named]
+
+
 def load_questions(db: Session, seed_dir: Path = SEED_DIR) -> int:
     """Adds the starter questions that are not in the database yet. Returns how many were added."""
     folder = seed_dir / "questions"
     if not folder.is_dir():
         return 0
     total = 0
+    sharing = exams_sharing(seed_dir)
     for file in sorted(folder.glob("*.json")):
         raws = json.loads(file.read_text(encoding="utf-8"))
-        # ioe.json and ioe.physics-2.json belong to ioe; cee+ioe.physics-1.json is shared by both exams.
-        for slug in file.name.split(".", 1)[0].split("+"):
+        for slug in exams_of_file(file.name, sharing):
             track = db.scalar(select(Track).where(Track.slug == slug))
             if track is None:
                 raise ValueError(f"{file.name}: there is no exam with the slug {slug!r} in catalog.json")

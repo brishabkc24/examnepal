@@ -22,7 +22,7 @@ from pathlib import Path
 BACKEND = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(BACKEND))
 
-from app.catalog import QuestionError, clean_question  # noqa: E402
+from app.catalog import QuestionError, clean_question, exams_of_file, exams_sharing  # noqa: E402
 from app.figures import FIGURE as DRAWING  # noqa: E402
 from app.figures import without_figures  # noqa: E402
 
@@ -32,8 +32,9 @@ FIGURE = re.compile(r"^\$?\s*[-+−]?\s*(\frac\{)?[0-9०-९]")  # an answer th
 
 
 def exams_of(file: Path) -> list[str]:
-    """ioe.json and ioe.physics-2.json belong to ioe; cee+ioe.physics-1.json to both."""
-    return file.name.split(".", 1)[0].split("+")
+    """ioe.json and ioe.physics-2.json belong to ioe; cee+ioe.physics-1.json to both; and an exam
+    that draws on another's questions (BSc Nursing on CEE) gets that exam's files too."""
+    return exams_of_file(file.name, exams_sharing(SEED))
 
 
 def plain(text: str) -> str:

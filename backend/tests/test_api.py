@@ -1,10 +1,14 @@
 from __future__ import annotations
 
+import json
+
 from pathlib import Path
 
 from fastapi.testclient import TestClient
 
 from app.routes_tests import mark
+from app.billing import Pricing
+from app.catalog import exams_of_file, exams_sharing
 from app.server import create_app
 
 from .conftest import as_guest, mcq
@@ -410,9 +414,11 @@ def test_the_shipped_catalog_and_questions_load(tmp_path):
     with TestClient(app) as client:
         token = client.post("/api/admin/login", json={"password": "a-long-admin-password"}).json()["token"]
         overview = client.get("/api/admin/overview", headers={"X-Admin-Token": token}).json()
-        assert [track["slug"] for track in overview["tracks"]] == ["ioe", "cee", "loksewa", "interview"]
+        assert [track["slug"] for track in overview["tracks"]] == ["ioe", "cee", "nursing", "loksewa", "interview"]
         folder = Path(__file__).resolve().parent.parent / "seed" / "questions"
-        files = {exam for file in folder.glob("*.json") for exam in file.name.split(".", 1)[0].split("+")}
+        sharing = exams_sharing()  # BSc Nursing draws on CEE's files
+        files = {exam for file in folder.glob("*.json") for exam in exams_of_file(file.name, sharing)}
+        assert "nursing" in files
         for track in overview["tracks"]:
             if track["slug"] not in files:
                 continue  # that exam's questions are not written yet
@@ -438,3 +444,21 @@ def test_later_batches_and_files_shared_by_two_exams(tmp_path):
     with TestClient(app) as client:
         one, two = client.get("/api/tracks").json()["tracks"]
         assert (one["subjects"][0]["mcq"], two["subjects"][0]["mcq"]) == (4, 2)
+
+
+def test_an_exam_can_draw_on_another_exams_questions(tmp_path, seed_dir):
+    """`questions_from` in the catalog: the second exam has no files and gets the first one's."""
+    catalog = json.loads((seed_dir / "catalog.json").read_text(encoding="utf-8"))
+    twin = {**catalog["tracks"][0], "slug": "twin", "name": "Twin Exam", "questions_from": "demo"}
+    twin["tests"] = [{**test, "slug": "twin-" + test["slug"]} for test in twin["tests"][:1]]
+    catalog["tracks"].append(twin)
+    (seed_dir / "catalog.json").write_text(json.dumps(catalog), encoding="utf-8")
+    app = create_app(database=f"sqlite:///{(tmp_path / 'twin.db').as_posix()}", seed_dir=seed_dir, pricing=Pricing(price=0))
+    with TestClient(app) as client:
+        guest = as_guest(client)
+        tracks = {track["slug"]: track for track in client.get("/api/tracks", headers=guest).json()["tracks"]}
+        count = lambda track: sum(subject["mcq"] + subject["qa"] for subject in track["subjects"])  # noqa: E731
+        assert count(tracks["twin"]) == count(tracks["demo"]) == 19
+        paper = client.post("/api/tests/twin-demo-test/start", headers=guest)
+        assert paper.status_code == 200 and len(paper.json()["questions"]) == 7
+        assert client.get("/api/health").json()["questions"] == 38

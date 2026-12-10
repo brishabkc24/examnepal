@@ -370,6 +370,11 @@ export function ExamGlyph({ exam, big = false }: { exam: string; big?: boolean }
             <path d="M20 34S5 25 5 14.500A7.500 7.500 0 0 1 20 11a7.500 7.500 0 0 1 15 3.500C35 25 20 34 20 34Z" opacity="0.55" />
             <path className="glyph__beat" d="M3 21h9l3-7 5 13 4-9 2 3h11" />
           </>
+        ) : exam === "nursing" ? (
+          <>
+            <rect x="6" y="6" width="28" height="28" rx="9" opacity="0.55" />
+            <path className="glyph__beat" d="M20 12.500v15M12.500 20h15" />
+          </>
         ) : exam === "loksewa" ? (
           <>
             <path d="M5 15 20 6l15 9v3H5z" />

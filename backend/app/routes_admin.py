@@ -18,11 +18,24 @@ from sqlalchemy.orm import Session
 
 from .accounts import AccountError, admin_token, clean_email
 from .approval import RequestError, approve, is_on, reject, request_json, switch, waiting_count
-from .billing import add_tests, allowance
+from .billing import add_tests, allowance, set_free_access
 from .board import winners_json
 from .catalog import QuestionError, add_questions, clean_question, question_uid, subjects_of
 from .deps import client_ip, get_db, require_admin
-from .models import AccountRequest, Attempt, Payment, Question, Response, Subject, Test, Track, User, Wallet, WalletEntry
+from .models import (
+    AccountRequest,
+    Attempt,
+    FreeAccess,
+    Payment,
+    Question,
+    Response,
+    Subject,
+    Test,
+    Track,
+    User,
+    Wallet,
+    WalletEntry,
+)
 from .routes_study import pool_sizes, test_ready, topic_sizes
 
 router = APIRouter(prefix="/api/admin")
@@ -169,6 +182,7 @@ def overview(request: Request, db: Session = Depends(get_db)) -> dict:
             "granted": count(select(func.coalesce(func.sum(WalletEntry.tests), 0)).where(WalletEntry.kind == "grant")),
             "payments": count(select(func.count()).select_from(Payment).where(Payment.status == "paid")),
             "rupees": count(select(func.coalesce(func.sum(Payment.amount), 0)).where(Payment.status == "paid")),
+            "free_access": count(select(func.count()).select_from(FreeAccess)),
         },
         "approval": {"on": is_on(request.app, db), "waiting": waiting_count(db)},
         "answers": count(select(func.count()).select_from(Response)),
@@ -342,6 +356,44 @@ def grant_tests(body: GrantBody, request: Request, db: Session = Depends(get_db)
     add_tests(db, user.id, body.tests, "grant", body.note or "given by the admin")
     db.commit()
     return {"name": user.name, "email": user.email, "given": body.tests, "allowance": allowance(db, user, request.app.state.pricing)}
+
+
+class FreeAccessBody(BaseModel):
+    email: str
+    on: bool = True
+    note: str = Field(default="", max_length=200)
+
+
+def _free_access_list(db: Session) -> list[dict]:
+    rows = db.execute(
+        select(User.name, User.email, FreeAccess.created_at, FreeAccess.note)
+        .join(FreeAccess, FreeAccess.user_id == User.id)
+        .order_by(FreeAccess.created_at.desc())
+        .limit(MAX_LISTED)
+    )
+    return [{"name": name, "email": email, "since": since, "note": note} for name, email, since, note in rows]
+
+
+@guarded.get("/free-access")
+def free_access_list(db: Session = Depends(get_db)) -> dict:
+    """The accounts the admin has given every mock test for nothing, newest first."""
+    return {"people": _free_access_list(db)}
+
+
+@guarded.post("/free-access")
+def free_access(body: FreeAccessBody, db: Session = Depends(get_db)) -> dict:
+    """The admin's permission: with it an account sits every mock test of every exam for
+    nothing, as many as they like, until the admin takes it away (`on: false`)."""
+    try:
+        email = clean_email(body.email)
+    except AccountError as error:
+        raise HTTPException(status_code=400, detail=str(error)) from error
+    user = db.scalar(select(User).where(User.email == email))
+    if user is None:
+        raise HTTPException(status_code=404, detail="There is no account with this email.")
+    set_free_access(db, user, body.on, body.note)
+    db.commit()
+    return {"name": user.name, "email": user.email, "on": body.on, "people": _free_access_list(db)}
 
 
 @guarded.post("/import")

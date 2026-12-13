@@ -306,7 +306,12 @@ function MemberAccount({ user }: { user: User }) {
               <dd>{terms.credits}</dd>
             </div>
           </dl>
-          {terms.pass_until && (
+          {terms.unlimited && (
+            <p className="pass pass--quiet" role="note">
+              You have free access to every mock test of every exam. Sit as many as you like: nothing is taken from your tests.
+            </p>
+          )}
+          {terms.pass_until && !terms.unlimited && (
             <p className="pass pass--quiet" role="note">
               You hold a free pass until {dayMonth(terms.pass_until - 1)}: every mock test is free for you till then.
             </p>

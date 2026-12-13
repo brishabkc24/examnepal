@@ -365,6 +365,12 @@ a.row:focus-visible { outline: 3px solid var(--color-focus); outline-offset: 2px
 .admin-card > h2 { margin-bottom: var(--space-2xs); }
 .admin-card > p { color: var(--color-muted); font-size: var(--text-sm); line-height: 1.5; overflow-wrap: anywhere; }
 .form.admin-card { max-width: 28rem; }
+.freeaccess { max-width: 40rem; margin-top: var(--space-md); }
+.freeaccess > .form { max-width: 28rem; }
+.freeaccess > .form > p { color: var(--color-muted); font-size: var(--text-sm); line-height: 1.5; }
+.freeaccess__list td:nth-child(3) { white-space: nowrap; }
+.freeaccess__email { overflow-wrap: anywhere; }
+.freeaccess__list caption { padding-bottom: var(--space-xs); color: var(--color-muted); font-size: var(--text-sm); text-align: left; }
 /* a setting with a switch: the words on the left, the switch on the right */
 .switchrow { display: flex; align-items: center; justify-content: space-between; gap: var(--space-lg); max-width: 44rem; }
 .switchrow h2 { font-size: var(--text-lg); }

@@ -217,6 +217,18 @@ class Setting(Base):
     value: Mapped[str] = mapped_column(String(200))
 
 
+class FreeAccess(Base):
+    """The admin's permission for one account to sit every mock test for nothing, as many
+    as they like, for as long as it stands. The admin gives it and takes it away on the
+    admin page (see routes_admin.py); nothing leaves the person's wallet while they hold it."""
+
+    __tablename__ = "free_access"
+
+    user_id: Mapped[int] = mapped_column(ForeignKey("users.id", ondelete="CASCADE"), primary_key=True)
+    note: Mapped[str] = mapped_column(String(200), default="")
+    created_at: Mapped[float] = mapped_column(Float, default=time.time)
+
+
 class FreePass(Base):
     """A stretch of time in which mock tests cost this person nothing. The best scorer of
     each week in each exam is given one (see board.py); `track_id` and `week_start` say

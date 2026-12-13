@@ -123,6 +123,9 @@ export type Board = {
 /** A leader as the admin sees them, with the email. */
 export type Winner = { name: string; email: string; test: string; score: number; max: number; prize?: boolean };
 
+/** An account the admin has given every mock test for nothing. */
+export type FreeAccessHolder = { name: string; email: string; since: number; note: string };
+
 /** A request for an account, where the admin approves new accounts: see backend/app/approval.py. */
 export type AccountRequest = {
   id: number;
@@ -143,6 +146,7 @@ export type Billing = {
   free_left: number;
   credits: number; // paid tests not used yet
   pass_until: number | null; // a free pass (the week's best scorer wins one): tests cost nothing until then
+  unlimited: boolean; // the admin has given this account every mock test for nothing
   price: number;
   currency: string;
   can_start: boolean;
@@ -168,7 +172,7 @@ export type AdminOverview = {
   answers: number;
   tests_taken: number;
   approval: { on: boolean; waiting: number };
-  billing: { free_used: number; paid_used: number; unused: number; granted: number; payments: number; rupees: number };
+  billing: { free_used: number; paid_used: number; unused: number; granted: number; payments: number; rupees: number; free_access: number };
   tracks: {
     slug: string;
     name: string;

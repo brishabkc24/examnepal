@@ -164,7 +164,9 @@ function Intro({ test, trackSlug, trackName }: { test: TestInfo; trackSlug: stri
         )}
         {!gate && terms && !terms.open && !running && (
           <p className="pass pass--quiet" role="note">
-            {terms.pass_until
+            {terms.unlimited
+              ? "You have free access to every mock test: this test costs you nothing."
+              : terms.pass_until
               ? `You hold a free pass until ${dayMonth(terms.pass_until - 1)}: this test costs you nothing.`
               : terms.free_left > 0
               ? `Free test ${terms.free_tests - terms.free_left + 1} of ${terms.free_tests}. Starting uses it.`

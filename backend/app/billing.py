@@ -2,7 +2,9 @@
 
 Practice is free for everyone. A mock test needs an account; each account gets a few
 tests free, and after that every test costs a fixed price. A paid test is a "credit" in
-the person's wallet: buying adds credits, starting a test uses one.
+the person's wallet: buying adds credits, starting a test uses one. Two things lift the
+price: a free pass, which runs for a time (the week's best scorer wins one), and free
+access, which the admin gives to an account and which lasts until the admin takes it away.
 
 Taking money is left to a payment gateway, which plugs in here as a `Provider`. Until
 one is registered nobody can buy, and the admin can hand out tests by hand.
@@ -29,7 +31,7 @@ from typing import Protocol
 from sqlalchemy import func, select, update
 from sqlalchemy.orm import Session
 
-from .models import FreePass, Payment, User, Wallet, WalletEntry
+from .models import FreeAccess, FreePass, Payment, User, Wallet, WalletEntry
 
 log = logging.getLogger("examapp")
 
@@ -135,9 +137,27 @@ def pass_until(db: Session, user: User, now: float | None = None) -> float | Non
     return db.scalar(select(func.max(FreePass.until)).where(FreePass.user_id == user.id, FreePass.until > now))
 
 
+def has_free_access(db: Session, user: User) -> bool:
+    """Has the admin given this account every mock test for nothing? (see FreeAccess)"""
+    return user.email is not None and db.get(FreeAccess, user.id) is not None
+
+
+def set_free_access(db: Session, user: User, on: bool, note: str = "") -> None:
+    """Gives an account free access to every mock test, or takes it away again."""
+    held = db.get(FreeAccess, user.id)
+    if on and held is None:
+        db.add(FreeAccess(user_id=user.id, note=note[:200]))
+    elif on:
+        held.note = note[:200] or held.note
+    elif held is not None:
+        db.delete(held)
+    db.flush()
+
+
 def allowance(db: Session, user: User, pricing: Pricing) -> dict:
     """What the app shows before a test: may this person start one, and on what terms."""
     account = user.email is not None
+    unlimited = has_free_access(db, user)
     free_until = pass_until(db, user) if account else None
     wallet = db.get(Wallet, user.id) if account else None
     free_left = max(0, pricing.free_tests - (wallet.free_used if wallet else 0)) if account else 0
@@ -151,7 +171,8 @@ def allowance(db: Session, user: User, pricing: Pricing) -> dict:
         "price": pricing.price,
         "currency": CURRENCY,
         "pass_until": free_until,
-        "can_start": pricing.open or (account and (free_until is not None or free_left > 0 or credits > 0)),
+        "unlimited": unlimited,  # the admin has given this account every test for nothing
+        "can_start": pricing.open or (account and (unlimited or free_until is not None or free_left > 0 or credits > 0)),
         "providers": [{"name": provider.name, "label": provider.label} for provider in pricing.providers.values()],
     }
 
@@ -164,7 +185,8 @@ def check_may_start(user: User, pricing: Pricing) -> None:
 def charge(db: Session, user: User, pricing: Pricing) -> str | None:
     """Takes one test from the wallet: a free one while they last, then a paid one.
     Returns "free" or "paid" (None when tests are open), or raises if there is none to take.
-    Someone holding a free pass is charged nothing and keeps their wallet: that returns "pass".
+    Someone with free access from the admin, or holding a free pass, is charged nothing and
+    keeps their wallet: that returns "pass".
 
     Each step is one UPDATE that only succeeds while there is something left, so two
     taps at the same moment cannot both use the last test.
@@ -172,7 +194,7 @@ def charge(db: Session, user: User, pricing: Pricing) -> str | None:
     if pricing.open:
         return None
     check_may_start(user, pricing)
-    if pass_until(db, user) is not None:
+    if has_free_access(db, user) or pass_until(db, user) is not None:
         return "pass"
     wallet_of(db, user)
     used_free = db.execute(

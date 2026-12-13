@@ -180,7 +180,7 @@ def test_without_a_gateway_nobody_can_buy_and_the_admin_gives_tests_by_hand(tmp_
         assert given.status_code == 200 and given.json()["allowance"]["credits"] == 4
         assert sit(shop, asha) == 200
         billing = shop.get("/api/admin/overview", headers=admin).json()["billing"]
-        assert billing == {"free_used": 2, "paid_used": 1, "unused": 3, "granted": 4, "payments": 0, "rupees": 0}
+        assert billing == {"free_used": 2, "paid_used": 1, "unused": 3, "granted": 4, "payments": 0, "rupees": 0, "free_access": 0}
 
 
 def test_a_price_of_nothing_opens_tests_to_everyone(tmp_path, seed_dir):
@@ -230,3 +230,36 @@ def test_a_guest_who_logs_in_uses_the_accounts_wallet(shop):
     shop.get("/api/practice", params={"track": "demo"}, headers=phone)
     token = shop.post("/api/auth/login", json={"email": "asha@example.com", "password": "a good password"}, headers=phone).json()["token"]
     assert shop.get("/api/billing", headers={"Authorization": f"Bearer {token}"}).json()["free_left"] == 1
+
+
+def test_the_admin_gives_an_account_every_test_for_nothing_and_takes_it_back(tmp_path, seed_dir):
+    """Free access: as many tests as the person likes, of every exam, and the wallet is left alone."""
+    with TestClient(shop_app(tmp_path, seed_dir)) as shop:
+        asha, guest = member(shop), as_guest(shop)
+        sit(shop, asha), sit(shop, asha)  # the two free tests
+        assert shop.post("/api/tests/demo-test/start", headers=asha).status_code == 402
+
+        admin = {"X-Admin-Token": shop.post("/api/admin/login", json={"password": ADMIN_PASSWORD}).json()["token"]}
+        body = {"email": " Asha@Example.com ", "on": True, "note": "class topper"}
+        assert shop.post("/api/admin/free-access", json=body).status_code == 401
+        assert shop.post("/api/admin/free-access", json={**body, "email": "nobody@example.com"}, headers=admin).status_code == 404
+        given = shop.post("/api/admin/free-access", json=body, headers=admin)
+        assert given.status_code == 200 and given.json()["on"] is True
+        assert [(who["email"], who["note"]) for who in given.json()["people"]] == [("asha@example.com", "class topper")]
+        assert shop.post("/api/admin/free-access", json=body, headers=admin).status_code == 200  # twice is once
+
+        terms = shop.get("/api/billing", headers=asha).json()
+        assert terms["unlimited"] is True and terms["can_start"] is True and terms["credits"] == 0
+        for _ in range(5):
+            assert sit(shop, asha) == 200
+        assert shop.get("/api/billing", headers=asha).json()["credits"] == 0  # nothing was taken or owed
+        assert shop.get("/api/billing", headers=guest).json()["unlimited"] is False
+        overview = shop.get("/api/admin/overview", headers=admin).json()["billing"]
+        assert overview["free_access"] == 1 and overview["paid_used"] == 0
+        assert len(shop.get("/api/admin/free-access", headers=admin).json()["people"]) == 1
+
+        taken = shop.post("/api/admin/free-access", json={"email": "asha@example.com", "on": False}, headers=admin)
+        assert taken.status_code == 200 and taken.json()["people"] == []
+        assert shop.get("/api/billing", headers=asha).json()["unlimited"] is False
+        assert shop.post("/api/tests/demo-test/start", headers=asha).status_code == 402
+

@@ -14,7 +14,7 @@ import { Empty, ErrorNote, Load } from "../components/States";
 import { admin, adminLogIn, adminLogOut, adminSignedIn, adminStatus, messageOf } from "../lib/api";
 import { LETTERS, dayMonth, percent, plural } from "../lib/format";
 import { useLoad, useTitle } from "../lib/hooks";
-import type { AccountRequest, AdminOverview, AdminQuestion, Winner } from "../lib/types";
+import type { AccountRequest, AdminOverview, AdminQuestion, FreeAccessHolder, Winner } from "../lib/types";
 
 type TrackInfo = AdminOverview["tracks"][number];
 const VIEWS = [
@@ -366,6 +366,7 @@ function Overview({ data }: { data: AdminOverview }) {
           </div>
         </dl>
         <GiveTests />
+        <FreeAccess />
       </section>
       {scored.length > 0 && (
         <section className="opens">
@@ -495,6 +496,96 @@ function GiveTests() {
         </button>
       </div>
     </form>
+  );
+}
+
+/** The admin's permission: an account that holds it sits every mock test of every exam for
+ *  nothing, as many as they like, until it is taken away. */
+function FreeAccess() {
+  const [round, setRound] = useState(0);
+  const list = useLoad(() => admin<{ people: FreeAccessHolder[] }>("GET", "/free-access"), [round]);
+  const [email, setEmail] = useState("");
+  const [busy, setBusy] = useState<string>();
+  const [note, setNote] = useState<{ text: string; error: boolean }>();
+
+  const set = async (who: string, on: boolean) => {
+    setBusy(on ? "give" : who);
+    setNote(undefined);
+    try {
+      const done = await admin<{ name: string; email: string }>("POST", "/free-access", { email: who, on });
+      setNote({
+        text: on
+          ? `${done.name} (${done.email}) can now sit every mock test for free, as many as they like.`
+          : `Took free access away from ${done.name} (${done.email}). Their tests cost the usual price again.`,
+        error: false,
+      });
+      if (on) setEmail("");
+    } catch (problem) {
+      setNote({ text: messageOf(problem), error: true });
+    } finally {
+      setBusy(undefined);
+      setRound((n) => n + 1);
+    }
+  };
+
+  const people = list.data?.people ?? [];
+  return (
+    <div className="admin-card freeaccess">
+      <form
+        className="form"
+        onSubmit={(event) => {
+          event.preventDefault();
+          void set(email, true);
+        }}
+        noValidate
+      >
+        <h3>Free access to every test</h3>
+        <p>An account with free access sits every mock test of every exam for nothing, as many as they like, until you take it away.</p>
+        <div className="field">
+          <label htmlFor="free-email">Their email</label>
+          <input className="input" id="free-email" type="email" inputMode="email" autoComplete="off" required value={email} onChange={(event) => setEmail(event.target.value)} />
+          <p className={note?.error ? "help help--error" : "help"} role="status">
+            {note?.text ?? ""}
+          </p>
+        </div>
+        <div>
+          <button type="submit" className="btn" disabled={!!busy || !email} aria-busy={busy === "give"}>
+            Give free access
+          </button>
+        </div>
+      </form>
+      {people.length > 0 && (
+        <div className="table-wrap freeaccess__list">
+          <table className="table">
+            <caption>{plural(people.length, "account")} with free access</caption>
+            <thead>
+              <tr>
+                <th scope="col">Name</th>
+                <th scope="col">Email</th>
+                <th scope="col">Since</th>
+                <th scope="col">
+                  <span className="visually-hidden">Take away</span>
+                </th>
+              </tr>
+            </thead>
+            <tbody>
+              {people.map((who) => (
+                <tr key={who.email}>
+                  <td className="table__main">{who.name}</td>
+                  <td className="freeaccess__email">{who.email}</td>
+                  <td>{dayMonth(who.since)}</td>
+                  <td>
+                    <button type="button" className="btn btn--quiet btn--small" disabled={!!busy} aria-busy={busy === who.email} onClick={() => void set(who.email, false)}>
+                      Take away
+                    </button>
+                  </td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      )}
+    </div>
   );
 }
 

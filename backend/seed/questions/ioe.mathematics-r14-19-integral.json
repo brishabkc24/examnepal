@@ -1,0 +1,1442 @@
+[
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which statement about the antiderivative of $\\frac{1}{x}$ is true?",
+    "options": [
+      "By the power rule, $\\int x^{-1}\\,dx = \\frac{x^{0}}{0} + C$",
+      "$\\int \\frac{dx}{x} = \\ln x + C$ for every nonzero $x$, including negative $x$",
+      "$\\int \\frac{dx}{x} = \\ln|x| + C$ on any interval that does not contain $0$",
+      "$\\int \\frac{dx}{x} = -\\frac{1}{x^2} + C$"
+    ],
+    "answer": 2,
+    "explanation": "$\\frac{d}{dx}\\ln|x| = \\frac{1}{x}$ for both $x > 0$ and $x < 0$, so $\\ln|x|$ is the antiderivative; $\\ln x$ is undefined for negative $x$ and the power rule fails for $n = -1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For a function $f$ continuous on $[-a, a]$, which statement is true?",
+    "options": [
+      "If $f$ is odd, then $\\int_{-a}^{a} f(x)\\,dx = 0$",
+      "If $f$ is even, then $\\int_{-a}^{a} f(x)\\,dx = 0$",
+      "If $f$ is odd, then $\\int_{-a}^{a} f(x)\\,dx = 2\\int_{0}^{a} f(x)\\,dx$",
+      "$\\int_{-a}^{a} f(x)\\,dx = 2\\int_{0}^{a} f(x)\\,dx$ for every continuous $f$"
+    ],
+    "answer": 0,
+    "explanation": "For odd $f$, the parts over $[-a, 0]$ and $[0, a]$ cancel, giving $0$. The doubling rule $2\\int_0^a f$ holds only for even $f$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For a function $f$ continuous on $[a, b]$, which property of definite integrals is true?",
+    "options": [
+      "$\\int_a^b f(x)g(x)\\,dx = \\int_a^b f(x)\\,dx \\cdot \\int_a^b g(x)\\,dx$ for every continuous $g$",
+      "$\\int_a^b f(x)\\,dx = \\int_a^b f(a + b - x)\\,dx$",
+      "$\\int_0^{2a} f(x)\\,dx = 2\\int_0^{a} f(x)\\,dx$ for every continuous $f$",
+      "$\\int_a^b f(x)\\,dx = \\int_b^a f(x)\\,dx$"
+    ],
+    "answer": 1,
+    "explanation": "Putting $x = a + b - t$ maps $[a, b]$ onto itself and $dx = -dt$, so the integral is unchanged. Swapping limits changes the sign, and the other two hold only in special cases."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Let $F(x) = \\int_0^{x^2} \\sin t\\,dt$. Which statement is true?",
+    "options": [
+      "$F(x) = \\cos(x^2) - 1$",
+      "$F(0) = 1$",
+      "$F'(x) = \\sin(x^2)$",
+      "$F'(x) = 2x\\sin(x^2)$"
+    ],
+    "answer": 3,
+    "explanation": "By the chain rule, $F'(x) = \\sin(x^2)\\cdot 2x$. Directly, $F(x) = 1 - \\cos(x^2)$, and $F(0) = 0$ because the limits coincide."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about standard integrals (with $a > 0$) is true?",
+    "options": [
+      "$\\int \\frac{dx}{\\sqrt{a^2 - x^2}} = \\frac{1}{a}\\sin^{-1}\\frac{x}{a} + C$",
+      "$\\int \\frac{dx}{x^2 - a^2} = \\frac{1}{2a}\\ln\\left|\\frac{x + a}{x - a}\\right| + C$",
+      "$\\int \\frac{dx}{\\sqrt{x^2 + a^2}} = \\ln\\left|x + \\sqrt{x^2 - a^2}\\right| + C$",
+      "$\\int \\frac{dx}{x^2 + a^2} = \\frac{1}{a}\\tan^{-1}\\frac{x}{a} + C$"
+    ],
+    "answer": 3,
+    "explanation": "Differentiating $\\frac{1}{a}\\tan^{-1}\\frac{x}{a}$ gives $\\frac{1}{a}\\cdot\\frac{1/a}{1 + x^2/a^2} = \\frac{1}{x^2 + a^2}$. The others carry an extra $\\frac{1}{a}$, a flipped fraction, or a wrong sign under the root."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which statement about integrals of trigonometric functions is true?",
+    "options": [
+      "$\\int \\tan x\\,dx = \\sec^2 x + C$",
+      "$\\int \\csc^2 x\\,dx = \\cot x + C$",
+      "$\\int \\sec^2 x\\,dx = \\tan x + C$",
+      "$\\int \\sin x\\,dx = \\cos x + C$"
+    ],
+    "answer": 2,
+    "explanation": "$\\frac{d}{dx}\\tan x = \\sec^2 x$. Also $\\int \\sin x\\,dx = -\\cos x + C$ and $\\int \\csc^2 x\\,dx = -\\cot x + C$; $\\sec^2 x$ is the derivative of $\\tan x$, not its integral."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about logarithmic antiderivatives of trigonometric functions is true?",
+    "options": [
+      "$\\int \\cot x\\,dx = -\\ln|\\sin x| + C$",
+      "$\\int \\csc x\\,dx = \\ln|\\csc x + \\cot x| + C$",
+      "$\\int \\sec x\\,dx = \\ln|\\sec x - \\tan x| + C$",
+      "$\\int \\tan x\\,dx = \\ln|\\sec x| + C$"
+    ],
+    "answer": 3,
+    "explanation": "$\\int \\tan x\\,dx = -\\ln|\\cos x| + C = \\ln|\\sec x| + C$. The correct forms of the others are $\\ln|\\sin x|$, $\\ln|\\sec x + \\tan x|$ and $\\ln|\\csc x - \\cot x|$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which statement about integration by parts is true?",
+    "options": [
+      "$\\int u v\\,dx = \\int u\\,dx \\cdot \\int v\\,dx$",
+      "$\\int u\\,dv = uv + \\int v\\,du$",
+      "For $\\int x\\ln x\\,dx$, the better choice is $u = x$ and $dv = \\ln x\\,dx$",
+      "$\\int u\\,dv = uv - \\int v\\,du$"
+    ],
+    "answer": 3,
+    "explanation": "The formula comes from integrating $d(uv) = u\\,dv + v\\,du$, which gives $\\int u\\,dv = uv - \\int v\\,du$. For $x\\ln x$ one takes $u = \\ln x$, since $\\ln x$ is easy to differentiate but awkward to integrate."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about integrals of the form $\\int e^x\\,[\\,f(x) + f'(x)\\,]\\,dx$ is true?",
+    "options": [
+      "$\\int e^x\\,[\\,f(x) + f'(x)\\,]\\,dx = e^x f'(x) + C$",
+      "$\\int e^x\\,[\\,f(x) + f'(x)\\,]\\,dx = e^x f(x) + C$",
+      "$\\int e^x\\left(\\frac{1}{x} - \\frac{1}{x^2}\\right)dx = \\frac{e^x}{x^2} + C$",
+      "$\\int e^x(\\sin x + \\cos x)\\,dx = e^x\\cos x + C$"
+    ],
+    "answer": 1,
+    "explanation": "$\\frac{d}{dx}[e^x f(x)] = e^x f(x) + e^x f'(x)$. With $f = \\sin x$ the answer is $e^x\\sin x + C$, and with $f = \\frac{1}{x}$ it is $\\frac{e^x}{x} + C$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Let $J = \\int_2^{5} \\frac{\\sqrt{x}}{\\sqrt{x} + \\sqrt{7 - x}}\\,dx$. Which statement is true?",
+    "options": [
+      "$J = \\frac{7}{4}$",
+      "$J = \\frac{3}{2}$",
+      "Adding $J$ to the same integral with $x$ replaced by $7 - x$ gives $0$",
+      "$J = 3$"
+    ],
+    "answer": 1,
+    "explanation": "Replacing $x$ by $2 + 5 - x = 7 - x$ gives $J = \\int_2^5\\frac{\\sqrt{7 - x}}{\\sqrt{7 - x} + \\sqrt{x}}dx$; adding the two forms gives $2J = \\int_2^5 1\\,dx = 3$, so $J = \\frac{3}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about definite integrals of $\\sin x$ and $\\cos x$ is true?",
+    "options": [
+      "$\\int_0^{2\\pi} |\\sin x|\\,dx = 0$",
+      "$\\int_0^{\\pi/2} \\cos^2 x\\,dx = \\frac{\\pi}{2}$",
+      "$\\int_0^{\\pi} \\sin x\\,dx = 0$",
+      "$\\int_0^{\\pi/2} \\sin^2 x\\,dx = \\frac{\\pi}{4}$"
+    ],
+    "answer": 3,
+    "explanation": "$\\sin^2 x = \\frac{1 - \\cos 2x}{2}$, so the integral is $\\frac{1}{2}\\cdot\\frac{\\pi}{2} = \\frac{\\pi}{4}$. In fact $\\int_0^{\\pi}\\sin x\\,dx = 2$, $\\int_0^{2\\pi}|\\sin x|\\,dx = 4$ and $\\int_0^{\\pi/2}\\cos^2 x\\,dx = \\frac{\\pi}{4}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about $\\int \\frac{dx}{x(x + 1)}$ is true?",
+    "options": [
+      "It equals $\\ln\\left|\\frac{x + 1}{x}\\right| + C$",
+      "It equals $\\ln|x| \\cdot \\ln|x + 1| + C$",
+      "It equals $\\ln\\left|\\frac{x}{x + 1}\\right| + C$",
+      "It equals $\\ln|x(x + 1)| + C$"
+    ],
+    "answer": 2,
+    "explanation": "Partial fractions give $\\frac{1}{x(x + 1)} = \\frac{1}{x} - \\frac{1}{x + 1}$, which integrates to $\\ln|x| - \\ln|x + 1| = \\ln\\left|\\frac{x}{x + 1}\\right|$, plus $C$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Let $G(x) = \\int_x^{x^2} \\frac{dt}{\\ln t}$ for $x > 1$. Which statement is true?",
+    "options": [
+      "$G'(x) = \\frac{1}{\\ln(x^2)} - \\frac{1}{\\ln x}$",
+      "$G'(x) = \\frac{x - 1}{\\ln x}$",
+      "$G$ is decreasing for $x > 1$",
+      "$G'(x) = \\frac{x + 1}{\\ln x}$"
+    ],
+    "answer": 1,
+    "explanation": "By the Leibniz rule, $G'(x) = \\frac{2x}{\\ln x^2} - \\frac{1}{\\ln x} = \\frac{x}{\\ln x} - \\frac{1}{\\ln x} = \\frac{x - 1}{\\ln x}$, which is positive for $x > 1$, so $G$ increases."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Let $I = \\int_0^1 e^{x^2}\\,dx$. Which statement is true?",
+    "options": [
+      "$I < 1$",
+      "$1 < I < e$",
+      "$I > e$",
+      "$I = \\frac{e - 1}{2}$"
+    ],
+    "answer": 1,
+    "explanation": "On $(0, 1)$ we have $1 < e^{x^2} < e$, so integrating over an interval of length 1 gives $1 < I < e$. The value $\\frac{e - 1}{2}$ is $\\int_0^1 xe^{x^2}dx$, not $I$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For a function $f$ continuous on $[0, 2a]$, which statement is true?",
+    "options": [
+      "If $f(2a - x) = -f(x)$, then $\\int_0^{2a} f(x)\\,dx = 2\\int_0^{a} f(x)\\,dx$",
+      "$\\int_0^{\\pi} \\sin^5 x\\cos x\\,dx = 2\\int_0^{\\pi/2} \\sin^5 x\\cos x\\,dx$",
+      "If $f(2a - x) = f(x)$, then $\\int_0^{2a} f(x)\\,dx = 2\\int_0^{a} f(x)\\,dx$",
+      "If $f(2a - x) = f(x)$, then $\\int_0^{2a} f(x)\\,dx = 0$"
+    ],
+    "answer": 2,
+    "explanation": "Putting $x = 2a - t$ in $\\int_a^{2a}f$ gives $\\int_0^a f(2a - t)\\,dt$, which equals $\\int_0^a f$ when $f(2a - x) = f(x)$. If instead $f(2a - x) = -f(x)$ the halves cancel, as for $\\sin^5 x\\cos x$ on $[0, \\pi]$, whose integral is $0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For a continuous function $f$ with period $T$, which statement is true?",
+    "options": [
+      "$\\int_0^{nT} f(x)\\,dx = n\\int_0^{T} f(x)\\,dx$ for every positive integer $n$",
+      "$\\int_a^{a + T} f(x)\\,dx$ changes as $a$ changes",
+      "$\\int_0^{\\pi} |\\cos x|\\,dx = 0$",
+      "$\\int_0^{2\\pi} \\sin^3 x\\,dx = 2\\int_0^{\\pi} \\sin^3 x\\,dx$"
+    ],
+    "answer": 0,
+    "explanation": "The integral over each full period is the same, so $n$ periods give $n$ times one period. $\\sin^3 x$ has period $2\\pi$, not $\\pi$ (its integral over $[0, 2\\pi]$ is $0$), and $\\int_0^{\\pi}|\\cos x|\\,dx = 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For functions $f$ and $g$ continuous on $[a, b]$ with $a < b$, which statement is true?",
+    "options": [
+      "If $\\int_a^b f(x)\\,dx = 0$, then $f(x) = 0$ for every $x$ in $[a, b]$",
+      "If $f(x) \\le g(x)$ on $[a, b]$, then $\\int_a^b f(x)\\,dx \\ge \\int_a^b g(x)\\,dx$",
+      "If $f(x) \\ge 0$ on $[a, b]$, then $\\int_a^b f(x)\\,dx \\ge 0$",
+      "$\\left|\\int_a^b f(x)\\,dx\\right| \\ge \\int_a^b |f(x)|\\,dx$"
+    ],
+    "answer": 2,
+    "explanation": "A non-negative integrand over an interval traversed left to right gives a non-negative integral. An integral can vanish by cancellation, the inequality between $f$ and $g$ is kept (not reversed), and $\\left|\\int f\\right| \\le \\int |f|$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In evaluating $\\int_0^{2} x\\sqrt{x^2 + 5}\\,dx$ by the substitution $u = x^2 + 5$, which statement is true?",
+    "options": [
+      "The integral becomes $\\frac{1}{2}\\int_5^{9}\\sqrt{u}\\,du$",
+      "The limits stay $0$ and $2$ after the substitution",
+      "The substitution gives $dx = 2x\\,du$",
+      "The integral becomes $2\\int_5^{9}\\sqrt{u}\\,du$"
+    ],
+    "answer": 0,
+    "explanation": "$du = 2x\\,dx$, so $x\\,dx = \\frac{1}{2}du$, and the limits become $u = 5$ and $u = 9$, giving $\\frac{1}{2}\\int_5^9 \\sqrt{u}\\,du$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which statement about integrals of the form $\\int \\frac{f'(x)}{f(x)}\\,dx$ is true?",
+    "options": [
+      "$\\int \\frac{\\cos x}{\\sin x}\\,dx = \\ln|\\cos x| + C$",
+      "$\\int \\frac{f'(x)}{f(x)}\\,dx = \\ln|f(x)| + C$",
+      "$\\int \\frac{f'(x)}{f(x)}\\,dx = \\frac{1}{f(x)} + C$",
+      "$\\int \\frac{2x}{x^2 + 1}\\,dx = \\tan^{-1}x + C$"
+    ],
+    "answer": 1,
+    "explanation": "Putting $u = f(x)$ turns the integral into $\\int \\frac{du}{u} = \\ln|u| + C$. So $\\int\\frac{2x}{x^2 + 1}dx = \\ln(x^2 + 1) + C$ and $\\int\\cot x\\,dx = \\ln|\\sin x| + C$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about integrals of the form $\\int \\frac{f'(x)}{\\sqrt{f(x)}}\\,dx$ is true?",
+    "options": [
+      "$\\int \\frac{dx}{\\sqrt{x + 1}} = \\sqrt{x + 1} + C$",
+      "$\\int \\frac{f'(x)}{\\sqrt{f(x)}}\\,dx = \\frac{1}{2}\\sqrt{f(x)} + C$",
+      "$\\int \\frac{\\sec^2 x}{\\sqrt{\\tan x}}\\,dx = \\ln\\sqrt{\\tan x} + C$",
+      "$\\int \\frac{f'(x)}{\\sqrt{f(x)}}\\,dx = 2\\sqrt{f(x)} + C$"
+    ],
+    "answer": 3,
+    "explanation": "With $u = f(x)$ the integral is $\\int u^{-1/2}\\,du = 2u^{1/2} + C$. Hence $\\int\\frac{dx}{\\sqrt{x + 1}} = 2\\sqrt{x + 1} + C$ and the last one is $2\\sqrt{\\tan x} + C$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Let $I_n = \\int_0^{\\pi/4} \\tan^n x\\,dx$ for whole numbers $n$. Which statement is true?",
+    "options": [
+      "$I_n + I_{n-2} = \\frac{1}{n}$ for $n \\ge 2$",
+      "$I_n - I_{n-2} = \\frac{1}{n - 1}$ for $n \\ge 2$",
+      "$I_n$ increases as $n$ increases",
+      "$I_n + I_{n-2} = \\frac{1}{n - 1}$ for $n \\ge 2$"
+    ],
+    "answer": 3,
+    "explanation": "$I_n + I_{n-2} = \\int_0^{\\pi/4}\\tan^{n-2}x\\sec^2 x\\,dx = \\left[\\frac{\\tan^{n-1}x}{n - 1}\\right]_0^{\\pi/4} = \\frac{1}{n - 1}$. Since $0 \\le \\tan x \\le 1$ on the interval, $I_n$ decreases with $n$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about improper integrals is true?",
+    "options": [
+      "$\\int_0^{\\infty} e^{-ax}\\,dx = \\frac{1}{a}$ for every $a > 0$",
+      "$\\int_1^{\\infty} \\frac{dx}{x^2}$ diverges",
+      "$\\int_0^{\\infty} e^{-ax}\\,dx$ diverges for every $a > 0$",
+      "$\\int_1^{\\infty} \\frac{dx}{x}$ converges to $1$"
+    ],
+    "answer": 0,
+    "explanation": "$\\int_0^{N} e^{-ax}dx = \\frac{1 - e^{-aN}}{a} \\to \\frac{1}{a}$ as $N \\to \\infty$. Also $\\int_1^\\infty\\frac{dx}{x}$ diverges (it behaves like $\\ln N$) and $\\int_1^\\infty\\frac{dx}{x^2} = 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Which statement about integrals with an unbounded integrand or an infinite range is true?",
+    "options": [
+      "$\\int_0^{1} \\frac{dx}{x}$ converges",
+      "$\\int_{-1}^{1} \\frac{dx}{x^2} = -2$",
+      "$\\int_0^{1} \\frac{dx}{\\sqrt{x}} = 2$",
+      "$\\int_1^{\\infty} \\frac{dx}{\\sqrt{x}} = 2$"
+    ],
+    "answer": 2,
+    "explanation": "$\\int_\\epsilon^1 x^{-1/2}dx = 2 - 2\\sqrt{\\epsilon} \\to 2$. The value $-2$ comes from wrongly applying the fundamental theorem across the blow-up at $x = 0$ (that integral diverges), and the other two also diverge."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which statement about antiderivatives on an interval is true?",
+    "options": [
+      "$\\sin^2 x$ and $-\\cos^2 x$ cannot both be antiderivatives of $\\sin 2x$",
+      "$\\int f(x)g(x)\\,dx = f(x)\\int g(x)\\,dx$ for all $f$ and $g$",
+      "Every continuous function has exactly one antiderivative",
+      "Two antiderivatives of the same function differ by a constant"
+    ],
+    "answer": 3,
+    "explanation": "If $F' = G' = f$, then $(F - G)' = 0$ on the interval, so $F - G$ is constant. For example $\\sin^2 x - (-\\cos^2 x) = 1$, and both have derivative $\\sin 2x$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about integrals of $\\sin^2 x$, $\\cos^2 x$ and $\\sin x\\cos x$ is true?",
+    "options": [
+      "$\\int \\sin^2 x\\,dx = \\frac{\\sin^3 x}{3} + C$",
+      "$\\int \\cos^2 x\\,dx = \\frac{x}{2} - \\frac{\\sin 2x}{4} + C$",
+      "$\\int \\sin x\\cos x\\,dx = -\\frac{\\cos 2x}{2} + C$",
+      "$\\int \\sin^2 x\\,dx = \\frac{x}{2} - \\frac{\\sin 2x}{4} + C$"
+    ],
+    "answer": 3,
+    "explanation": "$\\sin^2 x = \\frac{1 - \\cos 2x}{2}$ integrates to $\\frac{x}{2} - \\frac{\\sin 2x}{4}$. For $\\cos^2 x$ the sign is $+$, and $\\int\\sin x\\cos x\\,dx = -\\frac{\\cos 2x}{4} + C$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which statement about definite integrals from $0$ to $1$ is true?",
+    "options": [
+      "$\\int_0^{1} \\frac{dx}{1 + x} = 1$",
+      "$\\int_0^{1} \\frac{dx}{\\sqrt{1 - x^2}} = \\frac{\\pi}{4}$",
+      "$\\int_0^{1} \\frac{2x}{1 + x^2}\\,dx = 1$",
+      "$\\int_0^{1} \\frac{dx}{1 + x^2} = \\frac{\\pi}{4}$"
+    ],
+    "answer": 3,
+    "explanation": "$\\left[\\tan^{-1}x\\right]_0^1 = \\frac{\\pi}{4}$. The others are $\\left[\\sin^{-1}x\\right]_0^1 = \\frac{\\pi}{2}$, $\\ln 2$ and $\\ln 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Which statement about integrals involving $|x|$ or the greatest integer function $[x]$ is true?",
+    "options": [
+      "$\\int_{-2}^{3} |x|\\,dx = \\frac{13}{2}$",
+      "$\\int_0^{2} [x]\\,dx = 2$",
+      "$\\int_{-2}^{3} x\\,dx = \\frac{13}{2}$",
+      "$\\int_{-1}^{2} x|x|\\,dx = 3$"
+    ],
+    "answer": 0,
+    "explanation": "$\\int_{-2}^{3}|x|\\,dx = 2 + \\frac{9}{2} = \\frac{13}{2}$ (two triangles). In fact $\\int_{-1}^{2}x|x|\\,dx = -\\frac{1}{3} + \\frac{8}{3} = \\frac{7}{3}$, $\\int_0^2[x]\\,dx = 0 + 1 = 1$ and $\\int_{-2}^{3}x\\,dx = \\frac{5}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about integrals over intervals symmetric about $0$ is true?",
+    "options": [
+      "$\\int_{-1}^{1} e^{x}\\,dx = 0$",
+      "$\\int_{-1}^{1} x^2\\sin x\\,dx = \\frac{2}{3}$",
+      "$\\int_{-1}^{1} (x^3 + x\\cos x + 2)\\,dx = 4$",
+      "$\\int_{-\\pi}^{\\pi} \\sin^2 x\\,dx = 0$"
+    ],
+    "answer": 2,
+    "explanation": "$x^3$ and $x\\cos x$ are odd and integrate to $0$, leaving $\\int_{-1}^1 2\\,dx = 4$. $\\sin^2 x$ is even (integral $\\pi$), $x^2\\sin x$ is odd (integral $0$) and $e^x$ is neither (integral $e - \\frac{1}{e}$)."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Which statement about $\\int_0^{\\pi/2} \\ln(\\sin x)\\,dx$ and related integrals is true?",
+    "options": [
+      "$\\int_0^{\\pi/2} \\ln(\\sin x)\\,dx = -\\frac{\\pi}{2}\\ln 2$",
+      "$\\int_0^{\\pi/2} \\ln(\\sin x)\\,dx$ diverges because $\\ln(\\sin x) \\to -\\infty$ as $x \\to 0$",
+      "$\\int_0^{\\pi/2} \\ln(\\tan x)\\,dx = -\\frac{\\pi}{2}\\ln 2$",
+      "$\\int_0^{\\pi/2} \\ln(\\sin x)\\,dx = \\frac{\\pi}{2}\\ln 2$"
+    ],
+    "answer": 0,
+    "explanation": "The standard result is $-\\frac{\\pi}{2}\\ln 2$ (negative, since $\\ln\\sin x < 0$); the blow-up at $0$ is integrable. $\\int_0^{\\pi/2}\\ln\\tan x\\,dx = 0$ because $x \\to \\frac{\\pi}{2} - x$ changes its sign."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about limits of sums as definite integrals is true?",
+    "options": [
+      "$\\lim_{n\\to\\infty} \\frac{1}{n}\\sum_{r=1}^{n} \\frac{r}{n} = \\int_0^1 x^2\\,dx$",
+      "$\\lim_{n\\to\\infty} \\frac{1}{n}\\sum_{r=1}^{n} \\left(\\frac{r}{n}\\right)^2 = \\frac{1}{2}$",
+      "$\\lim_{n\\to\\infty} \\frac{1}{n}\\sum_{r=1}^{n} \\frac{r}{n} = \\frac{1}{2}$",
+      "$\\lim_{n\\to\\infty} \\sum_{r=1}^{n} \\frac{1}{n + r} = 1$"
+    ],
+    "answer": 2,
+    "explanation": "The sum is a Riemann sum for $\\int_0^1 x\\,dx = \\frac{1}{2}$. The second limit is $\\int_0^1 x^2dx = \\frac{1}{3}$ and the third is $\\int_0^1\\frac{dx}{1 + x} = \\ln 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Which statement about the limits of these sums is true?",
+    "options": [
+      "$\\lim_{n\\to\\infty} \\sum_{r=1}^{n} \\frac{n}{n^2 + r^2} = \\frac{\\pi}{2}$",
+      "$\\lim_{n\\to\\infty} \\sum_{r=1}^{n} \\frac{n}{n^2 + r^2} = \\frac{\\pi}{4}$",
+      "$\\lim_{n\\to\\infty} \\sum_{r=1}^{n} \\frac{r}{n^2 + r^2} = \\frac{\\pi}{4}$",
+      "$\\lim_{n\\to\\infty} \\sum_{r=1}^{2n} \\frac{1}{n + r} = \\ln 2$"
+    ],
+    "answer": 1,
+    "explanation": "$\\frac{n}{n^2 + r^2} = \\frac{1}{n}\\cdot\\frac{1}{1 + (r/n)^2}$, so the limit is $\\int_0^1\\frac{dx}{1 + x^2} = \\frac{\\pi}{4}$. The third is $\\int_0^1\\frac{x\\,dx}{1 + x^2} = \\frac{1}{2}\\ln 2$ and the fourth is $\\int_0^2\\frac{dx}{1 + x} = \\ln 3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about inverse-trigonometric antiderivatives is true?",
+    "options": [
+      "$\\cos^{-1}x + C$ is also correct for $\\int \\frac{dx}{\\sqrt{1 - x^2}}$",
+      "Both $\\sin^{-1}x + C$ and $-\\cos^{-1}x + C$ are correct for $\\int \\frac{dx}{\\sqrt{1 - x^2}}$",
+      "$\\int \\frac{dx}{\\sqrt{4 - x^2}} = \\sin^{-1}\\frac{x}{4} + C$",
+      "$\\int \\frac{dx}{1 + x^2} = \\cot^{-1}x + C$"
+    ],
+    "answer": 1,
+    "explanation": "$\\sin^{-1}x + \\cos^{-1}x = \\frac{\\pi}{2}$, so $\\sin^{-1}x$ and $-\\cos^{-1}x$ differ by a constant and share the derivative $\\frac{1}{\\sqrt{1 - x^2}}$. The derivative of $\\cot^{-1}x$ is $-\\frac{1}{1 + x^2}$, and the last should be $\\sin^{-1}\\frac{x}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about trigonometric substitutions (with $a > 0$) is true?",
+    "options": [
+      "For $\\sqrt{a^2 - x^2}$, putting $x = a\\sin\\theta$ turns it into $a\\cos\\theta$ (for $-\\frac{\\pi}{2} \\le \\theta \\le \\frac{\\pi}{2}$)",
+      "For $\\sqrt{x^2 - a^2}$, putting $x = a\\tan\\theta$ turns it into $a\\sec\\theta$",
+      "Under $x = a\\sin\\theta$, $dx = -a\\cos\\theta\\,d\\theta$",
+      "For $\\sqrt{x^2 + a^2}$, the natural substitution is $x = a\\sec\\theta$"
+    ],
+    "answer": 0,
+    "explanation": "$a^2 - a^2\\sin^2\\theta = a^2\\cos^2\\theta$, and $\\cos\\theta \\ge 0$ on that range. For $x^2 + a^2$ one uses $x = a\\tan\\theta$, for $x^2 - a^2$ one uses $x = a\\sec\\theta$, and $dx = a\\cos\\theta\\,d\\theta$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Which statement about integrals of $\\frac{1}{1 \\pm \\cos x}$ and $\\frac{1}{1 + \\sin x}$ is true?",
+    "options": [
+      "$\\int \\frac{dx}{1 - \\cos x} = \\cot\\frac{x}{2} + C$",
+      "$\\int \\frac{dx}{1 + \\cos x} = \\ln|1 + \\cos x| + C$",
+      "$\\int \\frac{dx}{1 + \\cos x} = \\tan\\frac{x}{2} + C$",
+      "$\\int \\frac{dx}{1 + \\sin x} = \\tan x + \\sec x + C$"
+    ],
+    "answer": 2,
+    "explanation": "$1 + \\cos x = 2\\cos^2\\frac{x}{2}$, so the integrand is $\\frac{1}{2}\\sec^2\\frac{x}{2}$, which integrates to $\\tan\\frac{x}{2}$. The second is $-\\cot\\frac{x}{2} + C$ and the third is $\\tan x - \\sec x + C$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Using $\\int_0^a f(x)\\,dx = \\int_0^a f(a - x)\\,dx$, which statement is true?",
+    "options": [
+      "$\\int_0^{1} x(1 - x)^9\\,dx = \\int_0^{1} x^9(1 - x)\\,dx$",
+      "$\\int_0^{2} (2 - x)^3\\,dx = -\\int_0^{2} x^3\\,dx$",
+      "$\\int_0^{\\pi} \\cos^3 x\\,dx = 2\\int_0^{\\pi/2} \\cos^3 x\\,dx$",
+      "$\\int_0^{1} x(1 - x)^9\\,dx = \\frac{1}{10}$"
+    ],
+    "answer": 0,
+    "explanation": "Replacing $x$ by $1 - x$ turns $x(1 - x)^9$ into $(1 - x)x^9$, and both equal $\\frac{1}{10} - \\frac{1}{11} = \\frac{1}{110}$. Since $\\cos^3(\\pi - x) = -\\cos^3 x$, $\\int_0^\\pi\\cos^3 x\\,dx = 0$, and $\\int_0^2(2 - x)^3dx = +4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which statement about integrals of exponential functions (with $a > 0$, $a \\ne 1$) is true?",
+    "options": [
+      "$\\int e^{3x}\\,dx = 3e^{3x} + C$",
+      "$\\int a^x\\,dx = \\frac{a^{x+1}}{x + 1} + C$",
+      "$\\int a^x\\,dx = a^x\\ln a + C$",
+      "$\\int a^x\\,dx = \\frac{a^x}{\\ln a} + C$"
+    ],
+    "answer": 3,
+    "explanation": "$\\frac{d}{dx}a^x = a^x\\ln a$, so $\\frac{a^x}{\\ln a}$ is an antiderivative. The power rule does not apply to $a^x$, and $\\int e^{3x}dx = \\frac{1}{3}e^{3x} + C$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Which statement about $\\int e^x\\sin x\\,dx$ and $\\int e^x\\cos x\\,dx$ is true?",
+    "options": [
+      "$\\int e^x\\sin x\\,dx = e^x(\\sin x - \\cos x) + C$",
+      "$\\int e^x\\cos x\\,dx = \\frac{e^x}{2}(\\cos x - \\sin x) + C$",
+      "$\\int e^x\\sin x\\,dx = \\frac{e^x}{2}(\\sin x + \\cos x) + C$",
+      "$\\int e^x\\sin x\\,dx = \\frac{e^x}{2}(\\sin x - \\cos x) + C$"
+    ],
+    "answer": 3,
+    "explanation": "Parts twice gives $I = e^x\\sin x - e^x\\cos x - I$, so $I = \\frac{e^x}{2}(\\sin x - \\cos x) + C$. Similarly $\\int e^x\\cos x\\,dx = \\frac{e^x}{2}(\\sin x + \\cos x) + C$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Which statement about integrals of the form $\\int_{-a}^{a} \\frac{g(x)}{1 + e^{x}}\\,dx$ is true?",
+    "options": [
+      "$\\int_{-1}^{1} \\frac{dx}{1 + e^{x}} = 2$",
+      "$\\int_{-1}^{1} \\frac{x^2}{1 + e^{x}}\\,dx = \\frac{2}{3}$",
+      "$\\int_{-1}^{1} \\frac{x^2}{1 + e^{x}}\\,dx = \\frac{1}{3}$",
+      "$\\int_{-1}^{1} \\frac{x^2}{1 + e^{x}}\\,dx = 0$ because the integrand is odd"
+    ],
+    "answer": 2,
+    "explanation": "Adding the integral to itself with $x \\to -x$ gives $\\int_{-1}^1 x^2\\left(\\frac{1}{1 + e^x} + \\frac{e^x}{1 + e^x}\\right)dx = \\frac{2}{3}$, so the integral is $\\frac{1}{3}$. The same trick gives $\\int_{-1}^1\\frac{dx}{1 + e^x} = 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which statement about integrals involving $\\ln x$ is true?",
+    "options": [
+      "$\\int \\ln x\\,dx = \\frac{1}{x} + C$",
+      "$\\int \\frac{\\ln x}{x}\\,dx = \\ln(\\ln x) + C$",
+      "$\\int \\ln x\\,dx = x\\ln x - x + C$",
+      "$\\int \\ln x\\,dx = \\frac{(\\ln x)^2}{2} + C$"
+    ],
+    "answer": 2,
+    "explanation": "By parts with $u = \\ln x$, $dv = dx$: $x\\ln x - \\int x\\cdot\\frac{1}{x}dx = x\\ln x - x + C$. Also $\\int\\frac{\\ln x}{x}dx = \\frac{(\\ln x)^2}{2} + C$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which statement about the definite integral $\\int_a^b f(x)\\,dx$ is true?",
+    "options": [
+      "$\\int_a^b f(x)\\,dx = \\int_a^b f(t)\\,dt$, since the variable of integration is a dummy",
+      "$\\int_a^b f(x)\\,dx + \\int_b^c f(x)\\,dx = \\int_a^c f(x)\\,dx$ holds only when $a < b < c$",
+      "$\\frac{d}{dx}\\int_a^b f(t)\\,dt = f(x)$ when $a$ and $b$ are constants",
+      "$\\int_a^a f(x)\\,dx = f(a)$"
+    ],
+    "answer": 0,
+    "explanation": "A definite integral is a number fixed by $f$, $a$ and $b$, so renaming the variable changes nothing. With constant limits its derivative is $0$, $\\int_a^a f = 0$, and the additivity rule holds for any order of $a$, $b$, $c$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which statement about the area between $y = \\sin x$ and the x-axis for $0 \\le x \\le 2\\pi$ is true?",
+    "options": [
+      "The area is $\\int_0^{2\\pi}\\sin x\\,dx = 0$",
+      "The area is $2\\pi$",
+      "The area is $4$",
+      "The area is $2$"
+    ],
+    "answer": 2,
+    "explanation": "The curve is above the axis on $[0, \\pi]$ and below on $[\\pi, 2\\pi]$, each part enclosing area $2$. Adding the absolute values gives $4$; the signed integral $0$ is not an area."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "If $f(x) \\ge g(x)$ on $[a, b]$ for continuous $f$ and $g$, which statement about the area of the region between the two curves from $x = a$ to $x = b$ is true?",
+    "options": [
+      "It equals $\\int_a^b [\\,f(x) - g(x)\\,]\\,dx$",
+      "It equals $\\int_a^b [\\,f(x) + g(x)\\,]\\,dx$",
+      "It equals $\\int_a^b f(x)\\,dx \\cdot \\int_a^b g(x)\\,dx$",
+      "It equals $\\int_a^b [\\,g(x) - f(x)\\,]\\,dx$"
+    ],
+    "answer": 0,
+    "explanation": "At each $x$ the vertical strip runs from $g(x)$ up to $f(x)$, with height $f(x) - g(x) \\ge 0$; summing the strips gives $\\int_a^b(f - g)\\,dx$. The reversed order gives a negative number."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about the region enclosed by $y = x^2$ and $y = 3x$ is true?",
+    "options": [
+      "Its area is $\\int_0^3 x^2\\,dx = 9$",
+      "It lies between $x = -3$ and $x = 3$",
+      "It lies between $x = 0$ and $x = 3$ and its area is $\\frac{9}{2}$",
+      "Its area is $\\int_0^3 (x^2 - 3x)\\,dx = -\\frac{9}{2}$"
+    ],
+    "answer": 2,
+    "explanation": "$x^2 = 3x$ gives $x = 0$ and $x = 3$, and the line is above the parabola there. Area $= \\int_0^3(3x - x^2)\\,dx = \\frac{27}{2} - 9 = \\frac{9}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about finding the area of the circle $x^2 + y^2 = a^2$ by integration is true?",
+    "options": [
+      "$\\int_0^{a}\\sqrt{a^2 - x^2}\\,dx = \\frac{\\pi a}{4}$",
+      "$2\\int_0^{a}\\sqrt{a^2 - x^2}\\,dx = \\pi a^2$",
+      "$4\\int_0^{a}\\sqrt{a^2 - x^2}\\,dx = \\pi a^2$",
+      "$\\int_{-a}^{a}\\sqrt{a^2 - x^2}\\,dx = \\pi a^2$"
+    ],
+    "answer": 2,
+    "explanation": "$\\int_0^a\\sqrt{a^2 - x^2}\\,dx$ is the quarter-circle area $\\frac{\\pi a^2}{4}$, so four copies give $\\pi a^2$. The integral from $-a$ to $a$ gives only the upper half, $\\frac{\\pi a^2}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about the region enclosed by the ellipse $\\frac{x^2}{9} + \\frac{y^2}{4} = 1$ is true?",
+    "options": [
+      "Its area is $6\\pi$",
+      "Its area is $\\pi\\cdot 9\\cdot 4 = 36\\pi$",
+      "Its area is $\\pi(9 + 4) = 13\\pi$",
+      "The part in the first quadrant has area $3\\pi$"
+    ],
+    "answer": 0,
+    "explanation": "An ellipse with semi-axes $a$ and $b$ has area $\\pi ab$; here $a = 3$, $b = 2$, so $6\\pi$. The first-quadrant part is a quarter of that, $\\frac{3\\pi}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about the region bounded by $x = y^2$, the y-axis, and the lines $y = 0$ and $y = 2$ is true?",
+    "options": [
+      "Its area is $\\int_0^{2}\\sqrt{y}\\,dy$",
+      "Its area is $\\frac{4}{3}$",
+      "Its area is $\\int_0^{4}\\sqrt{x}\\,dx = \\frac{16}{3}$",
+      "Its area is $\\int_0^{2} y^2\\,dy = \\frac{8}{3}$"
+    ],
+    "answer": 3,
+    "explanation": "Horizontal strips run from the y-axis ($x = 0$) to the curve $x = y^2$, so the area is $\\int_0^2 y^2\\,dy = \\frac{8}{3}$. The integral $\\int_0^4\\sqrt{x}\\,dx$ measures the region on the other side of the curve."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The parabola $y^2 = 8x$ and the vertical line $x = 2$ enclose a region. Which statement is true?",
+    "options": [
+      "Its area is $\\frac{32}{3}$",
+      "The line meets the parabola at $(2, 2)$ and $(2, -2)$",
+      "Its area is $\\int_0^{2}\\sqrt{8x}\\,dx = \\frac{16}{3}$",
+      "Its area is $\\int_0^{2} 8x\\,dx = 16$"
+    ],
+    "answer": 0,
+    "explanation": "The line meets the parabola at $(2, \\pm 4)$. The region is symmetric about the x-axis, so its area is $2\\int_0^2\\sqrt{8x}\\,dx = 2\\cdot\\frac{16}{3} = \\frac{32}{3}$; the single integral covers only the upper half."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Which statement about the region between $y = \\sin x$ and $y = \\cos x$ for $0 \\le x \\le \\frac{\\pi}{2}$ is true?",
+    "options": [
+      "Its area is $\\int_0^{\\pi/2}(\\cos x - \\sin x)\\,dx = 0$",
+      "Its area is $\\sqrt{2} - 1$",
+      "The two curves cross at $x = \\frac{\\pi}{3}$",
+      "Its area is $2(\\sqrt{2} - 1)$"
+    ],
+    "answer": 3,
+    "explanation": "They cross at $x = \\frac{\\pi}{4}$. Each side gives $\\sqrt{2} - 1$: $\\int_0^{\\pi/4}(\\cos x - \\sin x)\\,dx = \\sqrt{2} - 1$ and the same by symmetry on $\\left[\\frac{\\pi}{4}, \\frac{\\pi}{2}\\right]$, total $2(\\sqrt{2} - 1)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which statement about definite integrals and areas is true?",
+    "options": [
+      "The area between $y = f(x)$ and the x-axis over $[a, b]$ equals $\\left|\\int_a^b f(x)\\,dx\\right|$ for every continuous $f$",
+      "Even when $\\int_a^b f(x)\\,dx = 0$, the area between $y = f(x)$ and the x-axis over $[a, b]$ can be positive",
+      "If $f(x) < 0$ on $[a, b]$, the area between the curve and the x-axis is $\\int_a^b f(x)\\,dx$",
+      "A definite integral always equals the geometric area under the curve"
+    ],
+    "answer": 1,
+    "explanation": "Parts above and below the axis cancel in the integral but add in the area, as with $\\sin x$ on $[0, 2\\pi]$. The area is $\\int_a^b|f(x)|\\,dx$, which for negative $f$ is $-\\int_a^b f$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about areas under exponential and reciprocal curves is true?",
+    "options": [
+      "The area under $y = e^x$ from $x = 0$ to $x = 1$ is $e$",
+      "The area under $y = e^x$ from $x = 0$ to $x = 1$ is $e - 1$",
+      "The area under $y = e^{-x}$ for $x \\ge 0$ is infinite",
+      "The area under $y = \\frac{1}{x}$ from $x = 1$ to $x = e$ is $e - 1$"
+    ],
+    "answer": 1,
+    "explanation": "$\\int_0^1 e^x\\,dx = e - e^0 = e - 1$. The area under $\\frac{1}{x}$ from $1$ to $e$ is $\\ln e = 1$, and $\\int_0^\\infty e^{-x}\\,dx = 1$ is finite."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Which statement about the region enclosed by $y = x^3$ and $y = x$ is true?",
+    "options": [
+      "The total enclosed area is $\\frac{1}{2}$",
+      "The curves meet only at $x = 0$ and $x = 1$",
+      "The total enclosed area is $\\frac{1}{4}$",
+      "The total enclosed area is $\\int_{-1}^{1}(x - x^3)\\,dx = 0$"
+    ],
+    "answer": 0,
+    "explanation": "They meet at $x = -1, 0, 1$, forming two loops. Each loop has area $\\int_0^1(x - x^3)\\,dx = \\frac{1}{4}$, so the total is $\\frac{1}{2}$; the signed integral over $[-1, 1]$ cancels to $0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about the region $|x| + |y| \\le a$ (with $a > 0$) is true?",
+    "options": [
+      "Its area is $4a^2$",
+      "Its area is $4a$",
+      "Its area is $a^2$",
+      "Its area is $2a^2$"
+    ],
+    "answer": 3,
+    "explanation": "The region is a square with vertices $(\\pm a, 0)$ and $(0, \\pm a)$; its diagonals have length $2a$, so the area is $\\frac{1}{2}(2a)(2a) = 2a^2$ (four triangles of area $\\frac{a^2}{2}$)."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Which statement about the region enclosed by the parabolas $y^2 = 2x$ and $x^2 = 2y$ is true?",
+    "options": [
+      "The parabolas meet at $(0, 0)$ and $(4, 4)$",
+      "Its area is $\\int_0^{2}\\left(\\frac{x^2}{2} - \\sqrt{2x}\\right)dx$",
+      "Its area is $\\frac{8}{3}$",
+      "Its area is $\\frac{4}{3}$"
+    ],
+    "answer": 3,
+    "explanation": "They meet at $(0, 0)$ and $(2, 2)$, with $\\sqrt{2x}$ above $\\frac{x^2}{2}$. Area $= \\int_0^2\\left(\\sqrt{2x} - \\frac{x^2}{2}\\right)dx = \\frac{8}{3} - \\frac{4}{3} = \\frac{4}{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about areas under the hyperbola $y = \\frac{1}{x}$ is true?",
+    "options": [
+      "The area from $x = 1$ to $x = e^2$ is $e^2 - 1$",
+      "The area from $x = 1$ to $x = e^2$ is $2$",
+      "The area from $x = 2$ to $x = 4$ is less than the area from $x = 1$ to $x = 2$",
+      "The area from $x = 1$ onwards (to infinity) is finite"
+    ],
+    "answer": 1,
+    "explanation": "$\\int_1^{e^2}\\frac{dx}{x} = \\ln e^2 = 2$. The area to infinity grows like $\\ln N$ without bound, and the areas over $[1, 2]$ and $[2, 4]$ are both $\\ln 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about the area between $y = |x - 1|$ and the x-axis from $x = 0$ to $x = 3$ is true?",
+    "options": [
+      "It equals $\\frac{5}{2}$",
+      "It is made of two triangles of equal area",
+      "It equals $\\int_0^{3}(1 - x)\\,dx$",
+      "It equals $\\int_0^{3}(x - 1)\\,dx = \\frac{3}{2}$"
+    ],
+    "answer": 0,
+    "explanation": "The graph forms two triangles: one over $[0, 1]$ with area $\\frac{1}{2}$ and one over $[1, 3]$ with area $2$, total $\\frac{5}{2}$. Dropping the absolute value lets part of the area cancel."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which statement about the region enclosed by $y = 4 - x^2$ and the x-axis is true?",
+    "options": [
+      "Its area is $8$",
+      "Its area is $\\int_0^{2}(4 - x^2)\\,dx = \\frac{16}{3}$",
+      "Its area is $\\frac{32}{3}$",
+      "The parabola meets the x-axis at $x = \\pm 4$"
+    ],
+    "answer": 2,
+    "explanation": "The curve meets the axis at $x = \\pm 2$. Area $= \\int_{-2}^{2}(4 - x^2)\\,dx = 16 - \\frac{16}{3} = \\frac{32}{3}$; the integral from $0$ to $2$ is only the right half."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about the region bounded by $y = \\ln x$, the x-axis and the line $x = e$ is true?",
+    "options": [
+      "Its area is $e - 1$",
+      "Its area is $\\frac{1}{e}$",
+      "Its area is $\\int_0^{e}\\ln x\\,dx$",
+      "Its area is $1$"
+    ],
+    "answer": 3,
+    "explanation": "$\\ln x$ meets the axis at $x = 1$, so the area is $\\int_1^e\\ln x\\,dx = [x\\ln x - x]_1^e = 0 - (-1) = 1$. Starting at $0$ adds the part below the axis, and the integral from $0$ to $e$ is $0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about areas under arches of sine and cosine curves is true?",
+    "options": [
+      "The area under one arch of $y = 3\\sin x$, from $0$ to $\\pi$, is $3$",
+      "The area under one arch of $y = \\cos x$, from $-\\frac{\\pi}{2}$ to $\\frac{\\pi}{2}$, is $\\pi$",
+      "The area under one arch of $y = \\sin 2x$, from $0$ to $\\frac{\\pi}{2}$, is $2$",
+      "The area under one arch of $y = \\cos x$, from $-\\frac{\\pi}{2}$ to $\\frac{\\pi}{2}$, is $2$"
+    ],
+    "answer": 3,
+    "explanation": "$\\int_{-\\pi/2}^{\\pi/2}\\cos x\\,dx = 1 - (-1) = 2$. An arch of $\\sin 2x$ is half as wide, area $1$, and $3\\sin x$ triples the area to $6$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The area under $y = f(x)$ from $x = 0$ to $x = 1$ is $A$, where $f(x) \\ge 0$. Which statement is true?",
+    "options": [
+      "The area under $y = f(2x)$ from $x = 0$ to $x = \\frac{1}{2}$ is $\\frac{A}{2}$",
+      "The area under $y = f(x) + 1$ from $x = 0$ to $x = 1$ is $2A$",
+      "The area under $y = f(2x)$ from $x = 0$ to $x = \\frac{1}{2}$ is $2A$",
+      "The area under $y = 2f(x)$ from $x = 0$ to $x = 1$ is $A + 2$"
+    ],
+    "answer": 0,
+    "explanation": "With $u = 2x$, $\\int_0^{1/2}f(2x)\\,dx = \\frac{1}{2}\\int_0^1 f(u)\\,du = \\frac{A}{2}$: squeezing the graph sideways halves the area. Doubling $f$ gives $2A$, and adding $1$ gives $A + 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For $a > 0$, which statement comparing an area under a curve with a rectangle is true?",
+    "options": [
+      "The area under $y = x^3$ from $0$ to $a$ is one third of the rectangle with sides $a$ and $a^3$",
+      "The area under $y = x^2$ from $0$ to $a$ is two thirds of the rectangle with sides $a$ and $a^2$",
+      "The area under $y = x^2$ from $0$ to $a$ is half of the rectangle with sides $a$ and $a^2$",
+      "The area under $y = x^2$ from $0$ to $a$ is one third of the rectangle with sides $a$ and $a^2$"
+    ],
+    "answer": 3,
+    "explanation": "$\\int_0^a x^2\\,dx = \\frac{a^3}{3}$, one third of $a\\cdot a^2$. For $x^3$ the area is $\\frac{a^4}{4}$, one quarter of $a\\cdot a^3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about the region between $y = \\sqrt{x}$, the x-axis and the line $x = 4$ is true?",
+    "options": [
+      "Its area is $\\int_0^{4} x^2\\,dx$",
+      "Its area is $\\frac{16}{3}$",
+      "Its area is $\\frac{8}{3}$",
+      "The region between $y = \\sqrt{x}$, the y-axis and the line $y = 2$ also has area $\\frac{16}{3}$"
+    ],
+    "answer": 1,
+    "explanation": "$\\int_0^4\\sqrt{x}\\,dx = \\frac{2}{3}\\cdot 8 = \\frac{16}{3}$. The two regions together fill the $4 \\times 2$ rectangle of area $8$, so the region next to the y-axis has area $8 - \\frac{16}{3} = \\frac{8}{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about the region between $y = x^2 - 2x$ and the x-axis is true?",
+    "options": [
+      "Its area is $\\frac{8}{3}$",
+      "Its area is $\\int_0^{2}(x^2 - 2x)\\,dx$",
+      "Its area is $\\frac{4}{3}$",
+      "The curve cuts the x-axis at $x = 0$ and $x = -2$"
+    ],
+    "answer": 2,
+    "explanation": "$x^2 - 2x = 0$ at $x = 0$ and $x = 2$, and the curve is below the axis between them. Area $= \\int_0^2(2x - x^2)\\,dx = 4 - \\frac{8}{3} = \\frac{4}{3}$; the integral as written is $-\\frac{4}{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For the equation $\\frac{d^3y}{dx^3} + 2\\left(\\frac{d^2y}{dx^2}\\right)^5 - y = x^4$, which statement is true?",
+    "options": [
+      "Its order is $2$ and its degree is $5$",
+      "Its order is $4$ and its degree is $1$",
+      "Its order is $3$ and its degree is $1$",
+      "Its order is $3$ and its degree is $5$"
+    ],
+    "answer": 2,
+    "explanation": "The highest derivative present is $\\frac{d^3y}{dx^3}$, so the order is $3$, and it appears to the first power, so the degree is $1$. The power $5$ sits on a lower derivative and $x^4$ involves no derivative at all."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about the degree of a differential equation is true?",
+    "options": [
+      "The degree of $\\frac{dy}{dx} = e^{x}$ is not defined",
+      "$\\sqrt{1 + \\left(\\frac{dy}{dx}\\right)^2} = \\frac{d^2y}{dx^2}$ has degree $1$",
+      "The order of $\\frac{d^3y}{dx^3} + \\left(\\frac{dy}{dx}\\right)^5 = 0$ is $5$",
+      "The degree of $\\frac{d^2y}{dx^2} + \\sin\\left(\\frac{dy}{dx}\\right) = 0$ is not defined"
+    ],
+    "answer": 3,
+    "explanation": "Degree needs the equation to be a polynomial in the derivatives; $\\sin(y')$ is not, so no degree exists. $e^x$ involves only $x$ (degree $1$), squaring the third equation gives degree $2$, and the order of the last is $3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which statement about linear differential equations is true?",
+    "options": [
+      "$y\\frac{dy}{dx} = \\cos x$ is linear in $y$, because $\\frac{dy}{dx}$ is not raised to any power",
+      "$\\frac{dy}{dx} = 1 + y^2$ is linear in $y$, because it is of first order",
+      "$x\\frac{dy}{dx} - 3y = x^2e^{x}$ is linear in $y$, even though its coefficients depend on $x$",
+      "$\\frac{dy}{dx} + e^{y} = x$ is linear in $y$, because $e^{y}$ is not a power of $y$"
+    ],
+    "answer": 2,
+    "explanation": "Linearity asks that $y$ and its derivatives appear only to the first power and are not multiplied together; coefficients may be any functions of $x$. The others contain $y^2$, the product $y\\,y'$, or $e^y$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about solving $\\frac{dy}{dx} - \\frac{3}{x}y = x^2$ for $x > 0$ is true?",
+    "options": [
+      "Multiplying by $x^3$ makes the left side equal to $\\frac{d}{dx}(x^3y)$",
+      "The integrating factor is $-3\\ln x$",
+      "Multiplying by $\\frac{1}{x^3}$ makes the left side equal to $\\frac{d}{dx}\\left(\\frac{y}{x^3}\\right)$",
+      "The integrating factor is $e^{x^3/3}$"
+    ],
+    "answer": 2,
+    "explanation": "The integrating factor is $e^{\\int -\\frac{3}{x}dx} = e^{-3\\ln x} = x^{-3}$, and $\\frac{d}{dx}(x^{-3}y) = x^{-3}y' - 3x^{-4}y$, which is $x^{-3}$ times the left side. The other choices flip the sign, forget the exponential, or integrate the right side."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For the linear equation $\\frac{dy}{dx} + P(x)\\,y = Q(x)$ with integrating factor $\\mu = e^{\\int P\\,dx}$, which statement is true?",
+    "options": [
+      "$y = \\mu\\int Q\\,dx + C$",
+      "The integrating factor is $e^{\\int Q\\,dx}$",
+      "$y\\,\\mu = \\int Q\\,\\mu\\,dx + C$",
+      "$y\\,\\mu = \\int Q\\,dx + C$"
+    ],
+    "answer": 2,
+    "explanation": "Multiplying by $\\mu$ makes the left side $\\frac{d}{dx}(y\\mu)$, so integrating gives $y\\mu = \\int Q\\mu\\,dx + C$. The factor $\\mu$ must multiply $Q$ inside the integral, and it is built from $P$, not $Q$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which statement about the general solution of $\\frac{dy}{dx} = xy$ is true?",
+    "options": [
+      "It is $y = Ce^{x^2/2}$",
+      "It is $y = \\frac{x^2}{2} + C$",
+      "It is $y = Ce^{x^2}$",
+      "It is $y = \\frac{x^2 y}{2} + C$"
+    ],
+    "answer": 0,
+    "explanation": "Separating, $\\frac{dy}{y} = x\\,dx$, so $\\ln|y| = \\frac{x^2}{2} + c$ and $y = Ce^{x^2/2}$. Treating $y$ as a constant while integrating, or dropping it, gives the wrong forms."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about arbitrary constants in solutions of differential equations is true?",
+    "options": [
+      "A particular solution contains at least one arbitrary constant",
+      "The general solution of a second-order equation contains two arbitrary constants",
+      "The number of arbitrary constants in the general solution equals the degree of the equation",
+      "The differential equation of the family $y = Ae^{x} + Be^{-x}$ has order $1$"
+    ],
+    "answer": 1,
+    "explanation": "Solving an $n$th-order equation needs $n$ integrations, so its general solution has $n$ independent constants; this matches the order, not the degree. A particular solution has all constants fixed, and a two-constant family leads to order $2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about the family of curves $y = Ae^{x} + Be^{-x}$, with $A$ and $B$ arbitrary, is true?",
+    "options": [
+      "Every member satisfies $\\frac{d^2y}{dx^2} - y = 0$",
+      "Every member satisfies $\\frac{d^2y}{dx^2} + y = 0$",
+      "Every member satisfies $\\frac{d^2y}{dx^2} + \\frac{dy}{dx} = 0$",
+      "Every member satisfies $\\frac{dy}{dx} = y$"
+    ],
+    "answer": 0,
+    "explanation": "$y' = Ae^x - Be^{-x}$ and $y'' = Ae^x + Be^{-x} = y$, so $y'' - y = 0$. The equation $y' = y$ holds only when $B = 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about the family of straight lines $y = mx$ through the origin is true?",
+    "options": [
+      "Its differential equation is $\\frac{dy}{dx} = m$",
+      "Its differential equation is $x\\frac{dy}{dx} + y = 0$",
+      "Its differential equation is $\\frac{dy}{dx} = \\frac{x}{y}$",
+      "Its differential equation is $x\\frac{dy}{dx} = y$"
+    ],
+    "answer": 3,
+    "explanation": "$y' = m = \\frac{y}{x}$, so $xy' = y$. Leaving $m$ in the answer does not eliminate the constant, and $xy' + y = 0$ belongs to the hyperbolas $xy = c$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about the family of circles $x^2 + y^2 = r^2$ centred at the origin is true?",
+    "options": [
+      "Its differential equation is $x + y\\frac{dy}{dx} = 0$",
+      "Its differential equation is $\\frac{dy}{dx} = \\frac{x}{y}$",
+      "Its differential equation has order $2$, since a circle needs a centre and a radius",
+      "Its differential equation is $x - y\\frac{dy}{dx} = 0$"
+    ],
+    "answer": 0,
+    "explanation": "Differentiating gives $2x + 2yy' = 0$, that is $x + yy' = 0$. Only $r$ varies in this family, so the equation has order $1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Which statement about solving $\\frac{dy}{dx} = \\frac{x + y}{x}$ (for $x \\ne 0$) is true?",
+    "options": [
+      "The equation is not homogeneous, because $\\frac{x + y}{x}$ is not constant",
+      "Its general solution is $y = \\ln|x| + C$",
+      "Putting $y = vx$ gives $x\\frac{dv}{dx} = 1$, so $y = x\\ln|x| + Cx$",
+      "Putting $y = vx$ gives $\\frac{dy}{dx} = \\frac{dv}{dx}$"
+    ],
+    "answer": 2,
+    "explanation": "With $y = vx$, $\\frac{dy}{dx} = v + x\\frac{dv}{dx}$, and the right side is $1 + v$, so $x\\frac{dv}{dx} = 1$, $v = \\ln|x| + C$ and $y = x\\ln|x| + Cx$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about homogeneous first-order equations is true?",
+    "options": [
+      "$\\frac{dy}{dx} = \\frac{y}{x} + \\tan\\frac{y}{x}$ is homogeneous and is solved by putting $y = vx$",
+      "A homogeneous equation is solved by the substitution $y = x + v$",
+      "$\\frac{dy}{dx} = \\frac{2x - y + 3}{x + y}$ is homogeneous as it stands",
+      "$\\frac{dy}{dx} = \\frac{x^3 + y^2}{x^2}$ is homogeneous"
+    ],
+    "answer": 0,
+    "explanation": "The right side depends only on $\\frac{y}{x}$, so $y = vx$ separates it. The constant $3$ and the mixed degrees $3$ and $2$ spoil homogeneity in the other two, and the standard substitution is $y = vx$, not $y = x + v$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A quantity grows according to $\\frac{dN}{dt} = kN$ with $k > 0$. Which statement is true?",
+    "options": [
+      "Its doubling time depends on the starting value $N_0$",
+      "Its doubling time is $\\frac{\\ln 2}{k}$, whatever the starting value",
+      "$N$ increases by the same amount in each equal time interval",
+      "Its doubling time is $\\frac{2}{k}$"
+    ],
+    "answer": 1,
+    "explanation": "$N = N_0e^{kt}$, and $N = 2N_0$ when $e^{kt} = 2$, that is $t = \\frac{\\ln 2}{k}$, free of $N_0$. Growth is by a fixed factor, not a fixed amount, in equal times."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A body cools according to $\\frac{dT}{dt} = -k(T - T_s)$ with $k > 0$, where $T_s$ is the constant room temperature and $T(0) > T_s$. Which statement is true?",
+    "options": [
+      "$T$ falls by the same number of degrees in every equal time interval",
+      "$T - T_s$ falls by the same factor in every equal time interval",
+      "$T$ eventually drops below $T_s$",
+      "The body cools fastest when $T$ is closest to $T_s$"
+    ],
+    "answer": 1,
+    "explanation": "The solution is $T - T_s = (T(0) - T_s)e^{-kt}$, so the excess temperature is multiplied by $e^{-k\\Delta t}$ in each interval $\\Delta t$. It approaches $0$ without changing sign, and the rate $k(T - T_s)$ is largest when the excess is largest."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about solutions of differential equations is true?",
+    "options": [
+      "$y = e^{2x}$ is a solution of $\\frac{d^2y}{dx^2} - 4y = 0$",
+      "$y = x^2$ is a solution of $x\\frac{dy}{dx} = y$",
+      "$y = \\sin 2x$ is a solution of $\\frac{d^2y}{dx^2} - 4y = 0$",
+      "$y = e^{2x}$ is a solution of $\\frac{d^2y}{dx^2} + 4y = 0$"
+    ],
+    "answer": 0,
+    "explanation": "For $y = e^{2x}$, $y'' = 4e^{2x} = 4y$, so $y'' - 4y = 0$. For $\\sin 2x$, $y'' = -4y$, and for $y = x^2$, $xy' = 2x^2 \\ne x^2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which statement about the solution of $\\frac{dy}{dx} = 2x$ that satisfies $y(1) = 3$ is true?",
+    "options": [
+      "It is $y = 2x + 1$",
+      "It is $y = x^2 + 3$",
+      "It is $y = x^2 + 2$",
+      "It is $y = x^2 + C$ with $C$ left arbitrary"
+    ],
+    "answer": 2,
+    "explanation": "Integrating gives $y = x^2 + C$, and $y(1) = 1 + C = 3$ gives $C = 2$. Using $3$ directly as $C$ ignores the value $x = 1$, and a particular solution has no free constant."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Which statement about the equation $\\frac{dy}{dx} + y = y^2$ is true?",
+    "options": [
+      "Putting $v = y^2$ turns it into an equation linear in $v$",
+      "It is already linear, because $\\frac{dy}{dx}$ appears only to the first power",
+      "Multiplying it by $e^{x}$, as it stands, makes the left side an exact derivative that can be integrated directly",
+      "Putting $v = \\frac{1}{y}$ turns it into an equation linear in $v$"
+    ],
+    "answer": 3,
+    "explanation": "Dividing by $y^2$ gives $y^{-2}y' + y^{-1} = 1$; with $v = y^{-1}$, $v' = -y^{-2}y'$, so $-v' + v = 1$, which is linear. The term $y^2$ stops the original equation from being linear."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about separating variables is true?",
+    "options": [
+      "$\\frac{dy}{dx} = x + y$ can be separated as it stands",
+      "$\\frac{dy}{dx} = e^{x + y}$ can be separated as $e^{-y}\\,dy = e^{x}\\,dx$",
+      "$\\frac{dy}{dx} = \\sin(x + y)$ can be separated as it stands",
+      "$\\frac{dy}{dx} = \\ln(xy)$ can be separated, because $\\ln(xy) = \\ln x + \\ln y$"
+    ],
+    "answer": 1,
+    "explanation": "$e^{x + y} = e^x e^y$ is a product of a function of $x$ and a function of $y$, so it separates. A sum such as $x + y$ or $\\ln x + \\ln y$ does not split into such a product."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about the curves that satisfy $\\frac{dy}{dx} = e^{x - y}$ is true?",
+    "options": [
+      "They are given by $e^{y} - e^{x} = C$",
+      "The equation cannot be separated, since $x$ and $y$ share one exponent",
+      "Only the line $y = x$ satisfies the equation",
+      "They are given by $e^{-y} + e^{x} = C$"
+    ],
+    "answer": 0,
+    "explanation": "$e^{x - y} = \\frac{e^x}{e^y}$, so $e^y\\,dy = e^x\\,dx$ and $e^y = e^x + C$. The line $y = x$ is just the case $C = 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about the equation $\\frac{dy}{dx} = y(2 - y)$ is true?",
+    "options": [
+      "Every solution that starts with $0 < y < 2$ decreases",
+      "The constant functions $y = 0$ and $y = 2$ are solutions",
+      "No constant function is a solution",
+      "The constant function $y = 1$ is a solution"
+    ],
+    "answer": 1,
+    "explanation": "A constant $y$ has $y' = 0$, which needs $y(2 - y) = 0$, so $y = 0$ or $y = 2$. For $0 < y < 2$ the right side is positive, so such solutions increase."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "At every point $(x, y)$ with $x \\ne 0$, the slope of a curve equals $\\frac{y}{x}$. Which statement is true?",
+    "options": [
+      "Each such curve lies along a straight line through the origin",
+      "Each such curve is a hyperbola $xy = c$",
+      "Each such curve is a line of slope $1$",
+      "Each such curve is a circle centred at the origin"
+    ],
+    "answer": 0,
+    "explanation": "Separating $\\frac{dy}{y} = \\frac{dx}{x}$ gives $\\ln|y| = \\ln|x| + c$, so $y = Cx$. Circles about the origin have slope $-\\frac{x}{y}$ and the hyperbolas have slope $-\\frac{y}{x}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student integrates $\\frac{d^2y}{dx^2} = 12x^2$ twice. Which statement about the result is true?",
+    "options": [
+      "Every solution has the form $x^4 + C$ with one arbitrary constant",
+      "Every solution has the form $4x^3 + C$",
+      "Every solution has the form $x^4 + Ax + B$ with two arbitrary constants",
+      "Every solution has the form $x^4 + Ax^2 + B$"
+    ],
+    "answer": 2,
+    "explanation": "The first integration gives $\\frac{dy}{dx} = 4x^3 + A$ and the second gives $y = x^4 + Ax + B$. A constant of integration appears at each step, and $4x^3 + C$ is only the first derivative."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Which statement about solving $\\frac{dy}{dx} - y = e^{x}$ is true?",
+    "options": [
+      "Its general solution is $y = (x + C)e^{x}$",
+      "Its general solution is $y = Ce^{x} + \\frac{e^{x}}{2}$",
+      "Its integrating factor is $e^{x}$",
+      "Its general solution is $y = e^{x} + C$"
+    ],
+    "answer": 0,
+    "explanation": "IF $= e^{\\int -1\\,dx} = e^{-x}$, so $\\frac{d}{dx}(ye^{-x}) = 1$, $ye^{-x} = x + C$ and $y = (x + C)e^x$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about the integrating factor of $\\frac{dy}{dx} + y\\tan x = \\sec x$ on $\\left(-\\frac{\\pi}{2}, \\frac{\\pi}{2}\\right)$ is true?",
+    "options": [
+      "It is $e^{\\tan x}$",
+      "It is $\\cos x$",
+      "It is $\\sec^2 x$",
+      "It is $\\sec x$"
+    ],
+    "answer": 3,
+    "explanation": "IF $= e^{\\int\\tan x\\,dx} = e^{\\ln\\sec x} = \\sec x$. Writing $e^{\\tan x}$ skips the integration of $\\tan x$, and $\\cos x$ has the sign of the logarithm reversed."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Which statement about the differential equation $y = x\\frac{dy}{dx} + \\frac{a}{dy/dx}$ (with $a \\ne 0$) is true?",
+    "options": [
+      "Its degree is not defined, because $\\frac{dy}{dx}$ appears in a denominator",
+      "Its order is $1$ and its degree is $2$",
+      "Its degree is $-1$",
+      "Its order is $1$ and its degree is $1$"
+    ],
+    "answer": 1,
+    "explanation": "Multiplying by $\\frac{dy}{dx}$ clears the fraction: $y\\frac{dy}{dx} = x\\left(\\frac{dy}{dx}\\right)^2 + a$, a polynomial in $\\frac{dy}{dx}$ of degree $2$, with order $1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Which statement about the order of the differential equation of a family of curves is true?",
+    "options": [
+      "For $y = Ae^{x + B}$ the order is $1$, since $Ae^{B}$ acts as a single constant",
+      "For all circles in the plane the order is $2$",
+      "For all non-vertical lines $y = mx + c$ the order is $1$",
+      "For $y = Ae^{x + B}$ the order is $2$, since there are two constants"
+    ],
+    "answer": 0,
+    "explanation": "$y = (Ae^B)e^x = Ke^x$ has only one essential constant, so $y' = y$ of order $1$ describes it. All circles need three constants (order $3$) and all lines need two (order $2$, $y'' = 0$)."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A stone is thrown vertically upward with speed $u$, and its velocity satisfies $\\frac{dv}{dt} = -g$. Which statement is true?",
+    "options": [
+      "$v = u + gt$",
+      "$v = u - \\frac{1}{2}gt^2$",
+      "$v = u - gt$",
+      "$v = -gt$"
+    ],
+    "answer": 2,
+    "explanation": "Integrating gives $v = -gt + C$, and $v(0) = u$ gives $C = u$. Dropping $C$ loses the initial speed, and $\\frac{1}{2}gt^2$ belongs to displacement, not velocity."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A curve passes through $(0, 1)$, and at every point its slope equals its y-coordinate. Which statement is true?",
+    "options": [
+      "The curve is $y = e^{x}$",
+      "The curve is $y = x + 1$, since its slope at $(0, 1)$ is $1$",
+      "The curve is $y = e^{x} + 1$",
+      "Every curve $y = Ce^{x}$ meets the conditions"
+    ],
+    "answer": 0,
+    "explanation": "$\\frac{dy}{dx} = y$ gives $y = Ce^x$, and $y(0) = 1$ gives $C = 1$. The line $y = x + 1$ has slope $1$ everywhere, not equal to $y$, and $e^x + 1$ fails $y' = y$."
+  }
+]

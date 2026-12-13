@@ -1,0 +1,1442 @@
+[
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about the transpose of a product of matrices is true?",
+    "options": [
+      "$AB = BA$ for any two square matrices of the same order",
+      "$(AB)^T = B^TA^T$ whenever $AB$ is defined",
+      "If $AB = O$, then $A = O$ or $B = O$",
+      "$(AB)^T = A^TB^T$ whenever $AB$ is defined"
+    ],
+    "answer": 1,
+    "explanation": "Taking the transpose reverses the order of the factors, so $(AB)^T = B^TA^T$. Matrix products need not commute, and two non-zero matrices can have a zero product."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "$A$ is a square matrix of order 3. Which statement about its determinant is true?",
+    "options": [
+      "$|A^T| = -|A|$",
+      "$|2A| = 2|A|$",
+      "$|2A| = 8|A|$",
+      "$|-A| = |A|$"
+    ],
+    "answer": 2,
+    "explanation": "Multiplying a matrix of order $n$ by $k$ multiplies each of its $n$ rows by $k$, so $|kA| = k^n|A|$; here $|2A| = 2^3|A| = 8|A|$. Also $|-A| = (-1)^3|A| = -|A|$ and $|A^T| = |A|$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "$A$ is an invertible square matrix of order $n$. Which statement about its adjoint is true?",
+    "options": [
+      "$|\\mathrm{adj}\\,A| = |A|^{n}$",
+      "$|\\mathrm{adj}\\,A| = |A|^{n-1}$",
+      "$\\mathrm{adj}(AB) = (\\mathrm{adj}\\,A)(\\mathrm{adj}\\,B)$",
+      "$\\mathrm{adj}(kA) = k\\,\\mathrm{adj}\\,A$ when $n = 3$"
+    ],
+    "answer": 1,
+    "explanation": "From $A(\\mathrm{adj}\\,A) = |A|I_n$, taking determinants gives $|A||\\mathrm{adj}\\,A| = |A|^n$, so $|\\mathrm{adj}\\,A| = |A|^{n-1}$. The adjoint of a product reverses the order, and $\\mathrm{adj}(kA) = k^{n-1}\\mathrm{adj}\\,A$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about inverses of matrices is true?",
+    "options": [
+      "$(AB)^{-1} = B^{-1}A^{-1}$ when $A$ and $B$ are invertible of the same order",
+      "$(kA)^{-1} = kA^{-1}$ for every non-zero number $k$",
+      "$(A + B)^{-1} = A^{-1} + B^{-1}$ when all the inverses exist",
+      "Every non-zero square matrix has an inverse"
+    ],
+    "answer": 0,
+    "explanation": "$(AB)(B^{-1}A^{-1}) = A(BB^{-1})A^{-1} = I$, so $(AB)^{-1} = B^{-1}A^{-1}$. In fact $(kA)^{-1} = \\frac{1}{k}A^{-1}$, and a non-zero matrix with zero determinant has no inverse."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which statement about symmetric and skew-symmetric matrices is true?",
+    "options": [
+      "A skew-symmetric matrix satisfies $A^T = A$",
+      "Every diagonal entry of a skew-symmetric matrix is zero",
+      "Every diagonal entry of a symmetric matrix is zero",
+      "The product of two symmetric matrices of the same order is always symmetric"
+    ],
+    "answer": 1,
+    "explanation": "A skew-symmetric matrix has $a_{ii} = -a_{ii}$, so $a_{ii} = 0$. Symmetric matrices satisfy $A^T = A$ and may have any diagonal; skew-symmetric ones satisfy $A^T = -A$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Which statement about the determinant of a skew-symmetric matrix is true?",
+    "options": [
+      "Every symmetric matrix of order 3 has determinant $0$",
+      "Every skew-symmetric matrix of order 3 has determinant $0$",
+      "Every skew-symmetric matrix of order 4 is singular",
+      "Every skew-symmetric matrix of order 2 has determinant $0$"
+    ],
+    "answer": 1,
+    "explanation": "For odd order $n$, $|A| = |A^T| = |-A| = (-1)^n|A| = -|A|$, so $|A| = 0$. For even order this fails: the matrix with rows $(0, 1)$ and $(-1, 0)$ has determinant $1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about operations on the rows of a determinant is true?",
+    "options": [
+      "Adding 5 times one row to another row leaves the determinant unchanged",
+      "Interchanging two rows leaves the determinant unchanged",
+      "Writing the rows as columns changes the sign of the determinant",
+      "Multiplying every entry of a $3 \\times 3$ determinant by 5 multiplies its value by 5"
+    ],
+    "answer": 0,
+    "explanation": "Adding a multiple of one row to another adds a determinant with two proportional rows, which is zero. A row swap changes the sign, scaling all entries by 5 multiplies a $3 \\times 3$ determinant by $125$, and transposing changes nothing."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "$A$ is a square matrix. Which statement about a zero determinant is true?",
+    "options": [
+      "If $|A| = 0$, then some row of $A$ consists only of zeros",
+      "If $|A| = 0$, then $A$ is the zero matrix",
+      "If $|A| = 0$, then $A$ has no inverse",
+      "If $A^2 = O$, then $A = O$"
+    ],
+    "answer": 2,
+    "explanation": "An inverse would need $|A||A^{-1}| = 1$, which is impossible when $|A| = 0$. The matrix with rows $(1, 1)$ and $(1, 1)$ has determinant 0 with no zero row, and the one with rows $(0, 1)$ and $(0, 0)$ is non-zero yet squares to $O$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "$A$ and $B$ are square matrices of order $n$. Which statement about the trace is true?",
+    "options": [
+      "$\\mathrm{tr}(AB) = \\mathrm{tr}(A)\\,\\mathrm{tr}(B)$",
+      "$\\mathrm{tr}(kA) = k^n\\,\\mathrm{tr}(A)$",
+      "$\\mathrm{tr}(A^T) = -\\mathrm{tr}(A)$",
+      "$\\mathrm{tr}(AB) = \\mathrm{tr}(BA)$"
+    ],
+    "answer": 3,
+    "explanation": "Both $\\mathrm{tr}(AB)$ and $\\mathrm{tr}(BA)$ equal $\\sum_{i,j} a_{ij}b_{ji}$. The trace is linear, so $\\mathrm{tr}(kA) = k\\,\\mathrm{tr}(A)$, and transposing keeps the diagonal, so $\\mathrm{tr}(A^T) = \\mathrm{tr}(A)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "$A$ is a $2 \\times 3$ matrix and $B$ is a $3 \\times 4$ matrix. Which statement is true?",
+    "options": [
+      "$AB$ exists and has order $2 \\times 4$",
+      "$BA$ exists and has order $4 \\times 2$",
+      "$AB$ exists and has order $3 \\times 3$",
+      "$A^TB$ exists and has order $2 \\times 4$"
+    ],
+    "answer": 0,
+    "explanation": "$AB$ needs the columns of $A$ (3) to match the rows of $B$ (3); the result takes the rows of $A$ and the columns of $B$, so it is $2 \\times 4$. $BA$ fails since $4 \\ne 2$, and $A^TB$ fails since $2 \\ne 3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "$A$ is a square matrix with $A^2 = A$. Which statement is true?",
+    "options": [
+      "$|A| = 1$",
+      "If $A$ is also invertible, then $A = I$",
+      "$A$ must be either $O$ or $I$",
+      "$(I - A)^2 = I$"
+    ],
+    "answer": 1,
+    "explanation": "Multiplying $A^2 = A$ by $A^{-1}$ gives $A = I$. Without invertibility other matrices work, such as the one with rows $(1, 0)$ and $(0, 0)$, whose determinant is $0$; and $(I - A)^2 = I - 2A + A = I - A$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "$A$ is a square matrix with $A^2 = I$. Which statement is true?",
+    "options": [
+      "$\\mathrm{tr}(A) = 0$",
+      "$A^{-1} = A$",
+      "$|A| = 1$",
+      "$A$ must be either $I$ or $-I$"
+    ],
+    "answer": 1,
+    "explanation": "$A \\cdot A = I$ says exactly that $A$ is its own inverse. The matrix with rows $(0, 1)$ and $(1, 0)$ also squares to $I$ and has determinant $-1$, while $I$ itself has non-zero trace."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "$A$ is a real square matrix with $AA^T = I$. Which statement is true?",
+    "options": [
+      "$|A| = 1$ and never $-1$",
+      "$A^{-1} = A$",
+      "$A$ must be symmetric",
+      "$|A| = \\pm 1$"
+    ],
+    "answer": 3,
+    "explanation": "$|A||A^T| = |A|^2 = 1$, so $|A| = 1$ or $-1$; a reflection gives $-1$. Here $A^{-1} = A^T$, which equals $A$ only when $A$ is symmetric, and a rotation matrix is not."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "$A$ is a square matrix with $A^3 = O$. Which statement is true?",
+    "options": [
+      "$A = O$",
+      "$A^2 = O$",
+      "$I - A$ is singular",
+      "$|A| = 0$"
+    ],
+    "answer": 3,
+    "explanation": "$|A|^3 = |A^3| = 0$, so $|A| = 0$. A non-zero shift matrix of order 3 has $A^2 \\ne O$ but $A^3 = O$, and $(I - A)(I + A + A^2) = I - A^3 = I$ shows $I - A$ is invertible."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about minors and cofactors of a determinant is true?",
+    "options": [
+      "Each cofactor equals the entry multiplied by its minor",
+      "The cofactor and the minor of every entry are equal",
+      "The cofactor $C_{12}$ equals the minor $M_{12}$",
+      "The cofactor $C_{ij}$ equals $(-1)^{i+j}M_{ij}$, where $M_{ij}$ is the minor"
+    ],
+    "answer": 3,
+    "explanation": "By definition $C_{ij} = (-1)^{i+j}M_{ij}$. For $C_{12}$ the sign is $(-1)^3 = -1$, so $C_{12} = -M_{12}$, and the two agree only where $i + j$ is even."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Which statement about expanding a $3 \\times 3$ determinant is true?",
+    "options": [
+      "Expanding along a column can give a different value from expanding along a row",
+      "The entries of row 1 multiplied by the cofactors of row 2 and added give $0$",
+      "The entries of row 1 multiplied by the cofactors of row 2 and added give the determinant",
+      "The entries of row 1 multiplied by their own minors and added always give the determinant"
+    ],
+    "answer": 1,
+    "explanation": "That sum is the expansion of a determinant whose rows 1 and 2 are equal, which is $0$. Every row or column expansion gives the same value, but it must use cofactors (signed minors), not plain minors."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which statement about determinants of products and sums of square matrices of one order is true?",
+    "options": [
+      "$|AB| = |BA|$ only when $AB = BA$",
+      "$|A + B| = |A| + |B|$",
+      "$|AB| = |A||B|$",
+      "$|A^2| = 2|A|$"
+    ],
+    "answer": 2,
+    "explanation": "The determinant is multiplicative: $|AB| = |A||B|$. So $|AB| = |A||B| = |BA|$ always, and $|A^2| = |A|^2$; determinants do not add over a sum of matrices."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which statement about triangular matrices is true?",
+    "options": [
+      "The determinant of an upper triangular matrix is the product of its diagonal entries",
+      "Every upper triangular matrix is invertible",
+      "The determinant of a lower triangular matrix is always $0$",
+      "The determinant of an upper triangular matrix is the sum of its diagonal entries"
+    ],
+    "answer": 0,
+    "explanation": "Expanding down the first column again and again leaves only the diagonal product. A triangular matrix with a zero on the diagonal therefore has determinant $0$ and is not invertible."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which statement about the value of a determinant is true?",
+    "options": [
+      "A determinant with one zero entry is zero",
+      "A determinant with two equal entries in the same row is zero",
+      "A determinant whose entries are all positive is positive",
+      "A determinant with two proportional rows is zero"
+    ],
+    "answer": 3,
+    "explanation": "If one row is $k$ times another, subtracting $k$ times that row produces a zero row, so the value is $0$. The rows $(1, 2)$ and $(3, 4)$ have positive entries yet give $4 - 6 = -2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "$A$ is the matrix with rows $(1, 1)$ and $(0, 1)$, and $n$ is a positive integer. Which statement is true?",
+    "options": [
+      "$A^n$ has rows $(1, n)$ and $(0, 1)$",
+      "$A^n$ has rows $(1, 1)$ and $(0, 1)$ for every $n$",
+      "$A^n$ has rows $(n, n)$ and $(0, n)$",
+      "$A^n$ has rows $(1, n)$ and $(0, n)$"
+    ],
+    "answer": 0,
+    "explanation": "$A^2$ has rows $(1, 2)$ and $(0, 1)$, and each further factor adds 1 to the top-right entry, so $A^n$ has rows $(1, n)$ and $(0, 1)$. Its determinant stays $1 = |A|^n$, which rules out a bottom-right entry $n$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which statement about diagonal matrices is true?",
+    "options": [
+      "Two diagonal matrices of the same order commute, and their product is diagonal",
+      "A diagonal matrix with a zero on its diagonal is invertible",
+      "Every diagonal matrix is a scalar matrix",
+      "The inverse of the diagonal matrix with diagonal $2, 4$ has diagonal $-2, -4$"
+    ],
+    "answer": 0,
+    "explanation": "Multiplying diagonal matrices just multiplies matching diagonal entries, which can be done in either order. The inverse of the diagonal matrix with diagonal $2, 4$ has diagonal $\\frac{1}{2}, \\frac{1}{4}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Exactly one of these statements about special square matrices is false. Which one?",
+    "options": [
+      "Every scalar matrix is a diagonal matrix",
+      "Every identity matrix is a scalar matrix",
+      "Every scalar matrix is an identity matrix",
+      "A scalar matrix commutes with every square matrix of the same order"
+    ],
+    "answer": 2,
+    "explanation": "A scalar matrix is $kI$ for any $k$, such as $3I$, which is not the identity. The other three hold, since $(kI)B = kB = B(kI)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which statement about equality of matrices is true?",
+    "options": [
+      "Two square matrices with the same trace are equal",
+      "Two matrices are equal only if they have the same order and equal corresponding entries",
+      "A $2 \\times 3$ matrix and a $3 \\times 2$ matrix holding the same six numbers are equal",
+      "Two square matrices with equal determinants are equal"
+    ],
+    "answer": 1,
+    "explanation": "Equality is entry by entry, which needs matching orders. The diagonal matrices with diagonals $1, 6$ and $2, 3$ have the same determinant but are different."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "$A$, $B$ and $C$ are square matrices of the same order. Which statement is true?",
+    "options": [
+      "If $A$ is invertible and $AB = AC$, then $B = C$",
+      "If $AB = AC$ and $A \\ne O$, then $B = C$",
+      "$(A + B)^2 = A^2 + 2AB + B^2$ for all such $A$ and $B$",
+      "If $AB = AC$, then $B = C$ for every square matrix $A$"
+    ],
+    "answer": 0,
+    "explanation": "Multiplying $AB = AC$ on the left by $A^{-1}$ gives $B = C$. A singular non-zero $A$ can kill the difference $B - C$, and $(A + B)^2 = A^2 + AB + BA + B^2$, which needs $AB = BA$ to become $A^2 + 2AB + B^2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "$A$ and $B$ are square matrices of the same order that need not commute. Which statement is always true?",
+    "options": [
+      "$(A + B)(A - B) = A^2 - AB + BA - B^2$",
+      "$(AB)^2 = A^2B^2$",
+      "$(A + B)(A - B) = A^2 - B^2$",
+      "$(A - B)^2 = A^2 - 2AB + B^2$"
+    ],
+    "answer": 0,
+    "explanation": "Expanding term by term keeps the order of each product: $A \\cdot A - A \\cdot B + B \\cdot A - B \\cdot B$. The other identities need $AB = BA$, since $(AB)^2 = ABAB$ and $(A - B)^2 = A^2 - AB - BA + B^2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Let $M$ be the matrix with rows $(a, b)$ and $(c, d)$, where $ad - bc \\ne 0$. Which statement is true?",
+    "options": [
+      "$M^{-1}$ is $\\frac{1}{ad - bc}$ times the matrix with rows $(d, b)$ and $(c, a)$",
+      "$M^{-1}$ is $\\frac{1}{ad + bc}$ times the matrix with rows $(d, -b)$ and $(-c, a)$",
+      "$M^{-1}$ is $\\frac{1}{ad - bc}$ times the matrix with rows $(a, -b)$ and $(-c, d)$",
+      "$M^{-1}$ is $\\frac{1}{ad - bc}$ times the matrix with rows $(d, -b)$ and $(-c, a)$"
+    ],
+    "answer": 3,
+    "explanation": "Swap the diagonal entries, change the signs of the off-diagonal ones, and divide by $|M| = ad - bc$. Multiplying back gives $\\frac{1}{ad - bc}$ times the matrix with rows $(ad - bc, 0)$ and $(0, ad - bc)$, which is $I$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "$A$ is an invertible square matrix of order 3. Which statement about adjoints is true?",
+    "options": [
+      "$\\mathrm{adj}(A^{-1}) = \\mathrm{adj}\\,A$",
+      "$\\mathrm{adj}(A^T) = (\\mathrm{adj}\\,A)^T$",
+      "$|\\mathrm{adj}\\,A| = |A|$",
+      "$\\mathrm{adj}(\\mathrm{adj}\\,A) = A$"
+    ],
+    "answer": 1,
+    "explanation": "The cofactors of $A^T$ are the transposed cofactors of $A$, so $\\mathrm{adj}(A^T) = (\\mathrm{adj}\\,A)^T$. For order 3, $\\mathrm{adj}(\\mathrm{adj}\\,A) = |A|^{3-2}A = |A|A$, $|\\mathrm{adj}\\,A| = |A|^2$, and $\\mathrm{adj}(A^{-1}) = \\frac{A}{|A|}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "$A$ is any square matrix. Which statement is true?",
+    "options": [
+      "$A + A^T$ is symmetric",
+      "$A - A^T$ is symmetric",
+      "$AA^T$ is skew-symmetric",
+      "$A + A^T$ is skew-symmetric"
+    ],
+    "answer": 0,
+    "explanation": "$(A + A^T)^T = A^T + A$, so $A + A^T$ is symmetric. By the same rule $A - A^T$ is skew-symmetric and $(AA^T)^T = AA^T$ is symmetric."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Which statement about splitting a square matrix $A$ is true?",
+    "options": [
+      "The symmetric part of $A$ is $\\frac{1}{2}(A - A^T)$",
+      "$A$ can be written in exactly one way as a symmetric matrix times a skew-symmetric matrix",
+      "Only a symmetric $A$ can be written as a symmetric plus a skew-symmetric matrix",
+      "$A$ can be written in exactly one way as a symmetric matrix plus a skew-symmetric matrix"
+    ],
+    "answer": 3,
+    "explanation": "$A = \\frac{1}{2}(A + A^T) + \\frac{1}{2}(A - A^T)$, the first part symmetric and the second skew-symmetric, and these parts are forced. So $\\frac{1}{2}(A - A^T)$ is the skew-symmetric part, and every square matrix splits this way."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "$A$ and $B$ are symmetric matrices of the same order. Which statement is true?",
+    "options": [
+      "$AB + BA$ is skew-symmetric",
+      "$AB - BA$ is symmetric",
+      "$AB$ is symmetric exactly when $AB = BA$",
+      "$AB$ is always symmetric"
+    ],
+    "answer": 2,
+    "explanation": "$(AB)^T = B^TA^T = BA$, so $AB$ is symmetric exactly when $AB = BA$. The same rule shows $(AB - BA)^T = BA - AB$, a skew-symmetric matrix, and $AB + BA$ is symmetric."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "$A$ is a skew-symmetric matrix. Which statement is true?",
+    "options": [
+      "$A^2$ is skew-symmetric",
+      "$A^TA$ is skew-symmetric",
+      "$A^3$ is symmetric",
+      "$A^2$ is symmetric"
+    ],
+    "answer": 3,
+    "explanation": "$(A^2)^T = (A^T)^2 = (-A)^2 = A^2$. Odd powers stay skew-symmetric, since $(A^3)^T = (-A)^3 = -A^3$, and $A^TA$ is always symmetric."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "$A$ is a square matrix of order $n$. Which statement is true?",
+    "options": [
+      "$|A + A^T| = 2|A|$",
+      "$|AA^T| = 1$ for every $A$",
+      "$|AA^T| = 2|A|$",
+      "$|AA^T| = |A|^2$"
+    ],
+    "answer": 3,
+    "explanation": "$|AA^T| = |A||A^T| = |A||A| = |A|^2$. It equals 1 only when $|A| = \\pm 1$, and the determinant of a sum is not found from the parts."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "$I_n$ is the identity matrix of order $n$ and $k$ is a number. Which statement is true?",
+    "options": [
+      "$|I_n + I_n| = 2$ for every $n$",
+      "$|kI_n| = k$",
+      "$|kI_n| = k^n$",
+      "$|kI_n| = nk$"
+    ],
+    "answer": 2,
+    "explanation": "$kI_n$ is diagonal with $n$ entries equal to $k$, so its determinant is $k^n$. In particular $|I_n + I_n| = |2I_n| = 2^n$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "$A$ is an invertible square matrix. Which statement is true?",
+    "options": [
+      "$(A^2)^{-1} = 2A^{-1}$",
+      "$(A^T)^{-1} = (A^{-1})^T$",
+      "$(A^{-1})^{-1} = A^T$",
+      "$(A^T)^{-1} = A$"
+    ],
+    "answer": 1,
+    "explanation": "Transposing $AA^{-1} = I$ gives $(A^{-1})^TA^T = I$, so $(A^{-1})^T$ is the inverse of $A^T$. Also $(A^{-1})^{-1} = A$ and $(A^2)^{-1} = (A^{-1})^2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about breaking a determinant into a sum is true?",
+    "options": [
+      "The determinant of a sum of two matrices is the sum of their determinants",
+      "If every entry of a $3 \\times 3$ determinant is a sum of two terms, it is a sum of two determinants",
+      "Splitting one row into a sum of two rows doubles the value of the determinant",
+      "If each entry of one row is a sum of two terms, the determinant is a sum of two determinants"
+    ],
+    "answer": 3,
+    "explanation": "A determinant is linear in each single row, so splitting one row gives two determinants. Splitting all three rows gives $2^3 = 8$ determinants, which is why $|A + B| \\ne |A| + |B|$ in general."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Three points $(x_1, y_1)$, $(x_2, y_2)$, $(x_3, y_3)$ give the determinant $D$ with rows $(x_1, y_1, 1)$, $(x_2, y_2, 1)$, $(x_3, y_3, 1)$. Which statement is true?",
+    "options": [
+      "The area of the triangle they form is $D$",
+      "The points are collinear exactly when $D = 1$",
+      "The points are collinear exactly when $D = 0$",
+      "$D$ is never negative"
+    ],
+    "answer": 2,
+    "explanation": "The area of the triangle is $\\frac{1}{2}|D|$, so the area is zero, and the points lie on a line, exactly when $D = 0$. Listing the points in the other order changes the sign of $D$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A determinant $\\Delta$ has entries that are polynomials in $a$ and $b$. Which statement is true?",
+    "options": [
+      "If putting $a = b$ makes $\\Delta$ zero, then $\\Delta$ is zero for all $a$ and $b$",
+      "If putting $a = b$ makes $\\Delta$ zero, then $(a - b)^2$ must be a factor of $\\Delta$",
+      "If putting $a = b$ makes $\\Delta$ zero, then $(a - b)$ is a factor of $\\Delta$",
+      "If putting $a = b$ makes $\\Delta$ zero, then $(a + b)$ is a factor of $\\Delta$"
+    ],
+    "answer": 2,
+    "explanation": "Treating $\\Delta$ as a polynomial in $a$, it vanishes at $a = b$, so by the factor theorem $(a - b)$ divides it. Nothing forces a repeated factor, and $\\Delta$ need not vanish elsewhere."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "$A$ is a square matrix of order 4. Exactly one of these statements is false. Which one?",
+    "options": [
+      "$|3A| = 81|A|$",
+      "$|A^2| = |A|^2$",
+      "$|A^T| = |A|$",
+      "$|-A| = -|A|$"
+    ],
+    "answer": 3,
+    "explanation": "For order 4, $|-A| = (-1)^4|A| = |A|$, so the first claim fails unless $|A| = 0$. The others hold: $|3A| = 3^4|A| = 81|A|$, and transposing or squaring follow from the product rule."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "$A$ and $B$ are square matrices of the same order. Which statement about when they, their product or their sum can be inverted is true?",
+    "options": [
+      "If $A + B$ is invertible, then $A$ and $B$ are both invertible",
+      "If $AB$ is invertible, then only $A$ needs to be invertible",
+      "If $A$ and $B$ are both singular, then $A + B$ is singular",
+      "If $AB$ is invertible, then both $A$ and $B$ are invertible"
+    ],
+    "answer": 3,
+    "explanation": "$|A||B| = |AB| \\ne 0$ forces $|A| \\ne 0$ and $|B| \\ne 0$. The diagonal matrices with diagonals $1, 0$ and $0, 1$ are singular, yet their sum is $I$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Exactly one of these statements about matrix multiplication is false. Which one?",
+    "options": [
+      "If $AB$ is defined, then $BA$ is also defined",
+      "$A(B + C) = AB + AC$ whenever the products are defined",
+      "$(kA)B = k(AB)$ for every number $k$",
+      "$(AB)C = A(BC)$ whenever the products are defined"
+    ],
+    "answer": 0,
+    "explanation": "A $2 \\times 3$ matrix times a $3 \\times 4$ matrix is defined, but the reverse product is not, since $4 \\ne 2$. Associativity, distributivity and pulling out scalars all hold."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about triangular matrices and their inverses is true?",
+    "options": [
+      "The inverse of an invertible upper triangular matrix is upper triangular",
+      "The inverse of an invertible upper triangular matrix is lower triangular",
+      "An upper triangular matrix times a lower triangular one is always diagonal",
+      "Every upper triangular matrix is invertible"
+    ],
+    "answer": 0,
+    "explanation": "Solving $UX = I$ by back substitution keeps every entry below the diagonal zero, so $U^{-1}$ is upper triangular. A zero on the diagonal makes it singular, and the product of an upper and a lower triangular matrix is usually full."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about the determinant of the inverse of an invertible matrix $A$ of order $n$ is true?",
+    "options": [
+      "$|A^{-1}| = \\frac{1}{|A|}$",
+      "$|A^{-1}| = |A|^{n-1}$",
+      "$|A^{-1}| = -|A|$",
+      "$|\\mathrm{adj}\\,A| = \\frac{1}{|A|}$"
+    ],
+    "answer": 0,
+    "explanation": "$|A||A^{-1}| = |I| = 1$, so $|A^{-1}| = \\frac{1}{|A|}$. The power $|A|^{n-1}$ belongs to the adjoint, not to the inverse."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which statement about Sarrus' diagonal rule is true?",
+    "options": [
+      "It gives the value of a $3 \\times 3$ determinant but not of a $4 \\times 4$ one",
+      "It works only when the first row contains a zero",
+      "It shows that a $2 \\times 2$ determinant with rows $(a, b)$, $(c, d)$ equals $ad + bc$",
+      "It gives the value of a determinant of any order"
+    ],
+    "answer": 0,
+    "explanation": "Sarrus' rule copies the first two columns and adds three diagonal products minus three others, which matches the six terms of a $3 \\times 3$ expansion only. A $4 \\times 4$ determinant has 24 terms, and a $2 \\times 2$ one equals $ad - bc$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "$A$ is a square matrix of order 2 with $|A| = 5$. Which statement is true?",
+    "options": [
+      "$|A\\,(\\mathrm{adj}\\,A)| = 5$",
+      "$|\\mathrm{adj}\\,A| = 25$",
+      "$|A\\,(\\mathrm{adj}\\,A)| = 125$",
+      "$|A\\,(\\mathrm{adj}\\,A)| = 25$"
+    ],
+    "answer": 3,
+    "explanation": "$A\\,(\\mathrm{adj}\\,A) = |A|I_2 = 5I_2$, whose determinant is $5^2 = 25$. Also $|\\mathrm{adj}\\,A| = |A|^{2-1} = 5$, and $125$ would be the answer for order 3."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about the entries needed to fix a matrix of order 3 is true?",
+    "options": [
+      "A skew-symmetric matrix of order 3 needs 6 entries to be fixed",
+      "A symmetric matrix of order 3 is fixed once 6 of its entries are known",
+      "A symmetric matrix of order 3 is fixed once its 3 diagonal entries are known",
+      "A symmetric matrix of order 3 is fixed only when all 9 entries are known"
+    ],
+    "answer": 1,
+    "explanation": "A symmetric matrix is fixed by its diagonal and the entries above it: $3 + 3 = 6$. A skew-symmetric one has a zero diagonal, so only the 3 entries above the diagonal are free."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "System of Linear Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For a system of three linear equations in three unknowns with coefficient determinant $D$, which statement about Cramer's rule is true?",
+    "options": [
+      "If $D \\ne 0$, Cramer's rule gives exactly one solution",
+      "If $D = 0$, the system never has a solution",
+      "If $D = 0$ and $D_x = D_y = D_z = 0$, the system has exactly one solution",
+      "Cramer's rule works for any number of equations and unknowns"
+    ],
+    "answer": 0,
+    "explanation": "When $D \\ne 0$ the values $x = \\frac{D_x}{D}$, $y = \\frac{D_y}{D}$, $z = \\frac{D_z}{D}$ are the only solution. Cramer's rule needs a square system, and $D = 0$ means either no solution or infinitely many."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "System of Linear Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A system of three linear equations in $x$, $y$, $z$ has coefficient determinant $D$ and Cramer determinants $D_x$, $D_y$, $D_z$. Which statement is true?",
+    "options": [
+      "If $D = 0$ and at least one of $D_x$, $D_y$, $D_z$ is non-zero, there is no solution",
+      "If $D \\ne 0$, there are infinitely many solutions",
+      "If $D = 0$, the unique solution is $x = \\frac{D_x}{D}$",
+      "If $D = 0$ and $D_x = D_y = D_z = 0$, there are certainly infinitely many solutions"
+    ],
+    "answer": 0,
+    "explanation": "From $Dx = D_x$, a zero $D$ with a non-zero $D_x$ is impossible. When all four are zero the system may still fail: $x + y + z = 1$, $x + y + z = 2$, $x + y + z = 3$ has all of them zero and no solution."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "System of Linear Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A linear system $AX = O$ has every constant on the right-hand side equal to zero. Which statement about its consistency is true?",
+    "options": [
+      "If $|A| = 0$, it has only the solution $X = O$",
+      "It can be inconsistent",
+      "It always has at least the solution $X = O$",
+      "If $|A| \\ne 0$, it has infinitely many solutions"
+    ],
+    "answer": 2,
+    "explanation": "Putting every unknown equal to zero satisfies every equation with zero on the right, so the system is always consistent. With $|A| \\ne 0$ that is the only solution; with $|A| = 0$ there are others too."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "System of Linear Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "$AX = O$ is a homogeneous system with a square coefficient matrix $A$. Which statement is true?",
+    "options": [
+      "It never has a non-trivial solution",
+      "It has a non-trivial solution exactly when $|A| \\ne 0$",
+      "It has a non-trivial solution only when every entry of $A$ is zero",
+      "It has a non-trivial solution exactly when $|A| = 0$"
+    ],
+    "answer": 3,
+    "explanation": "If $|A| \\ne 0$, then $X = A^{-1}O = O$ is forced. If $|A| = 0$, the columns of $A$ are dependent, which gives a non-zero $X$ with $AX = O$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "System of Linear Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "$AX = B$ is a system with $|A| \\ne 0$. Which statement about the matrix method is true?",
+    "options": [
+      "$X = BA^{-1}$",
+      "$X = AB^{-1}$",
+      "$X = A^{-1}B$",
+      "$X = (\\mathrm{adj}\\,A)B$"
+    ],
+    "answer": 2,
+    "explanation": "Multiplying $AX = B$ on the left by $A^{-1}$ gives $X = A^{-1}B = \\frac{1}{|A|}(\\mathrm{adj}\\,A)B$. The order matters, and the factor $\\frac{1}{|A|}$ cannot be dropped."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "System of Linear Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Consider $a_1x + b_1y = c_1$ and $a_2x + b_2y = c_2$ with non-zero coefficients. Which statement is true?",
+    "options": [
+      "If $\\frac{a_1}{a_2} \\ne \\frac{b_1}{b_2}$, the system has no solution",
+      "If $\\frac{a_1}{a_2} = \\frac{b_1}{b_2} \\ne \\frac{c_1}{c_2}$, the system has infinitely many solutions",
+      "If $\\frac{a_1}{a_2} = \\frac{b_1}{b_2} \\ne \\frac{c_1}{c_2}$, the system has no solution",
+      "If $\\frac{a_1}{a_2} = \\frac{b_1}{b_2} = \\frac{c_1}{c_2}$, the system has exactly one solution"
+    ],
+    "answer": 2,
+    "explanation": "Equal ratios of the $x$ and $y$ coefficients mean parallel lines; different constants make them distinct, so they never meet. Unequal coefficient ratios give one crossing point, and all three ratios equal give the same line."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "System of Linear Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which statement about two linear equations in two unknowns is true?",
+    "options": [
+      "Such a system always has at least one solution",
+      "Such a system has infinitely many solutions whenever its lines are parallel",
+      "Such a system can never have exactly two solutions",
+      "Such a system can have exactly two solutions when the lines cross twice"
+    ],
+    "answer": 2,
+    "explanation": "Two straight lines meet in no point, one point, or every point (when they coincide). Distinct parallel lines give no solution."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "System of Linear Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Each equation of a system in $x$, $y$, $z$ is a plane. Which statement is true?",
+    "options": [
+      "Three distinct parallel planes give exactly one solution",
+      "If no two of the planes are parallel, there must be exactly one solution",
+      "Three planes meeting in a single point give infinitely many solutions",
+      "Three planes through one common line give infinitely many solutions"
+    ],
+    "answer": 3,
+    "explanation": "Every point of the common line satisfies all three equations. Three planes with no two parallel can still form the sides of a triangular prism with no common point, and a single common point means a unique solution."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "System of Linear Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A system is solved by Gaussian elimination on its augmented matrix. Which statement is true?",
+    "options": [
+      "Row operations are applied to the coefficients only, leaving the constants column alone",
+      "Elementary row operations do not change the solution set",
+      "Adding one column to another does not change the solution set",
+      "Multiplying a row by $0$ is an allowed row operation"
+    ],
+    "answer": 1,
+    "explanation": "Each row operation replaces the equations by an equivalent set, so the solutions are kept. Multiplying a row by 0 throws an equation away, column additions mix the unknowns, and the constants must change along with their rows."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "System of Linear Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "$AX = B$ is a system with augmented matrix $[A \\mid B]$. Which statement is true?",
+    "options": [
+      "It is consistent exactly when the rank of $A$ is less than the rank of $[A \\mid B]$",
+      "It can be consistent only when $A$ is a square matrix",
+      "It is consistent exactly when $A$ and $[A \\mid B]$ have the same rank",
+      "It has a unique solution whenever $A$ and $[A \\mid B]$ have the same rank"
+    ],
+    "answer": 2,
+    "explanation": "Equal ranks mean $B$ is a combination of the columns of $A$, which is what a solution provides. Equal ranks give a unique solution only when that rank equals the number of unknowns, and non-square systems can be consistent."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "System of Linear Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A consistent system $AX = B$ has $n$ unknowns, and $A$ and $[A \\mid B]$ both have rank $r < n$. Which statement is true?",
+    "options": [
+      "It has exactly one solution",
+      "It has infinitely many solutions with $r$ unknowns free",
+      "It has no solution",
+      "It has infinitely many solutions with $n - r$ unknowns free"
+    ],
+    "answer": 3,
+    "explanation": "Equal ranks make it consistent; the $r$ independent equations fix $r$ unknowns in terms of the remaining $n - r$, which can take any values."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "System of Linear Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about the determinant $D_x$ in Cramer's rule is true?",
+    "options": [
+      "$D_x$ is $D$ with the constants added to the column of $x$ coefficients, and $x = \\frac{D_x}{D}$",
+      "$D_x$ is $D$ with the first row replaced by the constants, and $x = \\frac{D_x}{D}$",
+      "$D_x$ is $D$ with the column of $x$ coefficients replaced by the constants, and $x = \\frac{D}{D_x}$",
+      "$D_x$ is $D$ with the column of $x$ coefficients replaced by the constants, and $x = \\frac{D_x}{D}$"
+    ],
+    "answer": 3,
+    "explanation": "Cramer's rule replaces the whole column belonging to $x$ by the right-hand sides, and then $x = \\frac{D_x}{D}$. Replacing a row, or adding instead of replacing, gives a different determinant."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "System of Linear Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Consider the system $x + ky = 1$, $2x + 4y = 3$. Which statement is true?",
+    "options": [
+      "When $k \\ne 2$, the system has no solution",
+      "When $k = 2$, the system has exactly one solution",
+      "When $k = 2$, the system has infinitely many solutions",
+      "When $k = 2$, the system has no solution"
+    ],
+    "answer": 3,
+    "explanation": "$D = 4 - 2k$ vanishes at $k = 2$. Then doubling the first equation gives $2x + 4y = 2$, which clashes with $2x + 4y = 3$, so there is no solution; for $k \\ne 2$ the solution is unique."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "System of Linear Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Consider the homogeneous system $x + y = 0$, $3x + ky = 0$. Which statement is true?",
+    "options": [
+      "It has non-trivial solutions only when $k = -3$",
+      "It has non-trivial solutions for every value of $k$",
+      "It has non-trivial solutions only when $k = 0$",
+      "It has non-trivial solutions only when $k = 3$"
+    ],
+    "answer": 3,
+    "explanation": "Non-trivial solutions need $D = k - 3 = 0$, so $k = 3$. Then both equations say $y = -x$, giving solutions such as $x = 1$, $y = -1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "System of Linear Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Row reduction of the augmented matrix of a system in $x$, $y$, $z$ produces the row $(0,\\ 0,\\ 0 \\mid 5)$. Which statement is true?",
+    "options": [
+      "The system has infinitely many solutions",
+      "The row means $z = 5$",
+      "The row can be deleted without changing anything",
+      "The system has no solution"
+    ],
+    "answer": 3,
+    "explanation": "The row stands for $0x + 0y + 0z = 5$, that is $0 = 5$, which no values satisfy. Only a row of all zeros, $0 = 0$, can be dropped."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "System of Linear Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "$A$ is a matrix, $B \\ne O$, and $X_1$, $X_2$ are column vectors. Which statement is true?",
+    "options": [
+      "If $X_1$ and $X_2$ solve $AX = B$, then $X_1 + X_2$ also solves $AX = B$",
+      "If $X_1$ and $X_2$ solve $AX = O$, then $X_1 + X_2$ also solves $AX = O$",
+      "If $X_1$ solves $AX = B$, then $2X_1$ also solves $AX = B$",
+      "If $X_1$ and $X_2$ solve $AX = B$, then $X_1 - X_2$ also solves $AX = B$"
+    ],
+    "answer": 1,
+    "explanation": "$A(X_1 + X_2) = O + O = O$. For $AX = B$, the sum gives $2B$, the difference gives $O$ and the double gives $2B$, none of which is $B$ when $B \\ne O$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "System of Linear Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Which statement about the number of equations and unknowns in a linear system is true?",
+    "options": [
+      "A homogeneous system with more unknowns than equations always has a non-trivial solution",
+      "A system with as many equations as unknowns always has exactly one solution",
+      "A system with more equations than unknowns is always inconsistent",
+      "A non-homogeneous system with more unknowns than equations always has infinitely many solutions"
+    ],
+    "answer": 0,
+    "explanation": "With $m < n$ the rank is at most $m < n$, so at least one unknown is free and non-zero solutions exist. A non-homogeneous system like $x + y + z = 1$, $x + y + z = 2$ has more unknowns yet no solution."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "System of Linear Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about solving $AX = B$ by the inverse-matrix method is true?",
+    "options": [
+      "If $A$ is singular, the system certainly has no solution",
+      "The method cannot be used when $B = O$",
+      "The method can be used for every square matrix $A$",
+      "The method cannot be used when $A$ is singular"
+    ],
+    "answer": 3,
+    "explanation": "The method needs $A^{-1}$, which exists only when $|A| \\ne 0$. A singular $A$ only rules out the method: the system may still have infinitely many solutions."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "System of Linear Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which statement about the equations $x + 2y = 4$ and $2x + 4y = 8$ is true?",
+    "options": [
+      "They meet only at the point $(0, 2)$",
+      "They describe the same line, so the system has infinitely many solutions",
+      "They describe parallel distinct lines, so the system has no solution",
+      "They describe perpendicular lines"
+    ],
+    "answer": 1,
+    "explanation": "The second equation is twice the first, so every point of $x + 2y = 4$, such as $(0, 2)$ or $(4, 0)$, satisfies both."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "System of Linear Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Consider the system $x + y + z = 2$, $2x + 2y + 2z = 5$, $z = 1$. Which statement is true?",
+    "options": [
+      "It has exactly one solution, because its coefficient determinant is non-zero",
+      "It has infinitely many solutions, because two of its equations are proportional",
+      "It has the solutions with $z = 1$ and $x + y = 1$",
+      "It has no solution, because two of its planes are parallel and distinct"
+    ],
+    "answer": 3,
+    "explanation": "The second equation says $x + y + z = 2.5$, which cannot hold together with $x + y + z = 2$. The coefficient rows $(1, 1, 1)$ and $(2, 2, 2)$ are proportional, so the determinant is $0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "System of Linear Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A system has 3 linear equations in 4 unknowns. Which statement about its augmented matrix is true?",
+    "options": [
+      "Its order is $3 \\times 4$",
+      "Its order is $4 \\times 5$",
+      "Its order is $3 \\times 5$",
+      "Its order is $4 \\times 3$"
+    ],
+    "answer": 2,
+    "explanation": "There is one row per equation (3) and one column per unknown plus one for the constants ($4 + 1 = 5$)."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "System of Linear Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "$A$ is an invertible square matrix and $[A \\mid I]$ is row-reduced by Gauss-Jordan elimination. Which statement is true?",
+    "options": [
+      "It ends as $[I \\mid A^{-1}]$",
+      "It ends as $[I \\mid \\mathrm{adj}\\,A]$",
+      "It ends as $[I \\mid A^T]$",
+      "It ends as $[A^{-1} \\mid I]$"
+    ],
+    "answer": 0,
+    "explanation": "The row operations that turn $A$ into $I$ amount to multiplying on the left by $A^{-1}$, and the same operations turn $I$ into $A^{-1}I = A^{-1}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "System of Linear Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Consider $x + y = 2$, $x - y = 0$, $2x + y = 4$. Which statement is true?",
+    "options": [
+      "It has no solution, since a system with more equations than unknowns never has one",
+      "It has infinitely many solutions, since it has more equations than unknowns",
+      "It has the unique solution $x = 1$, $y = 1$",
+      "It has no solution, since the point fixed by the first two equations fails the third"
+    ],
+    "answer": 3,
+    "explanation": "The first two equations give $x = y = 1$, but then $2x + y = 3 \\ne 4$. Systems with more equations than unknowns can be consistent, so the size alone decides nothing."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "System of Linear Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "$AX = B$ is a square system. Which statement is true?",
+    "options": [
+      "If $|A| \\ne 0$, it has exactly two solutions",
+      "If $|A| \\ne 0$ and $B \\ne O$, it has no solution",
+      "If $|A| \\ne 0$, it has a solution only when $B = O$",
+      "If $|A| \\ne 0$, it has exactly one solution for every column $B$"
+    ],
+    "answer": 3,
+    "explanation": "With $|A| \\ne 0$, the inverse exists and $X = A^{-1}B$ is the one and only solution, whatever $B$ is."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "System of Linear Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Consider the system $kx + y = 1$, $x + ky = 1$. Which statement is true?",
+    "options": [
+      "When $k = 1$, the system has no solution",
+      "When $k = -1$, the system has no solution",
+      "When $k = 1$ or $k = -1$, the system has exactly one solution",
+      "When $k = -1$, the system has infinitely many solutions"
+    ],
+    "answer": 1,
+    "explanation": "$D = k^2 - 1$ is zero at $k = \\pm 1$. At $k = 1$ both equations are $x + y = 1$ (infinitely many solutions); at $k = -1$ they become $x - y = -1$ and $x - y = 1$, which clash."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Linear Programming",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "An objective $Z = ax + by$ is optimised over a bounded, non-empty feasible region. Which statement is true?",
+    "options": [
+      "The optimal value of $Z$ occurs at the centre of the region",
+      "An optimal value of $Z$ occurs at a corner point of the region",
+      "The optimal value of $Z$ always occurs at the origin",
+      "The optimal value of $Z$ occurs only at interior points"
+    ],
+    "answer": 1,
+    "explanation": "Moving a line $ax + by = Z$ parallel to itself, the last point of a polygon it touches is a corner (or a whole edge including corners). The origin may not even be feasible."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Linear Programming",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Exactly one of these statements about the feasible region of a linear programming problem is false. Which one?",
+    "options": [
+      "It is the common part of the half-planes given by the constraints",
+      "It may be empty",
+      "It is always bounded",
+      "It is a convex set"
+    ],
+    "answer": 2,
+    "explanation": "A region such as $x + y \\ge 3$, $x \\ge 0$, $y \\ge 0$ runs off without limit, so it is unbounded. Intersections of half-planes are convex and can be empty."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Linear Programming",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Which statement about an LPP with an unbounded feasible region is true?",
+    "options": [
+      "A maximum of $Z$ always exists at a corner point",
+      "A maximum of $Z$ may fail to exist",
+      "A maximum of $Z$ never exists",
+      "A minimum of $Z$ never exists"
+    ],
+    "answer": 1,
+    "explanation": "On an unbounded region $Z$ may grow without limit, but it need not: maximising $Z = -x - y$ over $x + y \\ge 3$, $x, y \\ge 0$ gives $-3$. Minimum values often exist on such regions."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Linear Programming",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In an LPP, $Z$ takes its maximum value at two adjacent corner points of the feasible region. Which statement is true?",
+    "options": [
+      "$Z$ is maximum at those two corners and nowhere else",
+      "The maximum of $Z$ is the sum of its values at the two corners",
+      "The problem has no optimal solution",
+      "$Z$ takes the same maximum value at every point of the edge joining them"
+    ],
+    "answer": 3,
+    "explanation": "$Z$ is linear, so on the segment between the corners it is a weighted average of two equal values and stays at that maximum. The problem then has infinitely many optimal solutions."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Linear Programming",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about the constraints $x \\ge 0$, $y \\ge 0$ in an LPP is true?",
+    "options": [
+      "They keep the feasible region in the second quadrant",
+      "They keep the feasible region in the first quadrant, including parts of the axes",
+      "They can always be dropped without changing the region",
+      "They make the feasible region bounded"
+    ],
+    "answer": 1,
+    "explanation": "$x \\ge 0$ keeps points on or right of the $y$-axis and $y \\ge 0$ keeps them on or above the $x$-axis; together they give the first quadrant, which is itself unbounded."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Linear Programming",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which statement about the region $2x + 3y \\le 12$ is true?",
+    "options": [
+      "It does not contain the origin",
+      "It is the side of the line away from the origin",
+      "It contains the origin, because $0 \\le 12$",
+      "It does not include the line $2x + 3y = 12$"
+    ],
+    "answer": 2,
+    "explanation": "Testing the origin gives $2(0) + 3(0) = 0 \\le 12$, so the region is the side of the line containing the origin. The sign $\\le$ includes the boundary line."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Linear Programming",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which statement about the form of a linear programming problem is true?",
+    "options": [
+      "The constraints must all be equations, not inequalities",
+      "The objective function and every constraint are linear in the decision variables",
+      "The objective may be quadratic as long as the constraints are linear",
+      "The number of constraints must equal the number of variables"
+    ],
+    "answer": 1,
+    "explanation": "Linearity of both the objective and the constraints is what makes it a linear programme. Constraints are usually inequalities, and there can be any number of them."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Linear Programming",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The corner points of a feasible region are $(0, 0)$, $(4, 0)$, $(3, 2)$ and $(0, 3)$, and $Z = 3x + 2y$ is to be maximised. Which statement is true?",
+    "options": [
+      "The maximum of $Z$ is $13$, at $(0, 3)$",
+      "The maximum of $Z$ is $13$, at $(3, 2)$",
+      "The maximum of $Z$ is $12$, at $(4, 0)$",
+      "The maximum of $Z$ is $6$, at $(0, 3)$"
+    ],
+    "answer": 1,
+    "explanation": "At the corners $Z = 0$, $12$, $13$ and $6$. The largest is $3(3) + 2(2) = 13$ at $(3, 2)$, even though $(4, 0)$ has the largest $x$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Linear Programming",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about the lines $ax + by = Z$ for different values of $Z$ is true?",
+    "options": [
+      "They all pass through the origin",
+      "They all have slope $\\frac{a}{b}$",
+      "They are all perpendicular to the constraint lines",
+      "They are all parallel to one another"
+    ],
+    "answer": 3,
+    "explanation": "Changing $Z$ only shifts the line; its slope stays $-\\frac{a}{b}$, so the lines are parallel. Only the one with $Z = 0$ passes through the origin."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Linear Programming",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about finding the corner points of a feasible region is true?",
+    "options": [
+      "A corner point is found by solving the equations of the two boundary lines that meet there",
+      "Every intersection point of two boundary lines is a corner point",
+      "A corner point is found by setting $x = y$ in a constraint",
+      "A corner point is the midpoint between the intercepts of a boundary line"
+    ],
+    "answer": 0,
+    "explanation": "Each corner lies on two boundary lines, so solving their equations together gives it. An intersection point that breaks some other constraint lies outside the region and is not a corner."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Linear Programming",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "$Z = x + y$ is to be minimised subject to $x + 2y \\ge 4$, $x \\ge 0$, $y \\ge 0$. Which statement is true?",
+    "options": [
+      "The minimum of $Z$ is $4$, at $(4, 0)$",
+      "$Z$ has a maximum of $4$, at $(4, 0)$",
+      "The minimum of $Z$ is $2$, at $(0, 2)$",
+      "$Z$ has no minimum, because the region is unbounded"
+    ],
+    "answer": 2,
+    "explanation": "The corners are $(4, 0)$ and $(0, 2)$ with $Z = 4$ and $2$. Any feasible point has $y \\ge \\frac{4 - x}{2}$, so $x + y \\ge 2 + \\frac{x}{2} \\ge 2$; the minimum 2 holds, while $Z$ has no maximum."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Linear Programming",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about the constraints $x + y \\le 5$ and $x + y \\ge 7$, with $x \\ge 0$, $y \\ge 0$, is true?",
+    "options": [
+      "The feasible region is unbounded",
+      "The feasible region is the line $x + y = 6$",
+      "No point satisfies all of them, so there is no feasible solution",
+      "The feasible region is the strip between the two lines"
+    ],
+    "answer": 2,
+    "explanation": "No point can have $x + y$ at most 5 and at least 7 at once, so the feasible region is empty and the problem has no solution."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Linear Programming",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "An LPP has a bounded, non-empty feasible region. Which statement is true?",
+    "options": [
+      "$Z$ has both a maximum and a minimum on the region",
+      "$Z$ has a maximum only if the origin is in the region",
+      "$Z$ has a maximum but may have no minimum",
+      "The maximum and the minimum of $Z$ are always equal"
+    ],
+    "answer": 0,
+    "explanation": "A linear function on a closed bounded polygon reaches both extremes, each at a corner. They coincide only when $Z$ is constant on the region."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Linear Programming",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about a redundant constraint in an LPP is true?",
+    "options": [
+      "Removing it always changes the optimal value",
+      "It is a constraint whose line passes through the origin",
+      "Removing it leaves the feasible region unchanged",
+      "Every constraint of the form $\\ge$ is redundant"
+    ],
+    "answer": 2,
+    "explanation": "A redundant constraint is one the other constraints already imply, so it cuts nothing off the region and does not affect the optimum."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Linear Programming",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which statement about the inequality $x \\le 3$ in the $xy$-plane is true?",
+    "options": [
+      "It is the half-plane to the right of the vertical line $x = 3$",
+      "It is the half-plane to the left of the vertical line $x = 3$, including the line",
+      "It is the half-plane below the horizontal line $y = 3$",
+      "It is the half-plane to the left of the line $x = 3$, without the line"
+    ],
+    "answer": 1,
+    "explanation": "Points with $x \\le 3$ lie on or left of the vertical line $x = 3$; the sign $\\le$ includes the line itself."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Linear Programming",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "$Z = 3x + 4y$ with $x \\ge 0$, $y \\ge 0$. Which statement about the line $3x + 4y = Z$ is true?",
+    "options": [
+      "Moving the line parallel to itself, away from the origin, increases $Z$",
+      "Turning the line about a point is how $Z$ is increased",
+      "Moving the line parallel to itself, away from the origin, decreases $Z$",
+      "$Z$ is largest when the line passes through the origin"
+    ],
+    "answer": 0,
+    "explanation": "The line meets the axes at $\\frac{Z}{3}$ and $\\frac{Z}{4}$, which grow with $Z$, so parallel lines further from the origin carry larger $Z$. The line through the origin has $Z = 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Linear Programming",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A feasible region is the quadrilateral with vertices $(0, 0)$, $(6, 0)$, $(4, 2)$ and $(0, 4)$. Which statement about where $Z = 2x + 4y$ is largest on it is true?",
+    "options": [
+      "$Z$ reaches its maximum $12$ at $(6, 0)$",
+      "$Z$ reaches its maximum $16$ at $(0, 4)$ and nowhere else",
+      "$Z$ reaches its maximum $16$ at $(4, 2)$ and nowhere else",
+      "$Z$ reaches its maximum $16$ at every point of the segment from $(4, 2)$ to $(0, 4)$"
+    ],
+    "answer": 3,
+    "explanation": "At the corners $Z = 0$, $12$, $16$, $16$. The edge from $(4, 2)$ to $(0, 4)$ is parallel to the objective lines, since along it $2x + 4y$ stays $16$, so every point of it is optimal."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Linear Programming",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Only the points $(1, 1)$, $(4, 1)$, $(4, 3)$ and $(1, 4)$ are vertices of a bounded feasible region. Which statement about the smallest and largest values of $5x + 3y$ there is true?",
+    "options": [
+      "The maximum of $Z$ is $29$ at $(1, 4)$",
+      "The minimum of $Z$ is $8$ at $(1, 1)$ and the maximum is $29$ at $(4, 3)$",
+      "The minimum of $Z$ is $0$ at the origin",
+      "The maximum of $Z$ is $23$ at $(4, 1)$"
+    ],
+    "answer": 1,
+    "explanation": "At the corners $Z = 8$, $23$, $29$ and $17$, so the minimum is $8$ at $(1, 1)$ and the maximum $5(4) + 3(3) = 29$ at $(4, 3)$. The origin is not a feasible point here."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Linear Programming",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about feasible and optimal solutions of an LPP is true?",
+    "options": [
+      "Every optimal solution is feasible, but not every feasible solution is optimal",
+      "Every feasible solution is optimal",
+      "An optimal solution may lie outside the feasible region",
+      "A feasible solution must be a corner point"
+    ],
+    "answer": 0,
+    "explanation": "An optimal solution is the best among the feasible points, so it must be feasible itself. Feasible points include every point of the region, corners or not."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Linear Programming",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Food P gives 2 units of protein per kg and food Q gives 5 units per kg. A diet uses $x$ kg of P and $y$ kg of Q and must give at least 10 units of protein. Which statement is true?",
+    "options": [
+      "The protein constraint is $2x + 5y \\le 10$",
+      "The protein constraint is $2x + 5y \\ge 10$",
+      "The protein constraint is $5x + 2y \\ge 10$",
+      "The protein constraint is $2x + 5y = 10$"
+    ],
+    "answer": 1,
+    "explanation": "Protein supplied is $2x + 5y$, and at least 10 units means $\\ge 10$. The coefficients belong to the food each variable counts."
+  }
+]

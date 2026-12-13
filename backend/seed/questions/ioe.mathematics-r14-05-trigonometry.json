@@ -1,0 +1,1442 @@
+[
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Ratios and Identities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A student evaluates $\\sin 75^\\circ$. Step 1: $\\sin 75^\\circ = \\sin(45^\\circ + 30^\\circ)$. Step 2: $= \\sin 45^\\circ\\cos 30^\\circ + \\cos 45^\\circ\\sin 30^\\circ$. Step 3: $= \\frac{1}{\\sqrt{2}}\\cdot\\frac{\\sqrt{3}}{2} + \\frac{1}{\\sqrt{2}}\\cdot\\frac{1}{2}$. Step 4: $= \\frac{\\sqrt{3} - 1}{2\\sqrt{2}}$. Which step is wrong?",
+    "options": [
+      "Step 4",
+      "Step 1",
+      "Step 2",
+      "Step 3"
+    ],
+    "answer": 0,
+    "explanation": "The two products in the third line are added, so the result is $\\frac{\\sqrt{3} + 1}{2\\sqrt{2}}$, not $\\frac{\\sqrt{3} - 1}{2\\sqrt{2}}$; the last step changed the sign."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Ratios and Identities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student finds $\\tan 15^\\circ$. Step 1: $\\tan 15^\\circ = \\tan(45^\\circ - 30^\\circ) = \\frac{1 - \\frac{1}{\\sqrt{3}}}{1 + \\frac{1}{\\sqrt{3}}}$. Step 2: $= \\frac{\\sqrt{3} - 1}{\\sqrt{3} + 1}$. Step 3: Rationalising, $= \\frac{(\\sqrt{3} - 1)^2}{4} = \\frac{4 - 2\\sqrt{3}}{4}$. Step 4: $= \\frac{2 - \\sqrt{3}}{2}$. What is the correct final answer?",
+    "options": [
+      "$\\frac{2 - \\sqrt{3}}{2}$",
+      "$\\sqrt{3} - 1$",
+      "$2 - \\sqrt{3}$",
+      "$2 + \\sqrt{3}$"
+    ],
+    "answer": 2,
+    "explanation": "Multiplying by $\\sqrt{3} - 1$ gives the denominator $(\\sqrt{3})^2 - 1 = 2$, not $4$. So $\\tan 15^\\circ = \\frac{4 - 2\\sqrt{3}}{2} = 2 - \\sqrt{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Ratios and Identities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student simplifies $\\frac{1 - \\cos 2x}{\\sin 2x}$. Step 1: $1 - \\cos 2x = 2\\cos^2 x$. Step 2: $\\sin 2x = 2\\sin x\\cos x$. Step 3: The expression becomes $\\frac{2\\cos^2 x}{2\\sin x\\cos x}$. Step 4: $= \\cot x$. Which step is wrong?",
+    "options": [
+      "Step 3",
+      "Step 2",
+      "Step 1",
+      "Step 4"
+    ],
+    "answer": 2,
+    "explanation": "$1 - \\cos 2x = 2\\sin^2 x$, not $2\\cos^2 x$. With the right identity the expression is $\\frac{2\\sin^2 x}{2\\sin x\\cos x} = \\tan x$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Ratios and Identities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Given $\\tan A = \\frac{3}{4}$ with $A$ in the third quadrant, a student finds $\\sin A + \\cos A$. Step 1: The hypotenuse of the reference triangle is $\\sqrt{3^2 + 4^2} = 5$. Step 2: In the third quadrant only sine is negative. Step 3: So $\\sin A = -\\frac{3}{5}$ and $\\cos A = \\frac{4}{5}$. Step 4: Hence $\\sin A + \\cos A = \\frac{1}{5}$. Which step is wrong?",
+    "options": [
+      "Step 4",
+      "Step 1",
+      "Step 2",
+      "Step 3"
+    ],
+    "answer": 2,
+    "explanation": "In the third quadrant both sine and cosine are negative (only tangent is positive). So $\\sin A = -\\frac{3}{5}$, $\\cos A = -\\frac{4}{5}$ and the sum is $-\\frac{7}{5}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Ratios and Identities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A student evaluates $\\cos^2 15^\\circ - \\sin^2 15^\\circ$. Step 1: $\\cos^2\\theta - \\sin^2\\theta = \\cos 2\\theta$. Step 2: With $\\theta = 15^\\circ$ this is $\\cos 30^\\circ$. Step 3: $\\cos 30^\\circ = \\frac{1}{2}$. What is the correct final answer?",
+    "options": [
+      "$\\frac{1}{\\sqrt{2}}$",
+      "$\\frac{1}{2}$",
+      "$\\frac{\\sqrt{3}}{2}$",
+      "$\\frac{\\sqrt{3}}{4}$"
+    ],
+    "answer": 2,
+    "explanation": "The identity and the angle are right, but $\\cos 30^\\circ = \\frac{\\sqrt{3}}{2}$, so the value is $\\frac{\\sqrt{3}}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Ratios and Identities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Given $\\sin\\theta = \\frac{1}{3}$, a student finds $\\sin 3\\theta$. Step 1: $\\sin 3\\theta = 3\\sin\\theta - 4\\sin^3\\theta$. Step 2: $= 3\\cdot\\frac{1}{3} - 4\\left(\\frac{1}{3}\\right)^3$. Step 3: $= 1 - \\frac{4}{9}$. Step 4: $= \\frac{5}{9}$. Which step is wrong?",
+    "options": [
+      "Step 1",
+      "Step 2",
+      "Step 3",
+      "Step 4"
+    ],
+    "answer": 2,
+    "explanation": "$\\left(\\frac{1}{3}\\right)^3 = \\frac{1}{27}$, so the third line should be $1 - \\frac{4}{27}$, giving $\\sin 3\\theta = \\frac{23}{27}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Ratios and Identities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Given $\\sin x + \\cos x = \\frac{1}{2}$, a student finds $\\tan x + \\cot x$. Step 1: Squaring, $1 + 2\\sin x\\cos x = \\frac{1}{4}$. Step 2: So $\\sin x\\cos x = -\\frac{3}{4}$. Step 3: $\\tan x + \\cot x = \\frac{\\sin^2 x + \\cos^2 x}{\\sin x\\cos x} = \\frac{1}{\\sin x\\cos x}$. Step 4: $= -\\frac{4}{3}$. What is the correct final answer?",
+    "options": [
+      "$-\\frac{8}{3}$",
+      "$-\\frac{4}{3}$",
+      "$\\frac{8}{3}$",
+      "$-\\frac{3}{8}$"
+    ],
+    "answer": 0,
+    "explanation": "From $2\\sin x\\cos x = -\\frac{3}{4}$ we get $\\sin x\\cos x = -\\frac{3}{8}$ (the student forgot to halve). Then $\\tan x + \\cot x = \\frac{1}{-3/8} = -\\frac{8}{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Ratios and Identities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student simplifies $\\sin(\\pi - x)\\cos\\left(\\frac{\\pi}{2} + x\\right) + \\cos^2 x$. Step 1: $\\sin(\\pi - x) = \\sin x$. Step 2: $\\cos\\left(\\frac{\\pi}{2} + x\\right) = \\sin x$. Step 3: The expression becomes $\\sin^2 x + \\cos^2 x$. Step 4: $= 1$. Which step is wrong?",
+    "options": [
+      "Step 1",
+      "Step 4",
+      "Step 2",
+      "Step 3"
+    ],
+    "answer": 2,
+    "explanation": "$\\cos\\left(\\frac{\\pi}{2} + x\\right) = -\\sin x$. The expression is $-\\sin^2 x + \\cos^2 x = \\cos 2x$, not $1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Ratios and Identities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student finds $\\tan 22.5^\\circ$ using $\\tan\\frac{\\theta}{2} = \\frac{1 - \\cos\\theta}{\\sin\\theta}$. Step 1: $\\tan 22.5^\\circ = \\frac{1 - \\cos 45^\\circ}{\\sin 45^\\circ}$. Step 2: $= \\frac{1 - \\frac{1}{\\sqrt{2}}}{\\frac{1}{\\sqrt{2}}}$. Step 3: $= \\sqrt{2} + 1$. What is the correct final answer?",
+    "options": [
+      "$1 - \\frac{1}{\\sqrt{2}}$",
+      "$\\sqrt{2} + 1$",
+      "$\\sqrt{2} - 1$",
+      "$2 - \\sqrt{2}$"
+    ],
+    "answer": 2,
+    "explanation": "Multiplying the top and bottom by $\\sqrt{2}$ gives $\\frac{\\sqrt{2} - 1}{1} = \\sqrt{2} - 1$; the last step flipped the sign."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Ratios and Identities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A student evaluates $\\cos 20^\\circ\\cos 40^\\circ\\cos 80^\\circ$. Step 1: Multiply and divide by $2\\sin 20^\\circ$: the expression is $\\frac{2\\sin 20^\\circ\\cos 20^\\circ\\cos 40^\\circ\\cos 80^\\circ}{2\\sin 20^\\circ}$. Step 2: $2\\sin 20^\\circ\\cos 20^\\circ = \\sin 40^\\circ$, so it is $\\frac{\\sin 40^\\circ\\cos 40^\\circ\\cos 80^\\circ}{2\\sin 20^\\circ}$. Step 3: $\\sin 40^\\circ\\cos 40^\\circ = \\sin 80^\\circ$, so it is $\\frac{\\sin 80^\\circ\\cos 80^\\circ}{2\\sin 20^\\circ}$. Step 4: $\\sin 80^\\circ\\cos 80^\\circ = \\frac{1}{2}\\sin 160^\\circ = \\frac{1}{2}\\sin 20^\\circ$, so the value is $\\frac{1}{4}$. Which step is wrong?",
+    "options": [
+      "Step 1",
+      "Step 2",
+      "Step 3",
+      "Step 4"
+    ],
+    "answer": 2,
+    "explanation": "$\\sin 40^\\circ\\cos 40^\\circ = \\frac{1}{2}\\sin 80^\\circ$, so the third line should have $4\\sin 20^\\circ$ below. Then the value is $\\frac{1}{8}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Ratios and Identities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Given $\\tan\\theta = 2$, a student finds $\\cos 2\\theta$. Step 1: $\\cos 2\\theta = \\frac{1 - \\tan^2\\theta}{1 + \\tan^2\\theta}$. Step 2: $= \\frac{1 - 4}{1 + 4}$. Step 3: $= \\frac{3}{5}$. What is the correct final answer?",
+    "options": [
+      "$-\\frac{4}{5}$",
+      "$-\\frac{3}{5}$",
+      "$\\frac{4}{5}$",
+      "$\\frac{3}{5}$"
+    ],
+    "answer": 1,
+    "explanation": "$\\frac{1 - 4}{1 + 4} = \\frac{-3}{5}$; the sign was dropped. So $\\cos 2\\theta = -\\frac{3}{5}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Ratios and Identities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student simplifies $\\frac{\\sin 5x + \\sin 3x}{\\cos 5x + \\cos 3x}$. Step 1: $\\sin 5x + \\sin 3x = 2\\sin 4x\\cos x$. Step 2: $\\cos 5x + \\cos 3x = -2\\sin 4x\\sin x$. Step 3: The ratio is $\\frac{2\\sin 4x\\cos x}{-2\\sin 4x\\sin x}$. Step 4: $= -\\cot x$. Which step is wrong?",
+    "options": [
+      "Step 4",
+      "Step 3",
+      "Step 2",
+      "Step 1"
+    ],
+    "answer": 2,
+    "explanation": "$\\cos C + \\cos D = 2\\cos\\frac{C+D}{2}\\cos\\frac{C-D}{2}$, so $\\cos 5x + \\cos 3x = 2\\cos 4x\\cos x$. The ratio is then $\\tan 4x$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Ratios and Identities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A student evaluates $\\sin 10^\\circ\\sin 50^\\circ\\sin 70^\\circ$. Step 1: $\\sin 50^\\circ\\sin 70^\\circ = \\frac{1}{2}\\left[\\cos 20^\\circ - \\cos 120^\\circ\\right]$. Step 2: Since $\\cos 120^\\circ = \\frac{1}{2}$, this is $\\frac{1}{2}\\cos 20^\\circ - \\frac{1}{4}$. Step 3: So the product is $\\frac{1}{2}\\sin 10^\\circ\\cos 20^\\circ - \\frac{1}{4}\\sin 10^\\circ$. Step 4: Using $\\sin 10^\\circ\\cos 20^\\circ = \\frac{1}{2}(\\sin 30^\\circ - \\sin 10^\\circ)$, the product is $\\frac{1}{8} - \\frac{1}{2}\\sin 10^\\circ$. Which step is wrong?",
+    "options": [
+      "Step 2",
+      "Step 4",
+      "Step 3",
+      "Step 1"
+    ],
+    "answer": 0,
+    "explanation": "$\\cos 120^\\circ = -\\frac{1}{2}$, so the second line is $\\frac{1}{2}\\cos 20^\\circ + \\frac{1}{4}$. Carrying this through, the $\\sin 10^\\circ$ terms cancel and the product is $\\frac{1}{8}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Ratios and Identities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A student evaluates $\\sin 120^\\circ + \\cos 150^\\circ$. Step 1: $\\sin 120^\\circ = \\sin(180^\\circ - 60^\\circ) = \\sin 60^\\circ$. Step 2: $\\sin 60^\\circ = \\frac{\\sqrt{3}}{2}$. Step 3: $\\cos 150^\\circ = \\cos(180^\\circ - 30^\\circ) = \\cos 30^\\circ = \\frac{\\sqrt{3}}{2}$. Step 4: The sum is $\\sqrt{3}$. Which step is wrong?",
+    "options": [
+      "Step 3",
+      "Step 2",
+      "Step 1",
+      "Step 4"
+    ],
+    "answer": 0,
+    "explanation": "$\\cos(180^\\circ - \\theta) = -\\cos\\theta$, so $\\cos 150^\\circ = -\\frac{\\sqrt{3}}{2}$ and the sum is $0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Ratios and Identities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For $0 < x < \\pi$, a student simplifies $\\sqrt{\\frac{1 - \\cos x}{1 + \\cos x}}$. Step 1: Multiply top and bottom by $1 - \\cos x$: $\\sqrt{\\frac{(1 - \\cos x)^2}{1 - \\cos^2 x}}$. Step 2: $= \\sqrt{\\frac{(1 - \\cos x)^2}{\\sin^2 x}}$. Step 3: $= \\frac{1 - \\cos x}{\\sin x}$, since $\\sin x > 0$. Step 4: $= \\cot\\frac{x}{2}$. What is the correct final answer?",
+    "options": [
+      "$\\tan\\frac{x}{2}$",
+      "$\\sec x - \\tan x$",
+      "$\\cot\\frac{x}{2}$",
+      "$\\tan x$"
+    ],
+    "answer": 0,
+    "explanation": "$\\frac{1 - \\cos x}{\\sin x} = \\frac{2\\sin^2(x/2)}{2\\sin(x/2)\\cos(x/2)} = \\tan\\frac{x}{2}$, not $\\cot\\frac{x}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Ratios and Identities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Given $A + B = 45^\\circ$, a student finds $(1 + \\tan A)(1 + \\tan B)$. Step 1: $\\tan(A + B) = \\tan 45^\\circ = 1$. Step 2: So $\\frac{\\tan A + \\tan B}{1 - \\tan A\\tan B} = 1$. Step 3: Hence $\\tan A + \\tan B = 1 + \\tan A\\tan B$. Step 4: So the product $= 1 + (\\tan A + \\tan B) + \\tan A\\tan B = 2 + 2\\tan A\\tan B$. Which step is wrong?",
+    "options": [
+      "Step 1",
+      "Step 2",
+      "Step 3",
+      "Step 4"
+    ],
+    "answer": 2,
+    "explanation": "Cross-multiplying gives $\\tan A + \\tan B = 1 - \\tan A\\tan B$. Then the product is $1 + 1 - \\tan A\\tan B + \\tan A\\tan B = 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Ratios and Identities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Given $\\cos\\theta = -\\frac{5}{13}$ with $\\pi < \\theta < \\frac{3\\pi}{2}$, a student finds $\\sin\\frac{\\theta}{2}$. Step 1: $\\sin^2\\frac{\\theta}{2} = \\frac{1 - \\cos\\theta}{2}$. Step 2: $= \\frac{1 + \\frac{5}{13}}{2} = \\frac{9}{13}$. Step 3: Since $\\theta$ is in the third quadrant, $\\sin\\frac{\\theta}{2}$ is negative. Step 4: So $\\sin\\frac{\\theta}{2} = -\\frac{3}{\\sqrt{13}}$. What is the correct final answer?",
+    "options": [
+      "$-\\frac{2}{\\sqrt{13}}$",
+      "$\\frac{3}{\\sqrt{13}}$",
+      "$\\frac{2}{\\sqrt{13}}$",
+      "$-\\frac{3}{\\sqrt{13}}$"
+    ],
+    "answer": 1,
+    "explanation": "$\\frac{\\theta}{2}$ lies between $\\frac{\\pi}{2}$ and $\\frac{3\\pi}{4}$, the second quadrant, where sine is positive. So $\\sin\\frac{\\theta}{2} = \\frac{3}{\\sqrt{13}}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Ratios and Identities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student writes $\\sin x + \\sqrt{3}\\cos x$ in the form $R\\sin(x + \\alpha)$. Step 1: $R = \\sqrt{1^2 + (\\sqrt{3})^2} = 2$. Step 2: So the expression is $2\\left[\\frac{1}{2}\\sin x + \\frac{\\sqrt{3}}{2}\\cos x\\right]$. Step 3: Taking $\\cos\\alpha = \\frac{1}{2}$ and $\\sin\\alpha = \\frac{\\sqrt{3}}{2}$ gives $\\alpha = \\frac{\\pi}{6}$. Step 4: So the expression is $2\\sin\\left(x + \\frac{\\pi}{6}\\right)$. Which step is wrong?",
+    "options": [
+      "Step 2",
+      "Step 4",
+      "Step 1",
+      "Step 3"
+    ],
+    "answer": 3,
+    "explanation": "The angle with $\\cos\\alpha = \\frac{1}{2}$ and $\\sin\\alpha = \\frac{\\sqrt{3}}{2}$ is $\\frac{\\pi}{3}$, so the expression is $2\\sin\\left(x + \\frac{\\pi}{3}\\right)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student solves $2\\sin^2 x - \\sin x - 1 = 0$ for $0 \\le x < 2\\pi$. Step 1: $(2\\sin x + 1)(\\sin x - 1) = 0$. Step 2: So $\\sin x = 1$ or $\\sin x = -\\frac{1}{2}$. Step 3: $\\sin x = 1$ gives $x = \\frac{\\pi}{2}$. Step 4: $\\sin x = -\\frac{1}{2}$ gives $x = \\frac{5\\pi}{6}$ or $\\frac{7\\pi}{6}$. Which step is wrong?",
+    "options": [
+      "Step 1",
+      "Step 3",
+      "Step 2",
+      "Step 4"
+    ],
+    "answer": 3,
+    "explanation": "Sine is negative in the third and fourth quadrants, so $\\sin x = -\\frac{1}{2}$ gives $x = \\frac{7\\pi}{6}$ and $\\frac{11\\pi}{6}$; $\\frac{5\\pi}{6}$ has sine $+\\frac{1}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A student finds the general solution of $\\tan 2x = 1$. Step 1: $\\tan 2x = \\tan\\frac{\\pi}{4}$. Step 2: So $2x = n\\pi + \\frac{\\pi}{4}$, $n \\in \\mathbb{Z}$. Step 3: So $x = n\\pi + \\frac{\\pi}{8}$. What is the correct final answer?",
+    "options": [
+      "$x = 2n\\pi + \\frac{\\pi}{8}$",
+      "$x = n\\pi + \\frac{\\pi}{8}$",
+      "$x = \\frac{n\\pi}{2} + \\frac{\\pi}{4}$",
+      "$x = \\frac{n\\pi}{2} + \\frac{\\pi}{8}$"
+    ],
+    "answer": 3,
+    "explanation": "Dividing $2x = n\\pi + \\frac{\\pi}{4}$ by $2$ divides both terms: $x = \\frac{n\\pi}{2} + \\frac{\\pi}{8}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student solves $\\cos 2x = \\cos x$ for $0 \\le x < 2\\pi$. Step 1: $2\\cos^2 x - 1 = \\cos x$. Step 2: $2\\cos^2 x - \\cos x - 1 = 0$. Step 3: $(2\\cos x - 1)(\\cos x + 1) = 0$. Step 4: So $\\cos x = \\frac{1}{2}$ or $-1$, giving $x = \\frac{\\pi}{3}, \\pi, \\frac{5\\pi}{3}$. Which step is wrong?",
+    "options": [
+      "Step 1",
+      "Step 4",
+      "Step 2",
+      "Step 3"
+    ],
+    "answer": 3,
+    "explanation": "$2\\cos^2 x - \\cos x - 1 = (2\\cos x + 1)(\\cos x - 1)$. So $\\cos x = 1$ or $-\\frac{1}{2}$, giving $x = 0, \\frac{2\\pi}{3}, \\frac{4\\pi}{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A student solves $\\sin x + \\cos x = 1$ for $0 \\le x < 2\\pi$. Step 1: Squaring, $1 + \\sin 2x = 1$. Step 2: So $\\sin 2x = 0$. Step 3: So $2x = 0, \\pi, 2\\pi, 3\\pi$, that is $x = 0, \\frac{\\pi}{2}, \\pi, \\frac{3\\pi}{2}$. Step 4: All four values are solutions. What is the correct final answer?",
+    "options": [
+      "$0$ and $\\frac{\\pi}{2}$ only",
+      "$\\frac{\\pi}{2}$ only",
+      "$\\pi$ and $\\frac{3\\pi}{2}$ only",
+      "$0, \\frac{\\pi}{2}, \\pi, \\frac{3\\pi}{2}$"
+    ],
+    "answer": 0,
+    "explanation": "Squaring can add false roots, so each value must be checked: $x = \\pi$ gives $-1$ and $x = \\frac{3\\pi}{2}$ gives $-1$. Only $0$ and $\\frac{\\pi}{2}$ satisfy the equation."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A student finds the general solution of $\\sqrt{3}\\tan x - 1 = 0$. Step 1: $\\tan x = \\frac{1}{\\sqrt{3}}$. Step 2: $\\tan\\frac{\\pi}{6} = \\frac{1}{\\sqrt{3}}$. Step 3: So $\\tan x = \\tan\\frac{\\pi}{6}$. Step 4: So $x = 2n\\pi + \\frac{\\pi}{6}$, $n \\in \\mathbb{Z}$. Which step is wrong?",
+    "options": [
+      "Step 4",
+      "Step 1",
+      "Step 2",
+      "Step 3"
+    ],
+    "answer": 0,
+    "explanation": "Tangent has period $\\pi$, so the general solution is $x = n\\pi + \\frac{\\pi}{6}$; the form $2n\\pi + \\frac{\\pi}{6}$ misses values such as $\\frac{7\\pi}{6}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student finds the general solution of $\\sin 3x = \\sin x$. Step 1: $\\sin 3x - \\sin x = 0$. Step 2: $2\\cos 2x\\sin x = 0$. Step 3: So $\\sin x = 0$ or $\\cos 2x = 0$. Step 4: So $x = n\\pi$ or $x = n\\pi + \\frac{\\pi}{4}$. What is the correct final answer?",
+    "options": [
+      "$x = \\frac{n\\pi}{2}$ or $x = \\frac{(2n+1)\\pi}{4}$",
+      "$x = 2n\\pi$ or $x = \\frac{(2n+1)\\pi}{4}$",
+      "$x = n\\pi$ or $x = n\\pi + \\frac{\\pi}{4}$",
+      "$x = n\\pi$ or $x = \\frac{(2n+1)\\pi}{4}$"
+    ],
+    "answer": 3,
+    "explanation": "$\\cos 2x = 0$ gives $2x = \\frac{(2n+1)\\pi}{2}$, so $x = \\frac{(2n+1)\\pi}{4}$, which includes $\\frac{3\\pi}{4}$. Together with $\\sin x = 0$: $x = n\\pi$ or $x = \\frac{(2n+1)\\pi}{4}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student solves $2\\cos^2 x + 3\\sin x = 3$ for $0 \\le x < 2\\pi$. Step 1: $2(1 - \\sin^2 x) + 3\\sin x = 3$. Step 2: $2\\sin^2 x - 3\\sin x + 1 = 0$. Step 3: $(2\\sin x - 1)(\\sin x - 1) = 0$. Step 4: So $x = \\frac{\\pi}{6}, \\frac{\\pi}{2}, \\frac{7\\pi}{6}$. Which step is wrong?",
+    "options": [
+      "Step 4",
+      "Step 1",
+      "Step 3",
+      "Step 2"
+    ],
+    "answer": 0,
+    "explanation": "$\\sin x = \\frac{1}{2}$ gives $\\frac{\\pi}{6}$ and $\\frac{5\\pi}{6}$ (not $\\frac{7\\pi}{6}$, where sine is negative), and $\\sin x = 1$ gives $\\frac{\\pi}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student counts the solutions of $\\sin 2x = \\cos x$ in $[0, 2\\pi]$. Step 1: $2\\sin x\\cos x = \\cos x$. Step 2: Dividing both sides by $\\cos x$, $\\sin x = \\frac{1}{2}$. Step 3: So $x = \\frac{\\pi}{6}$ or $\\frac{5\\pi}{6}$: there are $2$ solutions. What is the correct final answer?",
+    "options": [
+      "3",
+      "4",
+      "2",
+      "6"
+    ],
+    "answer": 1,
+    "explanation": "Dividing by $\\cos x$ loses the roots of $\\cos x = 0$, namely $\\frac{\\pi}{2}$ and $\\frac{3\\pi}{2}$. With $\\frac{\\pi}{6}$ and $\\frac{5\\pi}{6}$ there are $4$ solutions."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A student solves $\\tan x + \\tan 2x + \\tan x\\tan 2x = 1$. Step 1: Rewrite as $\\tan x + \\tan 2x = 1 - \\tan x\\tan 2x$. Step 2: So $\\frac{\\tan x + \\tan 2x}{1 - \\tan x\\tan 2x} = 1$. Step 3: The left side is $\\tan(2x - x) = \\tan x$, so $\\tan x = 1$. Step 4: So $x = n\\pi + \\frac{\\pi}{4}$, $n \\in \\mathbb{Z}$. Which step is wrong?",
+    "options": [
+      "Step 2",
+      "Step 1",
+      "Step 4",
+      "Step 3"
+    ],
+    "answer": 3,
+    "explanation": "$\\frac{\\tan x + \\tan 2x}{1 - \\tan x\\tan 2x} = \\tan(x + 2x) = \\tan 3x$. So $\\tan 3x = 1$ and $x = \\frac{n\\pi}{3} + \\frac{\\pi}{12}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A student finds the general solution of $\\cos x = -\\frac{1}{2}$. Step 1: $\\cos\\frac{2\\pi}{3} = -\\frac{1}{2}$. Step 2: So $\\cos x = \\cos\\frac{2\\pi}{3}$. Step 3: So $x = n\\pi \\pm \\frac{2\\pi}{3}$, $n \\in \\mathbb{Z}$. What is the correct final answer?",
+    "options": [
+      "$x = n\\pi + (-1)^n\\frac{2\\pi}{3}$",
+      "$x = 2n\\pi \\pm \\frac{2\\pi}{3}$",
+      "$x = 2n\\pi \\pm \\frac{\\pi}{3}$",
+      "$x = n\\pi \\pm \\frac{2\\pi}{3}$"
+    ],
+    "answer": 1,
+    "explanation": "For cosine, $\\cos x = \\cos\\alpha$ gives $x = 2n\\pi \\pm \\alpha$, so $x = 2n\\pi \\pm \\frac{2\\pi}{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student solves $\\sin x - \\sqrt{3}\\cos x = 1$. Step 1: Divide by $2$: $\\frac{1}{2}\\sin x - \\frac{\\sqrt{3}}{2}\\cos x = \\frac{1}{2}$. Step 2: This is $\\sin\\left(x + \\frac{\\pi}{3}\\right) = \\frac{1}{2}$. Step 3: So $x + \\frac{\\pi}{3} = n\\pi + (-1)^n\\frac{\\pi}{6}$. Step 4: So $x = n\\pi + (-1)^n\\frac{\\pi}{6} - \\frac{\\pi}{3}$. Which step is wrong?",
+    "options": [
+      "Step 1",
+      "Step 2",
+      "Step 4",
+      "Step 3"
+    ],
+    "answer": 1,
+    "explanation": "$\\sin x\\cos\\frac{\\pi}{3} - \\cos x\\sin\\frac{\\pi}{3} = \\sin\\left(x - \\frac{\\pi}{3}\\right)$, so the equation is $\\sin\\left(x - \\frac{\\pi}{3}\\right) = \\frac{1}{2}$ and $x = n\\pi + (-1)^n\\frac{\\pi}{6} + \\frac{\\pi}{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A student solves $4\\sin^2 x = 3$ for $0 \\le x \\le \\pi$. Step 1: $\\sin^2 x = \\frac{3}{4}$. Step 2: Since $\\sin x \\ge 0$ on $[0, \\pi]$, $\\sin x = \\frac{\\sqrt{3}}{2}$. Step 3: So $x = \\frac{\\pi}{3}$ only. What is the correct final answer?",
+    "options": [
+      "$\\frac{\\pi}{3}$ only",
+      "$\\frac{2\\pi}{3}$ only",
+      "$\\frac{\\pi}{6}$ and $\\frac{5\\pi}{6}$",
+      "$\\frac{\\pi}{3}$ and $\\frac{2\\pi}{3}$"
+    ],
+    "answer": 3,
+    "explanation": "On $[0, \\pi]$ sine takes the value $\\frac{\\sqrt{3}}{2}$ twice: at $\\frac{\\pi}{3}$ and at $\\pi - \\frac{\\pi}{3} = \\frac{2\\pi}{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A student solves $\\cos x + \\cos 3x = \\cos 2x$ for $0 \\le x \\le \\pi$. Step 1: $\\cos x + \\cos 3x = 2\\cos 2x\\sin x$. Step 2: So $2\\cos 2x\\sin x - \\cos 2x = 0$. Step 3: So $\\cos 2x(2\\sin x - 1) = 0$. Step 4: So $x = \\frac{\\pi}{4}, \\frac{3\\pi}{4}, \\frac{\\pi}{6}, \\frac{5\\pi}{6}$. Which step is wrong?",
+    "options": [
+      "Step 3",
+      "Step 1",
+      "Step 4",
+      "Step 2"
+    ],
+    "answer": 1,
+    "explanation": "$\\cos 3x + \\cos x = 2\\cos 2x\\cos x$. Then $\\cos 2x(2\\cos x - 1) = 0$, giving $x = \\frac{\\pi}{4}, \\frac{3\\pi}{4}$ and $\\frac{\\pi}{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student finds the general solution of $\\tan x + \\cot x = 2$. Step 1: $\\tan x + \\cot x = \\frac{\\sin^2 x + \\cos^2 x}{\\sin x\\cos x} = \\frac{1}{\\sin x\\cos x}$. Step 2: So $\\sin x\\cos x = \\frac{1}{2}$. Step 3: So $\\sin 2x = \\frac{1}{2}$. Step 4: So $x = \\frac{n\\pi}{2} + (-1)^n\\frac{\\pi}{12}$. What is the correct final answer?",
+    "options": [
+      "$x = n\\pi + \\frac{\\pi}{4}$",
+      "$x = \\frac{n\\pi}{2} + \\frac{\\pi}{4}$",
+      "$x = \\frac{n\\pi}{2} + (-1)^n\\frac{\\pi}{12}$",
+      "$x = 2n\\pi + \\frac{\\pi}{4}$"
+    ],
+    "answer": 0,
+    "explanation": "$\\sin 2x = 2\\sin x\\cos x = 2 \\cdot \\frac{1}{2} = 1$, so $2x = 2n\\pi + \\frac{\\pi}{2}$ and $x = n\\pi + \\frac{\\pi}{4}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A student solves $\\tan^2 x = 3$ for $0 < x < \\pi$. Step 1: $\\tan x = \\pm\\sqrt{3}$. Step 2: $\\tan x = \\sqrt{3}$ gives $x = \\frac{\\pi}{3}$. Step 3: $\\tan x = -\\sqrt{3}$ gives $x = \\frac{5\\pi}{6}$. Step 4: So $x = \\frac{\\pi}{3}$ and $x = \\frac{5\\pi}{6}$. Which step is wrong?",
+    "options": [
+      "Step 1",
+      "Step 4",
+      "Step 3",
+      "Step 2"
+    ],
+    "answer": 2,
+    "explanation": "$\\tan\\frac{5\\pi}{6} = -\\frac{1}{\\sqrt{3}}$. In $(0, \\pi)$, $\\tan x = -\\sqrt{3}$ at $x = \\pi - \\frac{\\pi}{3} = \\frac{2\\pi}{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student finds the smallest positive $x$ with $\\sin x + \\sin 5x = \\sin 3x$. Step 1: $\\sin x + \\sin 5x = 2\\sin 3x\\cos 2x$. Step 2: So $\\sin 3x(2\\cos 2x - 1) = 0$. Step 3: $\\cos 2x = \\frac{1}{2}$ gives $x = \\frac{\\pi}{3}$ at the smallest. Step 4: $\\sin 3x = 0$ also gives $x = \\frac{\\pi}{3}$, so the answer is $\\frac{\\pi}{3}$. What is the correct final answer?",
+    "options": [
+      "$\\frac{\\pi}{6}$",
+      "$\\frac{\\pi}{12}$",
+      "$\\frac{\\pi}{9}$",
+      "$\\frac{\\pi}{3}$"
+    ],
+    "answer": 0,
+    "explanation": "$\\cos 2x = \\frac{1}{2}$ gives $2x = \\frac{\\pi}{3}$, so $x = \\frac{\\pi}{6}$, which is smaller than $\\frac{\\pi}{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student finds the general solution of $\\sin^2 x = \\frac{1}{4}$. Step 1: $\\sin x = \\pm\\frac{1}{2}$. Step 2: $\\sin x = \\frac{1}{2}$ gives $x = n\\pi + (-1)^n\\frac{\\pi}{6}$. Step 3: $\\sin x = -\\frac{1}{2}$ gives $x = n\\pi - (-1)^n\\frac{\\pi}{6}$. Step 4: Together, $x = 2n\\pi \\pm \\frac{\\pi}{6}$. What is the correct final answer?",
+    "options": [
+      "$x = n\\pi \\pm \\frac{\\pi}{6}$",
+      "$x = n\\pi \\pm \\frac{\\pi}{3}$",
+      "$x = 2n\\pi \\pm \\frac{\\pi}{6}$",
+      "$x = n\\pi + (-1)^n\\frac{\\pi}{6}$"
+    ],
+    "answer": 0,
+    "explanation": "$\\sin^2 x = \\sin^2\\frac{\\pi}{6}$ has the solution $x = n\\pi \\pm \\frac{\\pi}{6}$; the form $2n\\pi \\pm \\frac{\\pi}{6}$ misses values such as $\\frac{5\\pi}{6}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A student solves $\\cos x - \\sin x = 1$ for $0 \\le x < 2\\pi$. Step 1: Write it as $\\sqrt{2}\\cos\\left(x + \\frac{\\pi}{4}\\right) = 1$. Step 2: So $\\cos\\left(x + \\frac{\\pi}{4}\\right) = \\frac{1}{\\sqrt{2}}$. Step 3: So $x + \\frac{\\pi}{4} = \\frac{\\pi}{4}$ or $\\frac{3\\pi}{4}$. Step 4: So $x = 0$ or $\\frac{\\pi}{2}$. What is the correct final answer?",
+    "options": [
+      "$0$ and $\\frac{\\pi}{2}$",
+      "$0$ and $\\frac{3\\pi}{2}$",
+      "$0$ and $\\frac{7\\pi}{4}$",
+      "$\\frac{\\pi}{2}$ and $\\pi$"
+    ],
+    "answer": 1,
+    "explanation": "$\\cos\\frac{3\\pi}{4}$ is negative; the angles with cosine $\\frac{1}{\\sqrt{2}}$ are $\\frac{\\pi}{4}$ and $\\frac{7\\pi}{4}$. So $x = 0$ or $\\frac{3\\pi}{2}$ (check: $0 - (-1) = 1$)."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Inverse Trigonometric Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A student evaluates $\\sin^{-1}\\left(\\sin\\frac{2\\pi}{3}\\right)$. Step 1: $\\sin^{-1}(\\sin\\theta) = \\theta$ for every real $\\theta$. Step 2: Here $\\theta = \\frac{2\\pi}{3}$. Step 3: So the value is $\\frac{2\\pi}{3}$. What is the correct final answer?",
+    "options": [
+      "$\\frac{2\\pi}{3}$",
+      "$\\frac{\\pi}{6}$",
+      "$-\\frac{\\pi}{3}$",
+      "$\\frac{\\pi}{3}$"
+    ],
+    "answer": 3,
+    "explanation": "$\\sin^{-1}(\\sin\\theta) = \\theta$ only for $\\theta$ in $\\left[-\\frac{\\pi}{2}, \\frac{\\pi}{2}\\right]$. $\\sin\\frac{2\\pi}{3} = \\frac{\\sqrt{3}}{2}$, and the angle in that range with this sine is $\\frac{\\pi}{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Inverse Trigonometric Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A student evaluates $\\cos\\left(\\tan^{-1}\\frac{3}{4}\\right)$. Step 1: Let $\\theta = \\tan^{-1}\\frac{3}{4}$, so $\\tan\\theta = \\frac{3}{4}$ with $0 < \\theta < \\frac{\\pi}{2}$. Step 2: Draw a right triangle with opposite side $3$ and adjacent side $4$. Step 3: The hypotenuse is $5$. Step 4: So $\\cos\\theta = \\frac{3}{5}$. Which step is wrong?",
+    "options": [
+      "Step 2",
+      "Step 4",
+      "Step 1",
+      "Step 3"
+    ],
+    "answer": 1,
+    "explanation": "Cosine is adjacent over hypotenuse, so $\\cos\\theta = \\frac{4}{5}$; $\\frac{3}{5}$ is $\\sin\\theta$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Inverse Trigonometric Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student evaluates $\\tan^{-1}\\frac{1}{4} + \\tan^{-1}\\frac{3}{5}$. Step 1: For $ab < 1$, $\\tan^{-1}a + \\tan^{-1}b = \\tan^{-1}\\frac{a + b}{1 - ab}$. Step 2: The denominator is $1 + \\frac{3}{20} = \\frac{23}{20}$ and the numerator is $\\frac{17}{20}$. Step 3: So the ratio is $\\frac{17}{23}$. Step 4: So the sum is $\\tan^{-1}\\frac{17}{23}$. What is the correct final answer?",
+    "options": [
+      "$\\tan^{-1}\\frac{17}{20}$",
+      "$\\frac{\\pi}{3}$",
+      "$\\tan^{-1}\\frac{17}{23}$",
+      "$\\frac{\\pi}{4}$"
+    ],
+    "answer": 3,
+    "explanation": "The denominator is $1 - ab = 1 - \\frac{3}{20} = \\frac{17}{20}$, so the ratio is $\\frac{17/20}{17/20} = 1$ and the sum is $\\frac{\\pi}{4}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Inverse Trigonometric Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student evaluates $\\sin\\left(2\\tan^{-1}\\frac{1}{3}\\right)$. Step 1: Let $\\theta = \\tan^{-1}\\frac{1}{3}$. Step 2: $\\sin 2\\theta = \\frac{2\\tan\\theta}{1 - \\tan^2\\theta}$. Step 3: $= \\frac{2/3}{1 - 1/9} = \\frac{2/3}{8/9}$. Step 4: $= \\frac{3}{4}$. Which step is wrong?",
+    "options": [
+      "Step 4",
+      "Step 2",
+      "Step 3",
+      "Step 1"
+    ],
+    "answer": 1,
+    "explanation": "$\\frac{2\\tan\\theta}{1 - \\tan^2\\theta}$ is $\\tan 2\\theta$. The right formula is $\\sin 2\\theta = \\frac{2\\tan\\theta}{1 + \\tan^2\\theta} = \\frac{2/3}{10/9} = \\frac{3}{5}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Inverse Trigonometric Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student evaluates $\\cos^{-1}\\left(\\cos\\frac{5\\pi}{3}\\right)$. Step 1: $\\cos\\frac{5\\pi}{3} = \\cos\\left(2\\pi - \\frac{\\pi}{3}\\right) = \\cos\\frac{\\pi}{3}$. Step 2: $\\cos\\frac{\\pi}{3} = -\\frac{1}{2}$. Step 3: So the value is $\\cos^{-1}\\left(-\\frac{1}{2}\\right) = \\frac{2\\pi}{3}$. What is the correct final answer?",
+    "options": [
+      "$\\frac{\\pi}{3}$",
+      "$\\frac{5\\pi}{3}$",
+      "$\\frac{2\\pi}{3}$",
+      "$-\\frac{\\pi}{3}$"
+    ],
+    "answer": 0,
+    "explanation": "$\\cos\\frac{\\pi}{3} = \\frac{1}{2}$, so the value is $\\cos^{-1}\\frac{1}{2} = \\frac{\\pi}{3}$, which lies in the range $[0, \\pi]$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Inverse Trigonometric Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A student solves $\\tan^{-1}(2x) + \\tan^{-1}(3x) = \\frac{\\pi}{4}$. Step 1: $\\frac{2x + 3x}{1 - 6x^2} = 1$. Step 2: $6x^2 + 5x - 1 = 0$. Step 3: $(6x - 1)(x + 1) = 0$, so $x = \\frac{1}{6}$ or $x = -1$. Step 4: Both values satisfy the equation. Which step is wrong?",
+    "options": [
+      "Step 3",
+      "Step 1",
+      "Step 4",
+      "Step 2"
+    ],
+    "answer": 2,
+    "explanation": "At $x = -1$ both inverse tangents are negative, so their sum is negative ($-\\frac{3\\pi}{4}$), not $\\frac{\\pi}{4}$. Only $x = \\frac{1}{6}$ works."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Inverse Trigonometric Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student evaluates $\\sin^{-1}\\frac{1}{2} + \\cos^{-1}\\left(-\\frac{1}{2}\\right)$. Step 1: $\\sin^{-1}\\frac{1}{2} = \\frac{\\pi}{6}$. Step 2: $\\cos^{-1}(-x) = -\\cos^{-1}x$. Step 3: So $\\cos^{-1}\\left(-\\frac{1}{2}\\right) = -\\frac{\\pi}{3}$. Step 4: The sum is $-\\frac{\\pi}{6}$. What is the correct final answer?",
+    "options": [
+      "$\\frac{\\pi}{2}$",
+      "$\\frac{\\pi}{3}$",
+      "$\\frac{5\\pi}{6}$",
+      "$-\\frac{\\pi}{6}$"
+    ],
+    "answer": 2,
+    "explanation": "$\\cos^{-1}(-x) = \\pi - \\cos^{-1}x$, so $\\cos^{-1}\\left(-\\frac{1}{2}\\right) = \\frac{2\\pi}{3}$ and the sum is $\\frac{\\pi}{6} + \\frac{2\\pi}{3} = \\frac{5\\pi}{6}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Inverse Trigonometric Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student simplifies $2\\tan^{-1}\\frac{1}{2}$ to a single inverse tangent. Step 1: For $|x| < 1$, $2\\tan^{-1}x = \\tan^{-1}\\frac{2x}{1 - x^2}$. Step 2: With $x = \\frac{1}{2}$, $2x = 1$. Step 3: $1 - x^2 = \\frac{1}{2}$. Step 4: So $2\\tan^{-1}\\frac{1}{2} = \\tan^{-1}2$. Which step is wrong?",
+    "options": [
+      "Step 2",
+      "Step 3",
+      "Step 4",
+      "Step 1"
+    ],
+    "answer": 1,
+    "explanation": "$1 - \\left(\\frac{1}{2}\\right)^2 = \\frac{3}{4}$, so $2\\tan^{-1}\\frac{1}{2} = \\tan^{-1}\\frac{1}{3/4} = \\tan^{-1}\\frac{4}{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Inverse Trigonometric Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student evaluates $\\cos\\left(\\sin^{-1}\\frac{3}{5} + \\sin^{-1}\\frac{5}{13}\\right)$. Step 1: Let $A = \\sin^{-1}\\frac{3}{5}$; then $\\cos A = \\frac{4}{5}$. Step 2: Let $B = \\sin^{-1}\\frac{5}{13}$; then $\\cos B = \\frac{12}{13}$. Step 3: $\\cos(A + B) = \\cos A\\cos B + \\sin A\\sin B$. Step 4: $= \\frac{48}{65} + \\frac{15}{65} = \\frac{63}{65}$. What is the correct final answer?",
+    "options": [
+      "$\\frac{33}{65}$",
+      "$\\frac{63}{65}$",
+      "$\\frac{16}{65}$",
+      "$\\frac{56}{65}$"
+    ],
+    "answer": 0,
+    "explanation": "$\\cos(A + B) = \\cos A\\cos B - \\sin A\\sin B = \\frac{48}{65} - \\frac{15}{65} = \\frac{33}{65}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Inverse Trigonometric Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A student finds the domain of $\\sin^{-1}(3x - 2)$. Step 1: We need $-1 \\le 3x - 2 \\le 1$. Step 2: Adding $2$: $0 \\le 3x \\le 3$. Step 3: Dividing by $3$: $0 \\le x \\le 1$. Step 4: So the domain is $[0, 1]$. Which step is wrong?",
+    "options": [
+      "Step 4",
+      "Step 3",
+      "Step 1",
+      "Step 2"
+    ],
+    "answer": 3,
+    "explanation": "Adding $2$ to $-1$ gives $1$, so $1 \\le 3x \\le 3$ and the domain is $\\left[\\frac{1}{3}, 1\\right]$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Inverse Trigonometric Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student solves $\\cos^{-1}x - \\sin^{-1}x = \\frac{\\pi}{6}$. Step 1: $\\cos^{-1}x = \\frac{\\pi}{2} - \\sin^{-1}x$. Step 2: So $\\frac{\\pi}{2} - 2\\sin^{-1}x = \\frac{\\pi}{6}$, that is $2\\sin^{-1}x = \\frac{\\pi}{3}$. Step 3: So $\\sin^{-1}x = \\frac{\\pi}{3}$. Step 4: So $x = \\frac{\\sqrt{3}}{2}$. What is the correct final answer?",
+    "options": [
+      "$\\frac{\\sqrt{3}}{2}$",
+      "$\\frac{1}{2}$",
+      "$-\\frac{1}{2}$",
+      "$\\frac{1}{\\sqrt{2}}$"
+    ],
+    "answer": 1,
+    "explanation": "From $2\\sin^{-1}x = \\frac{\\pi}{3}$ we get $\\sin^{-1}x = \\frac{\\pi}{6}$, so $x = \\frac{1}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Inverse Trigonometric Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For $-\\frac{\\pi}{2} < x < \\frac{\\pi}{2}$, a student simplifies $\\tan^{-1}\\frac{\\cos x}{1 + \\sin x}$. Step 1: $\\cos x = \\left(\\cos\\frac{x}{2} - \\sin\\frac{x}{2}\\right)\\left(\\cos\\frac{x}{2} + \\sin\\frac{x}{2}\\right)$. Step 2: $1 + \\sin x = \\left(\\cos\\frac{x}{2} - \\sin\\frac{x}{2}\\right)^2$. Step 3: So the fraction is $\\frac{\\cos\\frac{x}{2} + \\sin\\frac{x}{2}}{\\cos\\frac{x}{2} - \\sin\\frac{x}{2}} = \\frac{1 + \\tan\\frac{x}{2}}{1 - \\tan\\frac{x}{2}}$. Step 4: $= \\tan\\left(\\frac{\\pi}{4} + \\frac{x}{2}\\right)$, so the answer is $\\frac{\\pi}{4} + \\frac{x}{2}$. Which step is wrong?",
+    "options": [
+      "Step 1",
+      "Step 2",
+      "Step 4",
+      "Step 3"
+    ],
+    "answer": 1,
+    "explanation": "$1 + \\sin x = \\cos^2\\frac{x}{2} + \\sin^2\\frac{x}{2} + 2\\sin\\frac{x}{2}\\cos\\frac{x}{2} = \\left(\\cos\\frac{x}{2} + \\sin\\frac{x}{2}\\right)^2$. Then the fraction is $\\tan\\left(\\frac{\\pi}{4} - \\frac{x}{2}\\right)$ and the answer is $\\frac{\\pi}{4} - \\frac{x}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Inverse Trigonometric Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A student evaluates $\\tan^{-1}(-1)$. Step 1: $\\tan\\frac{\\pi}{4} = 1$. Step 2: $\\tan\\frac{3\\pi}{4} = -1$. Step 3: So $\\tan^{-1}(-1) = \\frac{3\\pi}{4}$. What is the correct final answer?",
+    "options": [
+      "$-\\frac{\\pi}{4}$",
+      "$\\frac{\\pi}{4}$",
+      "$\\frac{3\\pi}{4}$",
+      "$-\\frac{3\\pi}{4}$"
+    ],
+    "answer": 0,
+    "explanation": "The range of $\\tan^{-1}$ is $\\left(-\\frac{\\pi}{2}, \\frac{\\pi}{2}\\right)$, and the angle there with tangent $-1$ is $-\\frac{\\pi}{4}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Inverse Trigonometric Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student evaluates $\\sin\\left(\\cos^{-1}\\left(-\\frac{2}{3}\\right)\\right)$. Step 1: Let $\\theta = \\cos^{-1}\\left(-\\frac{2}{3}\\right)$, so $\\cos\\theta = -\\frac{2}{3}$. Step 2: $\\theta$ lies in $\\left(\\pi, \\frac{3\\pi}{2}\\right)$, the third quadrant. Step 3: $\\sin^2\\theta = 1 - \\frac{4}{9} = \\frac{5}{9}$. Step 4: Sine is negative there, so $\\sin\\theta = -\\frac{\\sqrt{5}}{3}$. Which step is wrong?",
+    "options": [
+      "Step 4",
+      "Step 3",
+      "Step 2",
+      "Step 1"
+    ],
+    "answer": 2,
+    "explanation": "The range of $\\cos^{-1}$ is $[0, \\pi]$, so $\\theta$ is in the second quadrant, where sine is positive: $\\sin\\theta = \\frac{\\sqrt{5}}{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Inverse Trigonometric Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A student evaluates $\\cot^{-1}\\sqrt{3} + \\sec^{-1}2$. Step 1: $\\cot^{-1}\\sqrt{3} = \\frac{\\pi}{3}$. Step 2: $\\sec^{-1}2 = \\cos^{-1}\\frac{1}{2} = \\frac{\\pi}{3}$. Step 3: The sum is $\\frac{2\\pi}{3}$. What is the correct final answer?",
+    "options": [
+      "$\\frac{\\pi}{3}$",
+      "$\\frac{5\\pi}{6}$",
+      "$\\frac{2\\pi}{3}$",
+      "$\\frac{\\pi}{2}$"
+    ],
+    "answer": 3,
+    "explanation": "$\\cot\\frac{\\pi}{6} = \\sqrt{3}$, so $\\cot^{-1}\\sqrt{3} = \\frac{\\pi}{6}$ and the sum is $\\frac{\\pi}{6} + \\frac{\\pi}{3} = \\frac{\\pi}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Inverse Trigonometric Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A student evaluates $\\tan^{-1}1 + \\tan^{-1}2 + \\tan^{-1}3$. Step 1: Combine $\\tan^{-1}2 + \\tan^{-1}3$ with the sum formula. Step 2: $\\tan^{-1}2 + \\tan^{-1}3 = \\tan^{-1}\\frac{2 + 3}{1 - 6}$. Step 3: $= \\tan^{-1}(-1) = -\\frac{\\pi}{4}$. Step 4: Adding $\\tan^{-1}1 = \\frac{\\pi}{4}$, the total is $0$. Which step is wrong?",
+    "options": [
+      "Step 3",
+      "Step 1",
+      "Step 2",
+      "Step 4"
+    ],
+    "answer": 2,
+    "explanation": "Here $ab = 6 > 1$ with $a, b > 0$, so $\\tan^{-1}2 + \\tan^{-1}3 = \\pi + \\tan^{-1}\\frac{5}{-5} = \\frac{3\\pi}{4}$, and the total is $\\pi$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Inverse Trigonometric Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Given $\\sin^{-1}x = \\frac{\\pi}{5}$, a student finds $\\cos^{-1}x$. Step 1: $\\sin^{-1}x + \\cos^{-1}x = \\pi$. Step 2: So $\\cos^{-1}x = \\pi - \\frac{\\pi}{5}$. Step 3: $= \\frac{4\\pi}{5}$. What is the correct final answer?",
+    "options": [
+      "$\\frac{\\pi}{5}$",
+      "$\\frac{3\\pi}{10}$",
+      "$\\frac{4\\pi}{5}$",
+      "$\\frac{7\\pi}{10}$"
+    ],
+    "answer": 1,
+    "explanation": "$\\sin^{-1}x + \\cos^{-1}x = \\frac{\\pi}{2}$, so $\\cos^{-1}x = \\frac{\\pi}{2} - \\frac{\\pi}{5} = \\frac{3\\pi}{10}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Inverse Trigonometric Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student evaluates $\\tan\\left(\\frac{1}{2}\\cos^{-1}\\frac{3}{5}\\right)$. Step 1: Let $\\theta = \\cos^{-1}\\frac{3}{5}$, so $0 < \\theta < \\frac{\\pi}{2}$. Step 2: $\\tan\\frac{\\theta}{2} = \\sqrt{\\frac{1 - \\cos\\theta}{1 + \\cos\\theta}}$, positive since $\\frac{\\theta}{2}$ is acute. Step 3: $= \\sqrt{\\frac{1 + 3/5}{1 - 3/5}} = \\sqrt{4}$. Step 4: $= 2$. Which step is wrong?",
+    "options": [
+      "Step 4",
+      "Step 2",
+      "Step 1",
+      "Step 3"
+    ],
+    "answer": 3,
+    "explanation": "The substitution swapped the top and bottom: $\\sqrt{\\frac{1 - 3/5}{1 + 3/5}} = \\sqrt{\\frac{2/5}{8/5}} = \\frac{1}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Properties of Triangles",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In triangle $ABC$, $a = 5$, $b = 7$, $c = 8$. A student finds angle $B$. Step 1: $\\cos B = \\frac{a^2 + b^2 - c^2}{2ab}$. Step 2: $= \\frac{25 + 49 - 64}{2 \\cdot 5 \\cdot 7}$. Step 3: $= \\frac{10}{70} = \\frac{1}{7}$. Step 4: So $B = \\cos^{-1}\\frac{1}{7}$. Which step is wrong?",
+    "options": [
+      "Step 2",
+      "Step 1",
+      "Step 4",
+      "Step 3"
+    ],
+    "answer": 1,
+    "explanation": "That formula gives $\\cos C$. For $B$: $\\cos B = \\frac{a^2 + c^2 - b^2}{2ac} = \\frac{25 + 64 - 49}{80} = \\frac{1}{2}$, so $B = 60^\\circ$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Properties of Triangles",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In triangle $ABC$, $a = 4$, $b = 6$, $C = 60^\\circ$. A student finds $c$. Step 1: $c^2 = a^2 + b^2 - 2ab\\cos C$. Step 2: $= 16 + 36 - 48\\cos 60^\\circ$. Step 3: $= 52 - 48 = 4$. Step 4: So $c = 2$. What is the correct final answer?",
+    "options": [
+      "$4\\sqrt{2}$",
+      "$2\\sqrt{7}$",
+      "$2$",
+      "$2\\sqrt{19}$"
+    ],
+    "answer": 1,
+    "explanation": "The student dropped $\\cos 60^\\circ = \\frac{1}{2}$: $c^2 = 52 - 24 = 28$, so $c = 2\\sqrt{7}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Properties of Triangles",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student finds the area of a triangle with sides $7$, $8$, $9$ by Hero's formula. Step 1: $s = \\frac{7 + 8 + 9}{2} = 12$. Step 2: $s - a = 5$, $s - b = 4$, $s - c = 2$. Step 3: Area $= \\sqrt{12 \\cdot 5 \\cdot 4 \\cdot 2} = \\sqrt{480}$. Step 4: $= 4\\sqrt{30}$. Which step is wrong?",
+    "options": [
+      "Step 3",
+      "Step 4",
+      "Step 2",
+      "Step 1"
+    ],
+    "answer": 2,
+    "explanation": "$s - c = 12 - 9 = 3$, so the area is $\\sqrt{12 \\cdot 5 \\cdot 4 \\cdot 3} = \\sqrt{720} = 12\\sqrt{5}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Properties of Triangles",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In triangle $ABC$, $A = 45^\\circ$, $B = 60^\\circ$, $a = 10$. A student finds $b$. Step 1: By the sine rule, $\\frac{a}{\\sin A} = \\frac{b}{\\sin B}$. Step 2: So $b = \\frac{a\\sin A}{\\sin B}$. Step 3: $= \\frac{10 \\cdot \\frac{1}{\\sqrt{2}}}{\\frac{\\sqrt{3}}{2}} = \\frac{10\\sqrt{6}}{3}$. What is the correct final answer?",
+    "options": [
+      "$5\\sqrt{6}$",
+      "$10\\sqrt{3}$",
+      "$5\\sqrt{2}$",
+      "$\\frac{10\\sqrt{6}}{3}$"
+    ],
+    "answer": 0,
+    "explanation": "Rearranging gives $b = \\frac{a\\sin B}{\\sin A} = \\frac{10 \\cdot \\frac{\\sqrt{3}}{2}}{\\frac{1}{\\sqrt{2}}} = 5\\sqrt{6}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Properties of Triangles",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student finds the circumradius $R$ of a triangle with sides $5$, $5$, $6$. Step 1: $s = 8$. Step 2: Area $\\Delta = \\sqrt{8 \\cdot 3 \\cdot 3 \\cdot 2} = 12$. Step 3: $R = \\frac{abc}{2\\Delta}$. Step 4: $= \\frac{150}{24} = \\frac{25}{4}$. Which step is wrong?",
+    "options": [
+      "Step 3",
+      "Step 1",
+      "Step 2",
+      "Step 4"
+    ],
+    "answer": 0,
+    "explanation": "The formula is $R = \\frac{abc}{4\\Delta}$, so $R = \\frac{150}{48} = \\frac{25}{8}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Properties of Triangles",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student finds the inradius $r$ of a triangle with sides $5$, $12$, $13$. Step 1: It is right-angled, since $25 + 144 = 169$. Step 2: Area $\\Delta = \\frac{1}{2} \\cdot 5 \\cdot 12 = 30$. Step 3: $r = \\frac{\\Delta}{a + b + c} = \\frac{30}{30} = 1$. What is the correct final answer?",
+    "options": [
+      "$2$",
+      "$2.5$",
+      "$6.5$",
+      "$1$"
+    ],
+    "answer": 0,
+    "explanation": "$r = \\frac{\\Delta}{s}$ with the semi-perimeter $s = 15$, so $r = \\frac{30}{15} = 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Properties of Triangles",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In triangle $ABC$, $a = 4$, $b = 6$, $c = 9$. A student finds the largest angle. Step 1: The largest angle is opposite the smallest side, so it is $A$. Step 2: $\\cos A = \\frac{b^2 + c^2 - a^2}{2bc}$. Step 3: $= \\frac{36 + 81 - 16}{108} = \\frac{101}{108}$. Step 4: So the largest angle is $\\cos^{-1}\\frac{101}{108}$. Which step is wrong?",
+    "options": [
+      "Step 2",
+      "Step 4",
+      "Step 1",
+      "Step 3"
+    ],
+    "answer": 2,
+    "explanation": "The largest angle is opposite the largest side, so it is $C$, with $\\cos C = \\frac{16 + 36 - 81}{48} = -\\frac{29}{48}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Properties of Triangles",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In triangle $ABC$, $b = 8$, $c = 5$, $A = 60^\\circ$. A student finds the area. Step 1: Area $= \\frac{1}{2}bc\\cos A$. Step 2: $= \\frac{1}{2} \\cdot 8 \\cdot 5 \\cdot \\frac{1}{2}$. Step 3: $= 10$. What is the correct final answer?",
+    "options": [
+      "$20$",
+      "$10\\sqrt{3}$",
+      "$10$",
+      "$20\\sqrt{3}$"
+    ],
+    "answer": 1,
+    "explanation": "The area formula uses the sine: $\\frac{1}{2}bc\\sin A = \\frac{1}{2} \\cdot 8 \\cdot 5 \\cdot \\frac{\\sqrt{3}}{2} = 10\\sqrt{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Properties of Triangles",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In triangle $ABC$, $a\\cos A = b\\cos B$. A student decides the type of triangle. Step 1: By the sine rule, $a = 2R\\sin A$ and $b = 2R\\sin B$. Step 2: So $\\sin A\\cos A = \\sin B\\cos B$. Step 3: So $\\sin 2A = \\sin 2B$. Step 4: So $A = B$, and the triangle is isosceles only. What is the correct final answer?",
+    "options": [
+      "right-angled only",
+      "equilateral",
+      "isosceles only",
+      "isosceles or right-angled"
+    ],
+    "answer": 3,
+    "explanation": "$\\sin 2A = \\sin 2B$ also holds when $2A = \\pi - 2B$, that is $A + B = \\frac{\\pi}{2}$. So the triangle is isosceles or right-angled."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Properties of Triangles",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In triangle $ABC$, $A = 30^\\circ$, $a = 5$, $b = 8$. A student works on angle $B$. Step 1: By the sine rule, $\\frac{a}{\\sin A} = \\frac{b}{\\sin B}$. Step 2: So $\\sin B = \\frac{b\\sin A}{a}$. Step 3: $= \\frac{8 \\cdot \\frac{1}{2}}{5} = \\frac{4}{5}$. Step 4: So $B = \\sin^{-1}\\frac{4}{5}$ is the only possibility, and the triangle is unique. Which step is wrong?",
+    "options": [
+      "Step 1",
+      "Step 3",
+      "Step 4",
+      "Step 2"
+    ],
+    "answer": 2,
+    "explanation": "$B$ may also be the obtuse angle $180^\\circ - \\sin^{-1}\\frac{4}{5} \\approx 126.9^\\circ$, and $30^\\circ + 126.9^\\circ < 180^\\circ$, so two triangles are possible."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Properties of Triangles",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A triangle has sides $6$, $8$, $10$. A student finds the cosine of its smallest angle. Step 1: The smallest angle is opposite the side $6$. Step 2: $\\cos\\theta = \\frac{6^2 + 8^2 - 10^2}{2 \\cdot 6 \\cdot 8}$. Step 3: $= 0$, so $\\theta = 90^\\circ$. What is the correct final answer?",
+    "options": [
+      "$\\frac{4}{5}$",
+      "$\\frac{3}{5}$",
+      "$0$",
+      "$\\frac{3}{4}$"
+    ],
+    "answer": 0,
+    "explanation": "For the angle opposite $6$, the side $6$ is subtracted: $\\cos\\theta = \\frac{8^2 + 10^2 - 6^2}{2 \\cdot 8 \\cdot 10} = \\frac{128}{160} = \\frac{4}{5}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Properties of Triangles",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A triangle has sides $a = 13$, $b = 14$, $c = 15$. A student finds $\\tan\\frac{A}{2}$. Step 1: $s = 21$, so $s - a = 8$, $s - b = 7$, $s - c = 6$. Step 2: $\\tan\\frac{A}{2} = \\sqrt{\\frac{(s - b)(s - c)}{s(s - a)}}$. Step 3: $= \\sqrt{\\frac{8 \\cdot 7}{21 \\cdot 6}}$. Step 4: $= \\sqrt{\\frac{4}{9}} = \\frac{2}{3}$. Which step is wrong?",
+    "options": [
+      "Step 1",
+      "Step 4",
+      "Step 2",
+      "Step 3"
+    ],
+    "answer": 3,
+    "explanation": "Substituting correctly gives $\\sqrt{\\frac{7 \\cdot 6}{21 \\cdot 8}} = \\sqrt{\\frac{42}{168}} = \\frac{1}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Properties of Triangles",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In triangle $ABC$, $a = 6$, $b = 10$, $C = 120^\\circ$. A student finds $c$. Step 1: $c^2 = a^2 + b^2 - 2ab\\cos C$. Step 2: $\\cos 120^\\circ = -\\frac{1}{2}$. Step 3: $c^2 = 136 - 60 = 76$. Step 4: So $c = 2\\sqrt{19}$. What is the correct final answer?",
+    "options": [
+      "$16$",
+      "$14$",
+      "$2\\sqrt{34}$",
+      "$2\\sqrt{19}$"
+    ],
+    "answer": 1,
+    "explanation": "$-2ab\\cos C = -120 \\cdot \\left(-\\frac{1}{2}\\right) = +60$, so $c^2 = 136 + 60 = 196$ and $c = 14$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Properties of Triangles",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In triangle $ABC$, $b = 3$, $c = 1$, $A = 60^\\circ$. A student finds $\\tan\\frac{B - C}{2}$. Step 1: $\\tan\\frac{B - C}{2} = \\frac{b - c}{b + c}\\cot\\frac{A}{2}$. Step 2: $\\frac{b - c}{b + c} = \\frac{2}{4} = \\frac{1}{2}$. Step 3: $\\cot\\frac{A}{2} = \\cot 30^\\circ = \\frac{1}{\\sqrt{3}}$. Step 4: So $\\tan\\frac{B - C}{2} = \\frac{1}{2\\sqrt{3}}$. Which step is wrong?",
+    "options": [
+      "Step 2",
+      "Step 4",
+      "Step 3",
+      "Step 1"
+    ],
+    "answer": 2,
+    "explanation": "$\\cot 30^\\circ = \\sqrt{3}$, so $\\tan\\frac{B - C}{2} = \\frac{1}{2} \\cdot \\sqrt{3} = \\frac{\\sqrt{3}}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Properties of Triangles",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The angles of a triangle are in the ratio $1 : 2 : 3$. A student finds the ratio of its sides. Step 1: The angles are $30^\\circ$, $60^\\circ$, $90^\\circ$. Step 2: The sides are proportional to the angles. Step 3: So the sides are in the ratio $1 : 2 : 3$. What is the correct final answer?",
+    "options": [
+      "$1 : 2 : 3$",
+      "$\\sqrt{3} : 1 : 2$",
+      "$1 : \\sqrt{2} : \\sqrt{3}$",
+      "$1 : \\sqrt{3} : 2$"
+    ],
+    "answer": 3,
+    "explanation": "By the sine rule the sides are proportional to the sines: $\\sin 30^\\circ : \\sin 60^\\circ : \\sin 90^\\circ = \\frac{1}{2} : \\frac{\\sqrt{3}}{2} : 1 = 1 : \\sqrt{3} : 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Properties of Triangles",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A triangle has sides $a = 7$, $b = 5$, $c = 3$. A student finds its area. Step 1: $\\cos A = \\frac{b^2 + c^2 - a^2}{2bc} = \\frac{25 + 9 - 49}{30}$. Step 2: $= -\\frac{1}{2}$, so $A = 120^\\circ$. Step 3: $\\sin 120^\\circ = \\frac{1}{2}$. Step 4: Area $= \\frac{1}{2} \\cdot 5 \\cdot 3 \\cdot \\frac{1}{2} = \\frac{15}{4}$. Which step is wrong?",
+    "options": [
+      "Step 2",
+      "Step 1",
+      "Step 4",
+      "Step 3"
+    ],
+    "answer": 3,
+    "explanation": "$\\sin 120^\\circ = \\sin 60^\\circ = \\frac{\\sqrt{3}}{2}$, so the area is $\\frac{1}{2} \\cdot 15 \\cdot \\frac{\\sqrt{3}}{2} = \\frac{15\\sqrt{3}}{4}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Properties of Triangles",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In triangle $ABC$, $(a + b + c)(b + c - a) = 3bc$. A student finds angle $A$. Step 1: $(b + c)^2 - a^2 = 3bc$. Step 2: $b^2 + 2bc + c^2 - a^2 = 3bc$. Step 3: $b^2 + c^2 - a^2 = -bc$. Step 4: So $\\cos A = -\\frac{1}{2}$ and $A = 120^\\circ$. What is the correct final answer?",
+    "options": [
+      "$90^\\circ$",
+      "$60^\\circ$",
+      "$30^\\circ$",
+      "$120^\\circ$"
+    ],
+    "answer": 1,
+    "explanation": "Subtracting $2bc$ from both sides gives $b^2 + c^2 - a^2 = bc$, so $\\cos A = \\frac{bc}{2bc} = \\frac{1}{2}$ and $A = 60^\\circ$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Properties of Triangles",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In triangle $ABC$, $a = 10$ and $A = 30^\\circ$. A student finds the circumradius $R$. Step 1: $\\frac{a}{\\sin A} = 2R$. Step 2: $\\sin 30^\\circ = \\frac{1}{2}$. Step 3: $\\frac{a}{\\sin A} = \\frac{10}{1/2} = 5$. Step 4: So $R = \\frac{5}{2}$. Which step is wrong?",
+    "options": [
+      "Step 3",
+      "Step 2",
+      "Step 1",
+      "Step 4"
+    ],
+    "answer": 0,
+    "explanation": "Dividing by $\\frac{1}{2}$ doubles: $\\frac{10}{1/2} = 20$, so $2R = 20$ and $R = 10$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Heights and Distances",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "From a point $20$ m from the foot of a tower the angle of elevation of its top is $60^\\circ$. A student finds the height $h$. Step 1: $\\tan 60^\\circ = \\frac{h}{20}$. Step 2: $\\tan 60^\\circ = \\sqrt{3}$. Step 3: So $h = \\frac{20}{\\sqrt{3}}$. Step 4: So $h \\approx 11.5$ m. Which step is wrong?",
+    "options": [
+      "Step 3",
+      "Step 1",
+      "Step 2",
+      "Step 4"
+    ],
+    "answer": 0,
+    "explanation": "From $\\sqrt{3} = \\frac{h}{20}$, $h = 20\\sqrt{3} \\approx 34.6$ m; the student divided instead of multiplying."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Heights and Distances",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A $10$ m ladder leans on a wall and makes $60^\\circ$ with the ground. A student finds how high up the wall it reaches. Step 1: The ladder is the hypotenuse. Step 2: The height is the side next to the $60^\\circ$ angle, so $h = 10\\cos 60^\\circ$. Step 3: So $h = 5$ m. What is the correct final answer?",
+    "options": [
+      "$10\\sqrt{3}$ m",
+      "$5$ m",
+      "$\\frac{10}{\\sqrt{3}}$ m",
+      "$5\\sqrt{3}$ m"
+    ],
+    "answer": 3,
+    "explanation": "The height is opposite the $60^\\circ$ angle at the ground, so $h = 10\\sin 60^\\circ = 5\\sqrt{3}$ m."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Heights and Distances",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "From the top of a $30$ m building the angle of depression of a car is $30^\\circ$. A student finds the car's distance $d$ from the building. Step 1: The angle of elevation of the top from the car is also $30^\\circ$. Step 2: $\\tan 30^\\circ = \\frac{30}{d}$. Step 3: So $d = 30\\tan 30^\\circ$. Step 4: So $d = 10\\sqrt{3}$ m. Which step is wrong?",
+    "options": [
+      "Step 3",
+      "Step 1",
+      "Step 4",
+      "Step 2"
+    ],
+    "answer": 0,
+    "explanation": "From $\\tan 30^\\circ = \\frac{30}{d}$, $d = \\frac{30}{\\tan 30^\\circ} = 30\\sqrt{3}$ m."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Heights and Distances",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The angle of elevation of a tower's top is $30^\\circ$ from a point $P$; from a point $40$ m nearer it is $60^\\circ$. A student finds the height $h$, with $d$ the nearer distance. Step 1: $h = d\\tan 60^\\circ = \\sqrt{3}d$. Step 2: $h = (d + 40)\\tan 30^\\circ = \\frac{d + 40}{\\sqrt{3}}$. Step 3: Equating, $3d = d + 40\\sqrt{3}$, so $d = 20\\sqrt{3}$. Step 4: So $h = \\sqrt{3} \\cdot 20\\sqrt{3} = 60$ m. What is the correct final answer?",
+    "options": [
+      "$40\\sqrt{3}$ m",
+      "$20$ m",
+      "$60$ m",
+      "$20\\sqrt{3}$ m"
+    ],
+    "answer": 3,
+    "explanation": "Multiplying $\\sqrt{3}d = \\frac{d + 40}{\\sqrt{3}}$ by $\\sqrt{3}$ gives $3d = d + 40$, so $d = 20$ and $h = 20\\sqrt{3}$ m."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Heights and Distances",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A $6$ m pole casts a shadow $2\\sqrt{3}$ m long. A student finds the sun's angle of elevation $\\theta$. Step 1: $\\tan\\theta = \\frac{\\text{shadow}}{\\text{height}}$. Step 2: $= \\frac{2\\sqrt{3}}{6}$. Step 3: $= \\frac{1}{\\sqrt{3}}$. Step 4: So $\\theta = 30^\\circ$. Which step is wrong?",
+    "options": [
+      "Step 4",
+      "Step 2",
+      "Step 1",
+      "Step 3"
+    ],
+    "answer": 2,
+    "explanation": "The pole is opposite the angle at the shadow's tip, so $\\tan\\theta = \\frac{6}{2\\sqrt{3}} = \\sqrt{3}$ and $\\theta = 60^\\circ$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Heights and Distances",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "From a point on the ground the angles of elevation of the bottom and top of a $10$ m flagstaff on a building are $45^\\circ$ and $60^\\circ$. A student finds the building's height $h$. Step 1: With $d$ the distance, $h = d\\tan 45^\\circ = d$. Step 2: $h + 10 = d\\tan 60^\\circ = \\sqrt{3}d$. Step 3: Subtracting, $(\\sqrt{3} - 1)d = 10$, so $d = \\frac{10}{\\sqrt{3} + 1} = 5(\\sqrt{3} - 1)$. Step 4: So $h = 5(\\sqrt{3} - 1)$ m. What is the correct final answer?",
+    "options": [
+      "$10(\\sqrt{3} + 1)$ m",
+      "$5(\\sqrt{3} + 1)$ m",
+      "$5(\\sqrt{3} - 1)$ m",
+      "$10\\sqrt{3}$ m"
+    ],
+    "answer": 1,
+    "explanation": "$d = \\frac{10}{\\sqrt{3} - 1} = \\frac{10(\\sqrt{3} + 1)}{2} = 5(\\sqrt{3} + 1)$, so $h = 5(\\sqrt{3} + 1)$ m."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Heights and Distances",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "From the top of a $50$ m cliff, the angles of depression of the top and the foot of a tower are $30^\\circ$ and $60^\\circ$. A student finds the tower's height. Step 1: Horizontal distance $d = \\frac{50}{\\tan 60^\\circ} = \\frac{50}{\\sqrt{3}}$ m. Step 2: Drop from the cliff top to the tower top $= d\\tan 30^\\circ = \\frac{50}{3}$ m. Step 3: Tower height $= 50 + \\frac{50}{3}$. Step 4: $= \\frac{200}{3}$ m. Which step is wrong?",
+    "options": [
+      "Step 1",
+      "Step 2",
+      "Step 4",
+      "Step 3"
+    ],
+    "answer": 3,
+    "explanation": "The tower top is below the cliff top, so the drop is subtracted: $50 - \\frac{50}{3} = \\frac{100}{3}$ m."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Heights and Distances",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A man whose eyes are $1.6$ m above the ground stands $12\\sqrt{3}$ m from a pole and sees its top at an elevation of $30^\\circ$. A student finds the pole's height. Step 1: With $x$ the height above eye level, $\\tan 30^\\circ = \\frac{x}{12\\sqrt{3}}$. Step 2: So $x = 12$ m. Step 3: So the pole is $12$ m high. What is the correct final answer?",
+    "options": [
+      "$37.6$ m",
+      "$13.6$ m",
+      "$12$ m",
+      "$10.4$ m"
+    ],
+    "answer": 1,
+    "explanation": "$x$ is measured from eye level, so the eye height must be added: $12 + 1.6 = 13.6$ m."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Heights and Distances",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A boat sails straight towards a $100$ m cliff and the angle of elevation of the top changes from $30^\\circ$ to $45^\\circ$. A student finds the distance sailed. Step 1: First distance $= 100\\tan 30^\\circ = \\frac{100}{\\sqrt{3}}$ m. Step 2: Second distance $= 100\\cot 45^\\circ = 100$ m. Step 3: Distance sailed $= 100 - \\frac{100}{\\sqrt{3}}$. Step 4: $= 100\\left(1 - \\frac{1}{\\sqrt{3}}\\right)$ m. Which step is wrong?",
+    "options": [
+      "Step 3",
+      "Step 2",
+      "Step 4",
+      "Step 1"
+    ],
+    "answer": 3,
+    "explanation": "The distance is $100\\cot 30^\\circ = 100\\sqrt{3}$ m, so the boat sails $100\\sqrt{3} - 100 = 100(\\sqrt{3} - 1)$ m."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Heights and Distances",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The angles of elevation of a tower's top from two points $9$ m and $16$ m from its base, on the same side, are complementary. A student finds the height $h$. Step 1: $\\tan\\theta = \\frac{h}{9}$ and $\\tan(90^\\circ - \\theta) = \\cot\\theta = \\frac{h}{16}$. Step 2: Multiplying, $\\tan\\theta\\cot\\theta = \\frac{h^2}{25}$. Step 3: So $h^2 = 25$ and $h = 5$ m. What is the correct final answer?",
+    "options": [
+      "$5$ m",
+      "$12.5$ m",
+      "$12$ m",
+      "$7$ m"
+    ],
+    "answer": 2,
+    "explanation": "Multiplying the fractions gives $\\frac{h^2}{9 \\cdot 16} = \\frac{h^2}{144}$, so $h^2 = 144$ and $h = 12$ m."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Heights and Distances",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "From the top of an $80$ m tower the angle of depression of the top of a shorter tower $40$ m away is $30^\\circ$. A student finds the shorter tower's height. Step 1: The horizontal gap is $40$ m. Step 2: Vertical drop $= \\frac{40}{\\tan 30^\\circ} = 40\\sqrt{3}$ m. Step 3: Shorter tower $= 80 - 40\\sqrt{3}$ m. Step 4: $\\approx 10.7$ m. Which step is wrong?",
+    "options": [
+      "Step 3",
+      "Step 2",
+      "Step 1",
+      "Step 4"
+    ],
+    "answer": 1,
+    "explanation": "The drop is opposite the $30^\\circ$ angle: $40\\tan 30^\\circ = \\frac{40}{\\sqrt{3}} \\approx 23.1$ m, so the tower is $80 - \\frac{40}{\\sqrt{3}} \\approx 56.9$ m."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Heights and Distances",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A kite is $60$ m above the ground and its string makes $60^\\circ$ with the ground. A student finds the string length $L$, taking the string as straight. Step 1: $\\sin 60^\\circ = \\frac{60}{L}$. Step 2: So $L = 60\\sin 60^\\circ$. Step 3: $= 30\\sqrt{3}$ m. What is the correct final answer?",
+    "options": [
+      "$120$ m",
+      "$40\\sqrt{3}$ m",
+      "$20\\sqrt{3}$ m",
+      "$30\\sqrt{3}$ m"
+    ],
+    "answer": 1,
+    "explanation": "$L = \\frac{60}{\\sin 60^\\circ} = \\frac{120}{\\sqrt{3}} = 40\\sqrt{3}$ m."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Heights and Distances",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The angle of elevation of a hill's top from the foot of a $50$ m tower is $60^\\circ$, and of the tower's top from the hill's foot is $30^\\circ$. A student finds the hill's height. Step 1: With $d$ the distance between the feet, $\\tan 30^\\circ = \\frac{50}{d}$. Step 2: So $d = \\frac{50}{\\sqrt{3}}$ m. Step 3: Hill height $= d\\tan 60^\\circ$. Step 4: $= 50$ m. Which step is wrong?",
+    "options": [
+      "Step 2",
+      "Step 1",
+      "Step 3",
+      "Step 4"
+    ],
+    "answer": 0,
+    "explanation": "From $\\frac{1}{\\sqrt{3}} = \\frac{50}{d}$, $d = 50\\sqrt{3}$ m, so the hill is $50\\sqrt{3} \\cdot \\sqrt{3} = 150$ m."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Heights and Distances",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "From a window $15$ m above the ground, the angle of elevation of the top of the opposite building is $30^\\circ$ and the angle of depression of its foot is $45^\\circ$. A student finds the building's height. Step 1: Gap $= \\frac{15}{\\tan 45^\\circ} = 15$ m. Step 2: Height above the window $= 15\\tan 30^\\circ = 5\\sqrt{3}$ m. Step 3: So the building is $5\\sqrt{3}$ m high. What is the correct final answer?",
+    "options": [
+      "$15\\sqrt{3}$ m",
+      "$15 + 15\\sqrt{3}$ m",
+      "$5\\sqrt{3}$ m",
+      "$15 + 5\\sqrt{3}$ m"
+    ],
+    "answer": 3,
+    "explanation": "The window is already $15$ m up, so the building is $15 + 5\\sqrt{3}$ m high."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Heights and Distances",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A tree breaks and its top touches the ground $8$ m from the foot, making $30^\\circ$ with the ground. A student finds the tree's original height. Step 1: Standing part $= 8\\tan 30^\\circ = \\frac{8}{\\sqrt{3}}$ m. Step 2: Broken part $= 8\\cos 30^\\circ = 4\\sqrt{3}$ m. Step 3: Total $= \\frac{8}{\\sqrt{3}} + 4\\sqrt{3} = \\frac{20}{\\sqrt{3}}$. Step 4: $= \\frac{20\\sqrt{3}}{3}$ m. Which step is wrong?",
+    "options": [
+      "Step 4",
+      "Step 3",
+      "Step 2",
+      "Step 1"
+    ],
+    "answer": 2,
+    "explanation": "The broken part is the hypotenuse: $\\frac{8}{\\cos 30^\\circ} = \\frac{16}{\\sqrt{3}}$ m. The total is $\\frac{24}{\\sqrt{3}} = 8\\sqrt{3}$ m."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Heights and Distances",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A plane flies level at a height of $1500\\sqrt{3}$ m. From a point on the ground its elevation changes from $60^\\circ$ to $30^\\circ$ in $15$ s. A student finds its speed. Step 1: First horizontal distance $= \\frac{1500\\sqrt{3}}{\\tan 60^\\circ} = 1500$ m. Step 2: Second horizontal distance $= \\frac{1500\\sqrt{3}}{\\tan 30^\\circ} = 4500$ m. Step 3: Distance flown $= 4500 + 1500 = 6000$ m. Step 4: Speed $= \\frac{6000}{15} = 400$ m/s. What is the correct final answer?",
+    "options": [
+      "$300$ m/s",
+      "$200$ m/s",
+      "$400$ m/s",
+      "$100$ m/s"
+    ],
+    "answer": 1,
+    "explanation": "The plane moves away on the same side, so it flies $4500 - 1500 = 3000$ m, and the speed is $\\frac{3000}{15} = 200$ m/s."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Heights and Distances",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The angle of elevation of the top of a $15$ m pole from a point is $45^\\circ$. A student finds the distance $d$ to the pole and the line of sight. Step 1: $\\tan 45^\\circ = \\frac{15}{d}$. Step 2: $\\tan 45^\\circ = \\frac{1}{\\sqrt{2}}$. Step 3: So $d = 15\\sqrt{2}$ m. Step 4: Line of sight $= \\sqrt{15^2 + (15\\sqrt{2})^2} = 15\\sqrt{3}$ m. Which step is wrong?",
+    "options": [
+      "Step 1",
+      "Step 4",
+      "Step 3",
+      "Step 2"
+    ],
+    "answer": 3,
+    "explanation": "$\\tan 45^\\circ = 1$, so $d = 15$ m and the line of sight is $15\\sqrt{2}$ m."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Heights and Distances",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two points on opposite sides of a $30$ m tower see its top at elevations of $30^\\circ$ and $60^\\circ$. A student finds the distance between the points. Step 1: One point is $30\\cot 30^\\circ = 30\\sqrt{3}$ m from the foot. Step 2: The other is $30\\cot 60^\\circ = 10\\sqrt{3}$ m from the foot. Step 3: Distance $= 30\\sqrt{3} - 10\\sqrt{3} = 20\\sqrt{3}$ m. What is the correct final answer?",
+    "options": [
+      "$30\\sqrt{3}$ m",
+      "$20\\sqrt{3}$ m",
+      "$40$ m",
+      "$40\\sqrt{3}$ m"
+    ],
+    "answer": 3,
+    "explanation": "The points are on opposite sides, so their distances add: $30\\sqrt{3} + 10\\sqrt{3} = 40\\sqrt{3}$ m."
+  }
+]

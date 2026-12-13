@@ -1,0 +1,1442 @@
+[
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student evaluates $\\int_0^1 xe^{x^2}\\,dx$ like this. Step 1: Put $t = x^2$, so $dt = 2x\\,dx$. Step 2: When $x = 0$, $t = 0$; when $x = 1$, $t = 1$. Step 3: The integral becomes $\\int_0^1 e^t\\,dt$. Step 4: So the value is $e - 1$. Which step is wrong?",
+    "options": [
+      "Step 2",
+      "Step 3",
+      "Step 4",
+      "Step 1"
+    ],
+    "answer": 1,
+    "explanation": "Step 3 is wrong: since $x\\,dx = \\frac{dt}{2}$, the integral is $\\frac{1}{2}\\int_0^1 e^t\\,dt$. The correct value is $\\frac{e-1}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student works out $\\int_0^{\\pi/2} \\sin^3 x\\cos x\\,dx$. Step 1: put $t = \\sin x$, so $dt = \\cos x\\,dx$. Step 2: the limits become $0$ and $1$. Step 3: $\\int_0^1 t^3\\,dt = \\left[\\frac{t^3}{3}\\right]_0^1 = \\frac{1}{3}$. What is the correct value of the integral?",
+    "options": [
+      "$\\frac{3}{4}$",
+      "$\\frac{1}{4}$",
+      "$\\frac{1}{2}$",
+      "$\\frac{1}{3}$"
+    ],
+    "answer": 1,
+    "explanation": "The antiderivative of $t^3$ is $\\frac{t^4}{4}$, not $\\frac{t^3}{3}$. So the value is $\\left[\\frac{t^4}{4}\\right]_0^1 = \\frac{1}{4}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A student finds $\\int (3x^2 + 4x - 5)\\,dx$. Step 1: Split it into three separate integrals. Step 2: $\\int 3x^2\\,dx = x^3$. Step 3: $\\int 4x\\,dx = 4x^2$. Step 4: $\\int (-5)\\,dx = -5x$, so the answer is $x^3 + 4x^2 - 5x + C$. Which step contains the mistake?",
+    "options": [
+      "Step 3",
+      "Step 1",
+      "Step 4",
+      "Step 2"
+    ],
+    "answer": 0,
+    "explanation": "Step 3 is wrong: $\\int 4x\\,dx = \\frac{4x^2}{2} = 2x^2$. The correct answer is $x^3 + 2x^2 - 5x + C$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student integrates $\\int x\\cos x\\,dx$ by parts. Step 1: Take $u = x$ and $dv = \\cos x\\,dx$. Step 2: Then $du = dx$ and $v = \\sin x$. Step 3: So $\\int x\\cos x\\,dx = x\\sin x + \\int \\sin x\\,dx$. Step 4: Hence the result is $x\\sin x - \\cos x + C$. In which step is the error made?",
+    "options": [
+      "Step 2",
+      "Step 4",
+      "Step 1",
+      "Step 3"
+    ],
+    "answer": 3,
+    "explanation": "Step 3 is wrong: by parts, $\\int u\\,dv = uv - \\int v\\,du$, so it should be $x\\sin x - \\int \\sin x\\,dx$. The correct result is $x\\sin x + \\cos x + C$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student integrates $\\int xe^{2x}\\,dx$ by parts with $u = x$ and $dv = e^{2x}\\,dx$, but writes $v = 2e^{2x}$ and gets $2xe^{2x} - e^{2x} + C$. What is the correct result?",
+    "options": [
+      "$2xe^{2x} - e^{2x} + C$",
+      "$\\frac{(2x + 1)e^{2x}}{4} + C$",
+      "$\\frac{(x - 1)e^{2x}}{2} + C$",
+      "$\\frac{(2x - 1)e^{2x}}{4} + C$"
+    ],
+    "answer": 3,
+    "explanation": "With $v = \\frac{e^{2x}}{2}$: $\\int xe^{2x}\\,dx = \\frac{xe^{2x}}{2} - \\int \\frac{e^{2x}}{2}\\,dx = \\frac{xe^{2x}}{2} - \\frac{e^{2x}}{4} + C = \\frac{(2x-1)e^{2x}}{4} + C$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student evaluates $\\int_1^e \\ln x\\,dx$. Step 1: Take $u = \\ln x$ and $dv = dx$. Step 2: Then $du = \\frac{dx}{x}$ and $v = x$. Step 3: So $\\int \\ln x\\,dx = x\\ln x - \\int dx = x\\ln x - x$. Step 4: Therefore $[x\\ln x - x]_1^e = (e - e) - (0 - 1) = -1$. Which step must be corrected?",
+    "options": [
+      "Step 2",
+      "Step 4",
+      "Step 3",
+      "Step 1"
+    ],
+    "answer": 1,
+    "explanation": "Step 4 is wrong: $(e - e) - (0 - 1) = 0 + 1 = 1$. The correct value is $1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student finds $\\int \\frac{dx}{x^2 + 4x + 13}$. Step 1: $x^2 + 4x + 13 = (x + 2)^2 + 9$. Step 2: put $t = x + 2$. Step 3: $\\int \\frac{dt}{t^2 + 9} = \\tan^{-1}\\frac{t}{3} + C$. What is the correct answer?",
+    "options": [
+      "$\\frac{1}{3}\\tan^{-1}\\frac{x - 2}{3} + C$",
+      "$\\tan^{-1}\\frac{x + 2}{3} + C$",
+      "$\\frac{1}{3}\\tan^{-1}\\frac{x + 2}{3} + C$",
+      "$\\frac{1}{9}\\tan^{-1}\\frac{x + 2}{3} + C$"
+    ],
+    "answer": 2,
+    "explanation": "$\\int \\frac{dt}{t^2 + a^2} = \\frac{1}{a}\\tan^{-1}\\frac{t}{a} + C$; with $a = 3$ the factor $\\frac{1}{3}$ was dropped in Step 3. The answer is $\\frac{1}{3}\\tan^{-1}\\frac{x+2}{3} + C$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A student finds $\\int \\frac{dx}{x^2 - 9}$. Step 1: $\\frac{1}{x^2 - 9} = \\frac{1}{3}\\left[\\frac{1}{x - 3} - \\frac{1}{x + 3}\\right]$. Step 2: $\\int \\frac{dx}{x - 3} = \\ln|x - 3|$ and $\\int \\frac{dx}{x + 3} = \\ln|x + 3|$. Step 3: $\\ln|x - 3| - \\ln|x + 3| = \\ln\\left|\\frac{x - 3}{x + 3}\\right|$. Step 4: So the answer is $\\frac{1}{3}\\ln\\left|\\frac{x - 3}{x + 3}\\right| + C$. Which step is wrong?",
+    "options": [
+      "Step 2",
+      "Step 3",
+      "Step 4",
+      "Step 1"
+    ],
+    "answer": 3,
+    "explanation": "Step 1 is wrong: $\\frac{1}{x-3} - \\frac{1}{x+3} = \\frac{6}{x^2 - 9}$, so the factor must be $\\frac{1}{6}$. The answer is $\\frac{1}{6}\\ln\\left|\\frac{x-3}{x+3}\\right| + C$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "To find $\\int_0^{\\pi/4} \\sin^2 x\\,dx$, a student writes $\\sin^2 x = \\frac{1 + \\cos 2x}{2}$ and gets $\\left[\\frac{x}{2} + \\frac{\\sin 2x}{4}\\right]_0^{\\pi/4} = \\frac{\\pi}{8} + \\frac{1}{4}$. What is the correct value?",
+    "options": [
+      "$\\frac{\\pi}{8} - \\frac{1}{4}$",
+      "$\\frac{\\pi}{8} + \\frac{1}{4}$",
+      "$\\frac{\\pi}{8}$",
+      "$\\frac{\\pi}{4} - \\frac{1}{2}$"
+    ],
+    "answer": 0,
+    "explanation": "$\\sin^2 x = \\frac{1 - \\cos 2x}{2}$, so the integral is $\\left[\\frac{x}{2} - \\frac{\\sin 2x}{4}\\right]_0^{\\pi/4} = \\frac{\\pi}{8} - \\frac{1}{4}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student finds $\\int \\tan x\\,dx$. Step 1: Write $\\tan x = \\frac{\\sin x}{\\cos x}$. Step 2: Put $t = \\cos x$, so $dt = \\sin x\\,dx$. Step 3: The integral becomes $\\int \\frac{dt}{t} = \\ln|t|$. Step 4: So $\\int \\tan x\\,dx = \\ln|\\cos x| + C$. Which step contains the mistake?",
+    "options": [
+      "Step 2",
+      "Step 4",
+      "Step 1",
+      "Step 3"
+    ],
+    "answer": 0,
+    "explanation": "Step 2 is wrong: $\\frac{d}{dx}\\cos x = -\\sin x$, so $dt = -\\sin x\\,dx$. The correct answer is $-\\ln|\\cos x| + C = \\ln|\\sec x| + C$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A student evaluates $\\int_0^{\\pi} x\\sin x\\,dx$. Step 1: By parts with $u = x$, $dv = \\sin x\\,dx$, we get $v = -\\cos x$. Step 2: So the integral equals $[-x\\cos x]_0^{\\pi} + \\int_0^{\\pi} \\cos x\\,dx$. Step 3: $[-x\\cos x]_0^{\\pi} = -\\pi$. Step 4: $\\int_0^{\\pi}\\cos x\\,dx = 0$, so the value is $-\\pi$. In which step is the error made?",
+    "options": [
+      "Step 2",
+      "Step 4",
+      "Step 1",
+      "Step 3"
+    ],
+    "answer": 3,
+    "explanation": "Step 3 is wrong: $-\\pi\\cos\\pi - 0 = -\\pi(-1) = \\pi$. The correct value is $\\pi$, which also fits since $x\\sin x \\ge 0$ on $[0, \\pi]$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Let $I = \\int_0^{\\pi/2} \\frac{\\sin x}{\\sin x + \\cos x}\\,dx$. A student replaces $x$ by $\\frac{\\pi}{2} - x$ to get $I = \\int_0^{\\pi/2} \\frac{\\cos x}{\\cos x + \\sin x}\\,dx$, adds to get $2I = \\int_0^{\\pi/2} 1\\,dx = \\frac{\\pi}{2}$, and then writes $I = \\pi$. What is the correct value of $I$?",
+    "options": [
+      "$\\frac{\\pi}{2}$",
+      "$1$",
+      "$\\pi$",
+      "$\\frac{\\pi}{4}$"
+    ],
+    "answer": 3,
+    "explanation": "From $2I = \\frac{\\pi}{2}$ we get $I = \\frac{\\pi}{4}$; the last step multiplied by 2 instead of dividing."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student finds $\\int e^x(\\sin x + \\cos x)\\,dx$. Step 1: Write it as $\\int e^x\\sin x\\,dx + \\int e^x\\cos x\\,dx$. Step 2: By parts with $u = \\sin x$: $\\int e^x\\sin x\\,dx = e^x\\cos x - \\int e^x\\cos x\\,dx$. Step 3: Adding, the two $\\int e^x\\cos x\\,dx$ terms cancel. Step 4: So the answer is $e^x\\cos x + C$. Which step must be corrected?",
+    "options": [
+      "Step 4",
+      "Step 1",
+      "Step 2",
+      "Step 3"
+    ],
+    "answer": 2,
+    "explanation": "Step 2 is wrong: with $u = \\sin x$, $dv = e^x\\,dx$, we get $e^x\\sin x - \\int e^x\\cos x\\,dx$. The answer is $e^x\\sin x + C$, which differentiates back to $e^x(\\sin x + \\cos x)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A student evaluates $\\int_1^4 \\frac{dx}{\\sqrt{x}}$. Step 1: $\\int x^{-1/2}\\,dx = 2\\sqrt{x}$. Step 2: $[2\\sqrt{x}]_1^4 = 4 - 1 = 3$. What is the correct value?",
+    "options": [
+      "$2$",
+      "$4$",
+      "$3$",
+      "$1$"
+    ],
+    "answer": 0,
+    "explanation": "At $x = 1$, $2\\sqrt{x} = 2$, not $1$. So the value is $2\\sqrt{4} - 2\\sqrt{1} = 4 - 2 = 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A student evaluates $\\int_0^2 (x^3 - x)\\,dx$. Step 1: An antiderivative is $\\frac{x^4}{4} - \\frac{x^2}{2}$. Step 2: At $x = 2$ it equals $\\frac{16}{4} - 4 = 0$. Step 3: At $x = 0$ it equals $0$. Step 4: So the value of the integral is $0$. Which step is wrong?",
+    "options": [
+      "Step 3",
+      "Step 1",
+      "Step 2",
+      "Step 4"
+    ],
+    "answer": 2,
+    "explanation": "Step 2 is wrong: $\\frac{x^2}{2}$ at $x = 2$ is $2$, so the value there is $4 - 2 = 2$. The integral equals $2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student evaluates $\\int_0^1 \\frac{dx}{\\sqrt{4 - x^2}}$. Step 1: Use $\\int \\frac{dx}{\\sqrt{a^2 - x^2}} = \\sin^{-1}\\frac{x}{a} + C$. Step 2: Here $a = 2$, so an antiderivative is $\\sin^{-1}\\frac{x}{2}$. Step 3: At $x = 1$ it equals $\\sin^{-1}\\frac{1}{2} = \\frac{\\pi}{3}$. Step 4: At $x = 0$ it is $0$, so the value is $\\frac{\\pi}{3}$. Which step contains the mistake?",
+    "options": [
+      "Step 1",
+      "Step 4",
+      "Step 2",
+      "Step 3"
+    ],
+    "answer": 3,
+    "explanation": "Step 3 is wrong: $\\sin^{-1}\\frac{1}{2} = \\frac{\\pi}{6}$, since $\\sin\\frac{\\pi}{6} = \\frac{1}{2}$. The value is $\\frac{\\pi}{6}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A student multiplies by 3 instead of dividing and writes $\\int_0^{\\pi/6} \\cos 3x\\,dx = [3\\sin 3x]_0^{\\pi/6} = 3$. What is the correct value?",
+    "options": [
+      "$3$",
+      "$1$",
+      "$\\frac{1}{3}$",
+      "$-\\frac{1}{3}$"
+    ],
+    "answer": 2,
+    "explanation": "An antiderivative of $\\cos 3x$ is $\\frac{\\sin 3x}{3}$. At $x = \\frac{\\pi}{6}$, $\\sin\\frac{\\pi}{2} = 1$, so the value is $\\frac{1}{3} - 0 = \\frac{1}{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student evaluates $\\int_1^2 \\frac{dx}{x(x + 1)}$. Step 1: $\\frac{1}{x(x + 1)} = \\frac{1}{x} - \\frac{1}{x + 1}$. Step 2: An antiderivative is $\\ln|x| - \\ln|x + 1| = \\ln\\frac{x}{x + 1}$ for $x > 0$. Step 3: At $x = 2$ it is $\\ln\\frac{2}{3}$ and at $x = 1$ it is $\\ln\\frac{1}{2}$. Step 4: So the value is $\\ln\\frac{2}{3} - \\ln\\frac{1}{2} = \\ln\\frac{1}{3}$. In which step is the error made?",
+    "options": [
+      "Step 2",
+      "Step 4",
+      "Step 1",
+      "Step 3"
+    ],
+    "answer": 1,
+    "explanation": "Step 4 is wrong: $\\ln\\frac{2}{3} - \\ln\\frac{1}{2} = \\ln\\left(\\frac{2}{3}\\div\\frac{1}{2}\\right) = \\ln\\frac{4}{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student finds $\\int \\sin 3x\\cos x\\,dx$. Step 1: Use $2\\sin A\\cos B = \\sin(A + B) + \\sin(A - B)$. Step 2: So $\\sin 3x\\cos x = \\frac{1}{2}(\\sin 4x + \\sin 2x)$. Step 3: $\\int \\sin 4x\\,dx = -\\frac{\\cos 4x}{4}$ and $\\int \\sin 2x\\,dx = -\\frac{\\cos 2x}{2}$. Step 4: Hence the answer is $-\\frac{\\cos 4x}{4} - \\frac{\\cos 2x}{2} + C$. Which step must be corrected?",
+    "options": [
+      "Step 1",
+      "Step 3",
+      "Step 2",
+      "Step 4"
+    ],
+    "answer": 3,
+    "explanation": "Step 4 is wrong: the factor $\\frac{1}{2}$ from Step 2 was dropped. The answer is $-\\frac{\\cos 4x}{8} - \\frac{\\cos 2x}{4} + C$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student evaluates $\\int_1^2 \\frac{2x}{x^2 + 1}\\,dx$ by putting $t = x^2 + 1$, $dt = 2x\\,dx$, then writes $\\int_1^2 \\frac{dt}{t} = \\ln 2$, keeping the old limits. What is the correct value?",
+    "options": [
+      "$\\ln 2$",
+      "$\\ln\\frac{5}{2}$",
+      "$\\ln 5$",
+      "$\\ln\\frac{3}{2}$"
+    ],
+    "answer": 1,
+    "explanation": "When $x$ goes from 1 to 2, $t = x^2 + 1$ goes from 2 to 5. So the value is $\\ln 5 - \\ln 2 = \\ln\\frac{5}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student finds $\\int x(x^2 + 3)^4\\,dx$. Step 1: Put $t = x^2 + 3$. Step 2: Then $dt = 2x\\,dx$, so $x\\,dx = \\frac{dt}{2}$. Step 3: The integral becomes $\\frac{1}{2}\\int t^4\\,dt = \\frac{t^5}{10}$. Step 4: So the answer is $\\frac{(x^2 + 3)^5}{5} + C$. Which step is wrong?",
+    "options": [
+      "Step 1",
+      "Step 3",
+      "Step 2",
+      "Step 4"
+    ],
+    "answer": 3,
+    "explanation": "Step 4 is wrong: putting back $t = x^2 + 3$ in $\\frac{t^5}{10}$ gives $\\frac{(x^2 + 3)^5}{10} + C$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A student evaluates $\\int_{-2}^{3} |x - 1|\\,dx$. Step 1: Split the interval at $x = 1$, where $x - 1$ changes sign. Step 2: $\\int_{-2}^{1} (1 - x)\\,dx = \\left[x - \\frac{x^2}{2}\\right]_{-2}^{1} = \\frac{9}{2}$. Step 3: $\\int_{1}^{3} (1 - x)\\,dx = -2$. Step 4: So the value is $\\frac{9}{2} - 2 = \\frac{5}{2}$. Which step contains the mistake?",
+    "options": [
+      "Step 4",
+      "Step 3",
+      "Step 2",
+      "Step 1"
+    ],
+    "answer": 1,
+    "explanation": "Step 3 is wrong: for $x > 1$, $|x - 1| = x - 1$, and $\\int_1^3 (x - 1)\\,dx = 2$. The value is $\\frac{9}{2} + 2 = \\frac{13}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For $\\int_0^{\\pi/2} \\cos^3 x\\,dx$, a student writes $\\cos^3 x = \\cos x(1 + \\sin^2 x)$, puts $t = \\sin x$ and gets $\\int_0^1 (1 + t^2)\\,dt = \\frac{4}{3}$. What is the correct value?",
+    "options": [
+      "$\\frac{1}{3}$",
+      "$\\frac{4}{3}$",
+      "$\\frac{3}{4}$",
+      "$\\frac{2}{3}$"
+    ],
+    "answer": 3,
+    "explanation": "$\\cos^2 x = 1 - \\sin^2 x$, so the integral is $\\int_0^1 (1 - t^2)\\,dt = 1 - \\frac{1}{3} = \\frac{2}{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A student evaluates $\\int_0^{\\pi/2} \\sin^4 x\\,dx$. Step 1: $\\sin^4 x = \\left(\\frac{1 - \\cos 2x}{2}\\right)^2 = \\frac{1 - 2\\cos 2x + \\cos^2 2x}{4}$. Step 2: $\\cos^2 2x = \\frac{1 + \\cos 4x}{2}$. Step 3: So $\\sin^4 x = \\frac{1}{2} - \\frac{1}{2}\\cos 2x + \\frac{1}{8}\\cos 4x$. Step 4: The cosine terms integrate to $0$ on $\\left[0, \\frac{\\pi}{2}\\right]$, so the value is $\\frac{1}{2}\\cdot\\frac{\\pi}{2} = \\frac{\\pi}{4}$. In which step is the error made?",
+    "options": [
+      "Step 2",
+      "Step 4",
+      "Step 1",
+      "Step 3"
+    ],
+    "answer": 3,
+    "explanation": "Step 3 is wrong: the constant is $\\frac{1}{4} + \\frac{1}{8} = \\frac{3}{8}$, not $\\frac{1}{2}$. The value is $\\frac{3}{8}\\cdot\\frac{\\pi}{2} = \\frac{3\\pi}{16}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A student finds $\\int x^2 e^{x^3}\\,dx$. Step 1: Put $t = x^3$. Step 2: Then $dt = 3x^2\\,dx$. Step 3: The integral becomes $3\\int e^t\\,dt$. Step 4: So the answer is $3e^{x^3} + C$. Which step must be corrected?",
+    "options": [
+      "Step 3",
+      "Step 2",
+      "Step 1",
+      "Step 4"
+    ],
+    "answer": 0,
+    "explanation": "Step 3 is wrong: $x^2\\,dx = \\frac{dt}{3}$, so the integral is $\\frac{1}{3}\\int e^t\\,dt$. The answer is $\\frac{1}{3}e^{x^3} + C$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student evaluates $\\int_e^{e^2} \\frac{dx}{x\\ln x}$ by putting $t = \\ln x$, $dt = \\frac{dx}{x}$, but keeps the limits $e$ and $e^2$ and gets $[\\ln t]_e^{e^2} = 1$. What is the correct value?",
+    "options": [
+      "$e$",
+      "$2$",
+      "$\\ln 2$",
+      "$1$"
+    ],
+    "answer": 2,
+    "explanation": "The new limits are $t = \\ln e = 1$ and $t = \\ln e^2 = 2$, so the value is $[\\ln t]_1^2 = \\ln 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student finds $\\int x\\ln x\\,dx$. Step 1: Take $u = \\ln x$ and $dv = x\\,dx$. Step 2: Then $du = \\frac{dx}{x}$ and $v = \\frac{x^2}{2}$. Step 3: So the integral is $\\frac{x^2}{2}\\ln x - \\int \\frac{x}{2}\\,dx$. Step 4: Hence the answer is $\\frac{x^2}{2}\\ln x - \\frac{x^2}{2} + C$. Which step is wrong?",
+    "options": [
+      "Step 2",
+      "Step 1",
+      "Step 3",
+      "Step 4"
+    ],
+    "answer": 3,
+    "explanation": "Step 4 is wrong: $\\int \\frac{x}{2}\\,dx = \\frac{x^2}{4}$. The answer is $\\frac{x^2}{2}\\ln x - \\frac{x^2}{4} + C$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For $I = \\int e^x\\sin x\\,dx$, a student writes: Step 1: $I = e^x\\sin x - \\int e^x\\cos x\\,dx$. Step 2: $\\int e^x\\cos x\\,dx = e^x\\cos x - \\int e^x\\sin x\\,dx$. Step 3: so $I = e^x\\sin x - e^x\\cos x + I$, and the integral cannot be found this way. What is the correct value of $I$?",
+    "options": [
+      "$e^x(\\sin x - \\cos x) + C$",
+      "$\\frac{e^x(\\sin x + \\cos x)}{2} + C$",
+      "$\\frac{e^x(\\sin x - \\cos x)}{2} + C$",
+      "$\\frac{e^x(\\cos x - \\sin x)}{2} + C$"
+    ],
+    "answer": 2,
+    "explanation": "Step 2 should be $e^x\\cos x + \\int e^x\\sin x\\,dx$, since $\\frac{d}{dx}\\cos x = -\\sin x$. Then $I = e^x\\sin x - e^x\\cos x - I$, so $I = \\frac{e^x(\\sin x - \\cos x)}{2} + C$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A student evaluates $\\int_1^2 \\left(2x + \\frac{1}{x}\\right)dx$. Step 1: Split it as $\\int_1^2 2x\\,dx + \\int_1^2 \\frac{dx}{x}$. Step 2: An antiderivative of $2x$ is $x^2$. Step 3: An antiderivative of $\\frac{1}{x}$ is $-\\frac{1}{x^2}$. Step 4: So the value is $\\left(4 - \\frac{1}{4}\\right) - (1 - 1) = \\frac{15}{4}$. Which step contains the mistake?",
+    "options": [
+      "Step 2",
+      "Step 4",
+      "Step 3",
+      "Step 1"
+    ],
+    "answer": 2,
+    "explanation": "Step 3 is wrong: an antiderivative of $\\frac{1}{x}$ is $\\ln x$. The value is $(4 - 1) + (\\ln 2 - 0) = 3 + \\ln 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A student says: since $1 + \\tan^2 x = \\operatorname{cosec}^2 x$, we get $\\int (1 + \\tan^2 x)\\,dx = -\\cot x + C$. What is the correct result?",
+    "options": [
+      "$\\sec x + C$",
+      "$x + \\tan x + C$",
+      "$-\\cot x + C$",
+      "$\\tan x + C$"
+    ],
+    "answer": 3,
+    "explanation": "The identity is $1 + \\tan^2 x = \\sec^2 x$, and $\\int \\sec^2 x\\,dx = \\tan x + C$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student finds $\\int \\frac{dx}{\\sqrt{x + 1} - \\sqrt{x}}$. Step 1: Multiply top and bottom by $\\sqrt{x + 1} + \\sqrt{x}$. Step 2: The denominator becomes $(x + 1) - x = 1$. Step 3: So the integrand is $\\sqrt{x + 1} + \\sqrt{x}$. Step 4: Hence the answer is $\\frac{3}{2}(x + 1)^{3/2} + \\frac{3}{2}x^{3/2} + C$. In which step is the error made?",
+    "options": [
+      "Step 3",
+      "Step 4",
+      "Step 2",
+      "Step 1"
+    ],
+    "answer": 1,
+    "explanation": "Step 4 is wrong: $\\int x^{1/2}\\,dx = \\frac{2}{3}x^{3/2}$. The answer is $\\frac{2}{3}(x + 1)^{3/2} + \\frac{2}{3}x^{3/2} + C$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A student evaluates $\\int_0^1 x^2 e^x\\,dx$. Step 1: $\\int x^2e^x\\,dx = x^2e^x - \\int 2xe^x\\,dx$. Step 2: $\\int 2xe^x\\,dx = 2xe^x - 2e^x$. Step 3: so an antiderivative is $x^2e^x + 2xe^x - 2e^x$. Step 4: the value is $e - (-2) = e + 2$. What is the correct value?",
+    "options": [
+      "$e - 2$",
+      "$5e - 2$",
+      "$2e - 2$",
+      "$e + 2$"
+    ],
+    "answer": 0,
+    "explanation": "Step 3 should subtract the whole of Step 2: $x^2e^x - 2xe^x + 2e^x = e^x(x^2 - 2x + 2)$. Its value from 0 to 1 is $e - 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student finds $\\int \\frac{\\cos\\sqrt{x}}{\\sqrt{x}}\\,dx$. Step 1: Put $t = \\sqrt{x}$. Step 2: Then $dt = \\frac{dx}{2\\sqrt{x}}$. Step 3: So $\\frac{dx}{\\sqrt{x}} = 2\\,dt$. Step 4: The integral is $\\int 2\\cos t\\,dt = -2\\sin\\sqrt{x} + C$. Which step must be corrected?",
+    "options": [
+      "Step 4",
+      "Step 2",
+      "Step 1",
+      "Step 3"
+    ],
+    "answer": 0,
+    "explanation": "Step 4 is wrong: $\\int \\cos t\\,dt = \\sin t$, so the answer is $2\\sin\\sqrt{x} + C$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Let $I = \\int_2^7 \\frac{\\sqrt{x}}{\\sqrt{x} + \\sqrt{9 - x}}\\,dx$. A student works as follows. Step 1: Use $\\int_a^b f(x)\\,dx = \\int_a^b f(a + b - x)\\,dx$ with $a + b = 9$. Step 2: This gives $I = \\int_2^7 \\frac{\\sqrt{9 - x}}{\\sqrt{9 - x} + \\sqrt{x}}\\,dx$. Step 3: Adding the two forms, $2I = \\int_2^7 1\\,dx = 9$. Step 4: So $I = \\frac{9}{2}$. Which step is wrong?",
+    "options": [
+      "Step 4",
+      "Step 2",
+      "Step 1",
+      "Step 3"
+    ],
+    "answer": 3,
+    "explanation": "Step 3 is wrong: $\\int_2^7 1\\,dx = 7 - 2 = 5$, not $9$. So $2I = 5$ and $I = \\frac{5}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For $\\int \\frac{dx}{1 + \\cos x}$, a student writes $1 + \\cos x = 2\\cos^2\\frac{x}{2}$, so the integral is $\\int \\frac{1}{2}\\sec^2\\frac{x}{2}\\,dx = \\frac{1}{2}\\tan\\frac{x}{2} + C$. What is the correct result?",
+    "options": [
+      "$-\\cot\\frac{x}{2} + C$",
+      "$\\frac{1}{2}\\tan\\frac{x}{2} + C$",
+      "$\\tan\\frac{x}{2} + C$",
+      "$2\\tan\\frac{x}{2} + C$"
+    ],
+    "answer": 2,
+    "explanation": "$\\int \\sec^2\\frac{x}{2}\\,dx = 2\\tan\\frac{x}{2}$, so $\\frac{1}{2}\\cdot 2\\tan\\frac{x}{2} = \\tan\\frac{x}{2} + C$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student finds $\\int \\frac{x^3}{x^4 + 1}\\,dx$. Step 1: Put $t = x^4 + 1$. Step 2: Then $dt = x^3\\,dx$. Step 3: The integral becomes $\\int \\frac{dt}{t}$. Step 4: So the answer is $\\ln(x^4 + 1) + C$. Which step contains the mistake?",
+    "options": [
+      "Step 2",
+      "Step 3",
+      "Step 1",
+      "Step 4"
+    ],
+    "answer": 0,
+    "explanation": "Step 2 is wrong: $dt = 4x^3\\,dx$, so $x^3\\,dx = \\frac{dt}{4}$. The answer is $\\frac{1}{4}\\ln(x^4 + 1) + C$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student evaluates $\\int_{-1}^{1} (x^3 + x\\cos x + 1)\\,dx$. Step 1: $x^3$ is odd, so its part is $0$. Step 2: $x\\cos x$ is even, so its part is $2\\int_0^1 x\\cos x\\,dx = 2\\sin 1 + 2\\cos 1 - 2$. Step 3: the constant gives $2$, so the value is $2\\sin 1 + 2\\cos 1$. What is the correct value?",
+    "options": [
+      "$2$",
+      "$4$",
+      "$0$",
+      "$2\\sin 1 + 2\\cos 1$"
+    ],
+    "answer": 0,
+    "explanation": "$x\\cos x$ is odd, because $(-x)\\cos(-x) = -x\\cos x$, so its part is also $0$. Only the constant remains: $\\int_{-1}^{1} 1\\,dx = 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A student evaluates $\\int_{-1}^{0} \\frac{dx}{x^2 + 2x + 2}$. Step 1: $x^2 + 2x + 2 = (x + 1)^2 + 2$. Step 2: Put $t = x + 1$; the limits become $0$ and $1$. Step 3: $\\int_0^1 \\frac{dt}{t^2 + 2} = \\left[\\frac{1}{\\sqrt{2}}\\tan^{-1}\\frac{t}{\\sqrt{2}}\\right]_0^1$. Step 4: So the value is $\\frac{1}{\\sqrt{2}}\\tan^{-1}\\frac{1}{\\sqrt{2}}$. Which step contains the first mistake?",
+    "options": [
+      "Step 1",
+      "Step 2",
+      "Step 4",
+      "Step 3"
+    ],
+    "answer": 0,
+    "explanation": "Step 1 is wrong: $(x + 1)^2 = x^2 + 2x + 1$, so $x^2 + 2x + 2 = (x + 1)^2 + 1$. Then the value is $[\\tan^{-1} t]_0^1 = \\frac{\\pi}{4}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A student says an antiderivative of $2x - 1$ is $x^2 - 1$, and so $\\int_0^3 (2x - 1)\\,dx = (9 - 1) - (0 - 1) = 9$. What is the correct value?",
+    "options": [
+      "$6$",
+      "$5$",
+      "$9$",
+      "$8$"
+    ],
+    "answer": 0,
+    "explanation": "An antiderivative of $2x - 1$ is $x^2 - x$. So the value is $(9 - 3) - 0 = 6$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A student finds $\\int \\frac{dx}{x^2 + 6x + 9}$. Step 1: $x^2 + 6x + 9 = (x + 3)^2$. Step 2: Put $t = x + 3$, so $dt = dx$. Step 3: $\\int t^{-2}\\,dt = t^{-1}$. Step 4: So the answer is $\\frac{1}{x + 3} + C$. Which step must be corrected?",
+    "options": [
+      "Step 2",
+      "Step 1",
+      "Step 3",
+      "Step 4"
+    ],
+    "answer": 2,
+    "explanation": "Step 3 is wrong: $\\int t^{-2}\\,dt = \\frac{t^{-1}}{-1} = -\\frac{1}{t}$. The answer is $-\\frac{1}{x + 3} + C$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A student finds $\\int \\sin^{-1} x\\,dx$. Step 1: Take $u = \\sin^{-1} x$ and $dv = dx$. Step 2: Then $du = \\frac{dx}{\\sqrt{1 - x^2}}$ and $v = x$. Step 3: So the integral is $x\\sin^{-1} x - \\int \\frac{x}{\\sqrt{1 - x^2}}\\,dx$. Step 4: $\\int \\frac{x}{\\sqrt{1 - x^2}}\\,dx = \\sqrt{1 - x^2}$, so the answer is $x\\sin^{-1} x - \\sqrt{1 - x^2} + C$. Which step is wrong?",
+    "options": [
+      "Step 4",
+      "Step 1",
+      "Step 3",
+      "Step 2"
+    ],
+    "answer": 0,
+    "explanation": "Step 4 is wrong: $\\int \\frac{x}{\\sqrt{1 - x^2}}\\,dx = -\\sqrt{1 - x^2}$. The answer is $x\\sin^{-1} x + \\sqrt{1 - x^2} + C$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A student evaluates $\\int_0^1 \\tan^{-1} x\\,dx$. Step 1: by parts it equals $[x\\tan^{-1} x]_0^1 - \\int_0^1 \\frac{x}{1 + x^2}\\,dx$. Step 2: $\\int_0^1 \\frac{x}{1 + x^2}\\,dx = \\ln 2$. Step 3: so the value is $\\frac{\\pi}{4} - \\ln 2$. What is the correct value?",
+    "options": [
+      "$\\frac{\\pi}{4} - \\frac{1}{2}\\ln 2$",
+      "$\\frac{\\pi}{2} - \\ln 2$",
+      "$\\frac{\\pi}{4} - \\ln 2$",
+      "$\\frac{\\pi}{4} + \\frac{1}{2}\\ln 2$"
+    ],
+    "answer": 0,
+    "explanation": "$\\int_0^1 \\frac{x}{1 + x^2}\\,dx = \\left[\\frac{1}{2}\\ln(1 + x^2)\\right]_0^1 = \\frac{1}{2}\\ln 2$. So the value is $\\frac{\\pi}{4} - \\frac{1}{2}\\ln 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A student finds $\\int \\frac{x + 2}{x + 1}\\,dx$. Step 1: $\\frac{x + 2}{x + 1} = 1 + \\frac{2}{x + 1}$. Step 2: $\\int 1\\,dx = x$. Step 3: $\\int \\frac{dx}{x + 1} = \\ln|x + 1|$. Step 4: So the answer is $x + 2\\ln|x + 1| + C$. Which step contains the first mistake?",
+    "options": [
+      "Step 3",
+      "Step 1",
+      "Step 2",
+      "Step 4"
+    ],
+    "answer": 1,
+    "explanation": "Step 1 is wrong: $x + 2 = (x + 1) + 1$, so $\\frac{x + 2}{x + 1} = 1 + \\frac{1}{x + 1}$. The answer is $x + \\ln|x + 1| + C$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student evaluates $\\int_0^{\\pi/3} \\sec x\\tan x\\,dx$ by putting $t = \\sec x$, $dt = \\sec x\\tan x\\,dx$, and writes $\\int_1^2 t\\,dt = \\frac{4 - 1}{2} = \\frac{3}{2}$. What is the correct value?",
+    "options": [
+      "$\\frac{3}{2}$",
+      "$1$",
+      "$2$",
+      "$\\sqrt{3}$"
+    ],
+    "answer": 1,
+    "explanation": "With $dt = \\sec x\\tan x\\,dx$ the integral is $\\int_1^2 dt = 2 - 1 = 1$; the extra factor $t$ is wrong. Directly, $[\\sec x]_0^{\\pi/3} = 2 - 1 = 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A student finds $\\int (e^x + 1)^2\\,dx$. Step 1: $(e^x + 1)^2 = e^{x^2} + 2e^x + 1$. Step 2: $\\int 2e^x\\,dx = 2e^x$. Step 3: $\\int 1\\,dx = x$. Step 4: The first term is then integrated and the three parts are added. Which step contains the first mistake?",
+    "options": [
+      "Step 4",
+      "Step 3",
+      "Step 1",
+      "Step 2"
+    ],
+    "answer": 2,
+    "explanation": "Step 1 is wrong: $(e^x)^2 = e^{2x}$, not $e^{x^2}$. The answer is $\\frac{e^{2x}}{2} + 2e^x + x + C$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A student finds the area bounded by $y = 4 - x^2$ and the $x$-axis. Step 1: The curve meets the $x$-axis at $x = \\pm 2$. Step 2: Area $= \\int_{-2}^{2} (4 - x^2)\\,dx = 2\\int_0^2 (4 - x^2)\\,dx$. Step 3: $\\int_0^2 (4 - x^2)\\,dx = 8 - \\frac{8}{3} = \\frac{16}{3}$. Step 4: So the area is $\\frac{16}{3}$ square units. Which step must be corrected?",
+    "options": [
+      "Step 2",
+      "Step 4",
+      "Step 1",
+      "Step 3"
+    ],
+    "answer": 1,
+    "explanation": "Step 4 is wrong: the factor 2 from Step 2 was dropped. The area is $2\\cdot\\frac{16}{3} = \\frac{32}{3}$ square units."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "To find the area between $y = x$ and $y = x^2$, a student finds that they meet at $x = 0$ and $x = 1$, then computes $\\int_0^1 (x + x^2)\\,dx = \\frac{5}{6}$. What is the correct area?",
+    "options": [
+      "$\\frac{1}{6}$",
+      "$\\frac{1}{3}$",
+      "$\\frac{5}{6}$",
+      "$\\frac{1}{2}$"
+    ],
+    "answer": 0,
+    "explanation": "The area between two curves uses their difference: $\\int_0^1 (x - x^2)\\,dx = \\frac{1}{2} - \\frac{1}{3} = \\frac{1}{6}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student finds the area between $y = \\sin x$ and the $x$-axis for $0 \\le x \\le 2\\pi$. Step 1: $\\sin x \\ge 0$ on $[0, \\pi]$ and $\\sin x \\le 0$ on $[\\pi, 2\\pi]$. Step 2: Area $= \\int_0^{\\pi}\\sin x\\,dx + \\left|\\int_{\\pi}^{2\\pi}\\sin x\\,dx\\right|$. Step 3: $\\int_0^{\\pi}\\sin x\\,dx = 2$. Step 4: $\\int_{\\pi}^{2\\pi}\\sin x\\,dx = -2$, so the area is $2 + (-2) = 0$. Which step is wrong?",
+    "options": [
+      "Step 1",
+      "Step 2",
+      "Step 3",
+      "Step 4"
+    ],
+    "answer": 3,
+    "explanation": "Step 4 is wrong: Step 2 takes the absolute value, so the second part adds $|-2| = 2$. The area is $2 + 2 = 4$ square units."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For the area enclosed by the parabola $y^2 = 4x$ and the line $x = 1$, a student takes $y = 2\\sqrt{x}$ and writes area $= \\int_0^1 2\\sqrt{x}\\,dx = \\frac{4}{3}$. What is the correct area?",
+    "options": [
+      "$\\frac{8}{3}$",
+      "$\\frac{16}{3}$",
+      "$\\frac{4}{3}$",
+      "$\\frac{2}{3}$"
+    ],
+    "answer": 0,
+    "explanation": "$y = 2\\sqrt{x}$ covers only the part above the $x$-axis; the region is symmetric about it. So the area is $2\\cdot\\frac{4}{3} = \\frac{8}{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student finds the area between $y = x^2$ and $y = 2x$. Step 1: Solving $x^2 = 2x$ gives $x = 0$ and $x = 1$. Step 2: Between these, the line lies above the parabola. Step 3: Area $= \\int (2x - x^2)\\,dx$ between these limits. Step 4: $\\left[x^2 - \\frac{x^3}{3}\\right]_0^1 = \\frac{2}{3}$, so the area is $\\frac{2}{3}$. Which step contains the first mistake?",
+    "options": [
+      "Step 4",
+      "Step 2",
+      "Step 1",
+      "Step 3"
+    ],
+    "answer": 2,
+    "explanation": "Step 1 is wrong: $x^2 = 2x$ gives $x(x - 2) = 0$, so $x = 0$ or $2$. The area is $\\left[x^2 - \\frac{x^3}{3}\\right]_0^2 = 4 - \\frac{8}{3} = \\frac{4}{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A student finds the area of the circle $x^2 + y^2 = 9$ by integration. Step 1: By symmetry, area $= 4\\int_0^3 \\sqrt{9 - x^2}\\,dx$. Step 2: Use $\\int \\sqrt{a^2 - x^2}\\,dx = \\frac{x}{2}\\sqrt{a^2 - x^2} + a^2\\sin^{-1}\\frac{x}{a}$. Step 3: With $a = 3$, the definite integral from 0 to 3 is $9\\cdot\\frac{\\pi}{2} = \\frac{9\\pi}{2}$. Step 4: So the area is $4\\cdot\\frac{9\\pi}{2} = 18\\pi$. Which step contains the first mistake?",
+    "options": [
+      "Step 4",
+      "Step 2",
+      "Step 3",
+      "Step 1"
+    ],
+    "answer": 1,
+    "explanation": "Step 2 is wrong: the formula has $\\frac{a^2}{2}\\sin^{-1}\\frac{x}{a}$. Then the integral is $\\frac{9\\pi}{4}$ and the area is $9\\pi$, which agrees with $\\pi r^2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A student finds the area under $y = e^x$ from $x = 0$ to $x = \\ln 3$ as $[e^x]_0^{\\ln 3} = 3 - 0 = 3$. What is the correct area?",
+    "options": [
+      "$\\ln 3$",
+      "$e^3 - 1$",
+      "$2$",
+      "$3$"
+    ],
+    "answer": 2,
+    "explanation": "$e^0 = 1$, not $0$. So the area is $e^{\\ln 3} - e^0 = 3 - 1 = 2$ square units."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A student finds the area under $y = \\frac{1}{x}$ from $x = 1$ to $x = e^2$. Step 1: On this interval $\\frac{1}{x} > 0$. Step 2: Area $= \\int_1^{e^2} \\frac{dx}{x}$. Step 3: An antiderivative is $\\ln x$. Step 4: So the area is $\\ln e^2 - \\ln 1 = 2 - 1 = 1$. Which step must be corrected?",
+    "options": [
+      "Step 4",
+      "Step 3",
+      "Step 1",
+      "Step 2"
+    ],
+    "answer": 0,
+    "explanation": "Step 4 is wrong: $\\ln 1 = 0$, so the area is $2 - 0 = 2$ square units."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For the area between $y = x^3$ and the $x$-axis from $x = -1$ to $x = 2$, a student writes area $= \\int_{-1}^{2} x^3\\,dx = \\frac{16 - 1}{4} = \\frac{15}{4}$. What is the correct area?",
+    "options": [
+      "$4$",
+      "$\\frac{17}{4}$",
+      "$\\frac{17}{2}$",
+      "$\\frac{15}{4}$"
+    ],
+    "answer": 1,
+    "explanation": "The curve is below the axis on $[-1, 0]$, so that part counts as $\\left|\\int_{-1}^0 x^3\\,dx\\right| = \\frac{1}{4}$. The area is $\\frac{1}{4} + \\int_0^2 x^3\\,dx = \\frac{1}{4} + 4 = \\frac{17}{4}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A student finds the area between $y = x^2 - 4x$ and the $x$-axis. The curve cuts the axis at $x = 0$ and $x = 4$, and the student writes area $= \\int_0^4 (x^2 - 4x)\\,dx = -\\frac{32}{3}$. What is the correct area?",
+    "options": [
+      "$\\frac{32}{3}$",
+      "$\\frac{16}{3}$",
+      "$\\frac{64}{3}$",
+      "$-\\frac{32}{3}$"
+    ],
+    "answer": 0,
+    "explanation": "The curve lies below the axis on $(0, 4)$, so the integral is negative and the area is its absolute value, $\\frac{32}{3}$ square units."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A student finds the area between $y = \\sqrt{x}$ and $y = \\frac{x}{2}$. Step 1: Solving $\\sqrt{x} = \\frac{x}{2}$ gives $x = 0$ and $x = 4$. Step 2: On $[0, 4]$, $\\sqrt{x} \\ge \\frac{x}{2}$. Step 3: $\\int_0^4 \\sqrt{x}\\,dx = \\frac{16}{3}$. Step 4: $\\int_0^4 \\frac{x}{2}\\,dx = 8$, so the area is $\\left|\\frac{16}{3} - 8\\right| = \\frac{8}{3}$. Which step is wrong?",
+    "options": [
+      "Step 2",
+      "Step 3",
+      "Step 1",
+      "Step 4"
+    ],
+    "answer": 3,
+    "explanation": "Step 4 is wrong: $\\int_0^4 \\frac{x}{2}\\,dx = \\left[\\frac{x^2}{4}\\right]_0^4 = 4$. The area is $\\frac{16}{3} - 4 = \\frac{4}{3}$ square units."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For the region bounded by $y = |x|$ and $y = 2$, a student writes area $= \\int_0^2 (2 - x)\\,dx = 4 - 2 = 2$. What is the correct area?",
+    "options": [
+      "$6$",
+      "$2$",
+      "$4$",
+      "$8$"
+    ],
+    "answer": 2,
+    "explanation": "The region runs from $x = -2$ to $x = 2$ and is symmetric about the $y$-axis, so the area is $2\\cdot 2 = 4$ square units (a triangle with base 4 and height 2)."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A student finds the area between $y = x^2$ and $y = 6 - x$. Step 1: Solving $x^2 = 6 - x$ gives $x = -2$ and $x = 3$. Step 2: So area $= \\int_{-2}^{3} (6 - x - x^2)\\,dx$. Step 3: An antiderivative is $6x - \\frac{x^2}{2} - \\frac{x^3}{3}$. Step 4: Evaluating it gives an area of $\\frac{95}{6}$. Which step contains the first mistake?",
+    "options": [
+      "Step 1",
+      "Step 4",
+      "Step 2",
+      "Step 3"
+    ],
+    "answer": 0,
+    "explanation": "Step 1 is wrong: $x^2 + x - 6 = (x + 3)(x - 2) = 0$ gives $x = -3$ and $x = 2$. Then the area is $\\int_{-3}^{2} (6 - x - x^2)\\,dx = \\frac{125}{6}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For the area between the curve $y = x^2$, the $y$-axis and the lines $y = 0$ and $y = 4$ (first quadrant), a student integrates along $y$ but writes $x = y^2$, getting $\\int_0^4 y^2\\,dy = \\frac{64}{3}$. What is the correct area?",
+    "options": [
+      "$\\frac{32}{3}$",
+      "$\\frac{64}{3}$",
+      "$\\frac{16}{3}$",
+      "$\\frac{8}{3}$"
+    ],
+    "answer": 2,
+    "explanation": "From $y = x^2$ with $x \\ge 0$, $x = \\sqrt{y}$. So the area is $\\int_0^4 \\sqrt{y}\\,dy = \\frac{2}{3}\\cdot 8 = \\frac{16}{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A student finds the area of the ellipse $\\frac{x^2}{16} + \\frac{y^2}{9} = 1$. Step 1: For the upper half, $y = \\frac{3}{4}\\sqrt{16 - x^2}$. Step 2: Area $= 4\\int_0^4 \\frac{3}{4}\\sqrt{16 - x^2}\\,dx = 3\\int_0^4 \\sqrt{16 - x^2}\\,dx$. Step 3: $\\int_0^4 \\sqrt{16 - x^2}\\,dx$ is the area of a circle of radius 4, which is $16\\pi$. Step 4: So the area is $3\\cdot 16\\pi = 48\\pi$. In which step is the error made?",
+    "options": [
+      "Step 3",
+      "Step 2",
+      "Step 1",
+      "Step 4"
+    ],
+    "answer": 0,
+    "explanation": "Step 3 is wrong: that integral is a quarter of the circle, $\\frac{16\\pi}{4} = 4\\pi$. The area is $3\\cdot 4\\pi = 12\\pi$, matching $\\pi ab$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For the area between $y = \\cos x$ and $y = \\sin x$ from $x = 0$ to $x = \\frac{\\pi}{4}$, a student writes $\\int_0^{\\pi/4} (\\cos x - \\sin x)\\,dx = [\\sin x - \\cos x]_0^{\\pi/4} = 1$. What is the correct area?",
+    "options": [
+      "$\\sqrt{2} - 1$",
+      "$1$",
+      "$\\sqrt{2} + 1$",
+      "$2 - \\sqrt{2}$"
+    ],
+    "answer": 0,
+    "explanation": "An antiderivative of $\\cos x - \\sin x$ is $\\sin x + \\cos x$. So the area is $\\left(\\frac{1}{\\sqrt{2}} + \\frac{1}{\\sqrt{2}}\\right) - 1 = \\sqrt{2} - 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student finds the area between $y^2 = 2x$ and $x^2 = 2y$. Step 1: The curves meet at $(0, 0)$ and $(2, 2)$. Step 2: On $[0, 2]$, $\\sqrt{2x} \\ge \\frac{x^2}{2}$. Step 3: Area $= \\int_0^2 \\left(\\sqrt{2x} - \\frac{x^2}{2}\\right)dx$. Step 4: $\\int_0^2 \\sqrt{2x}\\,dx = \\frac{8}{3}$ and $\\int_0^2 \\frac{x^2}{2}\\,dx = \\frac{4}{3}$, so the area is $\\frac{8}{3} + \\frac{4}{3} = 4$. Which step must be corrected?",
+    "options": [
+      "Step 4",
+      "Step 3",
+      "Step 1",
+      "Step 2"
+    ],
+    "answer": 0,
+    "explanation": "Step 4 is wrong: Step 3 subtracts the lower curve, so the area is $\\frac{8}{3} - \\frac{4}{3} = \\frac{4}{3}$ square units."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A student finds the area under the line $y = 2x + 1$ from $x = 0$ to $x = 2$ using the antiderivative $2x^2 + x$, and gets $10$. What is the correct area?",
+    "options": [
+      "$10$",
+      "$6$",
+      "$5$",
+      "$8$"
+    ],
+    "answer": 1,
+    "explanation": "An antiderivative of $2x + 1$ is $x^2 + x$, so the area is $4 + 2 = 6$; this matches the trapezium $\\frac{1 + 5}{2}\\cdot 2 = 6$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student finds the area between $y = x^3$ and $y = x$ in the first quadrant. Step 1: $x^3 = x$ gives $x = 0$ and $x = \\pm 1$. Step 2: In the first quadrant the region lies over $[0, 1]$. Step 3: On $[0, 1]$, $x \\ge x^3$, so area $= \\int_0^1 (x - x^3)\\,dx$. Step 4: This equals $\\frac{1}{2} - \\frac{1}{3} = \\frac{1}{6}$. Which step is wrong?",
+    "options": [
+      "Step 1",
+      "Step 4",
+      "Step 3",
+      "Step 2"
+    ],
+    "answer": 1,
+    "explanation": "Step 4 is wrong: $\\int_0^1 x^3\\,dx = \\frac{1}{4}$. The area is $\\frac{1}{2} - \\frac{1}{4} = \\frac{1}{4}$ square units."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For the area between $y = x^2 - 1$ and the $x$-axis from $x = 0$ to $x = 2$, a student writes $\\int_0^2 (x^2 - 1)\\,dx = \\frac{8}{3} - 2 = \\frac{2}{3}$. What is the correct area?",
+    "options": [
+      "$2$",
+      "$\\frac{8}{3}$",
+      "$\\frac{2}{3}$",
+      "$\\frac{4}{3}$"
+    ],
+    "answer": 0,
+    "explanation": "The curve is below the axis on $[0, 1]$: that part has area $\\int_0^1 (1 - x^2)\\,dx = \\frac{2}{3}$. On $[1, 2]$ the area is $\\int_1^2 (x^2 - 1)\\,dx = \\frac{4}{3}$. Total $= 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student finds the area under $y = \\frac{1}{1 + x^2}$ from $x = -1$ to $x = 1$. Step 1: The function is even, so area $= 2\\int_0^1 \\frac{dx}{1 + x^2}$. Step 2: An antiderivative is $\\tan^{-1} x$. Step 3: $\\tan^{-1} 1 = \\frac{\\pi}{2}$. Step 4: So the area is $2\\cdot\\frac{\\pi}{2} = \\pi$. Which step contains the mistake?",
+    "options": [
+      "Step 3",
+      "Step 4",
+      "Step 2",
+      "Step 1"
+    ],
+    "answer": 0,
+    "explanation": "Step 3 is wrong: $\\tan\\frac{\\pi}{4} = 1$, so $\\tan^{-1} 1 = \\frac{\\pi}{4}$. The area is $2\\cdot\\frac{\\pi}{4} = \\frac{\\pi}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For the area enclosed by $y = 4 - x^2$ and $y = x^2 - 4$, a student finds the meeting points $x = \\pm 2$, sets area $= \\int_{-2}^{2} (8 - 2x^2)\\,dx$, and then writes $\\left[8x - \\frac{2x^3}{3}\\right]_{-2}^{2} = 16 - \\frac{16}{3} = \\frac{32}{3}$. What is the correct area?",
+    "options": [
+      "$\\frac{128}{3}$",
+      "$\\frac{64}{3}$",
+      "$\\frac{32}{3}$",
+      "$\\frac{16}{3}$"
+    ],
+    "answer": 1,
+    "explanation": "The value at $x = -2$ is $-16 + \\frac{16}{3} = -\\frac{32}{3}$, which must be subtracted. So the area is $\\frac{32}{3} - \\left(-\\frac{32}{3}\\right) = \\frac{64}{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student solves $\\frac{dy}{dx} = \\frac{y}{x}$ with $y(1) = 2$. Step 1: Separate: $\\frac{dy}{y} = \\frac{dx}{x}$. Step 2: Integrate: $\\ln|y| = \\ln|x| + C$. Step 3: So $y = x + C$. Step 4: Using $y(1) = 2$ gives $C = 1$, so $y = x + 1$. Which step contains the first mistake?",
+    "options": [
+      "Step 1",
+      "Step 3",
+      "Step 4",
+      "Step 2"
+    ],
+    "answer": 1,
+    "explanation": "Step 3 is wrong: $\\ln|y| = \\ln|x| + C$ gives $y = kx$. With $y(1) = 2$, $k = 2$, so $y = 2x$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student solves $\\frac{dy}{dx} = 2xy$ with $y(0) = 3$: $\\frac{dy}{y} = 2x\\,dx$, so $\\ln y = x^2 + C$, so $y = e^{x^2} + C$, and $y(0) = 3$ gives $y = e^{x^2} + 2$. What is the correct solution?",
+    "options": [
+      "$y = 3e^{2x}$",
+      "$y = e^{x^2} + 3$",
+      "$y = 3e^{x^2}$",
+      "$y = e^{x^2} + 2$"
+    ],
+    "answer": 2,
+    "explanation": "From $\\ln y = x^2 + C$, $y = e^{C}e^{x^2} = ke^{x^2}$; the constant multiplies. With $y(0) = 3$, $k = 3$, so $y = 3e^{x^2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student finds the order and degree of $\\frac{d^2y}{dx^2} = \\sqrt{1 + \\left(\\frac{dy}{dx}\\right)^2}$. Step 1: The highest derivative is the second, so the order is 2. Step 2: Squaring both sides removes the root: $\\left(\\frac{d^2y}{dx^2}\\right)^2 = 1 + \\left(\\frac{dy}{dx}\\right)^2$. Step 3: The equation is now a polynomial in the derivatives. Step 4: So the degree is 1. Which step must be corrected?",
+    "options": [
+      "Step 3",
+      "Step 4",
+      "Step 1",
+      "Step 2"
+    ],
+    "answer": 1,
+    "explanation": "Step 4 is wrong: the degree is the power of the highest-order derivative, $\\frac{d^2y}{dx^2}$, which is 2. Order 2, degree 2."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A student says the differential equation $\\frac{d^3y}{dx^3} + \\left(\\frac{dy}{dx}\\right)^2 = x$ has order 3 and degree 2, because 2 is the highest power in it. What are the correct order and degree?",
+    "options": [
+      "Order 2, degree 3",
+      "Order 3, degree 2",
+      "Order 3, degree 1",
+      "Order 1, degree 2"
+    ],
+    "answer": 2,
+    "explanation": "The degree is the power of the highest-order derivative, $\\frac{d^3y}{dx^3}$, which appears to the power 1. So the order is 3 and the degree is 1."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student solves $\\frac{dy}{dx} + 2y = 4$. Step 1: It is linear with $P = 2$ and $Q = 4$. Step 2: The integrating factor is $e^{\\int 2\\,dx} = e^{2x}$. Step 3: So $ye^{2x} = \\int 4e^{2x}\\,dx = 2e^{2x} + C$. Step 4: Hence $y = 2 + Ce^{2x}$. Which step is wrong?",
+    "options": [
+      "Step 3",
+      "Step 4",
+      "Step 2",
+      "Step 1"
+    ],
+    "answer": 1,
+    "explanation": "Step 4 is wrong: dividing by $e^{2x}$ gives $y = 2 + Ce^{-2x}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For $\\frac{dy}{dx} + \\frac{y}{x} = x^2$ ($x > 0$), a student finds the integrating factor $x$, then writes $\\frac{d}{dx}(xy) = x^2$, so $xy = \\frac{x^3}{3} + C$. What is the correct general solution?",
+    "options": [
+      "$y = \\frac{x^2}{3} + \\frac{C}{x}$",
+      "$y = \\frac{x^3}{4} + Cx$",
+      "$y = \\frac{x^3}{4} + \\frac{C}{x}$",
+      "$y = \\frac{x^3}{3} + \\frac{C}{x}$"
+    ],
+    "answer": 2,
+    "explanation": "The right side must also be multiplied by the integrating factor: $\\frac{d}{dx}(xy) = x^3$, so $xy = \\frac{x^4}{4} + C$ and $y = \\frac{x^3}{4} + \\frac{C}{x}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A student solves $\\frac{dy}{dx} = \\frac{x + y}{x}$. Step 1: Put $y = vx$, so $\\frac{dy}{dx} = v + x\\frac{dv}{dx}$. Step 2: Then $v + x\\frac{dv}{dx} = 1 + v$. Step 3: So $x\\frac{dv}{dx} = 1$, giving $v = \\ln|x| + C$. Step 4: Hence $y = x\\ln|x| + C$. Which step contains the mistake?",
+    "options": [
+      "Step 2",
+      "Step 3",
+      "Step 1",
+      "Step 4"
+    ],
+    "answer": 3,
+    "explanation": "Step 4 is wrong: $y = vx = x(\\ln|x| + C) = x\\ln|x| + Cx$; the constant is also multiplied by $x$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For $\\frac{dy}{dx} = \\frac{y}{x} + \\tan\\frac{y}{x}$, a student puts $y = vx$, gets $\\cot v\\,dv = \\frac{dx}{x}$, then writes $\\int \\cot v\\,dv = -\\ln|\\sin v|$. What is the correct general solution?",
+    "options": [
+      "$\\sin\\frac{y}{x} = Cx$",
+      "$\\sin\\frac{y}{x} = \\frac{C}{x}$",
+      "$\\tan\\frac{y}{x} = Cx$",
+      "$\\cos\\frac{y}{x} = Cx$"
+    ],
+    "answer": 0,
+    "explanation": "$\\int \\cot v\\,dv = \\ln|\\sin v|$, so $\\ln|\\sin v| = \\ln|x| + C$ and $\\sin\\frac{y}{x} = Cx$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A student solves $\\frac{dy}{dx} = 3x^2$ with $y(0) = 1$. Step 1: Separate: $dy = 3x^2\\,dx$. Step 2: Integrate: $y = 6x + C$. Step 3: Using $y(0) = 1$ gives $C = 1$. Step 4: So $y = 6x + 1$. Which step contains the first mistake?",
+    "options": [
+      "Step 4",
+      "Step 3",
+      "Step 2",
+      "Step 1"
+    ],
+    "answer": 2,
+    "explanation": "Step 2 is wrong: it differentiates $3x^2$ instead of integrating. $\\int 3x^2\\,dx = x^3$, so $y = x^3 + 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For $\\frac{dy}{dx} = e^{x - y}$, a student separates as $e^{-y}\\,dy = e^x\\,dx$ and gets $-e^{-y} = e^x + C$. What is the correct general solution?",
+    "options": [
+      "$e^y = e^x + C$",
+      "$-e^{-y} = e^x + C$",
+      "$e^y = e^{-x} + C$",
+      "$e^{x + y} = C$"
+    ],
+    "answer": 0,
+    "explanation": "$e^{x - y} = \\frac{e^x}{e^y}$, so $e^y\\,dy = e^x\\,dx$, which integrates to $e^y = e^x + C$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A population grows at a rate proportional to its size and doubles in 10 years. A student finds the time to triple. Step 1: $\\frac{dP}{dt} = kP$ gives $P = P_0e^{kt}$. Step 2: Doubling in 10 years: $e^{10k} = 2$, so $k = \\frac{\\ln 2}{10}$. Step 3: Tripling: $e^{kt} = 3$, so $t = \\frac{3}{k}$. Step 4: So $t = \\frac{30}{\\ln 2}$ years. Which step contains the first mistake?",
+    "options": [
+      "Step 2",
+      "Step 4",
+      "Step 3",
+      "Step 1"
+    ],
+    "answer": 2,
+    "explanation": "Step 3 is wrong: $e^{kt} = 3$ gives $kt = \\ln 3$, so $t = \\frac{\\ln 3}{k} = \\frac{10\\ln 3}{\\ln 2} \\approx 15.8$ years."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For $\\frac{dy}{dx} = y^2$ with $y(0) = 1$, a student writes $\\int \\frac{dy}{y^2} = \\frac{1}{y}$, so $\\frac{1}{y} = x + 1$ and $y = \\frac{1}{x + 1}$. What is the correct solution?",
+    "options": [
+      "$y = \\frac{1}{(1 - x)^2}$",
+      "$y = e^x$",
+      "$y = \\frac{1}{1 + x}$",
+      "$y = \\frac{1}{1 - x}$"
+    ],
+    "answer": 3,
+    "explanation": "$\\int y^{-2}\\,dy = -\\frac{1}{y}$, so $-\\frac{1}{y} = x + C$; $y(0) = 1$ gives $C = -1$, so $y = \\frac{1}{1 - x}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student forms the differential equation of $y = A\\cos 2x + B\\sin 2x$. Step 1: $\\frac{dy}{dx} = -2A\\sin 2x + 2B\\cos 2x$. Step 2: $\\frac{d^2y}{dx^2} = -4A\\cos 2x - 4B\\sin 2x$. Step 3: So $\\frac{d^2y}{dx^2} = -4y$. Step 4: Hence the equation is $\\frac{d^2y}{dx^2} - 4y = 0$. Which step is wrong?",
+    "options": [
+      "Step 2",
+      "Step 1",
+      "Step 3",
+      "Step 4"
+    ],
+    "answer": 3,
+    "explanation": "Step 4 is wrong: $\\frac{d^2y}{dx^2} = -4y$ rearranges to $\\frac{d^2y}{dx^2} + 4y = 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "To form the differential equation of the circles $x^2 + y^2 = r^2$, a student differentiates and writes $2x + 2y = 0$, so $x + y = 0$. What is the correct equation?",
+    "options": [
+      "$y + x\\frac{dy}{dx} = 0$",
+      "$x - y\\frac{dy}{dx} = 0$",
+      "$x + y = 0$",
+      "$x + y\\frac{dy}{dx} = 0$"
+    ],
+    "answer": 3,
+    "explanation": "By the chain rule, $\\frac{d}{dx}y^2 = 2y\\frac{dy}{dx}$. So $2x + 2y\\frac{dy}{dx} = 0$, i.e. $x + y\\frac{dy}{dx} = 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A student solves $\\frac{dy}{dx} - y\\tan x = \\sec x$. Step 1: It is linear with $P = -\\tan x$ and $Q = \\sec x$. Step 2: The integrating factor is $e^{\\int -\\tan x\\,dx} = \\sec x$. Step 3: So $y\\sec x = \\int \\sec^2 x\\,dx = \\tan x + C$. Step 4: Hence $y = \\sin x + C\\cos x$. Which step contains the first mistake?",
+    "options": [
+      "Step 3",
+      "Step 4",
+      "Step 1",
+      "Step 2"
+    ],
+    "answer": 3,
+    "explanation": "Step 2 is wrong: $\\int -\\tan x\\,dx = \\ln|\\cos x|$, so the factor is $\\cos x$. Then $y\\cos x = \\int 1\\,dx = x + C$, so $y = (x + C)\\sec x$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For $(1 + x^2)\\frac{dy}{dx} = 1 + y^2$ with $y(0) = 1$, a student gets $\\tan^{-1} y = \\tan^{-1} x + \\frac{\\pi}{4}$ and then writes $y = x + 1$. What is the correct solution?",
+    "options": [
+      "$y = x + \\frac{\\pi}{4}$",
+      "$y = \\frac{1 + x}{1 - x}$",
+      "$y = 1 + x$",
+      "$y = \\frac{1 - x}{1 + x}$"
+    ],
+    "answer": 1,
+    "explanation": "$y = \\tan\\left(\\tan^{-1} x + \\frac{\\pi}{4}\\right) = \\frac{x + 1}{1 - x}$ by the formula for $\\tan(A + B)$; $\\tan(A + B) \\ne \\tan A + \\tan B$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student solves $\\frac{dy}{dx} = \\frac{1 + y}{1 + x}$ with $y(0) = 1$. Step 1: Separate: $\\frac{dy}{1 + y} = (1 + x)\\,dx$. Step 2: Integrate: $\\ln|1 + y| = x + \\frac{x^2}{2} + C$. Step 3: So $1 + y = ke^{x + x^2/2}$. Step 4: Using $y(0) = 1$, $k = 2$, so $y = 2e^{x + x^2/2} - 1$. Which step contains the first mistake?",
+    "options": [
+      "Step 3",
+      "Step 4",
+      "Step 2",
+      "Step 1"
+    ],
+    "answer": 3,
+    "explanation": "Step 1 is wrong: the separated form is $\\frac{dy}{1 + y} = \\frac{dx}{1 + x}$. Then $1 + y = k(1 + x)$ with $k = 2$, so $y = 2x + 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student finds the degree of $y = x\\frac{dy}{dx} + \\left(\\frac{dy}{dx}\\right)^{-1}$ by saying the largest power of $\\frac{dy}{dx}$ written is 1, so the order is 1 and the degree is 1. What are the correct order and degree?",
+    "options": [
+      "Order 1, degree $-1$",
+      "Order 2, degree 1",
+      "Order 1, degree 2",
+      "Order 1, degree 1"
+    ],
+    "answer": 2,
+    "explanation": "Multiply by $\\frac{dy}{dx}$ to clear the negative power: $y\\frac{dy}{dx} = x\\left(\\frac{dy}{dx}\\right)^2 + 1$. Now the highest power of $\\frac{dy}{dx}$ is 2, so order 1, degree 2."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A substance decays at a rate proportional to its mass and has a half-life of 5 years. A student finds the fraction left after 15 years. Step 1: $\\frac{dm}{dt} = -km$ gives $m = m_0e^{-kt}$. Step 2: A half-life of 5 years means $e^{5k} = \\frac{1}{2}$. Step 3: After 15 years, $\\frac{m}{m_0} = e^{-15k} = (e^{5k})^{-3}$. Step 4: So $\\frac{m}{m_0} = 2^3 = 8$. Which step contains the first mistake?",
+    "options": [
+      "Step 4",
+      "Step 3",
+      "Step 2",
+      "Step 1"
+    ],
+    "answer": 2,
+    "explanation": "Step 2 is wrong: half-life means $e^{-5k} = \\frac{1}{2}$. Then $e^{-15k} = \\left(\\frac{1}{2}\\right)^3 = \\frac{1}{8}$ of the mass is left."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For $\\frac{dy}{dx} = y\\cot x$, a student writes $\\frac{dy}{y} = \\cot x\\,dx$ and $\\int \\cot x\\,dx = -\\ln|\\sin x|$, getting $y = C\\operatorname{cosec} x$. What is the correct general solution?",
+    "options": [
+      "$y = C\\operatorname{cosec} x$",
+      "$y = C\\cos x$",
+      "$y = C\\sin x$",
+      "$y = C\\sec x$"
+    ],
+    "answer": 2,
+    "explanation": "$\\int \\cot x\\,dx = \\ln|\\sin x|$, so $\\ln|y| = \\ln|\\sin x| + C$ and $y = C\\sin x$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A student solves $\\frac{dy}{dx} = \\frac{y}{x} + \\frac{x}{y}$. Step 1: Put $y = vx$, so $\\frac{dy}{dx} = v + x\\frac{dv}{dx}$. Step 2: Then $x\\frac{dv}{dx} = \\frac{1}{v}$. Step 3: So $v\\,dv = x\\,dx$, giving $\\frac{v^2}{2} = \\frac{x^2}{2} + C$. Step 4: Hence $y^2 = x^4 + Cx^2$. Which step contains the first mistake?",
+    "options": [
+      "Step 3",
+      "Step 4",
+      "Step 1",
+      "Step 2"
+    ],
+    "answer": 0,
+    "explanation": "Step 3 is wrong: $x\\frac{dv}{dx} = \\frac{1}{v}$ separates as $v\\,dv = \\frac{dx}{x}$, so $\\frac{v^2}{2} = \\ln|x| + C$ and $y^2 = 2x^2\\ln|x| + Cx^2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For $\\frac{dy}{dx} + y = x$, a student uses the integrating factor $e^x$, writes $ye^x = \\int xe^x\\,dx = (x + 1)e^x + C$, and gets $y = x + 1 + Ce^{-x}$. What is the correct general solution?",
+    "options": [
+      "$y = x - 1 + Ce^{x}$",
+      "$y = x - 1 + Ce^{-x}$",
+      "$y = x + 1 + Ce^{-x}$",
+      "$y = x + Ce^{-x}$"
+    ],
+    "answer": 1,
+    "explanation": "$\\int xe^x\\,dx = xe^x - e^x = (x - 1)e^x$, so $ye^x = (x - 1)e^x + C$ and $y = x - 1 + Ce^{-x}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A curve has slope $\\frac{x}{y}$ at each point $(x, y)$ and passes through $(0, 2)$. A student finds its equation. Step 1: $\\frac{dy}{dx} = \\frac{x}{y}$. Step 2: Separate: $y\\,dy = x\\,dx$. Step 3: Integrate: $y^2 = x^2 + C$. Step 4: Through $(0, 2)$: $C = 2$, so the curve is $y^2 = x^2 + 2$. Which step contains the mistake?",
+    "options": [
+      "Step 4",
+      "Step 1",
+      "Step 2",
+      "Step 3"
+    ],
+    "answer": 0,
+    "explanation": "Step 4 is wrong: putting $(0, 2)$ in $y^2 = x^2 + C$ gives $4 = 0 + C$, so $C = 4$ and the curve is $y^2 = x^2 + 4$."
+  }
+]

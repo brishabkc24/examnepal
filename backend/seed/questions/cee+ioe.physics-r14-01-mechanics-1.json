@@ -1,0 +1,1442 @@
+[
+  {
+    "subject": "physics",
+    "topic": "Units and Measurement",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A student converts the speed of a bus, 54 km/h, into SI units and writes: $54 \\times \\frac{1000}{60} = 900$ m/s. Her working has one slip. The correct speed is",
+    "options": [
+      "150 m/s",
+      "194.4 m/s",
+      "900 m/s",
+      "15 m/s"
+    ],
+    "answer": 3,
+    "explanation": "An hour has 3600 s, not 60 s: $54 \\times \\frac{1000}{3600} = 15$ m/s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Units and Measurement",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student converts the density of aluminium, 2.7 g/cm³, into SI units. Step 1: $1\\ \\mathrm{g} = 10^{-3}$ kg. Step 2: $1\\ \\mathrm{cm^3} = 10^{-2}\\ \\mathrm{m^3}$. Step 3: so 2.7 g/cm³ $= 2.7 \\times \\frac{10^{-3}}{10^{-2}}$ kg/m³. Step 4: this gives 0.27 kg/m³. Which step holds the original mistake?",
+    "options": [
+      "Step 2",
+      "Step 1",
+      "Step 3",
+      "Step 4"
+    ],
+    "answer": 0,
+    "explanation": "Since 1 cm $= 10^{-2}$ m, $1\\ \\mathrm{cm^3} = 10^{-6}\\ \\mathrm{m^3}$; the correct result is $2.7 \\times \\frac{10^{-3}}{10^{-6}} = 2700$ kg/m³."
+  },
+  {
+    "subject": "physics",
+    "topic": "Units and Measurement",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student finds the dimensions of Planck's constant like this: $E = h\\nu$, so $h = \\frac{E}{\\nu}$; $[E] = \\mathrm{ML^2T^{-2}}$ and $[\\nu] = \\mathrm{T}$, so $[h] = \\mathrm{ML^2T^{-3}}$. Correcting the one slip, the dimensions of $h$ are",
+    "options": [
+      "$\\mathrm{MLT^{-1}}$",
+      "$\\mathrm{ML^2T^{-3}}$",
+      "$\\mathrm{ML^2T^{-2}}$",
+      "$\\mathrm{ML^2T^{-1}}$"
+    ],
+    "answer": 3,
+    "explanation": "Frequency is per second, $[\\nu] = \\mathrm{T^{-1}}$, so $[h] = \\frac{\\mathrm{ML^2T^{-2}}}{\\mathrm{T^{-1}}} = \\mathrm{ML^2T^{-1}}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Units and Measurement",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The radius of a ball bearing is measured with an error of 2%. A student writes: since $V = \\frac{4}{3}\\pi r^3$, the percentage error in the volume is $\\frac{4}{3} \\times 3 \\times 2\\% = 8\\%$. The correct percentage error in the volume is",
+    "options": [
+      "6%",
+      "4%",
+      "2%",
+      "8%"
+    ],
+    "answer": 0,
+    "explanation": "Exact constants such as $\\frac{4}{3}\\pi$ carry no error, so only the power counts: $3 \\times 2\\% = 6\\%$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Units and Measurement",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In finding $g = \\frac{4\\pi^2 L}{T^2}$, the length $L$ has an error of 1% and the period $T$ an error of 0.5%. A student writes: percentage error in $g$ = (error in $L$) $-$ 2 × (error in $T$) $= 1\\% - 1\\% = 0\\%$. The correct maximum percentage error in $g$ is",
+    "options": [
+      "0%",
+      "1.5%",
+      "2.5%",
+      "2%"
+    ],
+    "answer": 3,
+    "explanation": "Errors never cancel; maximum errors add: $1\\% + 2 \\times 0.5\\% = 2\\%$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Units and Measurement",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A student says the number 0.004060 has seven significant figures because it has seven digits after the decimal point. The correct number of significant figures is",
+    "options": [
+      "6",
+      "3",
+      "7",
+      "4"
+    ],
+    "answer": 3,
+    "explanation": "Leading zeros only fix the decimal point and do not count; the significant digits are 4, 0, 6 and the trailing 0, giving 4."
+  },
+  {
+    "subject": "physics",
+    "topic": "Units and Measurement",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student multiplies two measured lengths, 2.5 cm and 3.42 cm, and reports the area as 8.55 cm², arguing that the answer should keep as many significant figures as the more precise reading. Correctly rounded, the area should be reported as",
+    "options": [
+      "8.6 cm²",
+      "9 cm²",
+      "8.55 cm²",
+      "8.5 cm²"
+    ],
+    "answer": 0,
+    "explanation": "In a product the result keeps as many significant figures as the least precise factor; 2.5 has two, so 8.55 cm² becomes 8.6 cm²."
+  },
+  {
+    "subject": "physics",
+    "topic": "Units and Measurement",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student converts 250 dyne into newtons. Step 1: 1 dyne = 1 g cm s⁻². Step 2: $1\\ \\mathrm{g} = 10^{-3}$ kg and 1 cm $= 10^{-2}$ m. Step 3: so 1 dyne $= 10^{-5}$ N. Step 4: so 250 dyne $= 250 \\times 10^{5}$ N. Which step is wrong?",
+    "options": [
+      "Step 4",
+      "Step 3",
+      "Step 1",
+      "Step 2"
+    ],
+    "answer": 0,
+    "explanation": "Steps 1 to 3 are right; using 1 dyne $= 10^{-5}$ N gives 250 dyne $= 250 \\times 10^{-5} = 2.5 \\times 10^{-3}$ N, not $250 \\times 10^5$ N."
+  },
+  {
+    "subject": "physics",
+    "topic": "Units and Measurement",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In a new system of units the unit of mass is 10 kg, the unit of length 10 m and the unit of time 10 s. A student reasons: the new unit of force is $\\frac{10\\ \\mathrm{kg} \\times 10\\ \\mathrm{m}}{10\\ \\mathrm{s}} = 10$ N, so a force of 50 N is 5 new units. Correcting the slip, 50 N in the new system is",
+    "options": [
+      "5 units",
+      "0.5 units",
+      "50 units",
+      "500 units"
+    ],
+    "answer": 2,
+    "explanation": "Force has dimensions $\\mathrm{MLT^{-2}}$, so the new unit is $\\frac{10 \\times 10}{10^2} = 1$ N, and 50 N is 50 new units."
+  },
+  {
+    "subject": "physics",
+    "topic": "Units and Measurement",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student tests the formula $v = \\sqrt{\\frac{T}{\\mu}}$ for a wave on a string, where $T$ is tension and $\\mu$ is mass per unit length. He writes $[\\mu] = \\mathrm{ML^{-3}}$, finds $\\left[\\frac{T}{\\mu}\\right] = \\mathrm{L^4T^{-2}}$ and calls the formula wrong. With his slip corrected, $\\left[\\frac{T}{\\mu}\\right]$ is",
+    "options": [
+      "$\\mathrm{L^2T^{-2}}$, so the formula is dimensionally correct",
+      "$\\mathrm{L^4T^{-2}}$, so the formula is wrong",
+      "$\\mathrm{LT^{-1}}$, so the formula is wrong",
+      "$\\mathrm{MLT^{-2}}$, so the formula is wrong"
+    ],
+    "answer": 0,
+    "explanation": "Mass per unit length has $[\\mu] = \\mathrm{ML^{-1}}$, so $\\left[\\frac{T}{\\mu}\\right] = \\frac{\\mathrm{MLT^{-2}}}{\\mathrm{ML^{-1}}} = \\mathrm{L^2T^{-2}}$, whose square root is a speed."
+  },
+  {
+    "subject": "physics",
+    "topic": "Units and Measurement",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A student converts the mass of a grain of sand, 3.5 mg, into kilograms: since 1 mg $= 10^{-3}$ g, she writes 3.5 mg $= 3.5 \\times 10^{-3}$ kg. The correct mass in kilograms is",
+    "options": [
+      "$3.5 \\times 10^{-6}$ kg",
+      "$3.5 \\times 10^{-3}$ kg",
+      "$3.5 \\times 10^{-9}$ kg",
+      "$3.5 \\times 10^{-4}$ kg"
+    ],
+    "answer": 0,
+    "explanation": "She stopped at grams: 3.5 mg $= 3.5 \\times 10^{-3}$ g, and 1 g $= 10^{-3}$ kg, so 3.5 mg $= 3.5 \\times 10^{-6}$ kg."
+  },
+  {
+    "subject": "physics",
+    "topic": "Units and Measurement",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A screw gauge has a least count of 0.01 mm and a zero error of +0.03 mm. For a wire it reads 4.5 mm on the main scale and 27 divisions on the circular scale. A student writes the reading as 4.77 mm and then adds the zero error to report 4.80 mm. The correct diameter is",
+    "options": [
+      "4.77 mm",
+      "4.80 mm",
+      "4.74 mm",
+      "4.47 mm"
+    ],
+    "answer": 2,
+    "explanation": "Observed reading $= 4.5 + 27 \\times 0.01 = 4.77$ mm; a positive zero error is subtracted, giving $4.77 - 0.03 = 4.74$ mm."
+  },
+  {
+    "subject": "physics",
+    "topic": "Units and Measurement",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A voltmeter reads $5.0 \\pm 0.1$ V and an ammeter reads $2.0 \\pm 0.1$ A. A student finds $R = 2.5\\ \\Omega$ and writes the absolute error in $R$ as $\\frac{\\Delta V}{\\Delta I} = \\frac{0.1}{0.1} = 1\\ \\Omega$. The correctly stated result is",
+    "options": [
+      "$2.5 \\pm 0.18\\ \\Omega$",
+      "$2.5 \\pm 0.08\\ \\Omega$",
+      "$2.5 \\pm 0.2\\ \\Omega$",
+      "$2.5 \\pm 1\\ \\Omega$"
+    ],
+    "answer": 0,
+    "explanation": "For a quotient the fractional errors add: $\\frac{0.1}{5.0} + \\frac{0.1}{2.0} = 0.07$, so $\\Delta R = 0.07 \\times 2.5 \\approx 0.18\\ \\Omega$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Units and Measurement",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A student's table of length units has exactly one wrong value: 1 angstrom $= 10^{-10}$ m; 1 fermi $= 10^{-10}$ m; 1 light year $\\approx 9.46 \\times 10^{15}$ m; 1 astronomical unit $\\approx 1.5 \\times 10^{11}$ m. Which entry is wrong?",
+    "options": [
+      "1 fermi",
+      "1 astronomical unit",
+      "1 angstrom",
+      "1 light year"
+    ],
+    "answer": 0,
+    "explanation": "The fermi is used for nuclear sizes and equals $10^{-15}$ m; the other three values are right."
+  },
+  {
+    "subject": "physics",
+    "topic": "Units and Measurement",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In the relation $F = a\\sqrt{x} + bt^2$, $F$ is force, $x$ is distance and $t$ is time. A student writes $[a] = [F] \\times [\\sqrt{x}] = \\mathrm{ML^{3/2}T^{-2}}$. Correcting this, the dimensions of $a$ are",
+    "options": [
+      "$\\mathrm{ML^{1/2}T^{-2}}$",
+      "$\\mathrm{MLT^{-2}}$",
+      "$\\mathrm{ML^{-1/2}T^{-2}}$",
+      "$\\mathrm{ML^{3/2}T^{-2}}$"
+    ],
+    "answer": 0,
+    "explanation": "Each term must have the dimensions of force, so $[a] = \\frac{[F]}{[\\sqrt{x}]} = \\frac{\\mathrm{MLT^{-2}}}{\\mathrm{L^{1/2}}} = \\mathrm{ML^{1/2}T^{-2}}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Two forces of 5 N and 12 N act on a body at right angles to each other. A student writes the resultant as 5 N + 12 N = 17 N. The correct resultant is",
+    "options": [
+      "7 N",
+      "$\\sqrt{17}$ N",
+      "13 N",
+      "17 N"
+    ],
+    "answer": 2,
+    "explanation": "At right angles the forces add by Pythagoras: $\\sqrt{5^2 + 12^2} = 13$ N."
+  },
+  {
+    "subject": "physics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student finds the resultant of two 10 N forces at 120° to each other. Step 1: $R^2 = P^2 + Q^2 + 2PQ\\cos\\theta$. Step 2: $\\cos 120° = \\frac{1}{2}$. Step 3: $R^2 = 100 + 100 + 100 = 300$. Step 4: $R = 10\\sqrt{3}$ N. Which step holds the original mistake?",
+    "options": [
+      "Step 1",
+      "Step 4",
+      "Step 3",
+      "Step 2"
+    ],
+    "answer": 3,
+    "explanation": "$\\cos 120° = -\\frac{1}{2}$, so $R^2 = 100 + 100 - 100 = 100$ and $R = 10$ N."
+  },
+  {
+    "subject": "physics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For $\\vec{A} = 2\\hat{i} + 3\\hat{j} - \\hat{k}$ and $\\vec{B} = \\hat{i} - 2\\hat{j} + 4\\hat{k}$, a student writes $\\vec{A}\\cdot\\vec{B} = 2 - 6 + 4 = 0$ and concludes the vectors are perpendicular. The correct conclusion is",
+    "options": [
+      "$\\vec{A}\\cdot\\vec{B} = 0$, so they are perpendicular",
+      "$\\vec{A}\\cdot\\vec{B} = -4$, so they are not perpendicular",
+      "$\\vec{A}\\cdot\\vec{B} = -8$, so they are not perpendicular",
+      "$\\vec{A}\\cdot\\vec{B} = 8$, so they are not perpendicular"
+    ],
+    "answer": 2,
+    "explanation": "The $z$ term is $(-1)(4) = -4$, so $\\vec{A}\\cdot\\vec{B} = 2 - 6 - 4 = -8 \\neq 0$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student finds the area of the parallelogram with sides $\\vec{A} = \\hat{i} + 2\\hat{j}$ and $\\vec{B} = 3\\hat{i} - \\hat{j}$ as $|A_xB_y + A_yB_x| = |-1 + 6| = 5$ square units. The correct area is",
+    "options": [
+      "$\\sqrt{50}$ square units",
+      "5 square units",
+      "7 square units",
+      "1 square unit"
+    ],
+    "answer": 2,
+    "explanation": "$\\vec{A}\\times\\vec{B} = (A_xB_y - A_yB_x)\\hat{k} = (-1 - 6)\\hat{k} = -7\\hat{k}$, so the area is 7 square units."
+  },
+  {
+    "subject": "physics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A student sorts quantities into two groups and puts exactly one in the wrong group. Vectors: momentum, impulse, electric current, torque. Scalars: speed, energy, pressure, mass. Which placing is wrong?",
+    "options": [
+      "Impulse placed with the vectors",
+      "Torque placed with the vectors",
+      "Pressure placed with the scalars",
+      "Electric current placed with the vectors"
+    ],
+    "answer": 3,
+    "explanation": "Electric current has a direction of flow but does not add by the vector law, so it is a scalar; the other placings are correct."
+  },
+  {
+    "subject": "physics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student finds the unit vector along $5\\hat{i} - 12\\hat{j}$ by dividing it by $(5 - 12) = -7$. The correct unit vector is",
+    "options": [
+      "$\\frac{5\\hat{i} + 12\\hat{j}}{13}$",
+      "$\\frac{-5\\hat{i} + 12\\hat{j}}{7}$",
+      "$\\frac{5\\hat{i} - 12\\hat{j}}{13}$",
+      "$\\frac{5\\hat{i} - 12\\hat{j}}{17}$"
+    ],
+    "answer": 2,
+    "explanation": "A unit vector is the vector divided by its magnitude, $\\sqrt{5^2 + 12^2} = 13$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student finds the angle between $\\vec{A} = \\hat{i} + \\hat{j} + \\hat{k}$ and the $z$-axis: $\\cos\\theta = \\frac{\\vec{A}\\cdot\\hat{k}}{|\\vec{A}|} = \\frac{1}{3}$. Correcting the slip, the angle is",
+    "options": [
+      "60°",
+      "$\\cos^{-1}\\frac{1}{3}$",
+      "45°",
+      "$\\cos^{-1}\\frac{1}{\\sqrt{3}}$"
+    ],
+    "answer": 3,
+    "explanation": "$|\\vec{A}| = \\sqrt{1 + 1 + 1} = \\sqrt{3}$, not 3, so $\\cos\\theta = \\frac{1}{\\sqrt{3}}$ (about 54.7°)."
+  },
+  {
+    "subject": "physics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A 20 N pull acts at 30° above the horizontal. A student writes its horizontal component as $20\\sin 30° = 10$ N and its vertical component as $20\\cos 30° = 17.3$ N. The correct horizontal and vertical components are",
+    "options": [
+      "10 N and 17.3 N",
+      "14.1 N and 14.1 N",
+      "17.3 N and 10 N",
+      "20 N and 0 N"
+    ],
+    "answer": 2,
+    "explanation": "The component along the direction from which the angle is measured uses cosine: horizontal $= 20\\cos 30° = 17.3$ N and vertical $= 20\\sin 30° = 10$ N."
+  },
+  {
+    "subject": "physics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two vectors each of magnitude 5 units make 60° with each other. A student finds $|\\vec{A} - \\vec{B}|$ using $|\\vec{A} - \\vec{B}|^2 = A^2 + B^2 + 2AB\\cos\\theta$ and gets 8.66 units. The correct value of $|\\vec{A} - \\vec{B}|$ is",
+    "options": [
+      "0",
+      "5 units",
+      "10 units",
+      "8.66 units"
+    ],
+    "answer": 1,
+    "explanation": "For a difference the sign is minus: $|\\vec{A} - \\vec{B}|^2 = 25 + 25 - 2(25)(0.5) = 25$, so the magnitude is 5 units."
+  },
+  {
+    "subject": "physics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A body is in equilibrium under forces of 3 N, 4 N and 5 N. A student writes: (1) the resultant of the 3 N and 4 N forces has magnitude 5 N; (2) so the 3 N and 4 N forces are at 90° to each other; (3) this resultant points the same way as the 5 N force; (4) so the net force on the body is zero. Which statement is wrong?",
+    "options": [
+      "Statement 2",
+      "Statement 4",
+      "Statement 1",
+      "Statement 3"
+    ],
+    "answer": 3,
+    "explanation": "For equilibrium the resultant of the 3 N and 4 N forces must be equal and opposite to the 5 N force; if it pointed the same way, the net force would be 10 N."
+  },
+  {
+    "subject": "physics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student finds the projection of $\\vec{A} = 3\\hat{i} + 4\\hat{j}$ on $\\vec{B} = \\hat{i} + \\hat{j}$ as $\\frac{\\vec{A}\\cdot\\vec{B}}{|\\vec{A}|} = \\frac{7}{5}$. The correct projection is",
+    "options": [
+      "$\\frac{7}{\\sqrt{2}}$",
+      "$\\frac{7}{2}$",
+      "$\\frac{7}{5}$",
+      "7"
+    ],
+    "answer": 0,
+    "explanation": "The projection of $\\vec{A}$ on $\\vec{B}$ divides by the magnitude of $\\vec{B}$: $\\frac{3 + 4}{\\sqrt{2}} = \\frac{7}{\\sqrt{2}} \\approx 4.95$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A student's notes on vector products contain one wrong line: (i) $\\vec{A}\\cdot\\vec{B} = \\vec{B}\\cdot\\vec{A}$; (ii) $\\vec{A}\\times\\vec{B} = \\vec{B}\\times\\vec{A}$; (iii) $\\vec{A}\\times\\vec{A} = \\vec{0}$; (iv) $\\hat{i}\\cdot\\hat{i} = 1$. Which line is wrong?",
+    "options": [
+      "Line (i)",
+      "Line (ii)",
+      "Line (iv)",
+      "Line (iii)"
+    ],
+    "answer": 1,
+    "explanation": "The cross product is anticommutative: $\\vec{A}\\times\\vec{B} = -\\vec{B}\\times\\vec{A}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A student claims that two vectors of unequal magnitudes can give a zero resultant if they point in opposite directions. The least number of vectors of unequal magnitudes that can give a zero resultant is",
+    "options": [
+      "4",
+      "1",
+      "2",
+      "3"
+    ],
+    "answer": 3,
+    "explanation": "Two opposite vectors cancel only if their magnitudes are equal; three unequal vectors forming a closed triangle can add to zero."
+  },
+  {
+    "subject": "physics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student writes that the resultant of a 7 N force and a 3 N force can take any value from 0 to 10 N, depending on the angle between them. The correct range is",
+    "options": [
+      "0 to 10 N",
+      "4 N to 10 N",
+      "4 N to 21 N",
+      "3 N to 7 N"
+    ],
+    "answer": 1,
+    "explanation": "The resultant is least when the forces are opposite, $7 - 3 = 4$ N, and greatest when they are parallel, $7 + 3 = 10$ N."
+  },
+  {
+    "subject": "physics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Forces $P = 6$ N and $Q = 12$ N act at an angle $\\theta$, and their resultant is perpendicular to $P$. A student writes the condition as $Q + P\\cos\\theta = 0$, finds $\\cos\\theta = -2$ and says no such angle exists. Correcting the slip, $\\theta$ is",
+    "options": [
+      "150°",
+      "No such angle exists",
+      "60°",
+      "120°"
+    ],
+    "answer": 3,
+    "explanation": "With $P$ along the $x$-axis the resultant has $x$-component $P + Q\\cos\\theta$, which must be zero: $\\cos\\theta = -\\frac{6}{12} = -\\frac{1}{2}$, so $\\theta = 120°$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinematics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A cyclist covers the first half of a straight track at 20 m/s and the second half at 30 m/s. A student gives the average speed as $\\frac{20 + 30}{2} = 25$ m/s. The correct average speed is",
+    "options": [
+      "12 m/s",
+      "24 m/s",
+      "25 m/s",
+      "50 m/s"
+    ],
+    "answer": 1,
+    "explanation": "For equal distances the times differ, so $v_{av} = \\frac{2v_1v_2}{v_1 + v_2} = \\frac{2 \\times 20 \\times 30}{50} = 24$ m/s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinematics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A car moving at 20 m/s brakes with a steady retardation of 4 m/s². A student finds the distance covered in the next 6 s: Step 1: $s = ut + \\frac{1}{2}at^2$. Step 2: $a = -4$ m/s². Step 3: put $t = 6$ s. Step 4: $s = 120 - 72 = 48$ m. Which step holds the original mistake?",
+    "options": [
+      "Step 4",
+      "Step 1",
+      "Step 2",
+      "Step 3"
+    ],
+    "answer": 3,
+    "explanation": "The car stops after $\\frac{20}{4} = 5$ s and stays at rest, so $t = 5$ s must be used: $s = 100 - 50 = 50$ m."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinematics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A ball is thrown straight up at 15 m/s. Taking upward as positive and $g = 10$ m/s², a student finds its displacement after 2 s as $s = 15 \\times 2 + \\frac{1}{2} \\times 10 \\times 2^2 = 50$ m. The correct displacement is",
+    "options": [
+      "50 m above the point of throw",
+      "30 m above the point of throw",
+      "11.25 m above the point of throw",
+      "10 m above the point of throw"
+    ],
+    "answer": 3,
+    "explanation": "With upward positive, $a = -10$ m/s²: $s = 30 - 20 = 10$ m."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinematics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A body starts with 2 m/s and accelerates uniformly at 3 m/s². A student finds the distance it covers in the 4th second as $ut + \\frac{1}{2}at^2 = 8 + 24 = 32$ m. The correct distance in the 4th second is",
+    "options": [
+      "11 m",
+      "12.5 m",
+      "15.5 m",
+      "32 m"
+    ],
+    "answer": 1,
+    "explanation": "32 m is the distance in the first 4 s; the 4th second alone gives $u + \\frac{a}{2}(2n - 1) = 2 + 1.5 \\times 7 = 12.5$ m."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinematics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A particle moves along a line with $x = t^3 - 6t^2 + 9t$ (SI units). A student says it is momentarily at rest when $x = 0$, that is at $t = 0$ and $t = 3$ s. The correct times when it is at rest are",
+    "options": [
+      "3 s only",
+      "2 s only",
+      "0 s and 3 s",
+      "1 s and 3 s"
+    ],
+    "answer": 3,
+    "explanation": "At rest means zero velocity: $v = 3t^2 - 12t + 9 = 3(t - 1)(t - 3) = 0$, so $t = 1$ s and 3 s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinematics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A particle starts from rest with acceleration $a = 6t$ m/s². A student finds its velocity at $t = 2$ s with $v = u + at$, taking $a = 12$ m/s², and gets 24 m/s. The correct velocity at 2 s is",
+    "options": [
+      "12 m/s",
+      "6 m/s",
+      "24 m/s",
+      "8 m/s"
+    ],
+    "answer": 0,
+    "explanation": "The acceleration is not constant, so integrate: $v = \\int_0^2 6t\\,dt = 3t^2 = 12$ m/s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinematics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A stone is dropped from a height of 80 m. Taking $g = 10$ m/s², a student writes $80 = 5t^2$ and then $t = \\frac{80}{5} = 16$ s. The correct time of fall is",
+    "options": [
+      "16 s",
+      "4 s",
+      "2.8 s",
+      "8 s"
+    ],
+    "answer": 1,
+    "explanation": "$t^2 = 16$ s², so $t = 4$ s; the student forgot to take the square root."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinematics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A car's velocity-time graph is a straight line rising from 0 to 12 m/s in 6 s. A student says the distance covered equals the slope of the graph, 2 m. The correct distance is",
+    "options": [
+      "2 m",
+      "36 m",
+      "72 m",
+      "12 m"
+    ],
+    "answer": 1,
+    "explanation": "The slope gives the acceleration (2 m/s²); the distance is the area under the graph, $\\frac{1}{2} \\times 6 \\times 12 = 36$ m."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinematics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A balloon rising at a steady 5 m/s releases a stone when it is 30 m above the ground. Taking $g = 10$ m/s², a student says the stone starts from rest, writes $30 = 5t^2$ and gets $t \\approx 2.45$ s. The correct time for the stone to reach the ground is",
+    "options": [
+      "2 s",
+      "3.5 s",
+      "3 s",
+      "2.45 s"
+    ],
+    "answer": 2,
+    "explanation": "The stone starts with the balloon's 5 m/s upward: $-30 = 5t - 5t^2$, so $t^2 - t - 6 = 0$ and $t = 3$ s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinematics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Trains 150 m and 200 m long run on parallel tracks in opposite directions at 72 km/h and 54 km/h. A student finds the time to pass each other using the relative speed $20 - 15 = 5$ m/s and gets 70 s. The correct time is",
+    "options": [
+      "10 s",
+      "70 s",
+      "23.3 s",
+      "5 s"
+    ],
+    "answer": 0,
+    "explanation": "For opposite directions the speeds add: $20 + 15 = 35$ m/s, so $t = \\frac{150 + 200}{35} = 10$ s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinematics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A river 120 m wide flows at 3 m/s. A swimmer who can swim at 5 m/s in still water heads straight across, at right angles to the bank. A student says her speed across is $\\sqrt{5^2 - 3^2} = 4$ m/s, so she crosses in 30 s. The correct crossing time is",
+    "options": [
+      "30 s",
+      "24 s",
+      "15 s",
+      "20.6 s"
+    ],
+    "answer": 1,
+    "explanation": "Heading straight across, the whole 5 m/s is across the river and the current only carries her downstream: $t = \\frac{120}{5} = 24$ s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinematics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Rain falls vertically at 8 m/s and a man walks east at 6 m/s. A student says he should tilt his umbrella towards the west, at $\\tan^{-1}\\frac{3}{4}$ to the vertical. The correct way to hold it is",
+    "options": [
+      "Held vertical",
+      "Tilted towards the east, at $\\tan^{-1}\\frac{4}{3}$ to the vertical",
+      "Tilted towards the east, at $\\tan^{-1}\\frac{3}{4}$ to the vertical",
+      "Tilted towards the west, at $\\tan^{-1}\\frac{3}{4}$ to the vertical"
+    ],
+    "answer": 2,
+    "explanation": "Relative to the man the rain has 6 m/s westward and 8 m/s downward, so it comes at him from the east at $\\tan^{-1}\\frac{6}{8}$ to the vertical; the umbrella tilts forward, towards the east."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinematics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A runner goes once round a circular track of radius 50 m in 100 s and stops at the starting point. A student gives the average velocity as $\\frac{2\\pi \\times 50}{100} = 3.14$ m/s. The correct average velocity is",
+    "options": [
+      "6.28 m/s",
+      "1 m/s",
+      "0",
+      "3.14 m/s"
+    ],
+    "answer": 2,
+    "explanation": "Average velocity is displacement divided by time; she ends where she began, so the displacement and the average velocity are zero (3.14 m/s is the average speed)."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinematics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A car takes a curve of radius 50 m at a steady speed of 10 m/s. A student says its acceleration is zero because the speedometer reading does not change. The correct acceleration is",
+    "options": [
+      "2 m/s² towards the centre of the curve",
+      "0.2 m/s² towards the centre of the curve",
+      "Zero",
+      "2 m/s² along the direction of motion"
+    ],
+    "answer": 0,
+    "explanation": "The direction of velocity keeps changing, so there is a centripetal acceleration $\\frac{v^2}{r} = \\frac{100}{50} = 2$ m/s²."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinematics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A car moving at 90 km/h brakes with a retardation of 5 m/s². A student finds its stopping distance as $\\frac{u^2}{2a} = \\frac{90^2}{10} = 810$ m. The correct stopping distance is",
+    "options": [
+      "810 m",
+      "62.5 m",
+      "31.25 m",
+      "125 m"
+    ],
+    "answer": 1,
+    "explanation": "The speed must first be in m/s: 90 km/h $= 25$ m/s, so $s = \\frac{25^2}{2 \\times 5} = 62.5$ m."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinematics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A ball is thrown up at 20 m/s from the top of a 25 m tower and later falls to the ground at its foot ($g = 10$ m/s²). A student adds the time to reach the top of its path, 2 s, to the time to fall 25 m from rest, $\\sqrt{5} \\approx 2.24$ s, and gets 4.24 s. The correct total time is",
+    "options": [
+      "4 s",
+      "5 s",
+      "4.24 s",
+      "3 s"
+    ],
+    "answer": 1,
+    "explanation": "The ball first rises $\\frac{20^2}{20} = 20$ m above the tower, so it falls 45 m from its top: $\\sqrt{\\frac{2 \\times 45}{10}} = 3$ s, and $2 + 3 = 5$ s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinematics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A particle moves with $x = t^3$ (x in m, t in s). A student finds its average velocity from $t = 0$ to $t = 2$ s by averaging the starting and final velocities: $\\frac{0 + 12}{2} = 6$ m/s. The correct average velocity is",
+    "options": [
+      "12 m/s",
+      "8 m/s",
+      "4 m/s",
+      "6 m/s"
+    ],
+    "answer": 2,
+    "explanation": "Averaging end velocities works only for constant acceleration; here $v_{av} = \\frac{x(2) - x(0)}{2} = \\frac{8}{2} = 4$ m/s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Projectile Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A ball is kicked at 20 m/s at 30° above the ground. Taking $g = 10$ m/s², a student finds its range as $\\frac{u^2\\sin\\theta}{g} = 20$ m. The correct range is",
+    "options": [
+      "40 m",
+      "17.3 m",
+      "34.6 m",
+      "20 m"
+    ],
+    "answer": 2,
+    "explanation": "The range formula uses $\\sin 2\\theta$: $R = \\frac{400 \\times \\sin 60°}{10} = 40 \\times 0.866 \\approx 34.6$ m."
+  },
+  {
+    "subject": "physics",
+    "topic": "Projectile Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A projectile is fired at 30 m/s at 60° to the horizontal. Taking $g = 10$ m/s², a student finds its greatest height as $\\frac{u^2\\sin\\theta}{2g} \\approx 39$ m. The correct greatest height is",
+    "options": [
+      "33.75 m",
+      "45 m",
+      "39.0 m",
+      "11.25 m"
+    ],
+    "answer": 0,
+    "explanation": "The height formula uses $\\sin^2\\theta$: $H = \\frac{900 \\times 0.75}{20} = 33.75$ m."
+  },
+  {
+    "subject": "physics",
+    "topic": "Projectile Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A ball is thrown at 25 m/s at 53° above the horizontal ($\\sin 53° = 0.8$, $g = 10$ m/s²). A student gives its time of flight as $\\frac{u\\sin\\theta}{g} = 2$ s. The correct time of flight is",
+    "options": [
+      "3 s",
+      "4 s",
+      "2 s",
+      "5 s"
+    ],
+    "answer": 1,
+    "explanation": "$\\frac{u\\sin\\theta}{g}$ is only the time to the highest point; the full flight takes $\\frac{2u\\sin\\theta}{g} = \\frac{2 \\times 25 \\times 0.8}{10} = 4$ s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Projectile Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A stone is thrown horizontally at 12 m/s from a cliff 45 m high ($g = 10$ m/s²). A student takes its time of flight as $\\frac{2u}{g} = 2.4$ s and finds that it lands 28.8 m from the foot of the cliff. The correct distance is",
+    "options": [
+      "54 m",
+      "28.8 m",
+      "36 m",
+      "45 m"
+    ],
+    "answer": 2,
+    "explanation": "The time comes from the vertical fall, which starts with zero vertical velocity: $t = \\sqrt{\\frac{2 \\times 45}{10}} = 3$ s, so $x = 12 \\times 3 = 36$ m."
+  },
+  {
+    "subject": "physics",
+    "topic": "Projectile Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A ball is thrown at 20 m/s at 60° above the horizontal. A student says that at the top of its path its velocity, and so its kinetic energy, is zero. The correct velocity at the top is",
+    "options": [
+      "Zero",
+      "17.3 m/s, horizontal",
+      "20 m/s, horizontal",
+      "10 m/s, horizontal"
+    ],
+    "answer": 3,
+    "explanation": "Only the vertical part becomes zero; the horizontal part $20\\cos 60° = 10$ m/s stays throughout the flight."
+  },
+  {
+    "subject": "physics",
+    "topic": "Projectile Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A projectile's horizontal range equals its greatest height. A student writes $\\frac{R}{H} = 4\\tan\\theta$, sets this equal to 1 and gets $\\theta = \\tan^{-1}\\frac{1}{4}$. Correcting the slip, the angle of projection is",
+    "options": [
+      "$\\tan^{-1}\\frac{1}{4}$",
+      "$\\tan^{-1}2$",
+      "$\\tan^{-1}4$",
+      "45°"
+    ],
+    "answer": 2,
+    "explanation": "$\\frac{R}{H} = \\frac{2\\sin\\theta\\cos\\theta / g}{\\sin^2\\theta / 2g} = 4\\cot\\theta$; setting this to 1 gives $\\tan\\theta = 4$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Projectile Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Two balls are thrown with the same speed, one at 25° and the other at 65° to the horizontal. A student writes four claims, one of them wrong. Which claim is wrong?",
+    "options": [
+      "The ball thrown at 65° rises higher",
+      "The ball thrown at 25° has the larger horizontal velocity",
+      "Their horizontal ranges are equal",
+      "Their times of flight are equal"
+    ],
+    "answer": 3,
+    "explanation": "Ranges depend on $\\sin 2\\theta$, which is the same for complementary angles, but time of flight depends on $\\sin\\theta$, so the 65° ball stays up longer."
+  },
+  {
+    "subject": "physics",
+    "topic": "Projectile Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A ball is projected at 20 m/s at 37° above the horizontal ($\\sin 37° = 0.6$, $g = 10$ m/s²). A student finds its speed 2 s later as $v = u - gt = 20 - 20 = 0$. The correct speed at 2 s is about",
+    "options": [
+      "0",
+      "16 m/s",
+      "17.9 m/s",
+      "8 m/s"
+    ],
+    "answer": 2,
+    "explanation": "Gravity changes only the vertical part: $v_x = 16$ m/s and $v_y = 12 - 20 = -8$ m/s, so $v = \\sqrt{256 + 64} \\approx 17.9$ m/s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Projectile Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A ball can be thrown at most at 30 m/s. Taking $g = 10$ m/s², a student gives the greatest horizontal distance it can reach on level ground as $\\frac{u^2}{2g} = 45$ m. The correct greatest range is",
+    "options": [
+      "90 m",
+      "180 m",
+      "45 m",
+      "63.6 m"
+    ],
+    "answer": 0,
+    "explanation": "The range is greatest at 45°, where $R_{max} = \\frac{u^2}{g} = \\frac{900}{10} = 90$ m; $\\frac{u^2}{2g}$ is the greatest height for a vertical throw."
+  },
+  {
+    "subject": "physics",
+    "topic": "Projectile Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A projectile is launched at 20 m/s at 45° ($g = 10$ m/s²). A student finds its height when it is 20 m away horizontally from $y = x\\tan\\theta - \\frac{gx^2}{2u^2}$ and gets 15 m. The correct height is",
+    "options": [
+      "15 m",
+      "20 m",
+      "5 m",
+      "10 m"
+    ],
+    "answer": 3,
+    "explanation": "The trajectory is $y = x\\tan\\theta - \\frac{gx^2}{2u^2\\cos^2\\theta}$: $y = 20 - \\frac{10 \\times 400}{2 \\times 400 \\times 0.5} = 20 - 10 = 10$ m."
+  },
+  {
+    "subject": "physics",
+    "topic": "Projectile Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A stone is thrown horizontally at 15 m/s from a height of 20 m ($g = 10$ m/s²). A student finds its landing speed from $v^2 = u^2 + 2gh$ with $u = 0$ and gets 20 m/s. The correct landing speed is",
+    "options": [
+      "15 m/s",
+      "25 m/s",
+      "35 m/s",
+      "20 m/s"
+    ],
+    "answer": 1,
+    "explanation": "20 m/s is only the vertical part; the horizontal 15 m/s remains, so $v = \\sqrt{15^2 + 20^2} = 25$ m/s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Projectile Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A plane flying level at 100 m/s and 500 m above flat ground drops a food packet ($g = 10$ m/s², air resistance ignored). A student says the packet falls straight down and lands directly below the point of release. Where does it actually land?",
+    "options": [
+      "1000 m behind the point directly below the release",
+      "500 m ahead of the point directly below the release",
+      "1000 m ahead of the point directly below the release",
+      "Directly below the point of release"
+    ],
+    "answer": 2,
+    "explanation": "The packet keeps the plane's 100 m/s horizontally while it falls for $\\sqrt{\\frac{2 \\times 500}{10}} = 10$ s, so it lands $100 \\times 10 = 1000$ m ahead."
+  },
+  {
+    "subject": "physics",
+    "topic": "Projectile Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A projectile is fired at 50 m/s at 60° above the horizontal ($g = 10$ m/s²). A student says its velocity becomes perpendicular to the initial velocity at the highest point, at $t = \\frac{u\\sin\\theta}{g} \\approx 4.33$ s. The correct time is about",
+    "options": [
+      "8.66 s",
+      "5.77 s",
+      "4.33 s",
+      "2.89 s"
+    ],
+    "answer": 1,
+    "explanation": "Perpendicular means $\\vec{u}\\cdot\\vec{v} = u^2 - gtu\\sin\\theta = 0$, so $t = \\frac{u}{g\\sin\\theta} = \\frac{50}{8.66} \\approx 5.77$ s, which is within the 8.66 s flight."
+  },
+  {
+    "subject": "physics",
+    "topic": "Laws of Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A 60 kg person stands on a weighing scale in a lift accelerating upward at 2 m/s² ($g = 10$ m/s²). A student writes the scale's push as $m(g - a) = 480$ N. The correct reading is",
+    "options": [
+      "720 N",
+      "480 N",
+      "120 N",
+      "600 N"
+    ],
+    "answer": 0,
+    "explanation": "For upward acceleration $N - mg = ma$, so $N = m(g + a) = 60 \\times 12 = 720$ N."
+  },
+  {
+    "subject": "physics",
+    "topic": "Laws of Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Blocks of 2 kg and 3 kg touch each other on a smooth floor, and a 20 N horizontal push is applied to the 2 kg block. A student says the 2 kg block pushes on the 3 kg block with the full 20 N. The correct contact force is",
+    "options": [
+      "20 N",
+      "8 N",
+      "12 N",
+      "4 N"
+    ],
+    "answer": 2,
+    "explanation": "Both move with $a = \\frac{20}{5} = 4$ m/s², and the 3 kg block needs only $3 \\times 4 = 12$ N; the rest accelerates the 2 kg block."
+  },
+  {
+    "subject": "physics",
+    "topic": "Laws of Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Masses of 5 kg and 3 kg hang from the two ends of a light string over a smooth fixed pulley ($g = 10$ m/s²). A student says the tension equals the weight of the heavier mass, 50 N. The correct tension is",
+    "options": [
+      "37.5 N",
+      "40 N",
+      "30 N",
+      "50 N"
+    ],
+    "answer": 0,
+    "explanation": "$a = \\frac{(5 - 3)g}{8} = 2.5$ m/s², and for the 5 kg mass $T = 5(10 - 2.5) = 37.5$ N."
+  },
+  {
+    "subject": "physics",
+    "topic": "Laws of Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A 0.2 kg ball hits a wall at 15 m/s and rebounds along the same line at 10 m/s; the contact lasts 0.05 s. A student writes the change in momentum as $0.2(15 - 10) = 1$ N s and the average force as 20 N. The correct average force is",
+    "options": [
+      "100 N",
+      "60 N",
+      "50 N",
+      "20 N"
+    ],
+    "answer": 0,
+    "explanation": "The velocity reverses, so $\\Delta p = 0.2 \\times (15 + 10) = 5$ N s and $F = \\frac{5}{0.05} = 100$ N."
+  },
+  {
+    "subject": "physics",
+    "topic": "Laws of Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A 4 kg rifle fires a 20 g bullet at 400 m/s. A student finds the recoil speed as $\\frac{20 \\times 400}{4} = 2000$ m/s. The correct recoil speed is",
+    "options": [
+      "2000 m/s",
+      "20 m/s",
+      "2 m/s",
+      "0.2 m/s"
+    ],
+    "answer": 2,
+    "explanation": "The bullet's mass must be in kg: $v = \\frac{0.02 \\times 400}{4} = 2$ m/s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Laws of Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A 2 kg block slides down a smooth plane inclined at 30° ($g = 10$ m/s²). A student writes: (1) the weight component along the plane is $mg\\sin 30° = 10$ N; (2) the acceleration is 5 m/s²; (3) the normal force is $mg = 20$ N; (4) the net force at right angles to the plane is zero. Which statement is wrong?",
+    "options": [
+      "Statement 1",
+      "Statement 2",
+      "Statement 4",
+      "Statement 3"
+    ],
+    "answer": 3,
+    "explanation": "Only the weight component at right angles to the plane is balanced by the normal force: $N = mg\\cos 30° \\approx 17.3$ N."
+  },
+  {
+    "subject": "physics",
+    "topic": "Laws of Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A 4 kg block on a smooth table is tied by a light string over a smooth pulley at the edge to a hanging 1 kg mass ($g = 10$ m/s²). A student says the string tension equals the weight of the hanging mass, 10 N. The correct tension is",
+    "options": [
+      "2 N",
+      "10 N",
+      "8 N",
+      "12 N"
+    ],
+    "answer": 2,
+    "explanation": "The system accelerates at $a = \\frac{1 \\times 10}{4 + 1} = 2$ m/s², and the tension only accelerates the 4 kg block: $T = 4 \\times 2 = 8$ N."
+  },
+  {
+    "subject": "physics",
+    "topic": "Laws of Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A student argues: 'When a horse pulls a cart, the cart pulls the horse back with an equal and opposite force, so the two forces cancel and the cart can never move.' Where is the slip?",
+    "options": [
+      "The reaction appears only after the cart starts moving",
+      "The cart's pull on the horse is smaller than the horse's pull",
+      "Action and reaction act on different bodies, so they cannot cancel",
+      "Newton's third law does not apply to living things"
+    ],
+    "answer": 2,
+    "explanation": "The pair of forces acts one on the horse and one on the cart; whether the cart moves depends on the net force on the cart alone."
+  },
+  {
+    "subject": "physics",
+    "topic": "Laws of Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Sand drops vertically at 2 kg/s onto a horizontal conveyor belt that is kept moving at a steady 3 m/s. A student says no extra force is needed because the belt's speed does not change. The extra force needed to keep the belt moving is",
+    "options": [
+      "18 N",
+      "6 N",
+      "1.5 N",
+      "Zero"
+    ],
+    "answer": 1,
+    "explanation": "Each second 2 kg of sand gains 3 m/s, so momentum grows at $F = v\\frac{dm}{dt} = 3 \\times 2 = 6$ N."
+  },
+  {
+    "subject": "physics",
+    "topic": "Laws of Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A person stands on a bathroom scale in a lift whose cable snaps, so the lift falls freely. A student says the scale still reads the person's full weight, $mg$, because gravity still acts. The scale actually reads",
+    "options": [
+      "$2mg$",
+      "$mg$",
+      "Zero",
+      "$\\frac{mg}{2}$"
+    ],
+    "answer": 2,
+    "explanation": "Person and scale both fall with acceleration $g$: $mg - N = mg$, so $N = 0$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Laws of Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A lift moving downward slows down at 2 m/s² while carrying a 50 kg person ($g = 10$ m/s²). A student says that since the lift is going down, the scale under the person reads $50 \\times (10 - 2) = 400$ N. The correct reading is",
+    "options": [
+      "400 N",
+      "600 N",
+      "100 N",
+      "500 N"
+    ],
+    "answer": 1,
+    "explanation": "Slowing down while going down means the acceleration points upward, so $N = m(g + a) = 50 \\times 12 = 600$ N."
+  },
+  {
+    "subject": "physics",
+    "topic": "Laws of Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A 50 N force acts on a 500 g trolley on a smooth track. A student writes $a = \\frac{50}{500} = 0.1$ m/s². The correct acceleration is",
+    "options": [
+      "100 m/s²",
+      "10 m/s²",
+      "0.1 m/s²",
+      "25 m/s²"
+    ],
+    "answer": 0,
+    "explanation": "The mass must be in kg: $a = \\frac{50}{0.5} = 100$ m/s²."
+  },
+  {
+    "subject": "physics",
+    "topic": "Laws of Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A 4 kg block on a smooth floor is pulled by a uniform rope of mass 2 kg; a 24 N horizontal force acts at the free end of the rope. A student treats the rope as light and says the tension at its midpoint is 24 N. The correct tension at the midpoint is",
+    "options": [
+      "16 N",
+      "24 N",
+      "20 N",
+      "12 N"
+    ],
+    "answer": 2,
+    "explanation": "$a = \\frac{24}{6} = 4$ m/s²; the midpoint pulls the block plus half the rope, $(4 + 1) \\times 4 = 20$ N."
+  },
+  {
+    "subject": "physics",
+    "topic": "Laws of Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A 0.5 kg ball at rest is struck by a force that rises steadily from 0 to 40 N and falls steadily back to 0, the whole contact lasting 0.1 s. A student takes the impulse as peak force × time, 4 N s, and gets a speed of 8 m/s. The correct speed of the ball is",
+    "options": [
+      "8 m/s",
+      "0.4 m/s",
+      "4 m/s",
+      "2 m/s"
+    ],
+    "answer": 2,
+    "explanation": "The impulse is the area of the triangular force-time graph, $\\frac{1}{2} \\times 40 \\times 0.1 = 2$ N s, so $v = \\frac{2}{0.5} = 4$ m/s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Laws of Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A 10 kg lamp hangs from two strings, each making 60° with the vertical ($g = 10$ m/s²). A student balances the weight with $2T\\sin 60° = 100$ N and gets $T \\approx 57.7$ N. The correct tension in each string is",
+    "options": [
+      "57.7 N",
+      "100 N",
+      "200 N",
+      "50 N"
+    ],
+    "answer": 1,
+    "explanation": "The vertical part of each tension is $T\\cos 60°$, so $2T \\times 0.5 = 100$ and $T = 100$ N."
+  },
+  {
+    "subject": "physics",
+    "topic": "Laws of Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A 3 kg shell moving east at 10 m/s bursts into a 1 kg piece that is left at rest and a 2 kg piece. A student equates kinetic energies before and after, $\\frac{1}{2}(3)(10^2) = \\frac{1}{2}(2)v^2$, and gets $v \\approx 12.2$ m/s. The correct speed of the 2 kg piece is",
+    "options": [
+      "20 m/s",
+      "15 m/s",
+      "10 m/s",
+      "12.2 m/s"
+    ],
+    "answer": 1,
+    "explanation": "An explosion releases energy, so kinetic energy is not conserved, but momentum is: $3 \\times 10 = 2v$, giving $v = 15$ m/s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Friction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A 5 kg box rests on a floor with $\\mu_s = 0.4$ ($g = 10$ m/s²). A 15 N horizontal push does not move it. A student says the friction on the box is $\\mu_s N = 20$ N. The correct friction force is",
+    "options": [
+      "Zero",
+      "15 N",
+      "20 N",
+      "5 N"
+    ],
+    "answer": 1,
+    "explanation": "Static friction only matches the applied force up to its limit of 20 N; the box is at rest, so friction is 15 N."
+  },
+  {
+    "subject": "physics",
+    "topic": "Friction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A 10 kg crate on a floor with $\\mu_k = 0.2$ is pulled by a 50 N rope at 37° above the horizontal ($\\sin 37° = 0.6$, $g = 10$ m/s²). A student takes the normal force as 100 N, the friction as 20 N and gets an acceleration of 2.0 m/s². The correct acceleration is",
+    "options": [
+      "2.0 m/s²",
+      "1.4 m/s²",
+      "4.0 m/s²",
+      "2.6 m/s²"
+    ],
+    "answer": 3,
+    "explanation": "The rope's upward part, 30 N, lifts some weight: $N = 100 - 30 = 70$ N, friction $= 14$ N, so $a = \\frac{40 - 14}{10} = 2.6$ m/s²."
+  },
+  {
+    "subject": "physics",
+    "topic": "Friction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student finds the angle of repose for a surface with $\\mu_s = 0.75$ by writing $\\sin\\theta = 0.75$, giving $\\theta \\approx 48.6°$. The correct angle of repose is about",
+    "options": [
+      "53°",
+      "37°",
+      "41.4°",
+      "48.6°"
+    ],
+    "answer": 1,
+    "explanation": "At the angle of repose $mg\\sin\\theta = \\mu_s mg\\cos\\theta$, so $\\tan\\theta = 0.75$ and $\\theta \\approx 37°$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Friction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A puck slides at 12 m/s onto a rough floor with $\\mu_k = 0.3$ ($g = 10$ m/s²). A student takes its retardation as 0.3 m/s² and finds it slides 240 m. The correct sliding distance is",
+    "options": [
+      "24 m",
+      "240 m",
+      "48 m",
+      "12 m"
+    ],
+    "answer": 0,
+    "explanation": "The retardation is $\\mu_k g = 3$ m/s², so $s = \\frac{12^2}{2 \\times 3} = 24$ m."
+  },
+  {
+    "subject": "physics",
+    "topic": "Friction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A student writes: 'When a person walks forward, the ground's friction on the foot points backward, because friction always opposes motion.' The friction from the ground on the foot actually points",
+    "options": [
+      "Upward",
+      "Forward",
+      "Backward",
+      "Nowhere, since it is zero"
+    ],
+    "answer": 1,
+    "explanation": "The foot pushes the ground backward; friction opposes this slipping, so it acts forward on the foot and drives the person ahead."
+  },
+  {
+    "subject": "physics",
+    "topic": "Friction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A 2 kg block slides down a rough plane inclined at 30° with $\\mu_k = 0.2$ ($g = 10$ m/s²). A student takes the friction as $\\mu_k mg = 4$ N and finds the acceleration $\\frac{10 - 4}{2} = 3$ m/s². The correct acceleration is about",
+    "options": [
+      "3.0 m/s²",
+      "6.73 m/s²",
+      "5.0 m/s²",
+      "3.27 m/s²"
+    ],
+    "answer": 3,
+    "explanation": "Friction depends on the normal force $mg\\cos 30°$: $a = g(\\sin 30° - \\mu_k\\cos 30°) = 10(0.5 - 0.173) \\approx 3.27$ m/s²."
+  },
+  {
+    "subject": "physics",
+    "topic": "Friction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A student says a heavy box is harder to keep sliding than to set moving, because kinetic friction is larger than limiting static friction. The correct statement is",
+    "options": [
+      "Both take the same force, because kinetic and limiting friction are always equal",
+      "Once it moves no force is needed, because kinetic friction is zero",
+      "It is harder to keep it sliding, because kinetic friction is larger than limiting friction",
+      "It is easier to keep it sliding, because kinetic friction is less than limiting friction"
+    ],
+    "answer": 3,
+    "explanation": "Limiting static friction is generally a little greater than kinetic friction, so a smaller force keeps the box sliding than is needed to start it."
+  },
+  {
+    "subject": "physics",
+    "topic": "Friction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A brick slides on a table on its broad face. A student says that turning it onto its narrow face, which has half the area, will halve the sliding friction. The sliding friction actually",
+    "options": [
+      "Halves",
+      "Stays the same",
+      "Doubles",
+      "Falls to a quarter"
+    ],
+    "answer": 1,
+    "explanation": "Friction is about $\\mu N$ and does not depend on the area of contact; the normal force is still the brick's weight."
+  },
+  {
+    "subject": "physics",
+    "topic": "Friction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Block A (2 kg) rests on block B (4 kg); $\\mu = 0.5$ between them and the floor is smooth ($g = 10$ m/s²). A horizontal force acts on B. A student says the largest force for which they move together is $\\mu m_A g = 10$ N. The correct largest force is",
+    "options": [
+      "20 N",
+      "10 N",
+      "15 N",
+      "30 N"
+    ],
+    "answer": 3,
+    "explanation": "Friction can give A at most $\\mu g = 5$ m/s², so both blocks together can have at most this acceleration: $F = 6 \\times 5 = 30$ N."
+  },
+  {
+    "subject": "physics",
+    "topic": "Friction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A 2 kg book is pressed against a vertical wall by a horizontal force; $\\mu_s = 0.5$ ($g = 10$ m/s²). A student finds the least force that keeps it from slipping as $\\mu_s mg = 10$ N. The correct least force is",
+    "options": [
+      "40 N",
+      "20 N",
+      "10 N",
+      "80 N"
+    ],
+    "answer": 0,
+    "explanation": "The press gives the normal force, and friction $\\mu_s F$ must hold the 20 N weight: $F = \\frac{20}{0.5} = 40$ N."
+  },
+  {
+    "subject": "physics",
+    "topic": "Friction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A 5 kg box is pulled up a rough plane inclined at 37° at a steady speed; $\\mu_k = 0.25$, $\\sin 37° = 0.6$, $g = 10$ m/s². A student takes the pull as $mg\\sin 37° - \\mu_k mg\\cos 37° = 30 - 10 = 20$ N. The correct pull along the plane is",
+    "options": [
+      "30 N",
+      "20 N",
+      "50 N",
+      "40 N"
+    ],
+    "answer": 3,
+    "explanation": "Moving up the plane, friction acts down it, adding to the weight component: $F = 30 + 0.25 \\times 40 = 40$ N."
+  },
+  {
+    "subject": "physics",
+    "topic": "Friction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A car turns on a flat road in a circle of radius 20 m, and the tyres have $\\mu_s = 0.5$ ($g = 10$ m/s²). A student finds the top safe speed as $\\mu rg = 100$ m/s. The correct top speed is",
+    "options": [
+      "10 m/s",
+      "14.1 m/s",
+      "100 m/s",
+      "5 m/s"
+    ],
+    "answer": 0,
+    "explanation": "Friction gives the centripetal force: $\\frac{mv^2}{r} = \\mu mg$, so $v = \\sqrt{\\mu rg} = \\sqrt{100} = 10$ m/s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Friction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A car moving at 20 m/s brakes hard on a road with $\\mu = 0.8$ ($g = 10$ m/s²), the wheels sliding. A student writes the stopping distance as $\\frac{u^2}{\\mu g} = 50$ m. The correct stopping distance is",
+    "options": [
+      "2.5 m",
+      "25 m",
+      "12.5 m",
+      "50 m"
+    ],
+    "answer": 1,
+    "explanation": "The retardation is $\\mu g = 8$ m/s², and $s = \\frac{u^2}{2\\mu g} = \\frac{400}{16} = 25$ m."
+  },
+  {
+    "subject": "physics",
+    "topic": "Friction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A 3 kg block rests without moving on a plane inclined at 30°, with $\\mu_s = 0.7$ ($g = 10$ m/s²). A student gives the friction on it as $\\mu_s mg\\cos 30° \\approx 18.2$ N. The correct friction force is",
+    "options": [
+      "18.2 N",
+      "15 N",
+      "26 N",
+      "21 N"
+    ],
+    "answer": 1,
+    "explanation": "Since $\\tan 30° \\approx 0.58 < 0.7$ the block stays put, and static friction just balances the weight component: $mg\\sin 30° = 15$ N."
+  }
+]

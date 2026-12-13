@@ -1,0 +1,1442 @@
+[
+  {
+    "subject": "mathematics",
+    "topic": "Coordinates and Locus",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The centroid of the triangle with vertices $(p, q)$, $(q, r)$ and $(r, p)$ always lies on",
+    "options": [
+      "the $x$-axis",
+      "the circle $x^2 + y^2 = p^2 + q^2 + r^2$",
+      "the line $y = x$",
+      "the line $x + y = 0$"
+    ],
+    "answer": 2,
+    "explanation": "Both coordinates of the centroid equal $\\frac{p + q + r}{3}$, so it lies on $y = x$ whatever $p, q, r$ are."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Coordinates and Locus",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Without using the determinant formula, decide the area of the triangle whose vertices are $(-7, -11)$, $(3, 9)$ and $(13, 29)$.",
+    "options": [
+      "$100$",
+      "$0$",
+      "$50$",
+      "$200$"
+    ],
+    "answer": 1,
+    "explanation": "From $(-7, -11)$ to $(3, 9)$ and from $(3, 9)$ to $(13, 29)$ the slope is $\\frac{20}{10} = 2$ both times, so the three points are collinear and the area is zero."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Coordinates and Locus",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Every point $P$ that is as far from $(11, -4)$ as it is from $(-5, 12)$ lies on which line?",
+    "options": [
+      "$x + y - 7 = 0$",
+      "$x + y + 1 = 0$",
+      "$x - y + 1 = 0$",
+      "$x - y - 1 = 0$"
+    ],
+    "answer": 2,
+    "explanation": "By symmetry $P$ lies on the perpendicular bisector: midpoint $(3, 4)$, and the join has slope $-1$, so the bisector has slope $1$: $y - 4 = x - 3$, i.e. $x - y + 1 = 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Coordinates and Locus",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For $A(-3, 0)$ and $B(3, 0)$, a point $P$ keeps $PA^2 + PB^2$ equal to $50$. Then $P$ travels on",
+    "options": [
+      "a circle of radius $4$ centred at the origin",
+      "a circle of radius $\\sqrt{7}$ centred at the origin",
+      "the perpendicular bisector of $AB$",
+      "a circle of radius $5$ centred at the origin"
+    ],
+    "answer": 0,
+    "explanation": "$(x + 3)^2 + y^2 + (x - 3)^2 + y^2 = 2x^2 + 2y^2 + 18 = 50$, so $x^2 + y^2 = 16$: radius $4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Coordinates and Locus",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The $x$-axis divides the segment joining $(2, -3)$ and $(5, 6)$ in the ratio",
+    "options": [
+      "$1 : 2$ externally",
+      "$1 : 2$ internally",
+      "$2 : 5$ internally",
+      "$2 : 1$ internally"
+    ],
+    "answer": 1,
+    "explanation": "The ratio is $-y_1 : y_2 = 3 : 6 = 1 : 2$; it is positive, so the division is internal."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Coordinates and Locus",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A triangle has vertices $(-4, 1)$, $(2, 7)$ and $(6, 3)$. Checking slopes first, its circumcentre turns out to be",
+    "options": [
+      "$(2, 7)$",
+      "$\\left(\\frac{4}{3}, \\frac{11}{3}\\right)$",
+      "$(4, 5)$",
+      "$(1, 2)$"
+    ],
+    "answer": 3,
+    "explanation": "The sides meeting at $(2, 7)$ have slopes $1$ and $-1$, so the right angle is there and the circumcentre is the midpoint of the hypotenuse from $(-4, 1)$ to $(6, 3)$, namely $(1, 2)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Coordinates and Locus",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Triangle $ABC$ has $A(-6, 10)$, $B(-6, -2)$ and $C(9, 10)$. At which point do its three altitudes meet?",
+    "options": [
+      "$(-6, 10)$",
+      "$(9, -2)$",
+      "$(-1, 6)$",
+      "$\\left(\\frac{3}{2}, 4\\right)$"
+    ],
+    "answer": 0,
+    "explanation": "$AB$ is vertical and $AC$ is horizontal, so the angle at $A$ is right; two altitudes are then the legs themselves, and they meet at $A(-6, 10)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Coordinates and Locus",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The incentre of the triangle with vertices $(0, 0)$, $(2, 0)$ and $(1, \\sqrt{3})$ is",
+    "options": [
+      "$\\left(1, \\frac{2}{\\sqrt{3}}\\right)$",
+      "$\\left(\\frac{1}{\\sqrt{3}}, 1\\right)$",
+      "$\\left(1, \\frac{\\sqrt{3}}{2}\\right)$",
+      "$\\left(1, \\frac{1}{\\sqrt{3}}\\right)$"
+    ],
+    "answer": 3,
+    "explanation": "All sides equal $2$, so the triangle is equilateral and its incentre is the centroid $\\left(\\frac{0 + 2 + 1}{3}, \\frac{\\sqrt{3}}{3}\\right) = \\left(1, \\frac{1}{\\sqrt{3}}\\right)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Coordinates and Locus",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A ladder $15$ m long has its foot $A$ on the floor (the $x$-axis) and its top $B$ against a wall (the $y$-axis). A painter stands on the rung $P$ that is $5$ m from the top. As the ladder slips, $P$ moves on",
+    "options": [
+      "$4x^2 + y^2 = 100$",
+      "$x^2 + 4y^2 = 100$",
+      "$x^2 + y^2 = 25$",
+      "$4x^2 + y^2 = 225$"
+    ],
+    "answer": 0,
+    "explanation": "With $A = (a, 0)$, $B = (0, b)$, $a^2 + b^2 = 225$ and $AP : PB = 10 : 5 = 2 : 1$, $P = \\left(\\frac{a}{3}, \\frac{2b}{3}\\right)$. So $a = 3x$, $b = \\frac{3y}{2}$ and $9x^2 + \\frac{9y^2}{4} = 225$, i.e. $4x^2 + y^2 = 100$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Coordinates and Locus",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "When only the origin is shifted (the axes keep their directions), which quantity is never altered?",
+    "options": [
+      "the coordinates of every point",
+      "the equation of every circle",
+      "the distance between any two points",
+      "the constant term in the equation of every line"
+    ],
+    "answer": 2,
+    "explanation": "A shift replaces $(x, y)$ by $(X + h, Y + k)$; differences of coordinates, and hence distances, stay the same, while coordinates and equations generally change."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Coordinates and Locus",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Through what acute angle must the axes be turned so that the equation $x^2 + 2\\sqrt{3}\\,xy - y^2 = 2$ loses its $xy$ term?",
+    "options": [
+      "$15^\\circ$",
+      "$30^\\circ$",
+      "$60^\\circ$",
+      "$45^\\circ$"
+    ],
+    "answer": 1,
+    "explanation": "The $xy$ term vanishes when $\\tan 2\\theta = \\frac{2h}{a - b} = \\frac{2\\sqrt{3}}{2} = \\sqrt{3}$, so $2\\theta = 60^\\circ$ and $\\theta = 30^\\circ$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Coordinates and Locus",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For which $k$ do $(k, -4)$, $(6, 11)$ and $(10, 21)$ all sit on one straight line?",
+    "options": [
+      "$-6$",
+      "$12$",
+      "$2$",
+      "$0$"
+    ],
+    "answer": 3,
+    "explanation": "The slope from $(6, 11)$ to $(10, 21)$ is $\\frac{10}{4} = \\frac{5}{2}$, so $\\frac{11 + 4}{6 - k} = \\frac{5}{2}$, giving $6 - k = 6$ and $k = 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Coordinates and Locus",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The distance between the points $(a\\cos\\theta, a\\sin\\theta)$ and $(a\\sin\\theta, -a\\cos\\theta)$, where $a > 0$, is",
+    "options": [
+      "$a$",
+      "$a\\sqrt{2}$",
+      "$2a$",
+      "$0$"
+    ],
+    "answer": 1,
+    "explanation": "The squared distance is $a^2[(\\cos\\theta - \\sin\\theta)^2 + (\\sin\\theta + \\cos\\theta)^2] = 2a^2$, so the distance is $a\\sqrt{2}$ for every $\\theta$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Coordinates and Locus",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For a real number $t$, the area of the triangle with vertices $(t, t - 2)$, $(t + 3, t)$ and $(t + 2, t + 2)$ is",
+    "options": [
+      "$2$",
+      "$4$",
+      "$4|t|$",
+      "$8$"
+    ],
+    "answer": 1,
+    "explanation": "Changing $t$ only slides the triangle by $(t, t)$, which keeps its area. With $t = 0$ the vertices are $(0, -2), (3, 0), (2, 2)$ and the area is $\\frac{1}{2}|3(2 + 2) + 2(-2 - 0)| = 4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Coordinates and Locus",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The diagonals of a parallelogram run from $(-3, -5)$ to $(9, 11)$ and from $(8, -2)$ to $(-2, 8)$. Its area is",
+    "options": [
+      "$200$",
+      "$70$",
+      "$140$",
+      "$280$"
+    ],
+    "answer": 2,
+    "explanation": "The diagonal vectors are $(12, 16)$ and $(-10, 10)$, and the area is half the magnitude of their cross product: $\\frac{1}{2}|12 \\cdot 10 - 16 \\cdot (-10)| = \\frac{280}{2} = 140$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Coordinates and Locus",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A beetle crawls so that it is always as far from the point $(-3, 0)$ as from the line $x = 3$. Its path is",
+    "options": [
+      "$x^2 = -12y$",
+      "$y^2 = -12x$",
+      "$y^2 = 12x$",
+      "$y^2 = -6x$"
+    ],
+    "answer": 1,
+    "explanation": "$(x + 3)^2 + y^2 = (x - 3)^2$ gives $y^2 = -12x$: a parabola opening towards the negative $x$-axis."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Coordinates and Locus",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A point $P$ moves so that its distance from $(0, 0)$ is twice its distance from $(3, 0)$. The locus of $P$ is a circle of radius",
+    "options": [
+      "$1$",
+      "$4$",
+      "$2$",
+      "$3$"
+    ],
+    "answer": 2,
+    "explanation": "$x^2 + y^2 = 4[(x - 3)^2 + y^2]$ gives $3x^2 + 3y^2 - 24x + 36 = 0$, i.e. $(x - 4)^2 + y^2 = 4$: radius $2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Coordinates and Locus",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Knowing only that the side midpoints of a triangle are $(-5, 7)$, $(11, -1)$ and $(3, 15)$, its centroid is",
+    "options": [
+      "$\\left(\\frac{9}{2}, \\frac{21}{2}\\right)$",
+      "$(9, 21)$",
+      "$(3, 7)$",
+      "$(6, 14)$"
+    ],
+    "answer": 2,
+    "explanation": "The midpoint triangle has the same centroid as the triangle: $\\left(\\frac{-5 + 11 + 3}{3}, \\frac{7 - 1 + 15}{3}\\right) = (3, 7)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Coordinates and Locus",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The midpoints of sides $BC$, $CA$ and $AB$ of triangle $ABC$ are $(1, 1)$, $(2, 3)$ and $(4, 2)$ respectively. The vertex $A$ is",
+    "options": [
+      "$(3, 0)$",
+      "$(5, 4)$",
+      "$\\left(\\frac{7}{2}, \\frac{5}{2}\\right)$",
+      "$(-1, 2)$"
+    ],
+    "answer": 1,
+    "explanation": "With midpoints $D, E, F$ of $BC, CA, AB$, the vertex $A = E + F - D = (2 + 4 - 1, 3 + 2 - 1) = (5, 4)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Coordinates and Locus",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Taking a negative radius vector at face value, the point with polar coordinates $\\left(-6, \\frac{\\pi}{3}\\right)$ is, in Cartesian form,",
+    "options": [
+      "$(-3, 3\\sqrt{3})$",
+      "$(3\\sqrt{3}, 3)$",
+      "$(3, 3\\sqrt{3})$",
+      "$(-3, -3\\sqrt{3})$"
+    ],
+    "answer": 3,
+    "explanation": "$x = r\\cos\\theta = -6 \\cdot \\frac{1}{2} = -3$ and $y = r\\sin\\theta = -6 \\cdot \\frac{\\sqrt{3}}{2} = -3\\sqrt{3}$: the point is opposite the ray at $\\frac{\\pi}{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Coordinates and Locus",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The triangle with vertices $(1, k)$, $(4, -3)$ and $(-9, 7)$ has area $15$ when $k$ equals",
+    "options": [
+      "$3$ or $-\\frac{21}{13}$",
+      "$\\frac{21}{13}$ only",
+      "$-3$ only",
+      "$-3$ or $\\frac{21}{13}$"
+    ],
+    "answer": 3,
+    "explanation": "Twice the area is $|1(-3 - 7) + 4(7 - k) - 9(k + 3)| = |-9 - 13k| = 30$, so $13k = 21$ or $13k = -39$: both signs of the modulus count."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Coordinates and Locus",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A well is to be dug beside a straight road along the $x$-axis so that it is equally far from houses at $(1, 7)$ and $(9, 3)$. Its position is",
+    "options": [
+      "$(5, 0)$",
+      "$\\left(-\\frac{5}{2}, 0\\right)$",
+      "$\\left(\\frac{5}{2}, 0\\right)$",
+      "$(0, -5)$"
+    ],
+    "answer": 2,
+    "explanation": "$(x - 1)^2 + 49 = (x - 9)^2 + 9$ gives $-2x + 50 = -18x + 90$, so $16x = 40$ and $x = \\frac{5}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Straight Lines",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The line through $(2, 5)$ and $(2, -7)$ has the equation",
+    "options": [
+      "$6x - y = 7$",
+      "$x = 2$",
+      "$y = 2$",
+      "$x + y = 7$"
+    ],
+    "answer": 1,
+    "explanation": "Both points have $x = 2$, so the line is vertical; its slope is undefined and the two-point slope formula cannot be used. The line is $x = 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Straight Lines",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The lines $x\\cos 20^\\circ + y\\sin 20^\\circ = 3$ and $x\\cos 65^\\circ + y\\sin 65^\\circ = 7$ cross at an acute angle of",
+    "options": [
+      "$20^\\circ$",
+      "$45^\\circ$",
+      "$85^\\circ$",
+      "$65^\\circ$"
+    ],
+    "answer": 1,
+    "explanation": "In normal form the angle between the lines equals the angle between their normals, which point at $20^\\circ$ and $65^\\circ$: the difference is $45^\\circ$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Straight Lines",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "How far apart are the parallel lines $5x - 12y + 26 = 0$ and $10x - 24y - 39 = 0$?",
+    "options": [
+      "$\\frac{1}{2}$",
+      "$\\frac{7}{2}$",
+      "$\\frac{13}{2}$",
+      "$5$"
+    ],
+    "answer": 1,
+    "explanation": "Halve the second: $5x - 12y - 19.5 = 0$. The gap is $\\frac{|26 + 19.5|}{13} = \\frac{45.5}{13} = \\frac{7}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Straight Lines",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The number of points common to the lines $2x - 3y = 5$ and $6x - 9y = 15$ is",
+    "options": [
+      "exactly one",
+      "infinitely many",
+      "exactly two",
+      "none"
+    ],
+    "answer": 1,
+    "explanation": "The second equation is three times the first, so the lines coincide and share every point."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Straight Lines",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The foot of the perpendicular from the origin to the line $3x + 4y = 25$ is",
+    "options": [
+      "$\\left(\\frac{25}{3}, 0\\right)$",
+      "$(3, 4)$",
+      "$(4, 3)$",
+      "$\\left(0, \\frac{25}{4}\\right)$"
+    ],
+    "answer": 1,
+    "explanation": "The foot lies along the normal direction, at $(3t, 4t)$; then $9t + 16t = 25$ gives $t = 1$, so the foot is $(3, 4)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Straight Lines",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A mirror lies along the line $y = -x$. The image of a lamp at $(7, -12)$ in it is",
+    "options": [
+      "$(12, -7)$",
+      "$(-12, 7)$",
+      "$(-7, 12)$",
+      "$(7, 12)$"
+    ],
+    "answer": 0,
+    "explanation": "Reflection in $y = -x$ sends $(a, b)$ to $(-b, -a)$, so $(7, -12)$ goes to $(12, -7)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Straight Lines",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Reflecting the point $(-4, 9)$ in the line $y = x + 3$ gives",
+    "options": [
+      "$(9, -4)$",
+      "$(-1, 6)$",
+      "$(1, 4)$",
+      "$(6, -1)$"
+    ],
+    "answer": 3,
+    "explanation": "Reflection in $y = x + c$ sends $(a, b)$ to $(b - c, a + c)$, here $(6, -1)$. Check: the midpoint $(1, 4)$ is on the line and the join has slope $-1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Straight Lines",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The line through the origin and the point of intersection of $x + 2y = 4$ and $3x - y = 5$ is",
+    "options": [
+      "$2x - y = 0$",
+      "$x + 2y = 0$",
+      "$7x - 14y = 20$",
+      "$x - 2y = 0$"
+    ],
+    "answer": 3,
+    "explanation": "The lines meet where $x = 4 - 2y$ and $12 - 7y = 5$, i.e. at $(2, 1)$. The line through the origin and $(2, 1)$ is $x - 2y = 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Straight Lines",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Three lines $4x - y = 2$, $x + 2y = 5$ and $3x + ky = 9$ pass through one common point. Then $k$ is",
+    "options": [
+      "$6$",
+      "$-3$",
+      "$\\frac{9}{2}$",
+      "$3$"
+    ],
+    "answer": 3,
+    "explanation": "The first two meet where $y = 4x - 2$ and $9x - 4 = 5$, i.e. at $(1, 2)$. Then $3 + 2k = 9$ gives $k = 3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Straight Lines",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The lines $y = 3x$ and $y = -3x$ together with the horizontal line $y = 12$ enclose a region of area",
+    "options": [
+      "$24$",
+      "$48$",
+      "$96$",
+      "$144$"
+    ],
+    "answer": 1,
+    "explanation": "The region is a triangle with vertices $(0, 0)$, $(4, 12)$ and $(-4, 12)$: base $8$ and height $12$ give area $48$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Straight Lines",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The lines through $(3, -2)$ whose $x$-intercept and $y$-intercept are equal are",
+    "options": [
+      "$x + y = 1$ and $2x + 3y = 0$",
+      "$x + y = 1$ only",
+      "$x - y = 5$ only",
+      "$x - y = 5$ and $2x + 3y = 0$"
+    ],
+    "answer": 0,
+    "explanation": "$\\frac{x}{a} + \\frac{y}{a} = 1$ through $(3, -2)$ gives $x + y = 1$. The formula misses the boundary case $a = 0$: the line through the origin, $2x + 3y = 0$, has both intercepts zero."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Straight Lines",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Relative to the line $3x + 2y - 1 = 0$, the origin and the point $(2, -3)$",
+    "options": [
+      "are such that only $(2, -3)$ lies on the line",
+      "lie on opposite sides",
+      "are such that only the origin lies on the line",
+      "lie on the same side"
+    ],
+    "answer": 3,
+    "explanation": "Substituting gives $-1$ at the origin and $6 - 6 - 1 = -1$ at $(2, -3)$. The values have the same sign, so the points are on the same side."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Straight Lines",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Of the two angle bisectors of $4x - 3y + 6 = 0$ and $5x + 12y + 9 = 0$, the one lying in the angle that holds the origin is",
+    "options": [
+      "$77x + 21y + 123 = 0$",
+      "$9x - 33y + 11 = 0$",
+      "$9x - 33y - 11 = 0$",
+      "$77x - 21y + 123 = 0$"
+    ],
+    "answer": 1,
+    "explanation": "Both constants are already positive, so the origin's bisector is $\\frac{4x - 3y + 6}{5} = \\frac{5x + 12y + 9}{13}$, giving $27x - 99y + 33 = 0$, i.e. $9x - 33y + 11 = 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Straight Lines",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The slope of a line perpendicular to $3x - 5y + 7 = 0$ is",
+    "options": [
+      "$-\\frac{3}{5}$",
+      "$\\frac{5}{3}$",
+      "$-\\frac{5}{3}$",
+      "$\\frac{3}{5}$"
+    ],
+    "answer": 2,
+    "explanation": "The given line has slope $\\frac{3}{5}$; a perpendicular line has slope $-\\frac{5}{3}$, since the product of the slopes is $-1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Straight Lines",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A line is $5$ units from the origin, and the foot of the perpendicular from the origin lies on $y = x$ in the third quadrant. The line is",
+    "options": [
+      "$x + y + 5 = 0$",
+      "$x + y - 5\\sqrt{2} = 0$",
+      "$x + y + 5\\sqrt{2} = 0$",
+      "$x - y + 5\\sqrt{2} = 0$"
+    ],
+    "answer": 2,
+    "explanation": "The normal makes $225^\\circ$ with the $x$-axis, so $x\\cos 225^\\circ + y\\sin 225^\\circ = 5$, i.e. $-\\frac{x + y}{\\sqrt{2}} = 5$, which is $x + y + 5\\sqrt{2} = 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Straight Lines",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The point of the line $x + y = 4$ nearest to the origin is",
+    "options": [
+      "$(0, 4)$",
+      "$(4, 0)$",
+      "$(1, 3)$",
+      "$(2, 2)$"
+    ],
+    "answer": 3,
+    "explanation": "The nearest point is the foot of the perpendicular from the origin. The line is symmetric about $y = x$, so the foot lies on $y = x$: $(2, 2)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Straight Lines",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "$A = (1, 2)$, $B = (5, 4)$ and $P$ moves on the $x$-axis. The least value of $PA + PB$ is",
+    "options": [
+      "$\\sqrt{13}$",
+      "$6$",
+      "$2\\sqrt{13}$",
+      "$2\\sqrt{5}$"
+    ],
+    "answer": 2,
+    "explanation": "Reflect $A$ in the $x$-axis to $A' = (1, -2)$. Then $PA + PB = PA' + PB \\ge A'B = \\sqrt{16 + 36} = 2\\sqrt{13}$, with equality where $A'B$ crosses the axis."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Straight Lines",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The incentre of the triangle bounded by $x = 0$, $y = 0$ and $3x + 4y = 12$ is",
+    "options": [
+      "$(1, 1)$",
+      "$\\left(\\frac{4}{3}, 1\\right)$",
+      "$\\left(2, \\frac{3}{2}\\right)$",
+      "$(0, 0)$"
+    ],
+    "answer": 0,
+    "explanation": "The legs are $4$ and $3$ and the hypotenuse $5$, so the inradius of this right triangle is $\\frac{3 + 4 - 5}{2} = 1$. The incircle touches both axes, so the incentre is $(1, 1)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Straight Lines",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $a$, $b$, $c$ are in arithmetic progression, every line $ax + by + c = 0$ passes through the fixed point",
+    "options": [
+      "$(2, -1)$",
+      "$(1, -2)$",
+      "$(-1, 2)$",
+      "$(1, 2)$"
+    ],
+    "answer": 1,
+    "explanation": "Arithmetic progression means $a - 2b + c = 0$, which says exactly that $(x, y) = (1, -2)$ satisfies $ax + by + c = 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Straight Lines",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A family of lines $ax + by + c = 0$ is restricted by the single condition $2a - 5b + 3c = 0$. All of them share the point",
+    "options": [
+      "$(2, -5)$",
+      "$\\left(-\\frac{5}{3}, \\frac{2}{3}\\right)$",
+      "$\\left(\\frac{2}{3}, -\\frac{5}{3}\\right)$",
+      "$\\left(-\\frac{2}{3}, \\frac{5}{3}\\right)$"
+    ],
+    "answer": 2,
+    "explanation": "Divide the condition by $3$: $\\frac{2}{3}a - \\frac{5}{3}b + c = 0$, which says $\\left(\\frac{2}{3}, -\\frac{5}{3}\\right)$ satisfies every $ax + by + c = 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Straight Lines",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A lamp post stands at $(1, -2)$ beside a straight fence $8x - 15y + 13 = 0$. The shortest distance from the post to the fence is",
+    "options": [
+      "$\\frac{51}{23}$",
+      "$\\frac{9}{17}$",
+      "$3$",
+      "$51$"
+    ],
+    "answer": 2,
+    "explanation": "$\\frac{|8(1) - 15(-2) + 13|}{\\sqrt{64 + 225}} = \\frac{51}{17} = 3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Straight Lines",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A line makes an angle of $45^\\circ$ with the line $3x - y + 1 = 0$. Its slope can be",
+    "options": [
+      "$-2$ or $\\frac{1}{2}$",
+      "$4$ or $1$",
+      "$-2$ only",
+      "$2$ or $-\\frac{1}{2}$"
+    ],
+    "answer": 0,
+    "explanation": "With $m_1 = 3$: $\\left|\\frac{m - 3}{1 + 3m}\\right| = 1$. The plus sign gives $m = -2$ and the minus sign gives $m = \\frac{1}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Straight Lines",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For how many real values of $k$ is the slope of the line through $(k, 3)$ and $(5, k)$ equal to $-1$?",
+    "options": [
+      "none",
+      "exactly two",
+      "infinitely many",
+      "exactly one"
+    ],
+    "answer": 0,
+    "explanation": "$\\frac{k - 3}{5 - k} = -1$ gives $k - 3 = k - 5$, which is false for every $k$. (At $k = 5$ the line is vertical.)"
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Straight Lines",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Any line through $(4, 6)$ that cuts off non-zero intercepts $a$ and $b$ on the axes satisfies",
+    "options": [
+      "$\\frac{4}{a} + \\frac{6}{b} = 1$",
+      "$4a + 6b = 1$",
+      "$\\frac{4}{a} + \\frac{6}{b} = 0$",
+      "$\\frac{a}{4} + \\frac{b}{6} = 1$"
+    ],
+    "answer": 0,
+    "explanation": "The line is $\\frac{x}{a} + \\frac{y}{b} = 1$, and $(4, 6)$ lies on it, so $\\frac{4}{a} + \\frac{6}{b} = 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Pair of Straight Lines",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The pair of lines $6x^2 + 5xy + ky^2 = 0$ is perpendicular when $k$ equals",
+    "options": [
+      "$-\\frac{5}{2}$",
+      "$5$",
+      "$6$",
+      "$-6$"
+    ],
+    "answer": 3,
+    "explanation": "$ax^2 + 2hxy + by^2 = 0$ gives perpendicular lines when $a + b = 0$, so $k = -6$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Pair of Straight Lines",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The two lines making up $3x^2 + 10xy + 3y^2 = 0$ meet at an acute angle of",
+    "options": [
+      "$\\tan^{-1}\\frac{8}{3}$",
+      "$90^\\circ$",
+      "$\\tan^{-1}\\frac{4}{3}$",
+      "$\\tan^{-1}\\frac{3}{4}$"
+    ],
+    "answer": 2,
+    "explanation": "$\\tan\\theta = \\frac{2\\sqrt{h^2 - ab}}{|a + b|} = \\frac{2\\sqrt{25 - 9}}{6} = \\frac{4}{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Pair of Straight Lines",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For every value of $\\theta$ with $0 < \\theta < \\pi$, the lines $x^2 + 2xy\\cot\\theta - y^2 = 0$",
+    "options": [
+      "coincide",
+      "are perpendicular",
+      "make an angle $2\\theta$",
+      "make an angle $\\theta$"
+    ],
+    "answer": 1,
+    "explanation": "The coefficients of $x^2$ and $y^2$ are $1$ and $-1$, so $a + b = 0$ and the lines are perpendicular whatever $\\theta$ is."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Pair of Straight Lines",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The equation $2x^2 + \\lambda xy - 2y^2 + x + 7y - 3 = 0$ represents a pair of straight lines when $\\lambda$ equals",
+    "options": [
+      "$3$ only",
+      "$3$ or $-\\frac{16}{3}$",
+      "$-3$ or $\\frac{16}{3}$",
+      "$-\\frac{16}{3}$ only"
+    ],
+    "answer": 1,
+    "explanation": "$abc + 2fgh - af^2 - bg^2 - ch^2 = 0$ with $h = \\frac{\\lambda}{2}$, $g = \\frac{1}{2}$, $f = \\frac{7}{2}$ gives $3\\lambda^2 + 7\\lambda - 48 = 0$, so $\\lambda = 3$ or $-\\frac{16}{3}$; both give $h^2 > ab$, so both are real pairs."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Pair of Straight Lines",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The two lines given by $3x^2 - 2xy - y^2 + 8y - 12 = 0$ meet at",
+    "options": [
+      "$(3, 1)$",
+      "$(0, 2)$",
+      "$(1, 3)$",
+      "$(-1, -3)$"
+    ],
+    "answer": 2,
+    "explanation": "The partial derivatives vanish there: $6x - 2y = 0$ and $-2x - 2y + 8 = 0$, so $y = 3x$ and $x = 1$, $y = 3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Pair of Straight Lines",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The sum of the slopes of the lines $x^2 - 5xy + 6y^2 = 0$ is",
+    "options": [
+      "$\\frac{6}{5}$",
+      "$5$",
+      "$\\frac{5}{6}$",
+      "$\\frac{1}{6}$"
+    ],
+    "answer": 2,
+    "explanation": "Putting $y = mx$ gives $6m^2 - 5m + 1 = 0$, so the sum of slopes is $\\frac{5}{6}$ (indeed the lines are $y = \\frac{x}{2}$ and $y = \\frac{x}{3}$)."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Pair of Straight Lines",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The pair of lines through the origin perpendicular to the lines $3x^2 + 8xy - 3y^2 = 0$ is",
+    "options": [
+      "$3x^2 + 8xy - 3y^2 = 0$ itself",
+      "$3x^2 - 8xy - 3y^2 = 0$",
+      "$8x^2 - 3xy - 8y^2 = 0$",
+      "$3x^2 + 8xy + 3y^2 = 0$"
+    ],
+    "answer": 0,
+    "explanation": "Since $a + b = 0$ the given lines, $3x - y = 0$ and $x + 3y = 0$, are already perpendicular, so each is perpendicular to the other and the required pair is the same pair."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Pair of Straight Lines",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The bisectors of the angles between the lines $2x^2 + 3xy - 5y^2 = 0$ are given by",
+    "options": [
+      "$3x^2 + 14xy - 3y^2 = 0$",
+      "$3x^2 - 14xy + 3y^2 = 0$",
+      "$3x^2 - 14xy - 3y^2 = 0$",
+      "$3x^2 - 7xy - 3y^2 = 0$"
+    ],
+    "answer": 2,
+    "explanation": "The bisectors of $ax^2 + 2hxy + by^2 = 0$ are $\\frac{x^2 - y^2}{a - b} = \\frac{xy}{h}$. Here $a - b = 7$ and $h = \\frac{3}{2}$, so $3(x^2 - y^2) = 14xy$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Pair of Straight Lines",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The four lines $xy = 0$ and $x^2 - y^2 = 0$, all through the origin, split the full turn around it into equal angles of",
+    "options": [
+      "$30^\\circ$",
+      "$45^\\circ$",
+      "$90^\\circ$",
+      "$60^\\circ$"
+    ],
+    "answer": 1,
+    "explanation": "$xy = 0$ gives the axes and $x^2 - y^2 = 0$ gives $y = \\pm x$; these lie at $0^\\circ, 45^\\circ, 90^\\circ, 135^\\circ$, so neighbouring lines are $45^\\circ$ apart."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Pair of Straight Lines",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Read over real numbers, the second-degree equation $2x^2 + xy + y^2 = 0$ describes",
+    "options": [
+      "two real lines through the origin",
+      "a circle through the origin",
+      "two parallel lines",
+      "only the origin"
+    ],
+    "answer": 3,
+    "explanation": "Here $h^2 - ab = \\frac{1}{4} - 2 < 0$, so the factors are not real; the only real solution is $x = y = 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Pair of Straight Lines",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The equation $xy - 3x - 2y + 6 = 0$ represents",
+    "options": [
+      "lines meeting at $(2, 3)$ at $45^\\circ$",
+      "two parallel lines",
+      "perpendicular lines meeting at $(2, 3)$",
+      "perpendicular lines meeting at $(3, 2)$"
+    ],
+    "answer": 2,
+    "explanation": "It factors as $(x - 2)(y - 3) = 0$: the lines $x = 2$ and $y = 3$, which are perpendicular and meet at $(2, 3)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Pair of Straight Lines",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The equation $9x^2 - 12xy + 4y^2 + 15x - 10y - 50 = 0$ stands for two parallel lines. The gap between them is",
+    "options": [
+      "$15$",
+      "$\\frac{5}{\\sqrt{13}}$",
+      "$\\frac{15}{\\sqrt{13}}$",
+      "$\\frac{15}{13}$"
+    ],
+    "answer": 2,
+    "explanation": "With $u = 3x - 2y$ the equation is $u^2 + 5u - 50 = 0$, so $u = 5$ or $u = -10$; the lines $3x - 2y = 5$ and $3x - 2y = -10$ are $\\frac{15}{\\sqrt{13}}$ apart."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Pair of Straight Lines",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The equation $9x^2 - 24xy + 16y^2 = 0$ represents",
+    "options": [
+      "the line $3x - 4y = 0$ counted twice",
+      "the line $4x - 3y = 0$ counted twice",
+      "the lines $3x - 4y = 0$ and $3x + 4y = 0$",
+      "two perpendicular lines"
+    ],
+    "answer": 0,
+    "explanation": "Here $h^2 = 144 = ab$, and indeed $9x^2 - 24xy + 16y^2 = (3x - 4y)^2$: one line taken twice."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Pair of Straight Lines",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Together with the horizontal line $y = 6$, the pair $2x^2 - 5xy + 2y^2 = 0$ bounds a triangle of area",
+    "options": [
+      "$36$",
+      "$18$",
+      "$27$",
+      "$54$"
+    ],
+    "answer": 2,
+    "explanation": "The pair is $y = 2x$ and $y = \\frac{x}{2}$, meeting $y = 6$ at $(3, 6)$ and $(12, 6)$. Base $9$ and height $6$ give area $27$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Pair of Straight Lines",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The combined equation of the lines joining the origin to the points where $x + y = 1$ meets $x^2 + y^2 = 4$ is",
+    "options": [
+      "$x^2 + 8xy + y^2 = 0$",
+      "$3x^2 - 8xy + 3y^2 = 0$",
+      "$3x^2 + 8xy + 3y^2 = 0$",
+      "$5x^2 + 8xy + 5y^2 = 0$"
+    ],
+    "answer": 2,
+    "explanation": "Make the circle homogeneous using $x + y = 1$: $x^2 + y^2 = 4(x + y)^2$, which gives $3x^2 + 8xy + 3y^2 = 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Pair of Straight Lines",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The line $x + y = c$, with $c > 0$, meets the circle $x^2 + y^2 = 8$ at two points that subtend a right angle at the origin. Then $c$ equals",
+    "options": [
+      "$2$",
+      "$4$",
+      "$\\sqrt{2}$",
+      "$2\\sqrt{2}$"
+    ],
+    "answer": 3,
+    "explanation": "Homogenising gives $x^2 + y^2 = \\frac{8}{c^2}(x + y)^2$; the lines are perpendicular when the $x^2$ and $y^2$ coefficients sum to zero: $2 - \\frac{16}{c^2} = 0$, so $c^2 = 8$ and $c = 2\\sqrt{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Pair of Straight Lines",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The product of the slopes of the lines $2x^2 - xy - 3y^2 = 0$ is",
+    "options": [
+      "$-\\frac{1}{3}$",
+      "$-\\frac{2}{3}$",
+      "$-\\frac{3}{2}$",
+      "$\\frac{2}{3}$"
+    ],
+    "answer": 1,
+    "explanation": "Putting $y = mx$ gives $-3m^2 - m + 2 = 0$, so the product of the slopes is $\\frac{2}{-3} = -\\frac{2}{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Pair of Straight Lines",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The equation $x^2 + 2hxy + y^2 = 0$ represents two distinct real lines exactly when",
+    "options": [
+      "$|h| > 1$",
+      "$|h| < 1$",
+      "$h > 0$",
+      "$h = 1$"
+    ],
+    "answer": 0,
+    "explanation": "Distinct real lines need $h^2 - ab > 0$, i.e. $h^2 > 1$. At $|h| = 1$ the lines coincide, and for $|h| < 1$ only the origin satisfies it."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Pair of Straight Lines",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "One of the lines given by $2x^2 + kxy - y^2 = 0$ is $y = 2x$. Then $k$ equals",
+    "options": [
+      "$2$",
+      "$-2$",
+      "$-1$",
+      "$1$"
+    ],
+    "answer": 3,
+    "explanation": "Put $y = 2x$: $2 + 2k - 4 = 0$, so $k = 1$. Check: $2x^2 + xy - y^2 = (2x - y)(x + y)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Pair of Straight Lines",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The slope of one of the lines $x^2 + kxy + 2y^2 = 0$ is twice the slope of the other. Then $k$ equals",
+    "options": [
+      "$3$ only",
+      "$\\pm 3$",
+      "$\\pm\\frac{9}{2}$",
+      "$\\pm\\sqrt{3}$"
+    ],
+    "answer": 1,
+    "explanation": "The slopes satisfy $2m^2 + km + 1 = 0$. With roots $m$ and $2m$: $2m^2 = \\frac{1}{2}$ gives $m = \\pm\\frac{1}{2}$, and $3m = -\\frac{k}{2}$ gives $k = \\mp 3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Circle",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The radius of the circle $x^2 + y^2 - 6x + 8y = 0$ is",
+    "options": [
+      "$10$",
+      "$5$",
+      "$25$",
+      "$7$"
+    ],
+    "answer": 1,
+    "explanation": "The centre is $(3, -4)$ and $r = \\sqrt{9 + 16 - 0} = 5$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Circle",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The equation $x^2 + y^2 + 4x - 6y + 13 = 0$ represents",
+    "options": [
+      "only the point $(-2, 3)$",
+      "no real point",
+      "a circle of radius $\\sqrt{13}$",
+      "a circle of radius $13$"
+    ],
+    "answer": 0,
+    "explanation": "$g^2 + f^2 - c = 4 + 9 - 13 = 0$, so it is $(x + 2)^2 + (y - 3)^2 = 0$: a point circle at $(-2, 3)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Circle",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For which values of $k$ does $x^2 + y^2 + 6x - 10y + k = 0$ contain no real point at all?",
+    "options": [
+      "$k > 34$",
+      "$k > -34$",
+      "$k = 34$",
+      "$k < 34$"
+    ],
+    "answer": 0,
+    "explanation": "It is $(x + 3)^2 + (y - 5)^2 = 34 - k$; a sum of squares cannot be negative, so there is no real point exactly when $k > 34$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Circle",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Remembering to make the leading coefficients $1$ first, the radius of $3x^2 + 3y^2 - 12x + 18y - 9 = 0$ is",
+    "options": [
+      "$16$",
+      "$4$",
+      "$\\sqrt{10}$",
+      "$\\sqrt{126}$"
+    ],
+    "answer": 1,
+    "explanation": "Dividing by $3$ gives $x^2 + y^2 - 4x + 6y - 3 = 0$, so $r^2 = 4 + 9 + 3 = 16$ and $r = 4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Circle",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The equation $px^2 + 4y^2 - 8x + qxy + 1 = 0$ represents a circle only if",
+    "options": [
+      "$p = 4$, $q = 4$",
+      "$p = 4$, $q = 0$",
+      "$p = 0$, $q = 4$",
+      "$p = -4$, $q = 0$"
+    ],
+    "answer": 1,
+    "explanation": "A circle needs equal coefficients of $x^2$ and $y^2$ and no $xy$ term, so $p = 4$ and $q = 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Circle",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Using the endpoints of a diameter directly, the circle on the segment from $(-7, 3)$ to $(5, -9)$ is",
+    "options": [
+      "$x^2 + y^2 + 2x + 6y - 62 = 0$",
+      "$x^2 + y^2 + 2x + 6y - 8 = 0$",
+      "$x^2 + y^2 + 2x + 6y + 8 = 0$",
+      "$x^2 + y^2 - 2x - 6y - 62 = 0$"
+    ],
+    "answer": 0,
+    "explanation": "$(x + 7)(x - 5) + (y - 3)(y + 9) = 0$ expands to $x^2 + 2x - 35 + y^2 + 6y - 27 = 0$, i.e. constant $-62$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Circle",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The length of the tangent from the point $(1, 2)$ to the circle $x^2 + y^2 = 9$ is",
+    "options": [
+      "$\\sqrt{5}$",
+      "$4$",
+      "not defined, as no tangent can be drawn from this point",
+      "$2$"
+    ],
+    "answer": 2,
+    "explanation": "$S_1 = 1 + 4 - 9 = -4 < 0$, so $(1, 2)$ is inside the circle and no tangent passes through it; $\\sqrt{S_1}$ is not real."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Circle",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "From the point $(2, -3)$, how long is a tangent to the circle $x^2 + y^2 - 4x + 2y - 20 = 0$?",
+    "options": [
+      "$\\sqrt{5}$",
+      "$\\sqrt{21}$",
+      "no tangent exists, since the point is inside the circle",
+      "$21$"
+    ],
+    "answer": 2,
+    "explanation": "$S_1 = 4 + 9 - 8 - 6 - 20 = -21 < 0$, so the point is inside the circle and $\\sqrt{S_1}$ is not real: no tangent can be drawn."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Circle",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A circle passes through the origin, $(14, 0)$ and $(0, -6)$. Noticing the right angle at the origin, its equation is",
+    "options": [
+      "$x^2 + y^2 - 14x + 6y - 58 = 0$",
+      "$x^2 + y^2 - 14x + 6y = 0$",
+      "$x^2 + y^2 + 14x - 6y = 0$",
+      "$x^2 + y^2 - 7x + 3y = 0$"
+    ],
+    "answer": 1,
+    "explanation": "The axes meet at a right angle, so the join of $(14, 0)$ and $(0, -6)$ is a diameter: $x(x - 14) + y(y + 6) = 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Circle",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The point $(2, -1)$, relative to the circle $x^2 + y^2 - 4x + 2y + 1 = 0$,",
+    "options": [
+      "lies inside but is not the centre",
+      "lies outside the circle",
+      "is the centre of the circle",
+      "lies on the circle"
+    ],
+    "answer": 2,
+    "explanation": "The centre is $(-g, -f) = (2, -1)$, the given point itself (radius $\\sqrt{4 + 1 - 1} = 2$)."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Circle",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The tangent to $x^2 + y^2 = 25$ at the point $(3, -4)$ is",
+    "options": [
+      "$3x + 4y = 25$",
+      "$4x - 3y = 25$",
+      "$3x - 4y = 5$",
+      "$3x - 4y = 25$"
+    ],
+    "answer": 3,
+    "explanation": "The tangent at $(x_1, y_1)$ to $x^2 + y^2 = a^2$ is $xx_1 + yy_1 = a^2$, giving $3x - 4y = 25$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Circle",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For which $c$ does the line $4x - 3y + c = 0$ just graze the circle $x^2 + y^2 - 2x + 4y - 20 = 0$?",
+    "options": [
+      "$15$ only",
+      "$25$ or $-25$",
+      "$15$ or $-35$",
+      "$35$ or $-15$"
+    ],
+    "answer": 2,
+    "explanation": "Centre $(1, -2)$, radius $5$. Tangency: $\\frac{|4 + 6 + c|}{5} = 5$, so $c + 10 = \\pm 25$, giving $c = 15$ or $c = -35$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Circle",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The circles $x^2 + y^2 = 36$ and $x^2 + y^2 - 6x - 8y + 24 = 0$ have how many tangent lines in common?",
+    "options": [
+      "$1$",
+      "$0$",
+      "$2$",
+      "$3$"
+    ],
+    "answer": 0,
+    "explanation": "Radii $6$ and $1$; the centres $(0, 0)$ and $(3, 4)$ are $5 = 6 - 1$ apart, so the small circle touches the big one from inside and only $1$ common tangent exists."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Circle",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The circles $x^2 + y^2 = 4$ and $x^2 + y^2 - 6x - 8y + 16 = 0$ touch each other. The point of contact is",
+    "options": [
+      "$\\left(\\frac{9}{5}, \\frac{12}{5}\\right)$",
+      "$\\left(\\frac{3}{2}, 2\\right)$",
+      "$\\left(\\frac{6}{5}, \\frac{8}{5}\\right)$",
+      "$\\left(\\frac{8}{5}, \\frac{6}{5}\\right)$"
+    ],
+    "answer": 2,
+    "explanation": "Radii $2$ and $3$, centres $(0, 0)$ and $(3, 4)$ at distance $5 = 2 + 3$: external contact, dividing the centre line $2 : 3$, so the point is $\\frac{2}{5}(3, 4) = \\left(\\frac{6}{5}, \\frac{8}{5}\\right)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Circle",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The length of the common chord of the circles $x^2 + y^2 - 4x = 0$ and $x^2 + y^2 - 4y = 0$ is",
+    "options": [
+      "$4$",
+      "$2$",
+      "$\\sqrt{2}$",
+      "$2\\sqrt{2}$"
+    ],
+    "answer": 3,
+    "explanation": "Neither equation has a constant term, so both circles pass through the origin; subtracting gives the chord $y = x$, which meets them again at $(2, 2)$. The chord length is $2\\sqrt{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Circle",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The circles $x^2 + y^2 - 6x + k = 0$ and $x^2 + y^2 + 4y - 5 = 0$ cut orthogonally when $k$ equals",
+    "options": [
+      "$-5$",
+      "$5$",
+      "$9$",
+      "$0$"
+    ],
+    "answer": 1,
+    "explanation": "Orthogonality: $2g_1g_2 + 2f_1f_2 = c_1 + c_2$. Here $g_2 = 0$ and $f_1 = 0$, so $0 = k - 5$ and $k = 5$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Circle",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The chord of $x^2 + y^2 = 25$ whose midpoint is $(2, 1)$ lies on the line",
+    "options": [
+      "$2x + y = 5$",
+      "$x - 2y = 0$",
+      "$x + 2y = 4$",
+      "$2x + y = 25$"
+    ],
+    "answer": 0,
+    "explanation": "The chord is perpendicular to the radius through $(2, 1)$, so it is $T = S_1$: $2x + y = 4 + 1 = 5$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Circle",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The length of the chord cut from the circle $x^2 + y^2 = 9$ by the line $x + y = 1$ is",
+    "options": [
+      "$4\\sqrt{2}$",
+      "$\\sqrt{17}$",
+      "$\\sqrt{34}$",
+      "$2\\sqrt{17}$"
+    ],
+    "answer": 2,
+    "explanation": "The distance from the centre is $\\frac{1}{\\sqrt{2}}$, so the chord is $2\\sqrt{9 - \\frac{1}{2}} = 2\\sqrt{\\frac{17}{2}} = \\sqrt{34}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Circle",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Without solving simultaneously, decide how the line $5x + 12y = 60$ sits relative to the circle $x^2 + y^2 - 4x - 6y - 3 = 0$.",
+    "options": [
+      "it touches the circle",
+      "it misses the circle",
+      "it cuts the circle in two points",
+      "it passes through the centre"
+    ],
+    "answer": 2,
+    "explanation": "Centre $(2, 3)$, radius $\\sqrt{4 + 9 + 3} = 4$. The distance from the centre is $\\frac{|10 + 36 - 60|}{13} = \\frac{14}{13} < 4$, so the line cuts the circle."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Circle",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Of all circles through the common points of $x^2 + y^2 - 16 = 0$ and $3x - y - 2 = 0$, the one passing through $(0, 2)$ is",
+    "options": [
+      "$x^2 + y^2 - 9x + 3y - 16 = 0$",
+      "$x^2 + y^2 + 9x - 3y - 22 = 0$",
+      "$x^2 + y^2 - 3x + y - 12 = 0$",
+      "$x^2 + y^2 - 9x + 3y - 10 = 0$"
+    ],
+    "answer": 3,
+    "explanation": "Take $x^2 + y^2 - 16 + \\lambda(3x - y - 2) = 0$. At $(0, 2)$: $-12 - 4\\lambda = 0$, so $\\lambda = -3$, giving $x^2 + y^2 - 9x + 3y - 10 = 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Circle",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The smallest circle through the points where the line $x + 2y = 5$ meets the circle $x^2 + y^2 = 25$ is",
+    "options": [
+      "$x^2 + y^2 - x - 2y - 20 = 0$",
+      "$x^2 + y^2 - 2x - 4y - 25 = 0$",
+      "$x^2 + y^2 + 2x + 4y - 15 = 0$",
+      "$x^2 + y^2 - 2x - 4y - 15 = 0$"
+    ],
+    "answer": 3,
+    "explanation": "The common chord must be its diameter. Its midpoint is the foot of the perpendicular from the origin, $(1, 2)$, at distance $\\sqrt{5}$, so the radius squared is $25 - 5 = 20$: $(x - 1)^2 + (y - 2)^2 = 20$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Circle",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Eliminating $t$ from $x = -4 + 7\\sin t$, $y = 1 - 7\\cos t$ gives",
+    "options": [
+      "$x^2 + y^2 + 8x - 2y - 49 = 0$",
+      "$x^2 + y^2 + 8x - 2y + 66 = 0$",
+      "$x^2 + y^2 - 8x + 2y - 32 = 0$",
+      "$x^2 + y^2 + 8x - 2y - 32 = 0$"
+    ],
+    "answer": 3,
+    "explanation": "$(x + 4)^2 + (y - 1)^2 = 49(\\sin^2 t + \\cos^2 t) = 49$, and $16 + 1 - 49 = -32$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Circle",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Every chord of the circle $x^2 + y^2 = 36$ that passes through $(-4, 0)$ has its midpoint on",
+    "options": [
+      "$x^2 + y^2 + 8x = 0$",
+      "$x^2 + y^2 + 4x = 0$",
+      "$x^2 + y^2 = 16$",
+      "$x^2 + y^2 - 4x = 0$"
+    ],
+    "answer": 1,
+    "explanation": "For a midpoint $M(h, k)$, $OM$ is perpendicular to the chord through $(-4, 0)$: $h(h + 4) + k^2 = 0$, i.e. $x^2 + y^2 + 4x = 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Circle",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The circle concentric with $x^2 + y^2 - 4x + 6y - 3 = 0$ that passes through $(-1, 1)$ is",
+    "options": [
+      "$x^2 + y^2 - 4x + 6y - 3 = 0$",
+      "$x^2 + y^2 - 4x + 6y + 12 = 0$",
+      "$x^2 + y^2 + 4x - 6y - 4 = 0$",
+      "$x^2 + y^2 - 4x + 6y - 12 = 0$"
+    ],
+    "answer": 3,
+    "explanation": "Keep the same $x$ and $y$ terms: $x^2 + y^2 - 4x + 6y + k = 0$. Then $1 + 1 + 4 + 6 + k = 0$ gives $k = -12$."
+  }
+]

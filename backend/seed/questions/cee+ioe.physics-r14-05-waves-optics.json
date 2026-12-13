@@ -1,0 +1,1442 @@
+[
+  {
+    "subject": "physics",
+    "topic": "Wave Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A student finds the period of a wave of frequency 250 Hz and wavelength 1.6 m like this. Step 1: $v = f\\lambda$. Step 2: $v = 250 \\times 1.6 = 400$ m/s. Step 3: period $T = \\frac{1}{v} = \\frac{1}{400}$ s $= 2.5$ ms. Which step is wrong, and what is the correct period?",
+    "options": [
+      "Step 2; the period is $\\frac{1}{156}$ s",
+      "Step 1; the period is $\\frac{\\lambda}{f} = 6.4$ ms",
+      "Step 3; the period is $\\frac{\\lambda}{v} = 0.4$ ms",
+      "Step 3; the period is $\\frac{1}{f} = 4$ ms"
+    ],
+    "answer": 3,
+    "explanation": "The period depends on the frequency alone: $T = \\frac{1}{f} = \\frac{1}{250}$ s $= 4$ ms. Speed has no place in $T = \\frac{1}{v}$, which is not even dimensionally a time."
+  },
+  {
+    "subject": "physics",
+    "topic": "Wave Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A string 2 m long has a mass of 20 g and is held at a tension of 90 N. A student writes: mass per unit length $\\mu = \\frac{20}{2} = 10$ kg/m, so the transverse wave speed is $\\sqrt{\\frac{90}{10}} = 3$ m/s. Correcting the one slip, the wave speed is about",
+    "options": [
+      "3 m/s",
+      "9.49 m/s",
+      "30 m/s",
+      "94.9 m/s"
+    ],
+    "answer": 3,
+    "explanation": "The mass must be in kilograms: $\\mu = \\frac{0.020}{2} = 0.01$ kg/m, so $v = \\sqrt{\\frac{90}{0.01}} = \\sqrt{9000} \\approx 94.9$ m/s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Wave Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two points on a wave are 0.5 m apart along its direction of travel, and the wavelength is 2 m. A student writes the phase difference as $\\phi = \\frac{\\lambda}{2\\pi}\\Delta x = \\frac{2}{2\\pi} \\times 0.5 \\approx 0.16$ rad. The correct phase difference is",
+    "options": [
+      "$\\pi$ rad",
+      "$\\frac{\\pi}{2}$ rad",
+      "$\\frac{\\pi}{4}$ rad",
+      "0.16 rad"
+    ],
+    "answer": 1,
+    "explanation": "The student inverted the factor: $\\phi = \\frac{2\\pi}{\\lambda}\\Delta x = \\frac{2\\pi}{2} \\times 0.5 = \\frac{\\pi}{2}$ rad."
+  },
+  {
+    "subject": "physics",
+    "topic": "Wave Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For the wave $y = 0.05\\sin(8\\pi t - 2\\pi x)$ in SI units, a student writes: Step 1: $\\omega = 8\\pi$ rad/s and $k = 2\\pi$ rad/m. Step 2: $f = \\frac{\\omega}{2\\pi} = 4$ Hz. Step 3: $\\lambda = \\frac{2\\pi}{k} = 1$ m. Step 4: wave speed $v = \\omega k = 16\\pi^2$ m/s. Which step is wrong, and what is the speed?",
+    "options": [
+      "Step 3; $\\lambda = 2\\pi$ m, so $v = 8\\pi$ m/s",
+      "Step 4; $v = \\frac{k}{\\omega} = 0.25$ m/s",
+      "Step 4; $v = \\frac{\\omega}{k} = 4$ m/s",
+      "Step 2; $f = 8\\pi$ Hz, so $v = 8\\pi$ m/s"
+    ],
+    "answer": 2,
+    "explanation": "Wave speed is $v = \\frac{\\omega}{k} = \\frac{8\\pi}{2\\pi} = 4$ m/s, which agrees with $f\\lambda = 4 \\times 1 = 4$ m/s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Wave Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A student claims: when a wave on a light string passes into a heavier string joined to it, its frequency changes but its speed stays the same. The correct statement is",
+    "options": [
+      "The frequency and the wavelength both change, but the speed stays the same",
+      "The speed and the frequency both change, but the wavelength stays the same",
+      "Both the frequency and the speed stay the same",
+      "The frequency stays the same, while the speed and wavelength change"
+    ],
+    "answer": 3,
+    "explanation": "Frequency is fixed by the source and the joint vibrates at it on both sides; the heavier string has a smaller $\\sqrt{T/\\mu}$, so the speed and the wavelength both fall."
+  },
+  {
+    "subject": "physics",
+    "topic": "Wave Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student says: the amplitude of a wave was made three times as large, so the intensity it carries is now three times as large. If the frequency and the medium are unchanged, the intensity actually becomes",
+    "options": [
+      "3 times as large",
+      "9 times as large",
+      "$\\sqrt{3}$ times as large",
+      "27 times as large"
+    ],
+    "answer": 1,
+    "explanation": "Intensity is proportional to the square of the amplitude: $I \\propto A^2$, so tripling $A$ multiplies $I$ by $3^2 = 9$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Wave Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For the wave $y = 0.02\\sin(100\\pi t - 0.5\\pi x)$ in SI units, a student says the greatest speed of a particle of the medium equals the wave speed, $\\frac{\\omega}{k} = 200$ m/s. The greatest particle speed is actually about",
+    "options": [
+      "200 m/s",
+      "2 m/s",
+      "628 m/s",
+      "6.28 m/s"
+    ],
+    "answer": 3,
+    "explanation": "A particle moves in SHM with $v_{max} = A\\omega = 0.02 \\times 100\\pi = 2\\pi \\approx 6.28$ m/s; the wave speed of 200 m/s is a different quantity."
+  },
+  {
+    "subject": "physics",
+    "topic": "Wave Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A student says: if the tension in a stretched string is made four times as large, the speed of transverse waves on it becomes four times as large. The speed actually becomes",
+    "options": [
+      "half as large",
+      "four times as large",
+      "sixteen times as large",
+      "twice as large"
+    ],
+    "answer": 3,
+    "explanation": "$v = \\sqrt{\\frac{T}{\\mu}}$, so $v \\propto \\sqrt{T}$ and four times the tension gives $\\sqrt{4} = 2$ times the speed."
+  },
+  {
+    "subject": "physics",
+    "topic": "Wave Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "On a water wave of frequency 20 Hz, a crest and the trough next to it are 15 cm apart. A student writes $\\lambda = 15$ cm, so $v = f\\lambda = 20 \\times 0.15 = 3$ m/s. The correct wave speed is",
+    "options": [
+      "1.5 m/s",
+      "12 m/s",
+      "6 m/s",
+      "3 m/s"
+    ],
+    "answer": 2,
+    "explanation": "A crest and the next trough are half a wavelength apart, so $\\lambda = 30$ cm and $v = 20 \\times 0.30 = 6$ m/s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Wave Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two waves of the same frequency travelling the same way have amplitudes of 3 mm and 4 mm and meet with a phase difference of $\\frac{\\pi}{2}$. A student adds the amplitudes to get 7 mm. The amplitude of the resultant wave is",
+    "options": [
+      "3.5 mm",
+      "1 mm",
+      "5 mm",
+      "7 mm"
+    ],
+    "answer": 2,
+    "explanation": "Amplitudes add like vectors: $A = \\sqrt{A_1^2 + A_2^2 + 2A_1A_2\\cos\\phi} = \\sqrt{9 + 16 + 0} = 5$ mm; simple addition holds only when the waves are in phase."
+  },
+  {
+    "subject": "physics",
+    "topic": "Wave Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "To find the speed of longitudinal waves in a steel rod, a student uses Young's modulus $2 \\times 10^{11}$ Pa and density 7.8 g/cm$^3$, writing $v = \\sqrt{\\frac{2 \\times 10^{11}}{7.8}} \\approx 1.6 \\times 10^{5}$ m/s. With the one slip corrected, the speed is about",
+    "options": [
+      "$5.1 \\times 10^{3}$ m/s",
+      "$5.1 \\times 10^{4}$ m/s",
+      "$1.6 \\times 10^{3}$ m/s",
+      "$1.6 \\times 10^{5}$ m/s"
+    ],
+    "answer": 0,
+    "explanation": "7.8 g/cm$^3$ is 7800 kg/m$^3$, so $v = \\sqrt{\\frac{2 \\times 10^{11}}{7800}} = \\sqrt{2.56 \\times 10^{7}} \\approx 5.1 \\times 10^{3}$ m/s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Stationary Waves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In a stationary wave of frequency 400 Hz on a string, two neighbouring nodes are 25 cm apart. A student writes $\\lambda = 25$ cm, so the speed of the travelling waves is $400 \\times 0.25 = 100$ m/s. The correct speed is",
+    "options": [
+      "50 m/s",
+      "100 m/s",
+      "200 m/s",
+      "400 m/s"
+    ],
+    "answer": 2,
+    "explanation": "Neighbouring nodes are $\\frac{\\lambda}{2}$ apart, so $\\lambda = 50$ cm and $v = 400 \\times 0.50 = 200$ m/s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Stationary Waves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For a pipe 0.85 m long closed at one end, a student takes the speed of sound as 340 m/s and writes the fundamental frequency as $\\frac{v}{2L} = \\frac{340}{1.7} = 200$ Hz. Neglecting end correction, the fundamental frequency is",
+    "options": [
+      "300 Hz",
+      "400 Hz",
+      "200 Hz",
+      "100 Hz"
+    ],
+    "answer": 3,
+    "explanation": "A closed pipe holds a quarter wavelength in its fundamental mode, so $f = \\frac{v}{4L} = \\frac{340}{3.4} = 100$ Hz; $\\frac{v}{2L}$ is for an open pipe."
+  },
+  {
+    "subject": "physics",
+    "topic": "Stationary Waves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A pipe closed at one end has a fundamental frequency of 120 Hz. A student says its first overtone is twice the fundamental, 240 Hz. The first overtone is actually",
+    "options": [
+      "240 Hz",
+      "480 Hz",
+      "360 Hz",
+      "600 Hz"
+    ],
+    "answer": 2,
+    "explanation": "A closed pipe gives only odd harmonics, $f, 3f, 5f, \\ldots$, so the first overtone is $3 \\times 120 = 360$ Hz."
+  },
+  {
+    "subject": "physics",
+    "topic": "Stationary Waves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "An open pipe 50 cm long has a radius of 2 cm. With end correction $0.6r$ and sound speed 340 m/s, a student writes: effective length $= 50 + 0.6 \\times 2 = 51.2$ cm, so $f = \\frac{340}{2 \\times 0.512} \\approx 332$ Hz. Correcting the one slip, the fundamental frequency is about",
+    "options": [
+      "340 Hz",
+      "162 Hz",
+      "332 Hz",
+      "324 Hz"
+    ],
+    "answer": 3,
+    "explanation": "An open pipe has two open ends, each needing $0.6r$, so $L' = 50 + 2.4 = 52.4$ cm and $f = \\frac{340}{2 \\times 0.524} \\approx 324$ Hz."
+  },
+  {
+    "subject": "physics",
+    "topic": "Stationary Waves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A sonometer wire gives a note of 300 Hz. A student says that doubling the tension, with the length unchanged, doubles the frequency to 600 Hz. The new frequency is about",
+    "options": [
+      "212 Hz",
+      "1200 Hz",
+      "424 Hz",
+      "600 Hz"
+    ],
+    "answer": 2,
+    "explanation": "$f = \\frac{1}{2l}\\sqrt{\\frac{T}{\\mu}}$, so $f \\propto \\sqrt{T}$ and the new frequency is $300\\sqrt{2} \\approx 424$ Hz."
+  },
+  {
+    "subject": "physics",
+    "topic": "Stationary Waves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A sonometer wire gives 256 Hz. A student says that halving its vibrating length, at the same tension, halves the frequency to 128 Hz. The frequency actually becomes",
+    "options": [
+      "512 Hz",
+      "1024 Hz",
+      "362 Hz",
+      "128 Hz"
+    ],
+    "answer": 0,
+    "explanation": "$f = \\frac{1}{2l}\\sqrt{\\frac{T}{\\mu}}$ gives $f \\propto \\frac{1}{l}$, so halving the length doubles the frequency to 512 Hz."
+  },
+  {
+    "subject": "physics",
+    "topic": "Stationary Waves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A string 1.2 m long fixed at both ends carries waves at 240 m/s. For its third harmonic a student writes: three loops fit on the string, so $L = \\frac{3\\lambda}{4}$, giving $\\lambda = 1.6$ m and $f = 150$ Hz. The correct frequency of the third harmonic is",
+    "options": [
+      "450 Hz",
+      "300 Hz",
+      "100 Hz",
+      "150 Hz"
+    ],
+    "answer": 1,
+    "explanation": "Each loop is half a wavelength, so $L = \\frac{3\\lambda}{2}$, $\\lambda = 0.8$ m and $f = \\frac{240}{0.8} = 300$ Hz."
+  },
+  {
+    "subject": "physics",
+    "topic": "Stationary Waves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student claims: a string fixed at both ends vibrating in its fourth harmonic has 4 nodes, counting the two ends. The correct count is",
+    "options": [
+      "4 nodes and 4 antinodes",
+      "5 nodes and 4 antinodes",
+      "5 nodes and 5 antinodes",
+      "4 nodes and 5 antinodes"
+    ],
+    "answer": 1,
+    "explanation": "The fourth harmonic has 4 loops; 4 loops need 4 antinodes and $4 + 1 = 5$ nodes including the two fixed ends."
+  },
+  {
+    "subject": "physics",
+    "topic": "Stationary Waves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In a resonance tube experiment with a 512 Hz fork, resonance occurs at air-column lengths of 16 cm and 50 cm. A student writes $\\frac{\\lambda}{4} = 16$ cm, so $v = 512 \\times 0.64 \\approx 328$ m/s. Using both lengths to remove the error, the speed of sound is about",
+    "options": [
+      "174 m/s",
+      "348 m/s",
+      "256 m/s",
+      "328 m/s"
+    ],
+    "answer": 1,
+    "explanation": "The first length alone ignores the end correction; the difference between the two is free of it: $\\frac{\\lambda}{2} = 50 - 16 = 34$ cm, so $\\lambda = 0.68$ m and $v = 512 \\times 0.68 \\approx 348$ m/s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Stationary Waves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A student claims: in a stationary wave, all the particles between two neighbouring nodes vibrate out of phase with one another. The correct statement is",
+    "options": [
+      "They all vibrate in phase, but with different amplitudes",
+      "They stay at rest, since energy is not carried along",
+      "They all vibrate in phase and with the same amplitude",
+      "They vibrate out of phase, but with the same amplitude"
+    ],
+    "answer": 0,
+    "explanation": "Between two neighbouring nodes every particle reaches its extreme at the same instant, so they are in phase; the amplitude grows from zero at a node to a maximum at the antinode."
+  },
+  {
+    "subject": "physics",
+    "topic": "Stationary Waves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "An open pipe has a fundamental frequency of 400 Hz. A student says a pipe of the same length closed at one end has a fundamental of 800 Hz, twice as high. Neglecting end correction, the closed pipe's fundamental is",
+    "options": [
+      "400 Hz",
+      "200 Hz",
+      "1200 Hz",
+      "800 Hz"
+    ],
+    "answer": 1,
+    "explanation": "Open: $f = \\frac{v}{2L}$; closed: $f = \\frac{v}{4L}$, which is half as much, so the closed pipe gives 200 Hz."
+  },
+  {
+    "subject": "physics",
+    "topic": "Sound",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Sound travels at 350 m/s in air at 27 °C. A student finds its speed at 127 °C by writing $v_2 = 350 \\times \\sqrt{\\frac{127}{27}} \\approx 759$ m/s. Correcting the one slip, the speed at 127 °C is about",
+    "options": [
+      "467 m/s",
+      "404 m/s",
+      "1646 m/s",
+      "759 m/s"
+    ],
+    "answer": 1,
+    "explanation": "Temperatures must be absolute: $v_2 = 350\\sqrt{\\frac{400}{300}} \\approx 350 \\times 1.155 \\approx 404$ m/s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Sound",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student writes: sound waves pass through air isothermally, so $v = \\sqrt{\\frac{P}{\\rho}}$, which gives about 332 m/s for air at STP. What is wrong with this?",
+    "options": [
+      "The changes are adiabatic, so $v = \\gamma\\sqrt{\\frac{P}{\\rho}}$, about 460 m/s",
+      "Nothing in the formula; only the density used was wrong, and the true answer is about 280 m/s",
+      "The changes are adiabatic, so $v = \\sqrt{\\frac{\\gamma P}{\\rho}}$; the isothermal formula gives only about 280 m/s",
+      "The changes are isothermal, but the formula should be $v = \\sqrt{\\frac{\\rho}{P}}$"
+    ],
+    "answer": 2,
+    "explanation": "Compressions and rarefactions are too quick for heat to flow, so the process is adiabatic (Laplace's correction). $\\sqrt{\\frac{1.013 \\times 10^5}{1.293}} \\approx 280$ m/s, and multiplying by $\\sqrt{1.4}$ gives about 331 m/s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Sound",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A student says: if the pressure of air is doubled while its temperature is kept constant, the speed of sound in it doubles. What actually happens to the speed of sound?",
+    "options": [
+      "It rises by a factor of $\\sqrt{2}$",
+      "It doubles",
+      "It halves",
+      "It does not change"
+    ],
+    "answer": 3,
+    "explanation": "At constant temperature $\\rho$ rises in proportion to $P$, so $\\frac{\\gamma P}{\\rho}$ and hence $v$ stay the same."
+  },
+  {
+    "subject": "physics",
+    "topic": "Sound",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Two tuning forks of 256 Hz and 260 Hz are sounded together. A student says they produce $\\frac{256 + 260}{2} = 258$ beats per second. The number of beats per second is",
+    "options": [
+      "258",
+      "516",
+      "2",
+      "4"
+    ],
+    "answer": 3,
+    "explanation": "The beat frequency is the difference of the two frequencies, $260 - 256 = 4$ per second; 258 Hz is the pitch of the tone heard."
+  },
+  {
+    "subject": "physics",
+    "topic": "Sound",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Fork A of 384 Hz and fork B give 6 beats per second. When B is loaded with a little wax, the beats fall to 4 per second. A student writes: loading raises the frequency of B, so B must have been 378 Hz. Correcting the slip, the original frequency of B was",
+    "options": [
+      "390 Hz",
+      "388 Hz",
+      "378 Hz",
+      "380 Hz"
+    ],
+    "answer": 0,
+    "explanation": "Loading a fork lowers its frequency. B was 378 or 390 Hz; lowering 378 Hz would raise the beats, while lowering 390 Hz brings it nearer 384 Hz and cuts the beats, so B was 390 Hz."
+  },
+  {
+    "subject": "physics",
+    "topic": "Sound",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A siren of 500 Hz moves at 20 m/s straight towards a person standing still; sound travels at 340 m/s. A student writes $f' = f\\frac{v}{v + v_s} = 500 \\times \\frac{340}{360} \\approx 472$ Hz. The frequency heard is about",
+    "options": [
+      "531 Hz",
+      "500 Hz",
+      "472 Hz",
+      "529 Hz"
+    ],
+    "answer": 0,
+    "explanation": "A source moving towards the listener squeezes the waves: $f' = f\\frac{v}{v - v_s} = 500 \\times \\frac{340}{320} \\approx 531$ Hz. The student used the sign for a receding source."
+  },
+  {
+    "subject": "physics",
+    "topic": "Sound",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A listener moves at 30 m/s directly away from a stationary 680 Hz source; sound travels at 340 m/s. A student uses the moving-source formula $f' = f\\frac{v}{v + 30} \\approx 625$ Hz. The frequency the listener actually hears is",
+    "options": [
+      "625 Hz",
+      "745 Hz",
+      "740 Hz",
+      "620 Hz"
+    ],
+    "answer": 3,
+    "explanation": "For a moving listener the wavelength is unchanged and only the relative speed changes: $f' = f\\frac{v - v_o}{v} = 680 \\times \\frac{310}{340} = 620$ Hz."
+  },
+  {
+    "subject": "physics",
+    "topic": "Sound",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A sound has an intensity level of 40 dB. A student says that making its intensity 100 times greater adds 100 dB, giving 140 dB. The new intensity level is",
+    "options": [
+      "4000 dB",
+      "60 dB",
+      "140 dB",
+      "80 dB"
+    ],
+    "answer": 1,
+    "explanation": "$\\Delta L = 10\\log_{10}\\frac{I_2}{I_1} = 10\\log_{10}100 = 20$ dB, so the level becomes 60 dB."
+  },
+  {
+    "subject": "physics",
+    "topic": "Sound",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A person hears the echo of a clap from a cliff 3 s after clapping; sound travels at 340 m/s. A student writes the distance to the cliff as $vt = 1020$ m. The distance to the cliff is",
+    "options": [
+      "1020 m",
+      "340 m",
+      "510 m",
+      "2040 m"
+    ],
+    "answer": 2,
+    "explanation": "In 3 s the sound goes to the cliff and back, so $2d = 340 \\times 3$ and $d = 510$ m."
+  },
+  {
+    "subject": "physics",
+    "topic": "Sound",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The intensity of sound 5 m from a small source radiating equally in all directions is $8 \\times 10^{-6}\\ \\mathrm{W\\,m^{-2}}$. A student says that at 10 m the intensity is half, $4 \\times 10^{-6}\\ \\mathrm{W\\,m^{-2}}$. Ignoring absorption, the intensity at 10 m is",
+    "options": [
+      "$2 \\times 10^{-6}\\ \\mathrm{W\\,m^{-2}}$",
+      "$5.7 \\times 10^{-6}\\ \\mathrm{W\\,m^{-2}}$",
+      "$4 \\times 10^{-6}\\ \\mathrm{W\\,m^{-2}}$",
+      "$1 \\times 10^{-6}\\ \\mathrm{W\\,m^{-2}}$"
+    ],
+    "answer": 0,
+    "explanation": "The power spreads over a sphere, so $I \\propto \\frac{1}{r^2}$; doubling $r$ gives $\\frac{8 \\times 10^{-6}}{4} = 2 \\times 10^{-6}\\ \\mathrm{W\\,m^{-2}}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Sound",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Sound travels at 320 m/s in oxygen. A student finds its speed in hydrogen at the same temperature as $320 \\times \\frac{32}{2} = 5120$ m/s. Treating both as diatomic ideal gases, the speed in hydrogen is",
+    "options": [
+      "5120 m/s",
+      "80 m/s",
+      "20 m/s",
+      "1280 m/s"
+    ],
+    "answer": 3,
+    "explanation": "$v = \\sqrt{\\frac{\\gamma RT}{M}}$, so with the same $\\gamma$ and $T$, $v \\propto \\frac{1}{\\sqrt{M}}$: $v = 320\\sqrt{16} = 1280$ m/s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Sound",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A student claims: moist air is denser than dry air, so sound travels more slowly on a humid day. The correct statement is",
+    "options": [
+      "Moist air is less dense than dry air at the same pressure, so sound travels faster in it",
+      "Moist air is denser, so sound travels faster in it",
+      "Humidity has no effect on the speed of sound",
+      "Moist air is less dense, so sound travels more slowly in it"
+    ],
+    "answer": 0,
+    "explanation": "Water vapour (molar mass 18 g/mol) replaces heavier nitrogen and oxygen, so the density falls and $v = \\sqrt{\\frac{\\gamma P}{\\rho}}$ rises."
+  },
+  {
+    "subject": "physics",
+    "topic": "Reflection and Mirrors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "An object is 15 cm in front of a concave mirror of focal length 10 cm. Using the New Cartesian convention a student writes $u = -15$ cm, $f = +10$ cm, so $\\frac{1}{v} = \\frac{1}{10} + \\frac{1}{15}$, $v = +6$ cm: a virtual image behind the mirror. Which quantity has the wrong sign, and where is the image really?",
+    "options": [
+      "$u$; the image is real, 6 cm in front of the mirror",
+      "$f$; the image is real, 30 cm in front of the mirror",
+      "$f$; the image is virtual, 30 cm behind the mirror",
+      "$u$; the image is virtual, 6 cm behind the mirror"
+    ],
+    "answer": 1,
+    "explanation": "A concave mirror's focus lies in front of it, so $f = -10$ cm: $\\frac{1}{v} = -\\frac{1}{10} + \\frac{1}{15} = -\\frac{1}{30}$, $v = -30$ cm, a real image 30 cm in front."
+  },
+  {
+    "subject": "physics",
+    "topic": "Reflection and Mirrors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "An object is 60 cm in front of a convex mirror of focal length 20 cm, and its image forms 15 cm behind the mirror. With $u = -60$ cm and $v = +15$ cm a student writes $m = \\frac{v}{u} = -0.25$ and says the image is inverted. The correct description of the image is",
+    "options": [
+      "Inverted and one quarter the size of the object",
+      "Erect and four times the size of the object",
+      "Inverted and four times the size of the object",
+      "Erect and one quarter the size of the object"
+    ],
+    "answer": 3,
+    "explanation": "For a mirror $m = -\\frac{v}{u} = -\\frac{15}{-60} = +0.25$, so the image is erect and diminished, as a convex mirror always gives."
+  },
+  {
+    "subject": "physics",
+    "topic": "Reflection and Mirrors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A girl walks straight towards a plane mirror at 2 m/s. She says her image also moves at 2 m/s, so it approaches her at 2 m/s. The speed at which her image approaches her is",
+    "options": [
+      "4 m/s",
+      "0 m/s",
+      "2 m/s",
+      "1 m/s"
+    ],
+    "answer": 0,
+    "explanation": "The image moves towards the mirror at 2 m/s while she moves towards it at 2 m/s, so they close at $2 + 2 = 4$ m/s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Reflection and Mirrors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A ray strikes a plane mirror, and the mirror is then turned through 15° with the ray kept fixed. A student says the reflected ray also turns through 15°. The reflected ray actually turns through",
+    "options": [
+      "45°",
+      "30°",
+      "7.5°",
+      "15°"
+    ],
+    "answer": 1,
+    "explanation": "Turning the mirror by $\\theta$ changes the angle of incidence by $\\theta$ and the angle of reflection by $\\theta$, so the reflected ray turns by $2\\theta = 30°$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Reflection and Mirrors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Two plane mirrors meet at 60°, and an object lies between them. A student writes the number of images as $\\frac{360°}{60°} = 6$. The number of images formed is",
+    "options": [
+      "5",
+      "7",
+      "3",
+      "6"
+    ],
+    "answer": 0,
+    "explanation": "When $\\frac{360°}{\\theta}$ is an even number, the number of images is $\\frac{360°}{\\theta} - 1 = 6 - 1 = 5$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Reflection and Mirrors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A student wants a concave mirror of focal length 20 cm to give an erect image three times the size of the object. He takes the object and image distances on the same side of the mirror, writes $v = 3u$ and solves $\\frac{1}{u} + \\frac{1}{v} = \\frac{1}{f}$ to get $u \\approx 26.7$ cm. Correcting the slip, the object should be placed about",
+    "options": [
+      "26.7 cm from the mirror",
+      "40 cm from the mirror",
+      "13.3 cm from the mirror",
+      "6.7 cm from the mirror"
+    ],
+    "answer": 2,
+    "explanation": "An erect image from a concave mirror is virtual and lies behind it, so $v = -3u$ in real-is-positive form: $\\frac{1}{u} - \\frac{1}{3u} = \\frac{1}{20}$ gives $\\frac{2}{3u} = \\frac{1}{20}$ and $u \\approx 13.3$ cm, inside the focus as it must be."
+  },
+  {
+    "subject": "physics",
+    "topic": "Reflection and Mirrors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A student claims: a convex mirror forms a real image when the object is placed within its focal length. The correct statement is",
+    "options": [
+      "A convex mirror forms a virtual image only when the object is beyond its focal length",
+      "A convex mirror forms a real image only when the object is beyond its centre of curvature",
+      "A convex mirror forms a real, magnified image when the object is within its focal length",
+      "A convex mirror forms only virtual, erect, diminished images of real objects"
+    ],
+    "answer": 3,
+    "explanation": "Rays from a real object always diverge after reflection at a convex mirror, so for every object position the image is virtual, erect and smaller than the object."
+  },
+  {
+    "subject": "physics",
+    "topic": "Reflection and Mirrors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "An object stands 10 cm in front of a concave mirror whose radius of curvature is 30 cm. A student takes the focal length as 30 cm and finds a virtual image 15 cm behind the mirror, magnified 1.5 times. The correct result is",
+    "options": [
+      "A real image 6 cm in front of the mirror, magnified 0.6 times",
+      "A real image 30 cm in front of the mirror, magnified 3 times",
+      "A virtual image 30 cm behind the mirror, magnified 3 times",
+      "A virtual image 15 cm behind the mirror, magnified 1.5 times"
+    ],
+    "answer": 2,
+    "explanation": "$f = \\frac{R}{2} = 15$ cm. With the object inside the focus, $\\frac{1}{v} = \\frac{1}{15} - \\frac{1}{10} = -\\frac{1}{30}$ (real-is-positive), so the image is virtual, 30 cm behind, with $m = \\frac{30}{10} = 3$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Reflection and Mirrors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A student claims: a shaving mirror should be convex, because a convex mirror gives an enlarged image of the face. The correct choice is",
+    "options": [
+      "A concave mirror, with the face closer to it than its focus",
+      "A concave mirror, with the face beyond its centre of curvature",
+      "A convex mirror, with the face beyond its centre of curvature",
+      "A plane mirror, since only it gives an erect image"
+    ],
+    "answer": 0,
+    "explanation": "A concave mirror gives an erect, magnified, virtual image when the object is between the pole and the focus; a convex mirror always diminishes."
+  },
+  {
+    "subject": "physics",
+    "topic": "Reflection and Mirrors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A concave mirror has a focal length of 24 cm in air. A student says that when the mirror and object are put under water ($\\mu = \\frac{4}{3}$), its focal length becomes $24 \\times \\frac{4}{3} = 32$ cm. Its focal length in water is",
+    "options": [
+      "32 cm",
+      "24 cm",
+      "48 cm",
+      "18 cm"
+    ],
+    "answer": 1,
+    "explanation": "Reflection does not depend on the medium, since the angle of reflection always equals the angle of incidence, so $f = \\frac{R}{2}$ stays 24 cm."
+  },
+  {
+    "subject": "physics",
+    "topic": "Reflection and Mirrors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A concave mirror of focal length 10 cm forms an image 15 cm from it of a small object 30 cm away, so $m = -0.5$. A tiny 1 mm long needle lies along the axis at that place. A student says its image is $0.5 \\times 1 = 0.5$ mm long. The length of the image is about",
+    "options": [
+      "0.5 mm",
+      "2 mm",
+      "1 mm",
+      "0.25 mm"
+    ],
+    "answer": 3,
+    "explanation": "Along the axis the magnification is $\\frac{dv}{du} = -\\frac{v^2}{u^2} = -m^2$, so the image length is $0.5^2 \\times 1 = 0.25$ mm."
+  },
+  {
+    "subject": "physics",
+    "topic": "Refraction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Light passes from air into glass ($\\mu = 1.5$) at an angle of incidence of 30°. A student writes $\\sin r = 1.5 \\times \\sin 30° = 0.75$, so $r \\approx 48.6°$. The angle of refraction is about",
+    "options": [
+      "48.6°",
+      "45°",
+      "20°",
+      "19.5°"
+    ],
+    "answer": 3,
+    "explanation": "Snell's law gives $\\sin r = \\frac{\\sin i}{\\mu} = \\frac{0.5}{1.5} \\approx 0.333$, so $r \\approx 19.5°$; light entering a denser medium bends towards the normal."
+  },
+  {
+    "subject": "physics",
+    "topic": "Refraction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For light going from glass ($\\mu = 1.5$) into water ($\\mu = \\frac{4}{3}$), a student writes the critical angle as $\\sin C = \\frac{1}{1.5}$, so $C \\approx 41.8°$. The critical angle at the glass-water surface is about",
+    "options": [
+      "48.6°",
+      "41.8°",
+      "27.3°",
+      "62.7°"
+    ],
+    "answer": 3,
+    "explanation": "The rarer medium here is water, not air: $\\sin C = \\frac{\\mu_w}{\\mu_g} = \\frac{4/3}{1.5} \\approx 0.889$, so $C \\approx 62.7°$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Refraction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A pool of water ($\\mu = \\frac{4}{3}$) is 2 m deep. A student writes the apparent depth seen from directly above as $2 \\times \\frac{4}{3} \\approx 2.67$ m. The apparent depth is",
+    "options": [
+      "2.67 m",
+      "2 m",
+      "1.5 m",
+      "0.67 m"
+    ],
+    "answer": 2,
+    "explanation": "Apparent depth $= \\frac{\\text{real depth}}{\\mu} = \\frac{2}{4/3} = 1.5$ m; the bottom looks raised, not lowered."
+  },
+  {
+    "subject": "physics",
+    "topic": "Refraction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A mark under a glass slab 6 cm thick ($\\mu = 1.5$) is viewed from above. A student writes the apparent shift of the mark as $t(\\mu - 1) = 3$ cm. The shift is",
+    "options": [
+      "3 cm",
+      "9 cm",
+      "4 cm",
+      "2 cm"
+    ],
+    "answer": 3,
+    "explanation": "Shift $= t\\left(1 - \\frac{1}{\\mu}\\right) = 6\\left(1 - \\frac{1}{1.5}\\right) = 2$ cm; the mark appears at a depth of $\\frac{6}{1.5} = 4$ cm."
+  },
+  {
+    "subject": "physics",
+    "topic": "Refraction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Light of wavelength 600 nm in air enters glass of refractive index 1.5. A student writes: both the speed and the frequency fall by a factor of 1.5, so the wavelength in glass stays 600 nm. The correct values in glass are",
+    "options": [
+      "Frequency reduced 1.5 times, wavelength 600 nm",
+      "Frequency raised 1.5 times, wavelength 400 nm",
+      "Frequency unchanged, wavelength 400 nm",
+      "Frequency unchanged, wavelength 900 nm"
+    ],
+    "answer": 2,
+    "explanation": "Frequency is set by the source and does not change; the speed falls 1.5 times, so $\\lambda = \\frac{600}{1.5} = 400$ nm."
+  },
+  {
+    "subject": "physics",
+    "topic": "Refraction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A prism of angle 60° gives a minimum deviation of 30°. A student writes $\\mu = \\frac{\\sin(A + D_m)}{\\sin A} = \\frac{\\sin 90°}{\\sin 60°} \\approx 1.15$. The refractive index of the prism is about",
+    "options": [
+      "1.50",
+      "1.15",
+      "1.41",
+      "1.73"
+    ],
+    "answer": 2,
+    "explanation": "The formula uses half-angles: $\\mu = \\frac{\\sin\\frac{A + D_m}{2}}{\\sin\\frac{A}{2}} = \\frac{\\sin 45°}{\\sin 30°} = \\sqrt{2} \\approx 1.41$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Refraction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A thin prism of angle 5° is made of glass of refractive index 1.6. A student writes the deviation as $\\mu A = 8°$. The deviation it produces is",
+    "options": [
+      "1.9°",
+      "5°",
+      "3°",
+      "8°"
+    ],
+    "answer": 2,
+    "explanation": "For a thin prism $\\delta = (\\mu - 1)A = 0.6 \\times 5° = 3°$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Refraction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A student claims: in a glass prism violet light is deviated least, because it travels fastest in glass. The correct statement is",
+    "options": [
+      "Violet is deviated least, because it travels slowest in glass",
+      "Red is deviated most, because it travels fastest in glass",
+      "Violet is deviated most, because it travels slowest in glass and glass has its largest refractive index for it",
+      "All colours are deviated equally, because they travel at the same speed in glass"
+    ],
+    "answer": 2,
+    "explanation": "Glass has a larger refractive index for shorter wavelengths, so violet travels slowest and bends most; red bends least."
+  },
+  {
+    "subject": "physics",
+    "topic": "Refraction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For a glass the refractive indices are 1.66 for violet, 1.65 for yellow and 1.64 for red. A student writes the dispersive power as $\\frac{\\mu_v - \\mu_r}{\\mu_y} = \\frac{0.02}{1.65} \\approx 0.012$. The dispersive power is about",
+    "options": [
+      "0.031",
+      "0.020",
+      "0.012",
+      "0.040"
+    ],
+    "answer": 0,
+    "explanation": "$\\omega = \\frac{\\mu_v - \\mu_r}{\\mu_y - 1} = \\frac{0.02}{0.65} \\approx 0.031$; the denominator is the mean deviation per unit angle, $\\mu_y - 1$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Refraction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A student claims: total internal reflection happens when light goes from air into water at an angle of incidence greater than the critical angle. The correct condition is",
+    "options": [
+      "Light must go from a rarer medium to a denser one, at an angle of incidence smaller than the critical angle",
+      "Light must go from a denser medium to a rarer one, at an angle of incidence smaller than the critical angle",
+      "Light must strike the surface along the normal, in either direction",
+      "Light must go from a denser medium to a rarer one, at an angle of incidence greater than the critical angle"
+    ],
+    "answer": 3,
+    "explanation": "Only on going from denser to rarer can the refracted ray bend away to 90°; beyond the critical angle no refracted ray exists, so all the light is reflected."
+  },
+  {
+    "subject": "physics",
+    "topic": "Refraction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Light travels at $2.0 \\times 10^8$ m/s in medium A and $2.5 \\times 10^8$ m/s in medium B. A student writes the refractive index of A with respect to B as $\\frac{v_A}{v_B} = 0.8$. Its correct value is",
+    "options": [
+      "0.5",
+      "1.5",
+      "1.25",
+      "0.8"
+    ],
+    "answer": 2,
+    "explanation": "Refractive index is inversely proportional to speed: $\\mu_{A,B} = \\frac{\\mu_A}{\\mu_B} = \\frac{v_B}{v_A} = \\frac{2.5}{2.0} = 1.25$; A, being slower, is optically denser."
+  },
+  {
+    "subject": "physics",
+    "topic": "Refraction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A glass block 6 cm thick ($\\mu = 1.5$) lies under a 4 cm layer of water ($\\mu = \\frac{4}{3}$). A student finds the apparent depth of the bottom of the glass, seen from straight above, as $4 \\times \\frac{4}{3} + 6 \\times 1.5 \\approx 14.3$ cm. The apparent depth is",
+    "options": [
+      "7 cm",
+      "14.3 cm",
+      "10 cm",
+      "5 cm"
+    ],
+    "answer": 0,
+    "explanation": "Each layer's thickness is divided by its own refractive index: $\\frac{4}{4/3} + \\frac{6}{1.5} = 3 + 4 = 7$ cm."
+  },
+  {
+    "subject": "physics",
+    "topic": "Lenses",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "An object is 30 cm in front of a convex lens of focal length 20 cm. With $u = -30$ cm and $f = +20$ cm, a student writes $\\frac{1}{v} + \\frac{1}{u} = \\frac{1}{f}$, so $\\frac{1}{v} = \\frac{1}{20} + \\frac{1}{30}$ and $v = 12$ cm. Where is the image really formed?",
+    "options": [
+      "10 cm behind the lens",
+      "12 cm behind the lens",
+      "60 cm behind the lens",
+      "60 cm in front of the lens"
+    ],
+    "answer": 2,
+    "explanation": "In the New Cartesian convention the lens formula is $\\frac{1}{v} - \\frac{1}{u} = \\frac{1}{f}$, so $\\frac{1}{v} = \\frac{1}{20} - \\frac{1}{30} = \\frac{1}{60}$ and $v = +60$ cm: a real image 60 cm beyond the lens."
+  },
+  {
+    "subject": "physics",
+    "topic": "Lenses",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A convex lens has a focal length of 25 cm. A student writes its power as $\\frac{1}{25} = 0.04$ D. Its power is",
+    "options": [
+      "+4 D",
+      "+0.04 D",
+      "+25 D",
+      "+0.25 D"
+    ],
+    "answer": 0,
+    "explanation": "Power in dioptres uses the focal length in metres: $P = \\frac{1}{0.25} = +4$ D."
+  },
+  {
+    "subject": "physics",
+    "topic": "Lenses",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A convex lens of focal length 20 cm is placed in contact with a concave lens of focal length 30 cm. A student writes the focal length of the pair as $f_1 + f_2 = 20 - 30 = -10$ cm. The focal length of the combination is",
+    "options": [
+      "+60 cm",
+      "+12 cm",
+      "-10 cm",
+      "-60 cm"
+    ],
+    "answer": 0,
+    "explanation": "Powers add, not focal lengths: $\\frac{1}{F} = \\frac{1}{20} - \\frac{1}{30} = \\frac{1}{60}$, so $F = +60$ cm, a weak converging lens."
+  },
+  {
+    "subject": "physics",
+    "topic": "Lenses",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A biconvex lens of glass ($\\mu = 1.5$) has both faces of radius 20 cm. A student puts $R_1 = +20$ cm and $R_2 = +20$ cm in $\\frac{1}{f} = (\\mu - 1)\\left(\\frac{1}{R_1} - \\frac{1}{R_2}\\right)$ and gets $\\frac{1}{f} = 0$, an infinite focal length. Its focal length is",
+    "options": [
+      "10 cm",
+      "infinite",
+      "20 cm",
+      "40 cm"
+    ],
+    "answer": 2,
+    "explanation": "The second face curves the other way, so $R_2 = -20$ cm: $\\frac{1}{f} = 0.5\\left(\\frac{1}{20} + \\frac{1}{20}\\right) = \\frac{1}{20}$, giving $f = 20$ cm."
+  },
+  {
+    "subject": "physics",
+    "topic": "Lenses",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A thin glass lens ($\\mu = 1.5$) has a focal length of 20 cm in air. A student says that in water ($\\mu = \\frac{4}{3}$) its focal length becomes $20 \\times \\frac{4}{3} \\approx 26.7$ cm. Its focal length in water is",
+    "options": [
+      "15 cm",
+      "26.7 cm",
+      "80 cm",
+      "20 cm"
+    ],
+    "answer": 2,
+    "explanation": "By the lens maker's formula $f \\propto \\frac{1}{\\mu_{rel} - 1}$: $\\frac{f_w}{f_a} = \\frac{1.5 - 1}{\\frac{1.5}{4/3} - 1} = \\frac{0.5}{0.125} = 4$, so $f_w = 80$ cm."
+  },
+  {
+    "subject": "physics",
+    "topic": "Lenses",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "An object is 15 cm in front of a convex lens of focal length 10 cm, and the image forms 30 cm behind the lens. With $u = -15$ cm and $v = +30$ cm, a student writes $m = -\\frac{v}{u} = +2$ and says the image is erect. The correct description is",
+    "options": [
+      "Real, inverted and half the size of the object",
+      "Real, erect and half the size of the object",
+      "Real, inverted and twice the size of the object",
+      "Virtual, erect and twice the size of the object"
+    ],
+    "answer": 2,
+    "explanation": "For a lens $m = \\frac{v}{u} = \\frac{30}{-15} = -2$; the minus sign means inverted, as every real image of a real object is. $-\\frac{v}{u}$ is the mirror form."
+  },
+  {
+    "subject": "physics",
+    "topic": "Lenses",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "An object and a screen are 100 cm apart. A convex lens gives a sharp image at two positions 20 cm apart. A student writes $f = \\frac{D^2 + x^2}{4D} = 26$ cm. The focal length of the lens is",
+    "options": [
+      "24 cm",
+      "20 cm",
+      "25 cm",
+      "26 cm"
+    ],
+    "answer": 0,
+    "explanation": "In the displacement method $f = \\frac{D^2 - x^2}{4D} = \\frac{10000 - 400}{400} = 24$ cm (the two positions give $u = 40$ and 60 cm, and $\\frac{1}{60} + \\frac{1}{40} = \\frac{1}{24}$)."
+  },
+  {
+    "subject": "physics",
+    "topic": "Lenses",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A student claims that the shortest possible distance between a real object and its real image formed by a convex lens of focal length 15 cm is $2f = 30$ cm. The shortest distance is",
+    "options": [
+      "45 cm",
+      "60 cm",
+      "30 cm",
+      "15 cm"
+    ],
+    "answer": 1,
+    "explanation": "The object-image distance $u + v$ with $\\frac{1}{u} + \\frac{1}{v} = \\frac{1}{f}$ (real distances) is least when $u = v = 2f$, which gives $4f = 60$ cm."
+  },
+  {
+    "subject": "physics",
+    "topic": "Lenses",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Two convex lenses, each of focal length 20 cm, are placed 10 cm apart on a common axis. A student treats them as if in contact and writes $\\frac{1}{F} = \\frac{1}{20} + \\frac{1}{20}$, so $F = 10$ cm. The equivalent focal length is about",
+    "options": [
+      "40 cm",
+      "10 cm",
+      "13.3 cm",
+      "20 cm"
+    ],
+    "answer": 2,
+    "explanation": "With a gap $d$: $\\frac{1}{F} = \\frac{1}{f_1} + \\frac{1}{f_2} - \\frac{d}{f_1f_2} = 0.05 + 0.05 - \\frac{10}{400} = 0.075$, so $F \\approx 13.3$ cm."
+  },
+  {
+    "subject": "physics",
+    "topic": "Lenses",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A student says: if the lower half of a convex lens forming a real image is covered with black paper, the lower half of the image disappears. What actually happens?",
+    "options": [
+      "Only the upper half of the image forms",
+      "No image forms at all",
+      "Only the lower half of the image forms",
+      "The whole image still forms, but it is less bright"
+    ],
+    "answer": 3,
+    "explanation": "Every part of the lens sends light from every point of the object to the image, so the full image remains; only half the light reaches it, so it is dimmer."
+  },
+  {
+    "subject": "physics",
+    "topic": "Lenses",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A plano-convex lens of glass ($\\mu = 1.5$) has a curved face of radius 30 cm. A student puts $R_1 = +30$ cm and $R_2 = -30$ cm in the lens maker's formula and gets $f = 30$ cm. The focal length of the lens is",
+    "options": [
+      "20 cm",
+      "60 cm",
+      "45 cm",
+      "30 cm"
+    ],
+    "answer": 1,
+    "explanation": "The flat face has infinite radius, so $\\frac{1}{R_2} = 0$: $\\frac{1}{f} = 0.5 \\times \\frac{1}{30}$, giving $f = 60$ cm."
+  },
+  {
+    "subject": "physics",
+    "topic": "Optical Instruments",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A magnifying glass of focal length 5 cm is used with the final image at the near point, 25 cm away. A student writes the magnifying power as $\\frac{D}{f} = 5$. The magnifying power is",
+    "options": [
+      "4",
+      "6",
+      "30",
+      "5"
+    ],
+    "answer": 1,
+    "explanation": "With the image at the near point $M = 1 + \\frac{D}{f} = 1 + \\frac{25}{5} = 6$; $\\frac{D}{f}$ applies when the image is at infinity."
+  },
+  {
+    "subject": "physics",
+    "topic": "Optical Instruments",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "An astronomical telescope has an objective of focal length 100 cm and an eyepiece of focal length 5 cm. For normal adjustment a student writes $M = \\frac{f_e}{f_o} = 0.05$ and tube length $= f_o - f_e = 95$ cm. The correct magnifying power and length are",
+    "options": [
+      "0.05 and 95 cm",
+      "20 and 105 cm",
+      "20 and 95 cm",
+      "0.05 and 105 cm"
+    ],
+    "answer": 1,
+    "explanation": "In normal adjustment $M = \\frac{f_o}{f_e} = \\frac{100}{5} = 20$ and the lenses are $f_o + f_e = 105$ cm apart. The student made two slips."
+  },
+  {
+    "subject": "physics",
+    "topic": "Optical Instruments",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A compound microscope has an objective of focal length 1 cm and an eyepiece of focal length 5 cm. An object 1.1 cm from the objective has its image formed 11 cm behind it. For a final image at infinity, a student writes the eyepiece magnification as $1 + \\frac{25}{5} = 6$ and the total as 60. The magnifying power is",
+    "options": [
+      "50",
+      "60",
+      "55",
+      "10"
+    ],
+    "answer": 0,
+    "explanation": "The objective gives $m_o = \\frac{11}{1.1} = 10$. With the final image at infinity the eyepiece gives $\\frac{D}{f_e} = 5$, not $1 + \\frac{D}{f_e}$, so $M = 10 \\times 5 = 50$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Optical Instruments",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A short-sighted person cannot see clearly beyond 2 m. A student prescribes a convex lens of power +0.5 D. The correct lens is",
+    "options": [
+      "A concave lens of power -0.5 D",
+      "A concave lens of power -2 D",
+      "A convex lens of power +0.5 D",
+      "A convex lens of power +2 D"
+    ],
+    "answer": 0,
+    "explanation": "The lens must make parallel rays seem to come from the far point, 2 m in front, so $f = -2$ m and $P = -0.5$ D, a diverging lens."
+  },
+  {
+    "subject": "physics",
+    "topic": "Optical Instruments",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A long-sighted person's near point is 50 cm. To read at 25 cm, the lens must form a virtual image at 50 cm of an object at 25 cm. A student writes $\\frac{1}{f} = \\frac{1}{50} + \\frac{1}{25}$, getting about +6 D. The correct power is",
+    "options": [
+      "+4 D",
+      "+6 D",
+      "-2 D",
+      "+2 D"
+    ],
+    "answer": 3,
+    "explanation": "With $u = -25$ cm and $v = -50$ cm, $\\frac{1}{f} = \\frac{1}{v} - \\frac{1}{u} = -\\frac{1}{50} + \\frac{1}{25} = \\frac{1}{50}$, so $f = 50$ cm and $P = +2$ D. The student dropped the sign of the virtual image distance."
+  },
+  {
+    "subject": "physics",
+    "topic": "Optical Instruments",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A student claims: a telescope objective is given a small aperture so that it collects more light. The correct statement is",
+    "options": [
+      "A small aperture gives a higher resolving power, though it collects less light",
+      "A large aperture gives a higher magnifying power, though it collects less light",
+      "A large aperture collects more light and gives a higher resolving power",
+      "Aperture does not affect the light collected, only the magnification"
+    ],
+    "answer": 2,
+    "explanation": "The light gathered grows with the area of the objective, and the smallest angle resolved, $\\frac{1.22\\lambda}{D}$, falls as the aperture $D$ grows."
+  },
+  {
+    "subject": "physics",
+    "topic": "Optical Instruments",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "An astronomical telescope has $f_o = 90$ cm and $f_e = 5$ cm and forms its final image at the near point, 25 cm away. A student writes $M = \\frac{f_o}{f_e}\\left(1 + \\frac{D}{f_e}\\right) = 18 \\times 6 = 108$. The magnifying power is",
+    "options": [
+      "21.6",
+      "14.4",
+      "108",
+      "18"
+    ],
+    "answer": 0,
+    "explanation": "For a telescope with the image at the near point $M = \\frac{f_o}{f_e}\\left(1 + \\frac{f_e}{D}\\right) = 18 \\times 1.2 = 21.6$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Optical Instruments",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A student claims: a microscope resolves finer detail in red light than in blue light, because red light is brighter. The correct statement is",
+    "options": [
+      "Red light resolves finer detail, because red is refracted less",
+      "Red light resolves finer detail, because resolving power rises with wavelength",
+      "Blue light resolves finer detail, because resolving power rises as wavelength falls",
+      "The colour of light has no effect on resolving power"
+    ],
+    "answer": 2,
+    "explanation": "The least separation a microscope can resolve is proportional to the wavelength, so shorter (blue) light gives the higher resolving power."
+  },
+  {
+    "subject": "physics",
+    "topic": "Optical Instruments",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "An astronomical telescope in normal adjustment has a magnifying power of 24 and a tube length of 125 cm. A student writes $f_o - f_e = 125$ cm with $f_o = 24f_e$, getting $f_e \\approx 5.4$ cm. The correct focal lengths are",
+    "options": [
+      "$f_o = 120$ cm and $f_e = 5$ cm",
+      "$f_o = 115$ cm and $f_e = 10$ cm",
+      "$f_o = 100$ cm and $f_e = 25$ cm",
+      "$f_o \\approx 130$ cm and $f_e \\approx 5.4$ cm"
+    ],
+    "answer": 0,
+    "explanation": "In normal adjustment the length is $f_o + f_e = 25f_e = 125$ cm, so $f_e = 5$ cm and $f_o = 120$ cm."
+  },
+  {
+    "subject": "physics",
+    "topic": "Optical Instruments",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A Galilean telescope has a convex objective of focal length 50 cm and a concave eyepiece of focal length 5 cm. A student writes its length in normal adjustment as $f_o + f_e = 55$ cm. The length is",
+    "options": [
+      "45 cm",
+      "250 cm",
+      "55 cm",
+      "10 cm"
+    ],
+    "answer": 0,
+    "explanation": "The concave eyepiece sits inside the objective's focus, so the separation is $f_o - |f_e| = 50 - 5 = 45$ cm."
+  },
+  {
+    "subject": "physics",
+    "topic": "Optical Instruments",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A magnifier has a power of +20 D. A student writes its focal length as 20 cm and its magnifying power, with the image at the near point (25 cm), as $1 + \\frac{25}{20} = 2.25$. The magnifying power is",
+    "options": [
+      "21",
+      "2.25",
+      "6",
+      "5"
+    ],
+    "answer": 2,
+    "explanation": "$f = \\frac{1}{20}$ m $= 5$ cm, so $M = 1 + \\frac{25}{5} = 6$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Wave Optics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In Young's double-slit experiment, $\\lambda = 600$ nm, the screen is 1.5 m away and the slits are 0.3 mm apart. A student writes $\\beta = \\frac{\\lambda D}{d} = \\frac{600 \\times 10^{-9} \\times 1.5}{3 \\times 10^{-3}} = 0.3$ mm. The fringe width is",
+    "options": [
+      "3 mm",
+      "30 mm",
+      "0.3 mm",
+      "3 μm"
+    ],
+    "answer": 0,
+    "explanation": "0.3 mm is $3 \\times 10^{-4}$ m, so $\\beta = \\frac{600 \\times 10^{-9} \\times 1.5}{3 \\times 10^{-4}} = 3 \\times 10^{-3}$ m $= 3$ mm."
+  },
+  {
+    "subject": "physics",
+    "topic": "Wave Optics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A double-slit set-up gives fringes 2.0 mm wide in air. A student says that when the whole apparatus is put under water ($\\mu = \\frac{4}{3}$), the fringe width becomes $2.0 \\times \\frac{4}{3} \\approx 2.67$ mm. The fringe width in water is",
+    "options": [
+      "2.0 mm",
+      "0.75 mm",
+      "2.67 mm",
+      "1.5 mm"
+    ],
+    "answer": 3,
+    "explanation": "The wavelength in water is $\\frac{\\lambda}{\\mu}$, so $\\beta' = \\frac{\\beta}{\\mu} = \\frac{2.0}{4/3} = 1.5$ mm."
+  },
+  {
+    "subject": "physics",
+    "topic": "Wave Optics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In a double-slit pattern with fringe width 2 mm, a student puts the third dark fringe at $3\\beta = 6$ mm from the central bright fringe. Its distance is actually",
+    "options": [
+      "5 mm",
+      "7 mm",
+      "3 mm",
+      "6 mm"
+    ],
+    "answer": 0,
+    "explanation": "The $n$th dark fringe is at $(2n - 1)\\frac{\\beta}{2}$; for $n = 3$ this is $\\frac{5}{2} \\times 2 = 5$ mm."
+  },
+  {
+    "subject": "physics",
+    "topic": "Wave Optics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Light falls on glass of refractive index $\\sqrt{3}$. A student finds the polarising angle from $\\sin\\theta_p = \\frac{1}{\\mu}$ and gets about 35.3°. The polarising angle is",
+    "options": [
+      "54.7°",
+      "30°",
+      "35.3°",
+      "60°"
+    ],
+    "answer": 3,
+    "explanation": "Brewster's law is $\\tan\\theta_p = \\mu = \\sqrt{3}$, so $\\theta_p = 60°$; $\\sin C = \\frac{1}{\\mu}$ gives the critical angle instead."
+  },
+  {
+    "subject": "physics",
+    "topic": "Wave Optics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Unpolarised light of intensity $I_0$ passes through a polariser and then an analyser whose axis is at 60° to it. A student writes: after the polariser $\\frac{I_0}{2}$; after the analyser $\\frac{I_0}{2}\\cos 60° = \\frac{I_0}{4}$. The intensity that comes out is",
+    "options": [
+      "$\\frac{3I_0}{8}$",
+      "$\\frac{I_0}{8}$",
+      "$\\frac{I_0}{2}$",
+      "$\\frac{I_0}{4}$"
+    ],
+    "answer": 1,
+    "explanation": "Malus's law uses the square of the cosine: $\\frac{I_0}{2}\\cos^2 60° = \\frac{I_0}{2} \\times \\frac{1}{4} = \\frac{I_0}{8}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Wave Optics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A student claims: sound waves in air can be polarised just as light waves can. The correct statement is",
+    "options": [
+      "They can, but only with a polariser made for sound frequencies",
+      "They cannot, because sound in air is longitudinal and only transverse waves can be polarised",
+      "They cannot, because sound waves do not reflect",
+      "They can, because both sound and light are waves"
+    ],
+    "answer": 1,
+    "explanation": "Polarisation picks one direction of vibration across the line of travel; air particles in a sound wave vibrate along the line of travel, so there is nothing to select."
+  },
+  {
+    "subject": "physics",
+    "topic": "Wave Optics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Light of wavelength 500 nm falls on a single slit 0.2 mm wide, and the pattern is seen on a screen 2 m away. A student writes the width of the central bright band as $\\frac{\\lambda D}{a} = 5$ mm. The width of the central band is",
+    "options": [
+      "10 mm",
+      "5 mm",
+      "20 mm",
+      "2.5 mm"
+    ],
+    "answer": 0,
+    "explanation": "The central maximum stretches between the first minima on both sides, so its width is $\\frac{2\\lambda D}{a} = \\frac{2 \\times 500 \\times 10^{-9} \\times 2}{2 \\times 10^{-4}} = 10$ mm."
+  },
+  {
+    "subject": "physics",
+    "topic": "Wave Optics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A double-slit arrangement gives fringes 1.2 mm wide. The slit separation is then halved and the screen moved to twice its distance, with the same light. A student argues that the two changes cancel, so the fringes stay 1.2 mm wide. The new fringe width is",
+    "options": [
+      "0.3 mm",
+      "1.2 mm",
+      "4.8 mm",
+      "2.4 mm"
+    ],
+    "answer": 2,
+    "explanation": "$\\beta = \\frac{\\lambda D}{d}$ grows with $D$ and also grows when $d$ shrinks, so the two changes multiply rather than cancel: $\\beta' = 1.2 \\times 2 \\times 2 = 4.8$ mm."
+  },
+  {
+    "subject": "physics",
+    "topic": "Wave Optics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A student claims: two separate sodium lamps act as coherent sources, since they give light of the same wavelength. The correct statement is",
+    "options": [
+      "They are coherent, because coherence needs only the same wavelength",
+      "They are not coherent, because the phase difference between their light changes randomly and rapidly",
+      "They are coherent only if they are of equal brightness",
+      "They are not coherent, because sodium light contains no single wavelength"
+    ],
+    "answer": 1,
+    "explanation": "Coherent sources must keep a constant phase difference; atoms in separate lamps emit independently, so the phase difference keeps changing and no steady fringes form."
+  },
+  {
+    "subject": "physics",
+    "topic": "Wave Optics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In a double-slit pattern, the waves from the two slits reach a point P with a path difference of $\\frac{3\\lambda}{2}$. A student says P lies on a bright fringe. What is at P?",
+    "options": [
+      "The first bright fringe after the central one",
+      "The first dark fringe",
+      "The second bright fringe",
+      "The second dark fringe"
+    ],
+    "answer": 3,
+    "explanation": "A path difference of $(2n - 1)\\frac{\\lambda}{2}$ gives destructive interference; $\\frac{3\\lambda}{2}$ is $n = 2$, the second dark fringe."
+  },
+  {
+    "subject": "physics",
+    "topic": "Wave Optics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In a double-slit set-up with $D = 1$ m and $d = 1$ mm, one slit is covered by a film of thickness 6 μm and refractive index 1.5. A student writes the fringe shift as $\\frac{\\mu t D}{d} = 9$ mm. The pattern actually shifts",
+    "options": [
+      "3 mm towards the covered slit",
+      "6 mm towards the covered slit",
+      "9 mm towards the covered slit",
+      "3 mm away from the covered slit"
+    ],
+    "answer": 0,
+    "explanation": "The film adds only the extra path $(\\mu - 1)t$, so the shift is $\\frac{(\\mu - 1)tD}{d} = \\frac{0.5 \\times 6 \\times 10^{-6} \\times 1}{10^{-3}} = 3$ mm, towards the covered slit, whose light is delayed."
+  }
+]

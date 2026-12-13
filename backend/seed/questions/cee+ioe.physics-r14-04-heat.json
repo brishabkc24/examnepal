@@ -1,0 +1,1442 @@
+[
+  {
+    "subject": "physics",
+    "topic": "Thermometry and Expansion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A faulty thermometer with a uniform scale reads 4 in melting ice and 94 in steam at standard pressure. To find the true temperature when it reads 49, a student writes: \"True temperature $= \\frac{49 - 4}{94} \\times 100 = 47.9$ °C.\" The correct true temperature is",
+    "options": [
+      "52.1 °C",
+      "45.0 °C",
+      "50.0 °C",
+      "47.9 °C"
+    ],
+    "answer": 2,
+    "explanation": "The fixed points are 90 divisions apart, not 94, so the denominator must be $94 - 4$: $\\frac{49 - 4}{90} \\times 100 = 50.0$ °C."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermometry and Expansion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A student converts 104 °F to Celsius like this: \"$C = 104 \\times \\frac{5}{9} - 32 = 25.8$ °C.\" The correct value is",
+    "options": [
+      "75.6 °C",
+      "25.8 °C",
+      "72 °C",
+      "40 °C"
+    ],
+    "answer": 3,
+    "explanation": "The 32 must be subtracted before scaling: $C = \\frac{5}{9}(104 - 32) = \\frac{5}{9} \\times 72 = 40$ °C."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermometry and Expansion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A steel rod 2.0 m long ($\\alpha = 1.2 \\times 10^{-5}\\ \\mathrm{K^{-1}}$) is heated from 20 °C to 70 °C. A student writes: \"$\\Delta L = L\\alpha\\Delta T = 2.0 \\times 1.2 \\times 10^{-5} \\times 70 = 1.68$ mm.\" What is wrong with the working?",
+    "options": [
+      "The final temperature 70 °C was used instead of the rise of 50 °C",
+      "The temperatures should have been changed to kelvin before multiplying",
+      "The length should have been changed to centimetres",
+      "The area coefficient $2\\alpha$ should have been used for a rod"
+    ],
+    "answer": 0,
+    "explanation": "Only the change in temperature matters: $\\Delta T = 70 - 20 = 50$ K, giving $\\Delta L = 2.0 \\times 1.2 \\times 10^{-5} \\times 50 = 1.2$ mm. A change of 1 °C equals a change of 1 K, so no conversion is needed."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermometry and Expansion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A metal plate of area 0.50 m² ($\\alpha = 2.0 \\times 10^{-5}\\ \\mathrm{K^{-1}}$) is heated through 100 K. A student writes: \"$\\Delta A = A\\alpha\\Delta T = 0.50 \\times 2.0 \\times 10^{-5} \\times 100 = 1.0 \\times 10^{-3}$ m².\" The correct increase in area is",
+    "options": [
+      "$1.0 \\times 10^{-3}$ m²",
+      "$2.0 \\times 10^{-3}$ m²",
+      "$3.0 \\times 10^{-3}$ m²",
+      "$0.5 \\times 10^{-3}$ m²"
+    ],
+    "answer": 1,
+    "explanation": "Area expands with $\\beta = 2\\alpha$, so $\\Delta A = 0.50 \\times 4.0 \\times 10^{-5} \\times 100 = 2.0 \\times 10^{-3}$ m²."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermometry and Expansion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A glass flask ($\\gamma = 2.7 \\times 10^{-5}\\ \\mathrm{K^{-1}}$) is filled to the brim with 500 cm³ of a liquid ($\\gamma = 9.0 \\times 10^{-4}\\ \\mathrm{K^{-1}}$) and both are heated by 40 K. A student finds the overflow as $500 \\times 9.0 \\times 10^{-4} \\times 40 = 18$ cm³. The correct overflow is about",
+    "options": [
+      "18.0 cm³",
+      "18.5 cm³",
+      "17.5 cm³",
+      "0.54 cm³"
+    ],
+    "answer": 2,
+    "explanation": "The flask also expands, so only the apparent expansion spills: $500 \\times (9.0 \\times 10^{-4} - 2.7 \\times 10^{-5}) \\times 40 = 500 \\times 8.73 \\times 10^{-4} \\times 40 \\approx 17.5$ cm³."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermometry and Expansion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A student claims: \"When a metal washer is heated, its central hole becomes smaller, because the metal expands inwards into the hole.\" Which correction is right?",
+    "options": [
+      "The hole keeps the same size, because only the metal expands",
+      "The hole becomes smaller only if the washer is thin",
+      "The hole becomes larger, by the same fraction as it would if it were filled with the same metal",
+      "The hole becomes smaller by the same fraction as the outer edge grows"
+    ],
+    "answer": 2,
+    "explanation": "Every length in the washer, including the hole's diameter, grows by the factor $(1 + \\alpha\\Delta T)$, so the hole enlarges exactly as a disc of the same metal would."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermometry and Expansion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A pendulum clock with a brass rod ($\\alpha = 2.0 \\times 10^{-5}\\ \\mathrm{K^{-1}}$) keeps correct time at 20 °C. A student works out its error at 30 °C: \"Fractional change in period $= \\alpha\\Delta T = 2.0 \\times 10^{-4}$, so the clock loses $2.0 \\times 10^{-4} \\times 86400 = 17.3$ s per day.\" The correct result is that the clock",
+    "options": [
+      "loses about 17.3 s per day",
+      "gains about 17.3 s per day",
+      "loses about 8.6 s per day",
+      "gains about 8.6 s per day"
+    ],
+    "answer": 2,
+    "explanation": "Since $T \\propto \\sqrt{L}$, the fractional change in period is $\\frac{1}{2}\\alpha\\Delta T = 1.0 \\times 10^{-4}$. The longer pendulum runs slow, losing $1.0 \\times 10^{-4} \\times 86400 \\approx 8.6$ s per day."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermometry and Expansion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A steel rod of cross-section 2.0 cm² is clamped rigidly between two walls and heated by 50 K ($Y = 2.0 \\times 10^{11}$ Pa, $\\alpha = 1.2 \\times 10^{-5}\\ \\mathrm{K^{-1}}$). A student writes: \"Stress $= Y\\alpha\\Delta T = 1.2 \\times 10^{8}$ Pa, so force $= 1.2 \\times 10^{8} \\times 2.0 = 2.4 \\times 10^{8}$ N.\" The correct force on each wall is",
+    "options": [
+      "$1.2 \\times 10^{4}$ N",
+      "$2.4 \\times 10^{6}$ N",
+      "$2.4 \\times 10^{4}$ N",
+      "$2.4 \\times 10^{8}$ N"
+    ],
+    "answer": 2,
+    "explanation": "The stress is right, but the area must be in m²: $2.0\\ \\mathrm{cm^2} = 2.0 \\times 10^{-4}\\ \\mathrm{m^2}$, so $F = 1.2 \\times 10^{8} \\times 2.0 \\times 10^{-4} = 2.4 \\times 10^{4}$ N."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermometry and Expansion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Mercury has density 13600 kg/m³ at 0 °C and $\\gamma = 1.8 \\times 10^{-4}\\ \\mathrm{K^{-1}}$. A student finds its density at 100 °C as $\\rho = 13600 \\times (1 + 1.8 \\times 10^{-4} \\times 100) \\approx 13845$ kg/m³. The correct density is about",
+    "options": [
+      "13520 kg/m³",
+      "13845 kg/m³",
+      "13600 kg/m³",
+      "13360 kg/m³"
+    ],
+    "answer": 3,
+    "explanation": "Volume grows on heating, so density falls: $\\rho = \\frac{13600}{1 + 0.018} \\approx 13360$ kg/m³."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermometry and Expansion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A steel rod ($\\alpha = 1.2 \\times 10^{-5}\\ \\mathrm{K^{-1}}$) and a brass rod ($\\alpha = 1.8 \\times 10^{-5}\\ \\mathrm{K^{-1}}$) are to differ in length by 10 cm at every temperature. A student writes: \"The expansions must be equal, so $\\frac{L_{steel}}{L_{brass}} = \\frac{\\alpha_{steel}}{\\alpha_{brass}} = \\frac{2}{3}$.\" Correcting the slip, the lengths should be",
+    "options": [
+      "steel 20 cm, brass 30 cm",
+      "steel 30 cm, brass 20 cm",
+      "steel 45 cm, brass 35 cm",
+      "steel 25 cm, brass 15 cm"
+    ],
+    "answer": 1,
+    "explanation": "Equal expansions need $L_s\\alpha_s = L_b\\alpha_b$, so $\\frac{L_s}{L_b} = \\frac{\\alpha_b}{\\alpha_s} = 1.5$. With $L_s - L_b = 10$ cm this gives $L_b = 20$ cm and $L_s = 30$ cm."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermometry and Expansion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A student writes: \"Water is least dense at 4 °C, so in winter a lake freezes from the bottom upwards.\" Which statement corrects it?",
+    "options": [
+      "Water is densest at 0 °C, so it sinks and the lake freezes from the top",
+      "Water is densest at 4 °C, so the lake does freeze from the bottom upwards",
+      "Water is least dense at 4 °C, but ice still forms at the top because the air is colder",
+      "Water is densest at 4 °C, so it sinks and the lake freezes from the top"
+    ],
+    "answer": 3,
+    "explanation": "Water has its greatest density at 4 °C. That water collects at the bottom while colder, lighter water stays on top and freezes first."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermometry and Expansion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A constant-volume gas thermometer reads 60.0 kPa at the ice point and 82.0 kPa at the steam point. In a bath it reads 71.0 kPa, and a student writes: \"$\\theta = \\frac{71.0}{82.0} \\times 100 = 86.6$ °C.\" The correct temperature of the bath is",
+    "options": [
+      "50.0 °C",
+      "40.0 °C",
+      "86.6 °C",
+      "118.3 °C"
+    ],
+    "answer": 0,
+    "explanation": "Pressures must be measured from the ice point: $\\theta = \\frac{71.0 - 60.0}{82.0 - 60.0} \\times 100 = \\frac{11}{22} \\times 100 = 50.0$ °C."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermometry and Expansion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "To find the temperature at which the Celsius and Fahrenheit scales read the same number, a student writes: \"Put $F = C$ in $F = \\frac{9}{5}C + 32$: $C - \\frac{9}{5}C = 32$, so $-\\frac{4}{5}C = 32$, and $C = 40$.\" The correct answer is",
+    "options": [
+      "32",
+      "40",
+      "−32",
+      "−40"
+    ],
+    "answer": 3,
+    "explanation": "From $-\\frac{4}{5}C = 32$ the sign must be kept: $C = -\\frac{5}{4} \\times 32 = -40$, so $-40$ °C $= -40$ °F."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermometry and Expansion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A platinum resistance thermometer has resistance 10.00 Ω at 0 °C and 13.90 Ω at 100 °C. In hot oil it reads 11.95 Ω, and a student writes: \"$\\theta = \\frac{11.95 - 10.00}{10.00} \\times 100 = 19.5$ °C.\" The correct temperature is",
+    "options": [
+      "19.5 °C",
+      "14.0 °C",
+      "86.0 °C",
+      "50.0 °C"
+    ],
+    "answer": 3,
+    "explanation": "The fundamental interval is $13.90 - 10.00 = 3.90$ Ω, so $\\theta = \\frac{1.95}{3.90} \\times 100 = 50.0$ °C."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermometry and Expansion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A steel tape ($\\alpha = 1.2 \\times 10^{-5}\\ \\mathrm{K^{-1}}$) is correct at 20 °C. On a 40 °C day it measures a wall as 40.000 m long. A student writes: \"The tape has expanded, so it reads too much; true length $= 40.000(1 - \\alpha\\Delta T) = 39.990$ m.\" The correct true length is about",
+    "options": [
+      "40.010 m",
+      "40.005 m",
+      "40.000 m",
+      "39.990 m"
+    ],
+    "answer": 0,
+    "explanation": "An expanded tape has longer divisions, so it reads too little: true length $= 40.000(1 + 1.2 \\times 10^{-5} \\times 20) = 40.0096 \\approx 40.010$ m."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermometry and Expansion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A brass rod 3.0 m long has $\\alpha = 2.0 \\times 10^{-5}$ per °C. Its temperature rises by 90 °F, and a student writes: \"$\\Delta L = 3.0 \\times 2.0 \\times 10^{-5} \\times 90 = 5.4$ mm.\" The correct increase in length is",
+    "options": [
+      "3.0 mm",
+      "5.4 mm",
+      "1.9 mm",
+      "6.0 mm"
+    ],
+    "answer": 0,
+    "explanation": "A rise of 90 °F equals a rise of $90 \\times \\frac{5}{9} = 50$ °C, so $\\Delta L = 3.0 \\times 2.0 \\times 10^{-5} \\times 50 = 3.0 \\times 10^{-3}$ m."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermometry and Expansion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A student writes: \"On the kelvin scale, 0 K is −273.15 °C, and a change of 1 K equals a change of 1.8 °C.\" Which correction is right?",
+    "options": [
+      "0 K is −273.15 °F; the size of the degree is right",
+      "0 K is 0 °C; the size of the degree is right",
+      "A change of 1 K equals a change of 1 °C; the zero is right",
+      "A change of 1 K equals a change of $\\frac{5}{9}$ °C; the zero is right"
+    ],
+    "answer": 2,
+    "explanation": "The kelvin and the Celsius degree are the same size; only the zeros differ, with 0 K at −273.15 °C. The factor 1.8 links the Celsius and Fahrenheit degrees."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermometry and Expansion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A steel ring ($\\alpha = 1.2 \\times 10^{-5}\\ \\mathrm{K^{-1}}$) has an inner diameter of 4.990 cm at 20 °C and must slip over a shaft of diameter 5.000 cm. A student writes: \"$\\Delta T = \\frac{\\Delta D}{D \\times 2\\alpha} = \\frac{0.010}{4.990 \\times 2.4 \\times 10^{-5}} = 83.5$ K, so heat the ring to about 103 °C.\" The ring must actually be heated to about",
+    "options": [
+      "103 °C",
+      "147 °C",
+      "187 °C",
+      "167 °C"
+    ],
+    "answer": 2,
+    "explanation": "A diameter is a length, so the linear coefficient applies: $\\Delta T = \\frac{0.010}{4.990 \\times 1.2 \\times 10^{-5}} \\approx 167$ K, and the ring must reach $20 + 167 \\approx 187$ °C."
+  },
+  {
+    "subject": "physics",
+    "topic": "Calorimetry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "200 g of water at 80 °C is mixed with 300 g of water at 20 °C, with no heat lost. A student writes: \"Final temperature $= \\frac{80 + 20}{2} = 50$ °C.\" The correct final temperature is",
+    "options": [
+      "36 °C",
+      "44 °C",
+      "56 °C",
+      "50 °C"
+    ],
+    "answer": 1,
+    "explanation": "The masses differ, so a weighted mean is needed: $\\theta = \\frac{200 \\times 80 + 300 \\times 20}{500} = 44$ °C."
+  },
+  {
+    "subject": "physics",
+    "topic": "Calorimetry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "50 g of ice at 0 °C is dropped into 250 g of water at 40 °C ($L = 336$ J/g, $c = 4.2\\ \\mathrm{J\\,g^{-1}\\,K^{-1}}$). A student writes: \"$250 \\times 4.2 \\times (40 - \\theta) = 50 \\times 336$, so $\\theta = 24$ °C.\" The correct final temperature is",
+    "options": [
+      "0 °C",
+      "20 °C",
+      "16 °C",
+      "24 °C"
+    ],
+    "answer": 1,
+    "explanation": "The melted ice must also be warmed from 0 to $\\theta$: $1050(40 - \\theta) = 16800 + 210\\theta$, so $1260\\theta = 25200$ and $\\theta = 20$ °C."
+  },
+  {
+    "subject": "physics",
+    "topic": "Calorimetry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Water has specific heat capacity 4200 J kg⁻¹ K⁻¹. To find the heat needed to warm 500 g of water by 10 K, a student writes: \"$Q = 500 \\times 4200 \\times 10 = 2.1 \\times 10^{7}$ J.\" The correct heat is",
+    "options": [
+      "$2.1 \\times 10^{4}$ J",
+      "$4.2 \\times 10^{4}$ J",
+      "$2.1 \\times 10^{7}$ J",
+      "$2.1 \\times 10^{3}$ J"
+    ],
+    "answer": 0,
+    "explanation": "The mass must be in kilograms to match the unit of $c$: $Q = 0.500 \\times 4200 \\times 10 = 2.1 \\times 10^{4}$ J."
+  },
+  {
+    "subject": "physics",
+    "topic": "Calorimetry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "10 g of steam at 100 °C condenses and the water then cools to 40 °C ($L_v = 2260$ J/g, $c = 4.2\\ \\mathrm{J\\,g^{-1}\\,K^{-1}}$). A student writes: \"Heat given out $= 10 \\times 2260 - 10 \\times 4.2 \\times 60 = 20080$ J.\" The correct heat given out is",
+    "options": [
+      "25120 J",
+      "20080 J",
+      "22600 J",
+      "2520 J"
+    ],
+    "answer": 0,
+    "explanation": "Both stages give heat out, so the two terms add: $22600 + 2520 = 25120$ J."
+  },
+  {
+    "subject": "physics",
+    "topic": "Calorimetry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A copper calorimeter has mass 100 g and specific heat 0.40 J g⁻¹ K⁻¹; water has 4.2 J g⁻¹ K⁻¹. A student writes: \"Water equivalent $= \\frac{100 \\times 4.2}{0.40} = 1050$ g.\" The correct water equivalent is about",
+    "options": [
+      "100 g",
+      "9.5 g",
+      "1050 g",
+      "40 g"
+    ],
+    "answer": 1,
+    "explanation": "Water equivalent is the mass of water with the same heat capacity: $W = \\frac{100 \\times 0.40}{4.2} \\approx 9.5$ g."
+  },
+  {
+    "subject": "physics",
+    "topic": "Calorimetry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "100 g of a metal at 100 °C is dropped into 200 g of water at 20 °C in a calorimeter of water equivalent 20 g, and the final temperature is 25 °C. A student writes: \"$100 \\times c \\times 75 = 200 \\times 4.2 \\times 5$, so $c = 0.56\\ \\mathrm{J\\,g^{-1}\\,K^{-1}}$.\" Which step is wrong, and what is the right value?",
+    "options": [
+      "The calorimeter was left out; $c \\approx 0.62\\ \\mathrm{J\\,g^{-1}\\,K^{-1}}$",
+      "Nothing is wrong; $c = 0.56\\ \\mathrm{J\\,g^{-1}\\,K^{-1}}$",
+      "The metal's fall should be 100 °C, not 75 °C; $c \\approx 0.46\\ \\mathrm{J\\,g^{-1}\\,K^{-1}}$",
+      "The water's rise should be 25 °C, not 5 °C; $c \\approx 2.8\\ \\mathrm{J\\,g^{-1}\\,K^{-1}}$"
+    ],
+    "answer": 0,
+    "explanation": "The calorimeter warms too, so the heat gained is $(200 + 20) \\times 4.2 \\times 5 = 4620$ J, and $c = \\frac{4620}{100 \\times 75} \\approx 0.62\\ \\mathrm{J\\,g^{-1}\\,K^{-1}}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Calorimetry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A student writes: \"While ice is melting, its temperature rises steadily, because heat is being supplied all the time.\" Which correction is right?",
+    "options": [
+      "No heat is absorbed during melting, so the temperature stays constant",
+      "The temperature stays at the melting point; the heat goes into latent heat of fusion",
+      "The temperature falls, because melting absorbs heat",
+      "The temperature rises, but more slowly than before melting"
+    ],
+    "answer": 1,
+    "explanation": "During a change of state the heat supplied breaks the bonds of the solid (latent heat) without raising the temperature, which stays at 0 °C until all the ice has melted."
+  },
+  {
+    "subject": "physics",
+    "topic": "Calorimetry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "To find the heat needed to turn 2.0 kg of ice at −10 °C into water at 0 °C ($L = 336$ kJ/kg, $c_{ice} = 2100\\ \\mathrm{J\\,kg^{-1}\\,K^{-1}}$), a student writes: \"$Q = mL = 2.0 \\times 336 = 672$ kJ.\" The correct heat is",
+    "options": [
+      "756 kJ",
+      "630 kJ",
+      "714 kJ",
+      "672 kJ"
+    ],
+    "answer": 2,
+    "explanation": "The ice must first be warmed to 0 °C: $2.0 \\times 2100 \\times 10 = 42$ kJ, so $Q = 42 + 672 = 714$ kJ."
+  },
+  {
+    "subject": "physics",
+    "topic": "Calorimetry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A 1.0 kW heater warms 2.0 kg of water from 20 °C to 100 °C with no losses ($c = 4200\\ \\mathrm{J\\,kg^{-1}\\,K^{-1}}$). A student writes: \"$t = \\frac{mc\\Delta T}{P} = \\frac{2.0 \\times 4200 \\times 80}{1.0} = 672000$ s.\" The correct time is",
+    "options": [
+      "672000 s",
+      "336 s",
+      "1344 s",
+      "672 s"
+    ],
+    "answer": 3,
+    "explanation": "The power must be in watts, 1000 W: $t = \\frac{672000\\ \\mathrm{J}}{1000\\ \\mathrm{W}} = 672$ s, about 11 minutes."
+  },
+  {
+    "subject": "physics",
+    "topic": "Calorimetry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "100 g of ice at 0 °C is put into 200 g of water at 30 °C ($L = 336$ J/g, $c = 4.2\\ \\mathrm{J\\,g^{-1}\\,K^{-1}}$). A student writes: \"$200 \\times 4.2 \\times (30 - \\theta) = 100 \\times 336 + 100 \\times 4.2 \\times \\theta$, so $\\theta = -6.7$ °C.\" The correct final state is",
+    "options": [
+      "0 °C, with 25 g of the ice melted",
+      "−6.7 °C, with all the ice melted",
+      "0 °C, with 75 g of the ice melted",
+      "0 °C, with all the ice melted"
+    ],
+    "answer": 2,
+    "explanation": "The water can give at most $200 \\times 4.2 \\times 30 = 25200$ J, less than the 33600 J needed to melt all the ice. So the mixture stays at 0 °C and $\\frac{25200}{336} = 75$ g melts."
+  },
+  {
+    "subject": "physics",
+    "topic": "Calorimetry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A student writes: \"A 2 kg iron block and a 1 kg iron block have the same heat capacity, because heat capacity depends only on the material.\" Which correction is right?",
+    "options": [
+      "Both blocks have the same heat capacity and the same specific heat capacity",
+      "Specific heat capacity depends only on the material; the 2 kg block has twice the heat capacity",
+      "The 2 kg block has half the heat capacity",
+      "The 2 kg block has twice the specific heat capacity"
+    ],
+    "answer": 1,
+    "explanation": "Heat capacity is $C = mc$, so it doubles with the mass, while the specific heat capacity $c$ is the same for both iron blocks."
+  },
+  {
+    "subject": "physics",
+    "topic": "Calorimetry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A lead bullet moving at 200 m/s strikes a wall and stops; half of its kinetic energy heats the bullet ($c = 130\\ \\mathrm{J\\,kg^{-1}\\,K^{-1}}$). A student writes: \"$\\frac{1}{2}mv^2 = mc\\Delta T$, so $\\Delta T = \\frac{v^2}{2c} = 154$ °C.\" The correct rise in temperature is about",
+    "options": [
+      "154 °C",
+      "38 °C",
+      "77 °C",
+      "308 °C"
+    ],
+    "answer": 2,
+    "explanation": "Only half the energy stays in the bullet: $\\frac{1}{2} \\times \\frac{1}{2}mv^2 = mc\\Delta T$, so $\\Delta T = \\frac{v^2}{4c} = \\frac{40000}{520} \\approx 77$ °C."
+  },
+  {
+    "subject": "physics",
+    "topic": "Calorimetry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A student writes: \"Steam at 100 °C gives a worse burn than boiling water at 100 °C because steam is at a higher temperature.\" Which correction is right?",
+    "options": [
+      "Steam burns more because it has a higher specific heat capacity than water",
+      "Boiling water actually burns more, because it is denser",
+      "Both are at 100 °C; steam also gives out its latent heat as it condenses on the skin",
+      "Steam is really hotter, because it has absorbed latent heat"
+    ],
+    "answer": 2,
+    "explanation": "Steam and boiling water are at the same temperature, but each gram of steam releases about 2260 J of latent heat on condensing before it even starts to cool."
+  },
+  {
+    "subject": "physics",
+    "topic": "Calorimetry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "1.0 kg of liquid A ($c = 2000\\ \\mathrm{J\\,kg^{-1}\\,K^{-1}}$) at 60 °C is mixed with 2.0 kg of liquid B ($c = 3000\\ \\mathrm{J\\,kg^{-1}\\,K^{-1}}$) at 20 °C. A student writes: \"$\\theta = \\frac{1.0 \\times 60 + 2.0 \\times 20}{3.0} = 33.3$ °C.\" The correct final temperature is",
+    "options": [
+      "40 °C",
+      "36 °C",
+      "33.3 °C",
+      "30 °C"
+    ],
+    "answer": 3,
+    "explanation": "Each liquid must be weighted by its heat capacity $mc$: $\\theta = \\frac{2000 \\times 60 + 6000 \\times 20}{2000 + 6000} = \\frac{240000}{8000} = 30$ °C."
+  },
+  {
+    "subject": "physics",
+    "topic": "Calorimetry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A student writes: \"Food cooks faster in a pressure cooker because the higher pressure lowers the boiling point of water.\" Which correction is right?",
+    "options": [
+      "The higher pressure raises the boiling point, so the water boils at a higher temperature",
+      "The higher pressure raises the latent heat, not the boiling point",
+      "The higher pressure lowers the boiling point, but the steam is hotter",
+      "The pressure has no effect on the boiling point; the lid only keeps heat in"
+    ],
+    "answer": 0,
+    "explanation": "Raising the pressure raises the boiling point, to about 120 °C in a typical cooker, and the hotter water cooks food faster."
+  },
+  {
+    "subject": "physics",
+    "topic": "Calorimetry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A 500 W heater warms 0.50 kg of a liquid, and its temperature rises by 10 °C every minute with no losses. A student writes: \"$c = \\frac{P}{m \\times \\text{rate}} = \\frac{500}{0.50 \\times 10} = 100\\ \\mathrm{J\\,kg^{-1}\\,K^{-1}}$.\" The correct specific heat capacity is",
+    "options": [
+      "6000 J kg⁻¹ K⁻¹",
+      "1.7 J kg⁻¹ K⁻¹",
+      "600 J kg⁻¹ K⁻¹",
+      "100 J kg⁻¹ K⁻¹"
+    ],
+    "answer": 0,
+    "explanation": "The rate must be per second: $\\frac{10}{60} = \\frac{1}{6}$ K/s, so $c = \\frac{500}{0.50 \\times \\frac{1}{6}} = 6000\\ \\mathrm{J\\,kg^{-1}\\,K^{-1}}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Calorimetry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A student explains: \"The specific heat capacity of water is 4.2 J g⁻¹ K⁻¹, which means 4.2 J raises the temperature of 1 kg of water by 1 K.\" Which correction is right?",
+    "options": [
+      "4.2 J raises 1 kg of water by 1 °C but not by 1 K",
+      "4.2 J raises 1 g of water by 1000 K",
+      "4.2 J raises 1 kg of water by 1000 K",
+      "4.2 J raises 1 g of water by 1 K; 1 kg needs 4200 J"
+    ],
+    "answer": 3,
+    "explanation": "The unit J g⁻¹ K⁻¹ refers to one gram, so 1 kg needs $1000 \\times 4.2 = 4200$ J for a 1 K rise."
+  },
+  {
+    "subject": "physics",
+    "topic": "Calorimetry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Equal masses of two metals A ($c = 400\\ \\mathrm{J\\,kg^{-1}\\,K^{-1}}$) and B ($c = 800\\ \\mathrm{J\\,kg^{-1}\\,K^{-1}}$) receive the same amount of heat. A student writes: \"$\\frac{\\Delta T_A}{\\Delta T_B} = \\frac{c_A}{c_B} = \\frac{1}{2}$.\" The correct ratio $\\Delta T_A : \\Delta T_B$ is",
+    "options": [
+      "2 : 1",
+      "1 : 2",
+      "4 : 1",
+      "1 : 1"
+    ],
+    "answer": 0,
+    "explanation": "With $Q$ and $m$ the same, $\\Delta T = \\frac{Q}{mc}$ is inversely proportional to $c$, so $\\frac{\\Delta T_A}{\\Delta T_B} = \\frac{800}{400} = 2$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Heat Transfer",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A lagged copper rod 50 cm long with cross-section 4.0 cm² ($k = 400\\ \\mathrm{W\\,m^{-1}\\,K^{-1}}$) has its ends at 100 °C and 0 °C. A student writes: \"$H = \\frac{kA\\Delta T}{L} = \\frac{400 \\times 4.0 \\times 100}{50} = 3200$ W.\" The correct rate of heat flow is",
+    "options": [
+      "0.32 W",
+      "32 W",
+      "3200 W",
+      "320 W"
+    ],
+    "answer": 1,
+    "explanation": "In SI units $A = 4.0 \\times 10^{-4}$ m² and $L = 0.50$ m, so $H = \\frac{400 \\times 4.0 \\times 10^{-4} \\times 100}{0.50} = 32$ W."
+  },
+  {
+    "subject": "physics",
+    "topic": "Heat Transfer",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two slabs of equal thickness and area, with conductivities 100 and 300 W m⁻¹ K⁻¹, are placed face to face so heat flows through one and then the other. A student writes: \"Equivalent conductivity $= \\frac{100 + 300}{2} = 200\\ \\mathrm{W\\,m^{-1}\\,K^{-1}}$.\" The correct value is",
+    "options": [
+      "150 W m⁻¹ K⁻¹",
+      "75 W m⁻¹ K⁻¹",
+      "200 W m⁻¹ K⁻¹",
+      "400 W m⁻¹ K⁻¹"
+    ],
+    "answer": 0,
+    "explanation": "In series the thermal resistances add, which for equal thicknesses gives $k = \\frac{2k_1k_2}{k_1 + k_2} = \\frac{2 \\times 100 \\times 300}{400} = 150\\ \\mathrm{W\\,m^{-1}\\,K^{-1}}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Heat Transfer",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A copper rod ($k = 400$) and a steel rod ($k = 50$, both in W m⁻¹ K⁻¹) of the same length and area are joined end to end and lagged. The free end of the copper is at 100 °C and that of the steel at 0 °C. A student writes: \"In the steady state $400(\\theta - 0) = 50(100 - \\theta)$, so the junction is at 11.1 °C.\" The correct junction temperature is about",
+    "options": [
+      "88.9 °C",
+      "80.0 °C",
+      "50.0 °C",
+      "11.1 °C"
+    ],
+    "answer": 0,
+    "explanation": "The copper spans 100 °C to $\\theta$ and the steel $\\theta$ to 0 °C: $400(100 - \\theta) = 50\\theta$, so $\\theta = \\frac{40000}{450} \\approx 88.9$ °C."
+  },
+  {
+    "subject": "physics",
+    "topic": "Heat Transfer",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A black body is heated from 27 °C to 327 °C. A student writes: \"Power $\\propto T^4$, so it rises by a factor of $\\left(\\frac{327}{27}\\right)^4 \\approx 2.2 \\times 10^{4}$.\" The correct factor is",
+    "options": [
+      "2",
+      "12",
+      "$2.2 \\times 10^{4}$",
+      "16"
+    ],
+    "answer": 3,
+    "explanation": "Stefan's law uses absolute temperature: $\\left(\\frac{600}{300}\\right)^4 = 2^4 = 16$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Heat Transfer",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Taking Wien's constant as $2.9 \\times 10^{-3}$ m K, a student finds the peak wavelength for a surface at 5800 K as \"$\\lambda_{max} = bT = 2.9 \\times 10^{-3} \\times 5800 = 16.8$ m.\" The correct peak wavelength is",
+    "options": [
+      "50 nm",
+      "500 nm",
+      "16.8 m",
+      "2000 nm"
+    ],
+    "answer": 1,
+    "explanation": "Wien's law is $\\lambda_{max}T = b$, so $\\lambda_{max} = \\frac{2.9 \\times 10^{-3}}{5800} = 5.0 \\times 10^{-7}$ m = 500 nm."
+  },
+  {
+    "subject": "physics",
+    "topic": "Heat Transfer",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A body cools from 80 °C to 60 °C in 5 minutes in a room at 20 °C. A student says: \"Equal falls in temperature take equal times, so it will cool from 60 °C to 40 °C in another 5 minutes.\" Using Newton's law of cooling with average temperatures, the correct time is about",
+    "options": [
+      "8.3 min",
+      "5.0 min",
+      "10.0 min",
+      "3.0 min"
+    ],
+    "answer": 0,
+    "explanation": "Rate of fall $\\propto$ average excess. First: $\\frac{20}{5} = k(70 - 20)$, so $k = 0.08$ per min. Then $\\frac{20}{t} = 0.08 \\times (50 - 20)$, giving $t \\approx 8.3$ min."
+  },
+  {
+    "subject": "physics",
+    "topic": "Heat Transfer",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A student writes: \"In the same room, a steel spoon feels colder than a wooden spoon because the steel is at a lower temperature.\" Which correction is right?",
+    "options": [
+      "Wood is warmer because it produces a little heat of its own",
+      "Both are at room temperature; steel conducts heat away from the hand much faster",
+      "Steel feels colder because it has a lower specific heat capacity than wood",
+      "Steel really is colder, because metals lose heat by radiation faster"
+    ],
+    "answer": 1,
+    "explanation": "Objects left in a room reach the same temperature. Steel's high thermal conductivity draws heat rapidly from the skin, which the nerves sense as cold."
+  },
+  {
+    "subject": "physics",
+    "topic": "Heat Transfer",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A black body of surface area 0.50 m² at 400 K is in surroundings at 300 K ($\\sigma = 5.67 \\times 10^{-8}\\ \\mathrm{W\\,m^{-2}\\,K^{-4}}$). A student writes: \"Net power lost $= \\sigma A(T - T_0)^4 = 5.67 \\times 10^{-8} \\times 0.50 \\times 100^4 \\approx 2.8$ W.\" The correct net power lost is about",
+    "options": [
+      "726 W",
+      "496 W",
+      "230 W",
+      "2.8 W"
+    ],
+    "answer": 1,
+    "explanation": "Net radiation is $\\sigma A(T^4 - T_0^4) = 5.67 \\times 10^{-8} \\times 0.50 \\times (2.56 - 0.81) \\times 10^{10} \\approx 496$ W."
+  },
+  {
+    "subject": "physics",
+    "topic": "Heat Transfer",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two identical lagged rods, each of thermal resistance $R$, are placed side by side between the same hot and cold reservoirs. A student says: \"Their total resistance is $2R$, so the heat current is half that through one rod.\" The correct statement is",
+    "options": [
+      "The total resistance is $R/2$, so the heat current is half that through one rod",
+      "The total resistance is $2R$, so the heat current is twice that through one rod",
+      "The total resistance is $R$, so the heat current is the same as through one rod",
+      "The total resistance is $R/2$, so the heat current is twice that through one rod"
+    ],
+    "answer": 3,
+    "explanation": "Side by side the rods are in parallel, like doubling the area: $\\frac{1}{R_{eq}} = \\frac{2}{R}$, so $R_{eq} = R/2$ and $H = \\frac{\\Delta T}{R_{eq}}$ doubles."
+  },
+  {
+    "subject": "physics",
+    "topic": "Heat Transfer",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A student writes: \"Heat from the Sun reaches the Earth mainly by convection through space.\" Which correction is right?",
+    "options": [
+      "It travels by radiation, which needs no medium",
+      "It travels by conduction through the particles of space",
+      "It travels by convection, but only in the upper atmosphere",
+      "It travels by conduction and convection together"
+    ],
+    "answer": 0,
+    "explanation": "Space is nearly a vacuum, so there is no material for conduction or convection; the energy crosses it as electromagnetic radiation."
+  },
+  {
+    "subject": "physics",
+    "topic": "Heat Transfer",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The radius of a black sphere is doubled and its absolute temperature is halved. A student writes: \"Power $\\propto rT^4$, so the new power is $2 \\times \\frac{1}{16} = \\frac{1}{8}$ of the old.\" The correct fraction is",
+    "options": [
+      "$\\frac{1}{2}$",
+      "$\\frac{1}{8}$",
+      "$\\frac{1}{16}$",
+      "$\\frac{1}{4}$"
+    ],
+    "answer": 3,
+    "explanation": "Power depends on surface area, $4\\pi r^2$, so $P \\propto r^2T^4$: $4 \\times \\frac{1}{16} = \\frac{1}{4}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Heat Transfer",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A body at 327 °C radiates most strongly at 4.83 μm. It is heated to 627 °C, and a student writes: \"$\\lambda \\propto \\frac{1}{T}$, so $\\lambda' = 4.83 \\times \\frac{327}{627} \\approx 2.52$ μm.\" The correct new peak wavelength is about",
+    "options": [
+      "3.22 μm",
+      "9.26 μm",
+      "2.52 μm",
+      "7.25 μm"
+    ],
+    "answer": 0,
+    "explanation": "Wien's law needs kelvin: $\\lambda' = 4.83 \\times \\frac{600}{900} \\approx 3.22$ μm."
+  },
+  {
+    "subject": "physics",
+    "topic": "Heat Transfer",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Both the radius and the length of a lagged metal rod are doubled, with the same temperatures at its ends. A student says: \"The area doubles and the length doubles, so the rate of heat flow is unchanged.\" The correct result is that the rate of heat flow",
+    "options": [
+      "halves",
+      "doubles",
+      "becomes four times",
+      "stays the same"
+    ],
+    "answer": 1,
+    "explanation": "Area goes as $r^2$, so it becomes four times; with the length doubled, $H = \\frac{kA\\Delta T}{L}$ becomes $\\frac{4}{2} = 2$ times."
+  },
+  {
+    "subject": "physics",
+    "topic": "Heat Transfer",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A student writes: \"At the same temperature, a good absorber of radiation is a poor emitter.\" Which correction is right?",
+    "options": [
+      "A good absorber is also a good emitter at the same temperature",
+      "A good absorber emits only at longer wavelengths",
+      "Absorbing and emitting are not related to each other",
+      "A good absorber is a good reflector"
+    ],
+    "answer": 0,
+    "explanation": "By Kirchhoff's law the ratio of emissive power to absorptivity is the same for all bodies at a given temperature, so a good absorber such as a black surface is also a good emitter."
+  },
+  {
+    "subject": "physics",
+    "topic": "Heat Transfer",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Ice grows on a pond with the air steadily below 0 °C. A layer 1 cm thick forms in 2 hours. A student says: \"Thickness grows in proportion to time, so the next 1 cm takes another 2 hours.\" Since the time to grow a thickness $x$ is proportional to $x^2$, the second centimetre actually takes",
+    "options": [
+      "8 hours",
+      "4 hours",
+      "6 hours",
+      "2 hours"
+    ],
+    "answer": 2,
+    "explanation": "Time to reach 2 cm is $2 \\times 2^2 = 8$ hours, so the second centimetre takes $8 - 2 = 6$ hours, because heat must pass through the thicker ice."
+  },
+  {
+    "subject": "physics",
+    "topic": "Heat Transfer",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A uniform lagged rod 2.0 m long has its ends at 120 °C and 20 °C. A student writes: \"Temperature gradient $= \\frac{100}{2.0} = 50$ °C/m, so the point 0.50 m from the hot end is at $20 + 50 \\times 0.50 = 45$ °C.\" The correct temperature there is",
+    "options": [
+      "70 °C",
+      "45 °C",
+      "95 °C",
+      "25 °C"
+    ],
+    "answer": 2,
+    "explanation": "Temperature falls along the rod from the hot end: $120 - 50 \\times 0.50 = 95$ °C. The student measured from the cold end."
+  },
+  {
+    "subject": "physics",
+    "topic": "Heat Transfer",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A black sphere of radius 0.10 m is at 1000 K ($\\sigma = 5.67 \\times 10^{-8}\\ \\mathrm{W\\,m^{-2}\\,K^{-4}}$). A student writes: \"$P = \\sigma AT^4$ with $A = \\pi r^2$, so $P \\approx 1.8$ kW.\" The correct power radiated is about",
+    "options": [
+      "7.1 kW",
+      "0.71 kW",
+      "1.8 kW",
+      "3.6 kW"
+    ],
+    "answer": 0,
+    "explanation": "The whole surface radiates, $A = 4\\pi r^2 = 0.126$ m², so $P = 5.67 \\times 10^{-8} \\times 0.126 \\times 10^{12} \\approx 7.1 \\times 10^{3}$ W."
+  },
+  {
+    "subject": "physics",
+    "topic": "Heat Transfer",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A student writes the unit of thermal conductivity as W m⁻² K⁻¹. Which correction is right?",
+    "options": [
+      "J m⁻¹ K⁻¹, from $k = \\frac{QL}{A\\Delta T}$",
+      "W m⁻² K⁻⁴, from Stefan's law",
+      "W m K⁻¹, from $k = \\frac{HA}{L\\Delta T}$",
+      "W m⁻¹ K⁻¹, from $k = \\frac{HL}{A\\Delta T}$"
+    ],
+    "answer": 3,
+    "explanation": "From $H = \\frac{kA\\Delta T}{L}$, $k = \\frac{HL}{A\\Delta T}$ has unit $\\frac{\\mathrm{W\\,m}}{\\mathrm{m^2\\,K}} = \\mathrm{W\\,m^{-1}\\,K^{-1}}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinetic Theory of Gases",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "To find the rms speed of oxygen molecules at 27 °C ($M = 32$ g/mol, $R = 8.31\\ \\mathrm{J\\,mol^{-1}\\,K^{-1}}$), a student writes: \"$v = \\sqrt{\\frac{3RT}{M}} = \\sqrt{\\frac{3 \\times 8.31 \\times 300}{32}} \\approx 15.3$ m/s.\" The correct rms speed is about",
+    "options": [
+      "279 m/s",
+      "15.3 m/s",
+      "395 m/s",
+      "483 m/s"
+    ],
+    "answer": 3,
+    "explanation": "The molar mass must be in kg/mol: $v = \\sqrt{\\frac{3 \\times 8.31 \\times 300}{0.032}} \\approx 483$ m/s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinetic Theory of Gases",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The rms speed of the molecules of a gas at 27 °C is $v$. A student finds it at 327 °C as \"$v' = v\\sqrt{\\frac{327}{27}} \\approx 3.48v$.\" The correct rms speed is about",
+    "options": [
+      "$2v$",
+      "$3.48v$",
+      "$1.41v$",
+      "$12.1v$"
+    ],
+    "answer": 2,
+    "explanation": "$v_{rms} \\propto \\sqrt{T}$ with $T$ in kelvin: $v' = v\\sqrt{\\frac{600}{300}} = \\sqrt{2}\\,v \\approx 1.41v$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinetic Theory of Gases",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A gas has density 1.2 kg/m³ at a pressure of $1.0 \\times 10^{5}$ Pa. A student writes: \"$P = \\rho v_{rms}^2$, so $v_{rms} = \\sqrt{\\frac{1.0 \\times 10^5}{1.2}} \\approx 289$ m/s.\" The correct rms speed is",
+    "options": [
+      "500 m/s",
+      "408 m/s",
+      "289 m/s",
+      "250 m/s"
+    ],
+    "answer": 0,
+    "explanation": "Kinetic theory gives $P = \\frac{1}{3}\\rho v_{rms}^2$, so $v_{rms} = \\sqrt{\\frac{3 \\times 1.0 \\times 10^5}{1.2}} = 500$ m/s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinetic Theory of Gases",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A student writes: \"At the same temperature, hydrogen and oxygen molecules have the same rms speed, because they have the same average kinetic energy.\" Which correction is right?",
+    "options": [
+      "Oxygen molecules have more kinetic energy, so they move faster",
+      "Hydrogen molecules have 16 times the kinetic energy of oxygen molecules",
+      "The average kinetic energies are equal, but hydrogen molecules move 4 times faster on average",
+      "The average kinetic energies are equal, but oxygen molecules move 4 times faster on average"
+    ],
+    "answer": 2,
+    "explanation": "Equal $\\frac{1}{2}mv^2$ means $v_{rms} \\propto \\frac{1}{\\sqrt{M}}$, so $\\frac{v_H}{v_O} = \\sqrt{\\frac{32}{2}} = 4$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinetic Theory of Gases",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student finds the average translational kinetic energy of one gas molecule at 300 K as \"$E = \\frac{3}{2}RT = \\frac{3}{2} \\times 8.31 \\times 300 \\approx 3740$ J.\" The correct value, with $k = 1.38 \\times 10^{-23}$ J/K, is about",
+    "options": [
+      "$6.2 \\times 10^{-23}$ J",
+      "3740 J",
+      "$6.2 \\times 10^{-21}$ J",
+      "$4.1 \\times 10^{-21}$ J"
+    ],
+    "answer": 2,
+    "explanation": "For one molecule Boltzmann's constant replaces $R$: $E = \\frac{3}{2}kT = 1.5 \\times 1.38 \\times 10^{-23} \\times 300 \\approx 6.2 \\times 10^{-21}$ J. The student's figure is the energy of a mole."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinetic Theory of Gases",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A gas occupies 0.010 m³ at $2.0 \\times 10^{5}$ Pa and 27 °C. A student writes: \"$n = \\frac{PV}{RT} = \\frac{2.0 \\times 10^5 \\times 0.010}{8.31 \\times 27} \\approx 8.9$ mol.\" The correct amount is about",
+    "options": [
+      "80 mol",
+      "0.080 mol",
+      "0.80 mol",
+      "8.9 mol"
+    ],
+    "answer": 2,
+    "explanation": "The gas equation needs absolute temperature: $n = \\frac{2000}{8.31 \\times 300} \\approx 0.80$ mol."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinetic Theory of Gases",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A gas cylinder holds gas at 15 atm and 27 °C. Half of the gas leaks out and the temperature falls to 7 °C. A student writes: \"$P_2 = 15 \\times \\frac{1}{2} \\times \\frac{7}{27} \\approx 1.9$ atm.\" The correct pressure is",
+    "options": [
+      "8.0 atm",
+      "7.0 atm",
+      "1.9 atm",
+      "14.0 atm"
+    ],
+    "answer": 1,
+    "explanation": "At fixed volume $P \\propto nT$ with $T$ in kelvin: $P_2 = 15 \\times \\frac{1}{2} \\times \\frac{280}{300} = 7.0$ atm."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinetic Theory of Gases",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student writes: \"A diatomic molecule at room temperature has 6 degrees of freedom, 3 translational and 3 rotational, so its molar heat capacity at constant volume is $3R$.\" The correct value of $C_v$ is",
+    "options": [
+      "$\\frac{3}{2}R$",
+      "$\\frac{7}{2}R$",
+      "$3R$",
+      "$\\frac{5}{2}R$"
+    ],
+    "answer": 3,
+    "explanation": "Rotation about the axis joining the atoms does not count, so there are 2 rotational and 5 degrees of freedom in all: $C_v = \\frac{5}{2}R$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinetic Theory of Gases",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "One mole of a monatomic gas is mixed with one mole of a diatomic gas. A student writes: \"$\\gamma_{mix} = \\frac{1}{2}\\left(\\frac{5}{3} + \\frac{7}{5}\\right) \\approx 1.53$.\" The correct value of $\\gamma$ for the mixture is",
+    "options": [
+      "1.50",
+      "1.40",
+      "1.67",
+      "1.53"
+    ],
+    "answer": 0,
+    "explanation": "Heat capacities average, not $\\gamma$: $C_v = \\frac{1}{2}\\left(\\frac{3}{2} + \\frac{5}{2}\\right)R = 2R$ and $C_p = 3R$, so $\\gamma = 1.50$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinetic Theory of Gases",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A student writes: \"If the pressure of a gas is doubled at constant temperature, its mean free path doubles.\" Which correction is right?",
+    "options": [
+      "The mean free path stays the same, because the temperature is constant",
+      "The mean free path becomes four times as long",
+      "The mean free path halves, because the molecules are packed twice as closely",
+      "The mean free path becomes one quarter as long"
+    ],
+    "answer": 2,
+    "explanation": "Mean free path $\\lambda \\propto \\frac{1}{n}$, and at constant temperature doubling $P$ doubles the number density $n$, so $\\lambda$ halves."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinetic Theory of Gases",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "An air bubble rises from the bottom of a lake 20.6 m deep to the surface at constant temperature. Atmospheric pressure equals 10.3 m of water. A student says: \"The pressure at the bottom is $\\frac{20.6}{10.3} = 2$ atm and at the top 1 atm, so the bubble's volume doubles.\" The correct result is that its volume",
+    "options": [
+      "becomes 1.5 times",
+      "doubles",
+      "triples",
+      "becomes 4 times"
+    ],
+    "answer": 2,
+    "explanation": "The atmosphere also presses on the lake, so the pressure at the bottom is $1 + 2 = 3$ atm. By Boyle's law the volume becomes 3 times."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinetic Theory of Gases",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A student writes: \"For an ideal gas at constant volume, pressure is proportional to its Celsius temperature.\" Which correction is right?",
+    "options": [
+      "Pressure is inversely proportional to the Celsius temperature",
+      "Pressure is proportional to the absolute (kelvin) temperature",
+      "Pressure does not depend on temperature at constant volume",
+      "Pressure is proportional to the Fahrenheit temperature"
+    ],
+    "answer": 1,
+    "explanation": "Pressure is proportional to the mean molecular kinetic energy, which is proportional to $T$ in kelvin; at 0 °C the pressure is not zero."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinetic Theory of Gases",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A student finds the temperature at which hydrogen molecules have the same rms speed as oxygen molecules at 47 °C: \"$\\frac{T_H}{2} = \\frac{T_O}{32}$, so $T_H = 47 \\times \\frac{2}{32} \\approx 2.9$ °C.\" The correct temperature is",
+    "options": [
+      "5120 K",
+      "2.9 °C",
+      "20 K",
+      "752 °C"
+    ],
+    "answer": 2,
+    "explanation": "The relation holds for kelvin temperatures: $T_H = 320 \\times \\frac{2}{32} = 20$ K, about −253 °C."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinetic Theory of Gases",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student writes the three characteristic molecular speeds of a gas in decreasing order as $v_{rms} : v_{av} : v_{mp} = \\sqrt{3} : \\sqrt{2} : \\sqrt{\\frac{8}{\\pi}}$. The correct ratio is",
+    "options": [
+      "$\\sqrt{3} : \\sqrt{\\frac{8}{\\pi}} : \\sqrt{2}$",
+      "$\\sqrt{3} : \\sqrt{2} : \\sqrt{\\frac{8}{\\pi}}$",
+      "$\\sqrt{2} : \\sqrt{\\frac{8}{\\pi}} : \\sqrt{3}$",
+      "$\\sqrt{\\frac{8}{\\pi}} : \\sqrt{3} : \\sqrt{2}$"
+    ],
+    "answer": 0,
+    "explanation": "$v_{rms} = \\sqrt{\\frac{3RT}{M}}$, $v_{av} = \\sqrt{\\frac{8RT}{\\pi M}}$ and $v_{mp} = \\sqrt{\\frac{2RT}{M}}$; since $\\frac{8}{\\pi} \\approx 2.55$ lies between 2 and 3, the average speed sits in the middle."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinetic Theory of Gases",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "To find the internal energy of 2.0 mol of helium at 300 K, a student writes: \"$U = \\frac{5}{2}nRT = \\frac{5}{2} \\times 2.0 \\times 8.31 \\times 300 \\approx 12500$ J.\" The correct internal energy is about",
+    "options": [
+      "12500 J",
+      "3740 J",
+      "7480 J",
+      "2490 J"
+    ],
+    "answer": 2,
+    "explanation": "Helium is monatomic with only 3 translational degrees of freedom: $U = \\frac{3}{2}nRT = 1.5 \\times 2.0 \\times 8.31 \\times 300 \\approx 7480$ J."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinetic Theory of Gases",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A gas of volume 300 cm³ at 1.0 atm is compressed at constant temperature to 2.5 atm. A student writes: \"$V_2 = V_1 \\times \\frac{P_2}{P_1} = 750$ cm³.\" The correct volume is",
+    "options": [
+      "120 cm³",
+      "300 cm³",
+      "750 cm³",
+      "180 cm³"
+    ],
+    "answer": 0,
+    "explanation": "Boyle's law, $P_1V_1 = P_2V_2$, gives $V_2 = 300 \\times \\frac{1.0}{2.5} = 120$ cm³: the volume falls as the pressure rises."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinetic Theory of Gases",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The translational kinetic energy per unit volume of an ideal gas is $1.5 \\times 10^{5}\\ \\mathrm{J\\,m^{-3}}$. A student writes: \"$P = \\frac{3}{2}E = 2.25 \\times 10^{5}$ Pa.\" The correct pressure is",
+    "options": [
+      "$1.0 \\times 10^{5}$ Pa",
+      "$0.5 \\times 10^{5}$ Pa",
+      "$3.0 \\times 10^{5}$ Pa",
+      "$2.25 \\times 10^{5}$ Pa"
+    ],
+    "answer": 0,
+    "explanation": "From $P = \\frac{1}{3}\\rho v^2$ and $E = \\frac{1}{2}\\rho v^2$, $P = \\frac{2}{3}E = \\frac{2}{3} \\times 1.5 \\times 10^{5} = 1.0 \\times 10^{5}$ Pa."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinetic Theory of Gases",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Nitrogen has density 1.25 kg/m³ at 0 °C and 1 atm. A student finds its density at 273 °C and 2 atm as \"$\\rho \\propto PT$, so $\\rho = 1.25 \\times 2 \\times 2 = 5.0$ kg/m³.\" The correct density is",
+    "options": [
+      "0.625 kg/m³",
+      "2.5 kg/m³",
+      "1.25 kg/m³",
+      "5.0 kg/m³"
+    ],
+    "answer": 2,
+    "explanation": "From $PV = nRT$, $\\rho = \\frac{PM}{RT} \\propto \\frac{P}{T}$. Pressure doubles and absolute temperature doubles (273 K to 546 K), so $\\rho$ stays 1.25 kg/m³."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermodynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A gas absorbs 500 J of heat and does 200 J of work on its surroundings. A student writes: \"$\\Delta U = Q + W = 500 + 200 = 700$ J.\" The correct change in internal energy is",
+    "options": [
+      "300 J",
+      "−700 J",
+      "700 J",
+      "−300 J"
+    ],
+    "answer": 0,
+    "explanation": "With $W$ the work done by the gas, the first law is $\\Delta U = Q - W = 500 - 200 = 300$ J."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermodynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "2.0 mol of an ideal gas expands isothermally at 300 K from 10 L to 20 L. A student writes: \"$W = nRT\\ln\\frac{V_1}{V_2} \\approx -3456$ J, so the gas does negative work.\" The correct work done by the gas is about",
+    "options": [
+      "+4986 J",
+      "+1501 J",
+      "−3456 J",
+      "+3456 J"
+    ],
+    "answer": 3,
+    "explanation": "Work done by the gas is $nRT\\ln\\frac{V_2}{V_1} = 2.0 \\times 8.31 \\times 300 \\times \\ln 2 \\approx +3456$ J; an expanding gas does positive work."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermodynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A monatomic ideal gas at 300 K is compressed adiabatically to one-eighth of its volume. A student writes: \"$TV^{\\gamma - 1}$ is constant, so $T_2 = 300 \\times 8^{\\gamma} = 300 \\times 8^{5/3} = 9600$ K.\" The correct final temperature is",
+    "options": [
+      "9600 K",
+      "1200 K",
+      "2400 K",
+      "600 K"
+    ],
+    "answer": 1,
+    "explanation": "The exponent is $\\gamma - 1 = \\frac{2}{3}$, not $\\gamma$: $T_2 = 300 \\times 8^{2/3} = 300 \\times 4 = 1200$ K."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermodynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A Carnot engine works between 227 °C and 27 °C. A student writes: \"$\\eta = 1 - \\frac{27}{227} \\approx 88\\%$.\" The correct efficiency is",
+    "options": [
+      "88%",
+      "12%",
+      "60%",
+      "40%"
+    ],
+    "answer": 3,
+    "explanation": "Kelvin temperatures are needed: $\\eta = 1 - \\frac{300}{500} = 0.40$, or 40%."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermodynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A Carnot refrigerator keeps its inside at −3 °C in a room at 27 °C. A student writes: \"$\\text{COP} = \\frac{T_{hot}}{T_{hot} - T_{cold}} = \\frac{300}{30} = 10$.\" The correct coefficient of performance is",
+    "options": [
+      "10",
+      "9",
+      "0.9",
+      "0.1"
+    ],
+    "answer": 1,
+    "explanation": "A refrigerator's useful output is heat taken from the cold side: $\\text{COP} = \\frac{T_{cold}}{T_{hot} - T_{cold}} = \\frac{270}{30} = 9$. The student's formula is for a heat pump."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermodynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A gas at a constant pressure of $2.0 \\times 10^{5}$ Pa expands from 3.0 L to 5.0 L. A student writes: \"$W = P\\Delta V = 2.0 \\times 10^{5} \\times 2.0 = 4.0 \\times 10^{5}$ J.\" The correct work done by the gas is",
+    "options": [
+      "400 J",
+      "40 J",
+      "$4.0 \\times 10^{5}$ J",
+      "1000 J"
+    ],
+    "answer": 0,
+    "explanation": "The volume change must be in m³: $2.0\\ \\mathrm{L} = 2.0 \\times 10^{-3}\\ \\mathrm{m^3}$, so $W = 2.0 \\times 10^{5} \\times 2.0 \\times 10^{-3} = 400$ J."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermodynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student writes: \"Since $C_p - C_v = R$, for 1 g of oxygen gas $C_p - C_v = 8.31$ J/K.\" Taking $M = 32$ g/mol, the correct value for 1 g of oxygen is about",
+    "options": [
+      "266 J/K",
+      "0.52 J/K",
+      "8.31 J/K",
+      "0.26 J/K"
+    ],
+    "answer": 3,
+    "explanation": "$C_p - C_v = R$ holds for one mole; 1 g is $\\frac{1}{32}$ mol, so the difference is $\\frac{8.31}{32} \\approx 0.26$ J/K."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermodynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A student writes: \"In an isothermal expansion of an ideal gas no heat is exchanged, because the temperature does not change.\" Which correction is right?",
+    "options": [
+      "No heat is exchanged, but the internal energy falls by the work done",
+      "The internal energy stays the same, so the gas absorbs heat equal to the work it does",
+      "The gas absorbs heat, and all of it raises its internal energy",
+      "The gas gives out heat equal to the work it does"
+    ],
+    "answer": 1,
+    "explanation": "For an ideal gas $U$ depends only on $T$, so $\\Delta U = 0$ and the first law gives $Q = W$: the gas takes in heat equal to the work it does."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermodynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A diatomic ideal gas ($\\gamma = 1.4$) at 1.0 atm is compressed adiabatically to half its volume. A student writes: \"$PV$ is constant, so the final pressure is 2.0 atm.\" The correct final pressure is about",
+    "options": [
+      "2.0 atm",
+      "1.3 atm",
+      "2.6 atm",
+      "3.2 atm"
+    ],
+    "answer": 2,
+    "explanation": "For an adiabatic change $PV^{\\gamma}$ is constant: $P_2 = 1.0 \\times 2^{1.4} \\approx 2.64$ atm. $PV$ constant holds only for an isothermal change."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermodynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "2.0 mol of a monatomic ideal gas is heated by 50 K in a sealed rigid container. A student writes: \"$Q = nC_p\\Delta T = 2.0 \\times \\frac{5}{2}R \\times 50 \\approx 2078$ J.\" The correct heat supplied is about",
+    "options": [
+      "1247 J",
+      "2078 J",
+      "2909 J",
+      "831 J"
+    ],
+    "answer": 0,
+    "explanation": "At constant volume $C_v = \\frac{3}{2}R$ applies: $Q = 2.0 \\times 1.5 \\times 8.31 \\times 50 \\approx 1247$ J."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermodynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A student writes: \"If all friction were removed, a heat engine could turn all the heat it absorbs into work.\" Which correction is right?",
+    "options": [
+      "The first law forbids any engine from doing work",
+      "Even an ideal engine must reject some heat to a colder sink, by the second law",
+      "An engine can reach 100% only if its sink is hotter than its source",
+      "Removing friction makes the efficiency exactly 100%, by the first law"
+    ],
+    "answer": 1,
+    "explanation": "The second law (Kelvin–Planck statement) forbids a cyclic engine that turns heat wholly into work; even a frictionless Carnot engine has $\\eta = 1 - \\frac{T_C}{T_H} < 1$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermodynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A gas is taken once clockwise round a rectangle on a P–V diagram, with pressure between $1.0 \\times 10^{5}$ and $3.0 \\times 10^{5}$ Pa and volume between 1.0 L and 4.0 L. A student writes: \"Net work $= P_{max}\\Delta V = 3.0 \\times 10^{5} \\times 3.0 \\times 10^{-3} = 900$ J.\" The correct net work done by the gas is",
+    "options": [
+      "900 J",
+      "600 J",
+      "300 J",
+      "1200 J"
+    ],
+    "answer": 1,
+    "explanation": "Net work in a cycle is the enclosed area: $\\Delta P \\times \\Delta V = 2.0 \\times 10^{5} \\times 3.0 \\times 10^{-3} = 600$ J. The student found the area under the top side only."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermodynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A heat engine absorbs 1200 J and rejects 900 J in each cycle. A student writes: \"$\\eta = \\frac{900}{1200} = 75\\%$.\" The correct efficiency is",
+    "options": [
+      "75%",
+      "25%",
+      "43%",
+      "33%"
+    ],
+    "answer": 1,
+    "explanation": "Efficiency is work out over heat in: $\\eta = \\frac{1200 - 900}{1200} = 0.25$, or 25%."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermodynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In an adiabatic expansion of a gas with $\\gamma = 1.4$, $P_1V_1 = 600$ J and $P_2V_2 = 400$ J. A student writes: \"$W = \\frac{P_1V_1 - P_2V_2}{\\gamma + 1} = \\frac{200}{2.4} \\approx 83$ J.\" The correct work done by the gas is",
+    "options": [
+      "500 J",
+      "280 J",
+      "83 J",
+      "143 J"
+    ],
+    "answer": 0,
+    "explanation": "The adiabatic work is $W = \\frac{P_1V_1 - P_2V_2}{\\gamma - 1} = \\frac{200}{0.4} = 500$ J."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermodynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "An ideal gas in one half of an insulated rigid box rushes into the empty other half when a partition breaks. A student writes: \"The gas does work as it expands, so it cools.\" Which correction is right?",
+    "options": [
+      "The gas does work equal to $P\\Delta V$ with $P$ the starting pressure",
+      "The gas does no work but loses heat to the walls, so it cools",
+      "No work is done against a vacuum and no heat enters, so the temperature stays the same",
+      "The gas does work, so it heats up"
+    ],
+    "answer": 2,
+    "explanation": "In free expansion $W = 0$ and $Q = 0$, so $\\Delta U = 0$; for an ideal gas this means the temperature is unchanged."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermodynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A Carnot engine with its sink at 300 K has efficiency 40%. To raise the efficiency to 50% by heating the source only, a student says: \"Efficiency goes up by a quarter, so raise the 500 K source by a quarter, by 125 K.\" The source must actually be raised by",
+    "options": [
+      "125 K",
+      "50 K",
+      "100 K",
+      "200 K"
+    ],
+    "answer": 2,
+    "explanation": "At 40%, $T_H = \\frac{300}{0.60} = 500$ K; at 50%, $T_H = \\frac{300}{0.50} = 600$ K. The source must rise by 100 K."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermodynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "700 J of heat is supplied to a diatomic ideal gas at constant pressure. A student writes: \"The fraction $\\frac{C_v}{C_p} = \\frac{5}{7}$ of the heat is used as work, so the gas does 500 J of work.\" The correct work done by the gas is",
+    "options": [
+      "200 J",
+      "100 J",
+      "280 J",
+      "500 J"
+    ],
+    "answer": 0,
+    "explanation": "At constant pressure $\\frac{5}{7}$ of the heat raises the internal energy and $\\frac{R}{C_p} = \\frac{2}{7}$ goes into work: $\\frac{2}{7} \\times 700 = 200$ J."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermodynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A Carnot heat pump delivers 3000 J of heat into a room at 27 °C, taking heat from outdoors at 7 °C. A student writes: \"Work needed $= Q_H \\times \\frac{T_C}{T_H} = 3000 \\times \\frac{280}{300} = 2800$ J.\" The correct work needed is",
+    "options": [
+      "200 J",
+      "2800 J",
+      "214 J",
+      "2000 J"
+    ],
+    "answer": 0,
+    "explanation": "$W = Q_H\\left(1 - \\frac{T_C}{T_H}\\right) = 3000 \\times \\frac{20}{300} = 200$ J; the 2800 J is the heat drawn from outdoors."
+  }
+]

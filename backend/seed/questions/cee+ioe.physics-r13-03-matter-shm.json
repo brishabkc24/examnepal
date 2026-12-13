@@ -1,0 +1,1442 @@
+[
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In a simple pendulum experiment a student plots $T^2$ on the y-axis against the length $l$ on the x-axis and gets a straight line through the origin with a slope of 4.0 $\\mathrm{s^2\\,m^{-1}}$. The value of $g$ given by these readings is about",
+    "options": [
+      "158 $\\mathrm{m\\,s^{-2}}$",
+      "1.57 $\\mathrm{m\\,s^{-2}}$",
+      "0.10 $\\mathrm{m\\,s^{-2}}$",
+      "9.87 $\\mathrm{m\\,s^{-2}}$"
+    ],
+    "answer": 3,
+    "explanation": "Since $T^2 = \\frac{4\\pi^2}{g}l$, the slope is $\\frac{4\\pi^2}{g}$, so $g = \\frac{4\\pi^2}{4.0} = \\pi^2 \\approx 9.87\\ \\mathrm{m\\,s^{-2}}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A student measures the period $T$ of a simple pendulum for several lengths $l$ and wants a straight-line graph through the origin. She should plot",
+    "options": [
+      "$T$ against $l^2$",
+      "$T^2$ against $l$",
+      "$T$ against $l$",
+      "$T$ against $\\frac{1}{l}$"
+    ],
+    "answer": 1,
+    "explanation": "$T = 2\\pi\\sqrt{\\frac{l}{g}}$ gives $T^2 = \\frac{4\\pi^2}{g}l$, so $T^2$ is directly proportional to $l$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A pendulum of length 80.0 cm takes 36.0 s to make 20 complete oscillations. The value of $g$ worked out from these readings is about",
+    "options": [
+      "9.75 $\\mathrm{m\\,s^{-2}}$",
+      "2.44 $\\mathrm{m\\,s^{-2}}$",
+      "1.55 $\\mathrm{m\\,s^{-2}}$",
+      "39.0 $\\mathrm{m\\,s^{-2}}$"
+    ],
+    "answer": 0,
+    "explanation": "$T = \\frac{36.0}{20} = 1.80$ s, so $g = \\frac{4\\pi^2 l}{T^2} = \\frac{39.48 \\times 0.800}{3.24} \\approx 9.75\\ \\mathrm{m\\,s^{-2}}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In a pendulum experiment the time for 20 oscillations is measured instead of the time for a single oscillation mainly because",
+    "options": [
+      "the amplitude of the swings becomes larger with time",
+      "the period becomes longer when the pendulum swings many times",
+      "a single oscillation is not simple harmonic",
+      "the error caused by starting and stopping the watch is shared over many swings, so the percentage error in the period is smaller"
+    ],
+    "answer": 3,
+    "explanation": "The reaction-time error of roughly a fraction of a second is the same whether one or twenty swings are timed, so dividing by 20 makes its share of the period twenty times smaller."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Different masses $m$ are hung on a spring and the period $T$ of vertical oscillation is measured. A graph of $T^2$ against $m$ is a straight line of slope 0.16 $\\mathrm{s^2\\,kg^{-1}}$. The spring constant is about",
+    "options": [
+      "247 N/m",
+      "6.3 N/m",
+      "39 N/m",
+      "62 N/m"
+    ],
+    "answer": 0,
+    "explanation": "$T^2 = \\frac{4\\pi^2}{k}m$, so the slope is $\\frac{4\\pi^2}{k}$ and $k = \\frac{39.48}{0.16} \\approx 247$ N/m."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In a spring-mass experiment the graph of $T^2$ against the hung mass $m$ is a straight line, but when extended backwards it cuts the mass axis at $m = -0.020$ kg instead of passing through the origin. The most likely explanation is that",
+    "options": [
+      "the spring itself has mass, of which about a third takes part in the motion, so the spring's mass is about 0.060 kg",
+      "the stopwatch has a zero error of 0.020 s",
+      "the spring has been stretched beyond its elastic limit",
+      "the spring's mass is about $\\frac{0.020}{3} \\approx 0.0067$ kg"
+    ],
+    "answer": 0,
+    "explanation": "With the spring's mass included, $T^2 = \\frac{4\\pi^2}{k}(m + \\frac{m_s}{3})$, which is zero at $m = -\\frac{m_s}{3}$. So $\\frac{m_s}{3} = 0.020$ kg and $m_s \\approx 0.060$ kg."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A student measures the length of a pendulum from the point of suspension to the top of the bob. His graph of $T^2$ against this length is a straight line that cuts the length axis at $-1.5$ cm. This shows that",
+    "options": [
+      "the stopwatch was started 1.5 s late",
+      "the diameter of the bob is 1.5 cm, and the slope gives the correct value of $g$",
+      "the radius of the bob is 1.5 cm, and the slope gives a value of $g$ that is too small",
+      "the radius of the bob is 1.5 cm, and the slope still gives the correct value of $g$"
+    ],
+    "answer": 3,
+    "explanation": "The true length is the measured length plus the radius $r$, so $T^2 = \\frac{4\\pi^2}{g}(l + r)$ is zero at $l = -r$; the slope $\\frac{4\\pi^2}{g}$ is unchanged, so $r = 1.5$ cm and $g$ is still correct."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A stopwatch that can be read to 0.2 s shows that 50 oscillations of a pendulum take 90.0 s. The uncertainty in the period found from this reading is",
+    "options": [
+      "0.1 s",
+      "0.004 s",
+      "0.008 s",
+      "0.2 s"
+    ],
+    "answer": 1,
+    "explanation": "The period is $\\frac{90.0}{50} = 1.80$ s, and its uncertainty is $\\frac{0.2}{50} = 0.004$ s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In finding $g$ with a simple pendulum, the length is $100.0 \\pm 0.1$ cm and the time for 40 oscillations is $80.0 \\pm 0.2$ s. The percentage uncertainty in $g = \\frac{4\\pi^2 l}{T^2}$ is",
+    "options": [
+      "0.6%",
+      "0.85%",
+      "0.4%",
+      "0.35%"
+    ],
+    "answer": 0,
+    "explanation": "The length is uncertain by 0.1% and the time by $\\frac{0.2}{80.0} = 0.25$%; since $g \\propto \\frac{l}{T^2}$, the error is $0.1 + 2 \\times 0.25 = 0.6$%."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For a simple pendulum, a graph of the period $T$ (y-axis) against the length $l$ (x-axis) is",
+    "options": [
+      "a horizontal straight line",
+      "a curve through the origin that rises less and less steeply as $l$ grows",
+      "a straight line through the origin",
+      "a curve through the origin that rises more and more steeply as $l$ grows"
+    ],
+    "answer": 1,
+    "explanation": "$T \\propto \\sqrt{l}$, so the graph is half of a parabola lying on its side: it rises quickly at first and then bends towards the length axis."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Readings of the period $T$ and length $l$ of a simple pendulum are used to plot $\\log T$ against $\\log l$. The graph is a straight line whose slope is",
+    "options": [
+      "0.5",
+      "$\\frac{2\\pi}{\\sqrt{g}}$",
+      "2",
+      "1"
+    ],
+    "answer": 0,
+    "explanation": "$T = \\frac{2\\pi}{\\sqrt{g}}l^{1/2}$ gives $\\log T = \\frac{1}{2}\\log l + \\log\\frac{2\\pi}{\\sqrt{g}}$, a straight line of slope $\\frac{1}{2}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A block hung on a spring oscillates with a period of 0.40 s when its mass is 0.10 kg and 0.80 s when its mass is 0.40 kg. These readings show that",
+    "options": [
+      "$T \\propto m^2$, and the spring constant is about 6.2 N/m",
+      "$T \\propto \\sqrt{m}$, and the spring constant is about 2.5 N/m",
+      "$T \\propto m$, and the spring constant is about 25 N/m",
+      "$T \\propto \\sqrt{m}$, and the spring constant is about 25 N/m"
+    ],
+    "answer": 3,
+    "explanation": "Making the mass four times larger doubles the period, so $T \\propto \\sqrt{m}$. Then $k = \\frac{4\\pi^2 m}{T^2} = \\frac{39.48 \\times 0.10}{0.16} \\approx 25$ N/m."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The amplitude of a damped pendulum is noted as 10 cm at the start, 5 cm after 20 s and 2.5 cm after 40 s. If the same pattern continues, the amplitude after 60 s will be",
+    "options": [
+      "1.25 cm",
+      "0.625 cm",
+      "1.67 cm",
+      "0 cm"
+    ],
+    "answer": 0,
+    "explanation": "The amplitude halves every 20 s (an exponential decay), so after another 20 s it becomes half of 2.5 cm, which is 1.25 cm."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The amplitude $A$ of a lightly damped oscillator is measured at regular times $t$. To get a straight line, one should plot",
+    "options": [
+      "$\\ln A$ against $t$, which gives a line of negative slope",
+      "$A$ against $\\frac{1}{t}$, which gives a line through the origin",
+      "$A$ against $t$, which gives a line of negative slope",
+      "$A^2$ against $t$, which gives a line of positive slope"
+    ],
+    "answer": 0,
+    "explanation": "For light damping $A = A_0e^{-bt}$, so $\\ln A = \\ln A_0 - bt$, a straight line with slope $-b$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Several pendulums of different lengths hang from a common horizontal string, along with a heavy driver pendulum. When the driver is set swinging, the pendulum that swings with the largest amplitude is the one",
+    "options": [
+      "that is longest",
+      "that is shortest",
+      "that is nearest to the point where the string is fixed",
+      "whose length is equal to the length of the driver"
+    ],
+    "answer": 3,
+    "explanation": "The pendulum with the same length has the same natural frequency as the driver, so it is in resonance and absorbs the most energy."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A displacement–time graph of an oscillating body is a sine curve with peaks of 3 cm. The curve crosses zero going upward at $t = 0$, crosses zero going downward at $t = 0.5$ s and crosses zero going upward again at $t = 1.0$ s. The greatest speed of the body is about",
+    "options": [
+      "0.38 m/s",
+      "0.094 m/s",
+      "0.030 m/s",
+      "0.19 m/s"
+    ],
+    "answer": 3,
+    "explanation": "One full cycle takes 1.0 s, so $\\omega = 2\\pi$ rad/s and $v_{max} = A\\omega = 0.03 \\times 2\\pi \\approx 0.19$ m/s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "An energy graph for a block oscillating on a spring shows the potential energy against displacement as a parabola that meets the horizontal total-energy line of 0.32 J at displacements of $\\pm 4.0$ cm. The spring constant is",
+    "options": [
+      "8.0 N/m",
+      "400 N/m",
+      "16 N/m",
+      "200 N/m"
+    ],
+    "answer": 1,
+    "explanation": "At the ends of the swing all the energy is potential: $\\frac{1}{2}kA^2 = 0.32$ J, so $k = \\frac{2 \\times 0.32}{0.040^2} = 400$ N/m."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Data from a motion sensor give a graph of acceleration against displacement for an oscillating trolley: a straight line through the origin with a slope of $-16\\ \\mathrm{s^{-2}}$. The period of the trolley is about",
+    "options": [
+      "0.39 s",
+      "0.25 s",
+      "1.57 s",
+      "4.0 s"
+    ],
+    "answer": 2,
+    "explanation": "$a = -\\omega^2x$, so $\\omega^2 = 16$, $\\omega = 4$ rad/s and $T = \\frac{2\\pi}{4} \\approx 1.57$ s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A pendulum of length 0.25 m has a period of 1.00 s, and when the length is made 1.00 m the period is 2.00 s. These two readings suggest that",
+    "options": [
+      "$T \\propto l$, and $g$ is about 9.87 $\\mathrm{m\\,s^{-2}}$",
+      "$T \\propto \\sqrt{l}$, and $g$ is about 9.87 $\\mathrm{m\\,s^{-2}}$",
+      "$T \\propto l^2$, and $g$ is about 39.5 $\\mathrm{m\\,s^{-2}}$",
+      "$T \\propto \\sqrt{l}$, and $g$ is about 2.47 $\\mathrm{m\\,s^{-2}}$"
+    ],
+    "answer": 1,
+    "explanation": "Four times the length gives twice the period, so $T \\propto \\sqrt{l}$; and $g = \\frac{4\\pi^2 l}{T^2} = \\frac{39.48 \\times 0.25}{1.00^2} \\approx 9.87\\ \\mathrm{m\\,s^{-2}}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student lets a simple pendulum swing through an angle of about 40° on each side while timing it, and uses $T = 2\\pi\\sqrt{\\frac{l}{g}}$ to find $g$. Compared with the true value, the value of $g$ she gets is",
+    "options": [
+      "too large, because the true period at large amplitude is shorter than the formula gives",
+      "too small, because the true period at large amplitude is longer than the small-angle formula gives",
+      "too large, because air resistance is less at large amplitude",
+      "correct, because the period does not depend on the amplitude"
+    ],
+    "answer": 1,
+    "explanation": "The formula holds only for small swings; at 40° the period is longer, and since $g = \\frac{4\\pi^2 l}{T^2}$, a longer $T$ gives a smaller $g$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "When timing the oscillations of a pendulum, it is best to start and stop the watch as the bob passes",
+    "options": [
+      "any point, because the choice makes no difference to the error",
+      "a point halfway between the lowest point and one end",
+      "one end of its swing, because it is momentarily at rest there",
+      "the lowest point of its swing, because it moves fastest there and the instant of passing is sharp"
+    ],
+    "answer": 3,
+    "explanation": "At the lowest point the bob is moving fastest, so the moment it passes a fixed mark is judged much more precisely than at the ends, where it lingers."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "An energy sensor shows that the kinetic energy of an oscillating block on a spring reaches its greatest value once every 0.3 s. The period of oscillation of the block is",
+    "options": [
+      "0.6 s",
+      "0.15 s",
+      "1.2 s",
+      "0.3 s"
+    ],
+    "answer": 0,
+    "explanation": "The kinetic energy is greatest each time the block passes the mean position, which happens twice in each cycle, so the period is $2 \\times 0.3 = 0.6$ s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The slope of a graph of $T^2$ (in $\\mathrm{s^2}$) against pendulum length $l$ (in m) has the unit",
+    "options": [
+      "$\\mathrm{m\\,s^{-2}}$, and it equals $g$",
+      "$\\mathrm{s^2\\,m^{-1}}$, and it equals $\\frac{4\\pi^2}{g}$",
+      "$\\mathrm{s^2\\,m^{-1}}$, and it equals $\\frac{g}{4\\pi^2}$",
+      "$\\mathrm{m\\,s^{-2}}$, and it equals $\\frac{4\\pi^2}{g}$"
+    ],
+    "answer": 1,
+    "explanation": "Slope = $\\frac{\\Delta T^2}{\\Delta l}$, so its unit is $\\mathrm{s^2\\,m^{-1}}$, and from $T^2 = \\frac{4\\pi^2}{g}l$ it equals $\\frac{4\\pi^2}{g}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student finds a pendulum length of 0.950 m and a period of 1.96 s. Her calculator shows $g = 9.762\\,6$ $\\mathrm{m\\,s^{-2}}$. She should report the result as",
+    "options": [
+      "9.7626 $\\mathrm{m\\,s^{-2}}$",
+      "9.76 $\\mathrm{m\\,s^{-2}}$",
+      "9.8 $\\mathrm{m\\,s^{-2}}$",
+      "10 $\\mathrm{m\\,s^{-2}}$"
+    ],
+    "answer": 1,
+    "explanation": "Both measured quantities have three significant figures, so the result should also be given to three: 9.76 m/s²."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A 0.2 kg block hung on either of two identical springs oscillates with a period of 0.50 s. When the two springs are joined end to end and the same block is hung from them, the period is about",
+    "options": [
+      "0.35 s",
+      "1.0 s",
+      "0.71 s",
+      "0.25 s"
+    ],
+    "answer": 2,
+    "explanation": "In series the spring constant becomes $\\frac{k}{2}$, and $T \\propto \\frac{1}{\\sqrt{k}}$, so $T = 0.50 \\times \\sqrt{2} \\approx 0.71$ s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In a pendulum experiment the length $l$ is plotted on the y-axis against $T^2$ on the x-axis. The graph is a straight line through the origin with a slope of 0.25 $\\mathrm{m\\,s^{-2}}$. The value of $g$ is about",
+    "options": [
+      "9.87 $\\mathrm{m\\,s^{-2}}$",
+      "0.0063 $\\mathrm{m\\,s^{-2}}$",
+      "158 $\\mathrm{m\\,s^{-2}}$",
+      "1.57 $\\mathrm{m\\,s^{-2}}$"
+    ],
+    "answer": 0,
+    "explanation": "Here $l = \\frac{g}{4\\pi^2}T^2$, so the slope is $\\frac{g}{4\\pi^2}$ and $g = 0.25 \\times 4\\pi^2 \\approx 9.87\\ \\mathrm{m\\,s^{-2}}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "When a load is hung on a light spring, the spring stretches by 4.9 cm and comes to rest. If the load is pulled down slightly and released, it will oscillate with a period of about (take $g = 9.8\\ \\mathrm{m\\,s^{-2}}$)",
+    "options": [
+      "0.44 s",
+      "0.22 s",
+      "4.4 s",
+      "0.071 s"
+    ],
+    "answer": 0,
+    "explanation": "At rest $ke = mg$, so $\\frac{m}{k} = \\frac{e}{g}$ and $T = 2\\pi\\sqrt{\\frac{0.049}{9.8}} = 2\\pi \\times 0.0707 \\approx 0.44$ s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A student's reaction time adds an uncertainty of about 0.2 s to each timing. For a pendulum of period close to 2 s, the least number of oscillations she should time so that the percentage error in the period is no more than 0.5% is",
+    "options": [
+      "10",
+      "20",
+      "40",
+      "100"
+    ],
+    "answer": 1,
+    "explanation": "She needs $\\frac{0.2}{2N} \\le 0.005$, so $2N \\ge 40$ s and $N \\ge 20$ oscillations."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In a class demonstration, a pendulum bob is a hollow sphere filled with fine sand that slowly leaks out through a small hole at the bottom. As the sand runs out completely, the period is seen to",
+    "options": [
+      "decrease steadily",
+      "first increase and then decrease back to its starting value",
+      "stay the same throughout",
+      "increase steadily"
+    ],
+    "answer": 1,
+    "explanation": "As sand leaves, the centre of mass of the bob first falls, making the effective length longer; once most sand is gone it rises back to the centre of the empty sphere, so the period returns to its first value."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Two oscillation traces of the same period 0.4 s are recorded on the same time axis. Trace A reaches its first peak at $t = 0$ and trace B reaches its first peak at $t = 0.1$ s. The phase difference between them is",
+    "options": [
+      "$\\frac{\\pi}{2}$, with B ahead of A",
+      "$\\pi$, with A ahead of B",
+      "$\\frac{\\pi}{2}$, with A ahead of B",
+      "$\\frac{\\pi}{4}$, with A ahead of B"
+    ],
+    "answer": 2,
+    "explanation": "The time gap of 0.1 s is a quarter of the period, so the phase difference is $\\frac{0.1}{0.4} \\times 2\\pi = \\frac{\\pi}{2}$; A peaks first, so it leads."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In Searle's experiment a wire 2.0 m long and 0.50 mm in diameter is loaded step by step. The graph of extension against load is a straight line on which a load of 10 N gives an extension of 0.50 mm. The Young's modulus of the wire is about",
+    "options": [
+      "$5.1 \\times 10^{10}$ Pa",
+      "$8.1 \\times 10^{11}$ Pa",
+      "$2.0 \\times 10^{8}$ Pa",
+      "$2.0 \\times 10^{11}$ Pa"
+    ],
+    "answer": 3,
+    "explanation": "Area $= \\pi(0.25 \\times 10^{-3})^2 = 1.96 \\times 10^{-7}\\ \\mathrm{m^2}$, so $Y = \\frac{FL}{Ae} = \\frac{10 \\times 2.0}{1.96 \\times 10^{-7} \\times 0.50 \\times 10^{-3}} \\approx 2.0 \\times 10^{11}$ Pa."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Searle's apparatus uses two identical wires hanging side by side from the same support, one carrying the load and the other a fixed weight. The second wire is used mainly to",
+    "options": [
+      "measure the diameter of the loaded wire",
+      "double the extension so that it can be read more easily",
+      "share the load so that the main wire does not break",
+      "cancel the effects of temperature change and of any sagging of the support"
+    ],
+    "answer": 3,
+    "explanation": "Both wires expand equally with temperature and move together if the support yields, so the spirit level between them records only the stretch caused by the extra load."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In a Young's modulus experiment, the diameter of the wire is measured with a screw gauge at several places along it and in two directions at right angles at each place. This is done because",
+    "options": [
+      "the wire becomes thicker when loaded",
+      "the wire may not be perfectly uniform or perfectly round",
+      "the length of the wire must be known exactly",
+      "the screw gauge has a zero error"
+    ],
+    "answer": 1,
+    "explanation": "Taking the mean of readings along the wire and across two directions allows for any taper or flattening of the wire."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In finding Young's modulus with $Y = \\frac{4FL}{\\pi d^2 e}$, the length is about 2 m, the diameter about 0.5 mm and the extension about 1 mm. The measurement that most needs great care is",
+    "options": [
+      "the length, because it is the largest quantity",
+      "the extension, because it appears in the denominator",
+      "the load, because it is not measured directly",
+      "the diameter, because it is small and appears squared in the formula"
+    ],
+    "answer": 3,
+    "explanation": "A small absolute error in a 0.5 mm diameter is a large percentage error, and squaring doubles it, so the diameter usually contributes most to the error in $Y$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In a Young's modulus experiment the diameter of the wire is 0.40 mm, measured with a screw gauge of least count 0.01 mm; the extension is 0.80 mm, read to 0.01 mm; and the length is $1.000$ m, measured to 1 mm. Taking the load as exact, the percentage uncertainty in $Y = \\frac{4FL}{\\pi d^2 e}$ is about",
+    "options": [
+      "6.4%",
+      "3.9%",
+      "7.6%",
+      "5.1%"
+    ],
+    "answer": 0,
+    "explanation": "Errors: diameter $\\frac{0.01}{0.40} = 2.5$%, doubled to 5%; extension $\\frac{0.01}{0.80} = 1.25$%; length 0.1%. Total $= 5 + 1.25 + 0.1 \\approx 6.4$%."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Loads of 0, 1, 2, 3 and 4 kg hung on a wire give extensions of 0, 0.4, 0.8, 1.2 and 1.7 mm. These readings show that",
+    "options": [
+      "extension is proportional to the square of the load throughout",
+      "the wire obeys Hooke's law for every load used",
+      "extension is proportional to load up to 3 kg, but the limit of proportionality has been passed by 4 kg",
+      "the wire broke at 3 kg"
+    ],
+    "answer": 2,
+    "explanation": "Each kilogram adds 0.4 mm up to 3 kg; at 4 kg the extension is 1.7 mm instead of 1.6 mm, so the straight-line behaviour ends between 3 and 4 kg."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In Searle's experiment, readings are taken both while loading the wire and while unloading it, and the mean extension for each load is used. The main reason is",
+    "options": [
+      "to remove the zero error of the screw gauge",
+      "to find the breaking stress of the wire",
+      "to make the wire cool down between readings",
+      "to allow for elastic lag, and to check that the elastic limit has not been passed"
+    ],
+    "answer": 3,
+    "explanation": "A wire takes a little time to settle, so loading and unloading readings differ slightly; averaging them reduces this, and close agreement shows the wire returns to its length, that is, it is within its elastic limit."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "On a stress–strain graph for a metal wire, the Young's modulus is found from",
+    "options": [
+      "the highest point of the graph",
+      "the strain at the breaking point",
+      "the slope of the first straight part of the graph",
+      "the total area under the graph"
+    ],
+    "answer": 2,
+    "explanation": "In the straight part stress is proportional to strain, and $Y = \\frac{\\text{stress}}{\\text{strain}}$ is the slope of that part."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The straight part of a stress–strain graph for a wire passes through a point where the stress is $1.5 \\times 10^{8}$ Pa and the strain is 0.20%. The Young's modulus of the wire is",
+    "options": [
+      "$7.5 \\times 10^{10}$ Pa",
+      "$1.3 \\times 10^{-11}$ Pa",
+      "$7.5 \\times 10^{8}$ Pa",
+      "$3.0 \\times 10^{5}$ Pa"
+    ],
+    "answer": 0,
+    "explanation": "A strain of 0.20% is 0.0020, so $Y = \\frac{1.5 \\times 10^8}{0.0020} = 7.5 \\times 10^{10}$ Pa."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Two wires P and Q of the same material and the same length are tested. On a graph of extension (y-axis) against load (x-axis), the line for P is four times as steep as the line for Q. It follows that",
+    "options": [
+      "the diameter of P is half the diameter of Q",
+      "the diameter of P is twice the diameter of Q",
+      "the diameter of P is a quarter of the diameter of Q",
+      "the Young's modulus of P is a quarter of that of Q"
+    ],
+    "answer": 0,
+    "explanation": "The slope is $\\frac{e}{F} = \\frac{L}{AY}$; with the same $L$ and $Y$, four times the slope means a quarter of the area, and since $A \\propto d^2$, half the diameter."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The load–extension graph of a wire is a straight line from the origin to a load of 50 N at an extension of 2.0 mm. The elastic energy stored in the wire at that point is",
+    "options": [
+      "100 J",
+      "0.10 J",
+      "0.05 J",
+      "50 J"
+    ],
+    "answer": 2,
+    "explanation": "The energy is the area under the line: $\\frac{1}{2} \\times 50 \\times 2.0 \\times 10^{-3} = 0.05$ J."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A graph of load $F$ in newtons (y-axis) against extension in metres (x-axis) is plotted for a wire of length $L$ and cross-sectional area $A$. The slope has the unit",
+    "options": [
+      "N/m, and the Young's modulus equals the slope × $\\frac{A}{L}$",
+      "m/N, and the Young's modulus equals the slope × $\\frac{L}{A}$",
+      "N/m, and the Young's modulus equals the slope × $\\frac{L}{A}$",
+      "$\\mathrm{N/m^2}$, and the Young's modulus equals the slope"
+    ],
+    "answer": 2,
+    "explanation": "$Y = \\frac{FL}{Ae} = \\frac{F}{e} \\times \\frac{L}{A}$, and $\\frac{F}{e}$ is the slope in N/m."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Wires of one material, all of the same length, but of different diameters $d$ are each stretched by the same load and their extensions $e$ are measured. To get a straight line through the origin, one should plot",
+    "options": [
+      "$e$ against $d^2$",
+      "$e$ against $\\frac{1}{d^2}$",
+      "$e$ against $d$",
+      "$e$ against $\\frac{1}{d}$"
+    ],
+    "answer": 1,
+    "explanation": "$e = \\frac{4FL}{\\pi Y}\\cdot\\frac{1}{d^2}$, so with $F$, $L$ and $Y$ fixed, $e$ is proportional to $\\frac{1}{d^2}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In a Young's modulus experiment the readings are: load 49.0 N, length 2.000 m, diameter 0.52 mm and extension 1.8 mm. Using $Y = \\frac{4FL}{\\pi d^2 e}$, the result should be reported as",
+    "options": [
+      "$2.56 \\times 10^{11}$ Pa",
+      "$3 \\times 10^{11}$ Pa",
+      "$2.6 \\times 10^{11}$ Pa",
+      "$2.564 \\times 10^{11}$ Pa"
+    ],
+    "answer": 2,
+    "explanation": "$Y = \\frac{4 \\times 49.0 \\times 2.000}{\\pi (0.52 \\times 10^{-3})^2 \\times 1.8 \\times 10^{-3}} \\approx 2.56 \\times 10^{11}$ Pa, but the diameter and extension have only two significant figures, so the answer is $2.6 \\times 10^{11}$ Pa."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A liquid of volume 500.0 cm³ is put under an extra pressure of $2.0 \\times 10^{7}$ Pa and its volume falls to 499.0 cm³. The bulk modulus of the liquid is",
+    "options": [
+      "$4.0 \\times 10^{4}$ Pa",
+      "$1.0 \\times 10^{-10}$ Pa",
+      "$2.0 \\times 10^{7}$ Pa",
+      "$1.0 \\times 10^{10}$ Pa"
+    ],
+    "answer": 3,
+    "explanation": "Volume strain $= \\frac{1.0}{500.0} = 0.0020$, so $K = \\frac{2.0 \\times 10^7}{0.0020} = 1.0 \\times 10^{10}$ Pa."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A block of jelly 2.0 cm high has a square top face 4.0 cm by 4.0 cm. When a sideways force of 0.32 N is applied to the top face, the top moves 0.50 mm relative to the fixed base. The modulus of rigidity of the jelly is",
+    "options": [
+      "$3.2 \\times 10^{4}$ Pa",
+      "$8.0 \\times 10^{3}$ Pa",
+      "$8.0 \\times 10^{2}$ Pa",
+      "$2.0 \\times 10^{2}$ Pa"
+    ],
+    "answer": 1,
+    "explanation": "Shear stress $= \\frac{0.32}{1.6 \\times 10^{-3}} = 200$ Pa and shear strain $= \\frac{0.50}{20} = 0.025$, so $\\eta = \\frac{200}{0.025} = 8.0 \\times 10^3$ Pa."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A rubber band is loaded and then unloaded, and its extension is noted at each step. The unloading curve lies below the loading curve. The area enclosed between the two curves represents",
+    "options": [
+      "the Young's modulus of the rubber",
+      "the elastic energy stored in the band when fully loaded",
+      "the energy turned into heat in the rubber during one cycle",
+      "the work done by the band on the load"
+    ],
+    "answer": 2,
+    "explanation": "This is elastic hysteresis: more work is done stretching the band than it gives back, and the difference, the enclosed area, appears as heat."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A wire 2.000 m long and 1.000 mm in diameter is stretched until its length increases by 1.0 mm. Its diameter is found to decrease by 0.000 15 mm. Poisson's ratio for the wire is",
+    "options": [
+      "0.60",
+      "0.15",
+      "0.30",
+      "3.3"
+    ],
+    "answer": 2,
+    "explanation": "Longitudinal strain $= \\frac{1.0}{2000} = 5.0 \\times 10^{-4}$ and lateral strain $= \\frac{0.00015}{1.000} = 1.5 \\times 10^{-4}$, so the ratio is $\\frac{1.5}{5.0} = 0.30$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In Searle's apparatus, a spirit level rests on a frame joining the two wires. After a load is added, the micrometer screw is turned until the bubble is central again. The purpose of this is to",
+    "options": [
+      "make sure the support is vertical",
+      "keep the temperature of the wires constant",
+      "measure the diameter of the wire",
+      "measure the extension of the loaded wire relative to the reference wire"
+    ],
+    "answer": 3,
+    "explanation": "Adding load tilts the frame; the micrometer turn needed to level it again equals the extra extension of the loaded wire."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Before readings are taken in a Young's modulus experiment, a small dead load is hung on the wire and left on throughout. This is done to",
+    "options": [
+      "increase the Young's modulus of the wire",
+      "make the wire thinner",
+      "find the breaking stress of the wire",
+      "keep the wire straight and free of kinks"
+    ],
+    "answer": 3,
+    "explanation": "A slack wire with kinks would first straighten rather than stretch, giving false extensions, so a small initial load keeps it taut."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In a load–extension experiment the wire had a few kinks at the start. The graph of extension against load is a straight line for most of the range but, extended back, it cuts the extension axis at about 0.2 mm instead of at the origin. The value of Young's modulus found from the slope of the straight part is",
+    "options": [
+      "too large, because the extensions are too large",
+      "too small, because the extensions are too large",
+      "still correct, because the kinks shift the line but do not change its slope",
+      "impossible to find, because the line does not pass through the origin"
+    ],
+    "answer": 2,
+    "explanation": "Straightening the kinks adds a fixed amount to every extension once they are out, which moves the line up without changing $\\frac{\\Delta e}{\\Delta F}$, so $Y$ from the slope is unaffected."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Wires of one material and the same diameter, of lengths 1.0 m, 2.0 m and 3.0 m, stretch by 0.30 mm, 0.60 mm and 0.90 mm under the same load. Under that load, a wire of length 2.5 m of the same kind would stretch by",
+    "options": [
+      "1.25 mm",
+      "0.60 mm",
+      "0.83 mm",
+      "0.75 mm"
+    ],
+    "answer": 3,
+    "explanation": "The readings show $e \\propto L$, at 0.30 mm per metre, so a 2.5 m wire stretches $2.5 \\times 0.30 = 0.75$ mm."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "After a heavy load is removed from a wire, the pointer does not come back to its first zero reading. This shows that",
+    "options": [
+      "the wire has a very large Young's modulus",
+      "the wire obeys Hooke's law",
+      "the wire has become thinner but kept its length",
+      "the wire was loaded beyond its elastic limit and has a permanent set"
+    ],
+    "answer": 3,
+    "explanation": "A wire loaded within its elastic limit returns to its original length; a lasting extension means the elastic limit was passed."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A Young's modulus experiment is done with a single wire and no reference wire, and the room warms up steadily during the readings. The value of Young's modulus found will be",
+    "options": [
+      "too small, because warming makes the wire thicker",
+      "too small, because thermal expansion is added to the measured extensions",
+      "too large, because thermal expansion is added to the measured extensions",
+      "correct, because temperature does not affect length"
+    ],
+    "answer": 1,
+    "explanation": "Expansion from warming increases each measured extension, and since $Y \\propto \\frac{1}{e}$, the result is too small."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Stress–strain graphs are drawn for two materials A and B. A's graph is steeper and it breaks soon after its straight part ends. B's graph is less steep and shows a long curved region of large strain before it breaks. It follows that",
+    "options": [
+      "A is stiffer and brittle, while B is ductile",
+      "both are equally stiff, but B is stronger",
+      "B has the larger Young's modulus",
+      "A is ductile, while B is brittle"
+    ],
+    "answer": 0,
+    "explanation": "The steeper straight part means a larger Young's modulus (stiffer), breaking soon after the elastic region means brittle, and a long plastic region means ductile."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A spring hangs with a length of 12.0 cm. With 200 g hung on it the length is 14.5 cm, and with 400 g it is 17.0 cm. Taking $g = 10\\ \\mathrm{m\\,s^{-2}}$, the spring constant is",
+    "options": [
+      "80 N/m",
+      "0.80 N/m",
+      "160 N/m",
+      "23.5 N/m"
+    ],
+    "answer": 0,
+    "explanation": "A load of 2 N gives an extension of 2.5 cm and 4 N gives 5.0 cm, so $k = \\frac{2}{0.025} = 80$ N/m."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The force–extension graph of a cord is a straight line from the origin to 20 N at 4.0 cm, and then a horizontal line at 20 N up to 6.0 cm. The work done in stretching the cord to 6.0 cm is",
+    "options": [
+      "0.60 J",
+      "1.2 J",
+      "0.80 J",
+      "80 J"
+    ],
+    "answer": 2,
+    "explanation": "The area is a triangle plus a rectangle: $\\frac{1}{2} \\times 20 \\times 0.040 + 20 \\times 0.020 = 0.40 + 0.40 = 0.80$ J."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A test shows that a wire of diameter 1.0 mm breaks when the load reaches 314 N. A wire of the same material with a diameter of 2.0 mm would break at a load of about",
+    "options": [
+      "314 N",
+      "2.51 kN",
+      "628 N",
+      "1.26 kN"
+    ],
+    "answer": 3,
+    "explanation": "The breaking stress is fixed by the material, so the breaking load is proportional to the area, that is to $d^2$: $314 \\times 4 \\approx 1.26$ kN."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For the straight part of a wire's behaviour, a student plots strain on the y-axis against stress (in Pa) on the x-axis and finds a slope of $5.0 \\times 10^{-12}\\ \\mathrm{Pa^{-1}}$. The Young's modulus of the wire is",
+    "options": [
+      "$2.0 \\times 10^{-11}$ Pa",
+      "$5.0 \\times 10^{12}$ Pa",
+      "$2.0 \\times 10^{11}$ Pa",
+      "$5.0 \\times 10^{-12}$ Pa"
+    ],
+    "answer": 2,
+    "explanation": "With these axes the slope is $\\frac{\\text{strain}}{\\text{stress}} = \\frac{1}{Y}$, so $Y = \\frac{1}{5.0 \\times 10^{-12}} = 2.0 \\times 10^{11}$ Pa."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A screw gauge reads $+0.02$ mm when its jaws are closed with nothing between them. On a wire it reads 0.53 mm. The diameter of the wire is",
+    "options": [
+      "0.51 mm",
+      "0.53 mm",
+      "0.55 mm",
+      "0.49 mm"
+    ],
+    "answer": 0,
+    "explanation": "A positive zero error is subtracted from every reading: $0.53 - 0.02 = 0.51$ mm."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Steel balls of different radii $r$ are dropped into a tall jar of glycerine and their terminal velocities $v$ are measured. A straight line through the origin is obtained by plotting",
+    "options": [
+      "$v$ against $r^2$",
+      "$v$ against $r$",
+      "$v^2$ against $r$",
+      "$v$ against $\\frac{1}{r}$"
+    ],
+    "answer": 0,
+    "explanation": "From Stokes' law, $v = \\frac{2r^2(\\rho - \\sigma)g}{9\\eta}$, so $v$ is proportional to $r^2$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In a falling-ball experiment in one liquid, a steel ball of radius 1.0 mm reaches a terminal velocity of 2.0 cm/s and a ball of radius 2.0 mm reaches 8.0 cm/s. A steel ball of radius 1.5 mm in the same liquid would reach about",
+    "options": [
+      "3.0 cm/s",
+      "6.0 cm/s",
+      "4.5 cm/s",
+      "5.0 cm/s"
+    ],
+    "answer": 2,
+    "explanation": "The readings show $v \\propto r^2$ (doubling $r$ gives four times $v$), so $v = 2.0 \\times 1.5^2 = 4.5$ cm/s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A steel ball of radius 2.0 mm and density 7900 $\\mathrm{kg\\,m^{-3}}$, after reaching steady speed in castor oil of density 960 $\\mathrm{kg\\,m^{-3}}$, takes 4.0 s to pass between two marks 10.0 cm apart. Taking $g = 9.8\\ \\mathrm{m\\,s^{-2}}$, the viscosity of the oil is about",
+    "options": [
+      "2.8 Pa s",
+      "2.4 Pa s",
+      "9.7 Pa s",
+      "0.024 Pa s"
+    ],
+    "answer": 1,
+    "explanation": "The terminal velocity is $\\frac{0.100}{4.0} = 0.025$ m/s, so $\\eta = \\frac{2r^2(\\rho - \\sigma)g}{9v} = \\frac{2 \\times 4.0 \\times 10^{-6} \\times 6940 \\times 9.8}{9 \\times 0.025} \\approx 2.4$ Pa s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In a falling-ball viscosity experiment, the upper timing mark on the tall jar is placed well below the liquid surface so that",
+    "options": [
+      "the ball is cooled to the temperature of the liquid",
+      "the ball can be seen more clearly",
+      "the upthrust on the ball has time to grow",
+      "the ball has already reached its terminal velocity when timing starts"
+    ],
+    "answer": 3,
+    "explanation": "The ball speeds up at first; by the time it reaches the upper mark the forces balance and it falls at a steady speed, which is what the formula needs."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A falling-ball experiment is done in a narrow tube only a little wider than the ball. Compared with the true value, the viscosity found from the measured terminal velocity is likely to be",
+    "options": [
+      "too small, because the walls speed the ball up",
+      "correct, because the tube width does not matter",
+      "too large, because the nearby walls slow the ball down",
+      "too small, because the liquid is warmer near the walls"
+    ],
+    "answer": 2,
+    "explanation": "The walls add extra drag, so the ball falls more slowly than in a wide vessel; since $\\eta \\propto \\frac{1}{v}$, the value found is too large."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A student works out a coefficient of viscosity from the formula $\\eta = \\frac{2r^2(\\rho - \\sigma)g}{9v}$ with all quantities in SI units. The unit of her answer is",
+    "options": [
+      "$\\mathrm{N\\,m^{-1}}$",
+      "Pa s, which is the same as $\\mathrm{kg\\,m^{-1}\\,s^{-1}}$",
+      "$\\mathrm{Pa\\,s^{-1}}$",
+      "$\\mathrm{kg\\,m\\,s^{-1}}$"
+    ],
+    "answer": 1,
+    "explanation": "The units give $\\frac{\\mathrm{m^2 \\cdot kg\\,m^{-3} \\cdot m\\,s^{-2}}}{\\mathrm{m\\,s^{-1}}} = \\mathrm{kg\\,m^{-1}\\,s^{-1}}$, which is Pa s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A ball takes 10 s to fall between two marks in a jar of oil at 20 °C. When the oil is warmed to 40 °C the same ball takes 6 s. This shows that",
+    "options": [
+      "the ball has become denser on warming",
+      "the viscosity of the oil has decreased on warming",
+      "the viscosity of the oil has increased on warming",
+      "the viscosity of the oil does not depend on temperature"
+    ],
+    "answer": 1,
+    "explanation": "A shorter time means a larger terminal velocity, and since $v \\propto \\frac{1}{\\eta}$, the viscosity of the oil fell when it was warmed."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Water flows through a fine capillary tube. With pressure heads of 10, 20 and 30 cm the flow rates are 2.0, 4.0 and 6.0 cm³/min, but with a head of 60 cm the flow rate is only 9.5 cm³/min. The most likely explanation is that",
+    "options": [
+      "the capillary tube widened at the largest head",
+      "the flow rate is proportional to the square of the head",
+      "at the largest head the flow has stopped being streamline, so Poiseuille's law no longer applies",
+      "the water became more viscous at the largest head"
+    ],
+    "answer": 2,
+    "explanation": "The first three readings show rate proportional to pressure difference, as Poiseuille's law predicts for streamline flow; the shortfall from the expected 12 cm³/min at 60 cm points to turbulence."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Water rises to height $h$ in clean glass capillary tubes of different inner radii $r$. To get a straight line through the origin from the readings, one should plot",
+    "options": [
+      "$h$ against $\\frac{1}{r^2}$",
+      "$h$ against $r^2$",
+      "$h$ against $r$",
+      "$h$ against $\\frac{1}{r}$"
+    ],
+    "answer": 3,
+    "explanation": "$h = \\frac{2T\\cos\\theta}{r\\rho g}$, so $h$ is proportional to $\\frac{1}{r}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In a capillary-rise experiment to find the surface tension of water, the value found is much lower than expected. A likely cause is that",
+    "options": [
+      "the tube was held vertical",
+      "the height was measured from the water surface outside the tube",
+      "the tube was cleaned with acid and rinsed before use",
+      "the tube was greasy, so water did not wet the glass properly"
+    ],
+    "answer": 3,
+    "explanation": "Grease raises the angle of contact, so $\\cos\\theta$ and the rise are smaller, and the surface tension worked out with $\\theta = 0$ comes out too low."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A pressure sensor lowered into a tank of liquid reads $1.032 \\times 10^{5}$ Pa at a depth of 0.20 m and $1.072 \\times 10^{5}$ Pa at a depth of 0.70 m. Taking $g = 9.8\\ \\mathrm{m\\,s^{-2}}$, the density of the liquid is about",
+    "options": [
+      "$8.0 \\times 10^{3}$ $\\mathrm{kg\\,m^{-3}}$",
+      "$1.5 \\times 10^{4}$ $\\mathrm{kg\\,m^{-3}}$",
+      "820 $\\mathrm{kg\\,m^{-3}}$",
+      "82 $\\mathrm{kg\\,m^{-3}}$"
+    ],
+    "answer": 2,
+    "explanation": "The slope of pressure against depth is $\\frac{4000}{0.50} = 8000$ Pa/m $= \\rho g$, so $\\rho = \\frac{8000}{9.8} \\approx 820\\ \\mathrm{kg\\,m^{-3}}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Pressure readings in a liquid are $1.025 \\times 10^{5}$ Pa at 0.10 m depth and $1.065 \\times 10^{5}$ Pa at 0.50 m depth. If a straight-line graph of pressure against depth is drawn through these points, its intercept on the pressure axis is",
+    "options": [
+      "$1.0 \\times 10^{4}$ Pa, the product of density and $g$",
+      "$1.025 \\times 10^{5}$ Pa, the atmospheric pressure at the liquid surface",
+      "$1.015 \\times 10^{5}$ Pa, the atmospheric pressure at the liquid surface",
+      "$1.015 \\times 10^{5}$ Pa, the pressure due to the liquid alone at 0.10 m"
+    ],
+    "answer": 2,
+    "explanation": "The slope is $\\frac{4000}{0.40} = 1.0 \\times 10^4$ Pa/m, so at zero depth $p = 1.025 \\times 10^5 - 0.10 \\times 10^4 = 1.015 \\times 10^5$ Pa, the pressure of the air on the surface."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Water and an oil that does not mix with it are poured into the two arms of a U-tube, and the heights of the columns above their common boundary are measured for several fillings. A graph of water height (y-axis) against oil height (x-axis) is a straight line through the origin of slope 0.80. This slope equals",
+    "options": [
+      "the relative density of the oil",
+      "the density of the oil in $\\mathrm{kg\\,m^{-3}}$",
+      "the reciprocal of the relative density of the oil",
+      "the ratio of the cross-sections of the two arms"
+    ],
+    "answer": 0,
+    "explanation": "Equal pressures at the boundary level give $h_w\\rho_w g = h_o\\rho_o g$, so $\\frac{h_w}{h_o} = \\frac{\\rho_o}{\\rho_w}$, the relative density of the oil."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A solid hung from a spring balance reads 2.50 N in air, 1.70 N when fully under water and 1.82 N when fully under a liquid. The relative density of the liquid is",
+    "options": [
+      "0.73",
+      "0.85",
+      "1.18",
+      "3.1"
+    ],
+    "answer": 1,
+    "explanation": "The loss of weight in the liquid is 0.68 N and in water 0.80 N, so the relative density is $\\frac{0.68}{0.80} = 0.85$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A metal piece weighs 3.20 N in air and 2.60 N when fully under water. Taking $g = 10\\ \\mathrm{m\\,s^{-2}}$ and the density of water as 1000 $\\mathrm{kg\\,m^{-3}}$, the density of the metal is about",
+    "options": [
+      "$4.3 \\times 10^{3}$ $\\mathrm{kg\\,m^{-3}}$",
+      "$1.2 \\times 10^{3}$ $\\mathrm{kg\\,m^{-3}}$",
+      "$5.3 \\times 10^{3}$ $\\mathrm{kg\\,m^{-3}}$",
+      "5.3 $\\mathrm{kg\\,m^{-3}}$"
+    ],
+    "answer": 2,
+    "explanation": "The upthrust is 0.60 N, so the volume is $\\frac{0.60}{1000 \\times 10} = 6.0 \\times 10^{-5}\\ \\mathrm{m^3}$, and the density is $\\frac{3.20}{10 \\times 6.0 \\times 10^{-5}} \\approx 5.3 \\times 10^3\\ \\mathrm{kg\\,m^{-3}}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "While a solid is weighed under water to find its relative density, small air bubbles cling to its surface. The relative density found will be",
+    "options": [
+      "too small, because the bubbles add to the upthrust",
+      "too large, because the bubbles add to the weight in air",
+      "unaffected, because air has almost no weight",
+      "too large, because the bubbles add to the upthrust"
+    ],
+    "answer": 0,
+    "explanation": "The bubbles displace extra water, so the loss of weight is too large; relative density = weight in air ÷ loss of weight, so it comes out too small."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A hydrometer of mass 40 g has a uniform stem of cross-section 0.50 cm². It is moved from water into a liquid of relative density 0.80. Compared with its position in water, it",
+    "options": [
+      "sinks 10 cm deeper",
+      "sinks 20 cm deeper",
+      "rises 16 cm",
+      "sinks 5 cm deeper"
+    ],
+    "answer": 1,
+    "explanation": "It displaces 40 cm³ of water but $\\frac{40}{0.80} = 50$ cm³ of the liquid; the extra 10 cm³ is taken up by the stem, which sinks $\\frac{10}{0.50} = 20$ cm further."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In a venturimeter the wide part has four times the cross-section of the throat. With water flowing, the pressure difference between the wide part and the throat is 1500 Pa. The speed of the water in the wide part is about",
+    "options": [
+      "0.20 m/s",
+      "1.8 m/s",
+      "0.45 m/s",
+      "1.0 m/s"
+    ],
+    "answer": 2,
+    "explanation": "The throat speed is $4v$, so $1500 = \\frac{1}{2} \\times 1000 \\times (16v^2 - v^2) = 7500v^2$, giving $v^2 = 0.20$ and $v \\approx 0.45$ m/s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Water flows from a small hole in the side of a tank, at a fixed height above the floor, and the horizontal distance $R$ at which the jet lands is measured for different depths $h$ of the hole below the water surface. A straight line through the origin is got by plotting",
+    "options": [
+      "$R^2$ against $h$",
+      "$R$ against $h$",
+      "$R$ against $h^2$",
+      "$R^2$ against $\\frac{1}{h}$"
+    ],
+    "answer": 0,
+    "explanation": "The exit speed is $\\sqrt{2gh}$ and the fall time is fixed, so $R \\propto \\sqrt{h}$ and $R^2 \\propto h$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Water stands 0.80 m above a small hole in the side of a tank. Torricelli's theorem predicts an exit speed of about 4.0 m/s, but the speed worked out from where the jet lands is 3.7 m/s. The most likely reason is that",
+    "options": [
+      "Bernoulli's principle does not apply to water",
+      "some energy is lost to viscous friction as the water passes through the hole",
+      "the hole was too small, and the exit speed depends on the size of the hole",
+      "the air pressure on the jet is greater than on the water surface"
+    ],
+    "answer": 1,
+    "explanation": "Torricelli's result $v = \\sqrt{2gh}$ assumes no energy loss; friction at the hole (and air drag on the jet) makes the real speed a little less."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Water leaves a tap at 0.50 m/s through an opening of diameter 1.0 cm and falls freely as a steady stream. Taking $g = 9.8\\ \\mathrm{m\\,s^{-2}}$, the diameter of the stream 20 cm below the tap is about",
+    "options": [
+      "0.24 cm",
+      "0.49 cm",
+      "0.70 cm",
+      "2.0 cm"
+    ],
+    "answer": 1,
+    "explanation": "Speed below: $v = \\sqrt{0.50^2 + 2 \\times 9.8 \\times 0.20} \\approx 2.04$ m/s. Continuity gives $d^2v$ constant, so $d = 1.0\\sqrt{\\frac{0.50}{2.04}} \\approx 0.49$ cm."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A 10 L bucket is filled in 25 s by water from a pipe of inner diameter 2.0 cm. The average speed of the water in the pipe is about",
+    "options": [
+      "0.013 m/s",
+      "0.32 m/s",
+      "1.3 m/s",
+      "5.1 m/s"
+    ],
+    "answer": 2,
+    "explanation": "Flow rate $= \\frac{0.010}{25} = 4.0 \\times 10^{-4}\\ \\mathrm{m^3\\,s^{-1}}$ and area $= \\pi(0.010)^2 = 3.14 \\times 10^{-4}\\ \\mathrm{m^2}$, so $v \\approx 1.3$ m/s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In a dye-stream experiment, water (density 1000 $\\mathrm{kg\\,m^{-3}}$, viscosity $1.0 \\times 10^{-3}$ Pa s) flows through a glass tube of diameter 2.0 cm. The thin dye line breaks up when the speed reaches 0.10 m/s. The Reynolds number at that moment is",
+    "options": [
+      "$2.0 \\times 10^{3}\\ \\mathrm{kg\\,m^{-1}\\,s^{-1}}$",
+      "$2.0 \\times 10^{3}$, a pure number",
+      "2.0, a pure number",
+      "$2.0 \\times 10^{5}$, a pure number"
+    ],
+    "answer": 1,
+    "explanation": "$Re = \\frac{\\rho vD}{\\eta} = \\frac{1000 \\times 0.10 \\times 0.020}{1.0 \\times 10^{-3}} = 2000$, and its units cancel completely."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In a model hydraulic press, a force of 50 N on a piston of area 2.0 cm² is expected to lift a load on a piston of area 200 cm². The large piston is found to give an upward force of only 4.6 kN. The efficiency of the press is",
+    "options": [
+      "0.92%",
+      "46%",
+      "8.0%",
+      "92%"
+    ],
+    "answer": 3,
+    "explanation": "By Pascal's law the ideal output is $50 \\times \\frac{200}{2.0} = 5000$ N, so the efficiency is $\\frac{4600}{5000} = 92$%; friction at the pistons takes the rest."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A mercury barometer reads 76.0 cm when its tube is vertical. If the tube is tilted until it makes an angle of 30° with the vertical, the length of mercury in the tube becomes about",
+    "options": [
+      "65.8 cm",
+      "76.0 cm",
+      "152 cm",
+      "87.8 cm"
+    ],
+    "answer": 3,
+    "explanation": "The vertical height stays 76.0 cm, so the length along the tube is $\\frac{76.0}{\\cos 30^\\circ} \\approx 87.8$ cm."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A small amount of air has got into the space above the mercury at the top of a barometer tube. The barometer will",
+    "options": [
+      "read lower than the true atmospheric pressure",
+      "read correctly only on a cold day",
+      "read higher than the true atmospheric pressure",
+      "read correctly, because air is very light"
+    ],
+    "answer": 0,
+    "explanation": "The trapped air presses down on the mercury, so the column is shorter than the air outside alone would hold up."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A small stone has a mass of 25.36 g, and its volume found from the rise in a measuring cylinder is 9.8 cm³. Its density should be reported as",
+    "options": [
+      "3 $\\mathrm{g\\,cm^{-3}}$",
+      "2.588 $\\mathrm{g\\,cm^{-3}}$",
+      "2.6 $\\mathrm{g\\,cm^{-3}}$",
+      "2.59 $\\mathrm{g\\,cm^{-3}}$"
+    ],
+    "answer": 2,
+    "explanation": "$\\frac{25.36}{9.8} = 2.588$, but the volume has only two significant figures, so the density is 2.6 $\\mathrm{g\\,cm^{-3}}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A steel ball (density 7800 $\\mathrm{kg\\,m^{-3}}$) is released from rest just inside a tall jar of oil (density 900 $\\mathrm{kg\\,m^{-3}}$). On its speed–time graph, the slope at the very start, before viscous drag builds up, is about (take $g = 9.8\\ \\mathrm{m\\,s^{-2}}$)",
+    "options": [
+      "1.1 $\\mathrm{m\\,s^{-2}}$",
+      "9.8 $\\mathrm{m\\,s^{-2}}$",
+      "8.7 $\\mathrm{m\\,s^{-2}}$",
+      "10.9 $\\mathrm{m\\,s^{-2}}$"
+    ],
+    "answer": 2,
+    "explanation": "At first only weight and upthrust act, so $a = g\\left(1 - \\frac{\\sigma}{\\rho}\\right) = 9.8 \\times \\frac{6900}{7800} \\approx 8.7\\ \\mathrm{m\\,s^{-2}}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A ball falling through a tall jar of glycerine passes marks 10 cm apart, and below a certain mark it takes 4.0 s between each pair of marks. This shows that the ball",
+    "options": [
+      "has reached a terminal velocity of 2.5 cm/s",
+      "is still speeding up at 2.5 $\\mathrm{cm\\,s^{-2}}$",
+      "is slowing down steadily",
+      "has reached a terminal velocity of 40 cm/s"
+    ],
+    "answer": 0,
+    "explanation": "Equal distances in equal times mean a steady speed: $\\frac{10\\ \\text{cm}}{4.0\\ \\text{s}} = 2.5$ cm/s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Water (density 1000 $\\mathrm{kg\\,m^{-3}}$) rises in clean glass capillaries of several radii. A graph of rise $h$ against $\\frac{1}{r}$, both in SI units, is a straight line through the origin of slope $1.5 \\times 10^{-5}\\ \\mathrm{m^2}$. Taking the angle of contact as zero and $g = 9.8\\ \\mathrm{m\\,s^{-2}}$, the surface tension of water is about",
+    "options": [
+      "0.037 N/m",
+      "0.074 N/m",
+      "$7.7 \\times 10^{-10}$ N/m",
+      "0.15 N/m"
+    ],
+    "answer": 1,
+    "explanation": "Slope $= \\frac{2T}{\\rho g}$, so $T = \\frac{1.5 \\times 10^{-5} \\times 1000 \\times 9.8}{2} \\approx 0.074$ N/m."
+  }
+]

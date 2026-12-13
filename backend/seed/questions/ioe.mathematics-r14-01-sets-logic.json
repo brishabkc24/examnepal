@@ -1,0 +1,1442 @@
+[
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Given $n(A) = 25$, $n(B) = 18$ and $n(A \\cap B) = 7$, a student finds $n(A \\cup B)$ as follows. Step 1: $n(A \\cup B) = n(A) + n(B) + n(A \\cap B)$. Step 2: $= 25 + 18 + 7$. Step 3: $= 50$. What is the correct value of $n(A \\cup B)$?",
+    "options": [
+      "$36$",
+      "$29$",
+      "$43$",
+      "$50$"
+    ],
+    "answer": 0,
+    "explanation": "Step 1 is wrong: the common part is counted twice, so it must be subtracted. $n(A \\cup B) = 25 + 18 - 7 = 36$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A universal set has 60 elements, with $n(A) = 32$, $n(B) = 28$ and $n(A \\cap B) = 12$. A student finds $n(A' \\cap B')$. Step 1: $A' \\cap B' = (A \\cap B)'$. Step 2: So $n(A' \\cap B') = n(U) - n(A \\cap B)$. Step 3: $= 60 - 12 = 48$. Which step is wrong?",
+    "options": [
+      "Step 1",
+      "Step 2",
+      "Step 3",
+      "No step is wrong"
+    ],
+    "answer": 0,
+    "explanation": "Step 1 is wrong: by De Morgan's law $A' \\cap B' = (A \\cup B)'$. Since $n(A \\cup B) = 32 + 28 - 12 = 48$, the correct count is $60 - 48 = 12$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student counts the subsets of $\\{1, 2, 3, 4, 5\\}$ that contain 1 but not 2. Step 1: The set has $2^5 = 32$ subsets. Step 2: Exactly half of them, 16, contain 1. Step 3: Among these 16, only $\\{1, 2\\}$ contains 2, so $16 - 1 = 15$ subsets do not contain 2. What is the correct number of such subsets?",
+    "options": [
+      "$8$",
+      "$16$",
+      "$15$",
+      "$4$"
+    ],
+    "answer": 0,
+    "explanation": "Step 3 is wrong: every subset containing both 1 and 2 must be removed, which is half of the 16. Equivalently 3, 4, 5 are free, giving $2^3 = 8$ subsets."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For $A = \\{x \\in \\mathbb{Z} : -2 \\le x < 3\\}$ a student finds the number of subsets of $A$. Step 1: The elements are $-2, -1, 0, 1, 2, 3$. Step 2: So $n(A) = 6$. Step 3: The number of subsets is $2^6 = 64$. What is the correct number of subsets of $A$?",
+    "options": [
+      "$32$",
+      "$31$",
+      "$64$",
+      "$16$"
+    ],
+    "answer": 0,
+    "explanation": "Step 1 is wrong: $x < 3$ excludes 3, so $A = \\{-2, -1, 0, 1, 2\\}$ has 5 elements and $2^5 = 32$ subsets."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "With $f(x) = 2x + 3$ and $g(x) = x^2$, a student evaluates $(f \\circ g)(-2)$. Step 1: $(f \\circ g)(x) = g(f(x))$. Step 2: $f(-2) = -1$. Step 3: $g(-1) = 1$, so $(f \\circ g)(-2) = 1$. Which step is wrong?",
+    "options": [
+      "Step 1",
+      "Step 2",
+      "Step 3",
+      "No step is wrong"
+    ],
+    "answer": 0,
+    "explanation": "Step 1 is wrong: $(f \\circ g)(x) = f(g(x))$, so $g(-2) = 4$ is found first and $f(4) = 11$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student finds the inverse of $f(x) = \\frac{3x - 1}{5}$. Step 1: Let $y = \\frac{3x - 1}{5}$. Step 2: Then $5y = 3x - 1$. Step 3: So $3x = 5y - 1$. Step 4: Hence $f^{-1}(x) = \\frac{5x - 1}{3}$. What is the correct inverse function?",
+    "options": [
+      "$\\frac{3x + 1}{5}$",
+      "$\\frac{5x + 1}{3}$",
+      "$\\frac{5}{3x - 1}$",
+      "$\\frac{5x - 1}{3}$"
+    ],
+    "answer": 1,
+    "explanation": "Step 3 is wrong: from $5y = 3x - 1$ we get $3x = 5y + 1$, so $f^{-1}(x) = \\frac{5x + 1}{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student finds the domain of $f(x) = \\frac{1}{\\sqrt{4 - x}}$. Step 1: We need $4 - x \\ge 0$. Step 2: So $x \\le 4$. Step 3: The domain is $(-\\infty, 4]$. Which step is wrong?",
+    "options": [
+      "Step 1",
+      "Step 2",
+      "Step 3",
+      "No step is wrong"
+    ],
+    "answer": 0,
+    "explanation": "Step 1 is wrong: the root is in the denominator, so $4 - x$ must be strictly positive. The domain is $(-\\infty, 4)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student finds the range of $f(x) = 2x^2 - 8x + 5$, $x \\in \\mathbb{R}$. Step 1: $f(x) = 2(x^2 - 4x) + 5$. Step 2: $= 2(x - 2)^2 - 4 + 5$. Step 3: $= 2(x - 2)^2 + 1$. Step 4: So the range is $[1, \\infty)$. What is the correct range?",
+    "options": [
+      "$[-3, \\infty)$",
+      "$[5, \\infty)$",
+      "$[-4, \\infty)$",
+      "$[1, \\infty)$"
+    ],
+    "answer": 0,
+    "explanation": "Step 2 is wrong: $2(x^2 - 4x) = 2(x - 2)^2 - 8$, so $f(x) = 2(x - 2)^2 - 3$ and the range is $[-3, \\infty)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student tests whether $f : \\mathbb{R} \\to \\mathbb{R}$, $f(x) = x^2 + 1$, is one-one. Step 1: Suppose $f(a) = f(b)$. Step 2: Then $a^2 + 1 = b^2 + 1$. Step 3: So $a^2 = b^2$. Step 4: Hence $a = b$, and $f$ is one-one. Which step is wrong?",
+    "options": [
+      "Step 1",
+      "Step 2",
+      "Step 3",
+      "Step 4"
+    ],
+    "answer": 3,
+    "explanation": "Step 4 is wrong: $a^2 = b^2$ only gives $a = \\pm b$. For example $f(2) = f(-2) = 5$, so $f$ is not one-one."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student counts the one-one functions from a set of 3 elements to a set of 4 elements. Step 1: The first element has 4 possible images. Step 2: The second then has 3. Step 3: The third then has 2. Step 4: Total $= 4 + 3 + 2 = 9$. What is the correct number of one-one functions?",
+    "options": [
+      "$64$",
+      "$81$",
+      "$9$",
+      "$24$"
+    ],
+    "answer": 3,
+    "explanation": "Step 4 is wrong: the choices are made one after another, so they multiply: $4 \\times 3 \\times 2 = 24$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A student counts the onto functions from a set $A$ of 4 elements to a set $B$ of 2 elements. Step 1: The total number of functions is $2^4 = 16$. Step 2: A function fails to be onto only when every element goes to the same element of $B$. Step 3: There are 4 such functions, one for each element of $A$. Step 4: So the number of onto functions is $16 - 4 = 12$. What is the correct number of onto functions?",
+    "options": [
+      "$16$",
+      "$8$",
+      "$12$",
+      "$14$"
+    ],
+    "answer": 3,
+    "explanation": "Step 3 is wrong: the non-onto functions are the constant ones, one for each element of $B$, so there are 2. The answer is $16 - 2 = 14$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A student decides whether $f(x) = x^3 + \\sin x$ is even or odd. Step 1: $f(-x) = (-x)^3 + \\sin(-x)$. Step 2: $= -x^3 - \\sin x$. Step 3: $= -(x^3 + \\sin x)$. Step 4: $= f(x)$, so $f$ is even. Which step is wrong?",
+    "options": [
+      "Step 1",
+      "Step 2",
+      "Step 3",
+      "Step 4"
+    ],
+    "answer": 3,
+    "explanation": "Step 4 is wrong: $-(x^3 + \\sin x) = -f(x)$, so $f$ is odd, not even."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For $f(x) = \\frac{x}{x - 1}$ a student finds $f(f(x))$. Step 1: $f(f(x)) = \\frac{x/(x - 1)}{x/(x - 1) - 1}$. Step 2: The denominator is $\\frac{x}{x - 1} - 1 = -\\frac{1}{x - 1}$. Step 3: So $f(f(x)) = \\frac{x}{x - 1} \\cdot (-(x - 1))$. Step 4: $= -x$. What is the correct expression for $f(f(x))$?",
+    "options": [
+      "$-x$",
+      "$x$",
+      "$\\frac{x}{x - 1}$",
+      "$\\frac{1}{x}$"
+    ],
+    "answer": 1,
+    "explanation": "Step 2 is wrong: $\\frac{x}{x - 1} - 1 = \\frac{x - (x - 1)}{x - 1} = \\frac{1}{x - 1}$. Then $f(f(x)) = \\frac{x}{x - 1} \\cdot (x - 1) = x$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "With $A = \\{1, 2\\}$ and $B = \\{a, b, c\\}$, a student counts the relations from $A$ to $B$. Step 1: $n(A \\times B) = 2 \\times 3 = 6$. Step 2: A relation from $A$ to $B$ is any subset of $A \\times B$. Step 3: So the number of relations is $6^2 = 36$. What is the correct number of relations?",
+    "options": [
+      "$64$",
+      "$12$",
+      "$36$",
+      "$32$"
+    ],
+    "answer": 0,
+    "explanation": "Step 3 is wrong: a set of 6 elements has $2^6 = 64$ subsets, so there are 64 relations."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For $A = \\{1, 2, 3, 4\\}$ and $B = \\{3, 4, 5\\}$ a student finds the symmetric difference $A \\,\\Delta\\, B$. Step 1: $A - B = \\{1, 2\\}$. Step 2: $B - A = \\{5\\}$. Step 3: $A \\,\\Delta\\, B = (A - B) \\cap (B - A) = \\emptyset$. What is the correct $A \\,\\Delta\\, B$?",
+    "options": [
+      "$\\{3, 4\\}$",
+      "$\\emptyset$",
+      "$\\{1, 2, 3, 4, 5\\}$",
+      "$\\{1, 2, 5\\}$"
+    ],
+    "answer": 3,
+    "explanation": "Step 3 is wrong: the symmetric difference is the union $(A - B) \\cup (B - A) = \\{1, 2, 5\\}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student simplifies $A - (B \\cap C)$. Step 1: $A - (B \\cap C) = A \\cap (B \\cap C)'$. Step 2: $(B \\cap C)' = B' \\cap C'$. Step 3: So $A - (B \\cap C) = (A - B) \\cap (A - C)$. Which step is wrong?",
+    "options": [
+      "Step 1",
+      "Step 2",
+      "Step 3",
+      "No step is wrong"
+    ],
+    "answer": 1,
+    "explanation": "Step 2 is wrong: De Morgan's law gives $(B \\cap C)' = B' \\cup C'$, so $A - (B \\cap C) = (A - B) \\cup (A - C)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Of 100 students, 60 drink tea, 45 drink coffee and 20 drink both. A student finds how many drink neither. Step 1: Tea only $= 60 - 20 = 40$. Step 2: Coffee only $= 45 - 20 = 25$. Step 3: At least one drink $= 40 + 25 = 65$. Step 4: Neither $= 100 - 65 = 35$. What is the correct number who drink neither?",
+    "options": [
+      "$15$",
+      "$25$",
+      "$35$",
+      "$5$"
+    ],
+    "answer": 0,
+    "explanation": "Step 3 is wrong: the 20 who drink both were left out. At least one $= 40 + 25 + 20 = 85$, so neither $= 15$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Given $n(A) = 20$, $n(B) = 25$, $n(C) = 30$, $n(A \\cap B) = 8$, $n(B \\cap C) = 10$, $n(A \\cap C) = 12$ and $n(A \\cap B \\cap C) = 5$, a student finds $n(A \\cup B \\cup C)$. Step 1: Sum of single sets $= 75$. Step 2: Sum of pairwise intersections $= 30$. Step 3: $n(A \\cup B \\cup C) = 75 - 30 - 5 = 40$. What is the correct value of $n(A \\cup B \\cup C)$?",
+    "options": [
+      "$35$",
+      "$50$",
+      "$40$",
+      "$45$"
+    ],
+    "answer": 1,
+    "explanation": "Step 3 is wrong: the triple intersection is added back, not subtracted: $75 - 30 + 5 = 50$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For $f(x) = 2^x$ a student finds $f^{-1}(8)$. Step 1: $f^{-1}(8) = \\frac{1}{f(8)}$. Step 2: $f(8) = 2^8 = 256$. Step 3: So $f^{-1}(8) = \\frac{1}{256}$. Which step is wrong?",
+    "options": [
+      "Step 1",
+      "Step 2",
+      "Step 3",
+      "No step is wrong"
+    ],
+    "answer": 0,
+    "explanation": "Step 1 is wrong: $f^{-1}$ is the inverse function, not the reciprocal. $f^{-1}(8)$ is the $x$ with $2^x = 8$, which is 3."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student finds the domain of $f(x) = \\log(x^2 - 5x + 6)$. Step 1: We need $x^2 - 5x + 6 > 0$. Step 2: This is $(x - 2)(x - 3) > 0$. Step 3: So $2 < x < 3$. What is the correct domain?",
+    "options": [
+      "$[2, 3]$",
+      "$(-\\infty, 2) \\cup (3, \\infty)$",
+      "$(2, 3)$",
+      "$(-\\infty, 2] \\cup [3, \\infty)$"
+    ],
+    "answer": 1,
+    "explanation": "Step 3 is wrong: a product of two factors is positive when both have the same sign, which happens for $x < 2$ or $x > 3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A student finds the range of $f(x) = \\frac{x}{x^2 + 1}$, $x \\in \\mathbb{R}$. Step 1: Let $y = \\frac{x}{x^2 + 1}$, so $yx^2 - x + y = 0$. Step 2: For real $x$ the discriminant must satisfy $1 + 4y^2 \\ge 0$. Step 3: This holds for every real $y$. Step 4: So the range is $\\mathbb{R}$. What is the correct range?",
+    "options": [
+      "$\\left[-\\frac{1}{2}, \\frac{1}{2}\\right]$",
+      "$\\mathbb{R}$",
+      "$\\left[0, \\frac{1}{2}\\right]$",
+      "$[-1, 1]$"
+    ],
+    "answer": 0,
+    "explanation": "Step 2 is wrong: the discriminant of $yx^2 - x + y = 0$ is $1 - 4y^2$. Requiring $1 - 4y^2 \\ge 0$ gives $-\\frac{1}{2} \\le y \\le \\frac{1}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student finds the number of elements of $P(P(A))$ for $A = \\{a\\}$, where $P$ denotes the power set. Step 1: $n(A) = 1$. Step 2: $n(P(A)) = 2^1 = 2$. Step 3: $n(P(P(A))) = 2^1 = 2$. What is the correct value of $n(P(P(A)))$?",
+    "options": [
+      "$16$",
+      "$4$",
+      "$8$",
+      "$2$"
+    ],
+    "answer": 1,
+    "explanation": "Step 3 is wrong: $P(A)$ has 2 elements, so $P(P(A))$ has $2^2 = 4$ elements."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "With $f(x) = \\sqrt{x}$ and $g(x) = 1 - x^2$, a student finds the domain of $f \\circ g$. Step 1: $f(g(x)) = \\sqrt{1 - x^2}$. Step 2: We need $1 - x^2 \\ge 0$. Step 3: So $x^2 \\le 1$. Step 4: Hence $x \\le 1$, and the domain is $(-\\infty, 1]$. Which step is wrong?",
+    "options": [
+      "Step 1",
+      "Step 2",
+      "Step 3",
+      "Step 4"
+    ],
+    "answer": 3,
+    "explanation": "Step 4 is wrong: $x^2 \\le 1$ means $-1 \\le x \\le 1$, so the domain is $[-1, 1]$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Given $f(x + 1) = x^2 + 3x$, a student finds $f(x)$. Step 1: Put $t = x + 1$, so $x = t - 1$. Step 2: $f(t) = (t - 1)^2 + 3(t - 1)$. Step 3: $= t^2 - 2t + 1 + 3t - 3$. Step 4: $= t^2 + t + 2$. What is the correct $f(x)$?",
+    "options": [
+      "$x^2 + x + 2$",
+      "$x^2 + x - 2$",
+      "$x^2 + 5x + 4$",
+      "$x^2 + 3x - 2$"
+    ],
+    "answer": 1,
+    "explanation": "Step 4 is wrong: $1 - 3 = -2$, so $f(t) = t^2 + t - 2$ and $f(x) = x^2 + x - 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Given $2f(x) + f\\left(\\frac{1}{x}\\right) = x$ for $x \\ne 0$, a student finds $f(2)$. Step 1: Replacing $x$ by $\\frac{1}{x}$: $2f\\left(\\frac{1}{x}\\right) + f(x) = \\frac{1}{x}$. Step 2: Doubling the given equation: $4f(x) + 2f\\left(\\frac{1}{x}\\right) = 2x$. Step 3: Subtracting: $3f(x) = 2x + \\frac{1}{x}$. Step 4: So $f(2) = \\frac{4 + 1/2}{3} = \\frac{3}{2}$. What is the correct value of $f(2)$?",
+    "options": [
+      "$\\frac{3}{2}$",
+      "$\\frac{7}{6}$",
+      "$\\frac{7}{3}$",
+      "$\\frac{5}{6}$"
+    ],
+    "answer": 1,
+    "explanation": "Step 3 is wrong: subtracting gives $3f(x) = 2x - \\frac{1}{x}$. Then $f(2) = \\frac{4 - 1/2}{3} = \\frac{7}{6}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For $f(x) = \\frac{x + |x|}{2}$ a student evaluates $f(-3)$. Step 1: $|-3| = -3$. Step 2: $f(-3) = \\frac{-3 + (-3)}{2}$. Step 3: $= -3$. What is the correct value of $f(-3)$?",
+    "options": [
+      "$3$",
+      "$-6$",
+      "$-3$",
+      "$0$"
+    ],
+    "answer": 3,
+    "explanation": "Step 1 is wrong: $|-3| = 3$, so $f(-3) = \\frac{-3 + 3}{2} = 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For the greatest integer function $f(x) = [x]$ a student evaluates $f(-2.4) + f(2.4)$. Step 1: $[2.4] = 2$. Step 2: $[-2.4] = -2$. Step 3: The sum is $2 + (-2) = 0$. What is the correct value of the sum?",
+    "options": [
+      "$0$",
+      "$1$",
+      "$-2$",
+      "$-1$"
+    ],
+    "answer": 3,
+    "explanation": "Step 2 is wrong: $[x]$ is the greatest integer not exceeding $x$, and $-3 \\le -2.4$, so $[-2.4] = -3$. The sum is $2 - 3 = -1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A student finds the range of $f(x) = \\frac{2x + 1}{x - 3}$, $x \\ne 3$. Step 1: Let $y = \\frac{2x + 1}{x - 3}$. Step 2: Then $xy - 3y = 2x + 1$. Step 3: So $x(y - 2) = 3y - 1$. Step 4: Thus $x$ exists for every $y \\ne 2$, and the range is $\\mathbb{R} - \\{2\\}$. Which step is wrong?",
+    "options": [
+      "Step 1",
+      "Step 2",
+      "Step 3",
+      "Step 4"
+    ],
+    "answer": 2,
+    "explanation": "Step 3 is wrong: moving terms gives $x(y - 2) = 3y + 1$, so $x = \\frac{3y + 1}{y - 2}$. The range $\\mathbb{R} - \\{2\\}$ happens to survive the slip."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For $A = \\{1, 2, 3\\}$ a student counts the pairs $(a, b)$ in $A \\times A$ with $a < b$. Step 1: $n(A \\times A) = 9$. Step 2: Exactly 3 pairs have $a = b$. Step 3: The other 6 pairs split equally between $a < b$ and $a > b$. Step 4: So 6 pairs have $a < b$. What is the correct number of pairs with $a < b$?",
+    "options": [
+      "$4$",
+      "$3$",
+      "$9$",
+      "$6$"
+    ],
+    "answer": 1,
+    "explanation": "Step 4 is wrong: splitting 6 equally gives 3 pairs with $a < b$, namely $(1, 2)$, $(1, 3)$ and $(2, 3)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A student proves that the relation $a \\,R\\, b \\iff a - b$ is even is an equivalence relation on $\\mathbb{Z}$. Step 1: Reflexive: $a - a = 0$ is even. Step 2: Symmetric: if $a - b$ is even then $b - a = -(a - b)$ is even. Step 3: Transitive: if $a - b$ and $b - c$ are even, then $a - c = (a - b) - (b - c)$ is even. Step 4: Hence $R$ is an equivalence relation. Which step is wrong?",
+    "options": [
+      "Step 1",
+      "Step 2",
+      "Step 3",
+      "Step 4"
+    ],
+    "answer": 2,
+    "explanation": "Step 3 is wrong: $(a - b) - (b - c) = a - 2b + c$, not $a - c$. The correct identity is $a - c = (a - b) + (b - c)$, a sum of two even numbers."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A student finds the sum of the solutions of $|x - 3| = 5$. Step 1: $x - 3 = 5$ or $x - 3 = -5$. Step 2: So $x = 8$ or $x = 2$. Step 3: The sum of the solutions is $10$. What is the correct sum of the solutions?",
+    "options": [
+      "$2$",
+      "$6$",
+      "$16$",
+      "$10$"
+    ],
+    "answer": 1,
+    "explanation": "Step 2 is wrong: $x - 3 = -5$ gives $x = -2$. The solutions are 8 and $-2$, with sum 6."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student solves $|2x - 1| < 5$. Step 1: $-5 < 2x - 1 < 5$. Step 2: $-6 < 2x < 4$. Step 3: $-3 < x < 2$. Which step is wrong?",
+    "options": [
+      "Step 1",
+      "Step 2",
+      "Step 3",
+      "No step is wrong"
+    ],
+    "answer": 1,
+    "explanation": "Step 2 is wrong: adding 1 throughout gives $-4 < 2x < 6$, so the solution is $-2 < x < 3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student solves $|x + 2| \\ge 3$. Step 1: $-3 \\le x + 2 \\le 3$. Step 2: Subtracting 2: $-5 \\le x \\le 1$. Step 3: So the solution set is $[-5, 1]$. What is the correct solution set?",
+    "options": [
+      "$-1 \\le x \\le 5$",
+      "$x \\ge 1$",
+      "$x \\le -5$ or $x \\ge 1$",
+      "$-5 \\le x \\le 1$"
+    ],
+    "answer": 2,
+    "explanation": "Step 1 is wrong: $|u| \\ge 3$ means $u \\le -3$ or $u \\ge 3$. So $x + 2 \\le -3$ or $x + 2 \\ge 3$, giving $x \\le -5$ or $x \\ge 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A student rationalises $\\frac{1}{\\sqrt{5} - \\sqrt{3}}$. Step 1: Multiply top and bottom by $\\sqrt{5} + \\sqrt{3}$. Step 2: The denominator becomes $(\\sqrt{5})^2 + (\\sqrt{3})^2 = 8$. Step 3: The result is $\\frac{\\sqrt{5} + \\sqrt{3}}{8}$. What is the correct result?",
+    "options": [
+      "$\\sqrt{5} + \\sqrt{3}$",
+      "$\\frac{\\sqrt{5} + \\sqrt{3}}{2}$",
+      "$\\frac{\\sqrt{5} - \\sqrt{3}}{2}$",
+      "$\\frac{\\sqrt{5} + \\sqrt{3}}{8}$"
+    ],
+    "answer": 1,
+    "explanation": "Step 2 is wrong: $(\\sqrt{5} - \\sqrt{3})(\\sqrt{5} + \\sqrt{3}) = 5 - 3 = 2$, so the result is $\\frac{\\sqrt{5} + \\sqrt{3}}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A student proves that $\\sqrt{2}$ is irrational. Step 1: Suppose $\\sqrt{2} = \\frac{p}{q}$ with $p, q$ integers having no common factor. Step 2: Squaring, $p^2 = 2q$, so $p^2$ is even. Step 3: Then $p$ is even; writing $p = 2k$ gives $q^2 = 2k^2$, so $q$ is even. Step 4: Both $p$ and $q$ are even, a contradiction. Which step is wrong?",
+    "options": [
+      "Step 1",
+      "Step 2",
+      "Step 3",
+      "Step 4"
+    ],
+    "answer": 1,
+    "explanation": "Step 2 is wrong: squaring $\\sqrt{2} = \\frac{p}{q}$ gives $p^2 = 2q^2$. With the correct equation the rest of the proof goes through."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student writes $x = 0.\\overline{45} = 0.4545\\ldots$ as a fraction. Step 1: $10x = 4.5454\\ldots$ Step 2: $10x - x = 4$, so $9x = 4$. Step 3: So $x = \\frac{4}{9}$. What is the correct fraction?",
+    "options": [
+      "$\\frac{5}{11}$",
+      "$\\frac{9}{20}$",
+      "$\\frac{9}{22}$",
+      "$\\frac{4}{9}$"
+    ],
+    "answer": 0,
+    "explanation": "Step 2 is wrong: $4.5454\\ldots - 0.4545\\ldots = 4.0909\\ldots$, not 4. Using $100x - x = 45$ instead gives $x = \\frac{45}{99} = \\frac{5}{11}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A student negates the statement \\\"All prime numbers are odd.\\\" Step 1: The statement has the form $\\forall x\\, P(x)$. Step 2: Its negation is $\\forall x\\, \\neg P(x)$. Step 3: So the negation is \\\"All prime numbers are not odd.\\\" What is the correct negation?",
+    "options": [
+      "All prime numbers are not odd.",
+      "No prime number is odd.",
+      "All odd numbers are prime.",
+      "Some prime number is not odd."
+    ],
+    "answer": 3,
+    "explanation": "Step 2 is wrong: $\\neg \\forall x\\, P(x)$ is $\\exists x\\, \\neg P(x)$. So the negation is \\\"Some prime number is not odd\\\", which is true because 2 is prime."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "With $p$ true and $q$ false, a student finds the truth value of $(p \\to q) \\lor (q \\to p)$. Step 1: $p \\to q$ is false. Step 2: $q \\to p$ is true. Step 3: False $\\lor$ true is false. Which step is wrong?",
+    "options": [
+      "Step 1",
+      "Step 2",
+      "Step 3",
+      "No step is wrong"
+    ],
+    "answer": 2,
+    "explanation": "Step 3 is wrong: a disjunction is true when at least one part is true, so the statement is true."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student writes the contrapositive of \\\"If $n^2$ is even, then $n$ is even.\\\" Step 1: Let $p$: $n^2$ is even, and $q$: $n$ is even. Step 2: The contrapositive of $p \\to q$ is $q \\to p$. Step 3: So it reads \\\"If $n$ is even, then $n^2$ is even.\\\" Which step is wrong?",
+    "options": [
+      "Step 1",
+      "Step 2",
+      "Step 3",
+      "No step is wrong"
+    ],
+    "answer": 1,
+    "explanation": "Step 2 is wrong: $q \\to p$ is the converse. The contrapositive is $\\neg q \\to \\neg p$: \\\"If $n$ is odd, then $n^2$ is odd.\\\""
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A student claims that $p \\to q$ is equivalent to $\\neg p \\to \\neg q$. Step 1: $p \\to q \\equiv \\neg p \\lor q$. Step 2: $\\neg p \\to \\neg q \\equiv p \\lor \\neg q$. Step 3: $\\neg p \\lor q$ and $p \\lor \\neg q$ have the same truth table. Step 4: So the two statements are equivalent. Which step is wrong?",
+    "options": [
+      "Step 1",
+      "Step 2",
+      "Step 3",
+      "Step 4"
+    ],
+    "answer": 2,
+    "explanation": "Step 3 is wrong: with $p$ true and $q$ false, $\\neg p \\lor q$ is false but $p \\lor \\neg q$ is true. A statement and its inverse are not equivalent."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A student simplifies $\\neg(p \\lor \\neg q)$. Step 1: $\\neg(p \\lor \\neg q) = \\neg p \\lor \\neg(\\neg q)$. Step 2: $= \\neg p \\lor q$. Step 3: This is equivalent to $p \\to q$. What is the correct simplified form?",
+    "options": [
+      "$\\neg p \\land q$",
+      "$p \\land \\neg q$",
+      "$\\neg p \\land \\neg q$",
+      "$\\neg p \\lor q$"
+    ],
+    "answer": 0,
+    "explanation": "Step 1 is wrong: De Morgan's law turns $\\lor$ into $\\land$: $\\neg(p \\lor \\neg q) = \\neg p \\land q$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student counts the rows of the truth table of $p \\to (q \\land r)$ that are false. Step 1: The statement is false exactly when $p$ is true and $q \\land r$ is false. Step 2: $q \\land r$ is false in 1 of the 4 cases of $(q, r)$. Step 3: So exactly 1 row is false. What is the correct number of false rows?",
+    "options": [
+      "$1$",
+      "$5$",
+      "$4$",
+      "$3$"
+    ],
+    "answer": 3,
+    "explanation": "Step 2 is wrong: $q \\land r$ is true only when both are true, so it is false in 3 of the 4 cases. With $p$ true that gives 3 false rows."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "With $p$ false and $q$ false, a student finds the truth value of $p \\leftrightarrow q$. Step 1: $p \\leftrightarrow q$ means $(p \\to q) \\land (q \\to p)$. Step 2: $p \\to q$ is true, since $p$ is false. Step 3: $q \\to p$ is false. Step 4: So $p \\leftrightarrow q$ is false. Which step is wrong?",
+    "options": [
+      "Step 1",
+      "Step 2",
+      "Step 3",
+      "Step 4"
+    ],
+    "answer": 2,
+    "explanation": "Step 3 is wrong: $q$ is false, so $q \\to p$ is true. Both parts are true, and $p \\leftrightarrow q$ is true, as expected when $p$ and $q$ have the same value."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A student negates \\\"$\\forall x \\in \\mathbb{R}\\ \\exists y \\in \\mathbb{R},\\ y > x$\\\". Step 1: The negation is $\\exists x\\ \\neg(\\exists y,\\ y > x)$. Step 2: $\\neg(\\exists y,\\ y > x)$ is $\\forall y\\ \\neg(y > x)$. Step 3: $\\neg(y > x)$ is $y < x$. Step 4: So the negation is $\\exists x\\ \\forall y,\\ y < x$. What is the correct negation?",
+    "options": [
+      "$\\exists x\\ \\exists y,\\ y \\le x$",
+      "$\\exists x\\ \\forall y,\\ y \\le x$",
+      "$\\exists x\\ \\forall y,\\ y < x$",
+      "$\\forall x\\ \\exists y,\\ y \\le x$"
+    ],
+    "answer": 1,
+    "explanation": "Step 3 is wrong: the negation of $y > x$ is $y \\le x$, not $y < x$. So the negation is $\\exists x\\ \\forall y,\\ y \\le x$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student solves $x^2 < 9$ for real $x$. Step 1: Taking square roots, $x < 3$. Step 2: Check: $x = 0$ gives $0 < 9$, which is true. Step 3: So the solution set is $(-\\infty, 3)$. What is the correct solution set?",
+    "options": [
+      "$(-\\infty, -3) \\cup (3, \\infty)$",
+      "$(-3, 3)$",
+      "$[-3, 3]$",
+      "$(-\\infty, 3)$"
+    ],
+    "answer": 1,
+    "explanation": "Step 1 is wrong: $x^2 < 9$ means $|x| < 3$, that is $-3 < x < 3$. For example $x = -5$ satisfies $x < 3$ but $x^2 = 25$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A student checks the triangle inequality $|a + b| \\le |a| + |b|$ for $a = 3$, $b = -5$. Step 1: $|a + b| = |-2| = 2$. Step 2: $|a| + |b| = 3 + (-5) = -2$. Step 3: Since $2 \\le -2$ is false, the inequality fails here. Which step is wrong?",
+    "options": [
+      "Step 1",
+      "Step 2",
+      "Step 3",
+      "No step is wrong"
+    ],
+    "answer": 1,
+    "explanation": "Step 2 is wrong: $|-5| = 5$, so $|a| + |b| = 8$ and $2 \\le 8$ holds."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student decides which is larger, $2^{30}$ or $3^{20}$. Step 1: $2^{30} = (2^3)^{10} = 8^{10}$. Step 2: $3^{20} = (3^2)^{10} = 6^{10}$. Step 3: Since $8 > 6$, $8^{10} > 6^{10}$. Step 4: So $2^{30}$ is larger. Which step is wrong?",
+    "options": [
+      "Step 1",
+      "Step 2",
+      "Step 3",
+      "Step 4"
+    ],
+    "answer": 1,
+    "explanation": "Step 2 is wrong: $3^2 = 9$, so $3^{20} = 9^{10}$. Since $9 > 8$, $3^{20}$ is the larger number."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A student solves $|x - 1| + |x - 4| = 3$. Step 1: For $x < 1$: $5 - 2x = 3$ gives $x = 1$, which is not in this case. Step 2: For $1 \\le x \\le 4$: $(x - 1) + (4 - x) = 3$, which is true for every such $x$. Step 3: For $x > 4$: $2x - 5 = 3$ gives $x = 4$, which is not in this case. Step 4: So the equation has no solution. What is the correct solution set?",
+    "options": [
+      "$(1, 4)$",
+      "$\\emptyset$",
+      "$[1, 4]$",
+      "$\\{1, 4\\}$"
+    ],
+    "answer": 2,
+    "explanation": "Step 4 is wrong: Step 2 shows every $x$ with $1 \\le x \\le 4$ satisfies the equation, so the solution set is $[1, 4]$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A student simplifies $\\sqrt{12} + \\sqrt{27}$. Step 1: $\\sqrt{12} = 2\\sqrt{3}$. Step 2: $\\sqrt{27} = 9\\sqrt{3}$. Step 3: The sum is $11\\sqrt{3}$. What is the correct value?",
+    "options": [
+      "$5\\sqrt{3}$",
+      "$11\\sqrt{3}$",
+      "$6\\sqrt{3}$",
+      "$\\sqrt{39}$"
+    ],
+    "answer": 0,
+    "explanation": "Step 2 is wrong: $27 = 9 \\times 3$, so $\\sqrt{27} = 3\\sqrt{3}$. The sum is $2\\sqrt{3} + 3\\sqrt{3} = 5\\sqrt{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student solves $\\frac{x - 2}{x + 3} \\ge 0$. Step 1: The critical points are $x = 2$ and $x = -3$. Step 2: The expression is $\\ge 0$ for $x \\le -3$ or $x \\ge 2$. Step 3: So the solution set is $(-\\infty, -3] \\cup [2, \\infty)$. What is the correct solution set?",
+    "options": [
+      "$(-3, 2]$",
+      "$(-\\infty, -3] \\cup [2, \\infty)$",
+      "$[-3, 2]$",
+      "$(-\\infty, -3) \\cup [2, \\infty)$"
+    ],
+    "answer": 3,
+    "explanation": "Step 2 is wrong: at $x = -3$ the denominator is zero, so $-3$ must be excluded. The solution set is $(-\\infty, -3) \\cup [2, \\infty)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A student solves $\\frac{1}{x - 1} < 1$. Step 1: We need $x \\ne 1$. Step 2: Multiplying both sides by $x - 1$: $1 < x - 1$. Step 3: So $x > 2$. What is the correct solution set?",
+    "options": [
+      "$x < 2$",
+      "$1 < x < 2$",
+      "$x > 2$",
+      "$x < 1$ or $x > 2$"
+    ],
+    "answer": 3,
+    "explanation": "Step 2 is wrong: $x - 1$ may be negative, which reverses the inequality. Writing $\\frac{1}{x - 1} - 1 = \\frac{2 - x}{x - 1} < 0$ gives $x < 1$ or $x > 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "It is known that $p \\to q$ is true and $q$ is false. A student reasons about $p$. Step 1: $p \\to q$ is true. Step 2: $q$ is false. Step 3: If $p$ were true, $q$ would have to be true. Step 4: So $p$ is true. What is the correct conclusion about $p$?",
+    "options": [
+      "$p$ may be true or false",
+      "$q \\to p$ is false",
+      "$p$ is true",
+      "$p$ is false"
+    ],
+    "answer": 3,
+    "explanation": "Step 4 is wrong: Step 3 shows $p$ true would force $q$ true, which contradicts $q$ false. So $p$ is false (modus tollens)."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "With $p$, $q$ true and $r$ false, a student finds the truth value of $\\neg(p \\land q) \\to r$. Step 1: $p \\land q$ is true. Step 2: $\\neg(p \\land q)$ is false. Step 3: False $\\to$ false is false, so the statement is false. Which step is wrong?",
+    "options": [
+      "Step 1",
+      "Step 2",
+      "Step 3",
+      "No step is wrong"
+    ],
+    "answer": 2,
+    "explanation": "Step 3 is wrong: an implication with a false hypothesis is true, so $\\neg(p \\land q) \\to r$ is true."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student examines $[(p \\to q) \\land p] \\to q$. Step 1: If $p$ is false, the hypothesis is false, so the implication is true. Step 2: If $p$ is true and $q$ false, $p \\to q$ is false, so the implication is true. Step 3: If $p$ and $q$ are true, the hypothesis and $q$ are true, so the implication is true. Step 4: So the statement is a contradiction. Which step is wrong?",
+    "options": [
+      "Step 1",
+      "Step 2",
+      "Step 3",
+      "Step 4"
+    ],
+    "answer": 3,
+    "explanation": "Step 4 is wrong: Steps 1 to 3 show the statement is true in every case, so it is a tautology (modus ponens), not a contradiction."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A student writes $\\{x \\in \\mathbb{R} : -2 < x \\le 5\\}$ in interval notation. Step 1: $-2$ is excluded, so a square bracket is used at $-2$. Step 2: $5$ is included, so a square bracket is used at $5$. Step 3: So the set is $[-2, 5]$. What is the correct interval?",
+    "options": [
+      "$(-2, 5]$",
+      "$[-2, 5]$",
+      "$[-2, 5)$",
+      "$(-2, 5)$"
+    ],
+    "answer": 0,
+    "explanation": "Step 1 is wrong: an excluded end point takes a round bracket. The set is $(-2, 5]$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A student proves that the square of any odd integer has the form $8k + 1$. Step 1: Write the odd integer as $n = 2m + 1$. Step 2: $n^2 = 4m^2 + 4m + 1$. Step 3: $= 4m(m + 1) + 1$. Step 4: $m(m + 1)$ is odd, so $4m(m + 1)$ is a multiple of 8. Which step is wrong?",
+    "options": [
+      "Step 1",
+      "Step 2",
+      "Step 3",
+      "Step 4"
+    ],
+    "answer": 3,
+    "explanation": "Step 4 is wrong: $m(m + 1)$ is a product of consecutive integers, so it is even, and that is why $4m(m + 1)$ is a multiple of 8. An odd $m(m + 1)$ would make it only a multiple of 4."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A student studies the set $S = \\left\\{1 - \\frac{1}{n} : n \\in \\mathbb{N}\\right\\}$. Step 1: The elements are $0, \\frac{1}{2}, \\frac{2}{3}, \\frac{3}{4}, \\ldots$ Step 2: They increase and every one is less than 1. Step 3: 1 belongs to $S$, so 1 is the maximum of $S$. Step 4: The supremum of $S$ is 1. Which step is wrong?",
+    "options": [
+      "Step 1",
+      "Step 2",
+      "Step 3",
+      "Step 4"
+    ],
+    "answer": 2,
+    "explanation": "Step 3 is wrong: $1 - \\frac{1}{n} = 1$ has no solution, so 1 is not in $S$ and $S$ has no maximum. Its supremum is still 1."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student simplifies $|3 - \\pi| + |\\pi - 4|$. Step 1: $3 - \\pi < 0$, so $|3 - \\pi| = \\pi - 3$. Step 2: $\\pi - 4 < 0$, so $|\\pi - 4| = \\pi - 4$. Step 3: The sum is $2\\pi - 7$. What is the correct value?",
+    "options": [
+      "$2\\pi - 7$",
+      "$1$",
+      "$-1$",
+      "$7 - 2\\pi$"
+    ],
+    "answer": 1,
+    "explanation": "Step 2 is wrong: a negative number's absolute value is its opposite, so $|\\pi - 4| = 4 - \\pi$. The sum is $(\\pi - 3) + (4 - \\pi) = 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A student classifies the number $\\sqrt{2.25}$. Step 1: $2.25 = \\frac{225}{100}$. Step 2: $\\sqrt{\\frac{225}{100}} = \\frac{15}{10}$. Step 3: $= 1.5$, which has a decimal point, so it is irrational. Which step is wrong?",
+    "options": [
+      "Step 1",
+      "Step 2",
+      "Step 3",
+      "No step is wrong"
+    ],
+    "answer": 2,
+    "explanation": "Step 3 is wrong: $1.5 = \\frac{3}{2}$ is a ratio of integers, so $\\sqrt{2.25}$ is rational."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A student finds the truth value of \\\"There exists a real number $x$ with $x^2 = -1$.\\\" Step 1: For every real $x$, $x^2 \\ge 0$. Step 2: So $x^2 = -1$ has no real solution. Step 3: Hence the statement is true. Which step is wrong?",
+    "options": [
+      "Step 1",
+      "Step 2",
+      "Step 3",
+      "No step is wrong"
+    ],
+    "answer": 2,
+    "explanation": "Step 3 is wrong: since no real $x$ satisfies $x^2 = -1$, the existence statement is false."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student tries to prove $1 + 3 + 5 + \\cdots + (2n - 1) = n^2$ by induction. Step 1: For $n = 1$: $1 = 1^2$. Step 2: Assume $1 + 3 + \\cdots + (2k - 1) = k^2$. Step 3: The next term is $2k + 3$, so the new sum is $k^2 + 2k + 3$. Step 4: This is not $(k + 1)^2$, so the formula fails. Which step is wrong?",
+    "options": [
+      "Step 1",
+      "Step 2",
+      "Step 3",
+      "Step 4"
+    ],
+    "answer": 2,
+    "explanation": "Step 3 is wrong: putting $n = k + 1$ in $2n - 1$ gives the next term $2k + 1$. Then $k^2 + 2k + 1 = (k + 1)^2$ and the proof is complete."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student tries to prove $1^2 + 2^2 + \\cdots + n^2 = \\frac{n(n + 1)(2n + 1)}{6}$ by induction. Step 1: For $n = 1$: $1 = \\frac{1 \\cdot 2 \\cdot 3}{6}$. Step 2: Assume the formula for $n = k$. Step 3: Adding the next term $k^2$: the sum is $\\frac{k(k + 1)(2k + 1)}{6} + k^2$. Step 4: This is not $\\frac{(k + 1)(k + 2)(2k + 3)}{6}$, so the formula fails. Which step is wrong?",
+    "options": [
+      "Step 1",
+      "Step 2",
+      "Step 3",
+      "Step 4"
+    ],
+    "answer": 2,
+    "explanation": "Step 3 is wrong: the next term is $(k + 1)^2$. Adding it gives $\\frac{(k + 1)(2k^2 + 7k + 6)}{6} = \\frac{(k + 1)(k + 2)(2k + 3)}{6}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A student \\\"proves\\\" that $n^2 + n$ is odd for every natural number $n$. Step 1: Assume $k^2 + k$ is odd. Step 2: $(k + 1)^2 + (k + 1) = k^2 + k + 2k + 2$. Step 3: $= (k^2 + k) + 2(k + 1)$, which is odd plus even, so odd. Step 4: Hence $n^2 + n$ is odd for every $n$. Which step is wrong?",
+    "options": [
+      "Step 1",
+      "Step 2",
+      "Step 3",
+      "Step 4"
+    ],
+    "answer": 3,
+    "explanation": "Steps 1 to 3 form a valid inductive step, but Step 4 concludes without a base case. At $n = 1$, $n^2 + n = 2$ is even, so the claim is false."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A student looks for the smallest natural number $n$ with $n! > 2^n$. Step 1: $n = 1$: $1 > 2$ is false. Step 2: $n = 2$: $2 > 4$ is false. Step 3: $n = 3$: $3! = 9 > 8$ is true. Step 4: So the smallest such $n$ is 3. What is the correct smallest $n$?",
+    "options": [
+      "$4$",
+      "$5$",
+      "$2$",
+      "$3$"
+    ],
+    "answer": 0,
+    "explanation": "Step 3 is wrong: $3! = 6$ and $6 > 8$ is false. At $n = 4$, $24 > 16$, so the smallest $n$ is 4."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student tries to prove by induction that $5^n - 1$ is divisible by 4. Step 1: For $n = 1$: $5 - 1 = 4$. Step 2: Assume $5^k - 1 = 4m$ for an integer $m$. Step 3: Then $5^{k+1} - 1 = 5(4m - 1) - 1 = 20m - 6$. Step 4: $20m - 6$ is not divisible by 4, so the claim fails. Which step is wrong?",
+    "options": [
+      "Step 1",
+      "Step 2",
+      "Step 3",
+      "Step 4"
+    ],
+    "answer": 2,
+    "explanation": "Step 3 is wrong: from $5^k - 1 = 4m$ we get $5^k = 4m + 1$, so $5^{k+1} - 1 = 5(4m + 1) - 1 = 4(5m + 1)$, which is divisible by 4."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A student tries to prove by induction that $7^n - 3^n$ is divisible by 4. Step 1: For $n = 1$: $7 - 3 = 4$. Step 2: Assume $4$ divides $7^k - 3^k$. Step 3: $7^{k+1} - 3^{k+1} = 7(7^k - 3^k) + 10 \\cdot 3^k$. Step 4: $10 \\cdot 3^k$ is not divisible by 4, so the claim fails. Which step is wrong?",
+    "options": [
+      "Step 1",
+      "Step 2",
+      "Step 3",
+      "Step 4"
+    ],
+    "answer": 2,
+    "explanation": "Step 3 is wrong: $7 \\cdot 7^k - 3 \\cdot 3^k = 7(7^k - 3^k) + 7 \\cdot 3^k - 3 \\cdot 3^k = 7(7^k - 3^k) + 4 \\cdot 3^k$, and both parts are divisible by 4."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student finds the least value of $x + \\frac{9}{x}$ for $x > 0$. Step 1: By AM $\\ge$ GM, $\\frac{x + 9/x}{2} \\ge \\sqrt{x \\cdot \\frac{9}{x}}$. Step 2: $\\sqrt{9} = 3$. Step 3: So $x + \\frac{9}{x} \\ge 3$. Step 4: The least value is 3. What is the correct least value?",
+    "options": [
+      "$3$",
+      "$9$",
+      "$18$",
+      "$6$"
+    ],
+    "answer": 3,
+    "explanation": "Step 3 is wrong: the factor 2 was dropped. $x + \\frac{9}{x} \\ge 2 \\times 3 = 6$, with equality at $x = 3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A student finds the least value of $4x + \\frac{1}{x}$ for $x > 0$. Step 1: $4x + \\frac{1}{x} \\ge 2\\sqrt{4x \\cdot \\frac{1}{x}} = 4$. Step 2: Equality needs $4x = \\frac{1}{x}$, that is $x = 2$. Step 3: So the least value is $4(2) + \\frac{1}{2} = 8.5$. What is the correct least value?",
+    "options": [
+      "$4$",
+      "$2$",
+      "$8.5$",
+      "$5$"
+    ],
+    "answer": 0,
+    "explanation": "Step 2 is wrong: $4x = \\frac{1}{x}$ gives $x^2 = \\frac{1}{4}$, so $x = \\frac{1}{2}$. Then $4 \\cdot \\frac{1}{2} + 2 = 4$, matching the bound in Step 1."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A student solves $3 - 2x > 7$. Step 1: Subtracting 3: $-2x > 4$. Step 2: Dividing by $-2$: $x > -2$. Step 3: So the solution set is $(-2, \\infty)$. What is the correct solution?",
+    "options": [
+      "$x < 2$",
+      "$x > 2$",
+      "$x > -2$",
+      "$x < -2$"
+    ],
+    "answer": 3,
+    "explanation": "Step 2 is wrong: dividing by a negative number reverses the inequality, so $x < -2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student solves $x^2 - 5x + 6 \\le 0$. Step 1: $(x - 2)(x - 3) \\le 0$. Step 2: A product is $\\le 0$ when its factors have opposite signs or one is zero. Step 3: So $x \\le 2$ or $x \\ge 3$. What is the correct solution set?",
+    "options": [
+      "$(2, 3)$",
+      "$(-\\infty, 2] \\cup [3, \\infty)$",
+      "$[2, 3]$",
+      "$[-3, -2]$"
+    ],
+    "answer": 2,
+    "explanation": "Step 3 is wrong: the factors have opposite signs only between the roots, so the solution is $2 \\le x \\le 3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A student finds the greatest value of $3x + 4y$ when $x^2 + y^2 = 1$. Step 1: By the Cauchy-Schwarz inequality, $(3x + 4y)^2 \\le (3^2 + 4^2)(x^2 + y^2)$. Step 2: The right side is $25 \\times 1 = 25$. Step 3: So $3x + 4y \\le 25$, and the greatest value is 25. What is the correct greatest value?",
+    "options": [
+      "$25$",
+      "$7$",
+      "$5$",
+      "$\\sqrt{7}$"
+    ],
+    "answer": 2,
+    "explanation": "Step 3 is wrong: $(3x + 4y)^2 \\le 25$ gives $3x + 4y \\le 5$, reached at $x = \\frac{3}{5}$, $y = \\frac{4}{5}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student tries to prove $a^2 + b^2 \\ge 2ab$ for all real $a, b$. Step 1: $(a + b)^2 \\ge 0$. Step 2: So $a^2 + 2ab + b^2 \\ge 0$. Step 3: Hence $a^2 + b^2 \\ge 2ab$. Which step is wrong?",
+    "options": [
+      "Step 1",
+      "Step 2",
+      "Step 3",
+      "No step is wrong"
+    ],
+    "answer": 2,
+    "explanation": "Step 3 is wrong: Step 2 only gives $a^2 + b^2 \\ge -2ab$. Starting from $(a - b)^2 \\ge 0$ gives $a^2 - 2ab + b^2 \\ge 0$, which is the required result."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student proves $2^n > n$ for every natural number $n$. Step 1: For $n = 1$: $2 > 1$. Step 2: Assume $2^k > k$. Step 3: Then $2^{k+1} = 2^k + 2 > k + 2$. Step 4: Since $k + 2 > k + 1$, $2^{k+1} > k + 1$. Which step is wrong?",
+    "options": [
+      "Step 1",
+      "Step 2",
+      "Step 3",
+      "Step 4"
+    ],
+    "answer": 2,
+    "explanation": "Step 3 is wrong: $2^{k+1} = 2 \\cdot 2^k$, not $2^k + 2$. Correctly, $2^{k+1} > 2k \\ge k + 1$ for $k \\ge 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student finds $\\frac{1}{1 \\cdot 2} + \\frac{1}{2 \\cdot 3} + \\cdots + \\frac{1}{9 \\cdot 10}$. Step 1: $\\frac{1}{k(k + 1)} = \\frac{1}{k} - \\frac{1}{k + 1}$. Step 2: The sum telescopes to $1 - \\frac{1}{n + 1}$ for $n$ terms. Step 3: With $n = 9$ this is $1 - \\frac{1}{9}$. Step 4: $= \\frac{8}{9}$. What is the correct value of the sum?",
+    "options": [
+      "$\\frac{8}{9}$",
+      "$\\frac{1}{10}$",
+      "$\\frac{9}{10}$",
+      "$\\frac{10}{11}$"
+    ],
+    "answer": 2,
+    "explanation": "Step 3 is wrong: with $n = 9$, $1 - \\frac{1}{n + 1} = 1 - \\frac{1}{10} = \\frac{9}{10}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Taking $a = 2$, $b = 5$ and $c = -3$, a student checks what happens to $a < b$ when both sides are multiplied by $c$. Step 1: $2 < 5$. Step 2: Multiplying by $-3$ keeps the sign: $-6 < -15$. Step 3: So $ac < bc$ when $c < 0$. Which step is wrong?",
+    "options": [
+      "Step 1",
+      "Step 2",
+      "Step 3",
+      "No step is wrong"
+    ],
+    "answer": 1,
+    "explanation": "Step 2 is wrong: multiplying by a negative number reverses the inequality, and indeed $-6 > -15$. So $ac > bc$ when $c < 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student counts the integers $x$ with $2x - 1 < x + 3 \\le 3x + 1$. Step 1: From $2x - 1 < x + 3$: $x < 4$. Step 2: From $x + 3 \\le 3x + 1$: $x \\le 1$. Step 3: Together, $x \\le 1$. Step 4: So there are infinitely many integer solutions. What is the correct number of integer solutions?",
+    "options": [
+      "$3$",
+      "$2$",
+      "$4$",
+      "infinitely many"
+    ],
+    "answer": 0,
+    "explanation": "Step 2 is wrong: $x + 3 \\le 3x + 1$ gives $2 \\le 2x$, so $x \\ge 1$. Then $1 \\le x < 4$, and the integers are 1, 2 and 3."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A student proves by induction that $n^3 - n$ is divisible by 6. Step 1: For $n = 1$: $1 - 1 = 0$, which is divisible by 6. Step 2: Assume $6$ divides $k^3 - k$. Step 3: $(k + 1)^3 - (k + 1) = (k^3 - k) + 3k(k + 1)$. Step 4: $3k(k + 1)$ is divisible by 6 because $k(k + 1)$ is divisible by 3. Which step is wrong?",
+    "options": [
+      "Step 1",
+      "Step 2",
+      "Step 3",
+      "Step 4"
+    ],
+    "answer": 3,
+    "explanation": "Step 4 is wrong: $k(k + 1)$ need not be divisible by 3 (take $k = 1$). It is a product of consecutive integers, so it is even, and that makes $3k(k + 1)$ divisible by 6."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student tries to prove $1 + 2 + 4 + \\cdots + 2^{n-1} = 2^n - 1$ by induction. Step 1: For $n = 1$: $1 = 2 - 1$. Step 2: Assume $1 + 2 + \\cdots + 2^{k-1} = 2^k - 1$. Step 3: The next term is $2^{k+1}$, so the new sum is $2^k - 1 + 2^{k+1}$. Step 4: $= 3 \\cdot 2^k - 1$, so the formula fails. Which step is wrong?",
+    "options": [
+      "Step 1",
+      "Step 2",
+      "Step 3",
+      "Step 4"
+    ],
+    "answer": 2,
+    "explanation": "Step 3 is wrong: the term after $2^{k-1}$ is $2^k$. Then $2^k - 1 + 2^k = 2^{k+1} - 1$ and the formula holds."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student uses Bernoulli's inequality $(1 + x)^n \\ge 1 + nx$ to get a lower bound for $(1.02)^{10}$. Step 1: Take $x = 0.02$ and $n = 10$. Step 2: $(1.02)^{10} \\ge 1 + 10(0.02)$. Step 3: $= 1.02$. What is the correct lower bound?",
+    "options": [
+      "$1.2$",
+      "$1.22$",
+      "$1.02$",
+      "$1.002$"
+    ],
+    "answer": 0,
+    "explanation": "Step 3 is wrong: $10 \\times 0.02 = 0.2$, so the bound is $1 + 0.2 = 1.2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A student compares the means of 4 and 9. Step 1: Arithmetic mean $= \\frac{4 + 9}{2} = 6.5$. Step 2: Geometric mean $= \\frac{4 \\times 9}{2} = 18$. Step 3: Since $18 > 6.5$, here GM exceeds AM, so AM $\\ge$ GM fails. Which step is wrong?",
+    "options": [
+      "Step 1",
+      "Step 2",
+      "Step 3",
+      "No step is wrong"
+    ],
+    "answer": 1,
+    "explanation": "Step 2 is wrong: the geometric mean is $\\sqrt{4 \\times 9} = 6$, and $6.5 \\ge 6$ agrees with AM $\\ge$ GM."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Positive numbers $a, b, c$ satisfy $a + b + c = 12$. A student finds the greatest value of $abc$. Step 1: By AM $\\ge$ GM, $\\frac{a + b + c}{3} \\ge \\sqrt[3]{abc}$. Step 2: So $4 \\ge \\sqrt[3]{abc}$. Step 3: So $abc \\le 12$. What is the correct greatest value of $abc$?",
+    "options": [
+      "$64$",
+      "$12$",
+      "$27$",
+      "$48$"
+    ],
+    "answer": 0,
+    "explanation": "Step 3 is wrong: cubing $4 \\ge \\sqrt[3]{abc}$ gives $abc \\le 64$, reached when $a = b = c = 4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A student proves $(a + b)(b + c)(c + a) \\ge 8abc$ for positive $a, b, c$. Step 1: $a + b \\ge 2\\sqrt{ab}$. Step 2: Similarly $b + c \\ge 2\\sqrt{bc}$ and $c + a \\ge 2\\sqrt{ca}$. Step 3: Multiplying, $(a + b)(b + c)(c + a) \\ge 8\\sqrt{ab \\cdot bc \\cdot ca}$. Step 4: Since $ab \\cdot bc \\cdot ca = abc$, the bound is $8\\sqrt{abc}$. Which step is wrong?",
+    "options": [
+      "Step 1",
+      "Step 2",
+      "Step 3",
+      "Step 4"
+    ],
+    "answer": 3,
+    "explanation": "Step 4 is wrong: $ab \\cdot bc \\cdot ca = a^2b^2c^2$, so $\\sqrt{ab \\cdot bc \\cdot ca} = abc$ and the bound is $8abc$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student tries to prove by induction that $4^n + 15n - 1$ is divisible by 9, starting with some checks. Step 1: For $n = 1$: $4 + 15 - 1 = 18$. Step 2: 18 is divisible by 9. Step 3: For $n = 2$: $16 + 30 - 1 = 46$, which is not divisible by 9, so the claim is false. Which step is wrong?",
+    "options": [
+      "Step 1",
+      "Step 2",
+      "Step 3",
+      "No step is wrong"
+    ],
+    "answer": 2,
+    "explanation": "Step 3 is wrong: $16 + 30 - 1 = 45 = 9 \\times 5$, so the claim survives this check (and is in fact true for all $n$)."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student proves $\\frac{1}{n + 1} + \\frac{1}{n + 2} + \\cdots + \\frac{1}{2n} \\ge \\frac{1}{2}$. Step 1: The sum has $n + 1$ terms. Step 2: Each term is at least $\\frac{1}{2n}$. Step 3: So the sum is at least $\\frac{n + 1}{2n}$. Which step is wrong?",
+    "options": [
+      "Step 1",
+      "Step 2",
+      "Step 3",
+      "No step is wrong"
+    ],
+    "answer": 0,
+    "explanation": "Step 1 is wrong: the denominators run from $n + 1$ to $2n$, which is $n$ terms. So the sum is at least $n \\cdot \\frac{1}{2n} = \\frac{1}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student solves $x^2 + 4 > 4x$ for real $x$. Step 1: $x^2 - 4x + 4 > 0$. Step 2: $(x - 2)^2 > 0$. Step 3: This is true for every real $x$. What is the correct solution set?",
+    "options": [
+      "$\\mathbb{R}$",
+      "$\\{2\\}$",
+      "$(2, \\infty)$",
+      "$\\mathbb{R} - \\{2\\}$"
+    ],
+    "answer": 3,
+    "explanation": "Step 3 is wrong: $(x - 2)^2 = 0$ at $x = 2$, so the strict inequality fails there. The solution set is all real $x$ except 2."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A student solves $|x - 1| > |x + 3|$. Step 1: Both sides are non-negative, so square: $(x - 1)^2 > (x + 3)^2$. Step 2: $x^2 - 2x + 1 > x^2 + 6x + 9$. Step 3: $-8x > 8$. Step 4: So $x > -1$. What is the correct solution?",
+    "options": [
+      "$x < -1$",
+      "$x > -1$",
+      "$x < 1$",
+      "$x > 1$"
+    ],
+    "answer": 0,
+    "explanation": "Step 4 is wrong: dividing $-8x > 8$ by $-8$ reverses the inequality, so $x < -1$. For example $x = -2$ gives $3 > 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student tries to prove by induction that $11^n - 6$ is divisible by 5. Step 1: For $n = 1$: $11 - 6 = 5$. Step 2: Assume $11^k - 6 = 5m$. Step 3: $11^{k+1} - 6 = 11(5m + 6) - 6 = 55m + 56$. Step 4: $55m + 56$ is not divisible by 5, so the claim fails. Which step is wrong?",
+    "options": [
+      "Step 1",
+      "Step 2",
+      "Step 3",
+      "Step 4"
+    ],
+    "answer": 2,
+    "explanation": "Step 3 is wrong: $11 \\times 6 - 6 = 60$, so $11^{k+1} - 6 = 55m + 60 = 5(11m + 12)$, which is divisible by 5."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student studies the claim that $n^2 - n + 41$ is prime for every natural number $n$. Step 1: $n = 1$: 41 is prime. Step 2: $n = 2$: 43 is prime. Step 3: $n = 3$: 47 is prime. Step 4: Since it holds for $n = 1, 2, 3$, it holds for every $n$. Which step is wrong?",
+    "options": [
+      "Step 1",
+      "Step 2",
+      "Step 3",
+      "Step 4"
+    ],
+    "answer": 3,
+    "explanation": "Step 4 is wrong: checking a few cases is not a proof. At $n = 41$ the value is $41^2$, which is not prime."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A student proves $2^n \\ge n^2$ for $n \\ge 4$ by induction. Step 1: For $n = 4$: $16 \\ge 16$. Step 2: Assume $2^k \\ge k^2$ with $k \\ge 4$. Step 3: Then $2^{k+1} \\ge 2k^2$. Step 4: $2k^2 \\ge (k + 1)^2$ because $k^2 \\ge 2k + 1$ holds for every $k \\ge 1$. Which step is wrong?",
+    "options": [
+      "Step 1",
+      "Step 2",
+      "Step 3",
+      "Step 4"
+    ],
+    "answer": 3,
+    "explanation": "Step 4 is wrong: $k^2 \\ge 2k + 1$ fails for $k = 1$ and $k = 2$. It does hold for $k \\ge 3$, which covers $k \\ge 4$, so the proof is repaired by that remark."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A student finds the range of $x + \\frac{1}{x}$ for $x < 0$. Step 1: Put $x = -t$ with $t > 0$. Step 2: $t + \\frac{1}{t} \\ge 2$. Step 3: So $x + \\frac{1}{x} = -\\left(t + \\frac{1}{t}\\right) \\ge -2$. What is the correct range?",
+    "options": [
+      "$[-2, 0)$",
+      "$(-\\infty, -2]$",
+      "$[-2, \\infty)$",
+      "$(-\\infty, 2]$"
+    ],
+    "answer": 1,
+    "explanation": "Step 3 is wrong: multiplying $t + \\frac{1}{t} \\ge 2$ by $-1$ reverses it, so $x + \\frac{1}{x} \\le -2$. The range is $(-\\infty, -2]$."
+  }
+]

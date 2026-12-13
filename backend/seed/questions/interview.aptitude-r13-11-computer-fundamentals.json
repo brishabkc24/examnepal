@@ -1,0 +1,1442 @@
+[
+  {
+    "subject": "aptitude",
+    "topic": "Number Systems and Conversions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Without converting digit by digit, how many 1s are there in the binary form of the decimal number 1023?",
+    "options": [
+      "9",
+      "11",
+      "10",
+      "1"
+    ],
+    "answer": 2,
+    "explanation": "1023 = 1024 - 1 = $2^{10} - 1$, and one less than a power of two is a run of 1s: 1111111111, which has ten 1s."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Number Systems and Conversions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "What is the decimal number 4095 written in hexadecimal?",
+    "options": [
+      "FFF",
+      "7FF",
+      "1000",
+      "FFE"
+    ],
+    "answer": 0,
+    "explanation": "4095 = 4096 - 1 = $16^3 - 1$, the largest three-digit hexadecimal number, which is FFF."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Number Systems and Conversions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "What is the hexadecimal number 1000 in decimal?",
+    "options": [
+      "256",
+      "1000",
+      "65536",
+      "4096"
+    ],
+    "answer": 3,
+    "explanation": "Hex 1000 is a 1 in the $16^3$ place, so it equals $16^3 = 4096$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Number Systems and Conversions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In the octal system, what is 777 + 1?",
+    "options": [
+      "1001",
+      "1000",
+      "778",
+      "800"
+    ],
+    "answer": 1,
+    "explanation": "777 is the largest three-digit octal number, since octal has no digit 8; adding 1 carries through every place, giving 1000."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Number Systems and Conversions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The hexadecimal number FF is multiplied by 2. What is the product in hexadecimal?",
+    "options": [
+      "FE",
+      "1FE",
+      "1FF",
+      "2FE"
+    ],
+    "answer": 1,
+    "explanation": "Doubling shifts the bits one place left: 11111111 becomes 111111110, which is 1FE. Check: 255 × 2 = 510 = 1 × 256 + 15 × 16 + 14."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Number Systems and Conversions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "What is the hexadecimal number 3F written in octal?",
+    "options": [
+      "73",
+      "63",
+      "37",
+      "77"
+    ],
+    "answer": 3,
+    "explanation": "3F = 3 × 16 + 15 = 63 = 64 - 1 = $8^2 - 1$, the largest two-digit octal number, 77."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Number Systems and Conversions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which of these hexadecimal numbers is even?",
+    "options": [
+      "7B",
+      "1C4",
+      "F9",
+      "3A5"
+    ],
+    "answer": 1,
+    "explanation": "Every place value in hexadecimal except the last is a multiple of 16, so only the last digit decides; 4 is even while 5, B (11) and 9 are odd."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Number Systems and Conversions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which of these binary numbers is exactly divisible by 4?",
+    "options": [
+      "101110",
+      "111010",
+      "100110",
+      "110100"
+    ],
+    "answer": 3,
+    "explanation": "A binary number is divisible by 4 exactly when its last two bits are 00. Only 110100 ends in 00, and it equals 52 = 4 × 13."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Number Systems and Conversions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "What is the remainder when the hexadecimal number 2D4 is divided by 15?",
+    "options": [
+      "9",
+      "4",
+      "0",
+      "1"
+    ],
+    "answer": 1,
+    "explanation": "16 leaves remainder 1 on division by 15, so a hex number leaves the same remainder as its digit sum: 2 + 13 + 4 = 19, and 19 - 15 = 4. Check: 2D4 = 724 = 48 × 15 + 4."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Number Systems and Conversions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In 16-bit two's complement, how is -1 written in hexadecimal?",
+    "options": [
+      "FFFF",
+      "8000",
+      "7FFF",
+      "8001"
+    ],
+    "answer": 0,
+    "explanation": "In two's complement, -1 is all bits 1 (adding 1 to it gives 0 with the carry lost), and sixteen 1s are FFFF in hexadecimal."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Number Systems and Conversions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In 8-bit two's complement, the bit pattern 10000000 is negated by inverting every bit and adding 1. What pattern results?",
+    "options": [
+      "01111111",
+      "10000000",
+      "00000000",
+      "10000001"
+    ],
+    "answer": 1,
+    "explanation": "Inverting gives 01111111 and adding 1 gives 10000000 again. The pattern stands for -128, and +128 does not fit in 8-bit two's complement, so it maps to itself."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Number Systems and Conversions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "What is the decimal number 80 written in base 9?",
+    "options": [
+      "108",
+      "80",
+      "89",
+      "88"
+    ],
+    "answer": 3,
+    "explanation": "80 = 81 - 1 = $9^2 - 1$, the largest two-digit number in base 9, which is 88. Check: 8 × 9 + 8 = 80."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Number Systems and Conversions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "What is the decimal fraction 0.75 written in octal?",
+    "options": [
+      "0.75",
+      "0.06",
+      "0.6",
+      "0.11"
+    ],
+    "answer": 2,
+    "explanation": "Multiply by 8: 0.75 × 8 = 6 exactly with nothing left over, so 0.75 in octal is 0.6."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Number Systems and Conversions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "What is the hexadecimal number A multiplied by the hexadecimal number A, with the product written in hexadecimal?",
+    "options": [
+      "1A",
+      "AA",
+      "64",
+      "100"
+    ],
+    "answer": 2,
+    "explanation": "A is 10, and 10 × 10 = 100 in decimal = 6 × 16 + 4, which is 64 in hexadecimal."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Boolean Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "What does $A \\oplus A \\oplus A \\oplus A \\oplus A$ (five copies of A joined by XOR) simplify to?",
+    "options": [
+      "A",
+      "$\\overline{A}$",
+      "0",
+      "1"
+    ],
+    "answer": 0,
+    "explanation": "Since $A \\oplus A = 0$, the first four copies cancel in pairs, leaving $0 \\oplus A = A$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Boolean Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The expression $A \\cdot \\overline{A} \\cdot B + C$ simplifies to",
+    "options": [
+      "A + C",
+      "B + C",
+      "C",
+      "1"
+    ],
+    "answer": 2,
+    "explanation": "$A \\cdot \\overline{A} = 0$, so the whole first term is 0 and only C remains."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Boolean Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "What is the bitwise XOR 1010 ⊕ 1100 ⊕ 1010?",
+    "options": [
+      "0110",
+      "1100",
+      "1010",
+      "0000"
+    ],
+    "answer": 1,
+    "explanation": "XOR is order-free and 1010 ⊕ 1010 = 0000, so the two copies of 1010 cancel and 1100 is left."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Boolean Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "One input of a two-input XOR gate is tied permanently to 1. How does the gate treat the other input X?",
+    "options": [
+      "It acts as a NOT gate, giving the complement of X",
+      "Its output is always 1",
+      "It passes X through unchanged",
+      "Its output is always 0"
+    ],
+    "answer": 0,
+    "explanation": "$X \\oplus 1 = \\overline{X}$: the output is 1 when X is 0 and 0 when X is 1, so the gate inverts X."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Boolean Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In the chain $W + \\overline{W}X + \\overline{W}\\,\\overline{X}Y + \\overline{W}\\,\\overline{X}\\,\\overline{Y}Z$, every term carries one more complemented letter than the one before. What does the whole chain reduce to?",
+    "options": [
+      "W + X + Y + Z",
+      "W + Z",
+      "WXYZ",
+      "W"
+    ],
+    "answer": 0,
+    "explanation": "$W + \\overline{W}X = W + X$. Then $\\overline{W}\\,\\overline{X}$ is the complement of W + X, so adding $\\overline{W}\\,\\overline{X}Y$ gives W + X + Y, and the same step once more gives W + X + Y + Z."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Boolean Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The expression $AB + A\\overline{B} + \\overline{A}\\,\\overline{B}$ simplifies to",
+    "options": [
+      "1",
+      "$\\overline{A} + B$",
+      "$A + \\overline{B}$",
+      "A"
+    ],
+    "answer": 2,
+    "explanation": "$AB + A\\overline{B} = A$, and $A + \\overline{A}\\,\\overline{B} = A + \\overline{B}$. Check: the only missing term is $\\overline{A}B$, the one row where $A + \\overline{B}$ is 0."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Boolean Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "F = A + B + C + D + E is a five-input OR. In how many of the 32 rows of its truth table is F equal to 1?",
+    "options": [
+      "1",
+      "16",
+      "5",
+      "31"
+    ],
+    "answer": 3,
+    "explanation": "An OR gate gives 0 only when every input is 0, which is one row, so F = 1 in the other 32 - 1 = 31 rows."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Boolean Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "What is the dual of the Boolean identity A + BC = (A + B)(A + C)?",
+    "options": [
+      "A + B + C = AB + AC",
+      "$\\overline{A} + \\overline{B}\\,\\overline{C} = (\\overline{A} + \\overline{B})(\\overline{A} + \\overline{C})$",
+      "A(B + C) = AB + AC",
+      "(A + B)(A + C) = A + BC"
+    ],
+    "answer": 2,
+    "explanation": "To form the dual, swap + with · (and 0 with 1) and leave the variables uncomplemented: A + BC becomes A(B + C), and (A + B)(A + C) becomes AB + AC."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Boolean Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The expression $\\overline{\\overline{A} + \\overline{B} + \\overline{C}}$ equals",
+    "options": [
+      "ABC",
+      "$\\overline{ABC}$",
+      "$\\overline{A}\\,\\overline{B}\\,\\overline{C}$",
+      "A + B + C"
+    ],
+    "answer": 0,
+    "explanation": "By De Morgan's theorem the complement of a sum is the product of the complements, and each double complement cancels, giving ABC."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Boolean Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A three-input majority gate gives 1 when at least two of its inputs are 1. Two of its inputs are joined and driven by signal X, and the third is driven by Y. What is the output?",
+    "options": [
+      "X + Y",
+      "X",
+      "X · Y",
+      "Y"
+    ],
+    "answer": 1,
+    "explanation": "The two joined inputs always agree, so they form a majority by themselves and Y can never outvote them: the output equals X."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Boolean Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "$F = AB + \\overline{A}C$. What does F equal whenever B = C?",
+    "options": [
+      "1",
+      "AB",
+      "A",
+      "B"
+    ],
+    "answer": 3,
+    "explanation": "With C = B, $F = AB + \\overline{A}B = B(A + \\overline{A}) = B$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Boolean Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "What is the fewest number of two-input NAND gates needed to build a two-input OR gate?",
+    "options": [
+      "4",
+      "1",
+      "3",
+      "2"
+    ],
+    "answer": 2,
+    "explanation": "$A + B = \\overline{\\overline{A} \\cdot \\overline{B}}$: one NAND with tied inputs makes $\\overline{A}$, another makes $\\overline{B}$, and a third NANDs them, so 3 gates."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Boolean Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A byte x = 10110100 is ANDed bit by bit with x - 1 = 10110011. What is the result?",
+    "options": [
+      "00000111",
+      "10110111",
+      "10110000",
+      "10110100"
+    ],
+    "answer": 2,
+    "explanation": "Subtracting 1 flips the lowest 1 bit and the 0s below it, so x AND (x - 1) clears exactly the lowest set bit of x: 10110100 becomes 10110000."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Computer Hardware",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A processor runs at 4 GHz. How many clock cycles pass in one microsecond?",
+    "options": [
+      "4,000",
+      "400",
+      "4,000,000",
+      "250"
+    ],
+    "answer": 0,
+    "explanation": "4 GHz is $4 \\times 10^9$ cycles per second and a microsecond is $10^{-6}$ s, so $4 \\times 10^9 \\times 10^{-6} = 4{,}000$ cycles."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Computer Hardware",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A program takes 8 s. It moves to a CPU with twice the clock rate and the same cycles per instruction, but the new compiler produces 1.5 times as many instructions. How long does the program take now?",
+    "options": [
+      "5.33 s",
+      "6 s",
+      "4 s",
+      "12 s"
+    ],
+    "answer": 1,
+    "explanation": "Time is proportional to instructions × CPI ÷ clock rate, so the new time is 8 × 1.5 ÷ 2 = 6 s."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Computer Hardware",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A computer's address bus is widened from 32 bits to 34 bits. By what factor does the memory it can address grow?",
+    "options": [
+      "2 times",
+      "16 times",
+      "4 times",
+      "About 1.06 times (34/32)"
+    ],
+    "answer": 2,
+    "explanation": "Each extra address line doubles the number of addresses, so two extra lines give $2^2 = 4$ times as much memory."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Computer Hardware",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "An instruction pipeline, with each stage taking one clock cycle and no stalls, finishes 200 instructions in 207 cycles. How many stages does it have?",
+    "options": [
+      "207",
+      "7",
+      "9",
+      "8"
+    ],
+    "answer": 3,
+    "explanation": "A k-stage pipeline needs k + (n - 1) cycles for n instructions, so k + 199 = 207 and k = 8."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Computer Hardware",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "An ideal 8-stage pipeline with equal stage times and no stalls runs a very long stream of instructions. Its speed-up over the same processor without pipelining comes close to",
+    "options": [
+      "7",
+      "64",
+      "8",
+      "4"
+    ],
+    "answer": 2,
+    "explanation": "Once the pipeline is full, one instruction finishes every stage time instead of every 8 stage times, so for a long stream the speed-up approaches the number of stages, 8."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Computer Hardware",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A 32-bit memory bus runs at 200 MHz and makes two transfers per clock cycle (double data rate). Taking 1 MB = 1,000,000 bytes, what is its peak transfer rate?",
+    "options": [
+      "12,800 MB/s",
+      "6,400 MB/s",
+      "1,600 MB/s",
+      "800 MB/s"
+    ],
+    "answer": 2,
+    "explanation": "Each transfer moves 32 bits = 4 bytes, and there are 200 million × 2 = 400 million transfers per second: 4 × 400 = 1,600 MB/s."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Computer Hardware",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Ninety per cent of a program's running time can be split across cores and the rest must run on one core. By Amdahl's law, what is the largest speed-up any number of cores can give?",
+    "options": [
+      "9 times",
+      "10 times",
+      "1.11 times",
+      "90 times"
+    ],
+    "answer": 1,
+    "explanation": "With unlimited cores the parallel part takes no time, leaving the 10% serial part, so the speed-up can never exceed 1 ÷ 0.1 = 10."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Computer Hardware",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "An instruction format has a 7-bit opcode field. How many different operations can the field encode?",
+    "options": [
+      "64",
+      "128",
+      "7",
+      "127"
+    ],
+    "answer": 1,
+    "explanation": "A 7-bit field has $2^7 = 128$ different bit patterns, one per operation."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Computer Hardware",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A single-threaded program is run on a quad-core 3 GHz processor and on a single-core 3 GHz processor of the same design. Compared with the single-core machine, how fast does it run on the quad-core?",
+    "options": [
+      "About twice as fast",
+      "About four times faster",
+      "About the same speed",
+      "About four times slower"
+    ],
+    "answer": 2,
+    "explanation": "A single thread can run on only one core at a time, so the three extra cores sit idle and the program runs at roughly the same speed."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Computer Hardware",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A CPU has 16 general-purpose registers. How many bits does an instruction need in order to name one of them?",
+    "options": [
+      "8",
+      "16",
+      "5",
+      "4"
+    ],
+    "answer": 3,
+    "explanation": "Naming one of 16 registers needs $\\log_2 16 = 4$ bits, since $2^4 = 16$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Computer Hardware",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In a program, 50% of the instructions take 1 cycle, 30% take 2 cycles and 20% take 4 cycles. What is the average number of cycles per instruction?",
+    "options": [
+      "2.33",
+      "7",
+      "1.9",
+      "2"
+    ],
+    "answer": 2,
+    "explanation": "Weight each cycle count by its share: 0.5 × 1 + 0.3 × 2 + 0.2 × 4 = 0.5 + 0.6 + 0.8 = 1.9."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Computer Hardware",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The 32-bit value 0x12345678 is stored starting at address 100 on a little-endian machine. Which byte is held at address 100?",
+    "options": [
+      "0x78",
+      "0x21",
+      "0x87",
+      "0x12"
+    ],
+    "answer": 0,
+    "explanation": "A little-endian machine stores the least significant byte at the lowest address, and the lowest byte of 0x12345678 is 0x78."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Memory and Storage",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A memory's number of words is doubled while the word size stays the same. How many extra address lines does it need?",
+    "options": [
+      "1",
+      "2",
+      "As many again as it had",
+      "None"
+    ],
+    "answer": 0,
+    "explanation": "n address lines reach $2^n$ words, so one more line doubles the number of words that can be addressed."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Memory and Storage",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "How many 4K × 8 memory chips are needed to build a 16K × 16 memory?",
+    "options": [
+      "16",
+      "8",
+      "4",
+      "2"
+    ],
+    "answer": 1,
+    "explanation": "4 chips side by side cover the 16K words (16K ÷ 4K) and 2 chips are needed for each 16-bit word (16 ÷ 8), so 4 × 2 = 8 chips."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Memory and Storage",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In a computer, 90% of memory accesses hit in the L1 cache. Of the accesses that miss L1, 80% hit in the L2 cache. What share of all accesses has to go to main memory?",
+    "options": [
+      "20%",
+      "10%",
+      "2%",
+      "8%"
+    ],
+    "answer": 2,
+    "explanation": "10% of accesses miss L1, and 20% of those also miss L2: 0.10 × 0.20 = 0.02, or 2%."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Memory and Storage",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Eight 1 TB disks are set up as RAID 10, which mirrors the disks in pairs and stripes data across the pairs. How much usable space does the array give?",
+    "options": [
+      "8 TB",
+      "2 TB",
+      "7 TB",
+      "4 TB"
+    ],
+    "answer": 3,
+    "explanation": "Every block is stored twice, on both disks of a mirrored pair, so half the raw 8 TB is usable: 4 TB."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Memory and Storage",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A processor uses 48-bit virtual addresses, each naming one byte. Taking 1 TiB = $2^{40}$ bytes, how large a virtual address space can it reach?",
+    "options": [
+      "128 TiB",
+      "48 TiB",
+      "256 TiB",
+      "16 TiB"
+    ],
+    "answer": 2,
+    "explanation": "$2^{48} = 2^{8} \\times 2^{40}$ bytes $= 256$ TiB."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Memory and Storage",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "An SSD reads at a steady 500 MB/s. Taking 1 GB = 1,000 MB, how long does it take to read a 4 GB file?",
+    "options": [
+      "0.8 s",
+      "80 s",
+      "64 s",
+      "8 s"
+    ],
+    "answer": 3,
+    "explanation": "4 GB = 4,000 MB, and 4,000 ÷ 500 = 8 s. Both figures are already in bytes, so no factor of 8 is needed."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Memory and Storage",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Inside a loop, the counter variable is read and updated on every pass. Keeping it in the cache pays off mainly because of which property?",
+    "options": [
+      "Memory interleaving",
+      "Temporal locality",
+      "Write-back policy",
+      "Spatial locality"
+    ],
+    "answer": 1,
+    "explanation": "Temporal locality means a location used now is likely to be used again soon, which is exactly what happens to a loop counter."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Memory and Storage",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which cache write policy updates main memory only when a changed cache line is removed from the cache?",
+    "options": [
+      "Read-ahead",
+      "Write-back",
+      "Write-around",
+      "Write-through"
+    ],
+    "answer": 1,
+    "explanation": "Write-back marks a changed line as dirty and copies it to main memory only when the line is evicted; write-through updates memory on every write."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Memory and Storage",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A hard disk spins at 7,500 rpm, its average seek time is 4 ms and transferring one block takes 1 ms. What is the average time to read a block?",
+    "options": [
+      "9 ms",
+      "13 ms",
+      "5 ms",
+      "12.5 ms"
+    ],
+    "answer": 0,
+    "explanation": "One turn takes 60,000 ÷ 7,500 = 8 ms, so the average rotational latency is half of it, 4 ms; total = 4 + 4 + 1 = 9 ms."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Memory and Storage",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A cache has 256 lines and is 4-way set associative. How many sets does it have?",
+    "options": [
+      "1,024",
+      "4",
+      "252",
+      "64"
+    ],
+    "answer": 3,
+    "explanation": "Each set holds 4 lines, so the number of sets is 256 ÷ 4 = 64."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Memory and Storage",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Blu-ray discs hold far more data than DVDs of the same size mainly because they are read with which kind of laser?",
+    "options": [
+      "A red laser of higher power",
+      "A laser that reads both sides at once",
+      "A shorter-wavelength blue-violet laser",
+      "A longer-wavelength infrared laser"
+    ],
+    "answer": 2,
+    "explanation": "A shorter wavelength (about 405 nm against a DVD's 650 nm red laser) can be focused to a smaller spot, so the pits and tracks can be packed much closer together."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Memory and Storage",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A byte-addressable memory of $2^{20}$ bytes uses 16-byte blocks and a direct-mapped cache of 256 lines. How many bits of each address form the tag?",
+    "options": [
+      "4",
+      "16",
+      "12",
+      "8"
+    ],
+    "answer": 3,
+    "explanation": "The 20-bit address splits into a 4-bit offset (16 bytes), an 8-bit line index (256 lines) and the rest as tag: 20 - 4 - 8 = 8 bits."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Operating Systems",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Five jobs, each needing exactly 4 ms of CPU time, all arrive at time 0. What is the average waiting time under FCFS and under SJF?",
+    "options": [
+      "8 ms under FCFS and 0 ms under SJF",
+      "10 ms under both",
+      "4 ms under both",
+      "8 ms under both"
+    ],
+    "answer": 3,
+    "explanation": "With equal bursts SJF cannot reorder anything, so both give waits of 0, 4, 8, 12 and 16 ms, whose average is 40 ÷ 5 = 8 ms."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Operating Systems",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Jobs needing 10, 20 and 30 ms of CPU arrive together in that order and are run by round robin with a 50 ms time quantum. What is the turnaround time of the 20 ms job?",
+    "options": [
+      "20 ms",
+      "60 ms",
+      "30 ms",
+      "50 ms"
+    ],
+    "answer": 2,
+    "explanation": "The quantum is longer than every burst, so each job runs to completion in its first turn, exactly as in FCFS: the 20 ms job ends at 10 + 20 = 30 ms."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Operating Systems",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Pages are 4 KB (4,096 bytes). A program uses the logical address 3A7F in hexadecimal. What are its page number and offset?",
+    "options": [
+      "Page 14, offset 27F",
+      "Page 3A, offset 7F",
+      "Page 3, offset 7F",
+      "Page 3, offset A7F"
+    ],
+    "answer": 3,
+    "explanation": "4,096 = $2^{12}$, so the offset is the low 12 bits, which are the last three hex digits A7F, and the remaining digit gives page 3."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Operating Systems",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Four processes each need at most 3 units of one resource type. What is the fewest number of units the system must have so that deadlock can never occur?",
+    "options": [
+      "8",
+      "12",
+      "9",
+      "4"
+    ],
+    "answer": 2,
+    "explanation": "In the worst case each process holds 2 units and waits for one more, using 4 × 2 = 8 units; one extra unit lets some process finish and free its units, so 9 are enough."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Operating Systems",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A program calls fork() three times in a row, and every process carries on to the next call. How many processes exist at the end, counting the original?",
+    "options": [
+      "3",
+      "4",
+      "8",
+      "6"
+    ],
+    "answer": 2,
+    "explanation": "Each fork() doubles the number of running processes, so three calls give $2^3 = 8$ processes."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Operating Systems",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The page reference string 1, 2, 3, 4, 5, 6 is run with 3 page frames that are empty at the start. How many page faults occur?",
+    "options": [
+      "6 under FIFO but 4 under optimal",
+      "6 under FIFO, LRU and optimal alike",
+      "3 under FIFO, LRU and optimal alike",
+      "3 under FIFO but 6 under LRU"
+    ],
+    "answer": 1,
+    "explanation": "No page is ever used twice, so every reference is a first use and must fault, whatever the replacement policy: 6 faults."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Operating Systems",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A program owns 4 frames, initially free, managed by LRU. It touches pages in the order 2, 5, 2, 7, 5, 2, 7, 5. Count the faults.",
+    "options": [
+      "5",
+      "3",
+      "4",
+      "8"
+    ],
+    "answer": 1,
+    "explanation": "Only three different pages (2, 5 and 7) are used and they all fit in 4 frames, so the only faults are their first uses: 3."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Operating Systems",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A running process is moved back to the ready state. What is the usual cause?",
+    "options": [
+      "Its time quantum ran out",
+      "It finished its work",
+      "It asked to read from the disk",
+      "It was just created"
+    ],
+    "answer": 0,
+    "explanation": "When the timer interrupt ends a process's time slice, the scheduler preempts it and puts it back in the ready queue; an I/O request would move it to waiting instead."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Operating Systems",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Under FCFS scheduling, one long CPU-bound job holds the CPU while many short jobs wait behind it. What is this effect called?",
+    "options": [
+      "Priority inversion",
+      "Thrashing",
+      "Belady's anomaly",
+      "Convoy effect"
+    ],
+    "answer": 3,
+    "explanation": "The short jobs queue up behind the long one like vehicles behind a slow truck, which is called the convoy effect."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Operating Systems",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Jobs needing 6, 2, 8 and 4 ms of CPU all arrive at time 0, and the CPU is never idle. Under any non-preemptive scheduling policy, at what time does the last job finish?",
+    "options": [
+      "8 ms",
+      "20 ms",
+      "5 ms",
+      "14 ms"
+    ],
+    "answer": 1,
+    "explanation": "Order changes who waits, not the total work: the CPU must do 6 + 2 + 8 + 4 = 20 ms of work, so the last job always ends at 20 ms."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Operating Systems",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The disk head is at track 40 and every pending request lies above it: 45, 70, 52, 90 and 61 (in order of arrival). How many tracks does the head move in total under SSTF?",
+    "options": [
+      "130",
+      "115",
+      "50",
+      "90"
+    ],
+    "answer": 2,
+    "explanation": "With all requests on one side, SSTF simply sweeps upward 45, 52, 61, 70, 90, so the movement is 90 - 40 = 50. FCFS would move 5 + 25 + 18 + 38 + 29 = 115."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Operating Systems",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Each process spends 80% of its time waiting for I/O. Using the model utilisation = $1 - p^n$, what is the CPU utilisation with 3 such processes in memory?",
+    "options": [
+      "60%",
+      "20%",
+      "51.2%",
+      "48.8%"
+    ],
+    "answer": 3,
+    "explanation": "The CPU is idle only when all three processes wait at once: $0.8^3 = 0.512$, so utilisation = 1 - 0.512 = 0.488, or 48.8%."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Operating Systems",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A TLB lookup takes 10 ns and one memory access takes 100 ns. With a TLB hit ratio of 0.8 and a one-level page table, what is the effective memory access time?",
+    "options": [
+      "110 ns",
+      "130 ns",
+      "120 ns",
+      "210 ns"
+    ],
+    "answer": 1,
+    "explanation": "A hit costs 10 + 100 = 110 ns; a miss also reads the page table, 10 + 100 + 100 = 210 ns. Average = 0.8 × 110 + 0.2 × 210 = 88 + 42 = 130 ns."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Operating Systems",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Pages are 8 KB (8,192 bytes). How many bits of a logical address form the page offset?",
+    "options": [
+      "3",
+      "13",
+      "12",
+      "8"
+    ],
+    "answer": 1,
+    "explanation": "The offset must count every byte in a page, and 8,192 = $2^{13}$, so it takes 13 bits."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Units and File Sizes",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Taking 1 MiB = $2^{20}$ bytes, how many bits are there in 1 MiB?",
+    "options": [
+      "8,000,000",
+      "8,388,608",
+      "1,048,576",
+      "131,072"
+    ],
+    "answer": 1,
+    "explanation": "1 MiB = $2^{20}$ bytes and each byte has $2^3$ bits, so it holds $2^{23} = 8{,}388{,}608$ bits."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Units and File Sizes",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "How many bits per pixel are needed to show 65,536 different colours?",
+    "options": [
+      "8",
+      "32",
+      "16",
+      "65"
+    ],
+    "answer": 2,
+    "explanation": "65,536 = $2^{16}$, so 16 bits give exactly that many different patterns."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Units and File Sizes",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "An uncompressed image of 1600 × 1200 pixels takes 5.76 MB. It is resized to 800 × 600 pixels with the same colour depth. How much space does it take now?",
+    "options": [
+      "0.72 MB",
+      "1.44 MB",
+      "2.88 MB",
+      "4.32 MB"
+    ],
+    "answer": 1,
+    "explanation": "Halving both the width and the height leaves a quarter of the pixels, so the size becomes 5.76 ÷ 4 = 1.44 MB."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Units and File Sizes",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "An uncompressed audio clip recorded at 22,050 samples per second, 8 bits per sample, in mono takes 10 MB. How much space would a clip of the same length take at 44,100 samples per second, 16 bits per sample, in stereo?",
+    "options": [
+      "20 MB",
+      "40 MB",
+      "80 MB",
+      "30 MB"
+    ],
+    "answer": 2,
+    "explanation": "The sample rate, the bits per sample and the number of channels each double, so the size grows by 2 × 2 × 2 = 8: 10 × 8 = 80 MB."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Units and File Sizes",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A text of 500 characters contains only English letters, digits and spaces. How many bytes does it take in UTF-8 and in UTF-32?",
+    "options": [
+      "500 in UTF-8 and 1,000 in UTF-32",
+      "500 in UTF-8 and 2,000 in UTF-32",
+      "1,000 in UTF-8 and 2,000 in UTF-32",
+      "500 in both"
+    ],
+    "answer": 1,
+    "explanation": "UTF-8 stores every ASCII character in 1 byte, giving 500 bytes, while UTF-32 uses 4 bytes for every character, giving 2,000 bytes."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Units and File Sizes",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A 3 MB file is sent as Base64 text. About how large is the encoded text?",
+    "options": [
+      "2.25 MB",
+      "3 MB",
+      "6 MB",
+      "4 MB"
+    ],
+    "answer": 3,
+    "explanation": "Base64 turns every 3 bytes into 4 characters of one byte each, so the size grows by 4/3: 3 × 4/3 = 4 MB."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Units and File Sizes",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "$2^{40}$ bytes is one",
+    "options": [
+      "tebibyte (TiB)",
+      "gibibyte (GiB)",
+      "exbibyte (EiB)",
+      "pebibyte (PiB)"
+    ],
+    "answer": 0,
+    "explanation": "The binary prefixes go up by $2^{10}$: kibi $2^{10}$, mebi $2^{20}$, gibi $2^{30}$ and tebi $2^{40}$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Units and File Sizes",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "An array holds 1,000 integers of 32 bits each. How many bytes does it take?",
+    "options": [
+      "32,000",
+      "4,000",
+      "8,000",
+      "1,000"
+    ],
+    "answer": 1,
+    "explanation": "32 bits = 4 bytes per integer, so 1,000 × 4 = 4,000 bytes; 32,000 is the size in bits."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Units and File Sizes",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Uncompressed video runs at 30 frames per second, and each frame takes 6 MB. How much space do 10 seconds of it take?",
+    "options": [
+      "1,800 MB",
+      "300 MB",
+      "180 MB",
+      "60 MB"
+    ],
+    "answer": 0,
+    "explanation": "10 seconds hold 30 × 10 = 300 frames, and 300 × 6 MB = 1,800 MB."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Units and File Sizes",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A 64 KB memory (1 KB = 1,024 bytes) is organised in 16-bit words. How many words does it hold?",
+    "options": [
+      "131,072",
+      "32,768",
+      "65,536",
+      "4,096"
+    ],
+    "answer": 1,
+    "explanation": "64 KB = 65,536 bytes, and a 16-bit word is 2 bytes, so there are 65,536 ÷ 2 = 32,768 words."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Units and File Sizes",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In the decimal (SI) scale of storage units, which unit comes directly after the petabyte?",
+    "options": [
+      "Yottabyte",
+      "Terabyte",
+      "Exabyte",
+      "Zettabyte"
+    ],
+    "answer": 2,
+    "explanation": "Each step is a factor of 1,000: terabyte, petabyte, exabyte, zettabyte, yottabyte."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Units and File Sizes",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Taking 1 GB = 1,024 MB and 1 MB = 1,024 KB, how many 4 KB blocks make up 1 GB?",
+    "options": [
+      "1,048,576",
+      "4,096",
+      "262,144",
+      "250,000"
+    ],
+    "answer": 2,
+    "explanation": "1 GB = $2^{30}$ bytes and 4 KB = $2^{12}$ bytes, so there are $2^{30-12} = 2^{18} = 262{,}144$ blocks."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Spreadsheet Formulas",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In a spreadsheet, cells A1 to A20 hold the numbers 1 to 20 in order. What does =SUM(A1:A20) return?",
+    "options": [
+      "210",
+      "190",
+      "220",
+      "200"
+    ],
+    "answer": 0,
+    "explanation": "The sum of 1 to n is n(n + 1)/2, so 20 × 21 ÷ 2 = 210."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Spreadsheet Formulas",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In a spreadsheet, cells A1 to A7 hold 12, 15, 18, 21, 24, 27 and 30. What does =AVERAGE(A1:A7) return?",
+    "options": [
+      "24",
+      "147",
+      "18",
+      "21"
+    ],
+    "answer": 3,
+    "explanation": "The values rise in equal steps, so their average is the middle value, the 4th one: 21. Check: 147 ÷ 7 = 21."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Spreadsheet Formulas",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In Microsoft Excel, what does =MOD(-7,3) return?",
+    "options": [
+      "-2",
+      "2",
+      "-1",
+      "1"
+    ],
+    "answer": 1,
+    "explanation": "Excel's MOD gives a result with the sign of the divisor: -7 = 3 × (-3) + 2, so the answer is 2, not -1."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Spreadsheet Formulas",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In Microsoft Excel, what does =ROUND(-2.5,0) return?",
+    "options": [
+      "3",
+      "-2",
+      "-1",
+      "-3"
+    ],
+    "answer": 3,
+    "explanation": "Excel's ROUND sends a value exactly halfway away from zero, so -2.5 becomes -3."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Spreadsheet Formulas",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "What does the spreadsheet formula =ROWS(C5:C24)*COLUMNS(C5:F5) return?",
+    "options": [
+      "76",
+      "57",
+      "80",
+      "60"
+    ],
+    "answer": 2,
+    "explanation": "C5:C24 covers rows 5 to 24, which is 24 - 5 + 1 = 20 rows, and C to F is 4 columns, so 20 × 4 = 80."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Spreadsheet Formulas",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In a spreadsheet, A1 holds 500. What does =A1*1.2*0.8 return?",
+    "options": [
+      "520",
+      "400",
+      "480",
+      "500"
+    ],
+    "answer": 2,
+    "explanation": "A 20% rise followed by a 20% fall multiplies by 1.2 × 0.8 = 0.96, so 500 × 0.96 = 480."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Spreadsheet Formulas",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Typed into an Excel cell, =2&3+4 shows what result?",
+    "options": [
+      "234",
+      "27",
+      "9",
+      "#VALUE!"
+    ],
+    "answer": 1,
+    "explanation": "Arithmetic is done before the & join, so 3 + 4 = 7 first and then \"2\" & \"7\" gives the text 27."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Spreadsheet Formulas",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "What does the spreadsheet formula =SQRT(-16) return?",
+    "options": [
+      "-4",
+      "#DIV/0!",
+      "#NUM!",
+      "4"
+    ],
+    "answer": 2,
+    "explanation": "A negative number has no real square root, so the spreadsheet shows the #NUM! error."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Spreadsheet Formulas",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In Microsoft Excel, what does =TRUE+TRUE+FALSE return?",
+    "options": [
+      "#VALUE!",
+      "TRUE",
+      "2",
+      "1"
+    ],
+    "answer": 2,
+    "explanation": "In arithmetic Excel treats TRUE as 1 and FALSE as 0, so 1 + 1 + 0 = 2."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Spreadsheet Formulas",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "What does the spreadsheet formula =LOG(1024,2) return?",
+    "options": [
+      "10",
+      "3.01",
+      "512",
+      "20"
+    ],
+    "answer": 0,
+    "explanation": "LOG(x, 2) asks which power of 2 gives x, and $2^{10} = 1024$, so the answer is 10."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Spreadsheet Formulas",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In a spreadsheet, A1 holds 137. What does =MIN(MAX(A1,0),100) return?",
+    "options": [
+      "0",
+      "100",
+      "37",
+      "137"
+    ],
+    "answer": 1,
+    "explanation": "MAX(137, 0) = 137 and MIN(137, 100) = 100; the formula keeps any value inside 0 to 100."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Spreadsheet Formulas",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In a spreadsheet, A1 to A4 hold 6, 9, 12 and 13, and A5 holds 10. What does =AVERAGE(A1:A5) return?",
+    "options": [
+      "10",
+      "50",
+      "12.5",
+      "8"
+    ],
+    "answer": 0,
+    "explanation": "A1:A4 already average 40 ÷ 4 = 10, and adding a value equal to the average leaves it unchanged: 50 ÷ 5 = 10."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Spreadsheet Formulas",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In a spreadsheet, cell C1 holds =A1+B1. The cell is cut (not copied) and pasted into E5. What formula does E5 hold?",
+    "options": [
+      "=C5+D5",
+      "=C1+D1",
+      "=A5+B5",
+      "=A1+B1"
+    ],
+    "answer": 3,
+    "explanation": "Cutting and pasting moves a formula without changing its references; only copying shifts relative references."
+  }
+]

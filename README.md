@@ -47,15 +47,15 @@ Android project's `strings.xml`. The Android app id is `app.exam.prep`.
 
 ## The question bank
 
-80,303 questions ship in `backend/seed/questions/`, and the app counts 106,873 because BSc Nursing sits the same paper as CEE and shares its questions:
+89,990 different questions ship in `backend/seed/questions/`. The app counts 147,963, because each exam counts its own and some are shared: physics and chemistry belong to both CEE and IOE, and BSc Nursing sits the same paper as CEE and shares all of its questions:
 
 | Exam | Questions |
 | --- | --- |
-| CEE Medical | 26,570 (zoology 4,808, botany 4,810, chemistry 6,801, physics 6,802, mental agility 3,349) |
-| BSc Nursing | 26,570, the same questions as CEE (see below) |
-| IOE Entrance | 26,440 (mathematics 8,590, physics 6,807, chemistry 6,803, English 4,240) |
-| Loksewa | 16,669 for five exams on one bank (see below): Nepal GK 3,154, constitution 1,885, world GK 2,438, IQ 1,992, English 1,260, education 1,260, management 1,260, economy 900, office skills 900, ICT 630, Nepali language 630, education laws 360; 13,519 in Nepali, 3,150 in English |
-| Job Interviews | 10,624 (605 HR cards, 1,670 CS cards, 8,349 aptitude questions) |
+| CEE Medical | 38,630 (zoology 7,418, botany 7,420, chemistry 9,681, physics 9,682, mental agility 4,429) |
+| BSc Nursing | 38,630, the same questions as CEE (see below) |
+| IOE Entrance | 36,250 (mathematics 11,200, physics 9,687, chemistry 9,683, English 5,680) |
+| Loksewa | 21,349 for five exams on one bank (see below): Nepal GK 4,054, constitution 2,335, world GK 3,248, IQ 2,532, English 1,890, management 1,710, education 1,440, office skills 1,170, economy 990, ICT 810, Nepali language 810, education laws 360; 16,849 in Nepali, 4,500 in English |
+| Job Interviews | 13,104 (785 HR cards, 2,170 CS cards, 10,149 aptitude questions) |
 
 The mental agility questions include 359 "count the shapes" problems with line
 drawings (see Drawings in `backend/seed/FORMAT.md`).
@@ -116,6 +116,18 @@ language, office skills, economy, management, ICT, education and the education
 laws) were checked the same way: of 52 flagged, 32 stood as written, 20 were
 reworded and no answer needed correcting. Those on the education laws and the economy are
 the likeliest to hold a mistake.
+
+A further 9,720 across all the exams (December 2026) took the count to 125,053:
+of 51 flagged by the blind second answer, 23 stood as written, 27 were reworded
+and 1 answer was corrected. One checker wrote an answer list without solving
+and another's list was malformed; both batches were answered again blind
+before they were accepted.
+
+The last run (December 2026) was stopped early. Of its 182 batches, the 157 that
+were finished and checked are in: 13,550 entries, 680 of them interview cards
+read by a second reviewer. Of 65 questions flagged by the blind second answer,
+32 stood as written and 33 were reworded. The 25 batches that were unfinished
+or had no second answer yet were left out of the bank.
 
 Exams, subjects and mock tests are listed in `backend/seed/catalog.json`, which
 the server reads at every start. A mock test is hidden from students until each

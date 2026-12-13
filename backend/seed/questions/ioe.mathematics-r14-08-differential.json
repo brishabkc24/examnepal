@@ -1,0 +1,1442 @@
+[
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A student evaluates $\\lim_{x\\to 0}\\frac{\\sin 5x}{\\tan 2x}$ as follows. Step 1: Write the expression as $\\frac{\\sin 5x}{5x}\\cdot\\frac{2x}{\\tan 2x}\\cdot\\frac{5x}{2x}$. Step 2: $\\frac{\\sin 5x}{5x}\\to 1$ as $x\\to 0$. Step 3: $\\frac{2x}{\\tan 2x}\\to 1$ as $x\\to 0$. Step 4: Hence the limit is $1\\cdot 1\\cdot\\frac{2}{5} = \\frac{2}{5}$. Which step is wrong?",
+    "options": [
+      "Step 4",
+      "Step 2",
+      "Step 1",
+      "Step 3"
+    ],
+    "answer": 0,
+    "explanation": "Step 4 is wrong: $\\frac{5x}{2x} = \\frac{5}{2}$, not $\\frac{2}{5}$, so the limit is $\\frac{5}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student evaluates $\\lim_{x\\to 2}\\frac{x^3 - 8}{x^2 - 4}$. Step 1: $x^3 - 8 = (x - 2)(x^2 - 2x + 4)$. Step 2: $x^2 - 4 = (x - 2)(x + 2)$. Step 3: Cancelling $x - 2$ leaves $\\frac{x^2 - 2x + 4}{x + 2}$. Step 4: Putting $x = 2$ gives $\\frac{4}{4} = 1$. Exactly one step is wrong. The correct value of the limit is",
+    "options": [
+      "$2$",
+      "$12$",
+      "$1$",
+      "$3$"
+    ],
+    "answer": 3,
+    "explanation": "The factor should be $x^3 - 8 = (x - 2)(x^2 + 2x + 4)$. Then the limit is $\\frac{4 + 4 + 4}{2 + 2} = 3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A student evaluates $\\lim_{x\\to\\infty}\\frac{3x^2 + 5x}{2x^2 - 7}$ as follows. Step 1: Divide the numerator and the denominator by $x^2$. Step 2: The expression becomes $\\frac{3 + \\frac{5}{x}}{2 - \\frac{7}{x^2}}$. Step 3: As $x\\to\\infty$, $\\frac{5}{x}\\to 5$ and $\\frac{7}{x^2}\\to 0$. Step 4: Hence the limit is $\\frac{3 + 5}{2} = 4$. Which step is wrong?",
+    "options": [
+      "Step 3",
+      "Step 2",
+      "Step 1",
+      "Step 4"
+    ],
+    "answer": 0,
+    "explanation": "Step 3 is wrong: $\\frac{5}{x}\\to 0$ as $x\\to\\infty$. The limit is $\\frac{3}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student evaluates $\\lim_{x\\to 0}\\frac{1 - \\cos 4x}{x^2}$. Step 1: $1 - \\cos 4x = 2\\sin^2 2x$. Step 2: So the expression is $2\\left(\\frac{\\sin 2x}{x}\\right)^2$. Step 3: $\\frac{\\sin 2x}{x}\\to 1$ as $x\\to 0$. Step 4: Hence the limit is $2$. Exactly one step is wrong. The correct value of the limit is",
+    "options": [
+      "$8$",
+      "$2$",
+      "$4$",
+      "$16$"
+    ],
+    "answer": 0,
+    "explanation": "$\\frac{\\sin 2x}{x} = 2\\cdot\\frac{\\sin 2x}{2x}\\to 2$, so the limit is $2\\times 2^2 = 8$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student evaluates $\\lim_{x\\to 0}\\frac{e^{3x} - 1}{\\sin x}$ as follows. Step 1: Write the expression as $\\frac{e^{3x} - 1}{3x}\\cdot\\frac{x}{\\sin x}\\cdot 3$. Step 2: $\\frac{e^{3x} - 1}{3x}\\to 1$ as $x\\to 0$. Step 3: $\\frac{x}{\\sin x}\\to 0$ as $x\\to 0$. Step 4: Hence the limit is $1\\cdot 0\\cdot 3 = 0$. Which step is wrong?",
+    "options": [
+      "Step 3",
+      "Step 4",
+      "Step 2",
+      "Step 1"
+    ],
+    "answer": 0,
+    "explanation": "Step 3 is wrong: $\\frac{x}{\\sin x}\\to 1$, not $0$. The limit is $1\\cdot 1\\cdot 3 = 3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student evaluates $\\lim_{x\\to 0}\\frac{\\ln(1 + 4x)}{e^{2x} - 1}$. Step 1: $\\frac{\\ln(1 + 4x)}{4x}\\to 1$ as $x\\to 0$. Step 2: $\\frac{e^{2x} - 1}{x}\\to 1$ as $x\\to 0$. Step 3: So the expression behaves like $\\frac{4x}{x}$ near $0$. Step 4: Hence the limit is $4$. Exactly one step is wrong. The correct value of the limit is",
+    "options": [
+      "$4$",
+      "$1$",
+      "$2$",
+      "$8$"
+    ],
+    "answer": 2,
+    "explanation": "$\\frac{e^{2x} - 1}{2x}\\to 1$, so $e^{2x} - 1$ behaves like $2x$. The limit is $\\frac{4x}{2x} = 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A student evaluates $\\lim_{x\\to 4}\\frac{\\sqrt{x} - 2}{x - 4}$ as follows. Step 1: Multiply the numerator and the denominator by $\\sqrt{x} + 2$. Step 2: The numerator becomes $x - 4$. Step 3: The expression simplifies to $\\frac{1}{\\sqrt{x} + 2}$. Step 4: Putting $x = 4$ gives $\\frac{1}{4 + 2} = \\frac{1}{6}$. Which step is wrong?",
+    "options": [
+      "Step 1",
+      "Step 2",
+      "Step 4",
+      "Step 3"
+    ],
+    "answer": 2,
+    "explanation": "Step 4 is wrong: at $x = 4$, $\\sqrt{x} = 2$, so the limit is $\\frac{1}{2 + 2} = \\frac{1}{4}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A student evaluates $\\lim_{x\\to 0}\\frac{\\tan x - \\sin x}{x^3}$. Step 1: $\\tan x - \\sin x = \\tan x\\,(1 - \\cos x)$. Step 2: $1 - \\cos x = 2\\sin^2\\frac{x}{2}$. Step 3: The expression is $\\frac{\\tan x}{x}\\cdot\\frac{2\\sin^2(x/2)}{x^2}$. Step 4: Since $\\frac{\\sin^2(x/2)}{x^2}\\to 1$, the limit is $2$. Exactly one step is wrong. The correct value of the limit is",
+    "options": [
+      "$\\frac{1}{4}$",
+      "$\\frac{1}{2}$",
+      "$1$",
+      "$2$"
+    ],
+    "answer": 1,
+    "explanation": "$\\frac{\\sin^2(x/2)}{x^2} = \\frac{1}{4}\\left(\\frac{\\sin(x/2)}{x/2}\\right)^2\\to\\frac{1}{4}$, so the limit is $1\\cdot 2\\cdot\\frac{1}{4} = \\frac{1}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A student evaluates $L = \\lim_{x\\to\\infty}\\left(1 + \\frac{3}{x}\\right)^{2x}$ as follows. Step 1: $\\ln L = \\lim_{x\\to\\infty} 2x\\ln\\left(1 + \\frac{3}{x}\\right)$. Step 2: $x\\ln\\left(1 + \\frac{3}{x}\\right)\\to\\frac{1}{3}$ as $x\\to\\infty$. Step 3: So $\\ln L = \\frac{2}{3}$. Step 4: Hence $L = e^{2/3}$. Which step is wrong?",
+    "options": [
+      "Step 1",
+      "Step 2",
+      "Step 3",
+      "Step 4"
+    ],
+    "answer": 1,
+    "explanation": "Step 2 is wrong: $\\ln\\left(1 + \\frac{3}{x}\\right)\\approx\\frac{3}{x}$, so $x\\ln\\left(1 + \\frac{3}{x}\\right)\\to 3$. Then $\\ln L = 6$ and $L = e^6$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student evaluates $\\lim_{x\\to 0}\\frac{\\sqrt{1 + x} - \\sqrt{1 - x}}{x}$. Step 1: Multiply the numerator and the denominator by $\\sqrt{1 + x} + \\sqrt{1 - x}$. Step 2: The numerator becomes $(1 + x) - (1 - x) = x$. Step 3: The expression becomes $\\frac{1}{\\sqrt{1 + x} + \\sqrt{1 - x}}$. Step 4: Putting $x = 0$ gives $\\frac{1}{2}$. Exactly one step is wrong. The correct value of the limit is",
+    "options": [
+      "$\\frac{1}{2}$",
+      "$1$",
+      "$2$",
+      "$0$"
+    ],
+    "answer": 1,
+    "explanation": "$(1 + x) - (1 - x) = 2x$, so the expression is $\\frac{2}{\\sqrt{1 + x} + \\sqrt{1 - x}}\\to\\frac{2}{2} = 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The function $f(x) = \\frac{x^2 - 1}{x - 1}$ for $x\\ne 1$, $f(1) = k$, is continuous at $x = 1$. A student finds $k$. Step 1: For $x\\ne 1$, $f(x) = x - 1$. Step 2: So $\\lim_{x\\to 1} f(x) = 0$. Step 3: Continuity at $1$ needs $\\lim_{x\\to 1} f(x) = f(1)$. Step 4: Hence $k = 0$. Which step is wrong?",
+    "options": [
+      "Step 2",
+      "Step 3",
+      "Step 1",
+      "Step 4"
+    ],
+    "answer": 2,
+    "explanation": "Step 1 is wrong: $\\frac{x^2 - 1}{x - 1} = x + 1$. The limit is $2$, so $k = 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The function $f(x) = \\frac{\\sin 3x}{x}$ for $x\\ne 0$, $f(0) = k$, is continuous at $x = 0$. A student finds $k$. Step 1: $\\frac{\\sin 3x}{x} = 3\\cdot\\frac{\\sin 3x}{3x}$. Step 2: $\\frac{\\sin 3x}{3x}\\to 1$ as $x\\to 0$. Step 3: So $\\lim_{x\\to 0} f(x) = \\frac{1}{3}$. Step 4: Hence $k = \\frac{1}{3}$. Exactly one step is wrong. The correct value of $k$ is",
+    "options": [
+      "$1$",
+      "$3$",
+      "$0$",
+      "$\\frac{1}{3}$"
+    ],
+    "answer": 1,
+    "explanation": "From the first two steps the limit is $3\\times 1 = 3$, and continuity needs $k$ equal to the limit, so $k = 3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The function $f(x) = ax + 1$ for $x\\le 2$ and $f(x) = x^2 - 1$ for $x > 2$ is continuous at $x = 2$. A student finds $a$. Step 1: The left-hand limit at $2$ is $2a + 1$. Step 2: The right-hand limit at $2$ is $2^2 + 1 = 5$. Step 3: Continuity needs $2a + 1 = 5$. Step 4: Hence $a = 2$. Which step is wrong?",
+    "options": [
+      "Step 1",
+      "Step 3",
+      "Step 2",
+      "Step 4"
+    ],
+    "answer": 2,
+    "explanation": "Step 2 is wrong: the right-hand limit is $2^2 - 1 = 3$. Then $2a + 1 = 3$ gives $a = 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The function $f(x) = \\frac{1 - \\cos 6x}{x\\sin 3x}$ for $x\\ne 0$, $f(0) = k$, is continuous at $x = 0$. A student finds $k$. Step 1: $1 - \\cos 6x = 2\\sin^2 3x$. Step 2: So $f(x) = \\frac{2\\sin 3x}{x}$ for $x\\ne 0$. Step 3: $\\frac{\\sin 3x}{x}\\to 1$ as $x\\to 0$. Step 4: Hence $k = 2$. Exactly one step is wrong. The correct value of $k$ is",
+    "options": [
+      "$6$",
+      "$18$",
+      "$3$",
+      "$2$"
+    ],
+    "answer": 0,
+    "explanation": "$\\frac{\\sin 3x}{x}\\to 3$, so $\\lim_{x\\to 0} f(x) = 2\\times 3 = 6$ and $k = 6$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student evaluates $\\lim_{x\\to 0}\\frac{\\sin(x^\\circ)}{x}$, where $x^\\circ$ means $x$ degrees. Step 1: $x^\\circ = \\frac{\\pi x}{180}$ radians. Step 2: The expression is $\\frac{\\sin(\\pi x/180)}{\\pi x/180}\\cdot\\frac{\\pi}{180}$. Step 3: The first factor tends to $\\frac{\\pi}{180}$ as $x\\to 0$. Step 4: Hence the limit is $\\left(\\frac{\\pi}{180}\\right)^2$. Which step is wrong?",
+    "options": [
+      "Step 3",
+      "Step 2",
+      "Step 1",
+      "Step 4"
+    ],
+    "answer": 0,
+    "explanation": "Step 3 is wrong: $\\frac{\\sin\\theta}{\\theta}\\to 1$ as $\\theta\\to 0$, so the first factor tends to $1$ and the limit is $\\frac{\\pi}{180}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A student evaluates $\\lim_{x\\to 1}\\frac{x^4 - 1}{x - 1}$. Step 1: $x^4 - 1 = (x - 1)(x^3 + 1)$. Step 2: Cancelling $x - 1$ leaves $x^3 + 1$. Step 3: Putting $x = 1$ gives $2$. Exactly one step is wrong. The correct value of the limit is",
+    "options": [
+      "$2$",
+      "$1$",
+      "$3$",
+      "$4$"
+    ],
+    "answer": 3,
+    "explanation": "$x^4 - 1 = (x - 1)(x^3 + x^2 + x + 1)$, which at $x = 1$ gives $4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student evaluates $\\lim_{x\\to 0}\\frac{5^x - 3^x}{x}$ as follows. Step 1: $5^x - 3^x = (5^x - 1) - (3^x - 1)$. Step 2: $\\frac{5^x - 1}{x}\\to\\ln 5$ as $x\\to 0$. Step 3: $\\frac{3^x - 1}{x}\\to\\ln 3$ as $x\\to 0$. Step 4: Hence the limit is $\\frac{\\ln 5}{\\ln 3}$. Which step is wrong?",
+    "options": [
+      "Step 1",
+      "Step 3",
+      "Step 4",
+      "Step 2"
+    ],
+    "answer": 2,
+    "explanation": "Step 4 is wrong: the two limits must be subtracted, giving $\\ln 5 - \\ln 3 = \\ln\\frac{5}{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A student evaluates $\\lim_{x\\to\\pi/2}\\frac{1 - \\sin x}{\\left(\\frac{\\pi}{2} - x\\right)^2}$ by putting $t = \\frac{\\pi}{2} - x$. Step 1: $\\sin x = \\cos t$, and $t\\to 0$. Step 2: The expression becomes $\\frac{1 - \\cos t}{t^2}$. Step 3: $1 - \\cos t = 2\\sin^2\\frac{t}{2}$. Step 4: Hence the limit is $2$. Exactly one step is wrong. The correct value of the limit is",
+    "options": [
+      "$2$",
+      "$0$",
+      "$1$",
+      "$\\frac{1}{2}$"
+    ],
+    "answer": 3,
+    "explanation": "$\\frac{2\\sin^2(t/2)}{t^2} = \\frac{1}{2}\\left(\\frac{\\sin(t/2)}{t/2}\\right)^2\\to\\frac{1}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student evaluates $\\lim_{x\\to\\infty} x\\sin\\frac{1}{x}$ as follows. Step 1: Put $t = \\frac{1}{x}$; then $t\\to\\infty$. Step 2: The expression becomes $\\frac{\\sin t}{t}$. Step 3: $\\left|\\frac{\\sin t}{t}\\right|\\le\\frac{1}{t}$, which tends to $0$. Step 4: Hence the limit is $0$. Which step is wrong?",
+    "options": [
+      "Step 2",
+      "Step 1",
+      "Step 3",
+      "Step 4"
+    ],
+    "answer": 1,
+    "explanation": "Step 1 is wrong: as $x\\to\\infty$, $t = \\frac{1}{x}\\to 0$. Then $\\frac{\\sin t}{t}\\to 1$, so the limit is $1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student evaluates $\\lim_{x\\to 0}\\frac{\\tan 4x - \\sin 2x}{3x}$. Step 1: Split it as $\\frac{\\tan 4x}{3x} - \\frac{\\sin 2x}{3x}$. Step 2: $\\frac{\\tan 4x}{3x}\\to\\frac{4}{3}$. Step 3: $\\frac{\\sin 2x}{3x}\\to\\frac{3}{2}$. Step 4: Hence the limit is $\\frac{4}{3} - \\frac{3}{2} = -\\frac{1}{6}$. Exactly one step is wrong. The correct value of the limit is",
+    "options": [
+      "$-\\frac{1}{6}$",
+      "$2$",
+      "$\\frac{2}{3}$",
+      "$\\frac{1}{3}$"
+    ],
+    "answer": 2,
+    "explanation": "$\\frac{\\sin 2x}{3x}\\to\\frac{2}{3}$, so the limit is $\\frac{4}{3} - \\frac{2}{3} = \\frac{2}{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A student evaluates $\\lim_{x\\to 0}\\frac{x - \\sin x}{x^3}$ by L'Hospital's rule. Step 1: It is a $\\frac{0}{0}$ form, so the limit equals $\\lim\\frac{1 - \\cos x}{3x^2}$. Step 2: Applying the rule again gives $\\lim\\frac{\\sin x}{3x}$. Step 3: $\\frac{\\sin x}{x}\\to 1$ as $x\\to 0$. Step 4: Hence the limit is $\\frac{1}{3}$. Which step is wrong?",
+    "options": [
+      "Step 4",
+      "Step 3",
+      "Step 1",
+      "Step 2"
+    ],
+    "answer": 3,
+    "explanation": "Step 2 is wrong: the derivative of $3x^2$ is $6x$, giving $\\lim\\frac{\\sin x}{6x} = \\frac{1}{6}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student evaluates $\\lim_{x\\to 0}\\frac{e^x - 1 - x}{x^2}$ by L'Hospital's rule. Step 1: Differentiating top and bottom gives $\\frac{e^x - 1}{x}$. Step 2: Differentiating again gives $\\frac{e^x}{1}$. Step 3: Putting $x = 0$ gives $1$. Exactly one step is wrong. The correct value of the limit is",
+    "options": [
+      "$2$",
+      "$\\frac{1}{2}$",
+      "$0$",
+      "$1$"
+    ],
+    "answer": 1,
+    "explanation": "The derivative of $x^2$ is $2x$, so the next form is $\\frac{e^x - 1}{2x}$, then $\\frac{e^x}{2}\\to\\frac{1}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student evaluates $\\lim_{x\\to\\infty}\\left(\\sqrt{x^2 + 4x} - x\\right)$ as follows. Step 1: Multiply and divide by $\\sqrt{x^2 + 4x} + x$ to get $\\frac{x^2 + 4x - x^2}{\\sqrt{x^2 + 4x} + x}$. Step 2: This equals $\\frac{4x}{\\sqrt{x^2 + 4x} + x}$. Step 3: Dividing top and bottom by $x$ gives $\\frac{4}{\\sqrt{1 + 4/x} + x}$. Step 4: Hence the limit is $0$. Which step is wrong?",
+    "options": [
+      "Step 4",
+      "Step 2",
+      "Step 1",
+      "Step 3"
+    ],
+    "answer": 3,
+    "explanation": "Step 3 is wrong: $\\frac{x}{x} = 1$, so the expression is $\\frac{4}{\\sqrt{1 + 4/x} + 1}\\to\\frac{4}{2} = 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student evaluates $L = \\lim_{x\\to 0}(1 + 2x)^{1/x}$. Step 1: $\\ln L = \\lim_{x\\to 0}\\frac{\\ln(1 + 2x)}{x}$. Step 2: $\\frac{\\ln(1 + 2x)}{2x}\\to 1$ as $x\\to 0$. Step 3: So $\\ln L = \\frac{1}{2}$. Step 4: Hence $L = \\sqrt{e}$. Exactly one step is wrong. The correct value of $L$ is",
+    "options": [
+      "$e$",
+      "$e^2$",
+      "$\\sqrt{e}$",
+      "$2$"
+    ],
+    "answer": 1,
+    "explanation": "$\\frac{\\ln(1 + 2x)}{x} = 2\\cdot\\frac{\\ln(1 + 2x)}{2x}\\to 2$, so $\\ln L = 2$ and $L = e^2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student tests $f(x) = \\frac{|x - 2|}{x - 2}$ for $x\\ne 2$, $f(2) = 1$, for continuity at $x = 2$. Step 1: For $x > 2$, $f(x) = 1$. Step 2: For $x < 2$, $f(x) = 1$. Step 3: So both one-sided limits at $2$ equal $1$. Step 4: Since $f(2) = 1$, $f$ is continuous at $2$. Which step is wrong?",
+    "options": [
+      "Step 2",
+      "Step 3",
+      "Step 4",
+      "Step 1"
+    ],
+    "answer": 0,
+    "explanation": "Step 2 is wrong: for $x < 2$, $|x - 2| = -(x - 2)$, so $f(x) = -1$. The one-sided limits differ, so $f$ is not continuous at $2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The function $f(x) = \\frac{x^3 + 1}{x + 1}$ for $x\\ne -1$, $f(-1) = k$, is continuous at $x = -1$. A student finds $k$. Step 1: $x^3 + 1 = (x + 1)(x^2 - x + 1)$. Step 2: So $f(x) = x^2 - x + 1$ for $x\\ne -1$. Step 3: At $x = -1$ this is $1 - 1 + 1 = 1$. Step 4: Hence $k = 1$. Exactly one step is wrong. The correct value of $k$ is",
+    "options": [
+      "$-1$",
+      "$3$",
+      "$1$",
+      "$0$"
+    ],
+    "answer": 1,
+    "explanation": "At $x = -1$: $(-1)^2 - (-1) + 1 = 1 + 1 + 1 = 3$, so $k = 3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A student evaluates $\\lim_{x\\to 0}\\frac{\\cos 3x - \\cos 5x}{x^2}$ as follows. Step 1: $\\cos 3x - \\cos 5x = -2\\sin 4x\\sin x$. Step 2: So the expression is $-2\\cdot\\frac{\\sin 4x}{x}\\cdot\\frac{\\sin x}{x}$. Step 3: $\\frac{\\sin 4x}{x}\\to 4$ and $\\frac{\\sin x}{x}\\to 1$. Step 4: Hence the limit is $-8$. Which step is wrong?",
+    "options": [
+      "Step 2",
+      "Step 1",
+      "Step 3",
+      "Step 4"
+    ],
+    "answer": 1,
+    "explanation": "Step 1 is wrong: $\\cos A - \\cos B = -2\\sin\\frac{A + B}{2}\\sin\\frac{A - B}{2} = -2\\sin 4x\\sin(-x) = 2\\sin 4x\\sin x$. The limit is $8$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student evaluates $\\lim_{x\\to 2}\\frac{x^5 - 32}{x - 2}$. Step 1: Use $\\lim_{x\\to a}\\frac{x^n - a^n}{x - a} = na^{n - 1}$. Step 2: Here $n = 5$ and $a = 2$. Step 3: So the limit is $5\\cdot 2^5 = 160$. Exactly one step is wrong. The correct value of the limit is",
+    "options": [
+      "$160$",
+      "$80$",
+      "$32$",
+      "$40$"
+    ],
+    "answer": 1,
+    "explanation": "$na^{n - 1} = 5\\cdot 2^4 = 80$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A student evaluates $\\lim_{x\\to 0}\\frac{\\sin^2 3x}{x^2}$ as follows. Step 1: The expression is $\\left(\\frac{\\sin 3x}{x}\\right)^2$. Step 2: This equals $\\left(3\\cdot\\frac{\\sin 3x}{3x}\\right)^2$. Step 3: $\\frac{\\sin 3x}{3x}\\to 1$ as $x\\to 0$. Step 4: Hence the limit is $3$. Which step is wrong?",
+    "options": [
+      "Step 3",
+      "Step 1",
+      "Step 2",
+      "Step 4"
+    ],
+    "answer": 3,
+    "explanation": "Step 4 is wrong: the factor $3$ is squared too, so the limit is $3^2 = 9$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A student evaluates $\\lim_{x\\to 0}\\frac{\\sqrt{4 + x} - 2}{\\sin 2x}$. Step 1: $\\sqrt{4 + x} - 2 = \\frac{x}{\\sqrt{4 + x} + 2}$. Step 2: The expression is $\\frac{x}{\\sin 2x}\\cdot\\frac{1}{\\sqrt{4 + x} + 2}$. Step 3: $\\frac{x}{\\sin 2x}\\to 2$ as $x\\to 0$. Step 4: Hence the limit is $2\\cdot\\frac{1}{4} = \\frac{1}{2}$. Exactly one step is wrong. The correct value of the limit is",
+    "options": [
+      "$\\frac{1}{16}$",
+      "$\\frac{1}{4}$",
+      "$\\frac{1}{8}$",
+      "$\\frac{1}{2}$"
+    ],
+    "answer": 2,
+    "explanation": "$\\frac{x}{\\sin 2x} = \\frac{1}{2}\\cdot\\frac{2x}{\\sin 2x}\\to\\frac{1}{2}$, so the limit is $\\frac{1}{2}\\cdot\\frac{1}{4} = \\frac{1}{8}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A student differentiates $y = x^3\\sin x$ as follows. Step 1: By the product rule, $y' = u'v + uv'$ with $u = x^3$, $v = \\sin x$. Step 2: $u' = 3x^2$. Step 3: $v' = -\\cos x$. Step 4: Hence $y' = 3x^2\\sin x - x^3\\cos x$. Which step is wrong?",
+    "options": [
+      "Step 4",
+      "Step 2",
+      "Step 3",
+      "Step 1"
+    ],
+    "answer": 2,
+    "explanation": "Step 3 is wrong: $\\frac{d}{dx}\\sin x = \\cos x$. So $y' = 3x^2\\sin x + x^3\\cos x$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student finds $y'(4)$ for $y = \\frac{2x + 1}{x - 3}$. Step 1: By the quotient rule, $y' = \\frac{(x - 3)(2) - (2x + 1)(1)}{(x - 3)^2}$. Step 2: The numerator is $2x - 6 - 2x + 1 = -5$. Step 3: So $y' = \\frac{-5}{(x - 3)^2}$. Step 4: Hence $y'(4) = -5$. Exactly one step is wrong. The correct value of $y'(4)$ is",
+    "options": [
+      "$7$",
+      "$5$",
+      "$-5$",
+      "$-7$"
+    ],
+    "answer": 3,
+    "explanation": "$-(2x + 1) = -2x - 1$, so the numerator is $2x - 6 - 2x - 1 = -7$ and $y'(4) = \\frac{-7}{1} = -7$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student differentiates $y = \\sin^3 2x$ as follows. Step 1: By the chain rule, $y' = 3\\sin^2 2x\\cdot\\frac{d}{dx}(\\sin 2x)$. Step 2: $\\frac{d}{dx}(\\sin 2x) = \\cos 2x$. Step 3: So $y' = 3\\sin^2 2x\\cos 2x$. Step 4: Hence $y'\\left(\\frac{\\pi}{8}\\right) = 3\\cdot\\frac{1}{2}\\cdot\\frac{1}{\\sqrt{2}} = \\frac{3}{2\\sqrt{2}}$. Which step is wrong?",
+    "options": [
+      "Step 4",
+      "Step 1",
+      "Step 3",
+      "Step 2"
+    ],
+    "answer": 3,
+    "explanation": "Step 2 is wrong: $\\frac{d}{dx}(\\sin 2x) = 2\\cos 2x$, so $y' = 6\\sin^2 2x\\cos 2x$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A student finds $y'(1)$ for $y = x^2e^{3x}$. Step 1: By the product rule, $y' = (x^2)'e^{3x} + x^2(e^{3x})'$. Step 2: $(x^2)' = 2x$. Step 3: $(e^{3x})' = e^{3x}$. Step 4: Hence $y'(1) = 2e^3 + e^3 = 3e^3$. Exactly one step is wrong. The correct value of $y'(1)$ is",
+    "options": [
+      "$6e^3$",
+      "$5e^3$",
+      "$3e^3$",
+      "$2e^3$"
+    ],
+    "answer": 1,
+    "explanation": "$(e^{3x})' = 3e^{3x}$, so $y' = 2xe^{3x} + 3x^2e^{3x}$ and $y'(1) = 2e^3 + 3e^3 = 5e^3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student finds $\\frac{dy}{dx}$ at $(1, 2)$ for the curve $x^2 + xy + y^2 = 7$. Step 1: $\\frac{d}{dx}(xy) = x\\frac{dy}{dx}$. Step 2: Differentiating the equation: $2x + x\\frac{dy}{dx} + 2y\\frac{dy}{dx} = 0$. Step 3: So $\\frac{dy}{dx} = -\\frac{2x}{x + 2y}$. Step 4: At $(1, 2)$: $\\frac{dy}{dx} = -\\frac{2}{5}$. Which step is wrong?",
+    "options": [
+      "Step 4",
+      "Step 1",
+      "Step 2",
+      "Step 3"
+    ],
+    "answer": 1,
+    "explanation": "Step 1 is wrong: by the product rule $\\frac{d}{dx}(xy) = x\\frac{dy}{dx} + y$. Then $\\frac{dy}{dx} = -\\frac{2x + y}{x + 2y} = -\\frac{4}{5}$ at $(1, 2)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A student finds $\\frac{dy}{dx}$ at $\\left(\\frac{3}{2}, \\frac{3}{2}\\right)$ for the curve $x^3 + y^3 = 3xy$. Step 1: Differentiating: $3x^2 + 3y^2y' = 3xy'$. Step 2: So $y'(y^2 - x) = -x^2$. Step 3: At the point, $y^2 - x = \\frac{3}{4}$ and $-x^2 = -\\frac{9}{4}$. Step 4: Hence $y' = -3$. Exactly one step is wrong. The correct value of $\\frac{dy}{dx}$ at the point is",
+    "options": [
+      "$-1$",
+      "$-3$",
+      "$3$",
+      "$1$"
+    ],
+    "answer": 0,
+    "explanation": "$\\frac{d}{dx}(3xy) = 3y + 3xy'$, so $y'(y^2 - x) = y - x^2 = \\frac{3}{2} - \\frac{9}{4} = -\\frac{3}{4}$ and $y' = \\frac{-3/4}{3/4} = -1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For $x = t^2$, $y = t^3$, a student finds $\\frac{dy}{dx}$ at $t = 2$. Step 1: $\\frac{dx}{dt} = 2t$. Step 2: $\\frac{dy}{dt} = 3t^2$. Step 3: $\\frac{dy}{dx} = \\frac{dx/dt}{dy/dt} = \\frac{2t}{3t^2}$. Step 4: At $t = 2$ this is $\\frac{1}{3}$. Which step is wrong?",
+    "options": [
+      "Step 2",
+      "Step 3",
+      "Step 1",
+      "Step 4"
+    ],
+    "answer": 1,
+    "explanation": "Step 3 is wrong: $\\frac{dy}{dx} = \\frac{dy/dt}{dx/dt} = \\frac{3t^2}{2t} = \\frac{3t}{2}$, which is $3$ at $t = 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For $x = 2\\cos t$, $y = 3\\sin t$, a student finds $\\frac{dy}{dx}$ at $t = \\frac{\\pi}{4}$. Step 1: $\\frac{dx}{dt} = 2\\sin t$. Step 2: $\\frac{dy}{dt} = 3\\cos t$. Step 3: $\\frac{dy}{dx} = \\frac{3\\cos t}{2\\sin t}$. Step 4: At $t = \\frac{\\pi}{4}$ this is $\\frac{3}{2}$. Exactly one step is wrong. The correct value of $\\frac{dy}{dx}$ at $t = \\frac{\\pi}{4}$ is",
+    "options": [
+      "$-\\frac{3}{2}$",
+      "$\\frac{3}{2}$",
+      "$-\\frac{2}{3}$",
+      "$\\frac{2}{3}$"
+    ],
+    "answer": 0,
+    "explanation": "$\\frac{dx}{dt} = -2\\sin t$, so $\\frac{dy}{dx} = -\\frac{3}{2}\\cot t = -\\frac{3}{2}$ at $t = \\frac{\\pi}{4}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A student differentiates $y = x^{\\sin x}$, $x > 0$, by taking logarithms. Step 1: $\\ln y = x\\ln(\\sin x)$. Step 2: $\\frac{1}{y}y' = \\ln(\\sin x) + x\\cot x$. Step 3: $y' = y\\left(\\ln(\\sin x) + x\\cot x\\right)$. Step 4: Hence $y' = x^{\\sin x}\\left(\\ln(\\sin x) + x\\cot x\\right)$. Which step is wrong?",
+    "options": [
+      "Step 1",
+      "Step 3",
+      "Step 2",
+      "Step 4"
+    ],
+    "answer": 0,
+    "explanation": "Step 1 is wrong: $\\ln y = \\sin x\\ln x$. Then $y' = x^{\\sin x}\\left(\\cos x\\ln x + \\frac{\\sin x}{x}\\right)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A student finds $y'(2)$ for $y = x^x$. Step 1: $\\ln y = x\\ln x$. Step 2: $\\frac{y'}{y} = \\ln x$. Step 3: So $y' = x^x\\ln x$. Step 4: Hence $y'(2) = 4\\ln 2$. Exactly one step is wrong. The correct value of $y'(2)$ is",
+    "options": [
+      "$4(1 + \\ln 2)$",
+      "$4\\ln 2$",
+      "$2(1 + \\ln 2)$",
+      "$4 + \\ln 2$"
+    ],
+    "answer": 0,
+    "explanation": "By the product rule $\\frac{d}{dx}(x\\ln x) = \\ln x + 1$, so $y' = x^x(\\ln x + 1)$ and $y'(2) = 4(1 + \\ln 2)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student differentiates $y = \\sin^{-1}(2x)$ as follows. Step 1: $\\frac{d}{du}\\sin^{-1}u = \\frac{1}{\\sqrt{1 - u^2}}$. Step 2: With $u = 2x$, $\\frac{du}{dx} = 2$. Step 3: So $y' = \\frac{2}{\\sqrt{1 - 2x^2}}$. Step 4: Hence $y'\\left(\\frac{1}{4}\\right) = \\frac{2}{\\sqrt{7/8}}$. Which step is wrong?",
+    "options": [
+      "Step 4",
+      "Step 1",
+      "Step 3",
+      "Step 2"
+    ],
+    "answer": 2,
+    "explanation": "Step 3 is wrong: $u^2 = (2x)^2 = 4x^2$, so $y' = \\frac{2}{\\sqrt{1 - 4x^2}}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For $-1 < x < 1$, a student differentiates $y = \\tan^{-1}\\frac{1 + x}{1 - x}$. Step 1: Put $x = \\tan\\theta$; then $\\frac{1 + x}{1 - x} = \\tan\\left(\\frac{\\pi}{4} + \\theta\\right)$. Step 2: So $y = \\frac{\\pi}{4} + \\theta$. Step 3: That is, $y = \\frac{\\pi}{4} + \\tan^{-1}x$. Step 4: Hence $\\frac{dy}{dx} = \\frac{1}{1 - x^2}$. Exactly one step is wrong. The correct $\\frac{dy}{dx}$ is",
+    "options": [
+      "$\\frac{1}{1 + x^2}$",
+      "$\\frac{2}{1 + x^2}$",
+      "$-\\frac{1}{1 + x^2}$",
+      "$\\frac{1}{1 - x^2}$"
+    ],
+    "answer": 0,
+    "explanation": "The derivative of $\\tan^{-1}x$ is $\\frac{1}{1 + x^2}$ and the constant $\\frac{\\pi}{4}$ drops out, so $\\frac{dy}{dx} = \\frac{1}{1 + x^2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For $-1 < x < 1$, a student differentiates $y = \\tan^{-1}\\frac{2x}{1 - x^2}$. Step 1: Put $x = \\tan\\theta$. Step 2: Then $\\frac{2x}{1 - x^2} = \\tan 2\\theta$. Step 3: So $y = \\frac{\\theta}{2} = \\frac{1}{2}\\tan^{-1}x$. Step 4: Hence $\\frac{dy}{dx} = \\frac{1}{2(1 + x^2)}$. Which step is wrong?",
+    "options": [
+      "Step 1",
+      "Step 3",
+      "Step 2",
+      "Step 4"
+    ],
+    "answer": 1,
+    "explanation": "Step 3 is wrong: $\\tan^{-1}(\\tan 2\\theta) = 2\\theta$, so $y = 2\\tan^{-1}x$ and $\\frac{dy}{dx} = \\frac{2}{1 + x^2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A student finds $f'(2)$ for $f(x) = \\frac{1}{x}$ from first principles. Step 1: $f'(2) = \\lim_{h\\to 0}\\frac{1}{h}\\left(\\frac{1}{2 + h} - \\frac{1}{2}\\right)$. Step 2: $\\frac{1}{2 + h} - \\frac{1}{2} = \\frac{h}{2(2 + h)}$. Step 3: So the quotient is $\\frac{1}{2(2 + h)}$. Step 4: Hence $f'(2) = \\frac{1}{4}$. Exactly one step is wrong. The correct value of $f'(2)$ is",
+    "options": [
+      "$-\\frac{1}{4}$",
+      "$-\\frac{1}{2}$",
+      "$\\frac{1}{2}$",
+      "$\\frac{1}{4}$"
+    ],
+    "answer": 0,
+    "explanation": "$\\frac{1}{2 + h} - \\frac{1}{2} = \\frac{2 - (2 + h)}{2(2 + h)} = -\\frac{h}{2(2 + h)}$, so $f'(2) = -\\frac{1}{4}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A student differentiates $y = \\sqrt{3x^2 + 1}$ as follows. Step 1: $y = (3x^2 + 1)^{1/2}$. Step 2: $y' = \\frac{1}{2}(3x^2 + 1)^{-1/2}\\cdot 3x$. Step 3: So $y' = \\frac{3x}{2\\sqrt{3x^2 + 1}}$. Step 4: Hence $y'(1) = \\frac{3}{4}$. Which step is wrong?",
+    "options": [
+      "Step 3",
+      "Step 1",
+      "Step 4",
+      "Step 2"
+    ],
+    "answer": 3,
+    "explanation": "Step 2 is wrong: $\\frac{d}{dx}(3x^2 + 1) = 6x$, so $y' = \\frac{3x}{\\sqrt{3x^2 + 1}}$ and $y'(1) = \\frac{3}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A student finds $y'\\left(\\frac{\\pi}{3}\\right)$ for $y = \\ln(\\cos x)$. Step 1: $y' = \\frac{1}{\\cos x}\\cdot\\frac{d}{dx}(\\cos x)$. Step 2: $\\frac{d}{dx}(\\cos x) = \\sin x$. Step 3: So $y' = \\tan x$. Step 4: Hence $y'\\left(\\frac{\\pi}{3}\\right) = \\sqrt{3}$. Exactly one step is wrong. The correct value of $y'\\left(\\frac{\\pi}{3}\\right)$ is",
+    "options": [
+      "$-\\frac{1}{\\sqrt{3}}$",
+      "$-\\sqrt{3}$",
+      "$\\frac{1}{\\sqrt{3}}$",
+      "$\\sqrt{3}$"
+    ],
+    "answer": 1,
+    "explanation": "$\\frac{d}{dx}(\\cos x) = -\\sin x$, so $y' = -\\tan x$ and $y'\\left(\\frac{\\pi}{3}\\right) = -\\sqrt{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student finds the second derivative of $y = xe^{-x}$. Step 1: $y' = e^{-x} - xe^{-x}$. Step 2: So $y' = (1 - x)e^{-x}$. Step 3: $y'' = -e^{-x} + (1 - x)e^{-x}$. Step 4: Hence $y'' = -xe^{-x}$. Which step is wrong?",
+    "options": [
+      "Step 1",
+      "Step 3",
+      "Step 2",
+      "Step 4"
+    ],
+    "answer": 1,
+    "explanation": "Step 3 is wrong: $\\frac{d}{dx}e^{-x} = -e^{-x}$, so $y'' = -e^{-x} - (1 - x)e^{-x} = (x - 2)e^{-x}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For $y = A\\cos 2x + B\\sin 2x$, a student looks for the constant $k$ with $y'' + ky = 0$ for all $x$. Step 1: $y' = -2A\\sin 2x + 2B\\cos 2x$. Step 2: $y'' = -2A\\cos 2x - 2B\\sin 2x$. Step 3: So $y'' = -2y$. Step 4: Hence $k = 2$. Exactly one step is wrong. The correct value of $k$ is",
+    "options": [
+      "$-4$",
+      "$-2$",
+      "$2$",
+      "$4$"
+    ],
+    "answer": 3,
+    "explanation": "Differentiating $y'$ brings down another factor $2$: $y'' = -4A\\cos 2x - 4B\\sin 2x = -4y$, so $k = 4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student finds the derivative of $\\ln x$ with respect to $\\sqrt{x}$. Step 1: Let $u = \\ln x$ and $v = \\sqrt{x}$; then $\\frac{du}{dx} = \\frac{1}{x}$. Step 2: $\\frac{dv}{dx} = \\frac{1}{\\sqrt{x}}$. Step 3: $\\frac{du}{dv} = \\frac{du/dx}{dv/dx} = \\frac{1/x}{1/\\sqrt{x}}$. Step 4: Hence $\\frac{du}{dv} = \\frac{1}{\\sqrt{x}}$. Which step is wrong?",
+    "options": [
+      "Step 4",
+      "Step 2",
+      "Step 1",
+      "Step 3"
+    ],
+    "answer": 1,
+    "explanation": "Step 2 is wrong: $\\frac{d}{dx}\\sqrt{x} = \\frac{1}{2\\sqrt{x}}$, so $\\frac{du}{dv} = \\frac{1/x}{1/(2\\sqrt{x})} = \\frac{2}{\\sqrt{x}}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student finds $y'\\left(\\frac{\\pi}{4}\\right)$ for $y = \\sec^2x - \\tan^2x$. Step 1: $\\frac{d}{dx}\\sec^2x = 2\\sec^2x\\tan x$. Step 2: $\\frac{d}{dx}\\tan^2x = 2\\tan x\\sec x$. Step 3: So $y' = 2\\sec^2x\\tan x - 2\\tan x\\sec x$. Step 4: At $\\frac{\\pi}{4}$: $y' = 4 - 2\\sqrt{2}$. Exactly one step is wrong. The correct value of $y'\\left(\\frac{\\pi}{4}\\right)$ is",
+    "options": [
+      "$4 - 2\\sqrt{2}$",
+      "$4$",
+      "$2$",
+      "$0$"
+    ],
+    "answer": 3,
+    "explanation": "$\\frac{d}{dx}\\tan^2x = 2\\tan x\\sec^2x$, which cancels the first term; indeed $\\sec^2x - \\tan^2x = 1$, so $y' = 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A student differentiates $y = \\ln\\left(x + \\sqrt{x^2 + 1}\\right)$. Step 1: $y' = \\frac{1}{x + \\sqrt{x^2 + 1}}\\left(1 + \\frac{d}{dx}\\sqrt{x^2 + 1}\\right)$. Step 2: $\\frac{d}{dx}\\sqrt{x^2 + 1} = \\frac{1}{2\\sqrt{x^2 + 1}}$. Step 3: So $1 + \\frac{d}{dx}\\sqrt{x^2 + 1} = \\frac{2\\sqrt{x^2 + 1} + 1}{2\\sqrt{x^2 + 1}}$. Step 4: Hence $y' = \\frac{2\\sqrt{x^2 + 1} + 1}{2\\sqrt{x^2 + 1}\\left(x + \\sqrt{x^2 + 1}\\right)}$. Which step is wrong?",
+    "options": [
+      "Step 2",
+      "Step 1",
+      "Step 4",
+      "Step 3"
+    ],
+    "answer": 0,
+    "explanation": "Step 2 is wrong: the chain rule needs the factor $2x$, so $\\frac{d}{dx}\\sqrt{x^2 + 1} = \\frac{x}{\\sqrt{x^2 + 1}}$, and then $y' = \\frac{1}{\\sqrt{x^2 + 1}}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For $x > 0$, a student differentiates $y = \\cos^{-1}\\frac{1 - x^2}{1 + x^2}$. Step 1: Put $x = \\tan\\theta$ with $0 < \\theta < \\frac{\\pi}{2}$. Step 2: Then $\\frac{1 - x^2}{1 + x^2} = \\sin 2\\theta$. Step 3: So $y = \\cos^{-1}(\\sin 2\\theta) = \\frac{\\pi}{2} - 2\\theta$. Step 4: Hence $\\frac{dy}{dx} = -\\frac{2}{1 + x^2}$. Exactly one step is wrong. The correct $\\frac{dy}{dx}$ for $x > 0$ is",
+    "options": [
+      "$\\frac{2}{1 - x^2}$",
+      "$-\\frac{2}{1 + x^2}$",
+      "$\\frac{2}{1 + x^2}$",
+      "$\\frac{1}{1 + x^2}$"
+    ],
+    "answer": 2,
+    "explanation": "$\\frac{1 - \\tan^2\\theta}{1 + \\tan^2\\theta} = \\cos 2\\theta$, so $y = 2\\theta = 2\\tan^{-1}x$ and $\\frac{dy}{dx} = \\frac{2}{1 + x^2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A student differentiates $y = x^5 + 5^x$ as follows. Step 1: $\\frac{d}{dx}x^5 = 5x^4$. Step 2: $\\frac{d}{dx}5^x = x\\cdot 5^{x - 1}$. Step 3: So $y' = 5x^4 + x\\cdot 5^{x - 1}$. Step 4: Hence $y'(1) = 5 + 1 = 6$. Which step is wrong?",
+    "options": [
+      "Step 3",
+      "Step 1",
+      "Step 4",
+      "Step 2"
+    ],
+    "answer": 3,
+    "explanation": "Step 2 is wrong: the power rule does not apply to $5^x$; $\\frac{d}{dx}5^x = 5^x\\ln 5$. So $y'(1) = 5 + 5\\ln 5$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student finds $y''\\left(\\frac{\\pi}{4}\\right)$ for $y = \\sin x\\cos x$. Step 1: $y = \\frac{1}{2}\\sin 2x$. Step 2: $y' = \\cos 2x$. Step 3: $y'' = 2\\sin 2x$. Step 4: Hence $y''\\left(\\frac{\\pi}{4}\\right) = 2$. Exactly one step is wrong. The correct value of $y''\\left(\\frac{\\pi}{4}\\right)$ is",
+    "options": [
+      "$-1$",
+      "$0$",
+      "$2$",
+      "$-2$"
+    ],
+    "answer": 3,
+    "explanation": "$\\frac{d}{dx}\\cos 2x = -2\\sin 2x$, so $y''\\left(\\frac{\\pi}{4}\\right) = -2\\sin\\frac{\\pi}{2} = -2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student tests whether $f(x) = |x - 1|$ is differentiable at $x = 1$. Step 1: For $x > 1$, $f(x) = x - 1$, so $f'(x) = 1$. Step 2: For $x < 1$, $f(x) = x - 1$, so $f'(x) = 1$. Step 3: So the left and right derivatives at $1$ are both $1$. Step 4: Hence $f$ is differentiable at $1$ with $f'(1) = 1$. Which step is wrong?",
+    "options": [
+      "Step 1",
+      "Step 3",
+      "Step 4",
+      "Step 2"
+    ],
+    "answer": 3,
+    "explanation": "Step 2 is wrong: for $x < 1$, $f(x) = 1 - x$ and $f'(x) = -1$. The one-sided derivatives $-1$ and $1$ differ, so $f$ is not differentiable at $1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The function $f(x) = x^2$ for $x\\le 1$ and $f(x) = ax + b$ for $x > 1$ is differentiable at $x = 1$. A student finds $a$ and $b$. Step 1: Continuity at $1$ gives $1 = a + b$. Step 2: The left-hand derivative at $1$ is $1$. Step 3: The right-hand derivative at $1$ is $a$. Step 4: So $a = 1$ and $b = 0$. Exactly one step is wrong. The correct pair $(a, b)$ is",
+    "options": [
+      "$(1, 0)$",
+      "$(2, -1)$",
+      "$(-1, 2)$",
+      "$(2, 1)$"
+    ],
+    "answer": 1,
+    "explanation": "The left-hand derivative is $2x = 2$ at $x = 1$, so $a = 2$ and then $b = 1 - 2 = -1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For $x = 2t$, $y = t^3$, a student finds $\\frac{d^2y}{dx^2}$ at $t = 2$. Step 1: $\\frac{dx}{dt} = 2$ and $\\frac{dy}{dt} = 3t^2$. Step 2: $\\frac{dy}{dx} = \\frac{3t^2}{2}$. Step 3: $\\frac{d^2y}{dx^2} = \\frac{d}{dt}\\left(\\frac{3t^2}{2}\\right) = 3t$. Step 4: At $t = 2$ this is $6$. Which step is wrong?",
+    "options": [
+      "Step 3",
+      "Step 2",
+      "Step 4",
+      "Step 1"
+    ],
+    "answer": 0,
+    "explanation": "Step 3 is wrong: $\\frac{d^2y}{dx^2} = \\frac{d}{dt}\\left(\\frac{dy}{dx}\\right)\\div\\frac{dx}{dt} = \\frac{3t}{2}$, which is $3$ at $t = 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student finds $y''\\left(\\frac{\\pi}{6}\\right)$ for $y = \\ln(\\sin x)$. Step 1: $y' = \\frac{\\cos x}{\\sin x} = \\cot x$. Step 2: $y'' = \\csc^2x$. Step 3: At $x = \\frac{\\pi}{6}$, $\\csc x = 2$. Step 4: Hence $y''\\left(\\frac{\\pi}{6}\\right) = 4$. Exactly one step is wrong. The correct value of $y''\\left(\\frac{\\pi}{6}\\right)$ is",
+    "options": [
+      "$-3$",
+      "$4$",
+      "$-2$",
+      "$-4$"
+    ],
+    "answer": 3,
+    "explanation": "$\\frac{d}{dx}\\cot x = -\\csc^2x$, so $y''\\left(\\frac{\\pi}{6}\\right) = -4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A student finds the second derivative of $y = \\cos(x^2)$. Step 1: $y' = -2x\\sin(x^2)$. Step 2: $y''$ is the derivative of the product $-2x\\cdot\\sin(x^2)$. Step 3: $y'' = -2\\sin(x^2) - 2x\\cos(x^2)$. Step 4: Hence at $x = \\sqrt{\\pi}$, $y'' = 2\\sqrt{\\pi}$. Which step is wrong?",
+    "options": [
+      "Step 1",
+      "Step 4",
+      "Step 2",
+      "Step 3"
+    ],
+    "answer": 3,
+    "explanation": "Step 3 is wrong: $\\frac{d}{dx}\\sin(x^2) = 2x\\cos(x^2)$, so $y'' = -2\\sin(x^2) - 4x^2\\cos(x^2)$, which is $4\\pi$ at $x = \\sqrt{\\pi}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A student finds $y'(1)$ for $y = (x^2 + 1)^5$. Step 1: $y' = 5(x^2 + 1)^4\\cdot\\frac{d}{dx}(x^2 + 1)$. Step 2: $\\frac{d}{dx}(x^2 + 1) = 2x$. Step 3: At $x = 1$, $(x^2 + 1)^4 = 2^4 = 8$. Step 4: Hence $y'(1) = 5\\cdot 8\\cdot 2 = 80$. Exactly one step is wrong. The correct value of $y'(1)$ is",
+    "options": [
+      "$10$",
+      "$320$",
+      "$160$",
+      "$80$"
+    ],
+    "answer": 2,
+    "explanation": "$2^4 = 16$, so $y'(1) = 5\\cdot 16\\cdot 2 = 160$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A student finds the tangent to $y = x^2 - 3x$ at $x = 2$. Step 1: $y' = 2x - 3$. Step 2: The slope at $x = 2$ is $1$. Step 3: The point of contact is $(2, -2)$. Step 4: The tangent is $y - 2 = 1(x - 2)$, that is $y = x$. Which step is wrong?",
+    "options": [
+      "Step 2",
+      "Step 1",
+      "Step 4",
+      "Step 3"
+    ],
+    "answer": 2,
+    "explanation": "Step 4 is wrong: through $(2, -2)$ the tangent is $y + 2 = x - 2$, that is $y = x - 4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student finds the normal to $y = x^3$ at $(1, 1)$. Step 1: $y' = 3x^2$. Step 2: The slope of the tangent at $(1, 1)$ is $3$. Step 3: The slope of the normal is $-3$. Step 4: The normal is $y - 1 = -3(x - 1)$, that is $3x + y = 4$. Exactly one step is wrong. The correct equation of the normal is",
+    "options": [
+      "$3x - y = 2$",
+      "$x - 3y + 2 = 0$",
+      "$x + 3y = 4$",
+      "$3x + y = 4$"
+    ],
+    "answer": 2,
+    "explanation": "The normal's slope is $-\\frac{1}{3}$, so $y - 1 = -\\frac{1}{3}(x - 1)$, which gives $x + 3y = 4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student looks for the local extrema of $f(x) = x^3 - 6x^2 + 9x + 1$. Step 1: $f'(x) = 3x^2 - 12x + 9$. Step 2: $f'(x) = 0$ at $x = -1$ and $x = -3$. Step 3: $f''(x) = 6x - 12$. Step 4: $f''(-1) = -18 < 0$, so $f$ has a local maximum at $x = -1$. Which step is wrong?",
+    "options": [
+      "Step 1",
+      "Step 2",
+      "Step 3",
+      "Step 4"
+    ],
+    "answer": 1,
+    "explanation": "Step 2 is wrong: $3x^2 - 12x + 9 = 3(x - 1)(x - 3)$, so the critical points are $x = 1$ (local maximum, $f'' = -6$) and $x = 3$ (local minimum)."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student finds the local maximum value of $f(x) = x^3 - 3x + 2$. Step 1: $f'(x) = 3x^2 - 3$. Step 2: The critical points are $x = 1$ and $x = -1$. Step 3: $f''(x) = 6x$ and $f''(1) = 6 > 0$, so $x = 1$ gives a local maximum. Step 4: The local maximum value is $f(1) = 0$. Exactly one step is wrong. The correct local maximum value is",
+    "options": [
+      "$2$",
+      "$0$",
+      "$4$",
+      "$1$"
+    ],
+    "answer": 2,
+    "explanation": "$f'' > 0$ means a minimum, so the maximum is at $x = -1$ where $f''(-1) = -6$: $f(-1) = -1 + 3 + 2 = 4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The radius of a circle grows at $2$ cm/s. A student finds how fast the area grows when $r = 5$ cm. Step 1: $A = \\pi r^2$. Step 2: $\\frac{dA}{dt} = 2\\pi r$. Step 3: At $r = 5$, $\\frac{dA}{dt} = 10\\pi$. Step 4: So the area grows at $10\\pi$ cm$^2$/s. Which step is wrong?",
+    "options": [
+      "Step 4",
+      "Step 3",
+      "Step 1",
+      "Step 2"
+    ],
+    "answer": 3,
+    "explanation": "Step 2 is wrong: by the chain rule $\\frac{dA}{dt} = 2\\pi r\\frac{dr}{dt} = 2\\pi(5)(2) = 20\\pi$ cm$^2$/s."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The radius of a sphere grows at $0.5$ cm/s. A student finds how fast the volume grows when $r = 3$ cm. Step 1: $V = \\frac{4}{3}\\pi r^3$. Step 2: $\\frac{dV}{dt} = 4\\pi r^2\\frac{dr}{dt}$. Step 3: At $r = 3$, $4\\pi r^2 = 4\\pi\\cdot 6 = 24\\pi$. Step 4: So $\\frac{dV}{dt} = 24\\pi\\times 0.5 = 12\\pi$ cm$^3$/s. Exactly one step is wrong. The correct rate of growth of the volume is",
+    "options": [
+      "$18\\pi$ cm$^3$/s",
+      "$36\\pi$ cm$^3$/s",
+      "$9\\pi$ cm$^3$/s",
+      "$12\\pi$ cm$^3$/s"
+    ],
+    "answer": 0,
+    "explanation": "$r^2 = 9$, so $4\\pi r^2 = 36\\pi$ and $\\frac{dV}{dt} = 36\\pi\\times 0.5 = 18\\pi$ cm$^3$/s."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student finds the number $c$ given by the mean value theorem for $f(x) = x^2$ on $[1, 4]$. Step 1: $f$ is continuous on $[1, 4]$ and differentiable on $(1, 4)$. Step 2: $\\frac{f(4) - f(1)}{4 - 1} = \\frac{16 - 1}{4} = \\frac{15}{4}$. Step 3: $f'(c) = 2c$. Step 4: So $2c = \\frac{15}{4}$ and $c = \\frac{15}{8}$. Which step is wrong?",
+    "options": [
+      "Step 2",
+      "Step 1",
+      "Step 3",
+      "Step 4"
+    ],
+    "answer": 0,
+    "explanation": "Step 2 is wrong: the divisor is $4 - 1 = 3$, so the slope is $5$, $2c = 5$ and $c = \\frac{5}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student finds the number $c$ given by the mean value theorem for $f(x) = x^3$ on $[0, 3]$. Step 1: $\\frac{f(3) - f(0)}{3 - 0} = 27$. Step 2: $f'(c) = 3c^2$. Step 3: So $3c^2 = 27$, that is $c^2 = 9$. Step 4: Hence $c = 3$. Exactly one step is wrong. The correct value of $c$ is",
+    "options": [
+      "$\\sqrt{2}$",
+      "$1$",
+      "$\\sqrt{3}$",
+      "$3$"
+    ],
+    "answer": 2,
+    "explanation": "$\\frac{27 - 0}{3} = 9$, so $3c^2 = 9$, $c^2 = 3$ and $c = \\sqrt{3}$, which lies in $(0, 3)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student finds the largest area of a rectangle with perimeter $40$ cm. Step 1: If one side is $x$, the other side is $40 - x$. Step 2: The area is $A = 40x - x^2$. Step 3: $A' = 40 - 2x = 0$ gives $x = 20$. Step 4: So the largest area is $20\\times 20 = 400$ cm$^2$. Which step is wrong?",
+    "options": [
+      "Step 3",
+      "Step 1",
+      "Step 2",
+      "Step 4"
+    ],
+    "answer": 1,
+    "explanation": "Step 1 is wrong: two sides together make half the perimeter, so the other side is $20 - x$. Then $x = 10$ and the largest area is $100$ cm$^2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Equal squares of side $x$ are cut from the corners of a $12$ cm square sheet and the sides folded up into an open box. A student finds the largest volume. Step 1: $V = x(12 - 2x)^2$. Step 2: $V' = (12 - 2x)^2 - 2x(12 - 2x)$. Step 3: $V' = (12 - 2x)(12 - 4x) = 0$ gives $x = 3$. Step 4: So the largest volume is $3\\times 6^2 = 108$ cm$^3$. Exactly one step is wrong. The correct largest volume is",
+    "options": [
+      "$128$ cm$^3$",
+      "$96$ cm$^3$",
+      "$108$ cm$^3$",
+      "$144$ cm$^3$"
+    ],
+    "answer": 0,
+    "explanation": "$\\frac{d}{dx}(12 - 2x)^2 = -4(12 - 2x)$, so $V' = (12 - 2x)(12 - 6x)$, giving $x = 2$ and $V = 2\\times 8^2 = 128$ cm$^3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student finds where $f(x) = x^3 - 12x$ is decreasing. Step 1: $f'(x) = 3x^2 - 12$. Step 2: $f'(x) = 3(x - 2)(x + 2)$. Step 3: $f'(x) < 0$ when $x < -2$ or $x > 2$. Step 4: So $f$ is decreasing on $(-\\infty, -2)$ and $(2, \\infty)$. Which step is wrong?",
+    "options": [
+      "Step 2",
+      "Step 4",
+      "Step 3",
+      "Step 1"
+    ],
+    "answer": 2,
+    "explanation": "Step 3 is wrong: $3(x - 2)(x + 2) < 0$ only between the roots, so $f$ is decreasing on $(-2, 2)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student finds where $f(x) = xe^{-x}$ is increasing. Step 1: $f'(x) = e^{-x} - xe^{-x}$. Step 2: $f'(x) = (1 - x)e^{-x}$. Step 3: $e^{-x} > 0$ for every $x$. Step 4: So $f'(x) > 0$ when $x > 1$. Exactly one step is wrong. The correct interval on which $f$ is increasing is",
+    "options": [
+      "$(-1, 1)$",
+      "$(1, \\infty)$",
+      "$(0, 1)$",
+      "$(-\\infty, 1)$"
+    ],
+    "answer": 3,
+    "explanation": "$(1 - x)e^{-x} > 0$ exactly when $1 - x > 0$, that is $x < 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A student uses differentials to estimate $\\sqrt{25.1}$. Step 1: Take $y = \\sqrt{x}$, $x = 25$ and $\\Delta x = 0.1$. Step 2: $\\frac{dy}{dx} = \\frac{1}{2\\sqrt{x}}$. Step 3: $\\Delta y\\approx\\frac{0.1}{2\\times 25} = 0.002$. Step 4: So $\\sqrt{25.1}\\approx 5.002$. Which step is wrong?",
+    "options": [
+      "Step 1",
+      "Step 4",
+      "Step 3",
+      "Step 2"
+    ],
+    "answer": 2,
+    "explanation": "Step 3 is wrong: $\\sqrt{25} = 5$, so $\\Delta y\\approx\\frac{0.1}{2\\times 5} = 0.01$ and $\\sqrt{25.1}\\approx 5.01$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student uses differentials to estimate $(8.06)^{1/3}$. Step 1: Take $y = x^{1/3}$, $x = 8$ and $\\Delta x = 0.06$. Step 2: $\\frac{dy}{dx} = \\frac{1}{3}x^{-2/3}$. Step 3: At $x = 8$, $x^{-2/3} = \\frac{1}{2}$. Step 4: So $\\Delta y\\approx 0.06\\times\\frac{1}{6} = 0.01$ and $(8.06)^{1/3}\\approx 2.01$. Exactly one step is wrong. The correct estimate is",
+    "options": [
+      "$2.02$",
+      "$2.01$",
+      "$2.0025$",
+      "$2.005$"
+    ],
+    "answer": 3,
+    "explanation": "$8^{2/3} = 4$, so $x^{-2/3} = \\frac{1}{4}$, $\\Delta y\\approx\\frac{0.06}{12} = 0.005$ and the estimate is $2.005$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A student finds the points where the tangent to $y = x^3 - 3x^2 + 4$ is parallel to the x-axis. Step 1: $y' = 3x^2 - 6x$. Step 2: The tangent is parallel to the x-axis where $y' = 0$. Step 3: $3x(x - 2) = 0$ gives $x = 0$ or $x = 2$. Step 4: The points are $(0, 4)$ and $(2, 4)$. Which step is wrong?",
+    "options": [
+      "Step 3",
+      "Step 4",
+      "Step 1",
+      "Step 2"
+    ],
+    "answer": 1,
+    "explanation": "Step 4 is wrong: $y(2) = 8 - 12 + 4 = 0$, so the points are $(0, 4)$ and $(2, 0)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A student finds the least distance from the point $(0, 3)$ to the parabola $y = x^2$. Step 1: The squared distance is $D = x^2 + (x^2 - 3)^2$. Step 2: $D' = 2x + 4x(x^2 - 3) = 2x(2x^2 - 5)$. Step 3: $D$ is least at $x^2 = \\frac{5}{2}$. Step 4: So the least distance is $\\frac{5}{2} + \\left(\\frac{1}{2}\\right)^2 = \\frac{11}{4}$. Exactly one step is wrong. The correct least distance is",
+    "options": [
+      "$\\frac{\\sqrt{11}}{2}$",
+      "$\\sqrt{3}$",
+      "$\\frac{11}{4}$",
+      "$\\sqrt{\\frac{5}{2}}$"
+    ],
+    "answer": 0,
+    "explanation": "$\\frac{11}{4}$ is the least value of the squared distance $D$, so the distance is $\\sqrt{\\frac{11}{4}} = \\frac{\\sqrt{11}}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A $5$ m ladder leans on a wall and its foot slides away at $2$ m/s. A student finds how fast the top slides down when the foot is $3$ m from the wall. Step 1: $x^2 + y^2 = 25$, where $x$ is the foot's distance and $y$ the top's height. Step 2: $2x\\frac{dx}{dt} + 2y\\frac{dy}{dt} = 0$. Step 3: When $x = 3$, $y = 4$. Step 4: So $\\frac{dy}{dt} = -\\frac{4\\times 2}{3} = -\\frac{8}{3}$ m/s. Which step is wrong?",
+    "options": [
+      "Step 3",
+      "Step 4",
+      "Step 1",
+      "Step 2"
+    ],
+    "answer": 1,
+    "explanation": "Step 4 is wrong: $\\frac{dy}{dt} = -\\frac{x}{y}\\frac{dx}{dt} = -\\frac{3\\times 2}{4} = -1.5$ m/s, so the top slides down at $1.5$ m/s."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Water flows at $4\\pi$ cm$^3$/s into an inverted cone whose radius is always half the water's depth $h$. A student finds how fast the level rises when $h = 4$ cm. Step 1: $r = \\frac{h}{2}$, so $V = \\frac{1}{3}\\pi\\left(\\frac{h}{2}\\right)^2h = \\frac{\\pi h^3}{12}$. Step 2: $\\frac{dV}{dt} = \\frac{\\pi h^2}{12}\\cdot\\frac{dh}{dt}$. Step 3: At $h = 4$, $\\frac{dV}{dt} = \\frac{4\\pi}{3}\\cdot\\frac{dh}{dt}$. Step 4: So $4\\pi = \\frac{4\\pi}{3}\\cdot\\frac{dh}{dt}$, giving $\\frac{dh}{dt} = 3$ cm/s. Exactly one step is wrong. The correct rate at which the level rises is",
+    "options": [
+      "$4$ cm/s",
+      "$1$ cm/s",
+      "$3$ cm/s",
+      "$\\frac{1}{4}$ cm/s"
+    ],
+    "answer": 1,
+    "explanation": "$\\frac{d}{dt}\\frac{\\pi h^3}{12} = \\frac{\\pi h^2}{4}\\frac{dh}{dt}$, which is $4\\pi\\frac{dh}{dt}$ at $h = 4$; so $\\frac{dh}{dt} = 1$ cm/s."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student finds the point of inflection of $f(x) = x^3 - 3x^2 + 5$. Step 1: $f'(x) = 3x^2 - 3x$. Step 2: $f''(x) = 6x - 3$. Step 3: $f''(x) = 0$ at $x = \\frac{1}{2}$, and $f''$ changes sign there. Step 4: So the point of inflection is at $x = \\frac{1}{2}$. Which step is wrong?",
+    "options": [
+      "Step 2",
+      "Step 4",
+      "Step 1",
+      "Step 3"
+    ],
+    "answer": 2,
+    "explanation": "Step 1 is wrong: $\\frac{d}{dx}3x^2 = 6x$, so $f'(x) = 3x^2 - 6x$, $f''(x) = 6x - 6$, and the inflection is at $x = 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student finds the absolute maximum of $f(x) = 2x^3 - 3x^2 - 12x$ on $[0, 4]$. Step 1: $f'(x) = 6(x - 2)(x + 1)$. Step 2: Only $x = 2$ lies in $[0, 4]$. Step 3: $f(2) = 16 - 12 - 24 = -20$. Step 4: So the absolute maximum is $f(0) = 0$. Exactly one step is wrong. The correct absolute maximum on $[0, 4]$ is",
+    "options": [
+      "$0$",
+      "$32$",
+      "$-20$",
+      "$16$"
+    ],
+    "answer": 1,
+    "explanation": "Both end points must be checked: $f(4) = 128 - 48 - 48 = 32$, which beats $f(0) = 0$ and $f(2) = -20$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student finds the least value of $f(x) = x + \\frac{1}{x}$ for $x > 0$. Step 1: $f'(x) = 1 - \\frac{1}{x^2}$. Step 2: $f'(x) = 0$ gives $x = 1$, since $x > 0$. Step 3: $f''(x) = -\\frac{2}{x^3}$, so $f''(1) = -2$. Step 4: So $x = 1$ gives a maximum value $2$, and $f$ has no least value. Which step is wrong?",
+    "options": [
+      "Step 2",
+      "Step 3",
+      "Step 1",
+      "Step 4"
+    ],
+    "answer": 1,
+    "explanation": "Step 3 is wrong: $\\frac{d}{dx}\\left(-x^{-2}\\right) = 2x^{-3}$, so $f''(1) = 2 > 0$ and the least value is $f(1) = 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Two positive numbers $x$ and $y$ add up to $12$. A student finds the largest value of $x^2y$. Step 1: $y = 12 - x$, so $P = x^2(12 - x) = 12x^2 - x^3$. Step 2: $P' = 12x - 3x^2$. Step 3: $P' = 0$ gives $x = 4$. Step 4: So the largest value is $16\\times 8 = 128$. Exactly one step is wrong. The correct largest value of $x^2y$ is",
+    "options": [
+      "$128$",
+      "$288$",
+      "$216$",
+      "$256$"
+    ],
+    "answer": 3,
+    "explanation": "$P' = 24x - 3x^2 = 3x(8 - x)$, so $x = 8$, $y = 4$ and $P = 64\\times 4 = 256$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student finds the tangent to the curve $x = t^2$, $y = 2t$ at $t = 1$. Step 1: At $t = 1$ the point is $(2, 1)$. Step 2: $\\frac{dx}{dt} = 2t$ and $\\frac{dy}{dt} = 2$. Step 3: The slope is $\\frac{2}{2t} = 1$ at $t = 1$. Step 4: The tangent is $y - 1 = x - 2$, that is $y = x - 1$. Which step is wrong?",
+    "options": [
+      "Step 4",
+      "Step 1",
+      "Step 2",
+      "Step 3"
+    ],
+    "answer": 1,
+    "explanation": "Step 1 is wrong: $t = 1$ gives $x = 1$, $y = 2$, so the point is $(1, 2)$ and the tangent is $y = x + 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A student finds the slope of the tangent to $y = \\sin x + \\cos x$ at $x = \\frac{\\pi}{4}$. Step 1: $y' = \\cos x + \\sin x$. Step 2: At $\\frac{\\pi}{4}$: $y' = \\frac{\\sqrt{2}}{2} + \\frac{\\sqrt{2}}{2}$. Step 3: So the slope is $\\sqrt{2}$. Exactly one step is wrong. The correct slope is",
+    "options": [
+      "$0$",
+      "$\\sqrt{2}$",
+      "$1$",
+      "$-\\sqrt{2}$"
+    ],
+    "answer": 0,
+    "explanation": "$\\frac{d}{dx}\\cos x = -\\sin x$, so $y' = \\cos x - \\sin x$, which is $0$ at $\\frac{\\pi}{4}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The side of a cube changes from $10$ cm to $10.1$ cm. A student estimates the change in its volume. Step 1: $V = x^3$. Step 2: $dV = 3x\\,dx$. Step 3: Here $x = 10$ and $dx = 0.1$. Step 4: So $dV = 3\\times 10\\times 0.1 = 3$ cm$^3$. Which step is wrong?",
+    "options": [
+      "Step 3",
+      "Step 1",
+      "Step 2",
+      "Step 4"
+    ],
+    "answer": 2,
+    "explanation": "Step 2 is wrong: $dV = 3x^2\\,dx = 3\\times 100\\times 0.1 = 30$ cm$^3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The radius of a sphere is measured with an error of $2\\%$. A student finds the percentage error in its volume. Step 1: $V = \\frac{4}{3}\\pi r^3$. Step 2: $dV = 4\\pi r^2dr$, so $\\frac{dV}{V} = 4\\frac{dr}{r}$. Step 3: $\\frac{dr}{r} = 2\\%$. Step 4: So the error in the volume is $8\\%$. Exactly one step is wrong. The correct percentage error in the volume is",
+    "options": [
+      "$6\\%$",
+      "$2\\%$",
+      "$8\\%$",
+      "$4\\%$"
+    ],
+    "answer": 0,
+    "explanation": "$\\frac{4\\pi r^2dr}{\\frac{4}{3}\\pi r^3} = 3\\frac{dr}{r}$, so the error is $3\\times 2\\% = 6\\%$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A particle moves with $s = 2t^3 - 9t^2 + 12t$ metres at time $t$ seconds. A student finds its velocity when the acceleration is zero. Step 1: $v = \\frac{ds}{dt} = 6t^2 - 18t + 12$. Step 2: $a = \\frac{dv}{dt} = 6t - 18$. Step 3: $a = 0$ at $t = 3$ s. Step 4: So $v(3) = 54 - 54 + 12 = 12$ m/s. Which step is wrong?",
+    "options": [
+      "Step 1",
+      "Step 2",
+      "Step 4",
+      "Step 3"
+    ],
+    "answer": 1,
+    "explanation": "Step 2 is wrong: $a = 12t - 18$, which is zero at $t = 1.5$ s, where $v = 13.5 - 27 + 12 = -1.5$ m/s."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A student finds where the normal to $y = x^2$ at $(1, 1)$ meets the curve again. Step 1: The slope of the tangent at $(1, 1)$ is $2$. Step 2: The slope of the normal is $-2$. Step 3: The normal is $y = 3 - 2x$. Step 4: $x^2 = 3 - 2x$ gives $x = -3$, so the point is $(-3, 9)$. Exactly one step is wrong. The correct second point of intersection is",
+    "options": [
+      "$\\left(-\\frac{3}{2}, \\frac{9}{4}\\right)$",
+      "$(-3, 9)$",
+      "$\\left(\\frac{3}{2}, \\frac{9}{4}\\right)$",
+      "$(-1, 1)$"
+    ],
+    "answer": 0,
+    "explanation": "The normal's slope is $-\\frac{1}{2}$, so it is $y = \\frac{3 - x}{2}$. Then $2x^2 + x - 3 = 0$, that is $(x - 1)(2x + 3) = 0$, giving $\\left(-\\frac{3}{2}, \\frac{9}{4}\\right)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A student applies Rolle's theorem to $f(x) = e^x\\sin x$ on $[0, \\pi]$. Step 1: $f$ is continuous on $[0, \\pi]$ and differentiable on $(0, \\pi)$. Step 2: $f(0) = 0$ and $f(\\pi) = 0$. Step 3: $f'(x) = e^x\\cos x$. Step 4: $f'(c) = 0$ gives $c = \\frac{\\pi}{2}$. Which step is wrong?",
+    "options": [
+      "Step 2",
+      "Step 4",
+      "Step 3",
+      "Step 1"
+    ],
+    "answer": 2,
+    "explanation": "Step 3 is wrong: by the product rule $f'(x) = e^x(\\sin x + \\cos x)$, so $\\tan c = -1$ and $c = \\frac{3\\pi}{4}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A stone falls $s = 4.9t^2$ metres in $t$ seconds. A student finds its speed at $t = 2$ s. Step 1: The speed is $v = \\frac{ds}{dt}$. Step 2: $v = 4.9t$. Step 3: So $v(2) = 9.8$ m/s. Exactly one step is wrong. The correct speed at $t = 2$ s is",
+    "options": [
+      "$39.2$ m/s",
+      "$9.8$ m/s",
+      "$19.6$ m/s",
+      "$4.9$ m/s"
+    ],
+    "answer": 2,
+    "explanation": "$\\frac{d}{dt}4.9t^2 = 9.8t$, so $v(2) = 19.6$ m/s."
+  }
+]

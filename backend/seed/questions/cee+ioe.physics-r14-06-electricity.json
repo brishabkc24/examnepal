@@ -1,0 +1,1442 @@
+[
+  {
+    "subject": "physics",
+    "topic": "Electrostatics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Charges of 3 μC and 4 μC are 2 cm apart in air. A student finds the force between them: (i) $F = \\frac{kq_1q_2}{r^2}$; (ii) $q_1q_2 = 12 \\times 10^{-12}\\ \\mathrm{C^2}$; (iii) $r^2 = 4$, taking $r = 2$; (iv) $F = \\frac{9 \\times 10^{9} \\times 12 \\times 10^{-12}}{4} = 0.027$ N. Which step is wrong?",
+    "options": [
+      "Step (i): the force should vary as $\\frac{1}{r}$, not $\\frac{1}{r^2}$",
+      "Step (iv): $k$ should be $9 \\times 10^{-9}$ in SI units",
+      "Step (ii): the product of the charges should be $12 \\times 10^{-6}\\ \\mathrm{C^2}$",
+      "Step (iii): $r$ must be 0.02 m, so $r^2 = 4 \\times 10^{-4}\\ \\mathrm{m^2}$ and $F = 270$ N"
+    ],
+    "answer": 3,
+    "explanation": "The separation must be in metres: $r = 0.02$ m, so $F = \\frac{9 \\times 10^9 \\times 12 \\times 10^{-12}}{4 \\times 10^{-4}} = 270$ N."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electrostatics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Two point charges repel each other with a force of 36 N in air. A student claims that if the space between them is filled with oil of dielectric constant 4, keeping the separation the same, the force becomes $36 \\times 4 = 144$ N. The correct force is",
+    "options": [
+      "144 N",
+      "9 N",
+      "36 N",
+      "18 N"
+    ],
+    "answer": 1,
+    "explanation": "A medium of dielectric constant $K$ reduces the Coulomb force by the factor $K$: $F = \\frac{36}{4} = 9$ N."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electrostatics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Along the $x$-axis the potential is $V = 5x^2 - 2x$, with $V$ in volts and $x$ in metres. A student writes $E = \\frac{dV}{dx} = 10x - 2$, so at $x = 1$ m the field is 8 V/m along $+x$. The correct field at $x = 1$ m is",
+    "options": [
+      "12 V/m in the $-x$ direction",
+      "8 V/m in the $+x$ direction",
+      "3 V/m in the $+x$ direction",
+      "8 V/m in the $-x$ direction"
+    ],
+    "answer": 3,
+    "explanation": "The field is minus the potential gradient: $E = -\\frac{dV}{dx} = -(10x - 2) = -8$ V/m at $x = 1$ m, that is 8 V/m towards $-x$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electrostatics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Charges of $+2$ μC and $-2$ μC are 10 cm apart. Take $\\frac{1}{4\\pi\\varepsilon_0} = 9 \\times 10^{9}\\ \\mathrm{N\\,m^2\\,C^{-2}}$. A student finds the field at the midpoint: (i) each charge is 5 cm away; (ii) each gives $E = \\frac{kq}{r^2} = 7.2 \\times 10^{6}$ N/C; (iii) the two fields point opposite ways, so the net field is zero; (iv) the potential there is $\\frac{kq}{r} - \\frac{kq}{r} = 0$. Which step is wrong?",
+    "options": [
+      "Step (ii): each field should be $\\frac{kq}{r} = 3.6 \\times 10^{5}$ N/C",
+      "Step (i): the distance should be the full 10 cm for each charge",
+      "Step (iv): the potentials add, so the potential is not zero",
+      "Step (iii): both fields point towards the negative charge, so they add to $1.44 \\times 10^{7}$ N/C"
+    ],
+    "answer": 3,
+    "explanation": "The field of $+q$ points away from it and that of $-q$ points towards $-q$; at the midpoint both point towards $-q$, giving $2 \\times 7.2 \\times 10^6 = 1.44 \\times 10^7$ N/C. Only the scalar potential cancels."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electrostatics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Points A and B both lie on the 200 V equipotential surface in a field of 400 V/m. A charge of 3 μC is carried from A to B along a curved path 0.5 m long. A student says the work done by the field is $qEd = 3 \\times 10^{-6} \\times 400 \\times 0.5$. The correct work done by the field is",
+    "options": [
+      "$3 \\times 10^{-4}$ J",
+      "$1.2 \\times 10^{-3}$ J",
+      "$6 \\times 10^{-4}$ J",
+      "zero"
+    ],
+    "answer": 3,
+    "explanation": "Work done by the field is $q(V_A - V_B) = q \\times 0 = 0$, whatever the path, because A and B are at the same potential."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electrostatics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "An electron starts from rest and is accelerated through 500 V. A student writes: kinetic energy gained $= eV = 8 \\times 10^{-17}$ J, then $v = \\sqrt{\\frac{KE}{m}} = \\sqrt{\\frac{8 \\times 10^{-17}}{9.1 \\times 10^{-31}}}$. The correct speed is about",
+    "options": [
+      "$1.88 \\times 10^{7}$ m/s",
+      "$9.38 \\times 10^{6}$ m/s",
+      "$1.76 \\times 10^{14}$ m/s",
+      "$1.33 \\times 10^{7}$ m/s"
+    ],
+    "answer": 3,
+    "explanation": "From $\\frac{1}{2}mv^2 = eV$, $v = \\sqrt{\\frac{2 \\times 8 \\times 10^{-17}}{9.1 \\times 10^{-31}}} = \\sqrt{1.76 \\times 10^{14}} \\approx 1.33 \\times 10^7$ m/s; the student dropped the factor 2."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electrostatics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A short electric dipole of moment $2 \\times 10^{-8}$ C m is in air. Take $\\frac{1}{4\\pi\\varepsilon_0} = 9 \\times 10^{9}\\ \\mathrm{N\\,m^2\\,C^{-2}}$. A student finds the field at a point on its axis 0.3 m from its centre using $E = \\frac{kp}{r^3}$. The correct field is about",
+    "options": [
+      "$3.33 \\times 10^{3}$ N/C",
+      "$4.0 \\times 10^{3}$ N/C",
+      "$6.67 \\times 10^{3}$ N/C",
+      "$1.33 \\times 10^{4}$ N/C"
+    ],
+    "answer": 3,
+    "explanation": "On the axis of a short dipole $E = \\frac{2kp}{r^3} = \\frac{2 \\times 9 \\times 10^9 \\times 2 \\times 10^{-8}}{0.027} \\approx 1.33 \\times 10^4$ N/C; $\\frac{kp}{r^3}$ is the equatorial value."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electrostatics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A charge of 17.7 nC sits at the centre of a cube. Take $\\varepsilon_0 = 8.85 \\times 10^{-12}\\ \\mathrm{C^2\\,N^{-1}\\,m^{-2}}$. A student writes: (i) total flux through the cube $= \\frac{q}{\\varepsilon_0} = 2000\\ \\mathrm{N\\,m^2\\,C^{-1}}$; (ii) the cube has six identical faces; (iii) flux through one face $\\approx 333\\ \\mathrm{N\\,m^2\\,C^{-1}}$; (iv) if the side of the cube is doubled, the flux through one face becomes four times as large. Which step is wrong?",
+    "options": [
+      "Step (i): the total flux should be $q\\varepsilon_0$",
+      "Step (ii): the flux leaves only through the four side faces, so each gets 500",
+      "Step (iii): the flux through one face should be 2000/8 because a cube has eight corners",
+      "Step (iv): the flux through each face stays about 333 because the enclosed charge is unchanged"
+    ],
+    "answer": 3,
+    "explanation": "By Gauss's law the total flux depends only on the enclosed charge, and by symmetry each face takes one sixth of it, about 333 $\\mathrm{N\\,m^2\\,C^{-1}}$, for a cube of any size."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electrostatics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A hollow conducting sphere of radius 10 cm carries 5 nC. Take $\\frac{1}{4\\pi\\varepsilon_0} = 9 \\times 10^{9}\\ \\mathrm{N\\,m^2\\,C^{-2}}$. A student finds the field 4 cm from the centre as $\\frac{kq}{r^2} = \\frac{9 \\times 10^9 \\times 5 \\times 10^{-9}}{0.04^2}$. The correct field there is",
+    "options": [
+      "$2.81 \\times 10^{4}$ N/C",
+      "$1.8 \\times 10^{3}$ N/C",
+      "$4.5 \\times 10^{3}$ N/C",
+      "zero"
+    ],
+    "answer": 3,
+    "explanation": "The charge on a conductor lies on its outer surface, and by Gauss's law the field everywhere inside the hollow is zero."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electrostatics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A hollow conducting sphere of radius 10 cm carries 5 nC. Take $\\frac{1}{4\\pi\\varepsilon_0} = 9 \\times 10^{9}\\ \\mathrm{N\\,m^2\\,C^{-2}}$. A student claims the potential at a point 4 cm from the centre is zero, because the electric field inside is zero. The correct potential there is",
+    "options": [
+      "4500 V",
+      "1125 V",
+      "450 V",
+      "zero"
+    ],
+    "answer": 2,
+    "explanation": "Zero field means the potential is the same everywhere inside, equal to its surface value $\\frac{kq}{R} = \\frac{9 \\times 10^9 \\times 5 \\times 10^{-9}}{0.1} = 450$ V."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electrostatics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Three charges of 1 μC each sit at the corners of an equilateral triangle of side 10 cm. Take $\\frac{1}{4\\pi\\varepsilon_0} = 9 \\times 10^{9}\\ \\mathrm{N\\,m^2\\,C^{-2}}$. A student finds the potential energy of the system: (i) each pair has energy $\\frac{kq^2}{a} = 0.09$ J; (ii) each charge pairs with two others, so there are $3 \\times 2 = 6$ pairs; (iii) $U = 6 \\times 0.09 = 0.54$ J. Which step is wrong?",
+    "options": [
+      "Step (iii): the pair energies should be added as vectors",
+      "Step (ii): there are nine pairs, so U = 0.81 J",
+      "Step (ii): there are only three distinct pairs, so U = 0.27 J",
+      "Step (i): each pair energy should be $\\frac{kq^2}{a^2} = 0.9$ J"
+    ],
+    "answer": 2,
+    "explanation": "Counting each charge with the other two counts every pair twice; the three distinct pairs give $U = 3 \\times 0.09 = 0.27$ J."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electrostatics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Point P is 30 cm from a fixed charge of $+6$ μC. Take $\\frac{1}{4\\pi\\varepsilon_0} = 9 \\times 10^{9}\\ \\mathrm{N\\,m^2\\,C^{-2}}$. A student finds the work needed to bring a $+2$ μC charge from infinity to P by first writing $V_P = \\frac{kQ}{r^2} = 6 \\times 10^{5}$ V and then $W = qV_P = 1.2$ J. The correct work is",
+    "options": [
+      "1.2 J",
+      "0.36 J",
+      "3.6 J",
+      "0.108 J"
+    ],
+    "answer": 1,
+    "explanation": "The potential of a point charge is $\\frac{kQ}{r} = \\frac{9 \\times 10^9 \\times 6 \\times 10^{-6}}{0.3} = 1.8 \\times 10^5$ V, so $W = qV_P = 2 \\times 10^{-6} \\times 1.8 \\times 10^5 = 0.36$ J."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electrostatics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "An oil drop of mass $4.8 \\times 10^{-15}$ kg is held still between horizontal plates 1.5 cm apart with 900 V across them. Take $g = 10\\ \\mathrm{m\\,s^{-2}}$. A student writes: (i) $E = \\frac{V}{d} = \\frac{900}{1.5} = 600$ V/m; (ii) $qE = mg$; (iii) $q = \\frac{4.8 \\times 10^{-14}}{600} = 8 \\times 10^{-17}$ C; (iv) the drop carries 500 extra electrons. Which step is wrong?",
+    "options": [
+      "Step (iii): $q$ should be $mg \\times E$",
+      "Step (ii): the balance condition should be qE = 2mg",
+      "Step (iv): the number of electrons should be q multiplied by e",
+      "Step (i): d must be 0.015 m, giving E = 60 000 V/m and only 5 extra electrons"
+    ],
+    "answer": 3,
+    "explanation": "With $d = 0.015$ m, $E = 6 \\times 10^4$ V/m and $q = \\frac{4.8 \\times 10^{-14}}{6 \\times 10^4} = 8 \\times 10^{-19}$ C, which is $\\frac{8 \\times 10^{-19}}{1.6 \\times 10^{-19}} = 5$ electrons."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electrostatics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Two large parallel plates carry equal and opposite surface charge densities of magnitude $1.77 \\times 10^{-6}\\ \\mathrm{C\\,m^{-2}}$. Take $\\varepsilon_0 = 8.85 \\times 10^{-12}\\ \\mathrm{C^2\\,N^{-1}\\,m^{-2}}$. A student uses $E = \\frac{\\sigma}{2\\varepsilon_0}$ for the field between them. The correct field between the plates is",
+    "options": [
+      "$4 \\times 10^{5}$ N/C",
+      "$2 \\times 10^{5}$ N/C",
+      "$1 \\times 10^{5}$ N/C",
+      "zero"
+    ],
+    "answer": 1,
+    "explanation": "Each plate gives $\\frac{\\sigma}{2\\varepsilon_0}$ and between the plates the two fields add: $E = \\frac{\\sigma}{\\varepsilon_0} = \\frac{1.77 \\times 10^{-6}}{8.85 \\times 10^{-12}} = 2 \\times 10^5$ N/C."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electrostatics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "An electric dipole is placed at an angle to a uniform electric field. A student claims it feels a torque pE sinθ and also a net force 2qE, so it turns and drifts along the field at the same time. What is the correct statement?",
+    "options": [
+      "It feels the net force 2qE but no torque, so it only drifts",
+      "It feels the torque but no net force, so it only turns",
+      "It feels both the torque and the net force 2qE",
+      "It feels neither a torque nor a net force"
+    ],
+    "answer": 1,
+    "explanation": "In a uniform field the forces $+qE$ and $-qE$ on the two ends are equal and opposite, so the net force is zero; they form a couple of torque $pE\\sin\\theta$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electrostatics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A dipole of moment $3 \\times 10^{-9}$ C m makes 30° with a uniform field of $2 \\times 10^{4}$ N/C. A student writes $\\tau = pE\\cos 30°$. The correct torque is",
+    "options": [
+      "$5.2 \\times 10^{-5}$ N m",
+      "$6.0 \\times 10^{-5}$ N m",
+      "$3.0 \\times 10^{-5}$ N m",
+      "$1.5 \\times 10^{-5}$ N m"
+    ],
+    "answer": 2,
+    "explanation": "$\\tau = pE\\sin\\theta = 3 \\times 10^{-9} \\times 2 \\times 10^4 \\times 0.5 = 3.0 \\times 10^{-5}$ N m."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electrostatics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A dipole of moment $5 \\times 10^{-9}$ C m in a uniform field of $4 \\times 10^{4}$ N/C is turned slowly from 0° to 180°. A student writes: (i) $U = -pE\\cos\\theta$; (ii) at 0°, $U = -2 \\times 10^{-4}$ J; (iii) at 180°, $U = -2 \\times 10^{-4}$ J; (iv) work needed $= U_f - U_i = 0$. Which step is wrong?",
+    "options": [
+      "Step (i): the energy should be $U = -pE\\sin\\theta$",
+      "Step (ii): at 0° the energy should be $+2 \\times 10^{-4}$ J",
+      "Step (iii): $\\cos 180° = -1$, so $U = +2 \\times 10^{-4}$ J and the work needed is $4 \\times 10^{-4}$ J",
+      "Step (iv): the work should be $U_i - U_f$, giving $4 \\times 10^{-4}$ J"
+    ],
+    "answer": 2,
+    "explanation": "$U_{180} = -pE\\cos 180° = +pE = +2 \\times 10^{-4}$ J, so $W = U_f - U_i = 2pE = 4 \\times 10^{-4}$ J."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electrostatics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Four charges of $+2$ nC each sit at the corners of a square, each corner 12 cm from the centre. Take $\\frac{1}{4\\pi\\varepsilon_0} = 9 \\times 10^{9}\\ \\mathrm{N\\,m^2\\,C^{-2}}$. A student says the four fields cancel at the centre, so the potential at the centre is zero. The correct potential at the centre is",
+    "options": [
+      "5000 V",
+      "600 V",
+      "zero",
+      "150 V"
+    ],
+    "answer": 1,
+    "explanation": "Potential is a scalar and the four contributions add: $V = 4 \\times \\frac{9 \\times 10^9 \\times 2 \\times 10^{-9}}{0.12} = 600$ V, even though the fields cancel."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electrostatics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The electric field 0.2 m from a point charge is 800 N/C. A student says that at 0.4 m the field is 400 N/C, because doubling the distance halves the field. The correct field at 0.4 m is",
+    "options": [
+      "400 N/C",
+      "1600 N/C",
+      "200 N/C",
+      "100 N/C"
+    ],
+    "answer": 2,
+    "explanation": "$E \\propto \\frac{1}{r^2}$, so doubling $r$ divides the field by 4: $\\frac{800}{4} = 200$ N/C."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electrostatics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two identical small metal spheres carrying $+8$ μC and $-2$ μC attract each other. They are touched together and put back at the same separation. A student writes: (i) total charge $= 8 + 2 = 10$ μC; (ii) shared equally, 5 μC each; (iii) new force/old force $= \\frac{25}{16}$. Which step is wrong?",
+    "options": [
+      "Step (i): the total is 8 − 2 = 6 μC, so each gets 3 μC and the new repulsive force is 9/16 of the old",
+      "Step (ii): identical spheres share charge in the ratio 8 : 2",
+      "Step (ii): after touching, both spheres become neutral",
+      "Step (iii): the force ratio should be 5/4 because force is proportional to charge"
+    ],
+    "answer": 0,
+    "explanation": "Charge is conserved algebraically: $8 + (-2) = 6$ μC, giving 3 μC each. The ratio is $\\frac{3 \\times 3}{8 \\times 2} = \\frac{9}{16}$, now repulsive."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electrostatics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Two isolated metal spheres of radii 2 cm and 6 cm, far apart, are joined by a thin wire and share a total charge of 16 nC. A student says each sphere ends with 8 nC because spheres at the same potential carry the same charge. The correct charge on the smaller sphere is",
+    "options": [
+      "4 nC",
+      "12 nC",
+      "1.6 nC",
+      "8 nC"
+    ],
+    "answer": 0,
+    "explanation": "Equal potentials mean $\\frac{kq_1}{r_1} = \\frac{kq_2}{r_2}$, so $q \\propto r$: $q_1 = 16 \\times \\frac{2}{8} = 4$ nC and $q_2 = 12$ nC."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electrostatics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Two far-apart metal spheres of radii 3 cm and 9 cm are joined by a thin wire after being charged. A student writes: (i) they reach the same potential; (ii) so $q \\propto r$ and $q_1 : q_2 = 1 : 3$; (iii) the surface charge densities are in the same ratio as the charges, so $\\sigma_1 : \\sigma_2 = 1 : 3$. Which step is wrong?",
+    "options": [
+      "Step (iii): $\\sigma = \\frac{q}{4\\pi r^2} \\propto \\frac{1}{r}$, so $\\sigma_1 : \\sigma_2 = 3 : 1$",
+      "Step (iii): the densities are in the ratio $1 : 9$",
+      "Step (i): the larger sphere ends at the higher potential",
+      "Step (ii): the charges are in the ratio of the squares of the radii, $1 : 9$"
+    ],
+    "answer": 0,
+    "explanation": "$\\frac{\\sigma_1}{\\sigma_2} = \\frac{q_1}{q_2} \\times \\frac{r_2^2}{r_1^2} = \\frac{1}{3} \\times 9 = 3$, so the smaller sphere has the denser charge."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electrostatics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A long straight wire carries 30 nC of charge per metre. Take $\\frac{1}{4\\pi\\varepsilon_0} = 9 \\times 10^{9}\\ \\mathrm{N\\,m^2\\,C^{-2}}$. A student finds the field 6 cm from the wire using $E = \\frac{2k\\lambda}{r^2}$. The correct field is",
+    "options": [
+      "$4.5 \\times 10^{3}$ N/C",
+      "$9.0 \\times 10^{3}$ N/C",
+      "$7.5 \\times 10^{4}$ N/C",
+      "$1.5 \\times 10^{5}$ N/C"
+    ],
+    "answer": 1,
+    "explanation": "For a long line charge $E = \\frac{\\lambda}{2\\pi\\varepsilon_0 r} = \\frac{2k\\lambda}{r} = \\frac{2 \\times 9 \\times 10^9 \\times 3 \\times 10^{-8}}{0.06} = 9.0 \\times 10^3$ N/C."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electrostatics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A uniform field of 500 V/m points along $+x$. Point A is at (0, 0) and point B at (3 m, 4 m). A student writes $V_A - V_B = E \\times AB = 500 \\times 5$. The correct value of $V_A - V_B$ is",
+    "options": [
+      "1500 V",
+      "2000 V",
+      "2500 V",
+      "100 V"
+    ],
+    "answer": 0,
+    "explanation": "Only the displacement along the field counts: $V_A - V_B = E\\,\\Delta x = 500 \\times 3 = 1500$ V; the 4 m along $y$ is at right angles to the field."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electrostatics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Point B is 0.2 m from point A, measured in the direction of a uniform field of 400 V/m. A student writes $V_B - V_A = +Ed = +80$ V. The correct value of $V_B - V_A$ is",
+    "options": [
+      "+80 V",
+      "+2000 V",
+      "−80 V",
+      "−2000 V"
+    ],
+    "answer": 2,
+    "explanation": "Potential falls along the direction of the field: $V_B - V_A = -Ed = -400 \\times 0.2 = -80$ V."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electrostatics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "An electron moves from a point at 100 V to a point at 300 V. A student says that since it moves to a higher potential, the field does $-3.2 \\times 10^{-17}$ J of work on it and it slows down. What is correct?",
+    "options": [
+      "The field does $+3.2 \\times 10^{-17}$ J of work and the electron speeds up",
+      "The field does no work because the path is not given",
+      "The field does $-3.2 \\times 10^{-17}$ J of work and the electron slows down",
+      "The field does $+4.8 \\times 10^{-17}$ J of work and the electron speeds up"
+    ],
+    "answer": 0,
+    "explanation": "$W = q(V_1 - V_2) = (-1.6 \\times 10^{-19})(100 - 300) = +3.2 \\times 10^{-17}$ J; a negative charge gains kinetic energy moving to higher potential."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electrostatics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A flat surface of area 0.5 $\\mathrm{m^2}$ lies in a uniform field of 200 N/C, the field making 60° with the plane of the surface. A student writes $\\Phi = EA\\cos 60° = 50\\ \\mathrm{N\\,m^2\\,C^{-1}}$. The correct flux is about",
+    "options": [
+      "86.6 $\\mathrm{N\\,m^2\\,C^{-1}}$",
+      "50 $\\mathrm{N\\,m^2\\,C^{-1}}$",
+      "100 $\\mathrm{N\\,m^2\\,C^{-1}}$",
+      "43.3 $\\mathrm{N\\,m^2\\,C^{-1}}$"
+    ],
+    "answer": 0,
+    "explanation": "In $\\Phi = EA\\cos\\theta$, $\\theta$ is measured from the normal, which is 30° from the field here: $\\Phi = 200 \\times 0.5 \\times \\cos 30° \\approx 86.6\\ \\mathrm{N\\,m^2\\,C^{-1}}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electrostatics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A metal sphere of radius 10 cm carries 20 nC. Take $\\frac{1}{4\\pi\\varepsilon_0} = 9 \\times 10^{9}\\ \\mathrm{N\\,m^2\\,C^{-2}}$. A student finds the field at a point 20 cm from the sphere's surface by putting $r = 0.2$ m in $E = \\frac{kq}{r^2}$. The correct field there is",
+    "options": [
+      "600 N/C",
+      "18 000 N/C",
+      "2000 N/C",
+      "4500 N/C"
+    ],
+    "answer": 2,
+    "explanation": "Outside a charged sphere $r$ is measured from the centre: $r = 0.1 + 0.2 = 0.3$ m, so $E = \\frac{9 \\times 10^9 \\times 2 \\times 10^{-8}}{0.09} = 2000$ N/C."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electrostatics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A thin ring of radius 3 cm carries 10 nC spread evenly. Take $\\frac{1}{4\\pi\\varepsilon_0} = 9 \\times 10^{9}\\ \\mathrm{N\\,m^2\\,C^{-2}}$. A student finds the field on its axis 4 cm from the centre by treating the ring as a point charge at its centre: $E = \\frac{kQ}{x^2}$. The correct field is",
+    "options": [
+      "$2.88 \\times 10^{4}$ N/C",
+      "$3.6 \\times 10^{4}$ N/C",
+      "$5.63 \\times 10^{4}$ N/C",
+      "$2.16 \\times 10^{4}$ N/C"
+    ],
+    "answer": 0,
+    "explanation": "Only the axial components add: $E = \\frac{kQx}{(R^2 + x^2)^{3/2}} = \\frac{9 \\times 10^9 \\times 10^{-8} \\times 0.04}{0.05^3} = 2.88 \\times 10^4$ N/C."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electrostatics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A charge of +5 nC is held inside a cavity in a neutral metal shell, without touching it. A student says the inner surface of the shell gets +5 nC and the outer surface −5 nC. What is correct?",
+    "options": [
+      "The inner surface gets −5 nC and the outer surface +5 nC",
+      "The inner surface gets +5 nC and the outer surface −5 nC",
+      "The inner surface gets −5 nC and the outer surface stays uncharged",
+      "Both surfaces stay uncharged"
+    ],
+    "answer": 0,
+    "explanation": "The field inside the metal must be zero, so the inner surface takes −5 nC; the neutral shell then keeps +5 nC on its outer surface."
+  },
+  {
+    "subject": "physics",
+    "topic": "Capacitors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "An air capacitor has plates of area 200 $\\mathrm{cm^2}$, 2 mm apart. Take $\\varepsilon_0 = 8.85 \\times 10^{-12}\\ \\mathrm{F\\,m^{-1}}$. A student writes: (i) $C = \\frac{\\varepsilon_0 A}{d}$; (ii) $A = 200 \\times 10^{-2} = 2\\ \\mathrm{m^2}$; (iii) $d = 2 \\times 10^{-3}$ m; (iv) $C = 8.85 \\times 10^{-9}$ F. Which step is wrong?",
+    "options": [
+      "Step (iv): the answer should be $8.85 \\times 10^{-12}$ F",
+      "Step (i): the formula should be $C = \\frac{\\varepsilon_0 d}{A}$",
+      "Step (ii): $1\\ \\mathrm{cm^2} = 10^{-4}\\ \\mathrm{m^2}$, so $A = 0.02\\ \\mathrm{m^2}$ and $C = 88.5$ pF",
+      "Step (iii): $d$ should be $2 \\times 10^{-2}$ m"
+    ],
+    "answer": 2,
+    "explanation": "$A = 200 \\times 10^{-4} = 0.02\\ \\mathrm{m^2}$, so $C = \\frac{8.85 \\times 10^{-12} \\times 0.02}{0.002} = 8.85 \\times 10^{-11}$ F $= 88.5$ pF."
+  },
+  {
+    "subject": "physics",
+    "topic": "Capacitors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Capacitors of 4 μF, 6 μF and 12 μF are joined in series. A student writes: (i) in series the reciprocals add; (ii) $\\frac{1}{C} = \\frac{3}{12} + \\frac{2}{12} + \\frac{1}{12} = \\frac{6}{12}$; (iii) so $C = \\frac{6}{12} = 0.5$ μF. Which step is wrong?",
+    "options": [
+      "Step (ii): $\\frac{1}{4}$ should be $\\frac{4}{12}$",
+      "Step (iii): C should be 6/12 of the largest capacitor, 6 μF",
+      "Step (i): in series the capacitances themselves add, giving 22 μF",
+      "Step (iii): $C$ is the reciprocal of $\\frac{6}{12}$, which is 2 μF"
+    ],
+    "answer": 3,
+    "explanation": "$\\frac{1}{C} = \\frac{1}{2}\\ \\mathrm{\\mu F^{-1}}$, so $C = 2$ μF, smaller than the smallest capacitor as a series combination must be."
+  },
+  {
+    "subject": "physics",
+    "topic": "Capacitors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Capacitors of 2 μF and 6 μF are joined in series across 24 V. A student writes: (i) $C_{eq} = \\frac{2 \\times 6}{8} = 1.5$ μF; (ii) charge on each $= 1.5 \\times 24 = 36$ μC; (iii) the voltage divides in the ratio of the capacitances, so the 2 μF capacitor has 6 V and the 6 μF capacitor 18 V. Which step is wrong?",
+    "options": [
+      "Step (i): series capacitances add, giving 8 μF",
+      "Step (iii): $V = \\frac{Q}{C}$, so the 2 μF capacitor has 18 V and the 6 μF capacitor 6 V",
+      "Step (iii): the voltage divides equally, 12 V each",
+      "Step (ii): each capacitor carries a different charge in series"
+    ],
+    "answer": 1,
+    "explanation": "With the same 36 μC on each, $V_2 = \\frac{36}{2} = 18$ V and $V_6 = \\frac{36}{6} = 6$ V: the smaller capacitor takes the larger voltage."
+  },
+  {
+    "subject": "physics",
+    "topic": "Capacitors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A student finds the energy stored in an 8 μF capacitor charged to 50 V by writing $C = 8 \\times 10^{-3}$ F and $U = \\frac{1}{2}CV^2$. The correct energy stored is",
+    "options": [
+      "10 J",
+      "$2.0 \\times 10^{-2}$ J",
+      "$2.0 \\times 10^{-4}$ J",
+      "$1.0 \\times 10^{-2}$ J"
+    ],
+    "answer": 3,
+    "explanation": "1 μF $= 10^{-6}$ F, so $U = \\frac{1}{2} \\times 8 \\times 10^{-6} \\times 50^2 = 1.0 \\times 10^{-2}$ J."
+  },
+  {
+    "subject": "physics",
+    "topic": "Capacitors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A capacitor stays connected to its battery and stores 60 μJ. A slab of dielectric constant 3 is slid in to fill the gap. A student says the charge stays the same, so the energy falls to 20 μJ. The correct new energy is",
+    "options": [
+      "540 μJ",
+      "180 μJ",
+      "60 μJ",
+      "20 μJ"
+    ],
+    "answer": 1,
+    "explanation": "With the battery connected $V$ is fixed while $C$ becomes $3C$, so $U = \\frac{1}{2}CV^2$ triples to 180 μJ (the charge also triples)."
+  },
+  {
+    "subject": "physics",
+    "topic": "Capacitors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A capacitor is charged to 120 V and then disconnected from the battery. A slab of dielectric constant 4 is slid in to fill the gap. A student says the voltage stays 120 V because a capacitor holds its voltage. The correct new voltage is",
+    "options": [
+      "60 V",
+      "30 V",
+      "120 V",
+      "480 V"
+    ],
+    "answer": 1,
+    "explanation": "Once disconnected the charge is fixed; $C$ becomes $4C$, so $V = \\frac{Q}{4C} = \\frac{120}{4} = 30$ V."
+  },
+  {
+    "subject": "physics",
+    "topic": "Capacitors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "An isolated charged parallel-plate capacitor stores 40 μJ. Its plate separation is doubled. A student writes: (i) the capacitance halves; (ii) since $Q = CV$, the charge halves; (iii) $U = \\frac{Q^2}{2C}$, so the energy becomes 20 μJ. Which step is wrong?",
+    "options": [
+      "Step (iii): the energy should be $U = \\frac{Q^2 C}{2}$",
+      "Step (ii): the charge should double because the voltage doubles",
+      "Step (ii): the capacitor is isolated, so its charge stays the same and the energy doubles to 80 μJ",
+      "Step (i): doubling the separation doubles the capacitance"
+    ],
+    "answer": 2,
+    "explanation": "An isolated capacitor keeps its charge; with $C$ halved, $U = \\frac{Q^2}{2C}$ doubles to 80 μJ, the extra energy coming from the work done pulling the plates apart."
+  },
+  {
+    "subject": "physics",
+    "topic": "Capacitors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A 10 μF capacitor charged to 100 V is joined across an identical uncharged capacitor. A student writes: (i) the 1 mC charge is shared; (ii) the common voltage is 50 V; (iii) energy is conserved, so the total energy is still 0.05 J and each capacitor holds 0.025 J. Which step is wrong?",
+    "options": [
+      "Step (iii): the total energy doubles to 0.1 J",
+      "Step (i): charge is not conserved when capacitors are joined",
+      "Step (iii): the total energy falls to 0.025 J, and half the original energy is lost as heat and radiation",
+      "Step (ii): the common voltage stays 100 V"
+    ],
+    "answer": 2,
+    "explanation": "Final energy $= 2 \\times \\frac{1}{2} \\times 10^{-5} \\times 50^2 = 0.025$ J, half of the initial $\\frac{1}{2} \\times 10^{-5} \\times 100^2 = 0.05$ J; the rest is dissipated in the connecting wires."
+  },
+  {
+    "subject": "physics",
+    "topic": "Capacitors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A 4 μF capacitor charged to 60 V is joined, like plates together, to an uncharged 2 μF capacitor. A student says the common voltage is the average of 60 V and 0 V. The correct common voltage is",
+    "options": [
+      "40 V",
+      "60 V",
+      "30 V",
+      "20 V"
+    ],
+    "answer": 0,
+    "explanation": "Charge is shared, not voltage averaged: $V = \\frac{4 \\times 60}{4 + 2} = 40$ V."
+  },
+  {
+    "subject": "physics",
+    "topic": "Capacitors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A 3 μF capacitor charged to 100 V and a 2 μF capacitor charged to 50 V are joined with the positive plate of each to the negative plate of the other. A student adds the charges, 300 μC + 100 μC, and divides by 5 μF. The correct final voltage is",
+    "options": [
+      "40 V",
+      "75 V",
+      "80 V",
+      "20 V"
+    ],
+    "answer": 0,
+    "explanation": "With opposite plates joined the charges partly cancel: $Q = 300 - 100 = 200$ μC on 5 μF, so $V = 40$ V."
+  },
+  {
+    "subject": "physics",
+    "topic": "Capacitors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student finds the capacitance of an isolated metal sphere of radius 9 cm: (i) $C = 4\\pi\\varepsilon_0 R = \\frac{R}{9 \\times 10^{9}}$; (ii) $R = 9$; (iii) $C = \\frac{9}{9 \\times 10^{9}} = 1 \\times 10^{-9}$ F. Which step is wrong?",
+    "options": [
+      "Step (ii): R must be 0.09 m, so C = 10 pF",
+      "Step (i): the capacitance should be $\\frac{1}{4\\pi\\varepsilon_0 R}$",
+      "Step (iii): the answer should be $9 \\times 10^{-18}$ F",
+      "Step (i): the capacitance should be $4\\pi\\varepsilon_0 R^2$"
+    ],
+    "answer": 0,
+    "explanation": "$C = \\frac{0.09}{9 \\times 10^9} = 1 \\times 10^{-11}$ F $= 10$ pF."
+  },
+  {
+    "subject": "physics",
+    "topic": "Capacitors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A parallel-plate capacitor has plates of area 0.01 $\\mathrm{m^2}$ 6 mm apart. A slab 4 mm thick with dielectric constant 4 is placed between the plates. Take $\\varepsilon_0 = 8.85 \\times 10^{-12}\\ \\mathrm{F\\,m^{-1}}$. A student uses $C = \\frac{K\\varepsilon_0 A}{d}$ with $d = 6$ mm. The correct capacitance is about",
+    "options": [
+      "44.3 pF",
+      "29.5 pF",
+      "14.8 pF",
+      "59.0 pF"
+    ],
+    "answer": 1,
+    "explanation": "With a slab of thickness $t$, $C = \\frac{\\varepsilon_0 A}{d - t + t/K} = \\frac{8.85 \\times 10^{-14}}{(2 + 1) \\times 10^{-3}} \\approx 29.5$ pF."
+  },
+  {
+    "subject": "physics",
+    "topic": "Capacitors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "An air capacitor of 20 pF has a metal slab inserted, parallel to the plates and not touching them, filling half the gap. A student says the capacitance is unchanged because a metal is not a dielectric. The correct capacitance is",
+    "options": [
+      "80 pF",
+      "40 pF",
+      "20 pF",
+      "10 pF"
+    ],
+    "answer": 1,
+    "explanation": "A metal slab of thickness $t$ leaves an effective gap $d - t$: $C = \\frac{\\varepsilon_0 A}{d/2} = 2 \\times 20 = 40$ pF."
+  },
+  {
+    "subject": "physics",
+    "topic": "Capacitors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "An isolated parallel-plate capacitor with plates of area 0.1 $\\mathrm{m^2}$ carries $\\pm 1.77$ μC. Take $\\varepsilon_0 = 8.85 \\times 10^{-12}\\ \\mathrm{F\\,m^{-1}}$. A student finds the force on one plate: (i) the field between the plates is $\\frac{\\sigma}{\\varepsilon_0}$; (ii) the force on one plate is $Q$ times the field between the plates; (iii) $F = \\frac{Q^2}{\\varepsilon_0 A} \\approx 3.54$ N. Which step is wrong?",
+    "options": [
+      "Step (iii): the force should be $\\frac{Q}{\\varepsilon_0 A}$",
+      "Step (ii): the plates repel, so the force is negative 3.54 N",
+      "Step (ii): a plate feels only the other plate's field, $\\frac{\\sigma}{2\\varepsilon_0}$, so $F \\approx 1.77$ N",
+      "Step (i): the field between the plates is $\\frac{\\sigma}{2\\varepsilon_0}$"
+    ],
+    "answer": 2,
+    "explanation": "A charge does not push itself, so $F = Q \\times \\frac{\\sigma}{2\\varepsilon_0} = \\frac{Q^2}{2\\varepsilon_0 A} = \\frac{(1.77 \\times 10^{-6})^2}{2 \\times 8.85 \\times 10^{-13}} \\approx 1.77$ N."
+  },
+  {
+    "subject": "physics",
+    "topic": "Capacitors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A 10 μF capacitor is charged from a 20 V battery through a resistor. A student says the battery does 2 mJ of work and all of it is stored in the capacitor. What is correct?",
+    "options": [
+      "The battery does 2 mJ of work; 1 mJ is stored and 1 mJ becomes heat",
+      "The battery does 4 mJ of work and all of it is stored",
+      "The battery does 4 mJ of work; 2 mJ is stored and 2 mJ becomes heat in the resistor",
+      "The battery does 2 mJ of work and all of it is stored"
+    ],
+    "answer": 2,
+    "explanation": "The battery moves $Q = CV = 200$ μC through 20 V, doing $QV = 4$ mJ, while the capacitor stores $\\frac{1}{2}QV = 2$ mJ."
+  },
+  {
+    "subject": "physics",
+    "topic": "Capacitors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A 2 μF capacitor and a 4 μF capacitor, each rated at 100 V, are joined in series. A student says the pair can safely take 200 V, the sum of the ratings. The correct largest safe voltage across the pair is",
+    "options": [
+      "150 V",
+      "300 V",
+      "100 V",
+      "200 V"
+    ],
+    "answer": 0,
+    "explanation": "Both carry the same charge, so the 2 μF capacitor takes twice the voltage of the 4 μF one. It reaches 100 V when the other has 50 V, so the limit is 150 V."
+  },
+  {
+    "subject": "physics",
+    "topic": "Capacitors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A 3 μF capacitor is in series with a parallel pair of 2 μF and 4 μF. A student writes: (i) for the parallel pair, $\\frac{1}{C} = \\frac{1}{2} + \\frac{1}{4}$, so $C = \\frac{4}{3}$ μF; (ii) this is in series with 3 μF; (iii) $C_{eq} \\approx 0.92$ μF. The correct equivalent capacitance is",
+    "options": [
+      "0.92 μF",
+      "2 μF",
+      "9 μF",
+      "1.33 μF"
+    ],
+    "answer": 1,
+    "explanation": "Capacitors in parallel add: $2 + 4 = 6$ μF; then in series with 3 μF, $C = \\frac{3 \\times 6}{3 + 6} = 2$ μF."
+  },
+  {
+    "subject": "physics",
+    "topic": "Capacitors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A capacitor charging through a resistor would hold 50 μC when fully charged. A student says that after one time constant it holds 25 μC, half the final charge. The correct charge after one time constant is about",
+    "options": [
+      "50 μC",
+      "31.6 μC",
+      "18.4 μC",
+      "25 μC"
+    ],
+    "answer": 1,
+    "explanation": "$q = Q_0(1 - e^{-1}) = 50 \\times 0.632 \\approx 31.6$ μC."
+  },
+  {
+    "subject": "physics",
+    "topic": "Capacitors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A capacitor charged to 100 V discharges through a resistor. A student writes: (i) $V = V_0e^{-t/\\tau}$; (ii) at $t = \\tau$, $V \\approx 37$ V; (iii) at $t = 2\\tau$, $V = \\frac{100e^{-1}}{2} \\approx 18.4$ V. Which step is wrong?",
+    "options": [
+      "Step (iii): $V = 100e^{-2} \\approx 13.5$ V",
+      "Step (ii): at one time constant the voltage is 63 V",
+      "Step (i): the discharge law is $V = V_0(1 - e^{-t/\\tau})$",
+      "Step (iii): at two time constants the capacitor is fully discharged"
+    ],
+    "answer": 0,
+    "explanation": "Each time constant multiplies the voltage by $e^{-1}$: $V(2\\tau) = 100e^{-2} \\approx 13.5$ V."
+  },
+  {
+    "subject": "physics",
+    "topic": "Capacitors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A 20 μF capacitor discharges through a 100 kΩ resistor. A student says the charge halves in half a time constant, 1 s. The correct time for the charge to halve is about",
+    "options": [
+      "1.0 s",
+      "1.39 s",
+      "2.89 s",
+      "2.0 s"
+    ],
+    "answer": 1,
+    "explanation": "$\\tau = RC = 10^5 \\times 2 \\times 10^{-5} = 2$ s, and $e^{-t/\\tau} = \\frac{1}{2}$ gives $t = \\tau\\ln 2 \\approx 1.39$ s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Capacitors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A 12 V battery of negligible internal resistance drives current through 4 Ω and 2 Ω resistors in series. A 5 μF capacitor is connected across the 2 Ω resistor. A student says that in the steady state the capacitor blocks DC, so no current flows anywhere and the capacitor has the full 12 V. The correct steady charge on the capacitor is",
+    "options": [
+      "60 μC",
+      "40 μC",
+      "20 μC",
+      "zero"
+    ],
+    "answer": 2,
+    "explanation": "The capacitor branch carries no steady current, but the resistors still do: $I = \\frac{12}{6} = 2$ A, the 2 Ω resistor has 4 V, so $Q = 5 \\times 4 = 20$ μC."
+  },
+  {
+    "subject": "physics",
+    "topic": "Capacitors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "An isolated charged capacitor has a field of $2 \\times 10^{4}$ V/m between its plates. The gap is then filled with a dielectric of constant 5. A student says the field becomes 5 times stronger. The correct new field is",
+    "options": [
+      "$8 \\times 10^{3}$ V/m",
+      "$2 \\times 10^{4}$ V/m",
+      "$4 \\times 10^{3}$ V/m",
+      "$1 \\times 10^{5}$ V/m"
+    ],
+    "answer": 2,
+    "explanation": "With the charge fixed, the polarised dielectric reduces the field by the factor $K$: $\\frac{2 \\times 10^4}{5} = 4 \\times 10^3$ V/m."
+  },
+  {
+    "subject": "physics",
+    "topic": "Capacitors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student finds the energy of a 3 μF capacitor carrying 60 μC: (i) $U = \\frac{Q^2}{2C}$; (ii) $Q^2 = 3600$; (iii) $2C = 6 \\times 10^{-6}$ F; (iv) $U = 600$ J. Which step is wrong?",
+    "options": [
+      "Step (iii): $2C$ should be $6 \\times 10^{-3}$ F",
+      "Step (i): the energy should be $\\frac{1}{2}QC$",
+      "Step (i): the energy should be $\\frac{Q^2}{C}$",
+      "Step (ii): $Q = 6 \\times 10^{-5}$ C, so $Q^2 = 3.6 \\times 10^{-9}\\ \\mathrm{C^2}$ and $U = 6 \\times 10^{-4}$ J"
+    ],
+    "answer": 3,
+    "explanation": "The charge must be in coulombs: $U = \\frac{(6 \\times 10^{-5})^2}{2 \\times 3 \\times 10^{-6}} = 6 \\times 10^{-4}$ J."
+  },
+  {
+    "subject": "physics",
+    "topic": "Capacitors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Capacitors of 2 μF and 8 μF are joined in parallel across 15 V. A student says the total charge of 150 μC splits equally, 75 μC on each. The correct charge on the 8 μF capacitor is",
+    "options": [
+      "30 μC",
+      "120 μC",
+      "75 μC",
+      "96 μC"
+    ],
+    "answer": 1,
+    "explanation": "In parallel each capacitor has the full 15 V, so $Q = CV = 8 \\times 15 = 120$ μC (and 30 μC on the 2 μF)."
+  },
+  {
+    "subject": "physics",
+    "topic": "Capacitors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Five identical 10 μF capacitors are first joined all in series and then all in parallel. A student says the parallel value is 5 times the series value. The correct ratio of the parallel value to the series value is",
+    "options": [
+      "5",
+      "10",
+      "1/25",
+      "25"
+    ],
+    "answer": 3,
+    "explanation": "In series $C = \\frac{10}{5} = 2$ μF, in parallel $C = 5 \\times 10 = 50$ μF, so the ratio is $\\frac{50}{2} = 25$ ($n^2$)."
+  },
+  {
+    "subject": "physics",
+    "topic": "Capacitors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A 12 pF parallel-plate capacitor has its plate area doubled and its plate separation halved. A student says the two changes cancel and the capacitance stays 12 pF. The correct new capacitance is",
+    "options": [
+      "24 pF",
+      "48 pF",
+      "3 pF",
+      "12 pF"
+    ],
+    "answer": 1,
+    "explanation": "$C = \\frac{\\varepsilon_0 A}{d}$ rises by 2 for the area and by 2 again for the halved gap: $12 \\times 4 = 48$ pF."
+  },
+  {
+    "subject": "physics",
+    "topic": "Capacitors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "An air capacitor of 10 pF is filled with two dielectric slabs side by side, each covering half the plate area and filling the full gap, with dielectric constants 2 and 6. A student treats the slabs as two capacitors in series. The correct capacitance is",
+    "options": [
+      "80 pF",
+      "30 pF",
+      "40 pF",
+      "120 pF"
+    ],
+    "answer": 2,
+    "explanation": "Side by side, the halves share the same voltage, so they are in parallel: $C = \\frac{C_0}{2}(2 + 6) = 5 \\times 8 = 40$ pF."
+  },
+  {
+    "subject": "physics",
+    "topic": "Capacitors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "An air capacitor of 15 pF is filled with two dielectric layers stacked one on the other, each half the gap thick and covering the full plates, with dielectric constants 3 and 6. A student uses the average dielectric constant, 4.5. The correct capacitance is",
+    "options": [
+      "30 pF",
+      "60 pF",
+      "67.5 pF",
+      "135 pF"
+    ],
+    "answer": 1,
+    "explanation": "Stacked layers act in series, each of value $2KC_0$: 90 pF and 180 pF, giving $\\frac{90 \\times 180}{270} = 60$ pF."
+  },
+  {
+    "subject": "physics",
+    "topic": "Capacitors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A student argues that since $C = \\frac{Q}{V}$, doubling the charge on a given capacitor doubles its capacitance. What is correct?",
+    "options": [
+      "The voltage doubles and the capacitance stays the same",
+      "Both the capacitance and the voltage double",
+      "The capacitance halves and the voltage stays the same",
+      "The capacitance doubles and the voltage stays the same"
+    ],
+    "answer": 0,
+    "explanation": "Capacitance depends only on the plates, the gap and the medium; $V = \\frac{Q}{C}$ simply rises in step with $Q$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Capacitors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A 12 V battery of negligible internal resistance is switched on to an uncharged 50 μF capacitor in series with a 4 kΩ resistor. A student says the current at switch-on is zero, because a capacitor acts as a break. The correct current at switch-on is",
+    "options": [
+      "3 mA",
+      "1.1 mA",
+      "zero",
+      "60 mA"
+    ],
+    "answer": 0,
+    "explanation": "An uncharged capacitor has no voltage across it at first, so the whole 12 V is across the resistor: $I_0 = \\frac{12}{4000} = 3$ mA."
+  },
+  {
+    "subject": "physics",
+    "topic": "Current Electricity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A copper wire of cross-section 1 $\\mathrm{mm^2}$ carries 2 A; it has $8.5 \\times 10^{28}$ free electrons per $\\mathrm{m^3}$. A student writes: (i) $v_d = \\frac{I}{nAe}$; (ii) $A = 1 \\times 10^{-3}\\ \\mathrm{m^2}$; (iii) $v_d \\approx 1.47 \\times 10^{-7}$ m/s. Which step is wrong?",
+    "options": [
+      "Step (ii): the area should be $1 \\times 10^{-2}\\ \\mathrm{m^2}$",
+      "Step (ii): $1\\ \\mathrm{mm^2} = 10^{-6}\\ \\mathrm{m^2}$, so $v_d \\approx 1.47 \\times 10^{-4}$ m/s",
+      "Step (iii): electrons drift at nearly the speed of light",
+      "Step (i): the drift speed should be $\\frac{nAe}{I}$"
+    ],
+    "answer": 1,
+    "explanation": "$v_d = \\frac{2}{8.5 \\times 10^{28} \\times 10^{-6} \\times 1.6 \\times 10^{-19}} \\approx 1.47 \\times 10^{-4}$ m/s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Current Electricity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A 5 Ω wire is stretched uniformly to twice its length, its volume staying the same. A student says the resistance becomes 10 Ω because resistance is proportional to length. The correct new resistance is",
+    "options": [
+      "40 Ω",
+      "10 Ω",
+      "20 Ω",
+      "5 Ω"
+    ],
+    "answer": 2,
+    "explanation": "With constant volume, doubling the length halves the area, and $R = \\frac{\\rho L}{A}$ rises by $2 \\times 2 = 4$: 20 Ω."
+  },
+  {
+    "subject": "physics",
+    "topic": "Current Electricity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A student cuts a uniform nichrome wire into two equal halves and claims that each half has half the resistivity of the whole wire. What is correct?",
+    "options": [
+      "Each half has half the resistivity and half the resistance",
+      "Each half has the same resistance and half the resistivity",
+      "Each half has the same resistivity and half the resistance",
+      "Each half has twice the resistivity"
+    ],
+    "answer": 2,
+    "explanation": "Resistivity is a property of the material and temperature only; halving the length halves the resistance."
+  },
+  {
+    "subject": "physics",
+    "topic": "Current Electricity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A coil has a resistance of 50 Ω at 20 °C, and its temperature coefficient of resistance is $0.004\\ \\mathrm{^\\circ C^{-1}}$ (taken with 20 °C as reference). A student finds its resistance at 70 °C as $50(1 + 0.004 \\times 70)$. The correct resistance is",
+    "options": [
+      "60 Ω",
+      "40 Ω",
+      "50.2 Ω",
+      "64 Ω"
+    ],
+    "answer": 0,
+    "explanation": "Use the temperature rise from the reference: $R = 50(1 + 0.004 \\times 50) = 60$ Ω."
+  },
+  {
+    "subject": "physics",
+    "topic": "Current Electricity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Resistors of 2 Ω, 3 Ω and 5 Ω are in series across 20 V. A student writes: (i) total resistance 10 Ω; (ii) current 2 A; (iii) voltage across the 5 Ω resistor $= \\frac{20}{5} = 4$ V. Which step is wrong?",
+    "options": [
+      "Step (i): resistances in series add as reciprocals",
+      "Step (ii): the current is 20 × 10 = 200 A",
+      "Step (iii): the voltage across the 5 Ω resistor is IR = 2 × 5 = 10 V",
+      "Step (iii): each resistor has the same voltage, 20/3 V"
+    ],
+    "answer": 2,
+    "explanation": "In series the same 2 A flows through each resistor, so $V_5 = 2 \\times 5 = 10$ V."
+  },
+  {
+    "subject": "physics",
+    "topic": "Current Electricity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Resistors of 6 Ω and 3 Ω are in parallel across a 12 V supply of negligible internal resistance. A student says the larger resistor takes the larger current, 4 A. The correct current through the 6 Ω resistor is",
+    "options": [
+      "6 A",
+      "3 A",
+      "4 A",
+      "2 A"
+    ],
+    "answer": 3,
+    "explanation": "Both have 12 V across them, so $I_6 = \\frac{12}{6} = 2$ A and $I_3 = 4$ A; the smaller resistance takes more current."
+  },
+  {
+    "subject": "physics",
+    "topic": "Current Electricity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A cell of emf 12 V and internal resistance 1 Ω is connected to a 5 Ω resistor. A student writes: (i) $I = \\frac{E}{R + r} = 2$ A; (ii) terminal voltage $V = E + Ir = 14$ V. Which step is wrong?",
+    "options": [
+      "Step (i): the current should be E/R = 2.4 A",
+      "Step (ii): while the cell supplies current, V = E − Ir = 10 V",
+      "Step (i): the current should be E/r = 12 A",
+      "Step (ii): the terminal voltage equals the emf, 12 V"
+    ],
+    "answer": 1,
+    "explanation": "Part of the emf is used across the internal resistance: $V = 12 - 2 \\times 1 = 10$ V, which also equals $IR = 2 \\times 5$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Current Electricity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A charger drives 3 A into a battery of emf 12 V and internal resistance 0.5 Ω. A student writes the terminal voltage as E − Ir. The correct terminal voltage during charging is",
+    "options": [
+      "13.5 V",
+      "1.5 V",
+      "12 V",
+      "10.5 V"
+    ],
+    "answer": 0,
+    "explanation": "When current is forced into the cell against its emf, $V = E + Ir = 12 + 3 \\times 0.5 = 13.5$ V."
+  },
+  {
+    "subject": "physics",
+    "topic": "Current Electricity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A battery has emf 10 V and internal resistance 2 Ω. A student says the power delivered to an external resistor is greatest when that resistor is zero, because the current is then largest. The correct greatest power that can be delivered to the external resistor is",
+    "options": [
+      "6.25 W",
+      "25 W",
+      "50 W",
+      "12.5 W"
+    ],
+    "answer": 3,
+    "explanation": "Power to the load is greatest when $R = r = 2$ Ω: $I = 2.5$ A and $P = I^2R = 12.5$ W ($\\frac{E^2}{4r}$); at $R = 0$ the load gets no power."
+  },
+  {
+    "subject": "physics",
+    "topic": "Current Electricity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Six cells, each of emf 1.5 V and internal resistance 0.5 Ω, are joined in series, but one is connected the wrong way round. The battery drives current through a 3 Ω resistor. A student says the reversed cell only removes its own emf, giving 7.5 V. The correct current is",
+    "options": [
+      "1.5 A",
+      "1.25 A",
+      "0.75 A",
+      "1 A"
+    ],
+    "answer": 3,
+    "explanation": "The reversed cell cancels one forward cell as well: emf $= (5 - 1) \\times 1.5 = 6$ V, internal resistance still $6 \\times 0.5 = 3$ Ω, so $I = \\frac{6}{3 + 3} = 1$ A."
+  },
+  {
+    "subject": "physics",
+    "topic": "Current Electricity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Four identical cells, each of emf 2 V and internal resistance 2 Ω, are joined in parallel and connected to a 1.5 Ω resistor. A student writes: (i) internal resistance of the bank $= \\frac{2}{4} = 0.5$ Ω; (ii) emf of the bank $= 4 \\times 2 = 8$ V; (iii) $I = \\frac{8}{1.5 + 0.5} = 4$ A. Which step is wrong?",
+    "options": [
+      "Step (ii): identical cells in parallel have the emf of one cell, 2 V, so I = 1 A",
+      "Step (iii): the current should be 8/1.5 A, ignoring internal resistance",
+      "Step (ii): the emf of the bank is 2/4 = 0.5 V",
+      "Step (i): the internal resistances add in parallel, giving 8 Ω"
+    ],
+    "answer": 0,
+    "explanation": "Parallel cells share the same terminals, so the emf stays 2 V and $I = \\frac{2}{1.5 + 0.5} = 1$ A."
+  },
+  {
+    "subject": "physics",
+    "topic": "Current Electricity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A 9 V battery and a 3 V battery, both of negligible internal resistance, are in a single loop with resistors of 2 Ω and 4 Ω, the batteries joined so that they oppose each other. A student adds the emfs and writes I = 12/6 A. The correct current is",
+    "options": [
+      "1 A",
+      "2 A",
+      "0.5 A",
+      "1.5 A"
+    ],
+    "answer": 0,
+    "explanation": "Going round the loop the 3 V battery is crossed from + to −, so the net emf is $9 - 3 = 6$ V and $I = \\frac{6}{6} = 1$ A."
+  },
+  {
+    "subject": "physics",
+    "topic": "Current Electricity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "At a junction, 5 A and 1.5 A flow in along two wires and 2 A flows out along a third. A student adds all three and says 8.5 A leaves along the fourth wire. The correct current in the fourth wire is",
+    "options": [
+      "4.5 A entering the junction",
+      "4.5 A leaving the junction",
+      "1.5 A entering the junction",
+      "8.5 A leaving the junction"
+    ],
+    "answer": 1,
+    "explanation": "Current in = current out: $5 + 1.5 = 2 + I$, so $I = 4.5$ A leaving."
+  },
+  {
+    "subject": "physics",
+    "topic": "Current Electricity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In a Wheatstone bridge the arms are P = 4 Ω, Q = 8 Ω, R = 6 Ω and an unknown S, with balance when $\\frac{P}{Q} = \\frac{R}{S}$. A student rearranges this as $S = \\frac{PR}{Q}$. The correct value of S is",
+    "options": [
+      "16 Ω",
+      "3 Ω",
+      "12 Ω",
+      "2 Ω"
+    ],
+    "answer": 2,
+    "explanation": "$S = \\frac{QR}{P} = \\frac{8 \\times 6}{4} = 12$ Ω; check $\\frac{4}{8} = \\frac{6}{12}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Current Electricity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In a metre bridge a 6 Ω resistor is in the left gap and an unknown X in the right gap; balance is 40 cm from the left end. A student writes: (i) $\\frac{6}{X} = \\frac{l}{100 - l}$; (ii) $l = 40$ cm and $100 - l = 60$ cm; (iii) $X = \\frac{6 \\times 40}{60} = 4$ Ω. Which step is wrong?",
+    "options": [
+      "Step (i): the ratio should be 6/X = (100 − l)/l",
+      "Step (iii): $X = \\frac{6 \\times 60}{40} = 9$ Ω",
+      "Step (ii): the balance length should be measured from the right end",
+      "Step (iii): X = 6 × 40 = 240 Ω"
+    ],
+    "answer": 1,
+    "explanation": "From $\\frac{6}{X} = \\frac{40}{60}$, $X = \\frac{6 \\times 60}{40} = 9$ Ω; the larger resistance sits opposite the longer length."
+  },
+  {
+    "subject": "physics",
+    "topic": "Current Electricity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "On a potentiometer a 1.5 V cell balances at 60 cm and a second cell at 80 cm. A student writes $E_2 = \\frac{1.5 \\times 60}{80}$. The correct emf of the second cell is",
+    "options": [
+      "1.125 V",
+      "1.5 V",
+      "2.67 V",
+      "2.0 V"
+    ],
+    "answer": 3,
+    "explanation": "$\\frac{E_1}{E_2} = \\frac{l_1}{l_2}$, so $E_2 = 1.5 \\times \\frac{80}{60} = 2.0$ V; a longer balance length means a larger emf."
+  },
+  {
+    "subject": "physics",
+    "topic": "Current Electricity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A cell balances at 75 cm on a potentiometer with no load, and at 60 cm when a 10 Ω resistor is joined across it. A student uses $r = R\\,\\frac{l_1 - l_2}{l_1}$. The correct internal resistance is",
+    "options": [
+      "0.4 Ω",
+      "12.5 Ω",
+      "2.5 Ω",
+      "2.0 Ω"
+    ],
+    "answer": 2,
+    "explanation": "$r = R\\left(\\frac{l_1}{l_2} - 1\\right) = 10 \\times \\frac{75 - 60}{60} = 2.5$ Ω."
+  },
+  {
+    "subject": "physics",
+    "topic": "Current Electricity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A galvanometer of resistance 50 Ω gives full deflection at 2 mA. To make an ammeter reading up to 1 A, a student works out a 0.1 Ω resistor correctly but connects it in series with the galvanometer. What is the correction?",
+    "options": [
+      "The 0.1 Ω resistor must be replaced by a 50 Ω resistor in series",
+      "Nothing: a shunt is always joined in series",
+      "A 4950 Ω resistor must be joined in series instead",
+      "The 0.1 Ω resistor must be joined in parallel with the galvanometer as a shunt"
+    ],
+    "answer": 3,
+    "explanation": "A shunt carries most of the current beside the meter: $S = \\frac{I_gG}{I - I_g} = \\frac{0.002 \\times 50}{0.998} \\approx 0.1$ Ω, joined in parallel."
+  },
+  {
+    "subject": "physics",
+    "topic": "Current Electricity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A galvanometer of resistance 50 Ω gives full deflection at 2 mA. To make a voltmeter reading up to 10 V, a student writes R = V/Ig = 5000 Ω in series. The correct series resistance is",
+    "options": [
+      "0.1 Ω",
+      "5000 Ω",
+      "4950 Ω",
+      "5050 Ω"
+    ],
+    "answer": 2,
+    "explanation": "The galvanometer's own 50 Ω is part of the total: $R = \\frac{10}{0.002} - 50 = 4950$ Ω."
+  },
+  {
+    "subject": "physics",
+    "topic": "Current Electricity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Bulbs rated 60 W, 220 V and 100 W, 220 V are joined in series to 220 V. A student writes: (i) $R = \\frac{V^2}{P}$, so the 60 W bulb has the larger resistance; (ii) the same current flows through both; (iii) using $P = \\frac{V^2}{R}$, the bulb with the smaller resistance, the 100 W one, glows brighter. Which step is wrong?",
+    "options": [
+      "Step (i): the 100 W bulb has the larger resistance",
+      "Step (ii): the larger current flows through the 100 W bulb",
+      "Step (iii): both bulbs glow equally",
+      "Step (iii): with the same current, $P = I^2R$, so the 60 W bulb glows brighter"
+    ],
+    "answer": 3,
+    "explanation": "In series the bulbs have different voltages but the same current, so $P = I^2R$ favours the larger resistance, the 60 W bulb (about 807 Ω against 484 Ω)."
+  },
+  {
+    "subject": "physics",
+    "topic": "Current Electricity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A bulb rated 100 W, 220 V is run on 110 V. A student says it now uses 50 W, half its rating. Taking its resistance as constant, the correct power is",
+    "options": [
+      "50 W",
+      "100 W",
+      "25 W",
+      "12.5 W"
+    ],
+    "answer": 2,
+    "explanation": "$P = \\frac{V^2}{R}$ with $R$ fixed, so halving $V$ quarters the power: $\\frac{100}{4} = 25$ W."
+  },
+  {
+    "subject": "physics",
+    "topic": "Current Electricity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A 1500 W heater runs 2 hours a day for 30 days. A student writes: (i) energy = power × time; (ii) time = 2 × 30 = 60 h; (iii) energy = 1500 × 60 = 90 000 units. Which step is wrong?",
+    "options": [
+      "Step (iii): power must be in kilowatts, so energy = 1.5 × 60 = 90 kWh (units)",
+      "Step (iii): energy = 1500 ÷ 60 = 25 units",
+      "Step (i): energy = power ÷ time",
+      "Step (ii): the time should be in seconds, 60 s"
+    ],
+    "answer": 0,
+    "explanation": "One unit is 1 kWh: $1.5\\ \\mathrm{kW} \\times 60\\ \\mathrm{h} = 90$ kWh."
+  },
+  {
+    "subject": "physics",
+    "topic": "Current Electricity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A current of 2 A flows through a 10 Ω resistor for 5 minutes. A student writes $H = I^2Rt = 4 \\times 10 \\times 5$. The correct heat produced is",
+    "options": [
+      "$1.2 \\times 10^{4}$ J",
+      "200 J",
+      "6000 J",
+      "$2.4 \\times 10^{4}$ J"
+    ],
+    "answer": 0,
+    "explanation": "Time must be in seconds: $H = 2^2 \\times 10 \\times 300 = 1.2 \\times 10^4$ J."
+  },
+  {
+    "subject": "physics",
+    "topic": "Current Electricity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A wire 2 m long and 0.4 mm in diameter has a resistance of 8 Ω. A student writes: (i) $\\rho = \\frac{RA}{L}$; (ii) $A = \\pi(0.4 \\times 10^{-3})^2$; (iii) $\\rho \\approx 2.01 \\times 10^{-6}\\ \\Omega$ m. Which step is wrong?",
+    "options": [
+      "Step (i): resistivity should be $\\frac{RL}{A}$",
+      "Step (iii): the answer should be in $\\Omega\\,\\mathrm{m^{-1}}$",
+      "Step (ii): the area should be $\\pi \\times 0.4 \\times 10^{-3}$",
+      "Step (ii): the radius is 0.2 mm, so $A = \\pi(0.2 \\times 10^{-3})^2$ and $\\rho \\approx 5.03 \\times 10^{-7}\\ \\Omega$ m"
+    ],
+    "answer": 3,
+    "explanation": "$A = \\pi(2 \\times 10^{-4})^2 \\approx 1.257 \\times 10^{-7}\\ \\mathrm{m^2}$, so $\\rho = \\frac{8 \\times 1.257 \\times 10^{-7}}{2} \\approx 5.03 \\times 10^{-7}\\ \\Omega$ m."
+  },
+  {
+    "subject": "physics",
+    "topic": "Current Electricity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Electrons in a conductor drift at $2 \\times 10^{-4}$ m/s in a field of 0.5 V/m. A student finds their mobility as $\\frac{E}{v_d}$. The correct mobility is",
+    "options": [
+      "$4 \\times 10^{-4}\\ \\mathrm{m^2\\,V^{-1}\\,s^{-1}}$",
+      "$2 \\times 10^{-4}\\ \\mathrm{m^2\\,V^{-1}\\,s^{-1}}$",
+      "$1 \\times 10^{-4}\\ \\mathrm{m^2\\,V^{-1}\\,s^{-1}}$",
+      "$2.5 \\times 10^{3}\\ \\mathrm{m^2\\,V^{-1}\\,s^{-1}}$"
+    ],
+    "answer": 0,
+    "explanation": "Mobility is drift speed per unit field: $\\mu = \\frac{v_d}{E} = \\frac{2 \\times 10^{-4}}{0.5} = 4 \\times 10^{-4}\\ \\mathrm{m^2\\,V^{-1}\\,s^{-1}}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Current Electricity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Three 6 Ω resistors form a triangle. A student says the resistance between two corners is 2 Ω because all three resistors are in parallel. The correct resistance between two corners is",
+    "options": [
+      "18 Ω",
+      "9 Ω",
+      "4 Ω",
+      "2 Ω"
+    ],
+    "answer": 2,
+    "explanation": "Between two corners one 6 Ω side is in parallel with the other two in series (12 Ω): $\\frac{6 \\times 12}{18} = 4$ Ω."
+  },
+  {
+    "subject": "physics",
+    "topic": "Current Electricity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A cell of emf 1.5 V has an internal resistance of 0.3 Ω. A student says that if its terminals are joined by a thick wire of negligible resistance, the current becomes infinite. The correct short-circuit current is",
+    "options": [
+      "zero",
+      "5 A",
+      "0.45 A",
+      "infinite"
+    ],
+    "answer": 1,
+    "explanation": "The internal resistance still limits the current: $I = \\frac{E}{r} = \\frac{1.5}{0.3} = 5$ A."
+  },
+  {
+    "subject": "physics",
+    "topic": "Current Electricity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Two batteries of negligible internal resistance, 12 V and 6 V, are joined in parallel (positive to positive), each through its own 2 Ω resistor, and a 2 Ω load is connected across the pair. A student says each battery sends its own current through the load, 12/4 + 6/4 = 4.5 A. The correct current through the load is",
+    "options": [
+      "3 A",
+      "9 A",
+      "1.5 A",
+      "4.5 A"
+    ],
+    "answer": 0,
+    "explanation": "Let $V$ be the load voltage: $\\frac{12 - V}{2} + \\frac{6 - V}{2} = \\frac{V}{2}$ gives $V = 6$ V, so the load carries 3 A (and the 6 V battery carries none)."
+  },
+  {
+    "subject": "physics",
+    "topic": "Current Electricity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A cell gives 1.8 V across a 9 Ω load and 1.6 V across a 4 Ω load. A student writes: (i) the currents are 0.2 A and 0.4 A; (ii) $V = E + Ir$, so $E + 0.2r = 1.8$ and $E + 0.4r = 1.6$; (iii) solving gives $r = -1$ Ω, which is impossible. Which step is wrong?",
+    "options": [
+      "Step (i): the currents are 16.2 A and 6.4 A",
+      "Step (ii): for a cell supplying current V = E − Ir, which gives r = 1 Ω and E = 2.0 V",
+      "Step (i): the currents are 0.9 A and 0.4 A",
+      "Step (iii): the equations give r = 2 Ω and E = 2.2 V"
+    ],
+    "answer": 1,
+    "explanation": "$E - 0.2r = 1.8$ and $E - 0.4r = 1.6$ give $0.2r = 0.2$, so $r = 1$ Ω and $E = 2.0$ V."
+  },
+  {
+    "subject": "physics",
+    "topic": "Current Electricity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Resistors of 4 Ω and 12 Ω are in parallel across a 24 V supply. A student uses P = I²R with the same current in both and concludes that the 12 Ω resistor gives out more heat. The correct power in the 4 Ω resistor is",
+    "options": [
+      "192 W",
+      "48 W",
+      "36 W",
+      "144 W"
+    ],
+    "answer": 3,
+    "explanation": "In parallel the voltage is common, so $P = \\frac{V^2}{R} = \\frac{576}{4} = 144$ W (and 48 W in the 12 Ω resistor)."
+  }
+]

@@ -1,0 +1,1442 @@
+[
+  {
+    "subject": "physics",
+    "topic": "Magnetic Effect of Current",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In a tangent galvanometer experiment a student passes different currents $I$ through the coil and notes the steady deflection $\\theta$ of the compass needle each time. To get a straight line through the origin, the student should plot",
+    "options": [
+      "$I$ against $\\sin\\theta$",
+      "$I$ against $\\theta$",
+      "$I$ against $\\frac{1}{\\tan\\theta}$",
+      "$I$ against $\\tan\\theta$"
+    ],
+    "answer": 3,
+    "explanation": "For a tangent galvanometer $I = \\frac{2rB_H}{\\mu_0 N}\\tan\\theta$, so $I$ is directly proportional to $\\tan\\theta$ and that graph is a straight line through the origin."
+  },
+  {
+    "subject": "physics",
+    "topic": "Magnetic Effect of Current",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A laboratory manual tells students to adjust the current in a tangent galvanometer so that the deflections stay close to 45 degrees. The reason is that near 45 degrees",
+    "options": [
+      "the field of the coil becomes zero and the needle points north",
+      "the needle stops swinging sooner because of air damping",
+      "a given error in reading the angle gives the smallest fractional error in the current",
+      "the reduction factor of the galvanometer becomes equal to the current"
+    ],
+    "answer": 2,
+    "explanation": "Since $I \\propto \\tan\\theta$, the fractional error is $\\frac{dI}{I} = \\frac{2\\,d\\theta}{\\sin 2\\theta}$, which is least when $\\sin 2\\theta = 1$, that is at $\\theta = 45^\\circ$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Magnetic Effect of Current",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A tangent galvanometer of 40 turns and mean radius 12 cm is used, and the graph of current against $\\tan\\theta$ is a straight line through the origin of slope 0.20 A. Taking $\\mu_0 = 4\\pi \\times 10^{-7}\\ \\mathrm{T\\,m\\,A^{-1}}$, the horizontal component of Earth's field found from this is about",
+    "options": [
+      "$4.2 \\times 10^{-5}$ T",
+      "$2.1 \\times 10^{-5}$ T",
+      "$1.0 \\times 10^{-5}$ T",
+      "$8.4 \\times 10^{-5}$ T"
+    ],
+    "answer": 0,
+    "explanation": "The slope is the reduction factor $K = \\frac{2rB_H}{\\mu_0 N}$, so $B_H = \\frac{\\mu_0 NK}{2r} = \\frac{4\\pi \\times 10^{-7} \\times 40 \\times 0.20}{0.24} \\approx 4.2 \\times 10^{-5}$ T."
+  },
+  {
+    "subject": "physics",
+    "topic": "Magnetic Effect of Current",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A Hall probe is used to measure the magnetic field $B$ at several distances $r$ from a long straight wire carrying a steady current. Which graph of the readings should be a straight line through the origin?",
+    "options": [
+      "$B$ against $\\frac{1}{r}$",
+      "$B$ against $\\frac{1}{r^2}$",
+      "$B$ against $r^2$",
+      "$B$ against $r$"
+    ],
+    "answer": 0,
+    "explanation": "For a long straight wire $B = \\frac{\\mu_0 I}{2\\pi r}$, so $B$ is proportional to $\\frac{1}{r}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Magnetic Effect of Current",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Field readings near a long straight wire are 60 μT at 2.0 cm, 40 μT at 3.0 cm and 30 μT at 4.0 cm from it. Taking $\\mu_0 = 4\\pi \\times 10^{-7}\\ \\mathrm{T\\,m\\,A^{-1}}$, the current in the wire is",
+    "options": [
+      "6.0 A",
+      "0.60 A",
+      "3.0 A",
+      "12 A"
+    ],
+    "answer": 0,
+    "explanation": "Every reading gives $Br = 1.2 \\times 10^{-6}$ T m, and $Br = \\frac{\\mu_0 I}{2\\pi}$, so $I = \\frac{2\\pi \\times 1.2 \\times 10^{-6}}{4\\pi \\times 10^{-7}} = 6.0$ A."
+  },
+  {
+    "subject": "physics",
+    "topic": "Magnetic Effect of Current",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The field at the centre of a 0.50 m long solenoid is measured for several currents, and the graph of field against current is a straight line of slope 2.5 mT per ampere. Taking $\\mu_0 = 4\\pi \\times 10^{-7}\\ \\mathrm{T\\,m\\,A^{-1}}$, the number of turns on the solenoid is about",
+    "options": [
+      "500",
+      "4000",
+      "2000",
+      "1000"
+    ],
+    "answer": 3,
+    "explanation": "Slope $= \\frac{\\mu_0 N}{L}$, so $N = \\frac{2.5 \\times 10^{-3} \\times 0.50}{4\\pi \\times 10^{-7}} \\approx 995$, about 1000 turns."
+  },
+  {
+    "subject": "physics",
+    "topic": "Magnetic Effect of Current",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In a current balance, a horizontal wire 5.0 cm long lies at right angles to the field between the poles of a magnet resting on a top-pan balance. The graph of the change in the balance reading against the current is a straight line of slope 1.53 g per ampere. Taking $g = 9.8\\ \\mathrm{m\\,s^{-2}}$, the magnetic field is about",
+    "options": [
+      "3.0 T",
+      "0.031 T",
+      "0.30 T",
+      "0.15 T"
+    ],
+    "answer": 2,
+    "explanation": "Force per ampere $= 1.53 \\times 10^{-3} \\times 9.8 = 0.0150$ N/A, and $F = BIL$ gives $B = \\frac{0.0150}{0.050} = 0.30$ T."
+  },
+  {
+    "subject": "physics",
+    "topic": "Magnetic Effect of Current",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A student plots the magnetic field at the centre of a solenoid against the current in it and gets a straight line. The unit of the slope of this graph is",
+    "options": [
+      "$\\mathrm{A\\,T^{-1}}$",
+      "$\\mathrm{T\\,m}$",
+      "$\\mathrm{T\\,A}$",
+      "$\\mathrm{T\\,A^{-1}}$"
+    ],
+    "answer": 3,
+    "explanation": "The slope is field divided by current, so its unit is tesla per ampere."
+  },
+  {
+    "subject": "physics",
+    "topic": "Magnetic Effect of Current",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In a fine-beam tube, electrons accelerated through a voltage $V$ move in a circle of radius $r$ in a fixed uniform magnetic field. To find the specific charge from a straight-line graph, the student should plot",
+    "options": [
+      "$r^2$ against $V$",
+      "$r$ against $V^2$",
+      "$r$ against $V$",
+      "$\\frac{1}{r}$ against $V$"
+    ],
+    "answer": 0,
+    "explanation": "$eV = \\frac{1}{2}mv^2$ and $r = \\frac{mv}{eB}$ give $r^2 = \\frac{2m}{eB^2}V$, so $r^2$ against $V$ is a straight line of slope $\\frac{2m}{eB^2}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Magnetic Effect of Current",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In a fine-beam tube, electrons accelerated through 200 V move in a circle of radius 4.77 cm in a uniform field of 1.00 mT. The specific charge $\\frac{e}{m}$ found from these readings is about",
+    "options": [
+      "$3.5 \\times 10^{11}\\ \\mathrm{C\\,kg^{-1}}$",
+      "$1.76 \\times 10^{7}\\ \\mathrm{C\\,kg^{-1}}$",
+      "$8.8 \\times 10^{10}\\ \\mathrm{C\\,kg^{-1}}$",
+      "$1.76 \\times 10^{11}\\ \\mathrm{C\\,kg^{-1}}$"
+    ],
+    "answer": 3,
+    "explanation": "$\\frac{e}{m} = \\frac{2V}{B^2r^2} = \\frac{2 \\times 200}{(1.00 \\times 10^{-3})^2 \\times (0.0477)^2} \\approx 1.76 \\times 10^{11}\\ \\mathrm{C\\,kg^{-1}}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Magnetic Effect of Current",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "To find the resistance of a galvanometer, a cell and a 5000 Ω resistor are joined in series with it, giving a deflection of 30 divisions. A 50 Ω shunt is then joined across the galvanometer alone and the deflection falls to 15 divisions. The resistance of the galvanometer is about",
+    "options": [
+      "49.5 Ω",
+      "100 Ω",
+      "50.5 Ω",
+      "25 Ω"
+    ],
+    "answer": 2,
+    "explanation": "Equating the galvanometer currents gives $G = \\frac{RS}{R - S} = \\frac{5000 \\times 50}{4950} \\approx 50.5$ Ω."
+  },
+  {
+    "subject": "physics",
+    "topic": "Magnetic Effect of Current",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "With a tangent galvanometer, students find that the deflection for a given current changes noticeably when the current is reversed with the commutator. The most likely cause is that",
+    "options": [
+      "the plane of the coil was not set in the magnetic meridian",
+      "the coil had too many turns",
+      "the compass needle was too short",
+      "the current was too small to read on the ammeter"
+    ],
+    "answer": 0,
+    "explanation": "If the coil is in the magnetic meridian, its field is at right angles to Earth's horizontal field for both directions of current and the deflections are equal; unequal deflections show the coil is set off the meridian."
+  },
+  {
+    "subject": "physics",
+    "topic": "Magnetic Effect of Current",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A tangent galvanometer coil has taps for 5, 10 and 15 turns. With the 5-turn tap a certain current gives a deflection of 30 degrees. The same current through the 15-turn tap gives a deflection of",
+    "options": [
+      "45°",
+      "60°",
+      "90°",
+      "75°"
+    ],
+    "answer": 1,
+    "explanation": "$\\tan\\theta \\propto N$, so $\\tan\\theta = 3\\tan 30^\\circ = \\sqrt{3}$ and $\\theta = 60^\\circ$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Magnetic Effect of Current",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The force per metre between two long parallel wires a fixed distance apart is measured for several pairs of currents. A graph of force per metre against the product $I_1I_2$ is a straight line of slope $4.0 \\times 10^{-6}\\ \\mathrm{N\\,m^{-1}\\,A^{-2}}$. Taking $\\mu_0 = 4\\pi \\times 10^{-7}\\ \\mathrm{T\\,m\\,A^{-1}}$, the distance between the wires is",
+    "options": [
+      "10 cm",
+      "5.0 cm",
+      "2.5 cm",
+      "0.50 cm"
+    ],
+    "answer": 1,
+    "explanation": "Slope $= \\frac{\\mu_0}{2\\pi d} = \\frac{2 \\times 10^{-7}}{d}$, so $d = \\frac{2 \\times 10^{-7}}{4.0 \\times 10^{-6}} = 0.050$ m."
+  },
+  {
+    "subject": "physics",
+    "topic": "Magnetic Effect of Current",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A search coil is moved along the axis of a flat circular coil carrying a steady current, and the field is noted at many points on both sides. Which description fits the readings?",
+    "options": [
+      "Greatest at the centre, falling off on both sides without changing direction",
+      "Greatest at the centre and reversing direction on one side",
+      "Zero at the centre, growing on both sides",
+      "The same at every point on the axis"
+    ],
+    "answer": 0,
+    "explanation": "On the axis $B = \\frac{\\mu_0 NIR^2}{2(R^2 + x^2)^{3/2}}$, which is largest at $x = 0$, falls as $|x|$ grows and keeps the same direction on both sides."
+  },
+  {
+    "subject": "physics",
+    "topic": "Magnetic Effect of Current",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The field at the centre of a flat circular coil is measured as 80 μT. On its axis, at a distance from the centre equal to the coil's radius, the reading should be about",
+    "options": [
+      "40 μT",
+      "57 μT",
+      "28 μT",
+      "20 μT"
+    ],
+    "answer": 2,
+    "explanation": "$\\frac{B_x}{B_0} = \\frac{R^3}{(R^2 + R^2)^{3/2}} = \\frac{1}{2\\sqrt{2}} \\approx 0.354$, so $B_x \\approx 0.354 \\times 80 \\approx 28$ μT."
+  },
+  {
+    "subject": "physics",
+    "topic": "Magnetic Effect of Current",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In a Hall effect experiment on a strip 0.10 mm thick in a field of 0.50 T at right angles to it, the graph of Hall voltage against current is a straight line of slope $3.125 \\times 10^{-4}$ V/A. Taking $e = 1.6 \\times 10^{-19}$ C, the number density of charge carriers is",
+    "options": [
+      "$5.0 \\times 10^{25}\\ \\mathrm{m^{-3}}$",
+      "$1.0 \\times 10^{26}\\ \\mathrm{m^{-3}}$",
+      "$1.0 \\times 10^{27}\\ \\mathrm{m^{-3}}$",
+      "$1.0 \\times 10^{25}\\ \\mathrm{m^{-3}}$"
+    ],
+    "answer": 1,
+    "explanation": "$V_H = \\frac{BI}{net}$, so slope $= \\frac{B}{net}$ and $n = \\frac{0.50}{1.6 \\times 10^{-19} \\times 1.0 \\times 10^{-4} \\times 3.125 \\times 10^{-4}} = 1.0 \\times 10^{26}\\ \\mathrm{m^{-3}}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Magnetic Effect of Current",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In a Hall effect experiment on a semiconductor slab, what extra information does the sign of the Hall voltage give?",
+    "options": [
+      "Whether the majority charge carriers are positive or negative",
+      "Whether the magnetic field is uniform",
+      "The resistivity of the slab",
+      "The thickness of the slab"
+    ],
+    "answer": 0,
+    "explanation": "The carriers are pushed to one face by the magnetic force; the sign of the charge that collects there, and so the sign of the Hall voltage, tells whether the carriers are holes or electrons."
+  },
+  {
+    "subject": "physics",
+    "topic": "Magnetic Effect of Current",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A galvanometer of resistance 100 Ω gives full-scale deflection for 2.0 mA. To use it as an ammeter reading up to 1.0 A, the resistance joined in parallel with it should be about",
+    "options": [
+      "50 kΩ",
+      "0.20 Ω",
+      "0.020 Ω",
+      "2.0 Ω"
+    ],
+    "answer": 1,
+    "explanation": "$S = \\frac{GI_g}{I - I_g} = \\frac{100 \\times 0.002}{0.998} \\approx 0.20$ Ω."
+  },
+  {
+    "subject": "physics",
+    "topic": "Magnetic Effect of Current",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A galvanometer has been turned into a voltmeter with a series resistor. When checked against a standard meter, it reads 9.6 V when the standard reads 10.0 V. To correct it, the student should",
+    "options": [
+      "reverse the connections to the galvanometer",
+      "reduce the series resistance slightly",
+      "join a small resistance in parallel with the galvanometer coil",
+      "increase the series resistance slightly"
+    ],
+    "answer": 1,
+    "explanation": "The converted meter reads low, so too little current flows through the coil for a given voltage; a smaller series resistance lets more current through."
+  },
+  {
+    "subject": "physics",
+    "topic": "Magnetic Effect of Current",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student measures the radius of a 50-turn flat coil as 10.0 cm and the current as 0.250 A. Taking $\\mu_0 = 4\\pi \\times 10^{-7}\\ \\mathrm{T\\,m\\,A^{-1}}$, the field at the centre, stated to a sensible number of significant figures, is",
+    "options": [
+      "$7.9 \\times 10^{-5}$ T",
+      "$7.854 \\times 10^{-5}$ T",
+      "$7.85 \\times 10^{-5}$ T",
+      "$8 \\times 10^{-5}$ T"
+    ],
+    "answer": 2,
+    "explanation": "$B = \\frac{\\mu_0 NI}{2r} = \\frac{4\\pi \\times 10^{-7} \\times 50 \\times 0.250}{0.200} = 7.854 \\times 10^{-5}$ T; the measured data have three significant figures, so the result is $7.85 \\times 10^{-5}$ T."
+  },
+  {
+    "subject": "physics",
+    "topic": "Magnetic Effect of Current",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Protons leave a cyclotron of fixed dee radius, and their kinetic energy $K$ is measured at several settings of the magnetic field $B$. Which graph should be a straight line through the origin?",
+    "options": [
+      "$K$ against $B^2$",
+      "$K$ against $\\frac{1}{B}$",
+      "$K$ against $\\sqrt{B}$",
+      "$K$ against $B$"
+    ],
+    "answer": 0,
+    "explanation": "At exit $r = \\frac{mv}{qB}$, so $K = \\frac{q^2B^2r^2}{2m}$, which is proportional to $B^2$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Magnetic Effect of Current",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Tests on a moving-coil galvanometer show that its deflection is directly proportional to the current, so its scale is evenly marked. The design feature mainly responsible is",
+    "options": [
+      "a radial magnetic field from curved pole pieces and a soft-iron core",
+      "a strong uniform field parallel to the plane of the coil",
+      "a coil made of a large number of turns",
+      "a very light pointer"
+    ],
+    "answer": 0,
+    "explanation": "In a radial field the plane of the coil always lies along the field, so the torque $NIAB$ does not depend on the angle and the deflection is proportional to $I$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Magnetism",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A small magnet oscillates in a vibration magnetometer while a coil adds a known field to Earth's horizontal field, so the total horizontal field $B$ can be varied. To get a straight line from the period $T$, the student should plot",
+    "options": [
+      "$T^2$ against $B$",
+      "$\\frac{1}{T}$ against $B^2$",
+      "$\\frac{1}{T^2}$ against $B$",
+      "$T$ against $B$"
+    ],
+    "answer": 2,
+    "explanation": "$T = 2\\pi\\sqrt{\\frac{I}{MB}}$ gives $\\frac{1}{T^2} = \\frac{M}{4\\pi^2 I}B$, a straight line through the origin."
+  },
+  {
+    "subject": "physics",
+    "topic": "Magnetism",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two bar magnets of the same size and mass are swung in turn in a vibration magnetometer. The first makes 20 oscillations in 30 s and the second makes 20 oscillations in 45 s. The ratio of the magnetic moment of the first to that of the second is",
+    "options": [
+      "2.25",
+      "1.5",
+      "1.22",
+      "0.44"
+    ],
+    "answer": 0,
+    "explanation": "With equal moments of inertia $M \\propto \\frac{1}{T^2}$; $T_1 = 1.5$ s and $T_2 = 2.25$ s, so $\\frac{M_1}{M_2} = \\left(\\frac{2.25}{1.5}\\right)^2 = 2.25$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Magnetism",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A short bar magnet is placed end-on to a deflection magnetometer at various distances $d$, and the deflection $\\theta$ is recorded. To test the inverse-cube law, plot",
+    "options": [
+      "$\\tan\\theta$ against $\\frac{1}{d^2}$",
+      "$\\sin\\theta$ against $d^3$",
+      "$\\tan\\theta$ against $\\frac{1}{d^3}$",
+      "$\\theta$ against $d^3$"
+    ],
+    "answer": 2,
+    "explanation": "End-on, the field of a short magnet is $\\frac{\\mu_0}{4\\pi}\\frac{2M}{d^3}$ and $\\tan\\theta = \\frac{B}{B_H}$, so $\\tan\\theta$ is proportional to $\\frac{1}{d^3}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Magnetism",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A short bar magnet placed end-on 20 cm from a deflection magnetometer gives a deflection of 45 degrees. When it is moved to 40 cm on the same line, the deflection should be about",
+    "options": [
+      "22.5°",
+      "14.0°",
+      "7.1°",
+      "11.3°"
+    ],
+    "answer": 2,
+    "explanation": "$\\tan\\theta \\propto \\frac{1}{d^3}$; doubling $d$ gives $\\tan\\theta = \\frac{1}{8}$, so $\\theta \\approx 7.1^\\circ$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Magnetism",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For one bar magnet, a deflection magnetometer experiment gives $\\frac{M}{B_H} = 2.0 \\times 10^{4}\\ \\mathrm{A\\,m^2\\,T^{-1}}$ and a vibration magnetometer experiment gives $MB_H = 1.8 \\times 10^{-5}$ N m. The horizontal component of Earth's field is",
+    "options": [
+      "$6.0 \\times 10^{-5}$ T",
+      "$1.5 \\times 10^{-5}$ T",
+      "$9.0 \\times 10^{-10}$ T",
+      "$3.0 \\times 10^{-5}$ T"
+    ],
+    "answer": 3,
+    "explanation": "Dividing the second result by the first gives $B_H^2 = \\frac{1.8 \\times 10^{-5}}{2.0 \\times 10^{4}} = 9.0 \\times 10^{-10}\\ \\mathrm{T^2}$, so $B_H = 3.0 \\times 10^{-5}$ T."
+  },
+  {
+    "subject": "physics",
+    "topic": "Magnetism",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In a dip circle experiment, readings are taken with the needle facing east and west, its faces reversed, and again after its magnetism is reversed, and the mean of all of them is used. The main purpose is to remove the errors caused by",
+    "options": [
+      "the horizontal component of Earth's field changing during the day",
+      "friction in the pivot of the needle",
+      "parallax in reading the pointer",
+      "the magnetic axis not lying along the needle's length and its centre of gravity not lying on the pivot"
+    ],
+    "answer": 3,
+    "explanation": "Reversing the faces cancels the effect of the magnetic axis being off the geometric axis, and remagnetising the needle the other way cancels the effect of the centre of gravity being off the pivot."
+  },
+  {
+    "subject": "physics",
+    "topic": "Magnetism",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A student slowly turns a dip circle about a vertical axis and finds one setting at which the needle stands exactly vertical. At that setting the plane of the dip circle is",
+    "options": [
+      "at 45 degrees to the magnetic meridian",
+      "in the magnetic meridian",
+      "at right angles to the magnetic meridian",
+      "along the geographic meridian"
+    ],
+    "answer": 2,
+    "explanation": "The needle stands vertical when the horizontal component of Earth's field has no part in the plane of the circle, which happens when that plane is at right angles to the magnetic meridian."
+  },
+  {
+    "subject": "physics",
+    "topic": "Magnetism",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Hysteresis loops of two samples are traced. Sample P gives a tall, very narrow loop and sample Q gives a wide loop of large area. Which conclusion is correct?",
+    "options": [
+      "Neither can be magnetised, since both loops are closed",
+      "P is better for a permanent magnet because it has a large coercivity",
+      "Q is better for a transformer core because it loses less energy each cycle",
+      "P is better for a transformer core because it loses less energy each cycle"
+    ],
+    "answer": 3,
+    "explanation": "The area of the loop is the energy lost per cycle per unit volume, so the narrow loop of P means small losses, which suits a transformer core."
+  },
+  {
+    "subject": "physics",
+    "topic": "Magnetism",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The hysteresis loop of a transformer core material encloses an area equal to $250\\ \\mathrm{J\\,m^{-3}}$ per cycle. If the core has a volume of $2.0 \\times 10^{-4}\\ \\mathrm{m^3}$ and works at 50 Hz, the power lost in hysteresis is",
+    "options": [
+      "25 W",
+      "0.050 W",
+      "125 W",
+      "2.5 W"
+    ],
+    "answer": 3,
+    "explanation": "Power $= 250 \\times 2.0 \\times 10^{-4} \\times 50 = 2.5$ W."
+  },
+  {
+    "subject": "physics",
+    "topic": "Magnetism",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The magnetic susceptibility $\\chi$ of a paramagnetic salt is measured at several absolute temperatures $T$. Which graph should be a straight line through the origin?",
+    "options": [
+      "$\\chi$ against $T$",
+      "$\\chi$ against $\\frac{1}{T}$",
+      "$\\frac{1}{\\chi}$ against $\\frac{1}{T}$",
+      "$\\chi$ against $T^2$"
+    ],
+    "answer": 1,
+    "explanation": "Curie's law says $\\chi = \\frac{C}{T}$, so $\\chi$ is proportional to $\\frac{1}{T}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Magnetism",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A paramagnetic sample obeying Curie's law has a susceptibility of $2.4 \\times 10^{-5}$ at 300 K. At 200 K its susceptibility should be",
+    "options": [
+      "$3.6 \\times 10^{-5}$",
+      "$1.6 \\times 10^{-5}$",
+      "$5.4 \\times 10^{-5}$",
+      "$2.4 \\times 10^{-5}$"
+    ],
+    "answer": 0,
+    "explanation": "$\\chi \\propto \\frac{1}{T}$, so $\\chi = 2.4 \\times 10^{-5} \\times \\frac{300}{200} = 3.6 \\times 10^{-5}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Magnetism",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Above a certain temperature, the graph of $\\frac{1}{\\chi}$ against absolute temperature for a sample is a straight line that, extended, cuts the temperature axis at 1043 K. What does this show?",
+    "options": [
+      "The sample's susceptibility is greatest at 1043 K and zero above it",
+      "The sample is ferromagnetic below about 1043 K and paramagnetic above it",
+      "The sample is diamagnetic at all temperatures",
+      "The sample obeys Curie's law with the line passing through the origin"
+    ],
+    "answer": 1,
+    "explanation": "This is the Curie–Weiss law $\\chi = \\frac{C}{T - T_C}$, which holds above the Curie temperature $T_C$; below $T_C$ the material is ferromagnetic."
+  },
+  {
+    "subject": "physics",
+    "topic": "Magnetism",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For a sample placed in a magnetising field of 1000 A/m, the measured magnetisation is $4.0 \\times 10^{5}$ A/m. The relative permeability of the sample is",
+    "options": [
+      "400",
+      "399",
+      "401",
+      "$4.0 \\times 10^{-4}$"
+    ],
+    "answer": 2,
+    "explanation": "$\\chi = \\frac{M}{H} = 400$, and $\\mu_r = 1 + \\chi = 401$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Magnetism",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A small paramagnetic sample hangs from a sensitive balance with its lower end in a non-uniform magnetic field. Its apparent mass rises by 12 mg when the field at the sample is 0.40 T. If the force is proportional to the square of the field, the rise when the field is 0.60 T should be",
+    "options": [
+      "41 mg",
+      "18 mg",
+      "27 mg",
+      "8 mg"
+    ],
+    "answer": 2,
+    "explanation": "The rise is proportional to $B^2$, so it becomes $12 \\times \\left(\\frac{0.60}{0.40}\\right)^2 = 27$ mg."
+  },
+  {
+    "subject": "physics",
+    "topic": "Magnetism",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In Quincke's method, the rise $h$ of a paramagnetic liquid in the limb between the poles is measured for several values of the field $B$. Which graph should be a straight line?",
+    "options": [
+      "$h$ against $B^2$",
+      "$h$ against $\\frac{1}{B}$",
+      "$h$ against $B$",
+      "$h$ against $\\sqrt{B}$"
+    ],
+    "answer": 0,
+    "explanation": "The magnetic pressure on the liquid is proportional to $\\chi B^2$, and it is balanced by $\\rho gh$, so $h \\propto B^2$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Magnetism",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The magnetic moment of a bar magnet is found from the torque $\\tau$ on it in a known field $B$ using $\\tau = MB\\sin\\theta$. The unit of the magnetic moment obtained is",
+    "options": [
+      "$\\mathrm{A\\,m^2}$",
+      "$\\mathrm{A\\,m^{-1}}$",
+      "$\\mathrm{T\\,m^2}$",
+      "$\\mathrm{N\\,T}$"
+    ],
+    "answer": 0,
+    "explanation": "$M = \\frac{\\tau}{B\\sin\\theta}$ has unit $\\mathrm{N\\,m\\,T^{-1}}$, which equals $\\mathrm{A\\,m^2}$ since $1\\ \\mathrm{T} = 1\\ \\mathrm{N\\,A^{-1}\\,m^{-1}}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Magnetism",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The torque on a bar magnet in a uniform field of 0.040 T is measured at several angles $\\theta$ to the field. The graph of torque against $\\sin\\theta$ is a straight line of slope 0.018 N m. The magnetic moment of the magnet is",
+    "options": [
+      "$0.45\\ \\mathrm{A\\,m^2}$",
+      "$7.2 \\times 10^{-4}\\ \\mathrm{A\\,m^2}$",
+      "$2.2\\ \\mathrm{A\\,m^2}$",
+      "$0.90\\ \\mathrm{A\\,m^2}$"
+    ],
+    "answer": 0,
+    "explanation": "Slope $= MB$, so $M = \\frac{0.018}{0.040} = 0.45\\ \\mathrm{A\\,m^2}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Magnetism",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "When using a deflection magnetometer, students read both ends of the aluminium pointer and take the mean. This removes the error caused by",
+    "options": [
+      "the magnet having a large magnetic moment",
+      "the scale being marked in degrees instead of radians",
+      "Earth's field changing direction",
+      "the pointer not being pivoted exactly at the centre of the scale"
+    ],
+    "answer": 3,
+    "explanation": "If the pivot is off the centre of the circular scale, one end reads too high and the other too low by the same amount, so the mean of the two ends is correct."
+  },
+  {
+    "subject": "physics",
+    "topic": "Magnetism",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In a deflection magnetometer experiment, readings are repeated with the bar magnet turned end for end at the same position. This step mainly corrects for",
+    "options": [
+      "the observer's eye not being above the pointer",
+      "the heating of the magnet during the experiment",
+      "the pointer being bent",
+      "the magnetic centre of the bar not coinciding with its geometric centre"
+    ],
+    "answer": 3,
+    "explanation": "If the poles are not placed symmetrically about the middle of the bar, its true distance differs from the measured one; reversing the bar puts the error on the other side, and the mean cancels it."
+  },
+  {
+    "subject": "physics",
+    "topic": "Magnetism",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In a vibration magnetometer, 20 oscillations of a magnet take 48.0 s. Its moment of inertia is $1.20 \\times 10^{-5}\\ \\mathrm{kg\\,m^2}$ and the horizontal field is $3.00 \\times 10^{-5}$ T. The magnetic moment, stated to a sensible number of significant figures, is",
+    "options": [
+      "$0.274\\ \\mathrm{A\\,m^2}$",
+      "$2.74\\ \\mathrm{A\\,m^2}$",
+      "$2.7\\ \\mathrm{A\\,m^2}$",
+      "$2.7415\\ \\mathrm{A\\,m^2}$"
+    ],
+    "answer": 1,
+    "explanation": "$T = 2.40$ s and $M = \\frac{4\\pi^2 I}{T^2B_H} = \\frac{39.48 \\times 1.20 \\times 10^{-5}}{5.76 \\times 3.00 \\times 10^{-5}} \\approx 2.7415$; the data have three significant figures, so $M = 2.74\\ \\mathrm{A\\,m^2}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Magnetism",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A magnet in a vibration magnetometer has a period of 2.0 s at a place where the horizontal component of Earth's field is 0.36 G. At another place its period is 2.4 s. The horizontal component there is",
+    "options": [
+      "0.25 G",
+      "0.52 G",
+      "0.43 G",
+      "0.30 G"
+    ],
+    "answer": 0,
+    "explanation": "$B_H \\propto \\frac{1}{T^2}$, so $B_H = 0.36 \\times \\left(\\frac{2.0}{2.4}\\right)^2 = 0.25$ G."
+  },
+  {
+    "subject": "physics",
+    "topic": "Magnetism",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "At a place a dip needle in the magnetic meridian rests at 60 degrees to the horizontal, and a magnetometer gives the horizontal component of Earth's field as 0.20 G. The total field there is",
+    "options": [
+      "0.10 G",
+      "0.23 G",
+      "0.35 G",
+      "0.40 G"
+    ],
+    "answer": 3,
+    "explanation": "$B_H = B\\cos\\delta$, so $B = \\frac{0.20}{\\cos 60^\\circ} = 0.40$ G."
+  },
+  {
+    "subject": "physics",
+    "topic": "Magnetism",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "As the magnetising field on a sample is increased from zero, its magnetisation rises steeply and then levels off; when the field is reduced, the magnetisation stays higher than before and does not return to zero at zero field. The sample is",
+    "options": [
+      "diamagnetic",
+      "paramagnetic",
+      "a perfect non-magnetic conductor",
+      "ferromagnetic"
+    ],
+    "answer": 3,
+    "explanation": "Saturation and a magnetisation that remains at zero field (retentivity) are features of a ferromagnetic material only."
+  },
+  {
+    "subject": "physics",
+    "topic": "Magnetism",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A material's hysteresis loop cuts the B axis at about ±1.2 T and the H axis at only about ±50 A/m. The material is best suited for",
+    "options": [
+      "a compass needle that must keep its magnetism for years",
+      "the core of an electromagnet",
+      "a permanent magnet",
+      "the case of a moving-coil meter"
+    ],
+    "answer": 1,
+    "explanation": "High retentivity with very low coercivity means it is strongly magnetised by a current but easily loses its magnetism when the current stops, which suits an electromagnet core."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electromagnetic Induction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A bar magnet is dropped through a coil joined to a data logger. The emf-time graph shows two pulses of opposite sign, the second taller and narrower than the first. The second pulse is taller because",
+    "options": [
+      "the coil's resistance falls as the magnet passes",
+      "the magnet is moving faster as it leaves the coil",
+      "the south pole is stronger than the north pole",
+      "the induced current in the first pulse adds to the second"
+    ],
+    "answer": 1,
+    "explanation": "The magnet speeds up as it falls, so the flux changes faster as it leaves; the emf is larger and lasts a shorter time, while the area under each pulse (the flux change times turns) is the same."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electromagnetic Induction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In an experiment with two coils, the emf induced in the secondary is plotted against the rate of change of current in the primary. The graph is a straight line through the origin with a slope of 0.08 V per ampere per second. The mutual inductance of the pair is",
+    "options": [
+      "0.16 H",
+      "0.04 H",
+      "0.08 H",
+      "12.5 H"
+    ],
+    "answer": 2,
+    "explanation": "$\\varepsilon = M\\frac{dI}{dt}$, so the slope equals $M = 0.08$ H."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electromagnetic Induction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The slope of a graph of induced emf against rate of change of current, used to find an inductance, has a unit equal to",
+    "options": [
+      "$\\mathrm{V\\,s\\,A^{-1}}$",
+      "$\\mathrm{V\\,A\\,s^{-1}}$",
+      "$\\mathrm{A\\,s\\,V^{-1}}$",
+      "$\\mathrm{V\\,A^{-1}}$"
+    ],
+    "answer": 0,
+    "explanation": "Slope $= \\frac{\\mathrm{V}}{\\mathrm{A\\,s^{-1}}} = \\mathrm{V\\,s\\,A^{-1}}$, which is the henry."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electromagnetic Induction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A metal rod 0.25 m long slides at different steady speeds along rails in a uniform magnetic field at right angles to the rails' plane. The graph of the emf between the rails against speed is a straight line of slope 0.060 V per m/s. The magnetic field is",
+    "options": [
+      "0.015 T",
+      "0.12 T",
+      "4.2 T",
+      "0.24 T"
+    ],
+    "answer": 3,
+    "explanation": "$\\varepsilon = BLv$, so slope $= BL$ and $B = \\frac{0.060}{0.25} = 0.24$ T."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electromagnetic Induction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A 100-turn coil of area $4.0 \\times 10^{-3}\\ \\mathrm{m^2}$ is spun in a uniform field at different rates. The graph of peak emf against rotation frequency is a straight line of slope 0.50 V per hertz. The magnetic field is about",
+    "options": [
+      "0.10 T",
+      "1.25 T",
+      "0.40 T",
+      "0.20 T"
+    ],
+    "answer": 3,
+    "explanation": "$\\varepsilon_0 = NBA\\omega = 2\\pi f NBA$, so slope $= 2\\pi NBA$ and $B = \\frac{0.50}{2\\pi \\times 100 \\times 4.0 \\times 10^{-3}} \\approx 0.20$ T."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electromagnetic Induction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A 50-turn search coil of area $2.0 \\times 10^{-4}\\ \\mathrm{m^2}$ lies with its plane at right angles to a uniform field and is turned through 180 degrees. The circuit's total resistance is 20 Ω, and a ballistic galvanometer shows that 40 μC of charge flowed. The field is",
+    "options": [
+      "0.040 T",
+      "0.020 T",
+      "0.080 T",
+      "0.40 T"
+    ],
+    "answer": 0,
+    "explanation": "The flux change is $2NBA$, so $Q = \\frac{2NBA}{R}$ and $B = \\frac{QR}{2NA} = \\frac{40 \\times 10^{-6} \\times 20}{2 \\times 50 \\times 2.0 \\times 10^{-4}} = 0.040$ T."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electromagnetic Induction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A coil joined to a ballistic galvanometer is pulled out of a magnetic field, once quickly and once slowly. The galvanometer shows the same total charge both times. This shows that the charge that flows",
+    "options": [
+      "is zero, since the field is steady",
+      "is larger when the coil is pulled slowly",
+      "depends on the speed but the galvanometer is not sensitive enough",
+      "depends only on the change of flux and the resistance, not on how fast the change is made"
+    ],
+    "answer": 3,
+    "explanation": "$Q = \\int I\\,dt = \\frac{N\\,\\Delta\\Phi}{R}$, which does not contain the time taken."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electromagnetic Induction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A coil and resistors of total resistance 50 Ω are switched across a battery, and a data logger shows the current reaching 63% of its final value 4.0 ms after switching on. The inductance of the coil is",
+    "options": [
+      "0.32 H",
+      "$1.25 \\times 10^{4}$ H",
+      "0.20 H",
+      "$8.0 \\times 10^{-5}$ H"
+    ],
+    "answer": 2,
+    "explanation": "The time to reach 63% is the time constant $\\tau = \\frac{L}{R}$, so $L = 4.0 \\times 10^{-3} \\times 50 = 0.20$ H."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electromagnetic Induction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The decaying current $I$ in an inductor-resistor circuit is recorded every millisecond after the battery is removed. To get a straight line whose slope gives $\\frac{R}{L}$, the student should plot",
+    "options": [
+      "$I$ against $\\frac{1}{t}$",
+      "$I$ against $t$",
+      "$\\frac{1}{I}$ against $t$",
+      "$\\ln I$ against $t$"
+    ],
+    "answer": 3,
+    "explanation": "$I = I_0e^{-Rt/L}$, so $\\ln I = \\ln I_0 - \\frac{R}{L}t$, a straight line of slope $-\\frac{R}{L}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electromagnetic Induction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In an inductor-resistor circuit of total resistance 30 Ω, the current dies away from 2.0 A to 1.0 A in 6.93 ms after the supply is removed. The inductance is",
+    "options": [
+      "0.21 H",
+      "$3.3 \\times 10^{-4}$ H",
+      "0.15 H",
+      "0.30 H"
+    ],
+    "answer": 3,
+    "explanation": "The half-life is $\\tau\\ln 2$, so $\\tau = \\frac{6.93 \\times 10^{-3}}{0.693} = 10$ ms and $L = \\tau R = 0.010 \\times 30 = 0.30$ H."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electromagnetic Induction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "An aluminium ring placed over the iron core of a coil jumps up when an alternating supply to the coil is switched on, but an identical ring with a narrow cut across it does not jump. This shows that",
+    "options": [
+      "aluminium is attracted by magnets",
+      "the alternating field is zero inside the cut ring",
+      "a large induced current needs a closed conducting path",
+      "the cut ring is heavier"
+    ],
+    "answer": 2,
+    "explanation": "An emf is induced in both rings, but only the closed ring carries a current, and that current is repelled by the coil's changing field as Lenz's law predicts."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electromagnetic Induction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A small strong magnet takes 0.45 s to fall through a 1 m plastic tube but 3.2 s to fall through a copper tube of the same size. The extra time in the copper tube is due to",
+    "options": [
+      "friction with the copper wall",
+      "eddy currents induced in the copper that oppose the motion",
+      "air resistance being larger in copper",
+      "the magnet being attracted to copper as to iron"
+    ],
+    "answer": 1,
+    "explanation": "As the magnet falls, the changing flux induces eddy currents in the copper; by Lenz's law their field opposes the magnet's motion and slows it."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electromagnetic Induction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A metal plate swinging as a pendulum between the poles of a magnet stops after a few swings. When the plate is replaced by one of the same shape with deep slots cut in it, it swings for much longer. The slots",
+    "options": [
+      "make the plate heavier, so it keeps moving",
+      "break up the paths of eddy currents and so reduce the braking",
+      "increase the magnetic flux through the plate",
+      "make the plate attract the magnet more strongly"
+    ],
+    "answer": 1,
+    "explanation": "Slots cut across the plate interrupt the large loops in which eddy currents flow, so the currents and their braking force are much smaller."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electromagnetic Induction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The flux through a 50-turn coil rises steadily from zero to 0.020 Wb in 0.10 s, stays at 0.020 Wb for the next 0.10 s, and then falls steadily to zero in 0.050 s. The sizes of the induced emf in the three stages are",
+    "options": [
+      "0.2 V, 0 and 0.4 V",
+      "10 V, 0 and 20 V",
+      "10 V, 0 and 5 V",
+      "10 V, 10 V and 20 V"
+    ],
+    "answer": 1,
+    "explanation": "$\\varepsilon = N\\frac{\\Delta\\Phi}{\\Delta t}$: $50 \\times \\frac{0.020}{0.10} = 10$ V, then zero for no change, then $50 \\times \\frac{0.020}{0.050} = 20$ V."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electromagnetic Induction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A step-down transformer has a turns ratio of 1 : 2 (secondary to primary), but in an experiment the measured ratio of secondary to primary voltage is 0.46 when the load is joined. The most likely reason is",
+    "options": [
+      "leakage of flux and resistance of the windings",
+      "the transformer working on direct current",
+      "the core being laminated",
+      "the voltmeters reading peak instead of rms values"
+    ],
+    "answer": 0,
+    "explanation": "In a real transformer not all the primary flux links the secondary and the windings have resistance, so the output voltage under load is less than the turns ratio predicts."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electromagnetic Induction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In a transformer test, the primary takes 0.50 A at 230 V and the secondary gives 9.6 A at 11.0 V to a resistive load. The efficiency of the transformer is about",
+    "options": [
+      "96%",
+      "85%",
+      "108%",
+      "92%"
+    ],
+    "answer": 3,
+    "explanation": "Output $= 11.0 \\times 9.6 = 105.6$ W and input $= 230 \\times 0.50 = 115$ W, so efficiency $= \\frac{105.6}{115} \\approx 92\\%$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electromagnetic Induction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The mutual inductance of two flat coils with a common centre is measured as one coil is turned about a diameter. Which description fits the readings?",
+    "options": [
+      "The same at every angle",
+      "Largest when the planes are parallel and nearly zero when they are at right angles",
+      "Largest when the angle between the planes is 45 degrees",
+      "Zero when the planes are parallel and largest at right angles"
+    ],
+    "answer": 1,
+    "explanation": "The flux of one coil through the other depends on the cosine of the angle between their planes, so the linkage is largest when they are parallel and about zero when they are at right angles."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electromagnetic Induction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A metal rod 1.0 m long spins at 10 revolutions per second about one end in a plane at right angles to a uniform field of $5.0 \\times 10^{-5}$ T. The emf between its ends is about",
+    "options": [
+      "$5.0 \\times 10^{-4}$ V",
+      "$3.1 \\times 10^{-3}$ V",
+      "$2.5 \\times 10^{-4}$ V",
+      "$1.6 \\times 10^{-3}$ V"
+    ],
+    "answer": 3,
+    "explanation": "$\\varepsilon = \\frac{1}{2}B\\omega L^2 = \\frac{1}{2} \\times 5.0 \\times 10^{-5} \\times (2\\pi \\times 10) \\times 1.0^2 \\approx 1.6 \\times 10^{-3}$ V."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electromagnetic Induction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A horizontal rod 2.0 m long, lying east to west, falls at 10 m/s at a place where the horizontal component of Earth's field is $3.0 \\times 10^{-5}$ T. The emf across its ends is",
+    "options": [
+      "$6.0 \\times 10^{-4}$ V",
+      "$6.0 \\times 10^{-5}$ V",
+      "$1.5 \\times 10^{-4}$ V",
+      "zero"
+    ],
+    "answer": 0,
+    "explanation": "The rod cuts the horizontal field at right angles, so $\\varepsilon = B_HLv = 3.0 \\times 10^{-5} \\times 2.0 \\times 10 = 6.0 \\times 10^{-4}$ V."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electromagnetic Induction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A student records an induced emf as 0.0430 V. How many significant figures does this reading have?",
+    "options": [
+      "5",
+      "2",
+      "4",
+      "3"
+    ],
+    "answer": 3,
+    "explanation": "Leading zeros are not significant, while the final zero after the decimal digits is, so 4, 3 and 0 give three significant figures."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electromagnetic Induction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A coil spins at a steady rate in a uniform field, and a data logger shows a sine-shaped emf. If the rate of spinning is doubled, the graph shows",
+    "options": [
+      "twice the peak emf and the same frequency",
+      "the same peak emf and twice the frequency",
+      "four times the peak emf and twice the frequency",
+      "twice the peak emf and twice the frequency"
+    ],
+    "answer": 3,
+    "explanation": "$\\varepsilon = NBA\\omega\\sin\\omega t$, so doubling $\\omega$ doubles both the peak value and the frequency."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electromagnetic Induction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A small 12 V DC motor draws 10 A when its shaft is held still and 2.0 A when it runs freely at full speed. The back emf when it runs freely is",
+    "options": [
+      "8.0 V",
+      "9.6 V",
+      "2.4 V",
+      "14.4 V"
+    ],
+    "answer": 1,
+    "explanation": "Held still there is no back emf, so $R = \\frac{12}{10} = 1.2$ Ω; running, $\\varepsilon_b = 12 - 2.0 \\times 1.2 = 9.6$ V."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electromagnetic Induction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In a test, a transformer core made of one solid iron block becomes much hotter than an otherwise identical core made of thin insulated sheets. The difference is due to",
+    "options": [
+      "the resistance of the copper windings",
+      "eddy currents, which the insulated sheets reduce",
+      "hysteresis, which the sheets remove completely",
+      "flux leakage, which the solid block prevents"
+    ],
+    "answer": 1,
+    "explanation": "Thin insulated sheets break up the paths of eddy currents in the core, so much less energy is turned into heat."
+  },
+  {
+    "subject": "physics",
+    "topic": "Alternating Current",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "On an oscilloscope set at 2 V per division, a sine wave measures 6 divisions from its lowest point to its highest point. The rms value of the voltage is about",
+    "options": [
+      "8.5 V",
+      "4.2 V",
+      "2.1 V",
+      "6.0 V"
+    ],
+    "answer": 1,
+    "explanation": "Peak-to-peak $= 12$ V, so the peak is 6 V and $V_{rms} = \\frac{6}{\\sqrt{2}} \\approx 4.2$ V."
+  },
+  {
+    "subject": "physics",
+    "topic": "Alternating Current",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "On an oscilloscope with the time base set at 5 ms per division, one complete cycle of a wave spans 4 divisions. The frequency of the wave is",
+    "options": [
+      "0.05 Hz",
+      "200 Hz",
+      "50 Hz",
+      "20 Hz"
+    ],
+    "answer": 2,
+    "explanation": "$T = 4 \\times 5 = 20$ ms, so $f = \\frac{1}{0.020} = 50$ Hz."
+  },
+  {
+    "subject": "physics",
+    "topic": "Alternating Current",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The reactance of a coil of negligible resistance is measured at several frequencies, and the graph of reactance against frequency is a straight line through the origin of slope 1.26 Ω per hertz. The inductance of the coil is about",
+    "options": [
+      "7.9 H",
+      "0.40 H",
+      "0.20 H",
+      "1.26 H"
+    ],
+    "answer": 2,
+    "explanation": "$X_L = 2\\pi fL$, so slope $= 2\\pi L$ and $L = \\frac{1.26}{2\\pi} \\approx 0.20$ H."
+  },
+  {
+    "subject": "physics",
+    "topic": "Alternating Current",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The reactance $X_C$ of a capacitor is measured at several frequencies $f$. Which graph should be a straight line through the origin?",
+    "options": [
+      "$X_C$ against $f^2$",
+      "$X_C$ against $f$",
+      "$\\frac{1}{X_C}$ against $\\frac{1}{f}$",
+      "$X_C$ against $\\frac{1}{f}$"
+    ],
+    "answer": 3,
+    "explanation": "$X_C = \\frac{1}{2\\pi fC}$, which is proportional to $\\frac{1}{f}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Alternating Current",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A capacitor joined to a 10 V rms, 50 Hz supply takes a current of 0.10 A rms. Its capacitance is about",
+    "options": [
+      "320 μF",
+      "64 μF",
+      "32 μF",
+      "16 μF"
+    ],
+    "answer": 2,
+    "explanation": "$X_C = \\frac{10}{0.10} = 100$ Ω and $C = \\frac{1}{2\\pi \\times 50 \\times 100} \\approx 3.2 \\times 10^{-5}$ F."
+  },
+  {
+    "subject": "physics",
+    "topic": "Alternating Current",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In a series LCR circuit with a 0.10 H inductor, the current is measured as the supply frequency is varied, and it peaks at 500 Hz. The capacitance in the circuit is about",
+    "options": [
+      "0.10 μF",
+      "10 μF",
+      "3.2 μF",
+      "1.0 μF"
+    ],
+    "answer": 3,
+    "explanation": "$C = \\frac{1}{4\\pi^2f^2L} = \\frac{1}{4\\pi^2 \\times 500^2 \\times 0.10} \\approx 1.0 \\times 10^{-6}$ F."
+  },
+  {
+    "subject": "physics",
+    "topic": "Alternating Current",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A resonance curve for a series LCR circuit peaks at 1000 Hz, and the current falls to $\\frac{1}{\\sqrt{2}}$ of its peak at 980 Hz and at 1020 Hz. The quality factor of the circuit is",
+    "options": [
+      "0.04",
+      "40",
+      "50",
+      "25"
+    ],
+    "answer": 3,
+    "explanation": "$Q = \\frac{f_0}{\\Delta f} = \\frac{1000}{1020 - 980} = 25$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Alternating Current",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "With the same inductor, the resonant frequency $f_0$ of a series LCR circuit is found for several capacitors $C$. Which graph should be a straight line through the origin?",
+    "options": [
+      "$f_0$ against $\\frac{1}{C}$",
+      "$f_0$ against $C$",
+      "$\\frac{1}{f_0^2}$ against $C$",
+      "$f_0^2$ against $C$"
+    ],
+    "answer": 2,
+    "explanation": "$f_0 = \\frac{1}{2\\pi\\sqrt{LC}}$ gives $\\frac{1}{f_0^2} = 4\\pi^2LC$, which is proportional to $C$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Alternating Current",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For a series LCR circuit with a fixed inductor, a graph of $\\frac{1}{f_0^2}$ against capacitance, where $f_0$ is the resonant frequency, is a straight line through the origin with slope $0.395\\ \\mathrm{s^2\\,F^{-1}}$. The inductance is about",
+    "options": [
+      "2.5 mH",
+      "63 mH",
+      "10 mH",
+      "395 mH"
+    ],
+    "answer": 2,
+    "explanation": "Slope $= 4\\pi^2L$, so $L = \\frac{0.395}{39.5} \\approx 0.010$ H."
+  },
+  {
+    "subject": "physics",
+    "topic": "Alternating Current",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In a series circuit of a resistor and a pure inductor on an AC supply, an AC voltmeter reads 6.0 V across the resistor and 8.0 V across the inductor. When it is put across the supply, it should read",
+    "options": [
+      "10 V",
+      "2.0 V",
+      "14 V",
+      "7.0 V"
+    ],
+    "answer": 0,
+    "explanation": "The two voltages are $90^\\circ$ out of phase, so $V = \\sqrt{6.0^2 + 8.0^2} = 10$ V."
+  },
+  {
+    "subject": "physics",
+    "topic": "Alternating Current",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A resistor and a coil are in series on an AC supply. An AC voltmeter reads 40 V across the resistor, 50 V across the coil and 80 V across the supply. These readings show that the coil has resistance, and the voltage across that resistance is about",
+    "options": [
+      "40 V",
+      "10 V",
+      "0 V",
+      "29 V"
+    ],
+    "answer": 3,
+    "explanation": "With $V_r$ and $V_L$ for the coil: $80^2 = (40 + V_r)^2 + V_L^2$ and $50^2 = V_r^2 + V_L^2$; subtracting gives $3900 = 1600 + 80V_r$, so $V_r \\approx 28.8$ V."
+  },
+  {
+    "subject": "physics",
+    "topic": "Alternating Current",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In an AC circuit an rms voltmeter reads 220 V, an rms ammeter reads 2.0 A, and a dual-trace oscilloscope shows the current lagging the voltage by 60 degrees. The average power taken is",
+    "options": [
+      "110 W",
+      "440 W",
+      "381 W",
+      "220 W"
+    ],
+    "answer": 3,
+    "explanation": "$P = V_{rms}I_{rms}\\cos\\phi = 220 \\times 2.0 \\times 0.5 = 220$ W."
+  },
+  {
+    "subject": "physics",
+    "topic": "Alternating Current",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In a test on an AC motor, the voltmeter reads 230 V, the ammeter 5.0 A and the wattmeter 920 W. The power factor is",
+    "options": [
+      "0.92",
+      "0.80",
+      "1.25",
+      "0.60"
+    ],
+    "answer": 1,
+    "explanation": "Power factor $= \\frac{P}{VI} = \\frac{920}{230 \\times 5.0} = 0.80$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Alternating Current",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A moving-coil ammeter and a hot-wire ammeter are joined in series in a 50 Hz AC circuit. The moving-coil meter reads nearly zero while the hot-wire meter shows a clear reading. The reason is that",
+    "options": [
+      "the moving-coil meter is burnt out by AC",
+      "the moving-coil meter responds to the average current, which is zero over a cycle",
+      "the current flows only through the hot-wire meter",
+      "the hot-wire meter reads the peak value only"
+    ],
+    "answer": 1,
+    "explanation": "The coil's deflection follows the average current, which is zero for a full cycle, while the heating of the hot wire depends on the square of the current and gives the rms value."
+  },
+  {
+    "subject": "physics",
+    "topic": "Alternating Current",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A lamp is in series with a coil on an AC supply. When an iron rod is pushed into the coil, the lamp becomes dimmer. This is because",
+    "options": [
+      "the inductance and so the reactance of the coil increase",
+      "the resistance of the coil's copper increases",
+      "the frequency of the supply falls",
+      "the iron rod short-circuits the coil"
+    ],
+    "answer": 0,
+    "explanation": "Iron raises the inductance, so $X_L = 2\\pi fL$ rises, the impedance increases and the current falls."
+  },
+  {
+    "subject": "physics",
+    "topic": "Alternating Current",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The peak value of an alternating voltage is measured on an oscilloscope as 12.0 V. Its rms value, stated to a sensible number of significant figures, is",
+    "options": [
+      "8.485 V",
+      "8.49 V",
+      "8.5 V",
+      "16.97 V"
+    ],
+    "answer": 1,
+    "explanation": "$V_{rms} = \\frac{12.0}{\\sqrt{2}} = 8.485$ V; the data have three significant figures, so the result is 8.49 V."
+  },
+  {
+    "subject": "physics",
+    "topic": "Alternating Current",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In a series LCR circuit, the impedance is found at many frequencies. The graph has a lowest point of 25 Ω at 800 Hz. This shows that",
+    "options": [
+      "the capacitive reactance is zero at 800 Hz",
+      "the resistance of the circuit is 25 Ω and the resonant frequency is 800 Hz",
+      "the inductive reactance is 25 Ω at every frequency",
+      "the circuit has no resistance"
+    ],
+    "answer": 1,
+    "explanation": "At resonance the reactances cancel and the impedance is least and equal to the resistance alone."
+  },
+  {
+    "subject": "physics",
+    "topic": "Alternating Current",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A resistor of 100 Ω and a pure inductor are in series on a 50 Hz supply. A dual-trace oscilloscope shows that the current peak comes 1 division after the supply-voltage peak, and one full cycle spans 8 divisions. The inductance is about",
+    "options": [
+      "2.0 H",
+      "0.32 H",
+      "0.55 H",
+      "0.18 H"
+    ],
+    "answer": 1,
+    "explanation": "The lag is $\\frac{1}{8} \\times 360^\\circ = 45^\\circ$, so $X_L = R = 100$ Ω and $L = \\frac{100}{2\\pi \\times 50} \\approx 0.32$ H."
+  },
+  {
+    "subject": "physics",
+    "topic": "Alternating Current",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A pure inductor is joined to an AC supply, and the voltage across it and the current through it are shown on a dual-trace oscilloscope. Which observation is expected?",
+    "options": [
+      "Each current peak comes a quarter of a cycle after a voltage peak",
+      "The current and voltage peaks come together",
+      "Each current peak comes half a cycle after a voltage peak",
+      "Each current peak comes a quarter of a cycle before a voltage peak"
+    ],
+    "answer": 0,
+    "explanation": "In a pure inductor the current lags the voltage by $90^\\circ$, which is a quarter of a cycle."
+  },
+  {
+    "subject": "physics",
+    "topic": "Alternating Current",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A coil takes 2.0 A from a 12 V DC supply, but only 1.2 A rms from a 12 V rms, 50 Hz supply. Its inductance is about",
+    "options": [
+      "160 mH",
+      "19 mH",
+      "25 mH",
+      "32 mH"
+    ],
+    "answer": 2,
+    "explanation": "$R = \\frac{12}{2.0} = 6.0$ Ω and $Z = \\frac{12}{1.2} = 10$ Ω, so $X_L = \\sqrt{10^2 - 6^2} = 8.0$ Ω and $L = \\frac{8.0}{2\\pi \\times 50} \\approx 0.025$ H."
+  }
+]

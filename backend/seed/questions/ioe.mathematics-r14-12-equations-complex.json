@@ -1,0 +1,1442 @@
+[
+  {
+    "subject": "mathematics",
+    "topic": "Quadratic Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For the quadratic equation $ax^2 + bx + c = 0$ with $a \\ne 0$ and roots $\\alpha, \\beta$, which of the following statements is false?",
+    "options": [
+      "$\\alpha + \\beta = -\\frac{b}{a}$",
+      "$\\alpha\\beta = \\frac{c}{a}$",
+      "$\\alpha\\beta = -\\frac{c}{a}$",
+      "$(\\alpha - \\beta)^2 = \\frac{b^2 - 4ac}{a^2}$"
+    ],
+    "answer": 2,
+    "explanation": "Writing $ax^2 + bx + c = a(x - \\alpha)(x - \\beta)$ gives $\\alpha + \\beta = -\\frac{b}{a}$ and $\\alpha\\beta = +\\frac{c}{a}$, so the product is not $-\\frac{c}{a}$. Then $(\\alpha - \\beta)^2 = (\\alpha + \\beta)^2 - 4\\alpha\\beta = \\frac{b^2 - 4ac}{a^2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Quadratic Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For $ax^2 + bx + c = 0$ with real coefficients and $a \\ne 0$, which statement about its discriminant $D = b^2 - 4ac$ is true?",
+    "options": [
+      "If $D > 0$, the roots are always rational",
+      "If $D = 0$, the roots are equal in magnitude and opposite in sign",
+      "If $D < 0$, the roots are non-real complex conjugates",
+      "If $D < 0$, the roots are real and unequal"
+    ],
+    "answer": 2,
+    "explanation": "The roots are $\\frac{-b \\pm \\sqrt{D}}{2a}$; for $D < 0$ the square root is imaginary, giving the pair $p \\pm qi$. $D = 0$ gives equal roots, and $D > 0$ gives rational roots only when $D$ is a perfect square and the coefficients are rational."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Quadratic Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Consider the equation $x^2 - 6x + k = 0$. Which statement is true?",
+    "options": [
+      "Its roots are real for every $k > 9$",
+      "Its roots are equal when $k = -9$",
+      "Its roots are equal when $k = 36$",
+      "Its roots are equal when $k = 9$"
+    ],
+    "answer": 3,
+    "explanation": "Equal roots need $D = 36 - 4k = 0$, so $k = 9$. For $k > 9$ the discriminant is negative and the roots are not real."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Quadratic Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "One root of a quadratic whose coefficients are all rational is $2 + \\sqrt{3}$. Of these claims about its other root and the product of its roots, which holds?",
+    "options": [
+      "The product of its roots must be irrational",
+      "Its other root is $-2 - \\sqrt{3}$",
+      "Its other root is $2 - \\sqrt{3}$",
+      "Its other root is $-2 + \\sqrt{3}$"
+    ],
+    "answer": 2,
+    "explanation": "With rational coefficients, irrational roots of the form $p + \\sqrt{q}$ come with $p - \\sqrt{q}$, so the other root is $2 - \\sqrt{3}$. The product $(2 + \\sqrt{3})(2 - \\sqrt{3}) = 1$ is rational."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Quadratic Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Without solving $x^2 - 5x + 6 = 0$, a student lists symmetric functions of its roots $\\alpha, \\beta$. Which entry in the list is right?",
+    "options": [
+      "$\\alpha^2 + \\beta^2 = 37$",
+      "$\\alpha^2 + \\beta^2 = 13$",
+      "$\\frac{1}{\\alpha} + \\frac{1}{\\beta} = \\frac{6}{5}$",
+      "$\\alpha^2 + \\beta^2 = 25$"
+    ],
+    "answer": 1,
+    "explanation": "Here $\\alpha + \\beta = 5$ and $\\alpha\\beta = 6$, so $\\alpha^2 + \\beta^2 = 25 - 2(6) = 13$. Also $\\frac{1}{\\alpha} + \\frac{1}{\\beta} = \\frac{\\alpha + \\beta}{\\alpha\\beta} = \\frac{5}{6}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Quadratic Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In $x^2 + px + q = 0$ the numbers $p$ and $q$ are real and $q < 0$. Which statement is true?",
+    "options": [
+      "The roots are non-real",
+      "The roots are real and both negative",
+      "The roots may be equal",
+      "The roots are real and of opposite signs"
+    ],
+    "answer": 3,
+    "explanation": "The discriminant $p^2 - 4q$ is positive because $-4q > 0$, so the roots are real and distinct. Their product is $q < 0$, so one is positive and one is negative."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Quadratic Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Let $\\alpha$ and $\\beta$ be the roots of $3x^2 - 7x + 2 = 0$. Which statement is true?",
+    "options": [
+      "The equation whose roots are $\\frac{1}{\\alpha}$ and $\\frac{1}{\\beta}$ is $2x^2 - 7x + 3 = 0$",
+      "The equation whose roots are $\\frac{1}{\\alpha}$ and $\\frac{1}{\\beta}$ is $2x^2 + 7x + 3 = 0$",
+      "The equation whose roots are $\\frac{1}{\\alpha}$ and $\\frac{1}{\\beta}$ is $3x^2 - 2x + 7 = 0$",
+      "The equation whose roots are $\\frac{1}{\\alpha}$ and $\\frac{1}{\\beta}$ is $3x^2 + 7x + 2 = 0$"
+    ],
+    "answer": 0,
+    "explanation": "Replacing $x$ by $\\frac{1}{x}$ and multiplying by $x^2$ reverses the coefficients: $2x^2 - 7x + 3 = 0$. Its roots $3$ and $\\frac{1}{2}$ are the reciprocals of $\\frac{1}{3}$ and $2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Quadratic Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The equations $x^2 + ax + 1 = 0$ and $x^2 + x + a = 0$, with $a \\ne 1$, have exactly one common root. Which statement is true?",
+    "options": [
+      "The common root is $1$ and $a = -2$",
+      "The common root is $1$ and $a = 2$",
+      "The common root is $-1$ and $a = 2$",
+      "The common root is $0$ and $a = -1$"
+    ],
+    "answer": 0,
+    "explanation": "Subtracting the equations gives $(a - 1)x - (a - 1) = 0$, so $x = 1$ since $a \\ne 1$. Putting $x = 1$ in the second equation gives $2 + a = 0$, so $a = -2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Quadratic Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which statement about the roots of $x^2 + x + 1 = 0$ is true?",
+    "options": [
+      "They are $\\omega$ and $-\\omega$, where $\\omega$ is a cube root of unity",
+      "They are real and both negative",
+      "One root is real and the other is non-real",
+      "They are the two non-real cube roots of unity"
+    ],
+    "answer": 3,
+    "explanation": "The discriminant is $1 - 4 = -3 < 0$, so both roots are non-real. Since $x^3 - 1 = (x - 1)(x^2 + x + 1)$, they are $\\omega$ and $\\omega^2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Quadratic Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For real $x$, consider $f(x) = x^2 - 4x + 7$. Which statement is true?",
+    "options": [
+      "The least value of $f(x)$ is $7$",
+      "$f(x) = 0$ at $x = 2$",
+      "$f(x) > 0$ for every real $x$",
+      "$f(x)$ is negative between its two real roots"
+    ],
+    "answer": 2,
+    "explanation": "$f(x) = (x - 2)^2 + 3$, so its least value is $3$ at $x = 2$ and it is never zero or negative. Its discriminant $16 - 28$ is negative, so it has no real roots."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Quadratic Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For real $x$, consider $g(x) = -2x^2 + 8x - 3$. Which statement is true?",
+    "options": [
+      "Its greatest value is $-3$, reached at $x = 0$",
+      "Its greatest value is $5$, reached at $x = 2$",
+      "Its least value is $5$, reached at $x = 2$",
+      "Its greatest value is $5$, reached at $x = -2$"
+    ],
+    "answer": 1,
+    "explanation": "The leading coefficient is negative, so $g$ has a maximum at $x = -\\frac{8}{2(-2)} = 2$. There $g(2) = -8 + 16 - 3 = 5$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Quadratic Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The roots of $x^2 - kx + 27 = 0$ are real, and one of them is the square of the other. Which statement is true?",
+    "options": [
+      "The roots are $3$ and $9$, so $k = 27$",
+      "The roots are $3$ and $9$, so $k = 12$",
+      "The roots are $9$ and $81$, so $k = 90$",
+      "The roots are $3$ and $9$, so $k = -12$"
+    ],
+    "answer": 1,
+    "explanation": "If the roots are $\\alpha$ and $\\alpha^2$, their product $\\alpha^3 = 27$ gives the real value $\\alpha = 3$. The roots are $3$ and $9$, and $k$ is their sum, $12$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Quadratic Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Suppose $ax^2 + bx + c = 0$ ($a \\ne 0$) has two real non-zero roots that are negatives of each other. Which condition on the coefficients must hold?",
+    "options": [
+      "$b = c$",
+      "$b = 0$ and $c$ has the opposite sign to $a$",
+      "$c = 0$",
+      "$c = a$"
+    ],
+    "answer": 1,
+    "explanation": "Roots $\\pm r$ have sum $0 = -\\frac{b}{a}$, so $b = 0$, and product $-r^2 = \\frac{c}{a} < 0$. With $c = 0$ one root would be zero, and $c = a$ is the condition for reciprocal roots."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Quadratic Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Each root of $ax^2 + bx + c = 0$ ($a \\ne 0$, $c \\ne 0$) turns out to be one divided by the other root. Which relation among the coefficients follows?",
+    "options": [
+      "$b = a$",
+      "$b = 0$",
+      "$c = a$",
+      "$c = -a$"
+    ],
+    "answer": 2,
+    "explanation": "If the roots are $\\alpha$ and $\\frac{1}{\\alpha}$, their product is $1 = \\frac{c}{a}$, so $c = a$. The value of $b$ only fixes the sum of the roots."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Quadratic Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about the monic quadratic equation whose roots are $3 + 2i$ and $3 - 2i$ is true?",
+    "options": [
+      "It is $x^2 - 6x + 5 = 0$",
+      "It is $x^2 - 6x + 13 = 0$",
+      "It is $x^2 - 6x - 13 = 0$",
+      "It is $x^2 + 6x + 13 = 0$"
+    ],
+    "answer": 1,
+    "explanation": "The sum of the roots is $6$ and the product is $9 - 4i^2 = 9 + 4 = 13$. So the equation is $x^2 - 6x + 13 = 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Quadratic Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For $x^2 + px + q = 0$ with real $p$ and $q$, which condition is exactly the one for both roots to be real and positive?",
+    "options": [
+      "$p^2 \\ge 4q$, $p > 0$ and $q > 0$",
+      "$p^2 \\ge 4q$ and $q > 0$",
+      "$p < 0$ and $q > 0$",
+      "$p^2 \\ge 4q$, $p < 0$ and $q > 0$"
+    ],
+    "answer": 3,
+    "explanation": "Real roots need $p^2 - 4q \\ge 0$; both positive needs the sum $-p > 0$ and the product $q > 0$. Dropping any one part allows non-real roots or two negative roots."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Quadratic Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For $ax^2 + bx + c = 0$ with $a \\ne 0$, which statement about the formula for its roots is true?",
+    "options": [
+      "The roots are $\\frac{b \\pm \\sqrt{b^2 - 4ac}}{2a}$",
+      "The roots are $\\frac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}$",
+      "The roots are $-b \\pm \\frac{\\sqrt{b^2 - 4ac}}{2a}$",
+      "The roots are $\\frac{-b \\pm \\sqrt{b^2 - 4ac}}{a}$"
+    ],
+    "answer": 1,
+    "explanation": "Completing the square gives $\\left(x + \\frac{b}{2a}\\right)^2 = \\frac{b^2 - 4ac}{4a^2}$, so $x = \\frac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}$, with the whole numerator over $2a$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Quadratic Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "How far apart are the two roots $\\alpha, \\beta$ of $x^2 - 7x + 10 = 0$ on the number line? Which statement gives the gap correctly?",
+    "options": [
+      "$|\\alpha - \\beta| = 9$",
+      "$|\\alpha - \\beta| = 7$",
+      "$|\\alpha - \\beta| = 3$",
+      "$|\\alpha - \\beta| = \\sqrt{89}$"
+    ],
+    "answer": 2,
+    "explanation": "$(\\alpha - \\beta)^2 = (\\alpha + \\beta)^2 - 4\\alpha\\beta = 49 - 40 = 9$, so $|\\alpha - \\beta| = 3$. The roots are indeed $5$ and $2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Quadratic Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Doubling each root $\\alpha, \\beta$ of $x^2 - 3x + 1 = 0$ gives a new quadratic. Which statement about that new monic equation holds?",
+    "options": [
+      "The monic equation with roots $2\\alpha$ and $2\\beta$ is $x^2 - 3x + 4 = 0$",
+      "The monic equation with roots $2\\alpha$ and $2\\beta$ is $x^2 - 6x + 2 = 0$",
+      "The monic equation with roots $2\\alpha$ and $2\\beta$ is $x^2 - 6x + 1 = 0$",
+      "The monic equation with roots $2\\alpha$ and $2\\beta$ is $x^2 - 6x + 4 = 0$"
+    ],
+    "answer": 3,
+    "explanation": "The new sum is $2(\\alpha + \\beta) = 6$ and the new product is $4\\alpha\\beta = 4$. So the equation is $x^2 - 6x + 4 = 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Quadratic Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Consider $kx^2 + 4x + 1 = 0$ as a quadratic equation in $x$. Which statement is true?",
+    "options": [
+      "Its roots are real and distinct exactly when $k < 16$ and $k \\ne 0$",
+      "Its roots are real and distinct exactly when $k < \\frac{1}{4}$ and $k \\ne 0$",
+      "Its roots are real and distinct exactly when $k < 4$ and $k \\ne 0$",
+      "Its roots are real and distinct exactly when $k > 4$"
+    ],
+    "answer": 2,
+    "explanation": "Distinct real roots need $D = 16 - 4k > 0$, that is $k < 4$, and $k \\ne 0$ keeps the equation quadratic."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Quadratic Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Let $\\alpha$ and $\\beta$ be the roots of $2x^2 + 3x - 5 = 0$. Which statement is true?",
+    "options": [
+      "$\\alpha^3 + \\beta^3 = -\\frac{27}{8}$",
+      "$\\alpha^3 + \\beta^3 = -\\frac{125}{8}$",
+      "$\\alpha^3 + \\beta^3 = -\\frac{117}{8}$",
+      "$\\alpha^3 + \\beta^3 = \\frac{63}{8}$"
+    ],
+    "answer": 2,
+    "explanation": "With $s = -\\frac{3}{2}$ and $p = -\\frac{5}{2}$, $\\alpha^3 + \\beta^3 = s^3 - 3ps = -\\frac{27}{8} - \\frac{45}{4} = -\\frac{117}{8}$. Check: the roots are $1$ and $-\\frac{5}{2}$, and $1 - \\frac{125}{8} = -\\frac{117}{8}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Quadratic Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which statement about the equation $x^2 - 11x + 24 = 0$ is true?",
+    "options": [
+      "Its roots are $4$ and $6$",
+      "Its roots are $3$ and $8$",
+      "Its roots are $-3$ and $-8$",
+      "Its roots are $2$ and $12$"
+    ],
+    "answer": 1,
+    "explanation": "Two numbers with sum $11$ and product $24$ are $3$ and $8$, so $x^2 - 11x + 24 = (x - 3)(x - 8)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Quadratic Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Which statement about the real solutions of $x^2 - 3|x| + 2 = 0$ is true?",
+    "options": [
+      "None of them is negative",
+      "There are only two of them, $1$ and $2$",
+      "There are four of them, and their sum is $0$",
+      "There are four of them, and their product is $2$"
+    ],
+    "answer": 2,
+    "explanation": "Since $x^2 = |x|^2$, the equation is $(|x| - 1)(|x| - 2) = 0$, so $|x| = 1$ or $2$ and $x = \\pm1, \\pm2$. Their sum is $0$ and their product is $4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Quadratic Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about the roots of $x^2 + x - 1 = 0$ is true?",
+    "options": [
+      "The roots are rational",
+      "Both roots are positive",
+      "The positive root lies between $0$ and $1$",
+      "The product of the roots is $1$"
+    ],
+    "answer": 2,
+    "explanation": "The roots are $\\frac{-1 \\pm \\sqrt{5}}{2}$; the positive one is about $0.618$. The product is $-1$, so the roots have opposite signs, and $\\sqrt{5}$ makes them irrational."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Quadratic Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about the roots of $x^2 - 3x + 1 = 0$ is true?",
+    "options": [
+      "One root lies between $1$ and $2$",
+      "Both roots lie between $0$ and $1$",
+      "One root is negative",
+      "One root lies between $0$ and $1$ and the other between $2$ and $3$"
+    ],
+    "answer": 3,
+    "explanation": "With $f(x) = x^2 - 3x + 1$: $f(0) = 1$, $f(1) = -1$, $f(2) = -1$, $f(3) = 1$, so the sign changes on $(0, 1)$ and $(2, 3)$. The roots are $\\frac{3 \\pm \\sqrt{5}}{2} \\approx 0.38, 2.62$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Quadratic Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A monic quadratic equation has roots whose sum is $4$ and whose product is $-21$. Which statement is true?",
+    "options": [
+      "The equation is $x^2 - 4x + 21 = 0$ and its roots are $7$ and $3$",
+      "The equation is $x^2 - 4x - 21 = 0$ and its roots are $7$ and $-3$",
+      "The equation is $x^2 + 4x - 21 = 0$ and its roots are $-7$ and $3$",
+      "The equation is $x^2 - 4x - 21 = 0$ and its roots are $-7$ and $3$"
+    ],
+    "answer": 1,
+    "explanation": "The equation is $x^2 - (\\text{sum})x + \\text{product} = x^2 - 4x - 21 = 0$, which factors as $(x - 7)(x + 3) = 0$. The roots $7$ and $-3$ have sum $4$ and product $-21$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Quadratic Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Let $\\alpha$ and $\\beta$ be the roots of $x^2 + px + q = 0$. Which statement about the monic equation with roots $\\alpha^2$ and $\\beta^2$ is true?",
+    "options": [
+      "It is $x^2 - p^2x + q^2 = 0$",
+      "It is $x^2 + (p^2 - 2q)x + q^2 = 0$",
+      "It is $x^2 - (p^2 - 2q)x + 2q = 0$",
+      "It is $x^2 - (p^2 - 2q)x + q^2 = 0$"
+    ],
+    "answer": 3,
+    "explanation": "$\\alpha^2 + \\beta^2 = (\\alpha + \\beta)^2 - 2\\alpha\\beta = p^2 - 2q$ and $\\alpha^2\\beta^2 = q^2$. The equation is $x^2 - (p^2 - 2q)x + q^2 = 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Quadratic Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about the equation $x^2 - 2\\sqrt{2}\\,x + 2 = 0$ is true?",
+    "options": [
+      "Its roots are equal, each being $\\sqrt{2}$",
+      "It has no real roots",
+      "Its roots are $\\sqrt{2}$ and $-\\sqrt{2}$",
+      "Its roots are rational because its discriminant is $0$"
+    ],
+    "answer": 0,
+    "explanation": "$D = 8 - 8 = 0$ and the equation is $(x - \\sqrt{2})^2 = 0$, so both roots are $\\sqrt{2}$. A zero discriminant gives equal roots, but they are rational only if the coefficients are rational."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Quadratic Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student finds three distinct numbers, each satisfying $ax^2 + bx + c = 0$. Which conclusion about the coefficients follows?",
+    "options": [
+      "$a = 0$ only, so the equation is linear",
+      "$b^2 = 4ac$",
+      "$a + b + c = 0$",
+      "$a = b = c = 0$"
+    ],
+    "answer": 3,
+    "explanation": "A non-zero polynomial of degree at most $2$ has at most two roots. Three roots force it to be the zero polynomial, so every coefficient is $0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Quadratic Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "One root of the equation $x^2 + kx - 12 = 0$ is known to be $3$. Which statement about $k$ and the other root is true?",
+    "options": [
+      "$k = -1$ and the other root is $-4$",
+      "$k = -1$ and the other root is $4$",
+      "$k = 1$ and the other root is $4$",
+      "$k = 1$ and the other root is $-4$"
+    ],
+    "answer": 3,
+    "explanation": "Putting $x = 3$: $9 + 3k - 12 = 0$, so $k = 1$. The product of the roots is $-12$, so the other root is $-4$, and the sum $3 - 4 = -1 = -k$ agrees."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Polynomial Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Let $\\alpha, \\beta, \\gamma$ be the roots of $x^3 - 6x^2 + 11x - 6 = 0$. Which statement is true?",
+    "options": [
+      "$\\alpha + \\beta + \\gamma = -6$",
+      "$\\alpha\\beta + \\beta\\gamma + \\gamma\\alpha = -11$",
+      "$\\alpha\\beta\\gamma = -6$",
+      "$\\alpha\\beta + \\beta\\gamma + \\gamma\\alpha = 11$"
+    ],
+    "answer": 3,
+    "explanation": "For $x^3 + bx^2 + cx + d = 0$ the sum is $-b$, the pair sum is $c$ and the product is $-d$. Here they are $6$, $11$ and $6$ (the roots are $1, 2, 3$)."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Polynomial Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For the cubic equation $ax^3 + bx^2 + cx + d = 0$ ($a \\ne 0$), which of the following statements about its roots is false?",
+    "options": [
+      "The product of the roots is $\\frac{d}{a}$",
+      "The sum of the roots is $-\\frac{b}{a}$",
+      "The product of the roots is $-\\frac{d}{a}$",
+      "The sum of the products of the roots taken two at a time is $\\frac{c}{a}$"
+    ],
+    "answer": 0,
+    "explanation": "From $a(x - \\alpha)(x - \\beta)(x - \\gamma)$ the constant term is $-a\\alpha\\beta\\gamma = d$, so the product is $-\\frac{d}{a}$, not $\\frac{d}{a}$. The signs alternate: $-\\frac{b}{a}$, $+\\frac{c}{a}$, $-\\frac{d}{a}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Polynomial Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Let $p(x) = x^3 - 2x^2 - 5x + 6$. Which statement is true?",
+    "options": [
+      "$x + 1$ is a factor of $p(x)$",
+      "$x - 2$ is a factor of $p(x)$",
+      "$x + 3$ is a factor of $p(x)$",
+      "$x - 1$ is a factor of $p(x)$"
+    ],
+    "answer": 3,
+    "explanation": "By the factor theorem $x - a$ is a factor when $p(a) = 0$. Here $p(1) = 1 - 2 - 5 + 6 = 0$, while $p(-1) = 8$, $p(2) = -4$ and $p(-3) = -24$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Polynomial Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The polynomial $p(x) = 2x^3 + x^2 - 4x + 5$ is divided by $x + 2$. Which statement is true?",
+    "options": [
+      "The remainder is $1$",
+      "The remainder is $17$",
+      "The remainder is $5$",
+      "$x + 2$ is a factor of $p(x)$"
+    ],
+    "answer": 0,
+    "explanation": "By the remainder theorem the remainder is $p(-2) = -16 + 4 + 8 + 5 = 1$. The value $17$ is $p(2)$, which belongs to division by $x - 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Polynomial Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A cubic equation with real coefficients has $2 - i$ as a root. Which statement is true?",
+    "options": [
+      "$2 + i$ is also a root, and the third root is real",
+      "$2 + i$ need not be a root unless the coefficients are rational",
+      "$-2 + i$ is also a root, and the third root is real",
+      "The other two roots may both be non-real and different from $2 + i$"
+    ],
+    "answer": 0,
+    "explanation": "Non-real roots of a real polynomial come in conjugate pairs, so $2 + i$ is a root. That uses two of the three roots, and the third must be its own conjugate, hence real."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Polynomial Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A polynomial equation with real (not necessarily rational) coefficients has $1 + \\sqrt{2}$ as a root. Which statement is true?",
+    "options": [
+      "$-1 + \\sqrt{2}$ must also be a root",
+      "$1 + \\sqrt{2}$ must be a repeated root",
+      "$1 - \\sqrt{2}$ need not be a root",
+      "$1 - \\sqrt{2}$ must also be a root"
+    ],
+    "answer": 2,
+    "explanation": "Surd roots pair up only when the coefficients are rational. The equation $x - (1 + \\sqrt{2}) = 0$ has real coefficients and the single root $1 + \\sqrt{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Polynomial Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which statement about a cubic equation with real coefficients is true?",
+    "options": [
+      "It can have no real root at all",
+      "It always has three real roots",
+      "It always has at least one real root",
+      "It can have exactly two distinct real roots, both simple, and one non-real root"
+    ],
+    "answer": 2,
+    "explanation": "Non-real roots come in conjugate pairs, so among three roots at least one is real. The graph of a cubic also runs from $-\\infty$ to $+\\infty$ and must cross the x-axis."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Polynomial Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Let $\\alpha, \\beta, \\gamma$ be the roots of $x^3 - 4x^2 + x + 6 = 0$. Which statement is true?",
+    "options": [
+      "$\\alpha^2 + \\beta^2 + \\gamma^2 = 14$",
+      "$\\alpha^2 + \\beta^2 + \\gamma^2 = 16$",
+      "$\\alpha\\beta\\gamma = 6$",
+      "$\\alpha^2 + \\beta^2 + \\gamma^2 = 18$"
+    ],
+    "answer": 0,
+    "explanation": "$\\sum\\alpha^2 = (\\sum\\alpha)^2 - 2\\sum\\alpha\\beta = 16 - 2 = 14$, and $\\alpha\\beta\\gamma = -6$. Check: the roots are $-1, 2, 3$ and $1 + 4 + 9 = 14$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Polynomial Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The roots of $x^3 - 12x^2 + 39x - 28 = 0$ are in arithmetic progression. Which statement is true?",
+    "options": [
+      "The middle root is $4$ and the roots are $1, 4, 7$",
+      "The middle root is $-4$ and the roots are $-7, -4, -1$",
+      "The middle root is $6$, half of the sum of the roots",
+      "The roots are $1, 4, 7$, so their product is $-28$"
+    ],
+    "answer": 0,
+    "explanation": "Taking the roots as $a - d, a, a + d$, their sum $3a = 12$ gives $a = 4$. The product $4(16 - d^2) = 28$ gives $d = \\pm3$, so the roots are $1, 4, 7$ with product $28$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Polynomial Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about the equation $2x^3 + 3x^2 - 8x + 3 = 0$ follows from the rational root theorem?",
+    "options": [
+      "Any rational root is an integer that divides $3$",
+      "$\\frac{2}{3}$ is one of the possible rational roots",
+      "Any rational root is a divisor of $2$",
+      "Any rational root is one of $\\pm1, \\pm3, \\pm\\frac{1}{2}, \\pm\\frac{3}{2}$"
+    ],
+    "answer": 3,
+    "explanation": "A rational root $\\frac{p}{q}$ in lowest terms has $p$ dividing the constant $3$ and $q$ dividing the leading coefficient $2$. That gives $\\pm1, \\pm3, \\pm\\frac{1}{2}, \\pm\\frac{3}{2}$; indeed $x = 1$ is a root."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Polynomial Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The number $a$ is a root of multiplicity exactly $2$ of the polynomial $p(x)$. Which statement is true?",
+    "options": [
+      "$p(a) = 0$ but $p'(a) \\ne 0$",
+      "$p(a) = 0$ and $p''(a) = 0$",
+      "$p(a) = 0$ and $p'(a) = 0$",
+      "$p'(a) = 0$ and $p''(a) = 0$"
+    ],
+    "answer": 2,
+    "explanation": "Write $p(x) = (x - a)^2q(x)$ with $q(a) \\ne 0$. Then $p'(x) = 2(x - a)q(x) + (x - a)^2q'(x)$ vanishes at $a$, while $p''(a) = 2q(a) \\ne 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Polynomial Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The equation $x^3 - 3x + k = 0$ has a repeated root. Which statement is true?",
+    "options": [
+      "The repeated root is $0$, so $k = 0$",
+      "The repeated root is $1$ or $-1$, so $k = 2$ or $k = -2$",
+      "The repeated root is $1$ or $-1$, so $k = 3$ or $k = -3$",
+      "The repeated root must be $1$, so $k = 2$ only"
+    ],
+    "answer": 1,
+    "explanation": "A repeated root also satisfies $3x^2 - 3 = 0$, so it is $\\pm1$. Then $1 - 3 + k = 0$ gives $k = 2$ and $-1 + 3 + k = 0$ gives $k = -2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Polynomial Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Let $\\alpha, \\beta, \\gamma$ be the roots of $x^3 + 2x^2 - x + 5 = 0$. Which statement is true?",
+    "options": [
+      "The equation with roots $-\\alpha, -\\beta, -\\gamma$ is $x^3 - 2x^2 + x - 5 = 0$",
+      "The equation with roots $-\\alpha, -\\beta, -\\gamma$ is $x^3 - 2x^2 - x - 5 = 0$",
+      "The equation with roots $-\\alpha, -\\beta, -\\gamma$ is $x^3 + 2x^2 - x - 5 = 0$",
+      "The equation with roots $-\\alpha, -\\beta, -\\gamma$ is $5x^3 - x^2 + 2x + 1 = 0$"
+    ],
+    "answer": 1,
+    "explanation": "Replace $x$ by $-x$: $-x^3 + 2x^2 + x + 5 = 0$, and multiply by $-1$ to get $x^3 - 2x^2 - x - 5 = 0$. Only the $x^2$ and constant terms change sign."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Polynomial Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Consider the equation $x^4 - 3x^3 + 2x - 7 = 0$. Which statement about its roots is true?",
+    "options": [
+      "The sum of their products taken two at a time is $2$",
+      "The sum of their products taken two at a time is $0$",
+      "Their sum is $-3$",
+      "Their product is $7$"
+    ],
+    "answer": 1,
+    "explanation": "For a monic quartic $x^4 + bx^3 + cx^2 + dx + e$, the sum is $-b = 3$, the pair sum is $c = 0$ (no $x^2$ term) and the product is $e = -7$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Polynomial Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about the real roots of $x^5 + x^3 + x = 0$ is true?",
+    "options": [
+      "Its only real root is $0$",
+      "It has three real roots",
+      "It has no real root",
+      "It has five real roots"
+    ],
+    "answer": 0,
+    "explanation": "$x^5 + x^3 + x = x(x^4 + x^2 + 1)$ and $x^4 + x^2 + 1 \\ge 1$ for real $x$. So $x = 0$ is the only real root."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Polynomial Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Which statement about the real roots of $x^3 + 3x - 5 = 0$ is true?",
+    "options": [
+      "It has no real root, since all terms other than the constant are positive",
+      "It has three real roots",
+      "It has exactly one real root, lying between $1$ and $2$",
+      "It has exactly one real root, lying between $0$ and $1$"
+    ],
+    "answer": 2,
+    "explanation": "$f'(x) = 3x^2 + 3 > 0$, so $f(x) = x^3 + 3x - 5$ is increasing and crosses zero once. $f(1) = -1 < 0$ and $f(2) = 9 > 0$ place that root between $1$ and $2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Polynomial Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The polynomial $x^3 + kx^2 + 2x + 4$ has $x + 1$ as a factor. Which statement is true?",
+    "options": [
+      "$k = -1$, found from $p(-1) = 0$",
+      "$k = -7$, found from $p(1) = 0$",
+      "$k = 4$, found from the constant term",
+      "$k = 1$, found from $p(-1) = 0$"
+    ],
+    "answer": 0,
+    "explanation": "The factor $x + 1$ means $p(-1) = 0$: $-1 + k - 2 + 4 = k + 1 = 0$, so $k = -1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Polynomial Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about rational and real roots of the cubic $x^3 + x + 1 = 0$ holds?",
+    "options": [
+      "It has three real roots",
+      "$x = -1$ is a root",
+      "Its real root lies between $0$ and $1$",
+      "It has no rational root"
+    ],
+    "answer": 3,
+    "explanation": "The only possible rational roots are $\\pm1$, and $f(1) = 3$, $f(-1) = -1$, so neither works. Since $f$ is increasing, its single real root lies between $-1$ and $0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Polynomial Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Let $\\alpha, \\beta, \\gamma$ be the roots of $x^3 - 2x + 1 = 0$. Which statement is true?",
+    "options": [
+      "The equation with roots $\\alpha + 1, \\beta + 1, \\gamma + 1$ is $y^3 - 2y + 2 = 0$",
+      "The equation with roots $\\alpha + 1, \\beta + 1, \\gamma + 1$ is $y^3 - 3y^2 + 3y - 2 = 0$",
+      "The equation with roots $\\alpha + 1, \\beta + 1, \\gamma + 1$ is $y^3 - 3y^2 + y + 2 = 0$",
+      "The equation with roots $\\alpha + 1, \\beta + 1, \\gamma + 1$ is $y^3 + 3y^2 + y = 0$"
+    ],
+    "answer": 2,
+    "explanation": "With $y = x + 1$, substitute $x = y - 1$: $(y - 1)^3 - 2(y - 1) + 1 = y^3 - 3y^2 + y + 2$. Check: $x = 1$ is a root, and $y = 2$ gives $8 - 12 + 2 + 2 = 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Polynomial Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about the real roots of a polynomial equation of degree $4$ with real coefficients is true?",
+    "options": [
+      "Counted with multiplicity, it can have $0$, $2$ or $4$ real roots",
+      "It can have exactly three non-real roots",
+      "It always has two real and two non-real roots",
+      "It must have at least one real root"
+    ],
+    "answer": 0,
+    "explanation": "Non-real roots pair with their conjugates, so the number of non-real roots is even and so is the number of real ones. For example $x^4 + 1 = 0$ has no real root."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Polynomial Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about the roots of $x^4 + 3x^2 - 4 = 0$ is true?",
+    "options": [
+      "Its roots are $\\pm1$ and $\\pm4$",
+      "It has four real roots, $\\pm1$ and $\\pm2$",
+      "It has two real roots and two purely imaginary roots",
+      "It has no real root"
+    ],
+    "answer": 2,
+    "explanation": "As a quadratic in $x^2$ it factors as $(x^2 + 4)(x^2 - 1) = 0$. So $x = \\pm1$ or $x = \\pm2i$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Polynomial Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Let $\\alpha, \\beta, \\gamma$ be the roots of $2x^3 - 5x^2 + 4x - 3 = 0$. Which statement is true?",
+    "options": [
+      "$\\frac{1}{\\alpha} + \\frac{1}{\\beta} + \\frac{1}{\\gamma} = \\frac{3}{4}$",
+      "$\\frac{1}{\\alpha} + \\frac{1}{\\beta} + \\frac{1}{\\gamma} = \\frac{4}{3}$",
+      "$\\frac{1}{\\alpha} + \\frac{1}{\\beta} + \\frac{1}{\\gamma} = \\frac{5}{3}$",
+      "$\\frac{1}{\\alpha} + \\frac{1}{\\beta} + \\frac{1}{\\gamma} = -\\frac{4}{3}$"
+    ],
+    "answer": 1,
+    "explanation": "$\\frac{1}{\\alpha} + \\frac{1}{\\beta} + \\frac{1}{\\gamma} = \\frac{\\alpha\\beta + \\beta\\gamma + \\gamma\\alpha}{\\alpha\\beta\\gamma} = \\frac{4/2}{3/2} = \\frac{4}{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Polynomial Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which statement about roots, multiplicities and the graph of $p(x) = (x - 1)^2(x + 3)$ is true?",
+    "options": [
+      "Its roots are $1$, $-1$ and $-3$",
+      "$x = 1$ is a root of multiplicity $2$",
+      "Its graph crosses the x-axis at $x = 1$",
+      "$x = 3$ is a root"
+    ],
+    "answer": 1,
+    "explanation": "The factor $(x - 1)^2$ makes $1$ a double root, where the graph touches the axis without crossing. The roots are $1, 1, -3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Polynomial Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Dividing a polynomial $p(x)$ by $x - 1$ leaves $4$, and dividing it by $x - 3$ leaves $10$. Which statement about what is left over when $p(x)$ is divided by the product $(x - 1)(x - 3)$ holds?",
+    "options": [
+      "It is $14$",
+      "It is $3x + 1$",
+      "It is $x + 3$",
+      "It is $40$"
+    ],
+    "answer": 1,
+    "explanation": "The remainder has degree below $2$, so it is $ax + b$ with $p(1) = a + b = 4$ and $p(3) = 3a + b = 10$. Hence $a = 3$, $b = 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Polynomial Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about the roots of $x^4 - 5x^2 + 4 = 0$ is true?",
+    "options": [
+      "It has two real roots and two non-real roots",
+      "It has four real roots, $\\pm1$ and $\\pm2$",
+      "It has only two roots, $1$ and $4$",
+      "Its roots are $\\pm1$ and $\\pm4$"
+    ],
+    "answer": 1,
+    "explanation": "Putting $t = x^2$ gives $t^2 - 5t + 4 = 0$, so $t = 1$ or $4$. Then $x^2 = 1$ or $x^2 = 4$ give $x = \\pm1, \\pm2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Complex Numbers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which statement about powers of $i = \\sqrt{-1}$ is true for every integer $n$?",
+    "options": [
+      "$i^{4n + 3} = -i$",
+      "$i^{4n + 1} = -i$",
+      "$i^{4n + 2} = 1$",
+      "$i^{4n} = -1$"
+    ],
+    "answer": 0,
+    "explanation": "Since $i^4 = 1$, $i^{4n + r} = i^r$. So $i^{4n} = 1$, $i^{4n + 1} = i$, $i^{4n + 2} = -1$ and $i^{4n + 3} = -i$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Complex Numbers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Using principal square roots, a student multiplies $\\sqrt{-16}$ by $\\sqrt{-25}$. Which result is right?",
+    "options": [
+      "The product is $-20$",
+      "The product is $20$, because $\\sqrt{a}\\sqrt{b} = \\sqrt{ab}$",
+      "The product is $20i$",
+      "The product is $-20i$"
+    ],
+    "answer": 0,
+    "explanation": "$\\sqrt{-16} = 4i$ and $\\sqrt{-25} = 5i$, so the product is $20i^2 = -20$. The rule $\\sqrt{a}\\sqrt{b} = \\sqrt{ab}$ fails when both numbers are negative."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Complex Numbers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For $z = 3 - 4i$, which statement is true?",
+    "options": [
+      "$|z| = 5$ and $\\bar{z} = -3 + 4i$",
+      "$|z| = 5$ and $\\bar{z} = 3 + 4i$",
+      "$|z| = 25$ and $\\bar{z} = 3 + 4i$",
+      "$|z| = 5$ and $\\bar{z} = -3 - 4i$"
+    ],
+    "answer": 1,
+    "explanation": "$|z| = \\sqrt{3^2 + 4^2} = 5$, and the conjugate changes only the sign of the imaginary part, giving $3 + 4i$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Complex Numbers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For complex numbers $z_1$ and $z_2$, which of the following statements is false in general?",
+    "options": [
+      "$\\overline{z_1 + z_2} = \\bar{z}_1 + \\bar{z}_2$",
+      "$|z_1 + z_2| = |z_1| + |z_2|$",
+      "$|z_1z_2| = |z_1||z_2|$",
+      "$\\overline{z_1z_2} = \\bar{z}_1\\bar{z}_2$"
+    ],
+    "answer": 1,
+    "explanation": "Moduli multiply but do not add: for $z_1 = 1$ and $z_2 = -1$, $|z_1 + z_2| = 0$ while $|z_1| + |z_2| = 2$. Conjugation respects both sums and products."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Complex Numbers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For a complex number $z$, which of the following statements is false?",
+    "options": [
+      "$z + \\bar{z} = 2\\,\\mathrm{Re}(z)$",
+      "$z\\bar{z} = |z|^2$",
+      "$|\\bar{z}| = |z|$",
+      "$z - \\bar{z} = 2\\,\\mathrm{Re}(z)$"
+    ],
+    "answer": 3,
+    "explanation": "With $z = x + iy$, $z - \\bar{z} = 2iy = 2i\\,\\mathrm{Im}(z)$, not $2\\,\\mathrm{Re}(z)$. The others hold: $z\\bar{z} = x^2 + y^2$ and $z + \\bar{z} = 2x$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Complex Numbers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about the principal argument (in $(-\\pi, \\pi]$) of $z = -1 - i$ is true?",
+    "options": [
+      "It is $-\\frac{3\\pi}{4}$",
+      "It is $\\frac{5\\pi}{4}$",
+      "It is $-\\frac{\\pi}{4}$",
+      "It is $\\frac{\\pi}{4}$"
+    ],
+    "answer": 0,
+    "explanation": "$z$ lies in the third quadrant with reference angle $\\frac{\\pi}{4}$, so its argument is $-\\pi + \\frac{\\pi}{4} = -\\frac{3\\pi}{4}$. The angle $\\frac{5\\pi}{4}$ is the same direction but lies outside $(-\\pi, \\pi]$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Complex Numbers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about the polar form of $z = 1 + \\sqrt{3}\\,i$ is true?",
+    "options": [
+      "$z = 4\\left(\\cos\\frac{\\pi}{3} + i\\sin\\frac{\\pi}{3}\\right)$",
+      "$z = 2\\left(\\cos\\frac{2\\pi}{3} + i\\sin\\frac{2\\pi}{3}\\right)$",
+      "$z = 2\\left(\\cos\\frac{\\pi}{6} + i\\sin\\frac{\\pi}{6}\\right)$",
+      "$z = 2\\left(\\cos\\frac{\\pi}{3} + i\\sin\\frac{\\pi}{3}\\right)$"
+    ],
+    "answer": 3,
+    "explanation": "$|z| = \\sqrt{1 + 3} = 2$, and $\\cos\\theta = \\frac{1}{2}$, $\\sin\\theta = \\frac{\\sqrt{3}}{2}$ give $\\theta = \\frac{\\pi}{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Complex Numbers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For an integer $n$, which statement about $(\\cos\\theta + i\\sin\\theta)^n$ is true?",
+    "options": [
+      "It equals $\\cos n\\theta + i\\sin n\\theta$",
+      "It equals $n\\cos\\theta + in\\sin\\theta$",
+      "It equals $\\cos(\\theta^n) + i\\sin(\\theta^n)$",
+      "It equals $\\cos^n\\theta + i\\sin^n\\theta$"
+    ],
+    "answer": 0,
+    "explanation": "By De Moivre's theorem, raising a unit complex number to the power $n$ multiplies its argument by $n$: $(\\cos\\theta + i\\sin\\theta)^n = \\cos n\\theta + i\\sin n\\theta$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Complex Numbers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about the eighth power of the complex number $1 + i$ is true?",
+    "options": [
+      "It equals $16i$",
+      "It equals $-16$",
+      "It equals $256$",
+      "It equals $16$"
+    ],
+    "answer": 3,
+    "explanation": "$(1 + i)^2 = 2i$, so $(1 + i)^8 = (2i)^4 = 16i^4 = 16$. In polar form: $(\\sqrt{2})^8 = 16$ and $8 \\times \\frac{\\pi}{4} = 2\\pi$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Complex Numbers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Let $\\omega$ be a non-real cube root of unity. Which relation between $\\omega$, its powers and its conjugate holds?",
+    "options": [
+      "$1 + \\omega + \\omega^2 = 0$",
+      "$\\omega^2 = \\frac{1}{\\omega^2}$",
+      "$\\bar{\\omega} = -\\omega$",
+      "$\\omega + \\omega^2 = 1$"
+    ],
+    "answer": 0,
+    "explanation": "$\\omega$ is a root of $x^2 + x + 1 = 0$, so $1 + \\omega + \\omega^2 = 0$ and $\\omega + \\omega^2 = -1$. Also $\\bar{\\omega} = \\omega^2$ and $\\frac{1}{\\omega^2} = \\omega$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Complex Numbers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $\\omega \\ne 1$ satisfies $\\omega^3 = 1$, which statement about $(3 + 3\\omega + 5\\omega^2)^2$ holds?",
+    "options": [
+      "It equals $4$",
+      "It equals $-4\\omega$",
+      "It equals $4\\omega^2$",
+      "It equals $4\\omega$"
+    ],
+    "answer": 3,
+    "explanation": "Since $3 + 3\\omega + 3\\omega^2 = 0$, the bracket is $2\\omega^2$. Squaring gives $4\\omega^4 = 4\\omega$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Complex Numbers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Which statement about the square roots of $-8 - 6i$ is true?",
+    "options": [
+      "They are $\\pm(1 - 3i)$",
+      "They are $\\pm(1 + 3i)$",
+      "They are $\\pm(3 - i)$",
+      "They are $\\pm(3 + i)$"
+    ],
+    "answer": 0,
+    "explanation": "$(1 - 3i)^2 = 1 - 9 - 6i = -8 - 6i$. By contrast $(1 + 3i)^2 = -8 + 6i$ and $(3 - i)^2 = 8 - 6i$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Complex Numbers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For $z = \\frac{3 + 4i}{1 - i}$, which statement is true?",
+    "options": [
+      "$|z| = \\frac{5}{2}$",
+      "$|z| = \\frac{5}{\\sqrt{2}}$",
+      "$|z| = \\frac{7}{\\sqrt{2}}$",
+      "$|z| = 5\\sqrt{2}$"
+    ],
+    "answer": 1,
+    "explanation": "The modulus of a quotient is the quotient of the moduli: $\\frac{|3 + 4i|}{|1 - i|} = \\frac{5}{\\sqrt{2}}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Complex Numbers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Let $z = x + iy$ with $x, y$ real, and suppose $z^2$ is non-zero and purely imaginary. Which statement is true?",
+    "options": [
+      "$x^2 = y^2$ and $xy \\ne 0$",
+      "$x^2 + y^2 = 0$",
+      "$y = 0$",
+      "$x = 0$"
+    ],
+    "answer": 0,
+    "explanation": "$z^2 = (x^2 - y^2) + 2ixy$. It is purely imaginary and non-zero exactly when $x^2 - y^2 = 0$ and $xy \\ne 0$, for example $z = 1 + i$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Complex Numbers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which statement about the set of points $z$ in the Argand plane with $|z - 2i| = 3$ is true?",
+    "options": [
+      "It is a circle with centre $(0, 2)$ and radius $3$",
+      "It is a circle with centre $(2, 0)$ and radius $3$",
+      "It is a circle with centre $(0, 2)$ and radius $9$",
+      "It is a circle with centre $(0, -2)$ and radius $3$"
+    ],
+    "answer": 0,
+    "explanation": "$|z - z_0| = r$ is the circle of radius $r$ about $z_0$. Here $z_0 = 2i$ is the point $(0, 2)$ and $r = 3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Complex Numbers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Which statement about the set of points $z$ with $|z - 1| = |z + i|$ is true?",
+    "options": [
+      "It is a circle through $1$ and $-i$",
+      "It is the straight line $y = x$",
+      "It is the straight line $y = -x$",
+      "It is the single point midway between $1$ and $-i$"
+    ],
+    "answer": 2,
+    "explanation": "The points are equidistant from $(1, 0)$ and $(0, -1)$. Squaring, $(x - 1)^2 + y^2 = x^2 + (y + 1)^2$ simplifies to $-2x = 2y$, the line $y = -x$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Complex Numbers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For non-zero complex numbers $z_1$ and $z_2$, which statement about $|z_1 + z_2|$ is true?",
+    "options": [
+      "$|z_1 + z_2| \\ge |z_1| + |z_2|$ always",
+      "$|z_1 + z_2| \\le |z_1| + |z_2|$, with equality when $z_2$ is a positive real multiple of $z_1$",
+      "$|z_1 + z_2| = |z_1| + |z_2|$ whenever both have positive real parts",
+      "$|z_1 + z_2| \\le |z_1| + |z_2|$, with equality whenever $|z_1| = |z_2|$"
+    ],
+    "answer": 1,
+    "explanation": "The triangle inequality gives $|z_1 + z_2| \\le |z_1| + |z_2|$, with equality only when the two numbers point the same way. For $1$ and $i$ the moduli are equal but $|1 + i| = \\sqrt{2} < 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Complex Numbers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For non-zero complex numbers $z_1$ and $z_2$, which of the following statements is false?",
+    "options": [
+      "$\\arg(z_1z_2) = \\arg z_1 \\cdot \\arg z_2$",
+      "$|z_1z_2| = |z_1|\\,|z_2|$",
+      "$\\arg(z_1z_2) = \\arg z_1 + \\arg z_2$, up to a multiple of $2\\pi$",
+      "$\\arg\\left(\\frac{z_1}{z_2}\\right) = \\arg z_1 - \\arg z_2$, up to a multiple of $2\\pi$"
+    ],
+    "answer": 0,
+    "explanation": "When complex numbers are multiplied their moduli multiply and their arguments add. The arguments do not multiply."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Complex Numbers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which statement about the effect of multiplying a non-zero complex number $z$ by $i$ is true?",
+    "options": [
+      "It reflects $z$ in the real axis",
+      "It rotates $z$ clockwise through $90^\\circ$ about the origin",
+      "It rotates $z$ through $180^\\circ$ about the origin",
+      "It rotates $z$ anticlockwise through $90^\\circ$ about the origin, keeping $|z|$ the same"
+    ],
+    "answer": 3,
+    "explanation": "$i = \\cos\\frac{\\pi}{2} + i\\sin\\frac{\\pi}{2}$ has modulus $1$ and argument $\\frac{\\pi}{2}$, so multiplying by it adds $90^\\circ$ to the argument. For example $i \\cdot 1 = i$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Complex Numbers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The real numbers $x$ and $y$ satisfy $(x + y) + i(x - y) = 5 + i$. Which statement is true?",
+    "options": [
+      "$x = 5$ and $y = 1$",
+      "$x = 2$ and $y = 3$",
+      "$x = 3$ and $y = 2$",
+      "$x = 1$ and $y = 5$"
+    ],
+    "answer": 2,
+    "explanation": "Equating real and imaginary parts: $x + y = 5$ and $x - y = 1$. Adding gives $x = 3$, then $y = 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Complex Numbers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Using $e^{i\\theta} = \\cos\\theta + i\\sin\\theta$, which statement is true?",
+    "options": [
+      "$e^{i\\pi} = 1$",
+      "$e^{i\\pi/2} = -1$",
+      "$e^{i\\pi} + 1 = 0$",
+      "$e^{2\\pi i} = -1$"
+    ],
+    "answer": 2,
+    "explanation": "$e^{i\\pi} = \\cos\\pi + i\\sin\\pi = -1$, so $e^{i\\pi} + 1 = 0$. Also $e^{i\\pi/2} = i$ and $e^{2\\pi i} = 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Complex Numbers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which statement about the reciprocal (multiplicative inverse) of the complex number $z = 2 + i$ is true?",
+    "options": [
+      "$\\frac{1}{z} = 2 - i$",
+      "$\\frac{1}{z} = \\frac{2 + i}{5}$",
+      "$\\frac{1}{z} = \\frac{2 - i}{5}$",
+      "$\\frac{1}{z} = \\frac{2 - i}{3}$"
+    ],
+    "answer": 2,
+    "explanation": "$\\frac{1}{z} = \\frac{\\bar{z}}{z\\bar{z}} = \\frac{2 - i}{4 + 1} = \\frac{2 - i}{5}$. The denominator is $2^2 + 1^2$, not $2^2 - 1^2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Complex Numbers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Suppose $\\omega^3 = 1$ but $\\omega \\ne 1$. For a positive integer $n$, which statement describes $1 + \\omega^n + \\omega^{2n}$?",
+    "options": [
+      "It is $3$ when $n$ is a multiple of $3$, and $0$ otherwise",
+      "It is $0$ for every positive integer $n$",
+      "It is $1$ for every odd $n$",
+      "It is $3$ for every even $n$"
+    ],
+    "answer": 0,
+    "explanation": "If $3 \\mid n$, every term is $1$ and the sum is $3$. Otherwise $\\omega^n$ is $\\omega$ or $\\omega^2$, and the sum is $1 + \\omega + \\omega^2 = 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Complex Numbers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For an integer $n \\ge 2$, which statement about the $n$ complex $n$th roots of unity is true?",
+    "options": [
+      "Their sum is $1$",
+      "Their product is $1$ for every $n$",
+      "Their sum is $0$",
+      "They are all real when $n$ is even"
+    ],
+    "answer": 2,
+    "explanation": "They are the roots of $z^n - 1 = 0$, which has no $z^{n-1}$ term, so their sum is $0$. Their product is $(-1)^{n+1}$, and for $n = 4$ the roots $\\pm i$ are not real."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Complex Numbers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about the solutions of $z^4 = 16$ in the complex numbers is true?",
+    "options": [
+      "They are $2$, $2i$, $-2$ and $-2i$ together with $\\pm2\\sqrt{2}$",
+      "They are only $2$ and $-2$",
+      "They are $\\pm2$ and $\\pm2i$, the corners of a square",
+      "They are $\\pm4$ and $\\pm4i$"
+    ],
+    "answer": 2,
+    "explanation": "$z^4 - 16 = (z^2 - 4)(z^2 + 4)$, so $z = \\pm2$ or $\\pm2i$. These four equally spaced points on $|z| = 2$ form a square; a degree-4 equation has exactly four roots."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Complex Numbers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For a non-zero complex number $z$, which statement is true?",
+    "options": [
+      "$z$ is purely imaginary exactly when $\\bar{z} = -z$",
+      "$z$ is real exactly when $\\bar{z} = -z$",
+      "$z$ is purely imaginary exactly when $\\bar{z} = z$",
+      "$|\\bar{z}| = |z|$ holds only when $z$ is real"
+    ],
+    "answer": 0,
+    "explanation": "With $z = x + iy$, $\\bar{z} = -z$ means $x - iy = -x - iy$, so $x = 0$. The condition $\\bar{z} = z$ gives $y = 0$ instead, and $|\\bar{z}| = |z|$ holds for every $z$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Complex Numbers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The complex number $z$ satisfies $|z| = 1$. Which statement is true?",
+    "options": [
+      "$\\frac{1}{z} = -z$",
+      "$\\frac{1}{z} = \\bar{z}$",
+      "$z = \\bar{z}$",
+      "$\\frac{1}{z} = z$"
+    ],
+    "answer": 1,
+    "explanation": "$z\\bar{z} = |z|^2 = 1$, so $\\frac{1}{z} = \\bar{z}$. For $z = i$, $\\frac{1}{i} = -i = \\bar{z}$, which rules out the other relations."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Complex Numbers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about the sum $i + i^2 + i^3 + \\dots + i^{10}$ is true?",
+    "options": [
+      "It equals $0$",
+      "It equals $1 + i$",
+      "It equals $-1 - i$",
+      "It equals $-1 + i$"
+    ],
+    "answer": 3,
+    "explanation": "Each block of four consecutive powers adds to $i - 1 - i + 1 = 0$, so the first eight terms vanish. What remains is $i^9 + i^{10} = i - 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Complex Numbers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For a real $\\theta$ that is not a multiple of $2\\pi$, let $w = \\frac{1}{1 - \\cos\\theta - i\\sin\\theta}$. Which statement is true?",
+    "options": [
+      "The real part of $w$ is $\\frac{1}{2}$",
+      "The real part of $w$ is $0$",
+      "The imaginary part of $w$ is always $0$",
+      "The real part of $w$ is $\\frac{1}{1 - \\cos\\theta}$"
+    ],
+    "answer": 0,
+    "explanation": "Multiplying by the conjugate, $w = \\frac{(1 - \\cos\\theta) + i\\sin\\theta}{(1 - \\cos\\theta)^2 + \\sin^2\\theta} = \\frac{(1 - \\cos\\theta) + i\\sin\\theta}{2(1 - \\cos\\theta)}$. The real part is $\\frac{1}{2}$ and the imaginary part is $\\frac{\\sin\\theta}{2(1 - \\cos\\theta)}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Complex Numbers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which of the following statements about ordering complex numbers is true?",
+    "options": [
+      "$z_1 > z_2$ whenever $|z_1| > |z_2|$",
+      "$3 + 2i > 2 + 3i$, because its real part is larger",
+      "$i > 0$, because $i$ lies above the real axis",
+      "Complex numbers can be tested for equality, but no ordering $<$ of them agrees with the usual rules for inequalities"
+    ],
+    "answer": 3,
+    "explanation": "If $i > 0$ then $i \\cdot i = -1 > 0$, and if $i < 0$ then $(-i)(-i) = -1 > 0$; both contradict the rules. Comparing moduli compares real numbers, not the complex numbers themselves."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Complex Numbers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For $z_1 = 1 + 2i$ and $z_2 = 4 - 2i$, which statement about the distance between them in the Argand plane is true?",
+    "options": [
+      "It is $|z_2| - |z_1|$",
+      "It is $5$",
+      "It is $7$",
+      "It is $25$"
+    ],
+    "answer": 1,
+    "explanation": "The distance is $|z_2 - z_1| = |3 - 4i| = \\sqrt{9 + 16} = 5$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Complex Numbers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Which statement about the set of points $z$ with $\\arg\\left(\\frac{z - 1}{z + 1}\\right) = \\frac{\\pi}{2}$ is true?",
+    "options": [
+      "It is the whole circle $|z| = 1$",
+      "It is the part of the circle $|z| = 1$ above the real axis",
+      "It is the part of the circle $|z| = 1$ below the real axis",
+      "It is the imaginary axis"
+    ],
+    "answer": 1,
+    "explanation": "The segment from $-1$ to $1$ subtends a right angle at $z$, so $z$ lies on the circle with that diameter, $|z| = 1$. The sign of the angle picks the upper half: at $z = i$, $\\frac{i - 1}{i + 1} = i$, whose argument is $\\frac{\\pi}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Complex Numbers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Let $z = \\cos\\theta + i\\sin\\theta$. Which statement is true?",
+    "options": [
+      "$z^2 = \\cos^2\\theta + i\\sin^2\\theta$",
+      "$z + \\frac{1}{z} = 2i\\sin\\theta$",
+      "$z - \\frac{1}{z} = 2\\sin\\theta$",
+      "$z + \\frac{1}{z} = 2\\cos\\theta$"
+    ],
+    "answer": 3,
+    "explanation": "$\\frac{1}{z} = \\cos\\theta - i\\sin\\theta$, so $z + \\frac{1}{z} = 2\\cos\\theta$ and $z - \\frac{1}{z} = 2i\\sin\\theta$. By De Moivre, $z^2 = \\cos2\\theta + i\\sin2\\theta$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Complex Numbers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which statement about negative powers of $i$ is true?",
+    "options": [
+      "$i^{-2} = 1$",
+      "$\\frac{1}{i} = i$",
+      "$i^{-3} = -i$",
+      "$\\frac{1}{i} = -i$"
+    ],
+    "answer": 3,
+    "explanation": "$\\frac{1}{i} = \\frac{i}{i^2} = -i$. Then $i^{-2} = (-i)^2 = -1$ and $i^{-3} = (-i)^3 = i$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Complex Numbers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The non-real numbers $\\alpha$ and $\\beta$ are the roots of a quadratic equation with real coefficients. Which statement is true?",
+    "options": [
+      "$\\alpha + \\beta$ is purely imaginary",
+      "$\\beta = \\bar{\\alpha}$, so $\\alpha\\beta = |\\alpha|^2 > 0$",
+      "$\\alpha\\beta$ can be negative",
+      "$\\beta = -\\alpha$ always"
+    ],
+    "answer": 1,
+    "explanation": "Non-real roots of a real quadratic are conjugates $p \\pm qi$. Their sum $2p$ is real and their product $p^2 + q^2$ is positive."
+  }
+]

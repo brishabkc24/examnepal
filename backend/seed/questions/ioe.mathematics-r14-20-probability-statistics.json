@@ -1,0 +1,1442 @@
+[
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For two events $A$ and $B$ with $P(A) > 0$ and $P(B) > 0$, exactly one of the following statements is true. Which one?",
+    "options": [
+      "If $A$ and $B$ are mutually exclusive, they cannot be independent",
+      "If $A$ and $B$ are independent, they must be mutually exclusive",
+      "If $A$ and $B$ are independent, then $P(A \\cup B) = P(A) + P(B)$",
+      "If $A$ and $B$ are mutually exclusive, they must be independent"
+    ],
+    "answer": 0,
+    "explanation": "Mutually exclusive means $P(A \\cap B) = 0$, but independence needs $P(A \\cap B) = P(A)P(B) > 0$. Both cannot hold, so such events are never independent."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which one of these statements about an event $A$ and its complement $A'$ is true?",
+    "options": [
+      "$P(A') = P(A) - 1$ for every event $A$",
+      "$P(A \\cup A') = P(A) \\cdot P(A')$",
+      "$P(A') = 1 - P(A)$ and $P(A \\cap A') = 0$",
+      "$A$ and $A'$ are independent whenever $0 < P(A) < 1$"
+    ],
+    "answer": 2,
+    "explanation": "$A$ and $A'$ are mutually exclusive and exhaustive, so $P(A) + P(A') = 1$ and $P(A \\cap A') = 0$. They are not independent, since $P(A)P(A') > 0$ when $0 < P(A) < 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Events $A$ and $B$ satisfy $B \\subseteq A$, with $P(B) > 0$. Which one of these statements is true?",
+    "options": [
+      "$P(A \\mid B) = P(A)$",
+      "$P(B \\mid A) = 1$",
+      "$P(A \\mid B) = 1$",
+      "$P(A \\mid B) = \\frac{P(B)}{P(A)}$"
+    ],
+    "answer": 2,
+    "explanation": "Since $B \\subseteq A$, $A \\cap B = B$, so $P(A \\mid B) = \\frac{P(B)}{P(B)} = 1$: whenever $B$ happens, $A$ happens. In the other direction $P(B \\mid A) = \\frac{P(B)}{P(A)}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For any two events $A$ and $B$ of a random experiment, which one of the following is always true?",
+    "options": [
+      "$P(A \\cup B) \\le P(A) + P(B)$",
+      "$P(A \\cup B) \\ge P(A) + P(B)$",
+      "$P(A \\cap B) \\ge P(A) + P(B)$",
+      "$P(A \\cup B) = P(A) + P(B)$"
+    ],
+    "answer": 0,
+    "explanation": "$P(A \\cup B) = P(A) + P(B) - P(A \\cap B)$ and $P(A \\cap B) \\ge 0$, so the union never exceeds $P(A) + P(B)$. Equality needs $P(A \\cap B) = 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "$A$ and $B$ are independent events. Which one of these statements must then be true?",
+    "options": [
+      "$P(A' \\cap B') = 1 - P(A)\\,P(B)$ always",
+      "$P(A \\cap B') = P(A)\\,P(B)$ always",
+      "$A$ and $B'$ are mutually exclusive",
+      "$A'$ and $B'$ are also independent"
+    ],
+    "answer": 3,
+    "explanation": "$P(A' \\cap B') = 1 - P(A \\cup B) = 1 - P(A) - P(B) + P(A)P(B) = (1 - P(A))(1 - P(B)) = P(A')P(B')$, so the complements are independent too."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A fair die is rolled twice. Which one of these statements about the sum of the two numbers is true?",
+    "options": [
+      "A sum of $2$ and a sum of $7$ are equally likely",
+      "The probability that the sum is $12$ is $\\frac{1}{11}$, since there are eleven possible sums",
+      "The probability of getting a double is $\\frac{1}{36}$",
+      "The probability that the sum is $7$ is $\\frac{1}{6}$"
+    ],
+    "answer": 3,
+    "explanation": "Of the $36$ equally likely ordered pairs, six give a sum of $7$: $(1,6), (2,5), \\dots, (6,1)$. So the probability is $\\frac{6}{36} = \\frac{1}{6}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A fair coin is tossed three times. Exactly one of these statements is correct. Which one?",
+    "options": [
+      "The probability that all three tosses show the same face is $\\frac{1}{8}$",
+      "The probability of exactly two heads is $\\frac{1}{4}$",
+      "The probability of at least one head is $\\frac{7}{8}$",
+      "The probability of exactly one head is $\\frac{1}{4}$, since $0, 1, 2$ or $3$ heads can occur"
+    ],
+    "answer": 2,
+    "explanation": "Only $TTT$ has no head, so $P(\\text{at least one head}) = 1 - \\frac{1}{8} = \\frac{7}{8}$. Exactly two heads has probability $\\frac{3}{8}$ and all alike has $\\frac{2}{8}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "One card is drawn at random from a well-shuffled pack of $52$ cards. Which one of these statements is true?",
+    "options": [
+      "The probability that it is a king or a heart is $\\frac{4}{13}$",
+      "The probability that it is a king or a heart is $\\frac{17}{52}$",
+      "The probability that it is not a spade is $\\frac{1}{4}$",
+      "The probability that it is a red king is $\\frac{1}{13}$"
+    ],
+    "answer": 0,
+    "explanation": "There are $4$ kings and $13$ hearts with one card, the king of hearts, counted in both: $\\frac{4 + 13 - 1}{52} = \\frac{16}{52} = \\frac{4}{13}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The odds in favour of an event $E$ are $3 : 5$. Which one of the following statements is true?",
+    "options": [
+      "$P(E) = \\frac{3}{5}$",
+      "$P(E') = \\frac{3}{8}$",
+      "$P(E) = \\frac{3}{8}$",
+      "The odds against $E$ are $5 : 8$"
+    ],
+    "answer": 2,
+    "explanation": "Odds in favour $3 : 5$ mean $3$ favourable cases for every $5$ unfavourable, out of $3 + 5 = 8$. So $P(E) = \\frac{3}{8}$, $P(E') = \\frac{5}{8}$ and the odds against are $5 : 3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which one of these is a correct statement of Bayes' theorem for events $A$ and $B$ with non-zero probabilities?",
+    "options": [
+      "$P(A \\mid B) = P(B \\mid A) + P(A) - P(B)$",
+      "$P(A \\mid B) = \\frac{P(B \\mid A)\\,P(A)}{P(B)}$",
+      "$P(A \\mid B) = P(B \\mid A)$",
+      "$P(A \\mid B) = \\frac{P(B \\mid A)\\,P(B)}{P(A)}$"
+    ],
+    "answer": 1,
+    "explanation": "$P(A \\cap B) = P(B \\mid A)P(A)$, and dividing by $P(B)$ gives $P(A \\mid B) = \\frac{P(B \\mid A)P(A)}{P(B)}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Events $B_1$ and $B_2$ are mutually exclusive and exhaustive, each with non-zero probability. For any event $A$, which statement is true?",
+    "options": [
+      "$P(A) = P(A \\mid B_1)\\,P(A \\mid B_2)$",
+      "$P(A) = P(B_1 \\mid A)P(B_1) + P(B_2 \\mid A)P(B_2)$",
+      "$P(A) = P(A \\mid B_1)P(B_1) + P(A \\mid B_2)P(B_2)$",
+      "$P(A) = P(A \\mid B_1) + P(A \\mid B_2)$"
+    ],
+    "answer": 2,
+    "explanation": "$A$ splits into the disjoint parts $A \\cap B_1$ and $A \\cap B_2$, and $P(A \\cap B_i) = P(A \\mid B_i)P(B_i)$. Adding gives the theorem of total probability."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Exactly one of these statements about a binomial variable $X \\sim B(n, p)$, with $q = 1 - p$, is false. Which one?",
+    "options": [
+      "Its variance is $np$",
+      "$P(X = r) = \\binom{n}{r}p^r q^{\\,n-r}$",
+      "Its variance is $npq$",
+      "Its mean is $np$"
+    ],
+    "answer": 0,
+    "explanation": "The variance of a binomial distribution is $npq$, not $np$. The mean $np$ and the probability formula are correct."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "$X$ is a binomial variable with $n = 10$ and $p = \\frac{1}{2}$. Which one of these statements is true?",
+    "options": [
+      "$P(X = 5) = \\frac{1}{2}$",
+      "$P(X = 3) = P(X = 7)$",
+      "Its mean is $5$ and its variance is $5$",
+      "$P(X = 0) = \\frac{1}{10}$"
+    ],
+    "answer": 1,
+    "explanation": "With $p = q = \\frac{1}{2}$, $P(X = r) = \\binom{10}{r}\\left(\\frac{1}{2}\\right)^{10}$ and $\\binom{10}{3} = \\binom{10}{7}$. The variance is $npq = 2.5$ and $P(X = 0) = \\frac{1}{1024}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Which one of these statements about binomial distributions is true?",
+    "options": [
+      "A binomial distribution with mean $4$ and variance $3$ has $p = \\frac{3}{4}$",
+      "A binomial distribution with mean $4$ and variance $3$ has $n = 12$",
+      "A binomial distribution with mean $4$ and variance $3$ has $n = 16$",
+      "A binomial distribution with mean $4$ and variance $5$ has $n = 20$"
+    ],
+    "answer": 2,
+    "explanation": "$q = \\frac{npq}{np} = \\frac{3}{4}$, so $p = \\frac{1}{4}$ and $n = \\frac{4}{1/4} = 16$. A variance larger than the mean would need $q > 1$, which is impossible."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "$X$ follows a Poisson distribution with parameter $\\lambda > 0$. Which one of these statements is correct?",
+    "options": [
+      "The mean and the variance of $X$ are both $\\lambda$",
+      "The mean is $\\lambda$ and the variance is $\\lambda^2$",
+      "$P(X = 0) = \\lambda e^{-\\lambda}$",
+      "The mean is $\\lambda$ and the variance is $\\sqrt{\\lambda}$"
+    ],
+    "answer": 0,
+    "explanation": "For a Poisson distribution $E(X) = \\text{Var}(X) = \\lambda$. Also $P(X = 0) = \\frac{e^{-\\lambda}\\lambda^0}{0!} = e^{-\\lambda}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which one of these statements about using the Poisson distribution in place of the binomial $B(n, p)$ is true?",
+    "options": [
+      "It works well when $n$ is large and $p$ is small, with $\\lambda = np$",
+      "It works well when $p$ is close to $\\frac{1}{2}$",
+      "It works well when $n$ is small and $p$ is large",
+      "It works well when $n$ is large and $p$ is small, with $\\lambda = \\frac{n}{p}$"
+    ],
+    "answer": 0,
+    "explanation": "The Poisson law is the limit of $B(n, p)$ as $n \\to \\infty$ and $p \\to 0$ with $np$ fixed, so it is used for rare events with $\\lambda = np$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Exactly one of these statements about a normal distribution is false. Which one?",
+    "options": [
+      "Its curve meets the $x$-axis at $\\mu \\pm 3\\sigma$",
+      "Its mean, median and mode are equal",
+      "Its curve is symmetric about the line $x = \\mu$",
+      "The total area under its curve is $1$"
+    ],
+    "answer": 0,
+    "explanation": "The normal curve approaches the $x$-axis but never meets it; only a very small area lies beyond $\\mu \\pm 3\\sigma$. The other three are standard properties."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A normal variable $X$ has mean $\\mu$ and standard deviation $\\sigma$, and $Z = \\frac{X - \\mu}{\\sigma}$. Which statement about $Z$ is true?",
+    "options": [
+      "$Z$ has mean $1$ and variance $0$",
+      "$Z$ has mean $\\mu$ and variance $\\sigma^2$",
+      "$Z$ has mean $0$ and variance $1$",
+      "$P(Z < 0) = 0$"
+    ],
+    "answer": 2,
+    "explanation": "Subtracting $\\mu$ moves the mean to $0$ and dividing by $\\sigma$ makes the variance $\\frac{\\sigma^2}{\\sigma^2} = 1$. By symmetry $P(Z < 0) = 0.5$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For a normal distribution, which one of these statements about the spread of values is true?",
+    "options": [
+      "About $50\\%$ of the values lie within one standard deviation of the mean",
+      "About $68\\%$ of the values lie within one standard deviation of the mean",
+      "About $95\\%$ of the values lie within one standard deviation of the mean",
+      "About $99.7\\%$ of the values lie within two standard deviations of the mean"
+    ],
+    "answer": 1,
+    "explanation": "The empirical rule gives about $68\\%$ within $\\mu \\pm \\sigma$, $95\\%$ within $\\mu \\pm 2\\sigma$ and $99.7\\%$ within $\\mu \\pm 3\\sigma$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "$X$ is a random variable with finite variance. Which one of these statements is true?",
+    "options": [
+      "$\\text{Var}(2X + 3) = 2\\,\\text{Var}(X) + 3$",
+      "$\\text{Var}(2X + 3) = 4\\,\\text{Var}(X) + 9$",
+      "$\\text{Var}(2X + 3) = 4\\,\\text{Var}(X)$",
+      "$E(2X + 3) = 2E(X)$"
+    ],
+    "answer": 2,
+    "explanation": "$\\text{Var}(aX + b) = a^2\\text{Var}(X)$: adding a constant does not change spread, and scaling by $2$ multiplies variance by $4$. Also $E(2X + 3) = 2E(X) + 3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "$X$ and $Y$ are random variables with finite means and variances. Which one of these statements holds without any further condition?",
+    "options": [
+      "$\\text{Var}(X - Y) = \\text{Var}(X) - \\text{Var}(Y)$ when $X$ and $Y$ are independent",
+      "$E(XY) = E(X)\\,E(Y)$",
+      "$E(X + Y) = E(X) + E(Y)$",
+      "$\\text{Var}(X + Y) = \\text{Var}(X) + \\text{Var}(Y)$"
+    ],
+    "answer": 2,
+    "explanation": "Expectation is linear for any random variables. The product rule and the variance sum need independence (or zero covariance), and for independent variables $\\text{Var}(X - Y) = \\text{Var}(X) + \\text{Var}(Y)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A random variable $X$ takes the values $0, 1, 2$ with probabilities $k, 2k, 3k$ respectively. Which one of these statements is true?",
+    "options": [
+      "$k = \\frac{1}{6}$",
+      "$P(X = 2) = \\frac{1}{3}$",
+      "$E(X) = 1$",
+      "$P(X \\ge 1) = \\frac{1}{2}$"
+    ],
+    "answer": 0,
+    "explanation": "The probabilities add to $1$: $6k = 1$, so $k = \\frac{1}{6}$. Then $E(X) = \\frac{0 + 2 + 6}{6} = \\frac{4}{3}$, $P(X \\ge 1) = \\frac{5}{6}$ and $P(X = 2) = \\frac{1}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A bag holds $3$ red and $2$ blue balls. Two balls are drawn one after the other without replacement. Which one of these statements is true?",
+    "options": [
+      "The probability that the second ball is red is $\\frac{1}{2}$",
+      "The probability that both balls are blue is $\\frac{1}{5}$",
+      "The probability that both balls are red is $\\frac{9}{25}$",
+      "The probability that the second ball is red is $\\frac{3}{5}$"
+    ],
+    "answer": 3,
+    "explanation": "$P(\\text{2nd red}) = \\frac{3}{5}\\cdot\\frac{2}{4} + \\frac{2}{5}\\cdot\\frac{3}{4} = \\frac{6 + 6}{20} = \\frac{3}{5}$. Both red is $\\frac{3}{10}$ and both blue is $\\frac{2}{20} = \\frac{1}{10}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A coin is tossed and a die is rolled at the same time. Which one of these statements is true?",
+    "options": [
+      "The sample space has $8$ outcomes",
+      "The sample space has $12$ outcomes",
+      "The probability of a head and a six is $\\frac{1}{8}$",
+      "The probability of a head or a six is $\\frac{2}{3}$"
+    ],
+    "answer": 1,
+    "explanation": "Each of the $2$ coin faces pairs with each of the $6$ die faces: $2 \\times 6 = 12$. Then $P(H \\cap 6) = \\frac{1}{12}$ and $P(H \\cup 6) = \\frac{1}{2} + \\frac{1}{6} - \\frac{1}{12} = \\frac{7}{12}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Exactly one of these statements about events $A$ and $B$ is true. Which one?",
+    "options": [
+      "If $A$ and $B$ are mutually exclusive and exhaustive, then $P(A) + P(B) = 1$",
+      "Equally likely events must always be exhaustive",
+      "If $P(A) + P(B) = 1$, then $A$ and $B$ must be mutually exclusive",
+      "Exhaustive events must always be mutually exclusive"
+    ],
+    "answer": 0,
+    "explanation": "Mutually exclusive and exhaustive events split the sample space, so $P(A \\cup B) = P(A) + P(B) = P(S) = 1$. The other three confuse separate ideas."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which one of these statements about the classical definition $P(E) = \\frac{n(E)}{n(S)}$ is true?",
+    "options": [
+      "It applies directly to a loaded die, since a die has six faces",
+      "It applies to every experiment, whatever the outcomes",
+      "It requires the outcomes of the experiment to be equally likely",
+      "It applies directly to experiments with infinitely many outcomes"
+    ],
+    "answer": 2,
+    "explanation": "Counting favourable cases over total cases gives a probability only when every outcome has the same chance and there are finitely many outcomes."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Events $A$ and $B$ have $P(A) = 0.6$ and $P(B) = 0.7$. Which one of these statements must be true?",
+    "options": [
+      "$P(A \\cap B)$ may equal $0.7$",
+      "$P(A \\cup B) = 1.3$",
+      "$A$ and $B$ may be mutually exclusive",
+      "$P(A \\cap B) \\ge 0.3$"
+    ],
+    "answer": 3,
+    "explanation": "$P(A \\cap B) = P(A) + P(B) - P(A \\cup B) \\ge 0.6 + 0.7 - 1 = 0.3$. Also $P(A \\cap B) \\le P(A) = 0.6$, and a probability cannot be $1.3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "If $A$ and $B$ are independent events with $P(B) > 0$, which one of the following is true?",
+    "options": [
+      "$P(A \\mid B) = P(A)$",
+      "$P(A \\mid B) = P(A)\\,P(B)$",
+      "$P(A \\mid B) = 1$",
+      "$P(A \\mid B) = P(B)$"
+    ],
+    "answer": 0,
+    "explanation": "$P(A \\mid B) = \\frac{P(A \\cap B)}{P(B)} = \\frac{P(A)P(B)}{P(B)} = P(A)$: knowing $B$ happened does not change the chance of $A$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Which one of these statements about three events $A$, $B$ and $C$ is true?",
+    "options": [
+      "Pairwise independence always implies mutual independence",
+      "If they are mutually independent, any two of them are mutually exclusive",
+      "Mutual independence needs only $P(A \\cap B \\cap C) = P(A)P(B)P(C)$",
+      "They can be pairwise independent without being mutually independent"
+    ],
+    "answer": 3,
+    "explanation": "Mutual independence needs all three pairwise product rules and the triple product rule. Two fair coin tosses with $C$ = 'the two tosses agree' are pairwise independent but not mutually independent."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A fair die is rolled four times. Which one of these statements about getting a six is true?",
+    "options": [
+      "The probability of at least one six is $1 - \\left(\\frac{5}{6}\\right)^4$",
+      "The probability of at least one six is $\\left(\\frac{1}{6}\\right)^4$",
+      "The probability of at least one six is $\\frac{4}{6}$",
+      "The probability of at least one six is $4 \\cdot \\frac{1}{6}\\left(\\frac{5}{6}\\right)^3$"
+    ],
+    "answer": 0,
+    "explanation": "The complement is 'no six in four rolls', with probability $\\left(\\frac{5}{6}\\right)^4$. The expression $4 \\cdot \\frac{1}{6}\\left(\\frac{5}{6}\\right)^3$ is the chance of exactly one six."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Events $A$ and $B$ have $P(A) = 0.2$, $P(B) = 0.5$ and $P(A \\cap B) = 0.1$. Which one of these statements is true?",
+    "options": [
+      "$A$ and $B$ are mutually exclusive",
+      "$P(B \\mid A) = 0.2$",
+      "$P(A \\mid B) = 0.2$, so $A$ and $B$ are independent",
+      "$P(A \\cup B) = 0.7$"
+    ],
+    "answer": 2,
+    "explanation": "$P(A \\mid B) = \\frac{0.1}{0.5} = 0.2 = P(A)$, so they are independent. $P(B \\mid A) = \\frac{0.1}{0.2} = 0.5$ and $P(A \\cup B) = 0.2 + 0.5 - 0.1 = 0.6$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which one of these statements about tossing a fair coin many times is true?",
+    "options": [
+      "The proportion of heads equals $\\frac{1}{2}$ after any number of tosses",
+      "After five heads in a row, a tail is more likely than a head on the next toss",
+      "In every $10$ tosses there must be exactly $5$ heads",
+      "As the number of tosses grows, the proportion of heads tends to settle near $\\frac{1}{2}$"
+    ],
+    "answer": 3,
+    "explanation": "Relative frequency approaches the probability in the long run. Each toss is independent, so earlier results do not change the next one, and small runs can be uneven."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "$X$ is the number shown when a fair die is rolled once. Which one of these statements is true?",
+    "options": [
+      "$\\text{Var}(X) = 3.5$",
+      "$E(X) = 3$",
+      "$E(X) = 3.5$, even though $3.5$ is not a possible value of $X$",
+      "$E(X)$ must be one of the values $1$ to $6$"
+    ],
+    "answer": 2,
+    "explanation": "$E(X) = \\frac{1 + 2 + \\dots + 6}{6} = \\frac{21}{6} = 3.5$. An expected value is a long-run average and need not be an outcome; $\\text{Var}(X) = \\frac{91}{6} - 3.5^2 = \\frac{35}{12}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A Bernoulli variable takes the value $1$ with probability $p$ and $0$ with probability $1 - p$. Which one of these statements is true?",
+    "options": [
+      "Its greatest possible variance is $\\frac{1}{2}$",
+      "Its variance is greatest when $p = \\frac{1}{2}$, and that greatest value is $\\frac{1}{4}$",
+      "Its variance is greatest when $p = 1$",
+      "Its mean is $1 - p$"
+    ],
+    "answer": 1,
+    "explanation": "The mean is $p$ and the variance is $p(1 - p) = \\frac{1}{4} - \\left(p - \\frac{1}{2}\\right)^2$, which is largest, $\\frac{1}{4}$, at $p = \\frac{1}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which one of these statements about the shape of a binomial distribution $B(n, p)$ is true?",
+    "options": [
+      "$B(n, \\frac{1}{2})$ is symmetric about its mean",
+      "$B(n, p)$ is symmetric for every value of $p$",
+      "$B(n, 0.2)$ is skewed to the left",
+      "The mode of $B(n, p)$ is always $\\frac{n}{2}$"
+    ],
+    "answer": 0,
+    "explanation": "With $p = \\frac{1}{2}$, $P(X = r) = \\binom{n}{r}\\left(\\frac{1}{2}\\right)^n = P(X = n - r)$, so the distribution is symmetric. For $p < \\frac{1}{2}$ it has a long right tail."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "$X$ follows a Poisson distribution with mean $2$. Which one of these statements is true?",
+    "options": [
+      "The variance of $X$ is $\\sqrt{2}$",
+      "$P(X = 2) = 2\\,P(X = 1)$",
+      "$P(X = 0) = 2e^{-2}$",
+      "$P(X = 1) = P(X = 2)$"
+    ],
+    "answer": 3,
+    "explanation": "$P(X = 1) = \\frac{e^{-2}2^1}{1!} = 2e^{-2}$ and $P(X = 2) = \\frac{e^{-2}2^2}{2!} = 2e^{-2}$, so they are equal. $P(X = 0) = e^{-2}$ and the variance is $2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "$X$ is a continuous random variable with probability density function $f(x)$. Which one of these statements is true?",
+    "options": [
+      "$f(a)$ is the probability that $X = a$",
+      "$P(X = a) = 0$ for every single value $a$",
+      "$P(X \\le a)$ is always greater than $P(X < a)$",
+      "$f(x)$ can never be greater than $1$"
+    ],
+    "answer": 1,
+    "explanation": "For a continuous variable, probability is area under $f$, and a single point has zero width, so $P(X = a) = 0$. A density may exceed $1$, for example $f(x) = 2$ on $[0, \\frac{1}{2}]$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two normal curves have the same mean but different standard deviations. Which one of these statements is true?",
+    "options": [
+      "The curve with the larger standard deviation is flatter and more spread out",
+      "The curve with the larger standard deviation has a higher peak",
+      "The curve with the larger standard deviation is shifted to the right",
+      "The two curves have exactly the same shape"
+    ],
+    "answer": 0,
+    "explanation": "The peak height is $\\frac{1}{\\sigma\\sqrt{2\\pi}}$, so a larger $\\sigma$ gives a lower, wider curve. The position of the centre depends only on $\\mu$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Five different books are placed on a shelf in a random order. Which one of these statements is true?",
+    "options": [
+      "The probability that a particular book is at the left end is $\\frac{1}{120}$",
+      "The probability that two particular books are side by side is $\\frac{1}{10}$",
+      "The probability that two particular books are side by side is $\\frac{2}{5}$",
+      "The probability that two particular books are side by side is $\\frac{1}{5}$"
+    ],
+    "answer": 2,
+    "explanation": "Treat the two books as one block: $4!$ arrangements of blocks, times $2$ orders inside, out of $5!$. So $\\frac{2 \\times 24}{120} = \\frac{2}{5}$; a given book is at the left end with probability $\\frac{1}{5}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two students are chosen at random from a group of $4$ boys and $3$ girls. Which one of these statements is true?",
+    "options": [
+      "The probability that both are girls is $\\frac{9}{49}$",
+      "The probability that both are girls is $\\frac{1}{7}$",
+      "The probability of one boy and one girl is $\\frac{1}{2}$",
+      "The probability that both are girls is $\\frac{3}{7}$"
+    ],
+    "answer": 1,
+    "explanation": "$P(\\text{both girls}) = \\frac{\\binom{3}{2}}{\\binom{7}{2}} = \\frac{3}{21} = \\frac{1}{7}$. One of each has probability $\\frac{4 \\times 3}{21} = \\frac{4}{7}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A fair die is rolled once and you are told the number is even. Which one of these statements is true?",
+    "options": [
+      "The probability that the number is even, given it is $6$, is $\\frac{1}{3}$",
+      "The probability that the number is $6$ is now $\\frac{1}{3}$",
+      "The probability that the number is $6$ is still $\\frac{1}{6}$",
+      "The probability that the number is prime is now $\\frac{1}{2}$"
+    ],
+    "answer": 1,
+    "explanation": "The reduced sample space is $\\{2, 4, 6\\}$, so $P(6 \\mid \\text{even}) = \\frac{1}{3}$. Only $2$ is prime there, giving $\\frac{1}{3}$, and $P(\\text{even} \\mid 6) = 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Exactly one of these statements about events $A$ and $B$ with $P(A) > 0$ is false. Which one?",
+    "options": [
+      "$P(A \\cap B) = P(A)\\,P(B)$ for any two events",
+      "$P(A \\cap B) = P(B \\cap A)$",
+      "$P(A \\cap B) \\le P(A)$",
+      "$P(A \\cap B) = P(A)\\,P(B \\mid A)$"
+    ],
+    "answer": 0,
+    "explanation": "The product $P(A)P(B)$ gives $P(A \\cap B)$ only for independent events. In general $P(A \\cap B) = P(A)P(B \\mid A)$, which is the multiplication rule."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Events $A$ and $B$ have $P(A) = 0.5$, $P(B) = 0.4$ and $P(A \\cup B) = 0.7$. Which one of these statements is true?",
+    "options": [
+      "$A$ and $B$ are mutually exclusive",
+      "$P(A \\mid B) = 0.4$",
+      "The probability that neither happens is $0.2$",
+      "$A$ and $B$ are independent"
+    ],
+    "answer": 3,
+    "explanation": "$P(A \\cap B) = 0.5 + 0.4 - 0.7 = 0.2 = 0.5 \\times 0.4$, so they are independent. Then $P(A \\mid B) = 0.5$ and $P(\\text{neither}) = 1 - 0.7 = 0.3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In a game you win Rs. $10$ with probability $\\frac{1}{5}$ and lose Rs. $2$ otherwise. Which one of these statements is true?",
+    "options": [
+      "The expected gain per game is Rs. $2$",
+      "The expected gain per game is Rs. $8$",
+      "On average the player loses money in this game",
+      "The expected gain per game is Rs. $0.40$"
+    ],
+    "answer": 3,
+    "explanation": "$E = 10 \\times \\frac{1}{5} - 2 \\times \\frac{4}{5} = 2 - 1.6 = 0.4$, a small positive gain per game."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which one of these statements about the variance of a random variable $X$ is true?",
+    "options": [
+      "$\\text{Var}(X) = [E(X)]^2 - E(X^2)$",
+      "$\\text{Var}(X) \\ge 0$, and it is $0$ only when $X$ is a constant",
+      "$\\text{Var}(-X) = -\\text{Var}(X)$",
+      "The standard deviation is the square of the variance"
+    ],
+    "answer": 1,
+    "explanation": "$\\text{Var}(X) = E[(X - \\mu)^2]$ is an average of squares, so it is never negative, and it is zero only if $X$ always equals $\\mu$. Also $\\text{Var}(-X) = \\text{Var}(X)$ and $\\sigma = \\sqrt{\\text{Var}(X)}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A spinner lands on red with probability $\\frac{1}{3}$. It is spun four times and $X$ counts the reds. Exactly one of these statements is correct. Which one?",
+    "options": [
+      "$P(X = 4) = \\frac{4}{81}$",
+      "$P(X = 0) = \\frac{2}{3}$",
+      "The variance of $X$ is $\\frac{4}{3}$",
+      "$P(X = 0) = \\frac{16}{81}$"
+    ],
+    "answer": 3,
+    "explanation": "$P(X = 0) = \\left(\\frac{2}{3}\\right)^4 = \\frac{16}{81}$ and $P(X = 4) = \\left(\\frac{1}{3}\\right)^4 = \\frac{1}{81}$. The variance is $npq = 4 \\cdot \\frac{1}{3} \\cdot \\frac{2}{3} = \\frac{8}{9}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For a moderately skewed distribution, which one of these empirical relations is correct?",
+    "options": [
+      "$\\text{Mean} = 3\\,\\text{Median} - 2\\,\\text{Mode}$",
+      "$\\text{Mode} = 3\\,\\text{Mean} - 2\\,\\text{Median}$",
+      "$\\text{Median} = 3\\,\\text{Mode} - 2\\,\\text{Mean}$",
+      "$\\text{Mode} = 3\\,\\text{Median} - 2\\,\\text{Mean}$"
+    ],
+    "answer": 3,
+    "explanation": "Karl Pearson's relation is $\\text{Mean} - \\text{Mode} = 3(\\text{Mean} - \\text{Median})$, which rearranges to $\\text{Mode} = 3\\,\\text{Median} - 2\\,\\text{Mean}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The number $5$ is added to every observation in a data set. Which one of these statements is true?",
+    "options": [
+      "The mean does not change and the variance increases by $25$",
+      "The mean increases by $5$ and the variance increases by $25$",
+      "The mean and the standard deviation both increase by $5$",
+      "The mean increases by $5$ and the standard deviation does not change"
+    ],
+    "answer": 3,
+    "explanation": "Shifting every value by $5$ shifts the centre by $5$, but every deviation $x - \\bar{x}$ stays the same, so the spread is unchanged."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Every observation in a set of positive data is multiplied by $3$. Which one of these statements is true?",
+    "options": [
+      "The standard deviation is multiplied by $9$",
+      "The coefficient of variation is multiplied by $3$",
+      "The variance is multiplied by $9$",
+      "The variance is multiplied by $3$"
+    ],
+    "answer": 2,
+    "explanation": "Each deviation is multiplied by $3$, so squared deviations and the variance grow by $9$ and the standard deviation by $3$. The coefficient of variation $\\frac{\\sigma}{\\bar{x}}$ is unchanged."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which one of these statements about the median of a set of numbers is true?",
+    "options": [
+      "It is strongly affected by a single very large value",
+      "For an even number of observations, it is the average of the two middle values after sorting",
+      "It is the middle value of the list in the order the data were collected",
+      "It is always one of the data values"
+    ],
+    "answer": 1,
+    "explanation": "The median is read from the sorted list. With an even count there are two middle values and the median is their mean, which need not be a data value."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For grouped data, $\\text{Mode} = L + \\frac{f_1 - f_0}{2f_1 - f_0 - f_2} \\times h$. Which one of these statements about the symbols is true?",
+    "options": [
+      "$f_2$ is the frequency of the class just before the modal class",
+      "$f_0$ is the frequency of the class just before the modal class",
+      "$f_1$ is the total frequency of the distribution",
+      "The modal class is the class with the largest class mark"
+    ],
+    "answer": 1,
+    "explanation": "The modal class has the highest frequency $f_1$; $f_0$ and $f_2$ are the frequencies of the classes just before and just after it, $L$ is its lower boundary and $h$ its width."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The mean deviation of a data set is measured about different central values. Which one of these statements is true?",
+    "options": [
+      "The mean deviation is least when measured about the median",
+      "The mean deviation is least when measured about the mode",
+      "The sum of the absolute deviations about the mean is always zero",
+      "The mean deviation is least when measured about the mean"
+    ],
+    "answer": 0,
+    "explanation": "$\\sum|x - a|$ is smallest when $a$ is the median. It is the plain deviations $\\sum(x - \\bar{x})$, not the absolute ones, that add to zero."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For data $x_1, x_2, \\dots, x_n$ with mean $\\bar{x}$, which one of these statements is true?",
+    "options": [
+      "$\\sum (x_i - \\bar{x}) = 0$",
+      "$\\sum (x_i - \\bar{x})^2 = 0$ for all data",
+      "$\\sum (x_i - \\text{median}) = 0$ for all data",
+      "$\\sum |x_i - \\bar{x}| = 0$ for all data"
+    ],
+    "answer": 0,
+    "explanation": "$\\sum (x_i - \\bar{x}) = \\sum x_i - n\\bar{x} = n\\bar{x} - n\\bar{x} = 0$. The squared and absolute sums are zero only when all values are equal."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which one of these statements about $\\sum (x_i - a)^2$, the sum of squared deviations of data from a number $a$, is true?",
+    "options": [
+      "When $a$ is the mean, it equals $n$ times the standard deviation",
+      "It is least when $a$ is the median",
+      "It is least when $a$ is the mean",
+      "It is greatest when $a$ is the mean"
+    ],
+    "answer": 2,
+    "explanation": "$\\sum (x_i - a)^2 = \\sum (x_i - \\bar{x})^2 + n(\\bar{x} - a)^2$, which is smallest at $a = \\bar{x}$, where it equals $n\\sigma^2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which one of these statements about the range of a data set is true?",
+    "options": [
+      "It is not affected by extreme values",
+      "The range of $2, 9, 4, 15$ is $11$",
+      "It equals $\\frac{\\text{largest} + \\text{smallest}}{2}$",
+      "It depends only on the largest and smallest values"
+    ],
+    "answer": 3,
+    "explanation": "$\\text{Range} = \\text{largest} - \\text{smallest}$, so it uses only those two values and is very sensitive to extremes. For $2, 9, 4, 15$ it is $15 - 2 = 13$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "$Q_1$ and $Q_3$ are the lower and upper quartiles of a distribution. Which one of these statements is true?",
+    "options": [
+      "The quartile deviation is $\\frac{Q_3 - Q_1}{2}$",
+      "The coefficient of quartile deviation is $\\frac{Q_3 + Q_1}{Q_3 - Q_1}$",
+      "The quartile deviation is $Q_3 - Q_1$",
+      "The quartile deviation is $\\frac{Q_3 + Q_1}{2}$"
+    ],
+    "answer": 0,
+    "explanation": "The quartile deviation (semi-interquartile range) is half the interquartile range, $\\frac{Q_3 - Q_1}{2}$. Its coefficient is $\\frac{Q_3 - Q_1}{Q_3 + Q_1}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which one of these statements about the coefficient of variation is true?",
+    "options": [
+      "It is defined as $\\frac{\\bar{x}}{\\sigma} \\times 100$",
+      "Of two data sets, the one with the smaller coefficient of variation is more consistent",
+      "It is measured in the same units as the data",
+      "Of two data sets, the one with the larger coefficient of variation is more consistent"
+    ],
+    "answer": 1,
+    "explanation": "$CV = \\frac{\\sigma}{\\bar{x}} \\times 100$ is a pure number giving spread relative to the mean, so a smaller value means less relative variation, that is, more consistency."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For $n$ observations with mean $\\bar{x}$, which one of these formulas for the variance $\\sigma^2$ is correct?",
+    "options": [
+      "$\\sigma^2 = \\frac{\\sum x^2}{n} - \\bar{x}^2$",
+      "$\\sigma = \\frac{\\sum x^2}{n} - \\bar{x}^2$",
+      "$\\sigma^2 = \\frac{(\\sum x)^2}{n} - \\bar{x}$",
+      "$\\sigma^2 = \\bar{x}^2 - \\frac{\\sum x^2}{n}$"
+    ],
+    "answer": 0,
+    "explanation": "Expanding $\\frac{1}{n}\\sum (x - \\bar{x})^2$ gives $\\frac{\\sum x^2}{n} - 2\\bar{x}^2 + \\bar{x}^2 = \\frac{\\sum x^2}{n} - \\bar{x}^2$, the mean of squares minus the square of the mean."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Exactly one of these statements about Karl Pearson's correlation coefficient $r$ is true. Which one?",
+    "options": [
+      "Its unit is the product of the units of the two variables",
+      "Its value always lies between $-1$ and $1$, inclusive",
+      "$r = 0$ means there is no relation of any kind between the variables",
+      "$r = 0.9$ proves that one variable causes the other"
+    ],
+    "answer": 1,
+    "explanation": "$-1 \\le r \\le 1$ always. $r$ measures only linear association, is a pure number, and a high value does not show cause and effect."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "$r$ is the correlation coefficient between $x$ and $y$. Which one of these statements is true?",
+    "options": [
+      "Multiplying every value of $x$ by $-2$ leaves $r$ unchanged",
+      "Changing $x$ to $\\frac{x - 50}{10}$ leaves $r$ unchanged",
+      "Converting $x$ from centimetres to metres changes $r$",
+      "Adding $20$ to every value of $x$ changes $r$"
+    ],
+    "answer": 1,
+    "explanation": "$r$ is independent of change of origin and of scale by a positive factor. Multiplying by a negative number keeps the size of $r$ but reverses its sign."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "$b_{yx}$ and $b_{xy}$ are the two regression coefficients of a bivariate data set, and $r$ is the correlation coefficient. Which one of these statements is true?",
+    "options": [
+      "$b_{yx}$ and $b_{xy}$ can have opposite signs",
+      "$r$ is the arithmetic mean of $b_{yx}$ and $b_{xy}$",
+      "$r^2 = b_{yx}\\,b_{xy}$",
+      "$b_{yx} = 1.5$ and $b_{xy} = 0.8$ is possible"
+    ],
+    "answer": 2,
+    "explanation": "$b_{yx} = r\\frac{\\sigma_y}{\\sigma_x}$ and $b_{xy} = r\\frac{\\sigma_x}{\\sigma_y}$, so their product is $r^2 \\le 1$ and both share the sign of $r$. The pair $1.5$ and $0.8$ gives $1.2 > 1$, which is impossible."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which one of these statements about the two regression lines ($y$ on $x$ and $x$ on $y$) of a data set is true?",
+    "options": [
+      "They intersect at the point $(\\sigma_x, \\sigma_y)$",
+      "They intersect at the point whose coordinates are the medians of $x$ and $y$",
+      "They always pass through the origin",
+      "They intersect at the point $(\\bar{x}, \\bar{y})$"
+    ],
+    "answer": 3,
+    "explanation": "Each regression line has the form $y - \\bar{y} = b(x - \\bar{x})$ or $x - \\bar{x} = b'(y - \\bar{y})$, so both pass through the point of means $(\\bar{x}, \\bar{y})$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which one of these is the correct expression for the regression coefficient of $y$ on $x$?",
+    "options": [
+      "$b_{yx} = r\\,\\frac{\\sigma_y}{\\sigma_x}$",
+      "$b_{yx} = r\\,\\sigma_x\\sigma_y$",
+      "$b_{yx} = \\frac{\\sigma_y}{\\sigma_x}$",
+      "$b_{yx} = r\\,\\frac{\\sigma_x}{\\sigma_y}$"
+    ],
+    "answer": 0,
+    "explanation": "$b_{yx} = \\frac{\\text{Cov}(x, y)}{\\sigma_x^2}$ and $\\text{Cov}(x, y) = r\\sigma_x\\sigma_y$, so $b_{yx} = r\\frac{\\sigma_y}{\\sigma_x}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Which one of these statements about covariance is true?",
+    "options": [
+      "$\\text{Cov}(X, Y) = 0$ means $X$ and $Y$ are independent",
+      "$\\text{Cov}(X, X) = \\text{Var}(X)$",
+      "Covariance always lies between $-1$ and $1$",
+      "$\\text{Cov}(aX, bY) = \\text{Cov}(X, Y)$ for any constants $a$ and $b$"
+    ],
+    "answer": 1,
+    "explanation": "$\\text{Cov}(X, X) = E[(X - \\mu)(X - \\mu)] = \\text{Var}(X)$. Covariance has no fixed bounds, scales as $ab\\,\\text{Cov}(X, Y)$, and can be zero for dependent variables."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "One section of $20$ students has a mean mark of $50$ and another section of $30$ students has a mean mark of $60$. Which one of these statements is true?",
+    "options": [
+      "The combined mean of all $50$ students is $110$",
+      "The combined mean of all $50$ students is $54$",
+      "The combined mean of all $50$ students is $55$",
+      "The combined mean of all $50$ students is $56$"
+    ],
+    "answer": 3,
+    "explanation": "Combined mean $= \\frac{20 \\times 50 + 30 \\times 60}{50} = \\frac{1000 + 1800}{50} = 56$, pulled towards $60$ because that section is larger."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "One very large value is added to a set of ordinary marks. Which one of these statements is true?",
+    "options": [
+      "The mean changes more than the median",
+      "The range stays the same",
+      "The mode changes the most of all the averages",
+      "The median changes more than the mean"
+    ],
+    "answer": 0,
+    "explanation": "The mean uses the size of every value, so one extreme value pulls it strongly. The median depends only on position and moves by at most one place, while the range grows."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For a class interval such as $20$ to $30$ in a frequency table, which one of these statements is true?",
+    "options": [
+      "Its class mark is the upper limit of the class",
+      "Its class width is $\\text{upper limit} + \\text{lower limit}$",
+      "Its class mark is $\\frac{\\text{lower limit} + \\text{upper limit}}{2}$",
+      "Its class mark is $\\text{upper limit} - \\text{lower limit}$"
+    ],
+    "answer": 2,
+    "explanation": "The class mark is the mid-point, here $\\frac{20 + 30}{2} = 25$. The width is $\\text{upper} - \\text{lower} = 10$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which one of these statements about ogives (cumulative frequency curves) is true?",
+    "options": [
+      "The 'less than' and 'more than' ogives meet at the mode",
+      "The 'less than' and 'more than' ogives meet at the median",
+      "The 'less than' and 'more than' ogives meet at the mean",
+      "A 'less than' ogive always falls from left to right"
+    ],
+    "answer": 1,
+    "explanation": "At the median, half the frequency lies below and half above, so both cumulative curves have the value $\\frac{N}{2}$ there and cross. A 'less than' ogive rises."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which one of these statements about drawing frequency distributions is true?",
+    "options": [
+      "When classes have unequal widths, the bar heights must equal the class frequencies",
+      "The mode can be located from a histogram",
+      "The median is the class mark of the tallest bar of the histogram",
+      "A frequency polygon joins the upper class limits of the classes"
+    ],
+    "answer": 1,
+    "explanation": "The mode is found from the tallest bar by joining its top corners to the neighbouring bars. A frequency polygon joins class mid-points, and unequal widths need heights proportional to frequency density."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For a positively skewed distribution, which one of these statements is true?",
+    "options": [
+      "The longer tail lies to the left",
+      "$\\text{Mean} > \\text{Median} > \\text{Mode}$",
+      "$\\text{Mode} > \\text{Median} > \\text{Mean}$",
+      "The mean, median and mode are all equal"
+    ],
+    "answer": 1,
+    "explanation": "Positive skew means a long right tail, which pulls the mean furthest to the right, then the median, with the mode at the peak."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which one of these is Karl Pearson's coefficient of skewness based on the mode?",
+    "options": [
+      "$\\frac{\\text{Mean} - \\text{Mode}}{\\sigma^2}$",
+      "$\\frac{\\text{Mean} - \\text{Mode}}{\\sigma}$",
+      "$\\frac{3(\\text{Mean} - \\text{Median})}{\\sigma^2}$",
+      "$\\frac{\\text{Mode} - \\text{Mean}}{\\sigma}$"
+    ],
+    "answer": 1,
+    "explanation": "Pearson's coefficient is $\\frac{\\text{Mean} - \\text{Mode}}{\\sigma}$, positive for right skew. Its median form is $\\frac{3(\\text{Mean} - \\text{Median})}{\\sigma}$, divided by the standard deviation, not the variance."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For the first $n$ natural numbers $1, 2, \\dots, n$, which one of these statements is true?",
+    "options": [
+      "Their variance is $\\frac{n + 1}{2}$",
+      "Their variance is $\\frac{(n - 1)^2}{12}$",
+      "Their variance is $\\frac{n^2 - 1}{12}$",
+      "Their variance is $\\frac{n^2 + 1}{12}$"
+    ],
+    "answer": 2,
+    "explanation": "$\\sigma^2 = \\frac{(n+1)(2n+1)}{6} - \\frac{(n+1)^2}{4} = \\frac{(n+1)(n-1)}{12} = \\frac{n^2 - 1}{12}$. The value $\\frac{n + 1}{2}$ is their mean."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Consider the data $3, 8, 1, 9, 5, 7$. Which one of these statements is true?",
+    "options": [
+      "The mean is $6$",
+      "The median is $5$",
+      "The median is $6$",
+      "The range is $6$"
+    ],
+    "answer": 2,
+    "explanation": "Sorted: $1, 3, 5, 7, 8, 9$; the median is $\\frac{5 + 7}{2} = 6$. The mean is $\\frac{33}{6} = 5.5$ and the range is $9 - 1 = 8$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "$n$ items are ranked by two judges and $d$ is the difference in ranks for each item. Which one of these is Spearman's rank correlation coefficient?",
+    "options": [
+      "$1 - \\frac{6\\sum d^2}{n(n^2 - 1)}$",
+      "$1 + \\frac{6\\sum d^2}{n(n^2 - 1)}$",
+      "$1 - \\frac{6\\sum d}{n(n^2 - 1)}$",
+      "$1 - \\frac{\\sum d^2}{n(n^2 - 1)}$"
+    ],
+    "answer": 0,
+    "explanation": "Spearman's formula is $r_s = 1 - \\frac{6\\sum d^2}{n(n^2 - 1)}$. It uses squared differences, since $\\sum d$ is always $0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which one of these statements about Spearman's rank correlation $r_s$ is true?",
+    "options": [
+      "If $\\sum d^2 = 0$, then $r_s = -1$",
+      "If the two rankings are identical, $r_s = 0$",
+      "If one judge's ranking is the exact reverse of the other's, $r_s = -1$",
+      "$r_s$ can take the value $1.5$"
+    ],
+    "answer": 2,
+    "explanation": "Identical rankings give $\\sum d^2 = 0$ and $r_s = 1$; fully reversed rankings give the largest $\\sum d^2 = \\frac{n(n^2-1)}{3}$, so $r_s = 1 - 2 = -1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which one of these statements about scatter diagrams is true?",
+    "options": [
+      "Points rising very steeply show $r > 1$",
+      "Points lying close to a straight line falling from left to right show strong negative correlation",
+      "Points scattered randomly over the whole diagram show $r = 1$",
+      "Points lying close to a line rising from left to right show negative correlation"
+    ],
+    "answer": 1,
+    "explanation": "A tight band falling to the right means $y$ decreases as $x$ increases, close to $r = -1$. Random scatter means $r$ near $0$, and $r$ never exceeds $1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Which one of these statements comparing measures of spread is true for every data set?",
+    "options": [
+      "The standard deviation always equals the mean deviation about the mean",
+      "The mean deviation about the mean is always larger than the standard deviation",
+      "The variance is always smaller than the mean deviation about the mean",
+      "The standard deviation is at least as large as the mean deviation about the mean"
+    ],
+    "answer": 3,
+    "explanation": "The root mean square of $|x - \\bar{x}|$ is at least its plain mean, so $\\sigma \\ge MD$, with equality only when all deviations have the same size."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The mean of $10$ numbers is $20$. The number $38$ is removed from the set. Which one of these statements is true?",
+    "options": [
+      "The mean of the remaining $9$ numbers is $18$",
+      "The mean of the remaining $9$ numbers is $19$",
+      "The sum of the remaining $9$ numbers is $180$",
+      "The mean of the remaining $9$ numbers is still $20$"
+    ],
+    "answer": 0,
+    "explanation": "The original sum is $10 \\times 20 = 200$. After removing $38$ the sum is $162$, and $\\frac{162}{9} = 18$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A frequency distribution has open-ended classes such as 'below $10$' and '$60$ and above'. Which one of these statements is true?",
+    "options": [
+      "The median can still be found",
+      "The harmonic mean can be found even when one value is zero",
+      "The mode requires every individual value to be known",
+      "The arithmetic mean can be found exactly without extra assumptions"
+    ],
+    "answer": 0,
+    "explanation": "The median needs only the class containing the $\\frac{N}{2}$th value, which is usually not an open class. The mean needs mid-points of every class, and an open class has none."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For two positive unequal numbers with arithmetic mean $A$, geometric mean $G$ and harmonic mean $H$, which one of these statements is true?",
+    "options": [
+      "$G = A \\times H$",
+      "$G^2 = A \\times H$",
+      "$H > A$ is possible",
+      "$G = \\frac{A + H}{2}$"
+    ],
+    "answer": 1,
+    "explanation": "For $a$ and $b$: $A \\times H = \\frac{a + b}{2} \\cdot \\frac{2ab}{a + b} = ab = G^2$. Also $A > G > H$ for unequal positive numbers."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Data $x$ are coded as $u = \\frac{x - a}{h}$ with $h > 0$. Which one of these statements is true?",
+    "options": [
+      "$\\bar{x} = h + a\\bar{u}$",
+      "$\\bar{x} = a + \\bar{u}$",
+      "$\\bar{x} = a + h\\bar{u}$",
+      "$\\sigma_x = \\sigma_u$"
+    ],
+    "answer": 2,
+    "explanation": "$x = a + hu$, so averaging gives $\\bar{x} = a + h\\bar{u}$. The origin change does not affect spread but the scale does: $\\sigma_x = h\\sigma_u$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Exactly one of these statements about a frequency table with total frequency $N$ is true. Which one?",
+    "options": [
+      "A relative frequency can be greater than $1$",
+      "'Less than' cumulative frequencies can decrease from one class to the next",
+      "The relative frequencies add up to $N$",
+      "The last 'less than' cumulative frequency equals $N$"
+    ],
+    "answer": 3,
+    "explanation": "Cumulative frequencies only grow, and the last one includes every observation, so it is $N$. Relative frequencies $\\frac{f}{N}$ lie between $0$ and $1$ and add to $1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two studies report correlation coefficients $r = 0.8$ and $r = -0.9$. Which one of these statements is true?",
+    "options": [
+      "$r = 0.8$ shows the stronger linear relationship because it is positive",
+      "The two relationships are equally strong",
+      "$r = -0.9$ shows almost no relationship because it is negative",
+      "$r = -0.9$ shows a stronger linear relationship than $r = 0.8$"
+    ],
+    "answer": 3,
+    "explanation": "The strength of linear association is given by $|r|$, and $0.9 > 0.8$. The sign only gives the direction."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The correlation coefficient between two variables is $r = 0.6$. Which one of these statements is true?",
+    "options": [
+      "The coefficient of determination is $1.2$",
+      "$60\\%$ of the variation in one variable is explained by its linear relation with the other",
+      "$36\\%$ of the variation in one variable is explained by its linear relation with the other",
+      "The coefficient of determination is $-0.36$"
+    ],
+    "answer": 2,
+    "explanation": "The coefficient of determination is $r^2 = 0.6^2 = 0.36$, which lies between $0$ and $1$ and gives the share of variation explained: $36\\%$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which one of these statements about regression lines is true?",
+    "options": [
+      "The regression line of $y$ on $x$ is used to estimate $x$ for a given $y$",
+      "The two regression lines are the same line unless $r = 0$",
+      "The regression line of $y$ on $x$ always has slope $r$",
+      "The regression line of $y$ on $x$ is used to estimate $y$ for a given $x$"
+    ],
+    "answer": 3,
+    "explanation": "The line of $y$ on $x$ minimises errors in $y$, so it predicts $y$ from $x$. Its slope is $b_{yx} = r\\frac{\\sigma_y}{\\sigma_x}$, and the two lines coincide only when $r = \\pm 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Which one of these statements about the angle between the two regression lines is true?",
+    "options": [
+      "When $r = 0$, the two lines coincide",
+      "When $r = \\pm 1$, the two lines coincide",
+      "When $r = \\pm 1$, the two lines are perpendicular",
+      "The angle between the lines does not depend on $r$"
+    ],
+    "answer": 1,
+    "explanation": "For $r = \\pm 1$ the slopes $b_{yx}$ and $\\frac{1}{b_{xy}}$ become equal, so the lines coincide. For $r = 0$ they are $y = \\bar{y}$ and $x = \\bar{x}$, which are perpendicular."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Consider the data $2, 4, 6, 8, 10$. Which one of these statements is true?",
+    "options": [
+      "The mean deviation about the mean is $4$",
+      "The population variance is $8$",
+      "The population variance is $4$",
+      "The standard deviation is $8$"
+    ],
+    "answer": 1,
+    "explanation": "The mean is $6$ and the squared deviations are $16, 4, 0, 4, 16$, total $40$, so $\\sigma^2 = \\frac{40}{5} = 8$ and $\\sigma = 2\\sqrt{2}$. The mean deviation is $\\frac{12}{5} = 2.4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A frequency distribution has values $x$ with frequencies $f$. Which one of these formulas for the mean is correct?",
+    "options": [
+      "$\\bar{x} = \\frac{\\sum f}{\\sum fx}$",
+      "$\\bar{x} = \\frac{\\sum fx}{k}$, where $k$ is the number of classes",
+      "$\\bar{x} = \\frac{\\sum fx}{\\sum f}$",
+      "$\\bar{x} = \\frac{\\sum x}{\\sum f}$"
+    ],
+    "answer": 2,
+    "explanation": "Each value $x$ occurs $f$ times, so the total of all observations is $\\sum fx$ and the number of observations is $\\sum f$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The median of grouped data is found from $\\text{Median} = L + \\frac{\\frac{N}{2} - cf}{f} \\times h$. Which one of these statements about the symbols is true?",
+    "options": [
+      "$cf$ is the cumulative frequency of the class just before the median class",
+      "$h$ is the upper limit of the median class",
+      "$cf$ is the cumulative frequency of the median class itself",
+      "$f$ is the total frequency $N$"
+    ],
+    "answer": 0,
+    "explanation": "$L$ is the lower boundary of the median class, $cf$ the cumulative frequency before it, $f$ the frequency of the median class and $h$ its width."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Exactly one of these statements about the arithmetic mean is false. Which one?",
+    "options": [
+      "It can be found for data with negative values",
+      "It is not affected by extreme values",
+      "For the data $4, 4, 4, 4$ it equals $4$",
+      "It uses every observation in the data"
+    ],
+    "answer": 1,
+    "explanation": "Because the mean is the sum of all values divided by their count, a single extreme value pulls it strongly; the other three statements are correct."
+  }
+]

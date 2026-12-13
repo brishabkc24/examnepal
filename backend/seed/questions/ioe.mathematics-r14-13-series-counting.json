@@ -1,0 +1,1442 @@
+[
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "About arithmetic progressions (APs), which one of the following statements is true?",
+    "options": [
+      "Multiplying every term of an AP by the same nonzero constant gives another AP",
+      "The reciprocals of the terms of an AP (all nonzero) always form an AP",
+      "The sum of the first $n$ terms of an AP is always a quadratic in $n$ with nonzero leading coefficient",
+      "The $n$th term of an AP with first term $a$ and common difference $d$ is $a + nd$"
+    ],
+    "answer": 0,
+    "explanation": "If $t_{n+1} - t_n = d$, then $kt_{n+1} - kt_n = kd$, a constant, so the new list is an AP. The $n$th term is $a + (n-1)d$, reciprocals of an AP form an HP, and when $d = 0$ the sum $na$ is not quadratic."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "About geometric progressions (GPs), which one of the following statements is true?",
+    "options": [
+      "If $a, b, c$ are positive and in GP, then $\\log a, \\log b, \\log c$ are in AP",
+      "Multiplying two GPs term by term gives an AP",
+      "An infinite GP has a finite sum whenever its common ratio satisfies $r < 1$",
+      "Adding the same constant to every term of a GP always gives a GP"
+    ],
+    "answer": 0,
+    "explanation": "From $b^2 = ac$ we get $2\\log b = \\log a + \\log c$, which is the AP condition. A finite sum needs $|r| < 1$ (not just $r < 1$), adding a constant spoils the ratio, and a term-by-term product of two GPs is again a GP."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Comparing the arithmetic, geometric and harmonic means $A$, $G$, $H$ of two unequal positive numbers, which relation holds?",
+    "options": [
+      "$H > G > A$ and $G^2 = AH$",
+      "$A > G > H$ and $G^2 = A + H$",
+      "$A > G > H$ and $AG = H^2$",
+      "$A > G > H$ and $G^2 = AH$"
+    ],
+    "answer": 3,
+    "explanation": "With $A = \\frac{a+b}{2}$, $G = \\sqrt{ab}$ and $H = \\frac{2ab}{a+b}$, the product $AH = ab = G^2$, and for distinct positive numbers $A > G > H$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "About the infinite series $1 - \\frac{1}{2} + \\frac{1}{4} - \\frac{1}{8} + \\cdots$, which one of the following statements is true?",
+    "options": [
+      "It converges to $2$",
+      "It converges to $\\frac{1}{2}$",
+      "It has no sum because its signs keep changing",
+      "It converges to $\\frac{2}{3}$"
+    ],
+    "answer": 3,
+    "explanation": "It is a GP with $a = 1$ and $r = -\\frac{1}{2}$, and $|r| < 1$, so the sum is $\\frac{1}{1 - (-1/2)} = \\frac{2}{3}$. The value $2$ comes from ignoring the minus signs."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which one of the following statements is false? (Here $n$ is a natural number.)",
+    "options": [
+      "$\\sum_{k=1}^{n} k^3 = \\left(\\sum_{k=1}^{n} k\\right)^2$",
+      "$\\sum_{k=1}^{n} k = \\frac{n(n+1)}{2}$",
+      "$\\sum_{k=1}^{n} (2k - 1) = n^2$",
+      "$\\sum_{k=1}^{n} k^2 = \\frac{n(n+1)(2n+1)}{3}$"
+    ],
+    "answer": 3,
+    "explanation": "The correct formula is $\\sum k^2 = \\frac{n(n+1)(2n+1)}{6}$; for $n = 1$ the stated version gives $2$ instead of $1$. The other three are standard results."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Let $S_n$ be the sum of the first $n$ terms of an AP with $n$th term $t_n$. Which one of the following statements is true?",
+    "options": [
+      "$S_n = n\\,t_n$ for every AP",
+      "$t_n = S_n - S_{n-1}$ for every $n \\ge 2$",
+      "$S_{2n} = 2S_n$ for every AP",
+      "$t_n = S_n - S_{n+1}$ for every $n \\ge 1$"
+    ],
+    "answer": 1,
+    "explanation": "$S_n$ is $S_{n-1}$ plus the $n$th term, so $t_n = S_n - S_{n-1}$. $S_n - S_{n+1} = -t_{n+1}$, and the other two hold only when the common difference is zero."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A sequence has partial sums $S_n = 3n^2 + 2n$. Decide which claim about its terms is correct.",
+    "options": [
+      "The sequence is an AP whose first term is $2$",
+      "The sequence is an AP with common difference $6$",
+      "The sequence is an AP with common difference $3$",
+      "The sequence is a GP"
+    ],
+    "answer": 1,
+    "explanation": "$t_n = S_n - S_{n-1} = 6n - 1$ for $n \\ge 2$, and $t_1 = S_1 = 5$ fits the same rule, so the terms $5, 11, 17, \\ldots$ form an AP with difference $6$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Its first $n$ terms add up to $2n^2 + 3n + 1$ for every $n$. Pick the one correct claim about this sequence.",
+    "options": [
+      "The sequence is an AP with first term $6$ and common difference $3$",
+      "The sequence is an AP with common difference $4$",
+      "Every term of the sequence, including the first, equals $4n + 1$",
+      "The sequence is not an AP, though its terms from the second onward are in AP"
+    ],
+    "answer": 3,
+    "explanation": "For $n \\ge 2$, $t_n = S_n - S_{n-1} = 4n + 1$, giving $9, 13, 17, \\ldots$, but $t_1 = S_1 = 6$, not $5$. Because of the constant term, the first gap is $3$ while later gaps are $4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "About a GP whose terms are all positive, which one of the following statements is true?",
+    "options": [
+      "Each term other than the first is the arithmetic mean of the terms just before and after it",
+      "The ratio of consecutive terms grows as we move along the sequence",
+      "Each term other than the first is the geometric mean of the terms just before and after it",
+      "The sum of its first $n$ terms is $\\frac{a(1 - r^n)}{1 - r}$ even when $r = 1$"
+    ],
+    "answer": 2,
+    "explanation": "In a GP $\\frac{t_n}{t_{n-1}} = \\frac{t_{n+1}}{t_n}$, so $t_n^2 = t_{n-1}t_{n+1}$. The ratio is fixed, and at $r = 1$ the formula divides by zero; the sum is then $na$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "If three nonzero numbers $a, b, c$ are in harmonic progression, which one of the following statements is true?",
+    "options": [
+      "$\\frac{1}{b} = \\frac{1}{a} + \\frac{1}{c}$",
+      "$b^2 = ac$",
+      "$b = \\frac{a + c}{2ac}$",
+      "$b = \\frac{2ac}{a + c}$"
+    ],
+    "answer": 3,
+    "explanation": "In an HP the reciprocals are in AP: $\\frac{2}{b} = \\frac{1}{a} + \\frac{1}{c} = \\frac{a + c}{ac}$, so $b = \\frac{2ac}{a + c}$. $b^2 = ac$ is the GP condition."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "An infinite GP has a positive first term $a$ and a finite sum $S$. Which one of the following statements is true?",
+    "options": [
+      "$S$ is positive even if the common ratio is negative",
+      "$S$ can be smaller than $a$ only when the common ratio is positive",
+      "If the common ratio is negative, then $S$ is negative",
+      "$S$ is always greater than $a$"
+    ],
+    "answer": 0,
+    "explanation": "A finite sum needs $-1 < r < 1$, so $1 - r > 0$ and $S = \\frac{a}{1 - r} > 0$. For $r < 0$ we get $1 - r > 1$, so $S < a$: the sum is smaller than $a$ exactly when $r$ is negative."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "About $f(x) = x + \\frac{4}{x}$ for $x > 0$, which one of the following statements is true?",
+    "options": [
+      "Its least value is $4$, reached at $x = 4$",
+      "It has no least value because $x$ can be made very small",
+      "Its least value is $5$, reached at $x = 1$",
+      "Its least value is $4$, reached at $x = 2$"
+    ],
+    "answer": 3,
+    "explanation": "By AM $\\ge$ GM, $x + \\frac{4}{x} \\ge 2\\sqrt{x \\cdot \\frac{4}{x}} = 4$, with equality when $x = \\frac{4}{x}$, that is $x = 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "About the series $\\sum_{n=1}^{\\infty} \\frac{n}{2^n} = \\frac{1}{2} + \\frac{2}{4} + \\frac{3}{8} + \\cdots$, which one of the following statements is true?",
+    "options": [
+      "It diverges because its numerators grow without bound",
+      "It converges to $2$",
+      "It converges to $4$",
+      "It converges to $1$"
+    ],
+    "answer": 1,
+    "explanation": "Let $S = \\sum \\frac{n}{2^n}$. Then $S - \\frac{S}{2} = \\frac{1}{2} + \\frac{1}{4} + \\frac{1}{8} + \\cdots = 1$, so $\\frac{S}{2} = 1$ and $S = 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "About the AP $7, 11, 15, \\ldots, 203$, which one of the following statements is true?",
+    "options": [
+      "It has $50$ terms",
+      "Its single middle term is $105$",
+      "It has $49$ terms",
+      "It has $51$ terms"
+    ],
+    "answer": 0,
+    "explanation": "$7 + 4(n - 1) = 203$ gives $n - 1 = 49$, so $n = 50$. With an even number of terms there are two middle terms, $103$ and $107$; $105$ is not even a term."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "About any finite AP, which one of the following statements is true?",
+    "options": [
+      "Its middle term is always half the sum of all its terms",
+      "Two terms equally far from the beginning and the end add up to the first term plus the last term",
+      "Two terms equally far from the beginning and the end have the same product as the first and last terms",
+      "The sum of all its terms equals the number of terms times the last term"
+    ],
+    "answer": 1,
+    "explanation": "The $k$th term from the start is $a + (k-1)d$ and the $k$th from the end is $l - (k-1)d$; their sum is $a + l$ for every $k$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which one of the following statements is true? (Here $n$ is a natural number.)",
+    "options": [
+      "$\\sum_{k=1}^{n} k(k+1) = \\frac{n(n+1)(n+2)}{6}$",
+      "$\\sum_{k=1}^{n} k(k+1) = \\frac{n(n+1)(n+2)}{3}$",
+      "$\\sum_{k=1}^{n} k(k+1) = \\frac{n(n+1)(2n+1)}{6}$",
+      "$\\sum_{k=1}^{n} k(k+1) = \\frac{n(n+1)(n+2)}{2}$"
+    ],
+    "answer": 1,
+    "explanation": "$\\sum (k^2 + k) = \\frac{n(n+1)(2n+1)}{6} + \\frac{n(n+1)}{2} = \\frac{n(n+1)(2n+4)}{6} = \\frac{n(n+1)(n+2)}{3}$. Check $n = 1$: $1 \\cdot 2 = 2 = \\frac{1 \\cdot 2 \\cdot 3}{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "About the series $\\frac{1}{1 \\cdot 2} + \\frac{1}{2 \\cdot 3} + \\frac{1}{3 \\cdot 4} + \\cdots$ continued forever, which one of the following statements is true?",
+    "options": [
+      "It converges to $\\frac{1}{2}$",
+      "It converges to $2$",
+      "It diverges, just like the harmonic series",
+      "It converges to $1$"
+    ],
+    "answer": 3,
+    "explanation": "$\\frac{1}{k(k+1)} = \\frac{1}{k} - \\frac{1}{k+1}$, so the first $n$ terms add to $1 - \\frac{1}{n+1}$, which tends to $1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "About infinite series, which one of the following statements is true?",
+    "options": [
+      "$\\sum_{n=1}^{\\infty} \\frac{1}{n}$ converges because its terms tend to $0$",
+      "$\\sum_{n=1}^{\\infty} \\frac{1}{n}$ diverges even though its terms tend to $0$",
+      "$\\sum_{n=1}^{\\infty} \\frac{1}{n^2}$ diverges",
+      "$\\sum_{n=1}^{\\infty} (-1)^n$ has sum $0$, since its terms cancel in pairs"
+    ],
+    "answer": 1,
+    "explanation": "Grouping $\\frac{1}{3} + \\frac{1}{4} > \\frac{1}{2}$, $\\frac{1}{5} + \\cdots + \\frac{1}{8} > \\frac{1}{2}$, and so on shows the harmonic partial sums grow without bound. $\\sum \\frac{1}{n^2}$ converges, and the partial sums of $\\sum (-1)^n$ swing between $-1$ and $0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If three nonzero real numbers $a, b, c$ are in AP and also in GP, which one of the following statements is true?",
+    "options": [
+      "No three numbers can be in AP and GP at the same time",
+      "$a + c = b^2$",
+      "$a = b = c$",
+      "$a, b, c$ must be in the ratio $1 : 2 : 4$"
+    ],
+    "answer": 2,
+    "explanation": "AP gives $a + c = 2b$ and GP gives $ac = b^2$, so $a$ and $c$ are roots of $x^2 - 2bx + b^2 = (x - b)^2 = 0$. Hence $a = c = b$, and a constant nonzero list is both an AP and a GP."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $a, b, c$ are in AP, which one of the following statements is true?",
+    "options": [
+      "$2^a, 2^b, 2^c$ are in AP",
+      "$a^2, b^2, c^2$ are in AP",
+      "$\\frac{1}{a}, \\frac{1}{b}, \\frac{1}{c}$ are in AP",
+      "$a + k,\\ b + k,\\ c + k$ are in AP for every constant $k$"
+    ],
+    "answer": 3,
+    "explanation": "Adding $k$ leaves the differences $b - a$ and $c - b$ unchanged. Since $2^b/2^a = 2^c/2^b$, the powers of $2$ are in GP, not AP; squares and reciprocals of an AP are generally not in AP."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "About the sequence $1, 3, 6, 10, 15, \\ldots$, which one of the following statements is true?",
+    "options": [
+      "Its $n$th term is $2n - 1$",
+      "It is an AP with common difference $2$",
+      "Its $n$th term is $\\frac{n(n+1)}{2}$",
+      "Its $n$th term is $\\frac{n(n-1)}{2}$"
+    ],
+    "answer": 2,
+    "explanation": "The gaps are $2, 3, 4, 5, \\ldots$, so $t_n = 1 + 2 + \\cdots + n = \\frac{n(n+1)}{2}$; check $t_4 = 10$. $\\frac{n(n-1)}{2}$ gives $0$ for the first term."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A GP has $n$ positive terms, first term $a$ and last term $l$. Which one of the following statements is true?",
+    "options": [
+      "The product of all its terms is $\\frac{n}{2}(a + l)$",
+      "The product of all its terms is $\\frac{(al)^n}{2}$",
+      "The product of all its terms is $(al)^n$",
+      "The product of all its terms is $(al)^{n/2}$"
+    ],
+    "answer": 3,
+    "explanation": "Terms equally far from the two ends multiply to $al$. Pairing them gives $P^2 = (al)^n$, so $P = (al)^{n/2}$. The expression $\\frac{n}{2}(a + l)$ is the sum of an AP."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "When $n$ arithmetic means are inserted between $a$ and $b$, which one of the following statements is true?",
+    "options": [
+      "The common difference of the resulting AP is $\\frac{b - a}{n + 1}$",
+      "The common difference of the resulting AP is $\\frac{b - a}{n}$",
+      "The common difference of the resulting AP is $\\frac{b - a}{n - 1}$",
+      "The sum of the $n$ inserted means is $n(a + b)$"
+    ],
+    "answer": 0,
+    "explanation": "The AP then has $n + 2$ terms, so $b = a + (n+1)d$ and $d = \\frac{b - a}{n+1}$. The $n$ means add to $\\frac{n}{2}(a + b)$, not $n(a + b)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Logarithm and Exponential Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "About the exponential series and its uses, which one of the following statements is false?",
+    "options": [
+      "The terms of the series for $e^{-x}$ alternate in sign when $x > 0$",
+      "$e^x = \\sum_{n=0}^{\\infty} \\frac{x^n}{n!}$",
+      "The series $1 + x + \\frac{x^2}{2!} + \\frac{x^3}{3!} + \\cdots$ equals $e^x$ only when $|x| < 1$",
+      "Putting $x = 1$ in the series for $e^x$ gives $e = \\sum_{n=0}^{\\infty} \\frac{1}{n!}$"
+    ],
+    "answer": 2,
+    "explanation": "The exponential series converges to $e^x$ for every real $x$, because $n!$ grows faster than any power $|x|^n$. The restriction $|x| < 1$ belongs to the logarithmic series."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Logarithm and Exponential Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "About the logarithmic series, which one of the following statements is true?",
+    "options": [
+      "$\\ln(1 + x) = x - \\frac{x^2}{2!} + \\frac{x^3}{3!} - \\cdots$ for $-1 < x \\le 1$",
+      "$\\ln(1 + x) = x - \\frac{x^2}{2} + \\frac{x^3}{3} - \\cdots$ for every real $x$",
+      "$\\ln(1 + x) = x - \\frac{x^2}{2} + \\frac{x^3}{3} - \\cdots$ for $-1 < x \\le 1$",
+      "$\\ln(1 + x) = x + \\frac{x^2}{2} + \\frac{x^3}{3} + \\cdots$ for $|x| < 1$"
+    ],
+    "answer": 2,
+    "explanation": "The series for $\\ln(1+x)$ has alternating signs and denominators $1, 2, 3, \\ldots$ (no factorials), and it converges only for $-1 < x \\le 1$. The all-plus series equals $-\\ln(1 - x)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Logarithm and Exponential Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "About the series $1 - \\frac{1}{2} + \\frac{1}{3} - \\frac{1}{4} + \\cdots$, which one of the following statements is true?",
+    "options": [
+      "Its sum is $\\frac{1}{2}$",
+      "Its sum is $e^{-1}$",
+      "It diverges, as the harmonic series does",
+      "Its sum is $\\ln 2$"
+    ],
+    "answer": 3,
+    "explanation": "Put $x = 1$ in $\\ln(1 + x) = x - \\frac{x^2}{2} + \\frac{x^3}{3} - \\cdots$, which is allowed at $x = 1$; the sum is $\\ln 2$. $e^{-1}$ is $1 - 1 + \\frac{1}{2!} - \\frac{1}{3!} + \\cdots$, with factorials."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Logarithm and Exponential Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "About the number $e$, which one of the following statements is true?",
+    "options": [
+      "$\\sum_{n=0}^{\\infty} \\frac{(-1)^n}{n!} = -e$",
+      "$\\sum_{n=1}^{\\infty} \\frac{1}{n!} = e$",
+      "$e$ is the rational number $2.718$",
+      "$e$ lies between $2$ and $3$"
+    ],
+    "answer": 3,
+    "explanation": "$e = 1 + 1 + \\frac{1}{2!} + \\cdots$ exceeds $2$, and the tail after $1 + 1$ is less than $\\frac{1}{2} + \\frac{1}{4} + \\cdots = 1$, so $2 < e < 3$. Starting at $n = 1$ gives $e - 1$, and the alternating sum is $\\frac{1}{e}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Logarithm and Exponential Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "About $\\frac{1}{2!} + \\frac{1}{4!} + \\frac{1}{6!} + \\cdots$, which one of the following statements is true?",
+    "options": [
+      "Its sum is $\\frac{(e - 1)^2}{2e}$",
+      "Its sum is $\\frac{e + e^{-1}}{2}$",
+      "Its sum is $e - 2$",
+      "Its sum is $\\frac{e - e^{-1}}{2}$"
+    ],
+    "answer": 0,
+    "explanation": "$\\frac{e + e^{-1}}{2} = 1 + \\frac{1}{2!} + \\frac{1}{4!} + \\cdots$, so the given sum is $\\frac{e + e^{-1}}{2} - 1 = \\frac{e^2 - 2e + 1}{2e} = \\frac{(e-1)^2}{2e}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Logarithm and Exponential Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Keeping only the odd factorials, what is the value of $\\frac{1}{1!} + \\frac{1}{3!} + \\frac{1}{5!} + \\cdots$? Pick the correct claim.",
+    "options": [
+      "Its sum is $e - 1$",
+      "Its sum is $\\frac{e^2 - 1}{2e}$",
+      "Its sum is $\\frac{e^2 + 1}{2e}$",
+      "Its sum is $\\frac{e - 1}{2}$"
+    ],
+    "answer": 1,
+    "explanation": "Subtracting $e^{-1} = 1 - \\frac{1}{1!} + \\frac{1}{2!} - \\cdots$ from $e$ leaves twice the odd terms, so the sum is $\\frac{e - e^{-1}}{2} = \\frac{e^2 - 1}{2e}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Logarithm and Exponential Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "About the expansion of $e^{2x}$ in powers of $x$, which one of the following statements is true?",
+    "options": [
+      "The series converges only for $|x| < \\frac{1}{2}$",
+      "The coefficient of $x^n$ is $\\frac{2}{n!}$",
+      "Every coefficient after the first is less than $1$",
+      "The coefficient of $x^n$ is $\\frac{2^n}{n!}$"
+    ],
+    "answer": 3,
+    "explanation": "Replacing $x$ by $2x$ in $e^x = \\sum \\frac{x^n}{n!}$ gives $\\sum \\frac{2^n x^n}{n!}$. The coefficient of $x^2$ is $\\frac{4}{2} = 2$, and the series converges for every $x$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Logarithm and Exponential Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For $|x| < 1$, which one of the following statements about $\\ln\\frac{1 + x}{1 - x}$ is true?",
+    "options": [
+      "It equals $2\\left(x + \\frac{x^2}{2} + \\frac{x^3}{3} + \\cdots\\right)$",
+      "Its expansion contains every power of $x$ with a nonzero coefficient",
+      "It equals $2\\left(x + \\frac{x^3}{3} + \\frac{x^5}{5} + \\cdots\\right)$",
+      "It equals $2\\left(\\frac{x^2}{2} + \\frac{x^4}{4} + \\cdots\\right)$"
+    ],
+    "answer": 2,
+    "explanation": "$\\ln(1 + x) - \\ln(1 - x)$: the even powers cancel and the odd powers double, giving $2\\left(x + \\frac{x^3}{3} + \\frac{x^5}{5} + \\cdots\\right)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Logarithm and Exponential Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "About coefficients in logarithmic series, which one of the following statements is true?",
+    "options": [
+      "The coefficient of $x^3$ in $\\ln(1 + x)$ is $-\\frac{1}{3}$",
+      "The coefficient of $x^5$ in $\\ln(1 + x)$ is $\\frac{1}{5!}$",
+      "The coefficient of $x^4$ in $\\ln(1 + x)$ is $-\\frac{1}{4}$",
+      "The coefficient of $x^4$ in $\\ln(1 - x)$ is $\\frac{1}{4}$"
+    ],
+    "answer": 2,
+    "explanation": "In $\\ln(1 + x)$ the coefficient of $x^n$ is $\\frac{(-1)^{n+1}}{n}$, so $x^4$ has $-\\frac{1}{4}$ and $x^3$ has $+\\frac{1}{3}$. In $\\ln(1 - x)$ every coefficient is negative."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Logarithm and Exponential Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which one of the following statements is false? (All bases are positive and not $1$, and $m, n > 0$.)",
+    "options": [
+      "$\\log_a 1 = 0$",
+      "$\\log_a (m^n) = n\\log_a m$",
+      "$\\log_a b \\cdot \\log_b a = 1$",
+      "$\\log(m + n) = \\log m + \\log n$"
+    ],
+    "answer": 3,
+    "explanation": "The product rule is $\\log(mn) = \\log m + \\log n$; for a sum there is no such rule (for example $\\log 2 \\ne \\log 1 + \\log 1 = 0$). The other three are standard laws."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Logarithm and Exponential Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For positive $a \\ne 1$ and $b > 0$, which one of the following statements is true?",
+    "options": [
+      "$\\log_{1/a} b = \\log_a b$",
+      "$\\log_a (b^2) = (\\log_a b)^2$",
+      "$\\log_{a^2} b = \\frac{1}{2}\\log_a b$",
+      "$\\log_{a^2} b = 2\\log_a b$"
+    ],
+    "answer": 2,
+    "explanation": "By change of base, $\\log_{a^2} b = \\frac{\\ln b}{2\\ln a} = \\frac{1}{2}\\log_a b$. Also $\\log_a b^2 = 2\\log_a b$ and $\\log_{1/a} b = -\\log_a b$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Logarithm and Exponential Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "About $e^x$ and the first terms of its series, which one of the following statements is true?",
+    "options": [
+      "$e^x \\ge 1 + x + \\frac{x^2}{2}$ for every real $x$",
+      "$e^x > 1 + x$ for every real $x$",
+      "$e^x \\ge 1 + x$ for every real $x$, with equality only at $x = 0$",
+      "$e^x \\le 1 + x$ for every negative $x$"
+    ],
+    "answer": 2,
+    "explanation": "$g(x) = e^x - 1 - x$ has $g'(x) = e^x - 1$, so its least value is $g(0) = 0$. At $x = -1$, $e^{-1} \\approx 0.37 < 0.5 = 1 - 1 + \\frac{1}{2}$, so the quadratic bound fails for negative $x$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Logarithm and Exponential Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "About the series $\\sum_{n=1}^{\\infty} \\frac{n}{n!} = \\frac{1}{1!} + \\frac{2}{2!} + \\frac{3}{3!} + \\cdots$, which one of the following statements is true?",
+    "options": [
+      "Its sum is $e - 1$",
+      "Its sum is $2e$",
+      "Its sum is $1$",
+      "Its sum is $e$"
+    ],
+    "answer": 3,
+    "explanation": "$\\frac{n}{n!} = \\frac{1}{(n-1)!}$, so the series is $\\frac{1}{0!} + \\frac{1}{1!} + \\frac{1}{2!} + \\cdots = e$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Logarithm and Exponential Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "About the series $\\sum_{n=1}^{\\infty} \\frac{n^2}{n!}$, which one of the following statements is true?",
+    "options": [
+      "Its sum is $2e$",
+      "Its sum is $e^2$",
+      "Its sum is $e + 1$",
+      "Its sum is $e$"
+    ],
+    "answer": 0,
+    "explanation": "$\\frac{n^2}{n!} = \\frac{n}{(n-1)!} = \\frac{(n-1) + 1}{(n-1)!}$, so the sum is $\\sum_{n \\ge 2} \\frac{1}{(n-2)!} + \\sum_{n \\ge 1} \\frac{1}{(n-1)!} = e + e = 2e$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Logarithm and Exponential Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "About $\\left(1 + \\frac{1}{n}\\right)^n$ as the natural number $n$ grows, which one of the following statements is true?",
+    "options": [
+      "It grows without bound",
+      "It tends to $1$, because $1 + \\frac{1}{n}$ tends to $1$",
+      "With $\\frac{2}{n}$ in place of $\\frac{1}{n}$ the limit becomes $2e$",
+      "It increases towards $e$"
+    ],
+    "answer": 3,
+    "explanation": "$\\left(1 + \\frac{1}{n}\\right)^n$ takes the values $2, 2.25, 2.37, \\ldots$ and approaches $e$. With $\\frac{2}{n}$ the limit is $e^2$, not $2e$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Logarithm and Exponential Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Linking natural and common logarithms of a positive number $x$, which relation is correct?",
+    "options": [
+      "$\\ln x = \\log_{10} x + \\ln 10$",
+      "$\\ln x = \\log_{10} x \\cdot \\log_{10} e$",
+      "$\\log_{10} e = \\ln 10$",
+      "$\\ln x = \\frac{\\log_{10} x}{\\log_{10} e}$"
+    ],
+    "answer": 3,
+    "explanation": "Change of base gives $\\ln x = \\log_e x = \\frac{\\log_{10} x}{\\log_{10} e}$. Also $\\log_{10} e = \\frac{1}{\\ln 10}$, not $\\ln 10$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Logarithm and Exponential Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For a positive constant $a$, which one of the following statements about the expansion of $a^x$ is true?",
+    "options": [
+      "$a^x = 1 + x\\log_{10} a + \\frac{(x\\log_{10} a)^2}{2!} + \\cdots$ for every real $x$",
+      "The expansion of $a^x$ in powers of $x$ is valid only when $a > 1$",
+      "$a^x = 1 + ax + \\frac{(ax)^2}{2!} + \\cdots$ for every real $x$",
+      "$a^x = 1 + x\\ln a + \\frac{(x\\ln a)^2}{2!} + \\cdots$ for every real $x$"
+    ],
+    "answer": 3,
+    "explanation": "$a^x = e^{x\\ln a}$, so the exponential series with $x\\ln a$ in place of $x$ applies for every $a > 0$ and every real $x$. The natural log is needed, not $\\log_{10}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Logarithm and Exponential Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "About the expansion of $e^x\\ln(1 + x)$ in powers of $x$ (for $-1 < x \\le 1$), which one of the following statements is true?",
+    "options": [
+      "The coefficient of $x$ in it is $0$",
+      "It has no constant term and the coefficient of $x^2$ is $\\frac{1}{2}$",
+      "The coefficient of $x^2$ in it is $-\\frac{1}{2}$",
+      "Its constant term is $1$"
+    ],
+    "answer": 1,
+    "explanation": "$\\left(1 + x + \\frac{x^2}{2} + \\cdots\\right)\\left(x - \\frac{x^2}{2} + \\cdots\\right) = x + \\left(1 - \\frac{1}{2}\\right)x^2 + \\cdots$. So there is no constant term, the $x$ coefficient is $1$ and the $x^2$ coefficient is $\\frac{1}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Logarithm and Exponential Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "About where the series $x - \\frac{x^2}{2} + \\frac{x^3}{3} - \\cdots$ for $\\ln(1 + x)$ converges, which one of the following statements is true?",
+    "options": [
+      "It converges at both $x = 1$ and $x = -1$",
+      "It converges at $x = 1$ but not at $x = -1$",
+      "It converges at $x = 2$, with sum $\\ln 3$",
+      "It converges at $x = -1$ but not at $x = 1$"
+    ],
+    "answer": 1,
+    "explanation": "At $x = 1$ it becomes $1 - \\frac{1}{2} + \\frac{1}{3} - \\cdots = \\ln 2$. At $x = -1$ it becomes $-(1 + \\frac{1}{2} + \\frac{1}{3} + \\cdots)$, which diverges, and for $x > 1$ the terms do not even tend to $0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Logarithm and Exponential Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "About the series for $e^x$ and $e^{-x}$, which one of the following statements is true?",
+    "options": [
+      "$\\frac{e^x + e^{-x}}{2} = 1 + \\frac{x^2}{2!} + \\frac{x^4}{4!} + \\cdots$",
+      "The product $e^x e^{-x}$ has a nonzero coefficient of $x^2$",
+      "$e^x + e^{-x} = 2 + x^2 + x^4 + x^6 + \\cdots$",
+      "$\\frac{e^x - e^{-x}}{2}$ contains only even powers of $x$"
+    ],
+    "answer": 0,
+    "explanation": "Adding the two series cancels the odd powers and doubles the even ones, so half the sum is $1 + \\frac{x^2}{2!} + \\frac{x^4}{4!} + \\cdots$. The difference keeps only odd powers, and $e^x e^{-x} = 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Logarithm and Exponential Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Given $\\log_{10} 2 = 0.3010$, which one of the following statements is true?",
+    "options": [
+      "$\\log_{10} 20 = 3.010$",
+      "$\\log_{10} 5 = 0.6990$",
+      "$\\log_{10} 4 = 0.0906$",
+      "$\\log_{10} 5 = 0.7525$"
+    ],
+    "answer": 1,
+    "explanation": "$\\log_{10} 5 = \\log_{10} 10 - \\log_{10} 2 = 1 - 0.3010 = 0.6990$. Also $\\log_{10} 4 = 2(0.3010) = 0.6020$ and $\\log_{10} 20 = 1.3010$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Logarithm and Exponential Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "About the series for $\\ln(1 - x)$, which one of the following statements is true?",
+    "options": [
+      "$\\ln(1 - x) = -x + \\frac{x^2}{2} - \\frac{x^3}{3} + \\cdots$ for $-1 \\le x < 1$",
+      "$-\\ln(1 - x) = x + \\frac{x^2}{2} + \\frac{x^3}{3} + \\cdots$ for $|x| < 2$",
+      "$-\\ln(1 - x) = x + \\frac{x^2}{2} + \\frac{x^3}{3} + \\cdots$ for $-1 \\le x < 1$",
+      "$\\ln\\frac{1}{1 - x} = 1 + x + x^2 + x^3 + \\cdots$ for $|x| < 1$"
+    ],
+    "answer": 2,
+    "explanation": "Replacing $x$ by $-x$ in the series for $\\ln(1 + x)$ makes every term negative: $\\ln(1 - x) = -x - \\frac{x^2}{2} - \\frac{x^3}{3} - \\cdots$, valid for $-1 \\le x < 1$. $1 + x + x^2 + \\cdots$ is $\\frac{1}{1-x}$ itself, not its log."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Binomial Theorem",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "About the expansion of $(a + b)^n$ for a natural number $n$, which one of the following statements is true?",
+    "options": [
+      "It has $n + 1$ terms",
+      "Its $r$th term is $\\binom{n}{r}a^{n-r}b^r$",
+      "It has $n$ terms",
+      "The sum of its binomial coefficients is $2^{n+1}$"
+    ],
+    "answer": 0,
+    "explanation": "The powers of $b$ run from $0$ to $n$, giving $n + 1$ terms. The general term $\\binom{n}{r}a^{n-r}b^r$ is the $(r+1)$th term, and the coefficients add to $2^n$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Binomial Theorem",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "About middle terms in binomial expansions, which one of the following statements is true?",
+    "options": [
+      "When $n$ is even, $(x + y)^n$ has two middle terms",
+      "The middle term of $(1 + x)^{10}$ is its 5th term",
+      "When $n$ is odd, $(x + y)^n$ has a single middle term, the $\\frac{n+1}{2}$th",
+      "When $n$ is even, $(x + y)^n$ has exactly one middle term, the $\\left(\\frac{n}{2} + 1\\right)$th"
+    ],
+    "answer": 3,
+    "explanation": "For even $n$ there are $n + 1$ (an odd number of) terms, so one sits in the middle at position $\\frac{n}{2} + 1$; for $(1 + x)^{10}$ that is the 6th term. Odd $n$ gives two middle terms."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Binomial Theorem",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which one of the following statements is false? (Here $n \\ge 2$ is a natural number.)",
+    "options": [
+      "$\\sum_{r=0}^{n} (-1)^r\\binom{n}{r} = 0$",
+      "$\\sum_{r=0}^{n} r\\binom{n}{r} = n\\,2^n$",
+      "$\\binom{n}{0} + \\binom{n}{2} + \\binom{n}{4} + \\cdots = 2^{n-1}$",
+      "$\\sum_{r=0}^{n} \\binom{n}{r} = 2^n$"
+    ],
+    "answer": 1,
+    "explanation": "Since $r\\binom{n}{r} = n\\binom{n-1}{r-1}$, the sum is $n\\,2^{n-1}$, not $n\\,2^n$. The other three follow from putting $x = 1$ and $x = -1$ in $(1 + x)^n$ and adding."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Binomial Theorem",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "About Pascal's rule linking neighbouring binomial coefficients, which form is correct?",
+    "options": [
+      "$\\binom{n}{r} + \\binom{n}{r+1} = \\binom{n+1}{r}$",
+      "$\\binom{n+1}{r} = 2\\binom{n}{r}$",
+      "$\\binom{n}{r} = \\binom{n}{n + r}$",
+      "$\\binom{n}{r} + \\binom{n}{r-1} = \\binom{n+1}{r}$"
+    ],
+    "answer": 3,
+    "explanation": "Pascal's rule adds two neighbouring entries of row $n$ to give the entry below, $\\binom{n+1}{r}$, where $r$ is the larger lower index. The symmetry rule is $\\binom{n}{r} = \\binom{n}{n - r}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Binomial Theorem",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "About the term free of $x$ in $\\left(x + \\frac{1}{x}\\right)^n$, which one of the following statements is true?",
+    "options": [
+      "Such a term exists only when $n$ is even",
+      "In $\\left(x + \\frac{1}{x}\\right)^4$ it equals $4$",
+      "Such a term exists for every natural number $n$",
+      "In $\\left(x + \\frac{1}{x}\\right)^6$ it is the 3rd term"
+    ],
+    "answer": 0,
+    "explanation": "The general term $\\binom{n}{r}x^{n - 2r}$ is free of $x$ when $r = \\frac{n}{2}$, which needs even $n$. For $n = 6$ that is $r = 3$, the 4th term; for $n = 4$ it is $\\binom{4}{2} = 6$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Binomial Theorem",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "About the expansion of $\\left(2x - \\frac{1}{x^2}\\right)^9$, which one of the following statements is true?",
+    "options": [
+      "It has $9$ terms",
+      "All of its coefficients are positive",
+      "Its term free of $x$ is the 4th term and is negative",
+      "Its term free of $x$ is the 3rd term"
+    ],
+    "answer": 2,
+    "explanation": "$T_{r+1} = \\binom{9}{r}(2x)^{9-r}\\left(-\\frac{1}{x^2}\\right)^r$ has power $9 - 3r$, which is $0$ at $r = 3$. That is the 4th term, $-\\binom{9}{3}2^6 = -5376$; the expansion has $10$ terms with alternating signs."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Binomial Theorem",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "About the binomial coefficients of $(1 + x)^n$, which one of the following statements is true?",
+    "options": [
+      "The coefficients keep increasing up to the last one",
+      "When $n$ is even, there are two equal greatest coefficients",
+      "When $n$ is odd, the two middle coefficients are equal and are the greatest",
+      "The first coefficient is the greatest"
+    ],
+    "answer": 2,
+    "explanation": "The coefficients rise to the middle and then fall symmetrically. For odd $n$, $\\binom{n}{\\frac{n-1}{2}} = \\binom{n}{\\frac{n+1}{2}}$ is the shared maximum; for even $n$ there is one greatest coefficient."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Binomial Theorem",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "About the binomial expansion for a negative index, which one of the following statements is true?",
+    "options": [
+      "The expansion of $(1 + x)^{-1}$ has only finitely many terms",
+      "$(1 - x)^{-1} = 1 - x + x^2 - x^3 + \\cdots$ for $|x| < 1$",
+      "$(1 + x)^{-1} = 1 - x + x^2 - x^3 + \\cdots$ for every real $x$",
+      "$(1 + x)^{-1} = 1 - x + x^2 - x^3 + \\cdots$ for $|x| < 1$"
+    ],
+    "answer": 3,
+    "explanation": "$(1 + x)^{-1}$ is the sum of the GP $1 - x + x^2 - \\cdots$ with ratio $-x$, valid only when $|x| < 1$, and it never stops. $(1 - x)^{-1} = 1 + x + x^2 + \\cdots$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Binomial Theorem",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Expanding $(1 - x)^{-2}$ in ascending powers of $x$, with $|x| < 1$, which claim is correct?",
+    "options": [
+      "It equals $1 + 2x + 4x^2 + 8x^3 + \\cdots$",
+      "The coefficient of $x^n$ in it is $n$",
+      "It equals $1 - 2x + 3x^2 - 4x^3 + \\cdots$",
+      "It equals $1 + 2x + 3x^2 + 4x^3 + \\cdots$"
+    ],
+    "answer": 3,
+    "explanation": "The coefficient of $x^n$ in $(1 - x)^{-2}$ is $\\frac{2 \\cdot 3 \\cdots (n+1)}{n!} = n + 1$, giving $1 + 2x + 3x^2 + \\cdots$. The alternating series is $(1 + x)^{-2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Binomial Theorem",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "About the expansion of $\\sqrt{1 + x}$ for $|x| < 1$, which one of the following statements is true?",
+    "options": [
+      "The expansion ends after three terms",
+      "The coefficient of $x^2$ is $\\frac{1}{8}$",
+      "The coefficient of $x^2$ is $-\\frac{1}{8}$",
+      "The coefficient of $x^2$ is $-\\frac{1}{4}$"
+    ],
+    "answer": 2,
+    "explanation": "The coefficient of $x^2$ in $(1 + x)^{1/2}$ is $\\frac{\\frac{1}{2}\\left(-\\frac{1}{2}\\right)}{2!} = -\\frac{1}{8}$. With a fractional index the series never terminates."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Binomial Theorem",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "About sums of coefficients in binomial expansions, which one of the following statements is true?",
+    "options": [
+      "The sum of the coefficients of a polynomial in $x$ is found by putting $x = 0$",
+      "The coefficients of $(3x - 1)^4$ add up to $81$",
+      "The coefficients of $(x + y)^n$ add up to $n + 1$",
+      "The coefficients of $(1 - 2x)^5$ add up to $-1$"
+    ],
+    "answer": 3,
+    "explanation": "Putting $x = 1$ gives the sum of the coefficients: $(1 - 2)^5 = -1$ and $(3 - 1)^4 = 16$. For $(x + y)^n$ the sum is $2^n$, and $x = 0$ only gives the constant term."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Binomial Theorem",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For natural numbers $n \\ge r$, which one of the following statements is true?",
+    "options": [
+      "The coefficients of $x^r$ and $x^{n-r}$ in $(1 + x)^n$ are equal",
+      "Every coefficient of $(1 - x)^n$ is positive",
+      "The coefficient of $x^r$ in $(1 + x)^n$ is $\\binom{n}{r+1}$",
+      "The coefficient of $x^r$ in $(2 + x)^n$ is $\\binom{n}{r}2^r$"
+    ],
+    "answer": 0,
+    "explanation": "Both coefficients equal $\\binom{n}{r} = \\binom{n}{n-r}$. In $(2 + x)^n$ the $x^r$ term is $\\binom{n}{r}2^{n-r}x^r$, and $(1 - x)^n$ has alternating signs."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Binomial Theorem",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "About each term of the expansion of $(a + b)^n$, which one of the following statements is true?",
+    "options": [
+      "The powers of $a$ and $b$ in it add up to $n + 1$",
+      "The powers of $a$ and $b$ in it add up to $n$",
+      "In $(a - b)^n$, every term after the first is negative",
+      "Its coefficients are symmetric only when $n$ is even"
+    ],
+    "answer": 1,
+    "explanation": "Each term is $\\binom{n}{r}a^{n-r}b^r$, and $(n - r) + r = n$. The coefficients are always symmetric, and in $(a - b)^n$ the signs alternate."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Binomial Theorem",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In the expansion of $(1 + x)^n$, which one of the following statements about consecutive coefficients is true?",
+    "options": [
+      "$\\frac{\\binom{n}{r}}{\\binom{n}{r-1}} = \\frac{n - r}{r}$",
+      "$\\frac{\\binom{n}{r}}{\\binom{n}{r-1}} = \\frac{r}{n - r + 1}$",
+      "$\\frac{\\binom{n}{r}}{\\binom{n}{r-1}} = \\frac{n - r + 1}{r}$",
+      "$\\frac{\\binom{n}{r}}{\\binom{n}{r-1}} = \\frac{n + 1}{r}$"
+    ],
+    "answer": 2,
+    "explanation": "$\\frac{n!}{r!(n-r)!} \\cdot \\frac{(r-1)!(n-r+1)!}{n!} = \\frac{n - r + 1}{r}$. Check $n = 4$, $r = 2$: $\\frac{6}{4} = \\frac{3}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Binomial Theorem",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "About the value of $(1.01)^{10}$, which one of the following statements is true?",
+    "options": [
+      "It lies between $1.10$ and $1.11$",
+      "It equals $1.1$ exactly",
+      "It is greater than $1.2$",
+      "It is less than $1.1$"
+    ],
+    "answer": 0,
+    "explanation": "$(1 + 0.01)^{10} = 1 + 10(0.01) + 45(0.0001) + \\cdots = 1 + 0.1 + 0.0045 + \\cdots \\approx 1.1046$. Keeping only two terms gives $1.1$, which is too small."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Binomial Theorem",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "About the expansion of $(a + b + c)^4$, which one of the following statements is true?",
+    "options": [
+      "It has $12$ distinct terms",
+      "It has $81$ distinct terms",
+      "It has $15$ distinct terms",
+      "It has $5$ distinct terms"
+    ],
+    "answer": 2,
+    "explanation": "Each term is $a^p b^q c^s$ with $p + q + s = 4$, and the number of non-negative solutions is $\\binom{4+2}{2} = 15$. $81 = 3^4$ counts the products before like terms are collected."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Binomial Theorem",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "About $(x + 2y)^7 + (x - 2y)^7$ and $(x + 2y)^7 - (x - 2y)^7$, which one of the following statements is true?",
+    "options": [
+      "The sum has $4$ terms",
+      "The difference contains only even powers of $y$",
+      "The sum contains only odd powers of $y$",
+      "The sum has $8$ terms"
+    ],
+    "answer": 0,
+    "explanation": "Terms with odd powers of $y$ cancel in the sum and double in the difference. The sum keeps the even powers $y^0, y^2, y^4, y^6$, so it has $4$ terms."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Binomial Theorem",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "About the expansion of $(1 + x)^{10}$, which one of the following statements is true?",
+    "options": [
+      "The coefficient of $x^5$ is $252$, the largest of all",
+      "The coefficients of $x^4$ and $x^5$ are equal",
+      "It has $10$ terms",
+      "The coefficient of $x^5$ is $210$"
+    ],
+    "answer": 0,
+    "explanation": "$\\binom{10}{5} = 252$ is the single middle coefficient and the largest. $\\binom{10}{4} = 210 \\ne 252$, and there are $11$ terms."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Binomial Theorem",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Using the binomial theorem to evaluate weighted sums of the coefficients $\\binom{n}{r}$, which result is correct?",
+    "options": [
+      "$\\sum_{r=0}^{n} (-1)^r\\binom{n}{r}2^r = 1$",
+      "$\\sum_{r=0}^{n} \\binom{n}{r}2^r = 4^n$",
+      "$\\sum_{r=0}^{n} \\binom{n}{r}2^r = n\\,2^n$",
+      "$\\sum_{r=0}^{n} \\binom{n}{r}2^r = 3^n$"
+    ],
+    "answer": 3,
+    "explanation": "Put $x = 2$ in $(1 + x)^n = \\sum \\binom{n}{r}x^r$ to get $3^n$. With $x = -2$ the sum is $(-1)^n$, not always $1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Binomial Theorem",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Expanding a power of a number close to a multiple, such as $(1 + 48)^n$, which divisibility claim holds for every natural $n$?",
+    "options": [
+      "$49^n - 1$ is divisible by $49$",
+      "$8^n - 1$ is divisible by $8$",
+      "$49^n - 1$ is divisible by $48$",
+      "$9^n - 1$ is divisible by $9$"
+    ],
+    "answer": 2,
+    "explanation": "$49^n = (1 + 48)^n = 1 + \\binom{n}{1}48 + \\binom{n}{2}48^2 + \\cdots$, so $49^n - 1$ is a multiple of $48$. In general $a^n - 1$ is divisible by $a - 1$, not by $a$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Binomial Theorem",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "About the expansion of $(1 - x)^{-1/2}$, which one of the following statements is true?",
+    "options": [
+      "It is valid for every real $x$",
+      "Its coefficients alternate in sign",
+      "It stops after finitely many terms because the index is a fraction",
+      "It is valid only for $|x| < 1$, and all its coefficients are positive"
+    ],
+    "answer": 3,
+    "explanation": "The coefficient of $x^r$ is $\\frac{\\frac{1}{2} \\cdot \\frac{3}{2} \\cdots \\frac{2r-1}{2}}{r!} > 0$, as the minus signs of the index and of $-x$ cancel. A non-natural index gives an infinite series valid for $|x| < 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Binomial Theorem",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "About $11^{10}$, which one of the following statements is true?",
+    "options": [
+      "$11^{10} - 1$ is divisible by $100$",
+      "$11^{10} - 1$ is divisible by $1000$",
+      "$11^{10} + 1$ is divisible by $100$",
+      "$11^{10}$ ends in the digit $0$"
+    ],
+    "answer": 0,
+    "explanation": "$(1 + 10)^{10} = 1 + 10 \\cdot 10 + 45 \\cdot 100 + 120 \\cdot 1000 + \\cdots$, so $11^{10} - 1 = 100 + 4500 + 120000 + \\cdots$, a multiple of $100$. Its last three digits are $600$, so it is not a multiple of $1000$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Binomial Theorem",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "About the expansion of $(x + y)^{11}$, which one of the following statements is true?",
+    "options": [
+      "It has $11$ terms",
+      "It has two middle terms, the 6th and the 7th",
+      "It has one middle term, the 6th",
+      "Its middle terms are the 5th and the 6th"
+    ],
+    "answer": 1,
+    "explanation": "There are $12$ terms, an even number, so the middle terms are the $\\frac{11+1}{2} = 6$th and the $7$th."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which one of the following statements is false? (Here $0 \\le r \\le n$.)",
+    "options": [
+      "${}^nP_r = r!\\,{}^nC_r$",
+      "${}^nP_n = n!$",
+      "${}^nC_r = {}^nC_{n-r}$",
+      "${}^nC_r = \\frac{n!}{(n-r)!}$"
+    ],
+    "answer": 3,
+    "explanation": "$\\frac{n!}{(n-r)!}$ is ${}^nP_r$; the number of selections is ${}^nC_r = \\frac{n!}{r!(n-r)!}$. Each selection of $r$ objects can be ordered in $r!$ ways, which gives ${}^nP_r = r!\\,{}^nC_r$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "About circular arrangements, which one of the following statements is true?",
+    "options": [
+      "$n$ different people can sit around a round table in $n!$ ways",
+      "$n$ different people can sit around a round table in $\\frac{n!}{2}$ ways",
+      "$n$ different people can sit around a round table in $(n-1)!$ ways",
+      "$n$ different beads can be strung into a necklace in $(n-1)!$ ways"
+    ],
+    "answer": 2,
+    "explanation": "Fixing one person removes the $n$ rotations of each seating, leaving $(n-1)!$. A necklace can also be flipped over, so it has $\\frac{(n-1)!}{2}$ arrangements for $n \\ge 3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "About factorials and selections, which one of the following statements is true?",
+    "options": [
+      "${}^nC_0 = 1$, because $0! = 1$",
+      "${}^nP_n = 1$",
+      "$0! = 0$",
+      "${}^nC_n = n$"
+    ],
+    "answer": 0,
+    "explanation": "${}^nC_0 = \\frac{n!}{0!\\,n!} = 1$ with $0! = 1$: there is exactly one way to choose nothing. ${}^nP_n = n!$ and ${}^nC_n = 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "About the equation ${}^nC_4 = {}^nC_6$, which one of the following statements is true?",
+    "options": [
+      "It can never hold, since ${}^nC_r = {}^nC_s$ forces $r = s$",
+      "It holds for $n = 10$",
+      "It holds for $n = 24$",
+      "It holds for $n = 2$"
+    ],
+    "answer": 1,
+    "explanation": "${}^nC_r = {}^nC_s$ when $r = s$ or $r + s = n$. Since $4 \\ne 6$, $n = 4 + 6 = 10$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "About arrangements of all the letters of the word POKHARA, which one of the following statements is true?",
+    "options": [
+      "$720$ of them begin with P",
+      "In $1440$ of them the two A's are together",
+      "There are $2520$ arrangements in all",
+      "There are $5040$ arrangements in all"
+    ],
+    "answer": 2,
+    "explanation": "Seven letters with A twice give $\\frac{7!}{2!} = 2520$. With the A's glued: $6! = 720$ (the block cannot be swapped with itself). Beginning with P: $\\frac{6!}{2!} = 360$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "About selections from $n$ objects, which one of the following statements is true?",
+    "options": [
+      "At least one object can be chosen from $n$ different objects in $2^n - 1$ ways",
+      "At least one object can be chosen from $n$ different objects in $2^n$ ways",
+      "At least one object can be chosen from $n$ different objects in $n!$ ways",
+      "Any number of objects (including none) can be chosen from $n$ identical objects in $2^n$ ways"
+    ],
+    "answer": 0,
+    "explanation": "Each of $n$ different objects is either taken or left, giving $2^n$ choices; removing the empty choice leaves $2^n - 1$. From $n$ identical objects only the count matters, so there are $n + 1$ ways."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "About diagonals of convex polygons, which one of the following statements is true?",
+    "options": [
+      "A polygon with $20$ diagonals is a heptagon",
+      "A decagon has $35$ diagonals",
+      "A decagon has $70$ diagonals",
+      "A decagon has $45$ diagonals"
+    ],
+    "answer": 1,
+    "explanation": "An $n$-gon has $\\binom{n}{2} - n = \\frac{n(n-3)}{2}$ diagonals: $\\frac{10 \\cdot 7}{2} = 35$. $45$ counts the sides too, and $\\frac{n(n-3)}{2} = 20$ gives $n = 8$, an octagon."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Twelve points lie in a plane, and exactly four of them lie on one straight line; no other three are collinear. Which one of the following statements is true?",
+    "options": [
+      "They determine $66$ straight lines",
+      "They form $220$ triangles",
+      "They determine $61$ straight lines",
+      "They determine $60$ straight lines"
+    ],
+    "answer": 2,
+    "explanation": "Lines: $\\binom{12}{2} - \\binom{4}{2} + 1 = 66 - 6 + 1 = 61$, since the four collinear points give one line, not six. Triangles: $\\binom{12}{3} - \\binom{4}{3} = 220 - 4 = 216$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "About recurrence relations for the number of permutations ${}^nP_r$ (with $n \\ge r \\ge 1$), which one is correct?",
+    "options": [
+      "${}^nP_r = {}^nP_{n-r}$",
+      "${}^nP_r = n \\cdot {}^{n-1}P_{r-1}$",
+      "${}^nP_r = {}^{n-1}P_r + {}^{n-1}P_{r-1}$",
+      "${}^nP_r = r \\cdot {}^{n-1}P_{r-1}$"
+    ],
+    "answer": 1,
+    "explanation": "Fill the first place in $n$ ways and the other $r - 1$ places from the remaining $n - 1$ objects: $n \\cdot {}^{n-1}P_{r-1}$. The Pascal-type rule for permutations is ${}^{n-1}P_r + r \\cdot {}^{n-1}P_{r-1}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "About placing $n$ different balls into $r$ different boxes, with no limit on how many a box holds, which one of the following statements is true?",
+    "options": [
+      "It can be done in $r^n$ ways",
+      "It can be done in $n^r$ ways",
+      "It can be done in ${}^nC_r$ ways",
+      "It can be done in ${}^nP_r$ ways"
+    ],
+    "answer": 0,
+    "explanation": "Each of the $n$ balls has $r$ independent box choices, so there are $r \\times r \\times \\cdots \\times r = r^n$ ways. $n^r$ would let each box pick one ball."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "About the equation $x + y + z = 10$, which one of the following statements is true?",
+    "options": [
+      "It has $36$ solutions in non-negative integers",
+      "It has $120$ solutions in non-negative integers",
+      "It has $3^{10}$ solutions in non-negative integers",
+      "It has $66$ solutions in non-negative integers"
+    ],
+    "answer": 3,
+    "explanation": "By stars and bars the count is $\\binom{10 + 2}{2} = 66$. $36 = \\binom{9}{2}$ counts only positive solutions."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "About four-digit numbers whose digits are all different, which one of the following statements is true?",
+    "options": [
+      "There are $4536$ of them",
+      "Exactly half of them, $2268$, are even",
+      "There are $9000$ of them",
+      "There are $5040$ of them"
+    ],
+    "answer": 0,
+    "explanation": "The first digit has $9$ choices (not $0$), then $9$, $8$, $7$: $9 \\cdot 9 \\cdot 8 \\cdot 7 = 4536$. The even ones are $504$ ending in $0$ plus $4 \\cdot 8 \\cdot 8 \\cdot 7 = 1792$, total $2296$, not half."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If every two people at a meeting shake hands exactly once, which one of the following statements is true?",
+    "options": [
+      "A meeting with $45$ handshakes had $9$ people",
+      "$15$ people make $210$ handshakes",
+      "$15$ people make $105$ handshakes",
+      "$15$ people make $225$ handshakes"
+    ],
+    "answer": 2,
+    "explanation": "Each handshake is an unordered pair: $\\binom{15}{2} = 105$. $210$ counts ordered pairs, and $\\binom{n}{2} = 45$ gives $n = 10$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A committee of $5$ is to be chosen from $6$ men and $4$ women. Which one of the following statements is true?",
+    "options": [
+      "Exactly $2$ women can be included in $120$ ways",
+      "An all-woman committee can be formed in $1$ way",
+      "Exactly $2$ women can be included in $26$ ways",
+      "At least one woman can be included in $4 \\cdot \\binom{9}{4} = 504$ ways"
+    ],
+    "answer": 0,
+    "explanation": "Exactly two women: $\\binom{4}{2}\\binom{6}{3} = 6 \\cdot 20 = 120$. Picking one woman first and then any four overcounts; the right count is $\\binom{10}{5} - \\binom{6}{5} = 246$. Only $4$ women exist, so no all-woman committee of $5$ is possible."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "About the basic principles of counting, which one of the following statements is true?",
+    "options": [
+      "If a task can be done by one of two methods having $m$ and $n$ ways (with no overlap), it can be done in $mn$ ways",
+      "If one job can be done in $m$ ways and a second, independent job in $n$ ways, both together can be done in $mn$ ways",
+      "If one job can be done in $m$ ways and a second, independent job in $n$ ways, both together can be done in $m^n$ ways",
+      "If one job can be done in $m$ ways and a second, independent job in $n$ ways, both together can be done in $m + n$ ways"
+    ],
+    "answer": 1,
+    "explanation": "Each of the $m$ ways of the first job pairs with each of the $n$ ways of the second, giving $mn$. For one of two non-overlapping methods we add: $m + n$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Five boys and three girls stand in a row. Which one of the following statements is true?",
+    "options": [
+      "They can stand with no two girls together in $14400$ ways",
+      "They can stand with all three girls together in $6! = 720$ ways",
+      "They can stand with no two girls together in $8! - 3!\\,6! = 36000$ ways",
+      "They can stand in $\\frac{8!}{5!\\,3!} = 56$ ways in all"
+    ],
+    "answer": 0,
+    "explanation": "Seat the boys ($5! = 120$), then put the girls in $3$ of the $6$ gaps in order: ${}^6P_3 = 120$, so $14400$. Subtracting only the all-together cases leaves arrangements where two girls may still be adjacent."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Codes of three letters are made from the $26$ letters of the English alphabet. Which one of the following statements is true?",
+    "options": [
+      "If letters may repeat, there are $3^{26}$ codes",
+      "If letters may repeat, there are ${}^{26}P_3$ codes",
+      "If letters may repeat, there are $26^3$ codes",
+      "If letters may not repeat, there are ${}^{26}C_3$ codes"
+    ],
+    "answer": 2,
+    "explanation": "With repetition each of the $3$ places has $26$ choices: $26^3$. Without repetition order still matters, giving ${}^{26}P_3$, not ${}^{26}C_3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If ${}^nP_r = 720$ and ${}^nC_r = 120$, which one of the following statements is true?",
+    "options": [
+      "$r = 3$ and $n = 10$",
+      "$r = 6$",
+      "$r = 3$ and $n = 9$",
+      "$n = 6$"
+    ],
+    "answer": 0,
+    "explanation": "$\\frac{{}^nP_r}{{}^nC_r} = r! = 6$, so $r = 3$. Then $\\frac{n(n-1)(n-2)}{6} = 120$ gives $n(n-1)(n-2) = 720 = 10 \\cdot 9 \\cdot 8$, so $n = 10$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "About sharing $6$ different books in groups of $2$, which one of the following statements is true?",
+    "options": [
+      "They can be split into $3$ unlabelled pairs in $15$ ways",
+      "They can be split into $3$ unlabelled pairs in $90$ ways",
+      "They can be given to $3$ named students, $2$ each, in $720$ ways",
+      "They can be given to $3$ named students, $2$ each, in $15$ ways"
+    ],
+    "answer": 0,
+    "explanation": "Giving to named students: $\\binom{6}{2}\\binom{4}{2}\\binom{2}{2} = 90$. For unlabelled pairs the $3!$ orders of the pairs are the same split, so $\\frac{90}{6} = 15$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Six people sit around a round table, and two particular people must sit next to each other. Which one of the following statements is true?",
+    "options": [
+      "This can be done in $240$ ways",
+      "This can be done in $48$ ways",
+      "This can be done in $24$ ways",
+      "This can be done in $120$ ways"
+    ],
+    "answer": 1,
+    "explanation": "Treat the pair as one unit: $5$ units round a table give $4! = 24$ seatings, and the pair can swap: $2 \\cdot 24 = 48$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "About factorials, which one of the following statements is true?",
+    "options": [
+      "$(n + 1)! = n! + 1$",
+      "$10!$ ends in three zeros",
+      "$n!$ ends in at least one zero for every $n \\ge 5$",
+      "$(2n)! = 2 \\cdot n!$"
+    ],
+    "answer": 2,
+    "explanation": "For $n \\ge 5$, $n!$ contains the factors $2$ and $5$, so it is a multiple of $10$. $10! = 3628800$ ends in two zeros, and $(n+1)! = (n+1) \\cdot n!$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "About an $8 \\times 8$ chessboard, which one of the following statements is true?",
+    "options": [
+      "It contains $64$ squares of all sizes",
+      "It contains $64$ rectangles of all sizes",
+      "It contains $204$ rectangles of all sizes",
+      "It contains $1296$ rectangles of all sizes"
+    ],
+    "answer": 3,
+    "explanation": "A rectangle is fixed by choosing $2$ of the $9$ horizontal and $2$ of the $9$ vertical lines: $\\binom{9}{2}^2 = 36^2 = 1296$. The squares number $1^2 + 2^2 + \\cdots + 8^2 = 204$."
+  }
+]

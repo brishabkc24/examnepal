@@ -1,0 +1,1442 @@
+[
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which statement about the power set $P(A)$ of a finite set $A$ with $n$ elements is true?",
+    "options": [
+      "$P(A)$ has $2n$ elements",
+      "$P(A)$ has $n^2$ elements",
+      "$P(A)$ always has both $\\varnothing$ and $A$ among its elements",
+      "$P(\\varnothing)$ is the empty set"
+    ],
+    "answer": 2,
+    "explanation": "Every set is a subset of itself and $\\varnothing$ is a subset of every set, so both are elements of $P(A)$. $P(A)$ has $2^n$ elements, and $P(\\varnothing) = \\{\\varnothing\\}$ is not empty."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which statement about the empty set $\\varnothing$ is true?",
+    "options": [
+      "The only subset of $\\varnothing$ is $\\{\\varnothing\\}$",
+      "$\\{\\varnothing\\}$ is the same set as $\\varnothing$",
+      "$\\varnothing$ is an element of every set",
+      "$\\varnothing$ is a subset of every set"
+    ],
+    "answer": 3,
+    "explanation": "No element of $\\varnothing$ lies outside any set $A$, so $\\varnothing \\subseteq A$ always. Being a subset is not being an element, and $\\{\\varnothing\\}$ has one element, so it is not empty."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Let $A = \\{1, \\{1\\}\\}$. Which statement about $A$ is true?",
+    "options": [
+      "$\\{1\\} \\in A$ and also $\\{1\\} \\subseteq A$",
+      "$\\{1, \\{1\\}\\} \\in A$",
+      "$A$ has exactly 3 subsets",
+      "$\\{\\{1\\}\\} \\notin P(A)$"
+    ],
+    "answer": 0,
+    "explanation": "$\\{1\\}$ is listed as an element of $A$, and since $1 \\in A$, the set $\\{1\\}$ is also a subset. $A$ has 2 elements, so it has $2^2 = 4$ subsets, one of which is $\\{\\{1\\}\\}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For subsets $A$ and $B$ of a universal set, which statement is true?",
+    "options": [
+      "$A - B = A \\cap B$",
+      "$(A \\cap B)' = A' \\cap B'$",
+      "$(A \\cup B)' = A' \\cap B'$",
+      "$(A \\cup B)' = A' \\cup B'$"
+    ],
+    "answer": 2,
+    "explanation": "By De Morgan's law, the complement of a union is the intersection of the complements. Also $A - B = A \\cap B'$, not $A \\cap B$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about the difference of sets is true for all sets $A$, $B$, $C$?",
+    "options": [
+      "$A - (B \\cup C) = (A - B) \\cup (A - C)$",
+      "$A - B = B - A$",
+      "$A - B = A \\cap B'$",
+      "$(A - B) \\cup B = A$"
+    ],
+    "answer": 2,
+    "explanation": "$A - B$ holds the elements of $A$ that are not in $B$, which is exactly $A \\cap B'$. In fact $A - (B \\cup C) = (A - B) \\cap (A - C)$ and $(A - B) \\cup B = A \\cup B$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For finite sets $A$ and $B$, which statement about the number of elements is true?",
+    "options": [
+      "$n(A \\cup B) = n(A) + n(B)$ for all $A$ and $B$",
+      "$n(A \\cup B) = n(A) + n(B) - n(A \\cap B)$",
+      "$n(A \\cup B) \\le \\max(n(A), n(B))$",
+      "$n(A - B) = n(A) - n(B)$ for all $A$ and $B$"
+    ],
+    "answer": 1,
+    "explanation": "Adding $n(A)$ and $n(B)$ counts the common elements twice, so $n(A \\cap B)$ is subtracted once. The plain sum works only for disjoint sets, and $n(A - B) = n(A) - n(A \\cap B)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which statement about the cartesian product of sets is true?",
+    "options": [
+      "$A \\times \\varnothing = A$",
+      "The ordered pairs $(a, b)$ and $(b, a)$ are always equal",
+      "$A \\times B = B \\times A$ for all sets $A$ and $B$",
+      "If $n(A) = m$ and $n(B) = k$, then $n(A \\times B) = mk$"
+    ],
+    "answer": 3,
+    "explanation": "Each of the $m$ first entries pairs with each of the $k$ second entries, giving $mk$ pairs. Order matters in a pair, so $A \\times B \\ne B \\times A$ in general, and $A \\times \\varnothing = \\varnothing$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about cartesian products is true for all sets $A$, $B$, $C$?",
+    "options": [
+      "$A \\times (B \\cap C) = (A \\times B) \\cup (A \\times C)$",
+      "$(A \\times B) \\cap (B \\times A) = \\varnothing$",
+      "$A \\times (B \\cup C) = (A \\times B) \\cup (A \\times C)$",
+      "$n(A \\times B) = 2^{n(A)\\,n(B)}$"
+    ],
+    "answer": 2,
+    "explanation": "A pair $(a, x)$ with $x \\in B \\cup C$ has $x$ in $B$ or in $C$, so the product distributes over the union. $(A \\times B) \\cap (B \\times A) = (A \\cap B) \\times (A \\cap B)$, which is non-empty when $A \\cap B \\ne \\varnothing$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Let $A$ be a set with $n$ elements. Which statement about relations on $A$ is true?",
+    "options": [
+      "The number of relations on $A$ is $n^2$",
+      "The number of relations on $A$ is $2^{2n}$",
+      "The number of reflexive relations on $A$ is $2^{n^2}$",
+      "The number of relations on $A$ is $2^{n^2}$"
+    ],
+    "answer": 3,
+    "explanation": "A relation on $A$ is any subset of $A \\times A$, which has $n^2$ elements, so there are $2^{n^2}$ relations. A reflexive relation must contain the $n$ diagonal pairs, leaving $2^{n^2 - n}$ choices."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about relations on a non-empty set $A$ is true?",
+    "options": [
+      "Every equivalence relation on $A$ splits $A$ into disjoint classes",
+      "The empty relation on $A$ is reflexive",
+      "Every reflexive and symmetric relation on $A$ is transitive",
+      "Every symmetric and transitive relation on $A$ is reflexive"
+    ],
+    "answer": 0,
+    "explanation": "The equivalence classes of an equivalence relation are disjoint and cover $A$, forming a partition. The empty relation is symmetric and transitive but not reflexive, so those two properties do not give reflexivity."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "On the set of positive integers, define $a \\, R \\, b$ when $a$ divides $b$. Which statement about $R$ is true?",
+    "options": [
+      "$R$ is symmetric",
+      "$R$ is reflexive, antisymmetric and transitive",
+      "$R$ is not transitive",
+      "$R$ is an equivalence relation"
+    ],
+    "answer": 1,
+    "explanation": "$a \\mid a$; if $a \\mid b$ and $b \\mid a$ for positive integers then $a = b$; and $a \\mid b$, $b \\mid c$ give $a \\mid c$. It is not symmetric since $2 \\mid 4$ but $4 \\nmid 2$, so it is not an equivalence relation."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "On the real numbers, define $x \\, R \\, y$ when $|x - y| < 1$. Which statement about $R$ is true?",
+    "options": [
+      "$R$ is transitive but not reflexive",
+      "$R$ is an equivalence relation",
+      "$R$ is reflexive but not symmetric",
+      "$R$ is reflexive and symmetric but not transitive"
+    ],
+    "answer": 3,
+    "explanation": "$|x - x| = 0 < 1$ and $|x - y| = |y - x|$, so $R$ is reflexive and symmetric. But $0 \\, R \\, 0.6$ and $0.6 \\, R \\, 1.2$ while $|0 - 1.2| = 1.2$, so it is not transitive."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which statement about relations and functions from a set $A$ to a set $B$ is true?",
+    "options": [
+      "In a function, two different elements of $A$ can never have the same image",
+      "In a function, every element of $B$ must be the image of some element of $A$",
+      "Every relation from $A$ to $B$ is a function",
+      "Every function is a relation, but not every relation is a function"
+    ],
+    "answer": 3,
+    "explanation": "A function is a relation in which each element of $A$ has exactly one image. Different elements may share an image (that is a many-one function), and $B$ may have elements with no pre-image (an into function)."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Let $A$ and $B$ each have 3 elements. Which statement about maps from $A$ to $B$ is true?",
+    "options": [
+      "There are exactly 27 bijections from $A$ to $B$",
+      "There are exactly 6 bijections from $A$ to $B$",
+      "There are exactly 8 onto functions from $A$ to $B$",
+      "There are exactly 9 one-one functions from $A$ to $B$"
+    ],
+    "answer": 1,
+    "explanation": "A bijection matches the 3 elements in $3! = 6$ ways. Between equal finite sets, one-one, onto and bijective coincide, so there are 6 of each; 27 is the count of all functions, $3^3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which statement about one-one (injective) real functions defined on all of $\\mathbb{R}$ is true?",
+    "options": [
+      "$f(x) = x^3$ is one-one",
+      "$f(x) = x^2$ is one-one",
+      "$f(x) = |x|$ is one-one",
+      "$f(x) = \\sin x$ is one-one"
+    ],
+    "answer": 0,
+    "explanation": "$x^3$ is strictly increasing, so different inputs give different outputs. The other three fail: $(-1)^2 = 1^2$, $\\sin 0 = \\sin \\pi$ and $|-2| = |2|$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which statement about onto (surjective) maps with domain and codomain $\\mathbb{R}$ is true?",
+    "options": [
+      "$f(x) = x^2$ is onto",
+      "$f(x) = 2x + 3$ is onto",
+      "$f(x) = \\sin x$ is onto",
+      "$f(x) = e^x$ is onto"
+    ],
+    "answer": 1,
+    "explanation": "For any real $y$, $x = \\frac{y - 3}{2}$ gives $f(x) = y$. The others miss values: $e^x > 0$, $x^2 \\ge 0$ and $\\sin x \\in [-1, 1]$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For functions $f: A \\to B$ and $g: B \\to C$, which statement is true?",
+    "options": [
+      "$f \\circ g$ and $g \\circ f$ are always equal when both are defined",
+      "If $g \\circ f$ is one-one, then $f$ must be one-one",
+      "If $g \\circ f$ is one-one, then $g$ must be one-one",
+      "If $g \\circ f$ is onto, then $f$ must be onto"
+    ],
+    "answer": 1,
+    "explanation": "If $f(a_1) = f(a_2)$ then $g(f(a_1)) = g(f(a_2))$, so one-one $g \\circ f$ forces $a_1 = a_2$. It is $g$ (not $f$) that must be onto when $g \\circ f$ is onto, and $g$ need not be one-one."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about inverse functions is true?",
+    "options": [
+      "A function has an inverse function exactly when it is one-one and onto",
+      "Every one-one function has an inverse defined on its whole codomain",
+      "The inverse of $f(x) = x^2$ on $\\mathbb{R}$ is $\\sqrt{x}$",
+      "$(f \\circ g)^{-1} = f^{-1} \\circ g^{-1}$ whenever the inverses exist"
+    ],
+    "answer": 0,
+    "explanation": "An inverse must send every element of the codomain back to exactly one element, which needs a bijection. The order reverses: $(f \\circ g)^{-1} = g^{-1} \\circ f^{-1}$, and $x^2$ on $\\mathbb{R}$ is not one-one."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which statement about the graph of a function $f$ and its inverse $f^{-1}$ is true?",
+    "options": [
+      "The graph of $f^{-1}$ is the mirror image of the graph of $f$ in the line $y = x$",
+      "The graph of $f^{-1}$ is the mirror image of the graph of $f$ in the $x$-axis",
+      "$f^{-1}(x) = \\frac{1}{f(x)}$ for every $x$",
+      "The graph of $f^{-1}$ is the mirror image of the graph of $f$ in the line $y = -x$"
+    ],
+    "answer": 0,
+    "explanation": "$(a, b)$ is on the graph of $f$ exactly when $(b, a)$ is on the graph of $f^{-1}$, and swapping coordinates reflects in $y = x$. The inverse function is not the reciprocal."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about even and odd functions defined on $\\mathbb{R}$ is true?",
+    "options": [
+      "The sum of an even function and an odd function is always even",
+      "The product of two odd functions is even",
+      "The product of two odd functions is odd",
+      "Every function is either even or odd"
+    ],
+    "answer": 1,
+    "explanation": "If $f$ and $g$ are odd, $f(-x)g(-x) = (-f(x))(-g(x)) = f(x)g(x)$, so the product is even. $x^2 + x$ is a sum of even and odd that is neither even nor odd."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about the natural domain of a real function is true?",
+    "options": [
+      "The domain of $\\ln x$ is $[0, \\infty)$",
+      "The domain of $\\sqrt{4 - x^2}$ is $(-2, 2)$",
+      "The domain of $\\frac{1}{x^2 - 1}$ is $\\mathbb{R} - \\{1\\}$",
+      "The domain of $\\sqrt{x - 2}$ is $[2, \\infty)$"
+    ],
+    "answer": 3,
+    "explanation": "$\\sqrt{x - 2}$ needs $x - 2 \\ge 0$. The others are wrong: $\\frac{1}{x^2 - 1}$ also excludes $-1$, $\\ln x$ needs $x > 0$, and $\\sqrt{4 - x^2}$ allows $x = \\pm 2$, giving $[-2, 2]$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about the range of a real function is true?",
+    "options": [
+      "The range of $x^2 + 1$ on $\\mathbb{R}$ is $[0, \\infty)$",
+      "The range of $e^{-x}$ is $\\mathbb{R}$",
+      "The range of $\\sin^2 x$ is $[0, 1]$",
+      "The range of $\\frac{1}{x}$ ($x \\ne 0$) is $\\mathbb{R}$"
+    ],
+    "answer": 2,
+    "explanation": "$\\sin x$ takes every value in $[-1, 1]$, so its square takes every value in $[0, 1]$. The range of $x^2 + 1$ is $[1, \\infty)$, of $e^{-x}$ is $(0, \\infty)$, and $\\frac{1}{x}$ never equals 0."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Which statement about the fundamental period of a function is true?",
+    "options": [
+      "The period of $\\tan x$ is $2\\pi$",
+      "The period of $\\sin 2x$ is $4\\pi$",
+      "The period of $|\\sin x|$ is $\\pi$",
+      "The period of $\\sin x + \\cos x$ is $\\pi$"
+    ],
+    "answer": 2,
+    "explanation": "$|\\sin(x + \\pi)| = |-\\sin x| = |\\sin x|$, and no smaller positive shift works. $\\sin 2x$ has period $\\pi$, $\\tan x$ has period $\\pi$, and $\\sin x + \\cos x = \\sqrt{2}\\sin(x + \\frac{\\pi}{4})$ has period $2\\pi$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Let $\\lfloor x \\rfloor$ be the greatest integer not exceeding $x$. Which statement is true?",
+    "options": [
+      "$\\lfloor -2.5 \\rfloor = -2$",
+      "$\\lfloor x \\rfloor$ is continuous on $\\mathbb{R}$",
+      "$\\lfloor x + y \\rfloor = \\lfloor x \\rfloor + \\lfloor y \\rfloor$ for all real $x$, $y$",
+      "$\\lfloor x \\rfloor \\le x < \\lfloor x \\rfloor + 1$ for every real $x$"
+    ],
+    "answer": 3,
+    "explanation": "This is the definition of the greatest integer function. $\\lfloor -2.5 \\rfloor = -3$; $\\lfloor 0.5 + 0.5 \\rfloor = 1$ but $0 + 0 = 0$; and the function jumps at every integer."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which statement about the modulus function $f(x) = |x|$ is true?",
+    "options": [
+      "The range of $|x|$ is $\\mathbb{R}$",
+      "$|x| = \\sqrt{x^2}$ for every real $x$",
+      "$|-x| = -|x|$ for every real $x$",
+      "$|x + y| = |x| + |y|$ for all real $x$, $y$"
+    ],
+    "answer": 1,
+    "explanation": "$\\sqrt{x^2}$ is the non-negative square root, which is $x$ for $x \\ge 0$ and $-x$ for $x < 0$. $|1 + (-1)| = 0 \\ne 2$, $|-x| = |x|$, and $|x|$ is never negative."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Let $\\text{sgn}(x)$ be the signum function on $\\mathbb{R}$. Which statement is true?",
+    "options": [
+      "The signum function is one-one",
+      "The range of the signum function is $\\{-1, 1\\}$",
+      "$\\text{sgn}(0) = 1$",
+      "$x = |x| \\cdot \\text{sgn}(x)$ for every real $x$"
+    ],
+    "answer": 3,
+    "explanation": "For $x > 0$: $x \\cdot 1$; for $x < 0$: $(-x)(-1)$; for $x = 0$: $0 \\cdot 0$. Since $\\text{sgn}(0) = 0$, the range is $\\{-1, 0, 1\\}$, and many inputs share the value 1, so it is not one-one."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which statement about constant and identity maps on the real line is true?",
+    "options": [
+      "A constant function is neither one-one nor onto",
+      "A constant function is one-one",
+      "The identity function is not onto",
+      "Every constant function is odd"
+    ],
+    "answer": 0,
+    "explanation": "A constant function sends every input to one value $c$, so it repeats outputs and misses every real number other than $c$. The identity is a bijection, and $f(x) = 1$ is not odd since $f(-x) \\ne -f(x)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about the subsets of a set with 5 elements is true?",
+    "options": [
+      "It has 32 proper subsets",
+      "It has 20 subsets with exactly 2 elements",
+      "It has 30 non-empty subsets",
+      "It has 31 proper subsets"
+    ],
+    "answer": 3,
+    "explanation": "There are $2^5 = 32$ subsets; leaving out the set itself gives 31 proper subsets. There are 31 non-empty subsets and $\\binom{5}{2} = 10$ two-element subsets."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Let $A \\, \\Delta \\, B$ denote the symmetric difference of sets $A$ and $B$. Which statement is true?",
+    "options": [
+      "$A \\, \\Delta \\, B = A \\cap B$",
+      "$A \\, \\Delta \\, \\varnothing = \\varnothing$",
+      "$A \\, \\Delta \\, A = A$",
+      "$A \\, \\Delta \\, B = (A \\cup B) - (A \\cap B)$"
+    ],
+    "answer": 3,
+    "explanation": "The symmetric difference holds the elements in exactly one of the two sets, which is the union minus the intersection. Hence $A \\, \\Delta \\, A = \\varnothing$ and $A \\, \\Delta \\, \\varnothing = A$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about sets $A$ and $B$ in a universal set is true?",
+    "options": [
+      "If $A \\subseteq B$, then $A - B = B - A$",
+      "If $A \\subseteq B$, then $A' \\subseteq B'$",
+      "If $A \\cap B = \\varnothing$, then $A = \\varnothing$ or $B = \\varnothing$",
+      "If $A \\subseteq B$, then $A \\cup B = B$ and $A \\cap B = A$"
+    ],
+    "answer": 3,
+    "explanation": "When every element of $A$ is in $B$, adding $A$ to $B$ changes nothing and the common part is $A$. Inclusion reverses under complements ($B' \\subseteq A'$), and $\\{1\\}$, $\\{2\\}$ are disjoint and non-empty."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Let $A$ have $m$ elements and $B$ have $n$ elements. Which statement about functions from $A$ to $B$ is true?",
+    "options": [
+      "The number of functions from $A$ to $B$ is $m^n$",
+      "There is at least one one-one function from $A$ to $B$ even when $m > n$",
+      "The number of functions from $A$ to $B$ is $n^m$",
+      "The number of functions from $A$ to $B$ is $mn$"
+    ],
+    "answer": 2,
+    "explanation": "Each of the $m$ elements of $A$ independently picks one of $n$ images, giving $n^m$ functions. When $m > n$, two elements must share an image, so no one-one function exists."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about rational and irrational numbers is true?",
+    "options": [
+      "The sum of two irrational numbers is always irrational",
+      "The square root of every positive integer is irrational",
+      "The product of two irrational numbers is always irrational",
+      "The sum of a rational number and an irrational number is always irrational"
+    ],
+    "answer": 3,
+    "explanation": "If $r + s = t$ with $r, t$ rational, then $s = t - r$ would be rational. But $\\sqrt{2} + (-\\sqrt{2}) = 0$, $\\sqrt{2} \\cdot \\sqrt{2} = 2$ and $\\sqrt{4} = 2$ are all rational."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about the arrangement of numbers on the real line is true?",
+    "options": [
+      "Between two distinct rational numbers there is no irrational number",
+      "There is a smallest positive rational number",
+      "The set of irrational numbers is finite",
+      "Between any two distinct real numbers there is a rational number"
+    ],
+    "answer": 3,
+    "explanation": "The rationals are dense in $\\mathbb{R}$. So are the irrationals (for example $a + \\frac{b - a}{\\sqrt{2}}$ lies between rationals $a < b$), and if $r > 0$ is rational then $\\frac{r}{2}$ is a smaller one."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which statement about decimal expansions is true?",
+    "options": [
+      "Every rational number has a terminating or a recurring decimal expansion",
+      "$0.101001000100001\\ldots$ (one more zero each time) is rational",
+      "$0.999\\ldots$ (nines forever) is less than 1",
+      "$\\pi$ is exactly equal to $\\frac{22}{7}$"
+    ],
+    "answer": 0,
+    "explanation": "Dividing $p$ by $q$ leaves only $q$ possible remainders, so the digits must end or repeat. The given pattern never repeats, so it is irrational; $\\frac{22}{7}$ only approximates $\\pi$; and $0.999\\ldots = 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For a real number $a > 0$, which statement about absolute value is true?",
+    "options": [
+      "$|x - 3| < 2$ exactly when $-1 < x < 5$",
+      "$|x| > a$ exactly when $-a < x < a$",
+      "$|x| < a$ exactly when $x < a$",
+      "$|x| < a$ exactly when $-a < x < a$"
+    ],
+    "answer": 3,
+    "explanation": "$|x|$ is the distance of $x$ from 0, and a distance below $a$ means $x$ lies strictly between $-a$ and $a$. For instance $|x - 3| < 2$ gives $1 < x < 5$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which statement about absolute values of real numbers $x$ and $y$ is true?",
+    "options": [
+      "$|x + y| \\le |x| + |y|$ for all real $x$, $y$",
+      "$|xy| < |x|\\,|y|$ for all real $x$, $y$",
+      "$|x + y| = |x| + |y|$ only when $x = y$",
+      "$|x - y| \\le |x| - |y|$ for all real $x$, $y$"
+    ],
+    "answer": 0,
+    "explanation": "This is the triangle inequality. The reverse form is $|x - y| \\ge |x| - |y|$, $|xy| = |x|\\,|y|$ always, and equality $|x + y| = |x| + |y|$ holds whenever $x$ and $y$ have the same sign."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Which statement about upper bounds of sets of numbers is true?",
+    "options": [
+      "The interval $(0, 1)$ has a greatest element",
+      "Every non-empty set of rational numbers that is bounded above has a least upper bound in $\\mathbb{Q}$",
+      "The least upper bound of a set must be an element of that set",
+      "Every non-empty set of real numbers that is bounded above has a least upper bound in $\\mathbb{R}$"
+    ],
+    "answer": 3,
+    "explanation": "This is the completeness property of $\\mathbb{R}$. It fails in $\\mathbb{Q}$: $\\{x \\in \\mathbb{Q} : x^2 < 2\\}$ has supremum $\\sqrt{2}$. The supremum of $(0, 1)$ is 1, which is not in the set, so there is no greatest element."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Let $S = \\left\\{1 - \\frac{1}{n} : n \\in \\mathbb{N}\\right\\}$. Which statement about $S$ is true?",
+    "options": [
+      "$S$ is not bounded above",
+      "$\\sup S = 1$ and $1 \\notin S$",
+      "$\\inf S = -1$",
+      "$\\sup S = 1$ and 1 is the greatest element of $S$"
+    ],
+    "answer": 1,
+    "explanation": "The terms $0, \\frac{1}{2}, \\frac{2}{3}, \\ldots$ rise towards 1 but never reach it, so 1 is the supremum and is not attained. The least term is 0 (at $n = 1$), so $\\inf S = 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which statement about intervals of real numbers is true?",
+    "options": [
+      "$(2, 5) \\cup [5, 7] = (2, 7)$",
+      "$[2, 5)$ contains 2 but not 5",
+      "$[2, 5) \\cap [5, 7] = \\{5\\}$",
+      "$(2, 5]$ contains 2"
+    ],
+    "answer": 1,
+    "explanation": "A square bracket includes the end point and a round one excludes it. So $[2, 5) \\cap [5, 7] = \\varnothing$ and $(2, 5) \\cup [5, 7] = (2, 7]$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which statement about closure of number systems is true?",
+    "options": [
+      "$\\mathbb{N}$ is closed under subtraction",
+      "The set of irrational numbers is closed under multiplication",
+      "$\\mathbb{Q}$ is closed under division by non-zero numbers",
+      "$\\mathbb{Z}$ is closed under division by non-zero numbers"
+    ],
+    "answer": 2,
+    "explanation": "$\\frac{a/b}{c/d} = \\frac{ad}{bc}$ is again rational when $c \\ne 0$. But $\\frac{1}{2} \\notin \\mathbb{Z}$, $2 - 5 \\notin \\mathbb{N}$, and $\\sqrt{2} \\cdot \\sqrt{2} = 2$ is rational."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For statements $p$ and $q$, which statement about the negation of $p \\to q$ is true?",
+    "options": [
+      "$\\sim(p \\to q)$ is equivalent to $\\sim p \\to \\sim q$",
+      "$\\sim(p \\to q)$ is equivalent to $\\sim p \\wedge q$",
+      "$\\sim(p \\to q)$ is equivalent to $q \\to p$",
+      "$\\sim(p \\to q)$ is equivalent to $p \\wedge \\sim q$"
+    ],
+    "answer": 3,
+    "explanation": "$p \\to q \\equiv \\sim p \\vee q$, so its negation is $\\sim(\\sim p \\vee q) \\equiv p \\wedge \\sim q$: the conditional fails only when $p$ holds and $q$ does not."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about a conditional $p \\to q$ and its related forms is true?",
+    "options": [
+      "$p \\to q$ is logically equivalent to its contrapositive $\\sim q \\to \\sim p$",
+      "$p \\to q$ is logically equivalent to its converse $q \\to p$",
+      "$p \\to q$ is logically equivalent to $p \\wedge \\sim q$",
+      "$p \\to q$ is logically equivalent to its inverse $\\sim p \\to \\sim q$"
+    ],
+    "answer": 0,
+    "explanation": "Both $p \\to q$ and $\\sim q \\to \\sim p$ are false only when $p$ is true and $q$ is false. The converse and inverse are equivalent to each other but not to $p \\to q$, and $p \\wedge \\sim q$ is its negation."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For statements $p$ and $q$, which equivalence is true?",
+    "options": [
+      "$\\sim(\\sim p) \\equiv \\sim p$",
+      "$\\sim(p \\vee q) \\equiv \\sim p \\vee \\sim q$",
+      "$\\sim(p \\wedge q) \\equiv \\sim p \\wedge \\sim q$",
+      "$\\sim(p \\wedge q) \\equiv \\sim p \\vee \\sim q$"
+    ],
+    "answer": 3,
+    "explanation": "By De Morgan's law, negating a conjunction gives the disjunction of the negations, and negating a disjunction gives the conjunction of the negations. A double negation gives back $p$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about tautologies is true?",
+    "options": [
+      "$p \\wedge \\sim p$ is a tautology",
+      "$(p \\vee q) \\to p$ is a tautology",
+      "$p \\vee \\sim p$ is a tautology",
+      "$p \\to q$ is a tautology"
+    ],
+    "answer": 2,
+    "explanation": "Whatever the truth value of $p$, one of $p$ and $\\sim p$ is true, so the disjunction is always true. $p \\wedge \\sim p$ is always false, $p \\to q$ fails when $p$ is true and $q$ is false, and $(p \\vee q) \\to p$ fails when $p$ is false and $q$ is true."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which statement about the biconditional $p \\leftrightarrow q$ is true?",
+    "options": [
+      "$p \\leftrightarrow q$ is equivalent to $p \\to q$ alone",
+      "$p \\leftrightarrow q$ is true exactly when $p$ and $q$ have the same truth value",
+      "$p \\leftrightarrow q$ is false when both $p$ and $q$ are false",
+      "$p \\leftrightarrow q$ is true only when both $p$ and $q$ are true"
+    ],
+    "answer": 1,
+    "explanation": "$p \\leftrightarrow q$ means $(p \\to q) \\wedge (q \\to p)$, which is true when both are true or both are false, and false when they differ."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which statement about the truth value of the conditional $p \\to q$ is true?",
+    "options": [
+      "$p \\to q$ is true only when both $p$ and $q$ are true",
+      "$p \\to q$ is false only when $p$ is true and $q$ is false",
+      "$p \\to q$ is false whenever $q$ is true",
+      "$p \\to q$ is false whenever $p$ is false"
+    ],
+    "answer": 1,
+    "explanation": "A conditional makes a promise only when $p$ holds, so it is broken only by true $p$ with false $q$. With false $p$ it is true whatever $q$ is."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about quantifiers is true?",
+    "options": [
+      "The negation of \\\"there exists $x$ such that $P(x)$\\\" is \\\"there exists $x$ such that not $P(x)$\\\"",
+      "The negation of \\\"for every $x$, $P(x)$\\\" is \\\"for every $x$, not $P(x)$\\\"",
+      "The negation of \\\"for every $x$, $P(x)$\\\" is \\\"there exists $x$ such that $P(x)$\\\"",
+      "The negation of \\\"for every $x$, $P(x)$\\\" is \\\"there exists $x$ such that not $P(x)$\\\""
+    ],
+    "answer": 3,
+    "explanation": "A universal claim is false as soon as one counterexample exists, so its negation is an existential claim about not $P(x)$. Likewise the negation of an existential claim is \\\"for every $x$, not $P(x)$\\\"."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In mathematical logic, which of the following is true?",
+    "options": [
+      "\\\"Is 7 a prime number?\\\" is a statement",
+      "\\\"Close the door.\\\" is a statement",
+      "A statement can be both true and false at the same time",
+      "\\\"$x + 3 = 5$\\\" is an open sentence, not a statement, until $x$ is given"
+    ],
+    "answer": 3,
+    "explanation": "A statement is a sentence that is either true or false, but not both. Commands and questions have no truth value, and the truth of \\\"$x + 3 = 5$\\\" depends on $x$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For statements $p$ and $q$, which equivalence for the conditional is true?",
+    "options": [
+      "$p \\to q \\equiv \\sim p \\vee q$",
+      "$\\sim p \\vee q \\equiv q \\to p$",
+      "$p \\to q \\equiv p \\vee \\sim q$",
+      "$p \\to q \\equiv \\sim p \\wedge q$"
+    ],
+    "answer": 0,
+    "explanation": "$\\sim p \\vee q$ is false only when $\\sim p$ and $q$ are both false, that is, $p$ true and $q$ false, which matches $p \\to q$ row for row. $p \\vee \\sim q$ is equivalent to $q \\to p$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For statements $p$ and $q$, which absorption law is true?",
+    "options": [
+      "$p \\vee (p \\wedge q) \\equiv p$",
+      "$p \\vee (p \\wedge q) \\equiv q$",
+      "$p \\wedge (p \\vee q) \\equiv p \\vee q$",
+      "$p \\wedge (p \\vee q) \\equiv q$"
+    ],
+    "answer": 0,
+    "explanation": "If $p$ is true both sides are true; if $p$ is false then $p \\wedge q$ is false and both sides are false. The dual law is $p \\wedge (p \\vee q) \\equiv p$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For statements $p$, $q$, $r$, which distributive law is true?",
+    "options": [
+      "$p \\vee (q \\wedge r) \\equiv (p \\vee q) \\wedge r$",
+      "$p \\wedge (q \\vee r) \\equiv (p \\wedge q) \\vee r$",
+      "$p \\wedge (q \\vee r) \\equiv (p \\wedge q) \\vee (p \\wedge r)$",
+      "$p \\vee (q \\wedge r) \\equiv (p \\wedge q) \\vee (p \\wedge r)$"
+    ],
+    "answer": 2,
+    "explanation": "$\\wedge$ distributes over $\\vee$ by applying $p$ to each part of the disjunction. The correct dual is $p \\vee (q \\wedge r) \\equiv (p \\vee q) \\wedge (p \\vee r)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Let $p$ be true and $q$ be false. Which statement is true?",
+    "options": [
+      "$\\sim p \\to q$ is false",
+      "$p \\vee q$ is false",
+      "$p \\leftrightarrow q$ is true",
+      "$p \\to q$ is false"
+    ],
+    "answer": 3,
+    "explanation": "A true $p$ with a false $q$ is the one case where $p \\to q$ fails. $p \\vee q$ is true, $\\sim p \\to q$ is true because $\\sim p$ is false, and $p \\leftrightarrow q$ is false."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Consider \\\"If a whole number is divisible by 4, then it is even.\\\" Which statement is true?",
+    "options": [
+      "The original statement is false",
+      "Its inverse, \\\"If a whole number is not divisible by 4, then it is not even\\\", is true",
+      "Its contrapositive is false",
+      "Its converse, \\\"If a whole number is even, then it is divisible by 4\\\", is false"
+    ],
+    "answer": 3,
+    "explanation": "The original is true, so its contrapositive is true too. The converse fails for 6, which is even but not divisible by 4, and the same number 6 makes the inverse false."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which statement about the irrationality of $\\sqrt{2}$ is true?",
+    "options": [
+      "The same argument shows $\\sqrt{4}$ is irrational",
+      "The usual proof assumes $\\sqrt{2} = \\frac{p}{q}$ in lowest terms and reaches a contradiction",
+      "The usual proof uses mathematical induction on $n$",
+      "It is proved by showing $\\sqrt{2} = 1.414$ exactly"
+    ],
+    "answer": 1,
+    "explanation": "From $p^2 = 2q^2$, both $p$ and $q$ turn out even, contradicting lowest terms. $1.414$ is only an approximation, and $\\sqrt{4} = 2$ is rational."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which statement about truth tables is true?",
+    "options": [
+      "A compound statement built from $n$ simple statements has $2n$ rows in its truth table",
+      "A compound statement built from 3 simple statements has 8 rows in its truth table",
+      "A compound statement built from 3 simple statements has 9 rows in its truth table",
+      "A compound statement built from 3 simple statements has 6 rows in its truth table"
+    ],
+    "answer": 1,
+    "explanation": "Each simple statement is true or false independently, giving $2^n$ rows; for $n = 3$ that is $2^3 = 8$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about the absolute value of a real number $x$ is true?",
+    "options": [
+      "$|x| = -x$ for every $x \\le 0$",
+      "$|x| = x$ for every real $x$",
+      "$|x - 2| = x - 2$ for every real $x$",
+      "$|x| = -x$ holds for $x < 0$ but not for $x = 0$"
+    ],
+    "answer": 0,
+    "explanation": "For $x < 0$, $|x| = -x$ by definition, and at $x = 0$ both sides are 0. For negative $x$, $|x| \\ne x$, and $|x - 2| = x - 2$ only when $x \\ge 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about the nature of a number is true?",
+    "options": [
+      "$(\\sqrt{2})^2$ is irrational",
+      "$\\sqrt{2} + \\sqrt{3}$ is irrational",
+      "$0.\\overline{3}$ is irrational",
+      "$\\sqrt{\\frac{9}{4}}$ is irrational"
+    ],
+    "answer": 1,
+    "explanation": "If $\\sqrt{2} + \\sqrt{3} = r$ were rational, squaring $\\sqrt{3} = r - \\sqrt{2}$ gives $\\sqrt{2} = \\frac{r^2 - 1}{2r}$, a rational, which is false. The others equal $\\frac{3}{2}$, $2$ and $\\frac{1}{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For real numbers $a$, $b$, $c$, $d$, which statement about inequalities is true?",
+    "options": [
+      "If $a < b$ with $a, b \\ne 0$, then $\\frac{1}{a} < \\frac{1}{b}$",
+      "If $a < b$, then $a^2 < b^2$",
+      "If $a < b$ and $c < d$, then $ac < bd$",
+      "If $a < b$ and $c < 0$, then $ac > bc$"
+    ],
+    "answer": 3,
+    "explanation": "Multiplying by a negative number reverses the inequality. Counterexamples for the rest: $-3 < 1$ but $9 > 1$; $1 < 2$ but $1 > \\frac{1}{2}$; $-5 < 1$ and $-5 < 1$ give $25 > 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which statement about the number 0 is true?",
+    "options": [
+      "0 is a rational number",
+      "0 is neither rational nor irrational",
+      "0 is a positive integer",
+      "0 is an irrational number"
+    ],
+    "answer": 0,
+    "explanation": "$0 = \\frac{0}{1}$ is a ratio of integers with non-zero denominator, so it is rational. It is an integer that is neither positive nor negative."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Which statement about the natural numbers inside $\\mathbb{R}$ is true?",
+    "options": [
+      "$\\mathbb{N}$ is bounded above in $\\mathbb{R}$",
+      "Some positive real $\\varepsilon$ satisfies $\\varepsilon \\le \\frac{1}{n}$ for every natural $n$",
+      "For every real number $x$ there is a natural number $n$ with $n > x$",
+      "There is a largest natural number"
+    ],
+    "answer": 2,
+    "explanation": "This is the Archimedean property: $\\mathbb{N}$ is not bounded above. Taking $n > \\frac{1}{\\varepsilon}$ gives $\\frac{1}{n} < \\varepsilon$, so no positive $\\varepsilon$ stays below every $\\frac{1}{n}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Over the real numbers, which quantified statement is true?",
+    "options": [
+      "There exists $y$ such that $y > x$ for every $x$",
+      "For every $x$, $x^2 > 0$",
+      "For every $x$ there exists $y$ with $y > x$",
+      "There exists $x$ with $x^2 < 0$"
+    ],
+    "answer": 2,
+    "explanation": "Given $x$, take $y = x + 1$. Swapping the quantifiers asks for one $y$ beating every $x$, which fails at $x = y$; also $0^2 = 0$, and no real square is negative."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which statement about proving $P(n)$ for all natural numbers $n \\ge 1$ by mathematical induction is true?",
+    "options": [
+      "It is enough to prove that $P(k)$ implies $P(k + 1)$; no starting case is needed",
+      "It is enough to prove $P(1)$ and that $P(k)$ implies $P(k + 1)$ for every $k \\ge 1$",
+      "It is enough to check that $P(1)$, $P(2)$ and $P(3)$ are true",
+      "One assumes $P(k + 1)$ and proves $P(k)$"
+    ],
+    "answer": 1,
+    "explanation": "The base case starts the chain and the inductive step carries it from each $n$ to the next, covering every natural number. Checking a few cases proves nothing about the rest."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Let $P(n)$ be \\\"$n^2 + n + 1$ is even\\\". Which statement is true?",
+    "options": [
+      "$P(n)$ is true for all natural $n$ by induction",
+      "$P(k)$ implies $P(k + 1)$ for every $k$, yet $P(n)$ is false for every natural $n$",
+      "The step from $P(k)$ to $P(k + 1)$ fails at $k = 1$",
+      "$P(1)$ is true"
+    ],
+    "answer": 1,
+    "explanation": "$(k + 1)^2 + (k + 1) + 1 = (k^2 + k + 1) + 2(k + 1)$, so evenness would pass on. But $n^2 + n = n(n + 1)$ is always even, making $n^2 + n + 1$ always odd; the base case fails."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about the total of the cubes of the first $n$ natural numbers is true?",
+    "options": [
+      "It equals $(1 + 2 + \\cdots + n)^2$",
+      "It equals $\\frac{n^2(n + 1)^2}{2}$",
+      "It equals $1 + 2 + \\cdots + n$",
+      "It equals $\\frac{n(n + 1)(2n + 1)}{6}$"
+    ],
+    "answer": 0,
+    "explanation": "The sum of cubes is $\\frac{n^2(n + 1)^2}{4} = \\left(\\frac{n(n + 1)}{2}\\right)^2$, the square of the sum of the first $n$ numbers. $\\frac{n(n + 1)(2n + 1)}{6}$ is the sum of squares."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which divisibility statement holds for every natural number $n$?",
+    "options": [
+      "$n^3 - n$ is divisible by 6",
+      "$2^n + 1$ is divisible by 3",
+      "$n^3 + 2n$ is divisible by 9",
+      "$n^2 + n$ is divisible by 4"
+    ],
+    "answer": 0,
+    "explanation": "$n^3 - n = (n - 1)n(n + 1)$ is a product of three consecutive integers, so it has a factor 2 and a factor 3. Counterexamples: $n = 1$ gives $2$, $n = 2$ gives $5$, and $n = 1$ gives $3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Which statement comparing $2^n$ and $n^2$ for natural numbers $n$ is true?",
+    "options": [
+      "$2^n > n^2$ for every $n \\ge 3$",
+      "$2^n > n^2$ for every $n \\ge 5$",
+      "$2^n > n^2$ for every $n \\ge 1$",
+      "$n^2 > 2^n$ for every $n \\ge 5$"
+    ],
+    "answer": 1,
+    "explanation": "$2^5 = 32 > 25$, and if $2^k > k^2$ with $k \\ge 5$ then $2^{k+1} > 2k^2 > (k + 1)^2$. It fails earlier: $2^2 = 2^2$, $2^3 = 8 < 9$ and $2^4 = 4^2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For real numbers $a$ and $b$, which statement about the AM-GM inequality is true?",
+    "options": [
+      "$\\frac{a + b}{2} \\ge \\sqrt{ab}$ holds for all real $a$, $b$ including negatives",
+      "For positive $a$, $b$: $\\frac{a + b}{2} \\ge \\sqrt{ab}$, with equality exactly when $a = b$",
+      "For positive $a$, $b$: equality in $\\frac{a + b}{2} \\ge \\sqrt{ab}$ holds only when one of them is 0",
+      "For positive $a$, $b$: $\\frac{a + b}{2} \\le \\sqrt{ab}$"
+    ],
+    "answer": 1,
+    "explanation": "$\\frac{a + b}{2} - \\sqrt{ab} = \\frac{(\\sqrt{a} - \\sqrt{b})^2}{2} \\ge 0$, which is zero only when $a = b$. For negative $a$, $b$ the root $\\sqrt{ab}$ is positive while the mean is negative."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For $x > 0$, which statement about $x + \\frac{1}{x}$ is true?",
+    "options": [
+      "Its least value is 2, reached at $x = 1$",
+      "Its least value is 0",
+      "Its greatest value is 2",
+      "Its least value is 1"
+    ],
+    "answer": 0,
+    "explanation": "By AM-GM, $x + \\frac{1}{x} \\ge 2\\sqrt{x \\cdot \\frac{1}{x}} = 2$, with equality when $x = \\frac{1}{x}$, that is $x = 1$. It grows without bound, so there is no greatest value."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Which statement about Bernoulli's inequality is true for every natural number $n$?",
+    "options": [
+      "$(1 + x)^n \\ge 1 + nx$ holds only for $n = 1$",
+      "$(1 + x)^n \\le 1 + nx$ for every $x > 0$",
+      "$(1 + x)^n \\ge 1 + nx$ for every real $x \\ge -1$",
+      "$(1 + x)^n = 1 + nx$ for every real $x$"
+    ],
+    "answer": 2,
+    "explanation": "By induction: if $(1 + x)^k \\ge 1 + kx$, multiplying by $1 + x \\ge 0$ gives $(1 + x)^{k+1} \\ge 1 + (k + 1)x + kx^2 \\ge 1 + (k + 1)x$. For example $(1 + 1)^3 = 8 > 4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which statement about the inequality $-2x > 6$ is true?",
+    "options": [
+      "Its solution is $x < 3$",
+      "Its solution is $x > 3$",
+      "Its solution is $x < -3$",
+      "Its solution is $x > -3$"
+    ],
+    "answer": 2,
+    "explanation": "Dividing both sides by $-2$ reverses the sign: $x < \\frac{6}{-2} = -3$. Check: $x = -4$ gives $8 > 6$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about the inequality $x^2 < 4$ is true?",
+    "options": [
+      "It holds exactly when $x < 2$",
+      "It holds exactly when $x < \\pm 2$",
+      "It holds exactly when $x < -2$ or $x > 2$",
+      "It holds exactly when $-2 < x < 2$"
+    ],
+    "answer": 3,
+    "explanation": "$x^2 < 4$ means $|x| < 2$, so $x$ lies strictly between $-2$ and $2$. $x = -3$ satisfies $x < 2$ but gives $9 > 4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For non-zero real numbers $a$ and $b$, which statement about reciprocals is true?",
+    "options": [
+      "If $a < 0 < b$, then $\\frac{1}{a} > \\frac{1}{b}$",
+      "If $0 < a < b$, then $a^2 > b^2$",
+      "If $a < b < 0$, then $\\frac{1}{a} < \\frac{1}{b}$",
+      "If $0 < a < b$, then $\\frac{1}{a} > \\frac{1}{b}$"
+    ],
+    "answer": 3,
+    "explanation": "Dividing $a < b$ by the positive number $ab$ gives $\\frac{1}{b} < \\frac{1}{a}$. With $a = -2$, $b = -1$: $-\\frac{1}{2} > -1$; and a negative reciprocal is always below a positive one."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For real numbers $a_1, a_2, b_1, b_2$, which statement about the Cauchy-Schwarz inequality is true?",
+    "options": [
+      "$(a_1b_1 + a_2b_2)^2 \\le (a_1^2 + a_2^2)(b_1^2 + b_2^2)$ for all real values",
+      "$(a_1b_1 + a_2b_2)^2 \\le (a_1^2 + a_2^2)(b_1^2 + b_2^2)$ holds only for positive values",
+      "$(a_1b_1 + a_2b_2)^2 \\ge (a_1^2 + a_2^2)(b_1^2 + b_2^2)$ for all real values",
+      "Equality in $(a_1b_1 + a_2b_2)^2 \\le (a_1^2 + a_2^2)(b_1^2 + b_2^2)$ holds only when all four numbers are 0"
+    ],
+    "answer": 0,
+    "explanation": "The difference of the right and left sides is $(a_1b_2 - a_2b_1)^2 \\ge 0$ for any reals. Equality holds whenever $a_1b_2 = a_2b_1$, for example $a = (1, 2)$, $b = (2, 4)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For two unequal positive numbers, which statement about their arithmetic, geometric and harmonic means is true?",
+    "options": [
+      "GM > AM > HM",
+      "AM $\\times$ HM = GM$^3$",
+      "HM > GM > AM",
+      "AM > GM > HM"
+    ],
+    "answer": 3,
+    "explanation": "With AM $= \\frac{a + b}{2}$, GM $= \\sqrt{ab}$, HM $= \\frac{2ab}{a + b}$, we get AM $\\times$ HM $= ab = $ GM$^2$, so GM lies between them, and AM > GM for unequal numbers."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Let $P(n)$ be \\\"$n^2 + n + 41$ is prime\\\". Which statement is true?",
+    "options": [
+      "$P(1)$ is false",
+      "The first $n$ for which $P(n)$ fails is $n = 41$",
+      "$P(n)$ holds for $n = 1, 2, \\ldots, 39$ but fails at $n = 40$",
+      "$P(n)$ holds for every natural $n$, since it has been checked for many values"
+    ],
+    "answer": 2,
+    "explanation": "$40^2 + 40 + 41 = 1681 = 41^2$ is not prime, although every value from $n = 1$ ($43$) to $n = 39$ is prime. Checking many cases is not a proof; only induction or another general argument covers all $n$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which statement about the sum of the first $n$ odd numbers, $1 + 3 + \\cdots + (2n - 1)$, is true?",
+    "options": [
+      "It equals $n(n + 1)$",
+      "It equals $n^2$",
+      "It equals $2n^2$",
+      "It equals $(2n - 1)^2$"
+    ],
+    "answer": 1,
+    "explanation": "It is an arithmetic series with $n$ terms, first term 1 and last $2n - 1$: $\\frac{n}{2}(1 + 2n - 1) = n^2$. For $n = 3$: $1 + 3 + 5 = 9$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Which statement about least elements of sets of numbers is true?",
+    "options": [
+      "Every non-empty set of positive rational numbers has a least element",
+      "Every non-empty set of natural numbers has a least element",
+      "Every non-empty set of integers has a least element",
+      "Every non-empty set of natural numbers has a greatest element"
+    ],
+    "answer": 1,
+    "explanation": "This is the well-ordering principle, which is equivalent to induction. It fails for $\\mathbb{Z}$ itself, for $\\left\\{\\frac{1}{n}\\right\\}$ among positive rationals, and $\\mathbb{N}$ has no greatest element."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which statement about the inequality $|x - 1| \\le 3$ is true?",
+    "options": [
+      "Its solution is $-2 \\le x \\le 4$",
+      "Its solution is $x \\le 4$",
+      "Its solution is $-4 \\le x \\le 2$",
+      "Its solution is $x \\le -2$ or $x \\ge 4$"
+    ],
+    "answer": 0,
+    "explanation": "$|x - 1| \\le 3$ means $-3 \\le x - 1 \\le 3$; adding 1 gives $-2 \\le x \\le 4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about the inequality $(x - 1)(x - 3) < 0$ is true?",
+    "options": [
+      "It holds exactly when $x < 3$",
+      "It holds exactly when $x > 1$",
+      "It holds exactly when $1 < x < 3$",
+      "It holds exactly when $x < 1$ or $x > 3$"
+    ],
+    "answer": 2,
+    "explanation": "A product is negative when the factors have opposite signs: $x - 1 > 0$ and $x - 3 < 0$, so $1 < x < 3$. At $x = 0$ the product is $3 > 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Which statement about the inequality $\\frac{x - 2}{x + 1} \\ge 0$ is true?",
+    "options": [
+      "Its solution is $x \\le -1$ or $x \\ge 2$",
+      "Its solution is $x \\ge 2$ only",
+      "Its solution is $x < -1$ or $x \\ge 2$",
+      "Its solution is $-1 < x \\le 2$"
+    ],
+    "answer": 2,
+    "explanation": "The sign changes at $x = -1$ and $x = 2$; the fraction is positive outside them and 0 at $x = 2$. At $x = -1$ it is undefined, so $-1$ is excluded."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement comparing $a^2 + b^2$ with $2ab$ for real numbers $a$, $b$ is true?",
+    "options": [
+      "$a^2 + b^2 > 2ab$ for all real $a$, $b$",
+      "$a^2 + b^2 \\le 2ab$ for all real $a$, $b$",
+      "$a^2 + b^2 \\ge 2ab$ for all real $a$, $b$",
+      "$a^2 + b^2 \\ge 2ab$ holds only for positive $a$, $b$"
+    ],
+    "answer": 2,
+    "explanation": "$a^2 + b^2 - 2ab = (a - b)^2 \\ge 0$ for any reals, with equality exactly when $a = b$, so the strict form fails at $a = b$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Which statement about powers of 3 holds for every natural number $n$?",
+    "options": [
+      "$3^n > 2n + 1$",
+      "$3^n \\ge 2n + 1$",
+      "$3^n < n^3$ for every $n \\ge 4$",
+      "$3^n \\ge 4^{n - 1}$"
+    ],
+    "answer": 1,
+    "explanation": "At $n = 1$, $3 = 3$; if $3^k \\ge 2k + 1$ then $3^{k+1} \\ge 6k + 3 \\ge 2k + 3$. Equality at $n = 1$ rules out the strict form, $3^5 = 243 < 4^4 = 256$, and $3^4 = 81 > 64$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement comparing $n!$ and $2^n$ for natural numbers $n$ is true?",
+    "options": [
+      "$n! > 2^n$ for every $n \\ge 4$",
+      "$n! > 2^n$ for every $n \\ge 2$",
+      "$n! < 2^n$ for every $n \\ge 4$",
+      "$n! > 2^n$ for every $n \\ge 1$"
+    ],
+    "answer": 0,
+    "explanation": "$4! = 24 > 16$, and if $k! > 2^k$ with $k \\ge 4$ then $(k + 1)! > (k + 1)2^k > 2^{k+1}$. It fails earlier: $1! < 2$, $2! < 4$, $3! = 6 < 8$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In proving by induction that $7^n - 1$ is divisible by 6, which statement about the inductive step is true?",
+    "options": [
+      "Writing $7^{k+1} - 1 = (7^k - 1) + 6$ completes the step",
+      "Writing $7^{k+1} - 1 = 7(7^k - 1) + 6$ completes the step",
+      "Writing $7^{k+1} - 1 = 7(7^k - 1) + 1$ completes the step",
+      "Writing $7^{k+1} - 1 = 7^k(7 - 1)$ completes the step"
+    ],
+    "answer": 1,
+    "explanation": "$7(7^k - 1) + 6 = 7^{k+1} - 7 + 6 = 7^{k+1} - 1$, and both terms are multiples of 6 when $6 \\mid 7^k - 1$. The other three expressions do not equal $7^{k+1} - 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Consider pairs of positive numbers whose sum is 10. Which statement is true?",
+    "options": [
+      "The greatest possible product is 10",
+      "The product is greatest when both numbers are 5",
+      "The sum of the squares is greatest when both numbers are 5",
+      "The product is greatest when one number is 1"
+    ],
+    "answer": 1,
+    "explanation": "By AM-GM, $\\sqrt{xy} \\le \\frac{x + y}{2} = 5$, so $xy \\le 25$, with equality at $x = y = 5$. At that point $x^2 + y^2 = 50$ is the least, not the greatest."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Positive numbers $a$, $b$, $c$ satisfy $a + b + c = 3$. Which statement about the product $abc$ is true?",
+    "options": [
+      "$abc$ is greatest when one of the numbers is close to 0",
+      "$abc \\ge 1$",
+      "$abc \\le \\frac{1}{27}$",
+      "$abc \\le 1$, with equality only when $a = b = c = 1$"
+    ],
+    "answer": 3,
+    "explanation": "By AM-GM, $\\sqrt[3]{abc} \\le \\frac{a + b + c}{3} = 1$, so $abc \\le 1$, with equality when the three are equal. For example $a = 2$, $b = c = 0.5$ gives $0.5 < 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A result is to be proved by induction for all natural numbers $n \\ge 5$. Which statement is true?",
+    "options": [
+      "The base case to check is $n = 5$",
+      "Induction cannot be used when the starting value is not 1",
+      "The base case must always be $n = 1$",
+      "The proof also shows the result for $n = 1, 2, 3, 4$"
+    ],
+    "answer": 0,
+    "explanation": "Induction can start at any integer $n_0$: prove $P(n_0)$ and $P(k) \\Rightarrow P(k + 1)$ for $k \\ge n_0$. It then says nothing about values below $n_0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which statement about the sum $1 + 2 + 4 + \\cdots + 2^{n-1}$ is true?",
+    "options": [
+      "It equals $2^n - 1$",
+      "It equals $2^{n+1} - 1$",
+      "It equals $2^{n-1} + 1$",
+      "It equals $2^n$"
+    ],
+    "answer": 0,
+    "explanation": "It is a geometric series with $n$ terms and ratio 2: $\\frac{2^n - 1}{2 - 1} = 2^n - 1$. For $n = 3$: $1 + 2 + 4 = 7 = 2^3 - 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about the sign of a quadratic expression is true for all real $x$?",
+    "options": [
+      "$x^2 + 1 < 2x$ for some real $x$",
+      "$x^2 - x + 1 > 0$",
+      "$x^2 - 4x + 4 > 0$",
+      "$x^2 + x - 1 > 0$"
+    ],
+    "answer": 1,
+    "explanation": "$x^2 - x + 1 = \\left(x - \\frac{1}{2}\\right)^2 + \\frac{3}{4} > 0$. But $x^2 - 4x + 4 = (x - 2)^2$ is 0 at $x = 2$, $x^2 + x - 1 = -1$ at $x = 0$, and $x^2 - 2x + 1 = (x - 1)^2$ is never negative."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Adding the squares of the first $n$ natural numbers, which result is correct?",
+    "options": [
+      "It equals $\\left(\\frac{n(n + 1)}{2}\\right)^2$",
+      "It equals $\\frac{n^2(n + 1)}{2}$",
+      "It equals $\\frac{n(n + 1)(2n + 1)}{3}$",
+      "It equals $\\frac{n(n + 1)(2n + 1)}{6}$"
+    ],
+    "answer": 3,
+    "explanation": "The formula is proved by induction: adding $(k + 1)^2$ to $\\frac{k(k + 1)(2k + 1)}{6}$ gives $\\frac{(k + 1)(k + 2)(2k + 3)}{6}$. For $n = 2$: $1 + 4 = 5 = \\frac{2 \\cdot 3 \\cdot 5}{6}$."
+  }
+]

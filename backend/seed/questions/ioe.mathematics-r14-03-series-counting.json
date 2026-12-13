@@ -1,0 +1,1442 @@
+[
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student finds the sum of the first 20 terms of the AP $7, 11, 15, \\ldots$ as follows. Step 1: $a = 7$ and $d = 4$. Step 2: $S_{20} = \\frac{20}{2}[2(7) + 20(4)]$. Step 3: $= 10(14 + 80)$. Step 4: $= 940$. Exactly one step is wrong. Which step is it?",
+    "options": [
+      "Step 4",
+      "Step 1",
+      "Step 3",
+      "Step 2"
+    ],
+    "answer": 3,
+    "explanation": "The formula is $S_n = \\frac{n}{2}[2a + (n-1)d]$, so it should be $19d$, not $20d$. The correct sum is $10(14 + 76) = 900$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student finds the sum of the first 8 terms of the GP $3, 6, 12, \\ldots$ as follows. Step 1: $a = 3$ and $r = 2$. Step 2: $S_8 = \\frac{3(2^8 - 1)}{2 - 1}$. Step 3: $= 3(128 - 1)$. Step 4: $= 381$. Exactly one step is wrong. What is the correct value of $S_8$?",
+    "options": [
+      "$1530$",
+      "$768$",
+      "$381$",
+      "$765$"
+    ],
+    "answer": 3,
+    "explanation": "$2^8 = 256$, not $128$, so $S_8 = 3(256 - 1) = 3 \\times 255 = 765$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A student finds the 50th term of the AP $5, 9, 13, \\ldots$ as follows. Step 1: $a = 5$ and $d = 4$. Step 2: $t_{50} = a + 49d$. Step 3: $= 5 + 49 \\times 4 = 5 + 196$. Step 4: $= 191$. Exactly one step is wrong. Which step is it?",
+    "options": [
+      "Step 4",
+      "Step 3",
+      "Step 2",
+      "Step 1"
+    ],
+    "answer": 0,
+    "explanation": "Everything is right until the last addition: $5 + 196 = 201$, so $t_{50} = 201$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student finds the sum to infinity of the GP $12, -6, 3, \\ldots$ as follows. Step 1: $a = 12$ and $r = \\frac{-6}{12} = -\\frac{1}{2}$. Step 2: Since $|r| < 1$, $S_\\infty = \\frac{a}{1 - r}$. Step 3: $= \\frac{12}{1 - \\frac{1}{2}}$. Step 4: $= 24$. Exactly one step is wrong. Which step is it?",
+    "options": [
+      "Step 2",
+      "Step 4",
+      "Step 1",
+      "Step 3"
+    ],
+    "answer": 3,
+    "explanation": "With $r = -\\frac{1}{2}$, $1 - r = 1 + \\frac{1}{2} = \\frac{3}{2}$, so $S_\\infty = \\frac{12}{3/2} = 8$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student inserts three geometric means between 2 and 162 and adds them as follows. Step 1: The five terms give $162 = 2r^4$. Step 2: $r^4 = 81$, so $r = 3$ (taking the positive value). Step 3: The means are $6, 18, 54$. Step 4: Their sum is $6 + 18 + 54 = 76$. Exactly one step is wrong. Which step is it?",
+    "options": [
+      "Step 4",
+      "Step 3",
+      "Step 1",
+      "Step 2"
+    ],
+    "answer": 0,
+    "explanation": "The means $6, 18, 54$ are right, but their sum is $78$, not $76$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A student evaluates $1^2 + 2^2 + \\cdots + 10^2$ as follows. Step 1: $\\sum k^2 = \\frac{n(n+1)(2n+1)}{6}$. Step 2: $= \\frac{10 \\times 11 \\times 21}{6}$. Step 3: $= \\frac{2310}{6}$. Step 4: $= 395$. Exactly one step is wrong. What is the correct value of the sum?",
+    "options": [
+      "$3025$",
+      "$395$",
+      "$330$",
+      "$385$"
+    ],
+    "answer": 3,
+    "explanation": "$\\frac{2310}{6} = 385$; the last division was done wrongly."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student evaluates $1^3 + 2^3 + \\cdots + 15^3$ as follows. Step 1: $\\sum k^3 = \\frac{n^2(n+1)^2}{2}$. Step 2: $= \\frac{225 \\times 256}{2}$. Step 3: $= \\frac{57600}{2}$. Step 4: $= 28800$. Exactly one step is wrong. Which step is it?",
+    "options": [
+      "Step 1",
+      "Step 2",
+      "Step 3",
+      "Step 4"
+    ],
+    "answer": 0,
+    "explanation": "The formula is $\\sum k^3 = \\left[\\frac{n(n+1)}{2}\\right]^2 = \\frac{n^2(n+1)^2}{4}$, so the sum is $\\frac{57600}{4} = 14400$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student evaluates $1 \\cdot 2 + 2 \\cdot 3 + 3 \\cdot 4 + \\cdots + 10 \\cdot 11$ as follows. Step 1: The $k$th term is $k(k+1) = k^2 + k$. Step 2: $\\sum_{k=1}^{10} k^2 = \\frac{10 \\times 11 \\times 21}{6} = 385$. Step 3: $\\sum_{k=1}^{10} k = \\frac{10 \\times 9}{2} = 45$. Step 4: The sum is $385 + 45 = 430$. Exactly one step is wrong. Which step is it?",
+    "options": [
+      "Step 4",
+      "Step 2",
+      "Step 3",
+      "Step 1"
+    ],
+    "answer": 2,
+    "explanation": "$\\sum_{k=1}^{10} k = \\frac{10 \\times 11}{2} = 55$, so the sum is $385 + 55 = 440$ (check: $\\frac{10 \\cdot 11 \\cdot 12}{3} = 440$)."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A student finds $S_4$ for the series $1 + 11 + 111 + 1111 + \\cdots$ as follows. Step 1: The $k$th term is $\\frac{10^k - 1}{9}$. Step 2: So $S_n = \\frac{1}{9}\\sum 10^k - n$. Step 3: $\\sum_{k=1}^{4} 10^k = \\frac{10(10^4 - 1)}{9} = 11110$. Step 4: $S_4 = \\frac{11110}{9} - 4 = \\frac{11074}{9}$. Exactly one step is wrong. Which step is it?",
+    "options": [
+      "Step 1",
+      "Step 2",
+      "Step 3",
+      "Step 4"
+    ],
+    "answer": 1,
+    "explanation": "Each term contributes $-\\frac{1}{9}$, so $S_n = \\frac{1}{9}\\left(\\sum 10^k - n\\right)$. Then $S_4 = \\frac{11110 - 4}{9} = 1234$, matching $1 + 11 + 111 + 1111$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A student finds the harmonic mean of 4 and 12 as follows. Step 1: $H = \\frac{ab}{a + b}$. Step 2: $= \\frac{4 \\times 12}{4 + 12}$. Step 3: $= \\frac{48}{16}$. Step 4: $= 3$. Exactly one step is wrong. Which step is it?",
+    "options": [
+      "Step 4",
+      "Step 3",
+      "Step 1",
+      "Step 2"
+    ],
+    "answer": 2,
+    "explanation": "The harmonic mean of two numbers is $H = \\frac{2ab}{a + b}$, so $H = \\frac{96}{16} = 6$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two positive numbers have arithmetic mean 10 and geometric mean 8. A student finds their harmonic mean as follows. Step 1: For two positive numbers, $G^2 = AH$. Step 2: So $H = \\frac{A^2}{G}$. Step 3: $= \\frac{100}{8} = 12.5$. Step 4: The harmonic mean is $12.5$. Exactly one step is wrong. Which step is it?",
+    "options": [
+      "Step 3",
+      "Step 1",
+      "Step 4",
+      "Step 2"
+    ],
+    "answer": 3,
+    "explanation": "From $G^2 = AH$ we get $H = \\frac{G^2}{A} = \\frac{64}{10} = 6.4$, which is correctly less than $A$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student finds the sum of all two-digit numbers divisible by 7 as follows. Step 1: The numbers run from 14 to 98 with common difference 7. Step 2: Number of terms $n = \\frac{98 - 14}{7} = 12$. Step 3: $S = \\frac{12}{2}(14 + 98)$. Step 4: $= 672$. Exactly one step is wrong. What is the correct sum?",
+    "options": [
+      "$728$",
+      "$784$",
+      "$672$",
+      "$700$"
+    ],
+    "answer": 0,
+    "explanation": "The count is $\\frac{98 - 14}{7} + 1 = 13$, so $S = \\frac{13}{2}(14 + 98) = 13 \\times 56 = 728$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In a GP, $t_3 = 12$ and $t_6 = 96$. A student finds $t_{10}$ as follows. Step 1: $ar^2 = 12$ and $ar^5 = 96$. Step 2: Dividing, $r^3 = 8$, so $r = 2$. Step 3: $a = \\frac{12}{r^2} = 3$. Step 4: $t_{10} = ar^{10} = 3 \\times 1024 = 3072$. Exactly one step is wrong. Which step is it?",
+    "options": [
+      "Step 4",
+      "Step 1",
+      "Step 3",
+      "Step 2"
+    ],
+    "answer": 0,
+    "explanation": "The $n$th term is $ar^{n-1}$, so $t_{10} = ar^9 = 3 \\times 512 = 1536$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A student finds the sum $S = 1 + 2x + 3x^2 + 4x^3 + \\cdots$ to infinity for $x = \\frac{1}{3}$ as follows. Step 1: $S - xS = 1 + x + x^2 + x^3 + \\cdots$. Step 2: The right side equals $\\frac{1}{1 - x}$. Step 3: So $S = \\frac{1}{1 - x}$. Step 4: With $x = \\frac{1}{3}$, $S = \\frac{3}{2}$. Exactly one step is wrong. What is the correct value of $S$?",
+    "options": [
+      "$3$",
+      "$\\frac{9}{2}$",
+      "$\\frac{9}{4}$",
+      "$\\frac{3}{2}$"
+    ],
+    "answer": 2,
+    "explanation": "From $S(1 - x) = \\frac{1}{1 - x}$ we get $S = \\frac{1}{(1 - x)^2} = \\frac{1}{(2/3)^2} = \\frac{9}{4}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In an AP the 4th term is 14 and the 9th term is 34. A student finds the 20th term as follows. Step 1: $a + 3d = 14$ and $a + 8d = 34$. Step 2: Subtracting, $5d = 20$, so $d = 4$. Step 3: $a = 14 - 3 \\times 4 = 2$. Step 4: $t_{20} = 2 + 20 \\times 4 = 82$. Exactly one step is wrong. Which step is it?",
+    "options": [
+      "Step 1",
+      "Step 3",
+      "Step 4",
+      "Step 2"
+    ],
+    "answer": 2,
+    "explanation": "$t_{20} = a + 19d = 2 + 76 = 78$; the student used $20d$ instead of $19d$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student finds the sum of the first 5 terms of the sequence whose $n$th term is $2^n + 3n$ as follows. Step 1: $S = \\sum 2^k + 3\\sum k$ for $k = 1$ to $5$. Step 2: $\\sum_{k=1}^{5} 2^k = 2^5 - 1 = 31$. Step 3: $3\\sum_{k=1}^{5} k = 3 \\times 15 = 45$. Step 4: $S = 31 + 45 = 76$. Exactly one step is wrong. Which step is it?",
+    "options": [
+      "Step 4",
+      "Step 3",
+      "Step 1",
+      "Step 2"
+    ],
+    "answer": 3,
+    "explanation": "$\\sum_{k=1}^{5} 2^k = \\frac{2(2^5 - 1)}{2 - 1} = 62$ (that is, $2 + 4 + 8 + 16 + 32$), so $S = 62 + 45 = 107$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Three numbers in AP have sum 24 and product 440. A student finds them as follows. Step 1: Take the numbers as $a - d, a, a + d$; then $3a = 24$, so $a = 8$. Step 2: The product is $a(a^2 - d^2) = 440$. Step 3: So $64 - d^2 = 55$, giving $d^2 = 9$. Step 4: The numbers are $5, 8, 13$. Exactly one step is wrong. Which step is it?",
+    "options": [
+      "Step 2",
+      "Step 1",
+      "Step 3",
+      "Step 4"
+    ],
+    "answer": 3,
+    "explanation": "With $a = 8$ and $d = 3$ the numbers are $5, 8, 11$ (sum 24, product 440); $13$ is wrong."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A student finds the sum of the first 25 odd natural numbers as follows. Step 1: The odd numbers form an AP with $a = 1$, $d = 2$. Step 2: $S_n = \\frac{n}{2}[2a + (n-1)d]$. Step 3: $S_{25} = \\frac{25}{2}[2 + 50]$. Step 4: $= 650$. Exactly one step is wrong. Which step is it?",
+    "options": [
+      "Step 1",
+      "Step 3",
+      "Step 2",
+      "Step 4"
+    ],
+    "answer": 1,
+    "explanation": "$(n - 1)d = 24 \\times 2 = 48$, so $S_{25} = \\frac{25}{2}(2 + 48) = 625 = 25^2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "An infinite GP has first term 2 and sum 5. A student finds the common ratio as follows. Step 1: $\\frac{a}{1 - r} = 5$. Step 2: $\\frac{2}{1 - r} = 5$. Step 3: $1 - r = \\frac{5}{2}$. Step 4: $r = -\\frac{3}{2}$. Exactly one step is wrong. Which step is it?",
+    "options": [
+      "Step 2",
+      "Step 1",
+      "Step 4",
+      "Step 3"
+    ],
+    "answer": 3,
+    "explanation": "From $\\frac{2}{1 - r} = 5$, $1 - r = \\frac{2}{5}$, so $r = \\frac{3}{5}$, which also satisfies $|r| < 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student evaluates $\\frac{1}{1 \\cdot 2} + \\frac{1}{2 \\cdot 3} + \\cdots + \\frac{1}{20 \\cdot 21}$ as follows. Step 1: $\\frac{1}{k(k+1)} = \\frac{1}{k} - \\frac{1}{k+1}$. Step 2: Adding for $k = 1$ to $20$, the middle terms cancel. Step 3: The sum is $1 - \\frac{1}{20}$. Step 4: $= \\frac{19}{20}$. Exactly one step is wrong. What is the correct value of the sum?",
+    "options": [
+      "$\\frac{1}{21}$",
+      "$\\frac{20}{21}$",
+      "$\\frac{21}{22}$",
+      "$\\frac{19}{20}$"
+    ],
+    "answer": 1,
+    "explanation": "The last surviving term is $-\\frac{1}{21}$ (from $k = 20$), so the sum is $1 - \\frac{1}{21} = \\frac{20}{21}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A student evaluates $\\frac{1}{1 \\cdot 3} + \\frac{1}{3 \\cdot 5} + \\cdots + \\frac{1}{19 \\cdot 21}$ as follows. Step 1: The general term is $\\frac{1}{(2k-1)(2k+1)}$ for $k = 1$ to $10$. Step 2: $\\frac{1}{(2k-1)(2k+1)} = \\frac{1}{2k-1} - \\frac{1}{2k+1}$. Step 3: Adding, the sum is $1 - \\frac{1}{21}$. Step 4: $= \\frac{20}{21}$. Exactly one step is wrong. Which step is it?",
+    "options": [
+      "Step 3",
+      "Step 2",
+      "Step 4",
+      "Step 1"
+    ],
+    "answer": 1,
+    "explanation": "The partial fraction is $\\frac{1}{2}\\left(\\frac{1}{2k-1} - \\frac{1}{2k+1}\\right)$, so the sum is $\\frac{1}{2} \\cdot \\frac{20}{21} = \\frac{10}{21}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A student finds the sum of the first 15 terms of $2 + 5 + 8 + \\cdots$ as follows. Step 1: $a = 2$ and $d = 3$. Step 2: $S_{15} = \\frac{15}{2}[2(2) + 15(3)]$. Step 3: $= \\frac{15}{2} \\times 49$. Step 4: $= 367.5$. Exactly one step is wrong. What is the correct value of $S_{15}$?",
+    "options": [
+      "$345$",
+      "$330$",
+      "$367.5$",
+      "$360$"
+    ],
+    "answer": 0,
+    "explanation": "$S_{15} = \\frac{15}{2}[4 + 14 \\times 3] = \\frac{15}{2} \\times 46 = 345$; a sum of whole numbers cannot be $367.5$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A student sums $S = 1 + \\frac{4}{5} + \\frac{7}{25} + \\frac{10}{125} + \\cdots$ to infinity as follows. Step 1: $\\frac{S}{5} = \\frac{1}{5} + \\frac{4}{25} + \\frac{7}{125} + \\cdots$. Step 2: $S - \\frac{S}{5} = 1 + \\frac{3}{5} + \\frac{3}{25} + \\cdots$. Step 3: $= 1 + \\frac{3/5}{1 - 1/5} = \\frac{7}{4}$. Step 4: So $\\frac{4S}{5} = \\frac{7}{4}$, giving $S = \\frac{7}{5}$. Exactly one step is wrong. Which step is it?",
+    "options": [
+      "Step 2",
+      "Step 3",
+      "Step 1",
+      "Step 4"
+    ],
+    "answer": 3,
+    "explanation": "From $\\frac{4S}{5} = \\frac{7}{4}$, $S = \\frac{7}{4} \\times \\frac{5}{4} = \\frac{35}{16}$; the student multiplied by $\\frac{4}{5}$ instead of $\\frac{5}{4}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Logarithm and Exponential Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A student simplifies $\\log 8 + \\log 125 - \\log 10$ (base 10) as follows. Step 1: $\\log 8 + \\log 125 = \\log 1000$. Step 2: $\\log 1000 - \\log 10 = \\frac{\\log 1000}{\\log 10}$. Step 3: $= \\frac{3}{1}$. Step 4: $= 3$. Exactly one step is wrong. Which step is it?",
+    "options": [
+      "Step 4",
+      "Step 2",
+      "Step 3",
+      "Step 1"
+    ],
+    "answer": 1,
+    "explanation": "$\\log m - \\log n = \\log \\frac{m}{n}$, so the value is $\\log 100 = 2$, not a quotient of logs."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Logarithm and Exponential Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A student finds the coefficient of $x^3$ in the expansion of $e^{2x}$ as follows. Step 1: $e^y = 1 + y + \\frac{y^2}{2!} + \\frac{y^3}{3!} + \\cdots$. Step 2: Put $y = 2x$; the $x^3$ term is $\\frac{(2x)^3}{3!}$. Step 3: $= \\frac{2x^3}{6}$. Step 4: The coefficient is $\\frac{1}{3}$. Exactly one step is wrong. Which step is it?",
+    "options": [
+      "Step 2",
+      "Step 1",
+      "Step 4",
+      "Step 3"
+    ],
+    "answer": 3,
+    "explanation": "$(2x)^3 = 8x^3$, so the term is $\\frac{8x^3}{6}$ and the coefficient is $\\frac{4}{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Logarithm and Exponential Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A student evaluates $\\sum_{n=0}^{\\infty} \\frac{n + 1}{n!}$ as follows. Step 1: Split it as $\\sum \\frac{n}{n!} + \\sum \\frac{1}{n!}$. Step 2: $\\sum_{n=1}^{\\infty} \\frac{n}{n!} = \\sum_{n=1}^{\\infty} \\frac{1}{(n-1)!} = e$. Step 3: $\\sum_{n=0}^{\\infty} \\frac{1}{n!} = e - 1$. Step 4: The total is $2e - 1$. Exactly one step is wrong. What is the correct value of the series?",
+    "options": [
+      "$2e$",
+      "$2e - 1$",
+      "$2e + 1$",
+      "$e$"
+    ],
+    "answer": 0,
+    "explanation": "Starting from $n = 0$, $\\sum \\frac{1}{n!} = e$, so the total is $e + e = 2e$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Logarithm and Exponential Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student examines the series of $\\ln \\frac{1 + x}{1 - x}$ for $|x| < 1$ as follows. Step 1: $\\ln(1 + x) = x - \\frac{x^2}{2} + \\frac{x^3}{3} - \\frac{x^4}{4} + \\cdots$. Step 2: $\\ln(1 - x) = -x - \\frac{x^2}{2} - \\frac{x^3}{3} - \\frac{x^4}{4} - \\cdots$. Step 3: Subtracting, $\\ln \\frac{1+x}{1-x} = 2x + \\frac{2x^3}{3} + \\cdots$. Step 4: So the coefficient of $x^4$ in $\\ln \\frac{1+x}{1-x}$ is $-\\frac{1}{2}$. Exactly one step is wrong. Which step is it?",
+    "options": [
+      "Step 2",
+      "Step 1",
+      "Step 3",
+      "Step 4"
+    ],
+    "answer": 3,
+    "explanation": "On subtracting, all even powers cancel, so the series has only odd powers and the coefficient of $x^4$ is $0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Logarithm and Exponential Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student evaluates $\\frac{1}{2} + \\frac{1}{2 \\cdot 2^2} + \\frac{1}{3 \\cdot 2^3} + \\cdots$ as follows. Step 1: $-\\ln(1 - x) = x + \\frac{x^2}{2} + \\frac{x^3}{3} + \\cdots$ for $|x| < 1$. Step 2: The given series is this with $x = \\frac{1}{2}$. Step 3: So the sum is $\\ln\\left(1 - \\frac{1}{2}\\right)$. Step 4: $= -\\ln 2$. Exactly one step is wrong. What is the correct value of the series?",
+    "options": [
+      "$\\ln 2$",
+      "$2\\ln 2$",
+      "$\\ln \\frac{3}{2}$",
+      "$-\\ln 2$"
+    ],
+    "answer": 0,
+    "explanation": "The sum is $-\\ln\\left(1 - \\frac{1}{2}\\right) = -\\ln \\frac{1}{2} = \\ln 2$; a sum of positive terms cannot be negative."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Logarithm and Exponential Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student evaluates $S = \\frac{1}{1!} - \\frac{1}{2!} + \\frac{1}{3!} - \\frac{1}{4!} + \\cdots$ as follows. Step 1: $e^{-1} = 1 - \\frac{1}{1!} + \\frac{1}{2!} - \\frac{1}{3!} + \\cdots$. Step 2: So $e^{-1} = 1 - S$. Step 3: Hence $S = e^{-1} - 1$. Step 4: $= \\frac{1 - e}{e}$. Exactly one step is wrong. Which step is it?",
+    "options": [
+      "Step 1",
+      "Step 3",
+      "Step 2",
+      "Step 4"
+    ],
+    "answer": 1,
+    "explanation": "From $e^{-1} = 1 - S$ we get $S = 1 - e^{-1} = \\frac{e - 1}{e}$, which is positive as it should be."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Logarithm and Exponential Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student solves $\\log_2 x + \\log_2(x - 2) = 3$ as follows. Step 1: $\\log_2[x(x - 2)] = 3$. Step 2: $x^2 - 2x = 8$. Step 3: $(x - 4)(x + 2) = 0$. Step 4: So $x = 4$ and $x = -2$ are both solutions. Exactly one step is wrong. Which step is it?",
+    "options": [
+      "Step 4",
+      "Step 1",
+      "Step 2",
+      "Step 3"
+    ],
+    "answer": 0,
+    "explanation": "The logarithms need $x > 2$, so $x = -2$ must be rejected; the only solution is $x = 4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Logarithm and Exponential Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A student finds the coefficient of $x^3$ in $e^x \\ln(1 + x)$ as follows. Step 1: $e^x = 1 + x + \\frac{x^2}{2} + \\cdots$ and $\\ln(1 + x) = x - \\frac{x^2}{2} + \\frac{x^3}{3} - \\cdots$. Step 2: The $x^3$ terms come from $1 \\cdot \\frac{x^3}{3}$, $x \\cdot \\left(-\\frac{x^2}{2}\\right)$ and $\\frac{x^2}{2} \\cdot x$. Step 3: The coefficient is $\\frac{1}{3} + \\frac{1}{2} + \\frac{1}{2}$. Step 4: $= \\frac{4}{3}$. Exactly one step is wrong. What is the correct coefficient?",
+    "options": [
+      "$\\frac{5}{6}$",
+      "$\\frac{1}{3}$",
+      "$\\frac{4}{3}$",
+      "$-\\frac{2}{3}$"
+    ],
+    "answer": 1,
+    "explanation": "The middle product carries a minus sign: $\\frac{1}{3} - \\frac{1}{2} + \\frac{1}{2} = \\frac{1}{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Logarithm and Exponential Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student finds the sum of $1 + \\frac{1}{2!} + \\frac{1}{4!} + \\frac{1}{6!} + \\cdots$ as follows. Step 1: $e = 1 + 1 + \\frac{1}{2!} + \\frac{1}{3!} + \\cdots$. Step 2: $e^{-1} = 1 - 1 + \\frac{1}{2!} - \\frac{1}{3!} + \\cdots$. Step 3: Adding, $e + e^{-1} = 2\\left(1 + \\frac{1}{2!} + \\frac{1}{4!} + \\cdots\\right)$. Step 4: So the series equals $\\frac{e^2 + 1}{e}$. Exactly one step is wrong. Which step is it?",
+    "options": [
+      "Step 1",
+      "Step 4",
+      "Step 2",
+      "Step 3"
+    ],
+    "answer": 1,
+    "explanation": "Dividing by 2, the series is $\\frac{e + e^{-1}}{2} = \\frac{e^2 + 1}{2e}$; the factor 2 was dropped."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Logarithm and Exponential Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A student finds $\\log_{\\sqrt{2}} 8$ as follows. Step 1: Let the value be $x$, so $(\\sqrt{2})^x = 8$. Step 2: $2^{2x} = 2^3$. Step 3: $2x = 3$. Step 4: $x = \\frac{3}{2}$. Exactly one step is wrong. What is the correct value of $\\log_{\\sqrt{2}} 8$?",
+    "options": [
+      "$6$",
+      "$3$",
+      "$4$",
+      "$\\frac{3}{2}$"
+    ],
+    "answer": 0,
+    "explanation": "$(\\sqrt{2})^x = 2^{x/2}$, so $\\frac{x}{2} = 3$ and $x = 6$; check: $(\\sqrt{2})^6 = 8$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Logarithm and Exponential Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A student sets up a fast series for $\\ln 2$ using $\\ln \\frac{1+x}{1-x} = 2\\left(x + \\frac{x^3}{3} + \\frac{x^5}{5} + \\cdots\\right)$ as follows. Step 1: The series holds for $|x| < 1$. Step 2: Setting $\\frac{1 + x}{1 - x} = 2$ gives $x = \\frac{1}{2}$. Step 3: So $\\ln 2 = 2\\left(\\frac{1}{2} + \\frac{1}{24} + \\frac{1}{160} + \\cdots\\right)$. Step 4: Each term is much smaller than the one before, so the series converges quickly. Exactly one step is wrong. Which step is it?",
+    "options": [
+      "Step 3",
+      "Step 4",
+      "Step 2",
+      "Step 1"
+    ],
+    "answer": 2,
+    "explanation": "$\\frac{1 + x}{1 - x} = 2$ gives $1 + x = 2 - 2x$, so $x = \\frac{1}{3}$ and $\\ln 2 = 2\\left(\\frac{1}{3} + \\frac{1}{81} + \\frac{1}{1215} + \\cdots\\right)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Logarithm and Exponential Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Given $\\log 2 = 0.3010$, a student finds the number of digits in $2^{50}$ as follows. Step 1: $\\log 2^{50} = 50 \\log 2$. Step 2: $= 15.05$. Step 3: The characteristic is 15. Step 4: So $2^{50}$ has 15 digits. Exactly one step is wrong. Which step is it?",
+    "options": [
+      "Step 4",
+      "Step 2",
+      "Step 1",
+      "Step 3"
+    ],
+    "answer": 0,
+    "explanation": "A characteristic of 15 means the number lies between $10^{15}$ and $10^{16}$, so it has $15 + 1 = 16$ digits."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Logarithm and Exponential Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A student evaluates $\\sum_{n=1}^{\\infty} \\frac{n \\cdot 3^n}{n!}$ as follows. Step 1: For $n \\ge 1$, $\\frac{n}{n!} = \\frac{1}{(n-1)!}$. Step 2: The sum is $\\sum_{n=1}^{\\infty} \\frac{3^n}{(n-1)!}$. Step 3: Putting $m = n - 1$, this is $\\sum_{m=0}^{\\infty} \\frac{3^m}{m!}$. Step 4: $= e^3$. Exactly one step is wrong. Which step is it?",
+    "options": [
+      "Step 4",
+      "Step 1",
+      "Step 2",
+      "Step 3"
+    ],
+    "answer": 3,
+    "explanation": "With $n = m + 1$, $3^n = 3 \\cdot 3^m$, so the sum is $3\\sum \\frac{3^m}{m!} = 3e^3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Logarithm and Exponential Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student finds the coefficient of $x^5$ in $\\frac{e^x - e^{-x}}{2}$ as follows. Step 1: $e^x = \\sum \\frac{x^n}{n!}$ and $e^{-x} = \\sum \\frac{(-x)^n}{n!}$. Step 2: $e^x - e^{-x} = 2\\left(x + \\frac{x^3}{3!} + \\frac{x^5}{5!} + \\cdots\\right)$. Step 3: So the $x^5$ term of $\\frac{e^x - e^{-x}}{2}$ is $\\frac{2x^5}{5!}$. Step 4: The coefficient is $\\frac{1}{60}$. Exactly one step is wrong. What is the correct coefficient?",
+    "options": [
+      "$0$",
+      "$\\frac{1}{60}$",
+      "$\\frac{1}{120}$",
+      "$\\frac{1}{24}$"
+    ],
+    "answer": 2,
+    "explanation": "Dividing $2\\left(x + \\frac{x^3}{3!} + \\frac{x^5}{5!} + \\cdots\\right)$ by 2 leaves $\\frac{x^5}{5!}$, so the coefficient is $\\frac{1}{120}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Logarithm and Exponential Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A student evaluates $\\log_3 81 - \\log_3 9 + \\log_3 1$ as follows. Step 1: $\\log_3 81 = 4$. Step 2: $\\log_3 9 = 2$. Step 3: $\\log_3 1 = 1$. Step 4: The value is $4 - 2 + 1 = 3$. Exactly one step is wrong. Which step is it?",
+    "options": [
+      "Step 3",
+      "Step 2",
+      "Step 1",
+      "Step 4"
+    ],
+    "answer": 0,
+    "explanation": "$\\log_3 1 = 0$ because $3^0 = 1$, so the value is $4 - 2 + 0 = 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Logarithm and Exponential Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A student finds the coefficient of $x^2$ in the expansion of $\\ln(1 + 3x + 2x^2)$ as follows. Step 1: $1 + 3x + 2x^2 = (1 + x)(1 + 2x)$. Step 2: So $\\ln(1 + 3x + 2x^2) = \\ln(1 + x) + \\ln(1 + 2x)$. Step 3: $\\ln(1 + x) = x - \\frac{x^2}{2} + \\cdots$ and $\\ln(1 + 2x) = 2x - x^2 + \\cdots$. Step 4: The coefficient of $x^2$ is $-\\frac{1}{2} - 1 = -\\frac{3}{2}$. Exactly one step is wrong. Which step is it?",
+    "options": [
+      "Step 4",
+      "Step 1",
+      "Step 3",
+      "Step 2"
+    ],
+    "answer": 2,
+    "explanation": "$\\ln(1 + 2x) = 2x - \\frac{(2x)^2}{2} + \\cdots = 2x - 2x^2 + \\cdots$, so the coefficient is $-\\frac{1}{2} - 2 = -\\frac{5}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Logarithm and Exponential Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A student solves $\\log_x 64 = \\frac{3}{2}$ as follows. Step 1: $x^{3/2} = 64$. Step 2: Raise both sides to the power $\\frac{3}{2}$. Step 3: $x = 64^{3/2}$. Step 4: $x = 512$. Exactly one step is wrong. What is the correct value of $x$?",
+    "options": [
+      "$16$",
+      "$512$",
+      "$4$",
+      "$8$"
+    ],
+    "answer": 0,
+    "explanation": "To undo the power $\\frac{3}{2}$ one raises to $\\frac{2}{3}$: $x = 64^{2/3} = 16$; check $16^{3/2} = 64$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Logarithm and Exponential Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A student evaluates $S = 1 + \\frac{1+2}{2!} + \\frac{1+2+3}{3!} + \\cdots$ as follows. Step 1: The $n$th term is $\\frac{n(n+1)}{2 \\cdot n!}$. Step 2: This equals $\\frac{n+1}{2(n-1)!}$. Step 3: With $m = n - 1$, $\\sum_{m=0}^{\\infty} \\frac{m+2}{m!} = \\sum \\frac{m}{m!} + 2\\sum \\frac{1}{m!} = (e - 1) + 2e$. Step 4: So $S = \\frac{3e - 1}{2}$. Exactly one step is wrong. Which step is it?",
+    "options": [
+      "Step 4",
+      "Step 1",
+      "Step 3",
+      "Step 2"
+    ],
+    "answer": 2,
+    "explanation": "$\\sum_{m=0}^{\\infty} \\frac{m}{m!} = \\sum_{m=1}^{\\infty} \\frac{1}{(m-1)!} = e$, so the bracket is $3e$ and $S = \\frac{3e}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Logarithm and Exponential Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student solves $3^{2x} - 4 \\cdot 3^x + 3 = 0$ as follows. Step 1: Put $y = 3^x$: $y^2 - 4y + 3 = 0$. Step 2: So $y = 1$ or $y = 3$. Step 3: $3^x = 1$ gives $x = 1$. Step 4: $3^x = 3$ gives $x = 1$, so the only solution is $x = 1$. Exactly one step is wrong. Which step is it?",
+    "options": [
+      "Step 1",
+      "Step 2",
+      "Step 3",
+      "Step 4"
+    ],
+    "answer": 2,
+    "explanation": "$3^x = 1$ gives $x = 0$, so there are two solutions, $x = 0$ and $x = 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Logarithm and Exponential Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student evaluates $\\frac{1}{2} - \\frac{1}{2 \\cdot 4} + \\frac{1}{3 \\cdot 8} - \\frac{1}{4 \\cdot 16} + \\cdots$ as follows. Step 1: $\\ln(1 + x) = x - \\frac{x^2}{2} + \\frac{x^3}{3} - \\cdots$ for $-1 < x \\le 1$. Step 2: The series is this with $x = \\frac{1}{2}$. Step 3: So the sum is $\\ln\\left(1 - \\frac{1}{2}\\right)$. Step 4: $= -\\ln 2$. Exactly one step is wrong. Which step is it?",
+    "options": [
+      "Step 4",
+      "Step 1",
+      "Step 2",
+      "Step 3"
+    ],
+    "answer": 3,
+    "explanation": "Putting $x = \\frac{1}{2}$ in $\\ln(1 + x)$ gives $\\ln \\frac{3}{2}$; the first term $\\frac{1}{2}$ is larger than the rest, so the sum is positive."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Logarithm and Exponential Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student finds the coefficient of $x^4$ in $(1 + x)e^{-x}$ as follows. Step 1: $e^{-x} = 1 - x + \\frac{x^2}{2!} - \\frac{x^3}{3!} + \\frac{x^4}{4!} - \\cdots$. Step 2: The $x^4$ terms come from $1 \\cdot \\frac{x^4}{4!}$ and $x \\cdot \\left(-\\frac{x^3}{3!}\\right)$. Step 3: The coefficient is $\\frac{1}{24} + \\frac{1}{6}$. Step 4: $= \\frac{5}{24}$. Exactly one step is wrong. What is the correct coefficient?",
+    "options": [
+      "$\\frac{5}{24}$",
+      "$-\\frac{1}{8}$",
+      "$\\frac{1}{8}$",
+      "$\\frac{1}{24}$"
+    ],
+    "answer": 1,
+    "explanation": "The second product is negative: $\\frac{1}{24} - \\frac{1}{6} = \\frac{1 - 4}{24} = -\\frac{1}{8}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Logarithm and Exponential Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student evaluates $7^{\\log_7 5 + 2}$ as follows. Step 1: $a^{m + n} = a^m \\cdot a^n$. Step 2: $7^{\\log_7 5 + 2} = 7^{\\log_7 5} + 7^2$. Step 3: $= 5 + 49$. Step 4: $= 54$. Exactly one step is wrong. Which step is it?",
+    "options": [
+      "Step 2",
+      "Step 4",
+      "Step 3",
+      "Step 1"
+    ],
+    "answer": 0,
+    "explanation": "By the rule in the first line, $7^{\\log_7 5 + 2} = 7^{\\log_7 5} \\times 7^2 = 5 \\times 49 = 245$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Binomial Theorem",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student finds the 4th term of $(2x + 3)^6$ as follows. Step 1: The 4th term has $r = 4$. Step 2: $T_4 = \\binom{6}{4}(2x)^2 3^4$. Step 3: $= 15 \\times 4x^2 \\times 81$. Step 4: $= 4860x^2$. Exactly one step is wrong. Which step is it?",
+    "options": [
+      "Step 3",
+      "Step 4",
+      "Step 1",
+      "Step 2"
+    ],
+    "answer": 2,
+    "explanation": "$T_{r+1}$ is the $(r+1)$th term, so $T_4$ has $r = 3$: $T_4 = \\binom{6}{3}(2x)^3 3^3 = 20 \\times 8 \\times 27\\,x^3 = 4320x^3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Binomial Theorem",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A student finds the coefficient of $x^5$ in $(1 - 2x)^7$ as follows. Step 1: $T_{r+1} = \\binom{7}{r}(-2x)^r$. Step 2: For $x^5$, $r = 5$. Step 3: $\\binom{7}{5} = 21$ and $2^5 = 32$. Step 4: The coefficient is $21 \\times 32 = 672$. Exactly one step is wrong. What is the correct coefficient?",
+    "options": [
+      "$672$",
+      "$-336$",
+      "$21$",
+      "$-672$"
+    ],
+    "answer": 3,
+    "explanation": "$(-2)^5 = -32$, so the coefficient is $21 \\times (-32) = -672$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Binomial Theorem",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A student finds the term independent of $x$ in $\\left(x^2 + \\frac{1}{x}\\right)^9$ as follows. Step 1: $T_{r+1} = \\binom{9}{r}(x^2)^{9-r}\\left(\\frac{1}{x}\\right)^r$. Step 2: The power of $x$ is $18 - 2r$. Step 3: Setting $18 - 2r = 0$ gives $r = 9$. Step 4: The term is $\\binom{9}{9} = 1$. Exactly one step is wrong. Which step is it?",
+    "options": [
+      "Step 4",
+      "Step 3",
+      "Step 2",
+      "Step 1"
+    ],
+    "answer": 2,
+    "explanation": "The power is $2(9 - r) - r = 18 - 3r$, which is zero for $r = 6$, giving $\\binom{9}{6} = 84$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Binomial Theorem",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student finds $\\binom{8}{0} + \\binom{8}{2} + \\binom{8}{4} + \\binom{8}{6} + \\binom{8}{8}$ as follows. Step 1: $(1 + x)^8 = \\sum \\binom{8}{r}x^r$. Step 2: Putting $x = 1$: the sum of all coefficients is $256$. Step 3: Putting $x = -1$: $\\binom{8}{0} - \\binom{8}{1} + \\binom{8}{2} - \\cdots + \\binom{8}{8} = 0$. Step 4: Adding, the required sum is $256$. Exactly one step is wrong. Which step is it?",
+    "options": [
+      "Step 3",
+      "Step 1",
+      "Step 4",
+      "Step 2"
+    ],
+    "answer": 2,
+    "explanation": "Adding the two results gives twice the even-index sum: $2S = 256$, so $S = 128$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Binomial Theorem",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student finds the middle term of $\\left(\\frac{x}{2} + \\frac{2}{x}\\right)^{10}$ as follows. Step 1: $n = 10$, so the middle term is $T_6$. Step 2: $T_6 = \\binom{10}{5}\\left(\\frac{x}{2}\\right)^5\\left(\\frac{2}{x}\\right)^5$. Step 3: The powers of $x$ and of 2 cancel. Step 4: So $T_6 = \\binom{10}{5} = 210$. Exactly one step is wrong. What is the correct middle term?",
+    "options": [
+      "$252$",
+      "$120$",
+      "$210$",
+      "$126$"
+    ],
+    "answer": 0,
+    "explanation": "Everything cancels except $\\binom{10}{5} = \\frac{10 \\cdot 9 \\cdot 8 \\cdot 7 \\cdot 6}{120} = 252$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Binomial Theorem",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student counts the nonzero terms in $(1 + x)^{12} + (1 - x)^{12}$ as follows. Step 1: The expansion of $(1 - x)^{12}$ has alternating signs. Step 2: On adding, the odd powers cancel and the even powers double. Step 3: The remaining powers are $x^0, x^2, x^4, \\ldots, x^{12}$. Step 4: So there are $\\frac{12}{2} = 6$ nonzero terms. Exactly one step is wrong. Which step is it?",
+    "options": [
+      "Step 4",
+      "Step 2",
+      "Step 1",
+      "Step 3"
+    ],
+    "answer": 0,
+    "explanation": "The powers $0, 2, 4, \\ldots, 12$ number $\\frac{12}{2} + 1 = 7$, so there are 7 nonzero terms."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Binomial Theorem",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In $(1 + x)^n$ the coefficients of the 5th and 9th terms are equal. A student finds the middle term as follows. Step 1: The coefficients are $\\binom{n}{5}$ and $\\binom{n}{9}$. Step 2: Equal coefficients mean $n = 5 + 9 = 14$. Step 3: The middle term is $T_8$. Step 4: $T_8 = \\binom{14}{7}x^7 = 3432x^7$. Exactly one step is wrong. Which step is it?",
+    "options": [
+      "Step 1",
+      "Step 3",
+      "Step 2",
+      "Step 4"
+    ],
+    "answer": 0,
+    "explanation": "The 5th and 9th terms have coefficients $\\binom{n}{4}$ and $\\binom{n}{8}$, so $n = 12$ and the middle term is $T_7 = \\binom{12}{6}x^6 = 924x^6$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Binomial Theorem",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student finds the coefficient of $x^2$ in $(1 + x)^{-3}$ for $|x| < 1$ as follows. Step 1: $(1 + x)^n = 1 + nx + \\frac{n(n-1)}{2!}x^2 + \\cdots$. Step 2: Here $n = -3$. Step 3: The $x^2$ coefficient is $\\frac{(-3)(-2)}{2}$. Step 4: $= 3$. Exactly one step is wrong. What is the correct coefficient?",
+    "options": [
+      "$-6$",
+      "$6$",
+      "$-3$",
+      "$3$"
+    ],
+    "answer": 1,
+    "explanation": "With $n = -3$, $n - 1 = -4$, so the coefficient is $\\frac{(-3)(-4)}{2} = 6$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Binomial Theorem",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student estimates $\\sqrt{1.02}$ by the binomial series as follows. Step 1: $(1 + x)^{1/2} = 1 + \\frac{x}{2} + \\frac{\\frac{1}{2}\\left(-\\frac{1}{2}\\right)}{2!}x^2 + \\cdots$. Step 2: $= 1 + \\frac{x}{2} - \\frac{x^2}{8} + \\cdots$. Step 3: With $x = 0.02$, $\\frac{x^2}{8} = 0.00005$. Step 4: So $\\sqrt{1.02} \\approx 1 + 0.01 + 0.00005 = 1.01005$. Exactly one step is wrong. Which step is it?",
+    "options": [
+      "Step 3",
+      "Step 2",
+      "Step 1",
+      "Step 4"
+    ],
+    "answer": 3,
+    "explanation": "The $x^2$ term is negative: $\\sqrt{1.02} \\approx 1 + 0.01 - 0.00005 = 1.00995$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Binomial Theorem",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student finds the greatest binomial coefficient in $(1 + x)^9$ as follows. Step 1: $n = 9$ is odd, so the two middle terms $T_5$ and $T_6$ have the greatest coefficient. Step 2: That coefficient is $\\binom{9}{4} = \\frac{9 \\cdot 8 \\cdot 7 \\cdot 6}{4 \\cdot 3 \\cdot 2 \\cdot 1}$. Step 3: $= \\frac{3024}{24}$. Step 4: $= 136$. Exactly one step is wrong. What is the correct greatest coefficient?",
+    "options": [
+      "$126$",
+      "$136$",
+      "$84$",
+      "$252$"
+    ],
+    "answer": 0,
+    "explanation": "$\\frac{3024}{24} = 126$, so $\\binom{9}{4} = \\binom{9}{5} = 126$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Binomial Theorem",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In $(1 + x)^{43}$ the coefficients of the $(2r + 1)$th and $(r + 2)$th terms are equal. A student finds $r$ as follows. Step 1: The coefficients are $\\binom{43}{2r+1}$ and $\\binom{43}{r+2}$. Step 2: As the lower indices differ, they must add to 43: $(2r + 1) + (r + 2) = 43$. Step 3: So $3r = 40$. Step 4: $r = \\frac{40}{3}$. Exactly one step is wrong. Which step is it?",
+    "options": [
+      "Step 4",
+      "Step 3",
+      "Step 1",
+      "Step 2"
+    ],
+    "answer": 2,
+    "explanation": "The $(k+1)$th term has coefficient $\\binom{43}{k}$, so the coefficients are $\\binom{43}{2r}$ and $\\binom{43}{r+1}$; then $3r + 1 = 43$ and $r = 14$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Binomial Theorem",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student evaluates $(\\sqrt{3} + 1)^4 + (\\sqrt{3} - 1)^4$ as follows. Step 1: The odd-power terms cancel. Step 2: The sum is $(\\sqrt{3})^4 + 6(\\sqrt{3})^2 + 1$. Step 3: $= 9 + 18 + 1$. Step 4: $= 28$. Exactly one step is wrong. What is the correct value?",
+    "options": [
+      "$40$",
+      "$56$",
+      "$28$",
+      "$112$"
+    ],
+    "answer": 1,
+    "explanation": "The even-power terms double, so the sum is $2[(\\sqrt{3})^4 + 6(\\sqrt{3})^2 + 1] = 2(28) = 56$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Binomial Theorem",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A student finds the coefficient of $x^3$ in $(1 + x)^5(1 - x)^3$ as follows. Step 1: $(1 + x)^5(1 - x)^3 = (1 - x^2)^3(1 + x)^2$. Step 2: $(1 - x^2)^3 = 1 - 3x^2 + 3x^4 - x^6$. Step 3: $(1 + x)^2 = 1 + 2x + x^2$. Step 4: The coefficient of $x^3$ is $(-3)(1) = -3$. Exactly one step is wrong. Which step is it?",
+    "options": [
+      "Step 3",
+      "Step 2",
+      "Step 4",
+      "Step 1"
+    ],
+    "answer": 2,
+    "explanation": "The only $x^3$ product is $(-3x^2)(2x)$, so the coefficient is $-6$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Binomial Theorem",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student finds the 6th term of $\\left(1 - \\frac{x}{2}\\right)^8$ as follows. Step 1: The 6th term has $r = 5$. Step 2: $T_6 = \\binom{8}{5}\\left(-\\frac{x}{2}\\right)^5$. Step 3: $= 56 \\times \\left(-\\frac{x^5}{32}\\right)$. Step 4: $= \\frac{7x^5}{4}$. Exactly one step is wrong. Which step is it?",
+    "options": [
+      "Step 2",
+      "Step 4",
+      "Step 3",
+      "Step 1"
+    ],
+    "answer": 1,
+    "explanation": "The minus sign was lost: $56 \\times \\left(-\\frac{1}{32}\\right) = -\\frac{7}{4}$, so $T_6 = -\\frac{7x^5}{4}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Binomial Theorem",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The sum of the coefficients in $(1 + x)^n$ is 1024. A student finds the coefficient of $x^3$ as follows. Step 1: The sum of coefficients is $2^n$. Step 2: $2^n = 1024$ gives $n = 9$. Step 3: The coefficient of $x^3$ is $\\binom{n}{3}$. Step 4: $= \\binom{9}{3} = 84$. Exactly one step is wrong. What is the correct coefficient?",
+    "options": [
+      "$84$",
+      "$120$",
+      "$210$",
+      "$252$"
+    ],
+    "answer": 1,
+    "explanation": "$2^{10} = 1024$, so $n = 10$ and the coefficient is $\\binom{10}{3} = 120$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Binomial Theorem",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Three consecutive coefficients in $(1 + x)^n$ are 28, 56 and 70, namely $\\binom{n}{r-1}, \\binom{n}{r}, \\binom{n}{r+1}$. A student finds $n$ as follows. Step 1: $\\frac{n - r + 1}{r} = 2$ gives $n = 3r - 1$. Step 2: $\\frac{n - r}{r + 1} = \\frac{70}{56} = \\frac{5}{4}$ gives $4n = 9r + 5$. Step 3: Substituting, $12r - 4 = 9r + 5$, so $r = 3$. Step 4: So $n = 3(3) + 1 = 10$. Exactly one step is wrong. Which step is it?",
+    "options": [
+      "Step 1",
+      "Step 3",
+      "Step 2",
+      "Step 4"
+    ],
+    "answer": 3,
+    "explanation": "From the first line $n = 3r - 1 = 8$; check: $\\binom{8}{2} = 28$, $\\binom{8}{3} = 56$, $\\binom{8}{4} = 70$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Binomial Theorem",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A student finds the coefficient of $x^3$ in $\\frac{1}{1 + 3x}$ for $|x| < \\frac{1}{3}$ as follows. Step 1: $(1 + y)^{-1} = 1 + y + y^2 + y^3 + \\cdots$. Step 2: Put $y = 3x$. Step 3: The $x^3$ term comes from $(3x)^3$. Step 4: The coefficient is $27$. Exactly one step is wrong. Which step is it?",
+    "options": [
+      "Step 1",
+      "Step 3",
+      "Step 4",
+      "Step 2"
+    ],
+    "answer": 0,
+    "explanation": "$(1 + y)^{-1} = 1 - y + y^2 - y^3 + \\cdots$, so the $x^3$ term is $-(3x)^3$ and the coefficient is $-27$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Binomial Theorem",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A student computes $101^4$ by the binomial theorem as follows. Step 1: $101 = 100 + 1$. Step 2: $(100 + 1)^4 = 100^4 + 4 \\cdot 100^3 + 4 \\cdot 100^2 + 4 \\cdot 100 + 1$. Step 3: $= 100000000 + 4000000 + 40000 + 400 + 1$. Step 4: $= 104040401$. Exactly one step is wrong. Which step is it?",
+    "options": [
+      "Step 4",
+      "Step 1",
+      "Step 3",
+      "Step 2"
+    ],
+    "answer": 3,
+    "explanation": "The coefficients for power 4 are $1, 4, 6, 4, 1$, so the middle term is $6 \\cdot 100^2$ and $101^4 = 104060401$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Binomial Theorem",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student finds the remainder when $5^{20}$ is divided by 6 as follows. Step 1: $5 = 6 - 1$. Step 2: $5^{20} = (6 - 1)^{20}$. Step 3: Every term of the expansion except the last has a factor 6. Step 4: The last term is $(-1)^{20} = -1$, so the remainder is 5. Exactly one step is wrong. Which step is it?",
+    "options": [
+      "Step 1",
+      "Step 2",
+      "Step 3",
+      "Step 4"
+    ],
+    "answer": 3,
+    "explanation": "$(-1)^{20} = +1$ because the power is even, so the remainder is 1."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Binomial Theorem",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A student evaluates $\\binom{5}{0}^2 + \\binom{5}{1}^2 + \\cdots + \\binom{5}{5}^2$ as follows. Step 1: The sum is the coefficient of $x^{10}$ in $(1 + x)^5(x + 1)^5$. Step 2: That is the coefficient of $x^{10}$ in $(1 + x)^{10}$. Step 3: $= \\binom{10}{10}$. Step 4: $= 1$. Exactly one step is wrong. Which step is it?",
+    "options": [
+      "Step 3",
+      "Step 4",
+      "Step 1",
+      "Step 2"
+    ],
+    "answer": 2,
+    "explanation": "Pairing $\\binom{5}{r}x^r$ with $\\binom{5}{5-r}x^{5-r}$ gives $x^5$, so the sum is the coefficient of $x^5$ in $(1 + x)^{10}$, namely $\\binom{10}{5} = 252$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Binomial Theorem",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A student approximates $(0.99)^5$ to three decimal places as follows. Step 1: $0.99 = 1 - 0.01$. Step 2: $(1 - 0.01)^5 \\approx 1 - 5(0.01) + 10(0.01)^2$. Step 3: $= 1 - 0.05 + 0.001$. Step 4: $= 0.949$. Exactly one step is wrong. Which step is it?",
+    "options": [
+      "Step 2",
+      "Step 1",
+      "Step 4",
+      "Step 3"
+    ],
+    "answer": 2,
+    "explanation": "$1 - 0.05 + 0.001 = 0.951$; the last addition was done as a subtraction."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Binomial Theorem",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student finds the term independent of $x$ in $\\left(2x - \\frac{1}{x^2}\\right)^6$ as follows. Step 1: $T_{r+1} = \\binom{6}{r}(2x)^{6-r}\\left(-\\frac{1}{x^2}\\right)^r$. Step 2: The power of $x$ is $6 - 3r$, so $r = 2$. Step 3: $T_3 = \\binom{6}{2}(-1)^2 x^4 x^{-4}$. Step 4: $= 15$. Exactly one step is wrong. What is the correct term independent of $x$?",
+    "options": [
+      "$-240$",
+      "$240$",
+      "$60$",
+      "$15$"
+    ],
+    "answer": 1,
+    "explanation": "The factor $2^{6-r} = 2^4 = 16$ was dropped: $T_3 = 15 \\times 16 = 240$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Binomial Theorem",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student finds the coefficient of $x^2$ in $\\left(x - \\frac{1}{x}\\right)^8$ as follows. Step 1: $T_{r+1} = \\binom{8}{r}x^{8-r}\\left(-\\frac{1}{x}\\right)^r$. Step 2: The power of $x$ is $8 - 2r$; setting it to 2 gives $r = 3$. Step 3: $\\binom{8}{3} = 56$. Step 4: The sign is $(-1)^3 = +1$, so the coefficient is $56$. Exactly one step is wrong. What is the correct coefficient?",
+    "options": [
+      "$56$",
+      "$28$",
+      "$-28$",
+      "$-56$"
+    ],
+    "answer": 3,
+    "explanation": "$(-1)^3 = -1$, so the coefficient is $-56$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A student counts the arrangements of the letters of the word KATHMANDU as follows. Step 1: There are 9 letters; A appears twice and K appears twice. Step 2: Arrangements $= \\frac{9!}{2!\\,2!}$. Step 3: $= \\frac{362880}{4}$. Step 4: $= 90720$. Exactly one step is wrong. Which step is it?",
+    "options": [
+      "Step 1",
+      "Step 3",
+      "Step 4",
+      "Step 2"
+    ],
+    "answer": 0,
+    "explanation": "K appears only once; only A repeats, so the count is $\\frac{9!}{2!} = 181440$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A committee of 3 men and 2 women is to be chosen from 6 men and 5 women. A student counts as follows. Step 1: Men can be chosen in $\\binom{6}{3} = 20$ ways. Step 2: Women can be chosen in $\\binom{5}{2} = 10$ ways. Step 3: The two choices are made together. Step 4: So the total is $20 + 10 = 30$. Exactly one step is wrong. What is the correct number of committees?",
+    "options": [
+      "$120$",
+      "$30$",
+      "$200$",
+      "$462$"
+    ],
+    "answer": 2,
+    "explanation": "Both choices must be made, so by the multiplication principle the total is $20 \\times 10 = 200$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A student finds the number of diagonals of a 12-sided polygon as follows. Step 1: Each line segment joins two of the 12 vertices. Step 2: The number of such segments is $^{12}P_2 = 132$. Step 3: 12 of these segments are sides. Step 4: Diagonals $= 132 - 12 = 120$. Exactly one step is wrong. Which step is it?",
+    "options": [
+      "Step 2",
+      "Step 1",
+      "Step 4",
+      "Step 3"
+    ],
+    "answer": 0,
+    "explanation": "A segment does not depend on order, so there are $\\binom{12}{2} = 66$ segments and $66 - 12 = 54$ diagonals."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student counts the 4-digit numbers that can be formed from 0, 1, 2, 3, 4, 5 without repetition as follows. Step 1: The first digit cannot be 0, so it has 5 choices. Step 2: The second digit then has 4 choices. Step 3: The third digit has 3 choices and the fourth has 2. Step 4: Total $= 5 \\times 4 \\times 3 \\times 2 = 120$. Exactly one step is wrong. Which step is it?",
+    "options": [
+      "Step 3",
+      "Step 4",
+      "Step 2",
+      "Step 1"
+    ],
+    "answer": 2,
+    "explanation": "After the first digit, 5 digits remain including 0, so the count is $5 \\times 5 \\times 4 \\times 3 = 300$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A student counts the ways 5 people can sit around a round table as follows. Step 1: 5 people can be arranged in a line in $5!$ ways. Step 2: Around a table, rotating everyone gives the same seating. Step 3: There are 5 rotations of each seating. Step 4: But since the seats look alike, the answer stays $5! = 120$. Exactly one step is wrong. What is the correct number of seatings?",
+    "options": [
+      "$120$",
+      "$60$",
+      "$24$",
+      "$12$"
+    ],
+    "answer": 2,
+    "explanation": "Dividing by the 5 rotations gives $\\frac{5!}{5} = 4! = 24$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A student counts the ways 7 boys and 3 girls can stand in a row with no two girls together as follows. Step 1: The boys can stand in $7!$ ways. Step 2: They leave 8 gaps (including the two ends). Step 3: The girls can be placed in the gaps in $\\binom{8}{3}$ ways. Step 4: Total $= 7! \\times 56 = 282240$. Exactly one step is wrong. Which step is it?",
+    "options": [
+      "Step 1",
+      "Step 3",
+      "Step 2",
+      "Step 4"
+    ],
+    "answer": 1,
+    "explanation": "The girls are different people, so the placings are $^{8}P_3 = 336$ and the total is $7! \\times 336 = 1693440$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Given $\\binom{n}{8} = \\binom{n}{6}$, a student finds $\\binom{n}{2}$ as follows. Step 1: $\\binom{n}{r} = \\binom{n}{n-r}$. Step 2: So $n = 8 + 6 = 14$. Step 3: $\\binom{14}{2} = 14 \\times 13$. Step 4: $= 182$. Exactly one step is wrong. What is the correct value of $\\binom{n}{2}$?",
+    "options": [
+      "$182$",
+      "$105$",
+      "$28$",
+      "$91$"
+    ],
+    "answer": 3,
+    "explanation": "$\\binom{14}{2} = \\frac{14 \\times 13}{2} = 91$; the student forgot to divide by $2!$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "4 people are to be chosen from 10, and one particular person must be included. A student counts as follows. Step 1: Put the particular person in first. Step 2: Choose the remaining 4 from the other 9. Step 3: $\\binom{9}{4} = \\frac{9 \\cdot 8 \\cdot 7 \\cdot 6}{24}$. Step 4: $= 126$. Exactly one step is wrong. Which step is it?",
+    "options": [
+      "Step 1",
+      "Step 2",
+      "Step 4",
+      "Step 3"
+    ],
+    "answer": 1,
+    "explanation": "Only 3 places are left after the particular person, so the count is $\\binom{9}{3} = 84$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A student counts the arrangements of MISSISSIPPI in which all four S's are together as follows. Step 1: Treat SSSS as one block. Step 2: The units are M, I, I, I, I, P, P and the block: 8 units. Step 3: Arrangements $= \\frac{8!}{4!\\,4!\\,2!}$. Step 4: $= 35$. Exactly one step is wrong. What is the correct number of arrangements?",
+    "options": [
+      "$34650$",
+      "$35$",
+      "$420$",
+      "$840$"
+    ],
+    "answer": 3,
+    "explanation": "The S's now form a single unit, so only the four I's and two P's repeat: $\\frac{8!}{4!\\,2!} = \\frac{40320}{48} = 840$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A student counts the handshakes when each of 15 people shakes hands once with every other as follows. Step 1: Each handshake involves a pair of people. Step 2: The order within a pair does not matter. Step 3: So the number of handshakes is $^{15}P_2$. Step 4: $= 210$. Exactly one step is wrong. Which step is it?",
+    "options": [
+      "Step 2",
+      "Step 1",
+      "Step 4",
+      "Step 3"
+    ],
+    "answer": 3,
+    "explanation": "Since order does not matter, the number is $\\binom{15}{2} = 105$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student counts the arrangements of the letters of EQUATION with all vowels together as follows. Step 1: There are 5 vowels (E, U, A, I, O) and 3 consonants (Q, T, N). Step 2: The vowel block and 3 consonants make 4 units: $4!$ ways. Step 3: The vowels inside the block: $5!$ ways. Step 4: Total $= 4! + 5! = 144$. Exactly one step is wrong. Which step is it?",
+    "options": [
+      "Step 2",
+      "Step 4",
+      "Step 3",
+      "Step 1"
+    ],
+    "answer": 1,
+    "explanation": "Both arrangements happen together, so the total is $4! \\times 5! = 24 \\times 120 = 2880$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Of 10 points in a plane, exactly 4 are collinear and no other three are. A student counts the triangles as follows. Step 1: Any 3 points would give $\\binom{10}{3} = 120$ triangles. Step 2: Choosing 3 of the 4 collinear points gives no triangle: $\\binom{4}{3} = 4$ such choices. Step 3: Remove these: $120 - 4$. Step 4: Add 1 for the line through the collinear points: $117$. Exactly one step is wrong. What is the correct number of triangles?",
+    "options": [
+      "$117$",
+      "$120$",
+      "$114$",
+      "$116$"
+    ],
+    "answer": 3,
+    "explanation": "Adding 1 is needed when counting lines, not triangles; the answer is $120 - 4 = 116$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Of 12 points in a plane, exactly 5 are collinear and no other three are. A student counts the straight lines as follows. Step 1: With no three collinear there would be $\\binom{12}{2} = 66$ lines. Step 2: The 5 collinear points would then give $\\binom{5}{2} = 10$ lines. Step 3: But in fact they give only 1 line. Step 4: So the number of lines is $66 - 10 = 56$. Exactly one step is wrong. Which step is it?",
+    "options": [
+      "Step 2",
+      "Step 4",
+      "Step 3",
+      "Step 1"
+    ],
+    "answer": 1,
+    "explanation": "The 10 lines are replaced by 1, so the count is $66 - 10 + 1 = 57$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student counts 5-letter words (letters not repeated) from PROBLEM that begin with P and end with M as follows. Step 1: P is fixed first and M is fixed last. Step 2: The 3 middle places are filled from the other 5 letters. Step 3: This can be done in $\\binom{5}{3} = 10$ ways. Step 4: So there are 10 such words. Exactly one step is wrong. Which step is it?",
+    "options": [
+      "Step 4",
+      "Step 3",
+      "Step 2",
+      "Step 1"
+    ],
+    "answer": 1,
+    "explanation": "Order in the middle places matters, so it is $^{5}P_3 = 60$ words."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A student evaluates $\\frac{10!}{7!\\,3!}$ as follows. Step 1: $\\frac{10!}{7!} = 10 \\times 9 \\times 8 = 720$. Step 2: So the value is $\\frac{720}{3!}$. Step 3: $3! = 3$. Step 4: The value is $240$. Exactly one step is wrong. What is the correct value?",
+    "options": [
+      "$120$",
+      "$360$",
+      "$240$",
+      "$720$"
+    ],
+    "answer": 0,
+    "explanation": "$3! = 6$, so the value is $\\frac{720}{6} = 120 = \\binom{10}{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A student counts the 3-digit numbers with distinct digits (0 to 9) that are divisible by 5 as follows. Step 1: Ending in 0: first digit 9 choices, middle 8 choices, giving 72. Step 2: Ending in 5: the first digit cannot be 0 or 5, so 8 choices. Step 3: The middle digit then has 7 choices. Step 4: Total $= 72 + 8 \\times 7 = 128$. Exactly one step is wrong. Which step is it?",
+    "options": [
+      "Step 3",
+      "Step 2",
+      "Step 1",
+      "Step 4"
+    ],
+    "answer": 0,
+    "explanation": "Only two digits are used before the middle one, leaving $10 - 2 = 8$ choices; total $72 + 64 = 136$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "From 3 identical apples and 4 identical mangoes, a student counts the selections of at least one fruit as follows. Step 1: The apples can be chosen in 3 ways. Step 2: The mangoes can be chosen in 5 ways (0 to 4). Step 3: Together: $3 \\times 5 = 15$ selections including the empty one. Step 4: Removing the empty selection leaves 14. Exactly one step is wrong. Which step is it?",
+    "options": [
+      "Step 1",
+      "Step 3",
+      "Step 4",
+      "Step 2"
+    ],
+    "answer": 0,
+    "explanation": "Apples can be taken 0, 1, 2 or 3 at a time: 4 ways. So $4 \\times 5 - 1 = 19$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A student counts the ways to divide 6 different books into 3 groups of 2 each (groups not labelled) as follows. Step 1: Choose the first pair: $\\binom{6}{2} = 15$. Step 2: Choose the second pair: $\\binom{4}{2} = 6$. Step 3: The last pair is fixed: 1 way. Step 4: Total $= 15 \\times 6 = 90$. Exactly one step is wrong. What is the correct number of ways?",
+    "options": [
+      "$30$",
+      "$45$",
+      "$90$",
+      "$15$"
+    ],
+    "answer": 3,
+    "explanation": "The 3 groups are unlabelled, so each division is counted $3! = 6$ times: $\\frac{90}{6} = 15$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Given $^{n}P_r = 720$ and $\\binom{n}{r} = 120$, a student finds $n$ and $r$ as follows. Step 1: $^{n}P_r = r! \\binom{n}{r}$. Step 2: So $r! = \\frac{720}{120} = 6$. Step 3: Hence $r = 3$. Step 4: Since $n(n-1)(n-2) = 720$, $n = 9$. Exactly one step is wrong. Which step is it?",
+    "options": [
+      "Step 4",
+      "Step 3",
+      "Step 1",
+      "Step 2"
+    ],
+    "answer": 0,
+    "explanation": "$10 \\times 9 \\times 8 = 720$, so $n = 10$ (while $9 \\times 8 \\times 7 = 504$)."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A student counts the ways 8 people can sit around a round table if two particular people must sit together as follows. Step 1: Tie the two together as one unit, giving 7 units. Step 2: 7 units can sit around the table in $7!$ ways. Step 3: The two can swap places: multiply by 2. Step 4: Total $= 2 \\times 7! = 10080$. Exactly one step is wrong. Which step is it?",
+    "options": [
+      "Step 2",
+      "Step 4",
+      "Step 1",
+      "Step 3"
+    ],
+    "answer": 0,
+    "explanation": "Around a round table 7 units sit in $(7 - 1)! = 6!$ ways, so the total is $2 \\times 720 = 1440$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A student counts the ways to answer 5 true-or-false questions (all must be answered) as follows. Step 1: Each question has 2 possible answers. Step 2: There are 5 questions. Step 3: The choices are made one after another. Step 4: So the total is $5 \\times 2 = 10$. Exactly one step is wrong. What is the correct number of ways?",
+    "options": [
+      "$10$",
+      "$120$",
+      "$32$",
+      "$25$"
+    ],
+    "answer": 2,
+    "explanation": "By the multiplication principle the total is $2 \\times 2 \\times 2 \\times 2 \\times 2 = 2^5 = 32$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A team of 5 is to be chosen from 6 boys and 4 girls with at least 2 girls. A student counts as follows. Step 1: First choose 2 girls: $\\binom{4}{2} = 6$. Step 2: Then choose the other 3 from the 8 people left: $\\binom{8}{3} = 56$. Step 3: This makes sure at least 2 girls are in. Step 4: Total $= 6 \\times 56 = 336$. Exactly one step is wrong. What is the correct number of teams?",
+    "options": [
+      "$246$",
+      "$186$",
+      "$336$",
+      "$120$"
+    ],
+    "answer": 1,
+    "explanation": "The method counts teams with 3 or 4 girls several times. Correctly: $\\binom{10}{5} - \\binom{6}{5} - \\binom{4}{1}\\binom{6}{4} = 252 - 6 - 60 = 186$."
+  }
+]

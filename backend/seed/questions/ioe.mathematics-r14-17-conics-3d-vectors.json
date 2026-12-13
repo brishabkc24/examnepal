@@ -1,0 +1,1442 @@
+[
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Four claims are made about the focus, directrix, axis and latus rectum of $y^2 = 12x$. Which claim is correct?",
+    "options": [
+      "Its latus rectum has length $12$",
+      "Its directrix is the line $x = 3$",
+      "Its axis is the $y$-axis",
+      "Its focus is the point $(12, 0)$"
+    ],
+    "answer": 0,
+    "explanation": "Comparing with $y^2 = 4ax$ gives $a = 3$: the focus is $(3, 0)$, the directrix is $x = -3$, the axis is the $x$-axis and the latus rectum is $4a = 12$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For the parabola $x^2 = -8y$, which one of these statements is true?",
+    "options": [
+      "It opens upward",
+      "Its directrix is the line $y = 2$",
+      "Its latus rectum has length $2$",
+      "Its focus is the point $(0, 2)$"
+    ],
+    "answer": 1,
+    "explanation": "Here $x^2 = -4ay$ with $a = 2$, so the parabola opens downward with focus $(0, -2)$, directrix $y = 2$ and latus rectum $8$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For the parabola $(y - 2)^2 = 8(x + 1)$, which one of these statements is true?",
+    "options": [
+      "Its focus is the point $(1, 2)$",
+      "Its focus is the point $(-1, 4)$",
+      "Its directrix is the line $x = -1$",
+      "Its vertex is the point $(1, -2)$"
+    ],
+    "answer": 0,
+    "explanation": "The vertex is $(-1, 2)$ and $4a = 8$ gives $a = 2$, so the focus is $(-1 + 2, 2) = (1, 2)$ and the directrix is $x = -3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Exactly one of these statements about the parabola $y^2 = 4ax$ $(a > 0)$ is false. Which one?",
+    "options": [
+      "The ends of its latus rectum are $(a, 2a)$ and $(a, -2a)$",
+      "The point $(2at, at^2)$ lies on it for every real $t$",
+      "The tangent at its vertex is the $y$-axis",
+      "The focal distance of a point $(x_1, y_1)$ on it is $x_1 + a$"
+    ],
+    "answer": 1,
+    "explanation": "The parametric point is $(at^2, 2at)$; for $(2at, at^2)$ we would need $a^2t^4 = 8a^2t$, which fails for most $t$. The other three statements are standard facts."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which one of these statements about tangents to the parabola $y^2 = 16x$ is true?",
+    "options": [
+      "The line $y = mx + c$ touches it exactly when $c = 4m$",
+      "The line $y = mx + c$ touches it exactly when $c = \\frac{4}{m}$",
+      "The line $y = mx + c$ touches it exactly when $c^2 = 4(1 + m^2)$",
+      "The line $y = mx + c$ touches it exactly when $c = \\frac{16}{m}$"
+    ],
+    "answer": 1,
+    "explanation": "For $y^2 = 4ax$ the tangency condition is $c = \\frac{a}{m}$. Here $4a = 16$, so $a = 4$ and $c = \\frac{4}{m}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Someone lists four facts about the parabola $y^2 = 20x$, including one about focal distance. Only one fact is right. Which?",
+    "options": [
+      "Its focus is the point $(20, 0)$",
+      "Its latus rectum has length $5$",
+      "Its directrix is the line $x = 5$",
+      "The point on it with abscissa $7$ is at distance $12$ from the focus"
+    ],
+    "answer": 3,
+    "explanation": "Here $a = 5$, so the focal distance of a point with abscissa $x_1$ is $x_1 + a = 7 + 5 = 12$. The focus is $(5, 0)$, the latus rectum is $20$ and the directrix is $x = -5$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For the point $(at^2, 2at)$ on the parabola $y^2 = 4ax$, which one of these statements is true?",
+    "options": [
+      "The normal there is $y = tx + 2at + at^3$",
+      "The slope of the normal there is $\\frac{1}{t}$",
+      "The tangent there is $ty = x + at$",
+      "The normal there is $y = -tx + 2at + at^3$"
+    ],
+    "answer": 3,
+    "explanation": "The tangent is $ty = x + at^2$ with slope $\\frac{1}{t}$, so the normal has slope $-t$: $y - 2at = -t(x - at^2)$, that is $y = -tx + 2at + at^3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A focal chord of $y^2 = 4ax$ joins the points with parameters $t_1$ and $t_2$. Which one of these statements is true?",
+    "options": [
+      "$t_1 t_2 = 1$",
+      "$t_1 t_2 = -4$",
+      "$t_1 + t_2 = 0$",
+      "$t_1 t_2 = -1$"
+    ],
+    "answer": 3,
+    "explanation": "The chord through $(at_1^2, 2at_1)$ and $(at_2^2, 2at_2)$ is $2x - (t_1 + t_2)y + 2at_1t_2 = 0$; it passes through the focus $(a, 0)$ only when $2a + 2at_1t_2 = 0$, so $t_1t_2 = -1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The focus of $y^2 = 4ax$ $(a > 0)$ cuts a focal chord into two pieces of lengths $p$ and $q$. Which relation between $p$ and $q$ is correct?",
+    "options": [
+      "$pq = a^2$",
+      "$\\frac{1}{p} + \\frac{1}{q} = \\frac{2}{a}$",
+      "$\\frac{1}{p} + \\frac{1}{q} = \\frac{1}{a}$",
+      "$p + q = 4a$ for every focal chord"
+    ],
+    "answer": 2,
+    "explanation": "For ends $t$ and $-\\frac{1}{t}$ the focal distances are $a(1 + t^2)$ and $a\\left(1 + \\frac{1}{t^2}\\right) = \\frac{a(1 + t^2)}{t^2}$; their reciprocals add to $\\frac{1 + t^2}{a(1 + t^2)} = \\frac{1}{a}$. Only the latus rectum has $p + q = 4a$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Only one of these remarks on the ellipse $\\frac{x^2}{25} + \\frac{y^2}{9} = 1$ (eccentricity, foci, latus rectum, major axis) is right. Which?",
+    "options": [
+      "Its latus rectum has length $\\frac{9}{5}$",
+      "Its major axis has length $5$",
+      "Its eccentricity is $\\frac{4}{5}$",
+      "Its foci are $(\\pm\\sqrt{34}, 0)$"
+    ],
+    "answer": 2,
+    "explanation": "$a = 5$, $b = 3$, so $c = \\sqrt{25 - 9} = 4$ and $e = \\frac{4}{5}$. The foci are $(\\pm 4, 0)$, the latus rectum is $\\frac{2b^2}{a} = \\frac{18}{5}$ and the major axis is $2a = 10$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The ellipse $\\frac{x^2}{16} + \\frac{y^2}{25} = 1$ has its larger denominator under $y^2$. Which remark about its foci and axes is correct?",
+    "options": [
+      "Its foci are $(\\pm 3, 0)$",
+      "Its foci are $(0, \\pm 3)$",
+      "Its eccentricity is $\\frac{3}{4}$",
+      "Its minor axis has length $4$"
+    ],
+    "answer": 1,
+    "explanation": "The larger denominator is under $y^2$, so the major axis is vertical with $a = 5$, $b = 4$, $c = 3$. The foci are $(0, \\pm 3)$, $e = \\frac{3}{5}$ and the minor axis is $2b = 8$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Exactly one of these statements about the ellipse $\\frac{x^2}{a^2} + \\frac{y^2}{b^2} = 1$ $(a > b > 0)$ is false. Which one?",
+    "options": [
+      "$b^2 = a^2(1 - e^2)$",
+      "Its latus rectum has length $\\frac{2b^2}{a}$",
+      "The sum of the focal distances of any point on it is $2a$",
+      "The distance between its directrices is $2ae$"
+    ],
+    "answer": 3,
+    "explanation": "The directrices are $x = \\pm\\frac{a}{e}$, so they are $\\frac{2a}{e}$ apart; $2ae$ is the distance between the foci. The other three statements are standard results."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student rewrites $4x^2 + 9y^2 = 36$ in standard form and then states four facts. Which stated fact is correct?",
+    "options": [
+      "Its foci are $(\\pm\\sqrt{5}, 0)$",
+      "Its eccentricity is $\\frac{\\sqrt{13}}{3}$",
+      "Its latus rectum has length $\\frac{4}{3}$",
+      "Its major axis has length $6$ and lies along the $y$-axis"
+    ],
+    "answer": 0,
+    "explanation": "Dividing by $36$ gives $\\frac{x^2}{9} + \\frac{y^2}{4} = 1$, so $a = 3$ along the $x$-axis, $b = 2$, $c = \\sqrt{9 - 4} = \\sqrt{5}$; the foci are $(\\pm\\sqrt{5}, 0)$ and the latus rectum is $\\frac{8}{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The shifted ellipse $\\frac{(x - 1)^2}{9} + \\frac{(y + 2)^2}{5} = 1$ has its centre away from the origin. Which claim about its centre, foci or eccentricity holds?",
+    "options": [
+      "Its eccentricity is $\\frac{2}{\\sqrt{5}}$",
+      "One of its foci is $(1, 0)$",
+      "Its centre is $(-1, 2)$",
+      "One of its foci is $(3, -2)$"
+    ],
+    "answer": 3,
+    "explanation": "The centre is $(1, -2)$ with $a = 3$, $b = \\sqrt{5}$, so $c = \\sqrt{9 - 5} = 2$ along the horizontal: foci $(1 \\pm 2, -2)$, that is $(3, -2)$ and $(-1, -2)$, and $e = \\frac{2}{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The circle drawn on the major axis of $\\frac{x^2}{36} + \\frac{y^2}{20} = 1$ as diameter is its auxiliary circle. Which equation of it is correct?",
+    "options": [
+      "Its auxiliary circle is $x^2 + y^2 = 20$",
+      "Its auxiliary circle is $x^2 + y^2 = 16$",
+      "Its auxiliary circle is $x^2 + y^2 = 6$",
+      "Its auxiliary circle is $x^2 + y^2 = 36$"
+    ],
+    "answer": 3,
+    "explanation": "The auxiliary circle is drawn on the major axis as diameter, so it is $x^2 + y^2 = a^2 = 36$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Pairs of perpendicular tangents are drawn to the ellipse $\\frac{x^2}{12} + \\frac{y^2}{4} = 1$. Which one of these statements is true?",
+    "options": [
+      "They always meet on the circle $x^2 + y^2 = 8$",
+      "They always meet on the circle $x^2 + y^2 = 4$",
+      "They always meet on the circle $x^2 + y^2 = 12$",
+      "They always meet on the circle $x^2 + y^2 = 16$"
+    ],
+    "answer": 3,
+    "explanation": "Perpendicular tangents meet on the director circle $x^2 + y^2 = a^2 + b^2 = 12 + 4 = 16$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which one of these statements about tangents to the ellipse $\\frac{x^2}{8} + \\frac{y^2}{2} = 1$ is true?",
+    "options": [
+      "$y = mx + c$ touches it exactly when $c^2 = 8m^2 + 2$",
+      "$y = mx + c$ touches it exactly when $c^2 = 2m^2 + 8$",
+      "$y = mx + c$ touches it exactly when $c^2 = 8m^2 - 2$",
+      "$y = mx + c$ touches it exactly when $c^2 = 8(1 + m^2)$"
+    ],
+    "answer": 0,
+    "explanation": "For $\\frac{x^2}{a^2} + \\frac{y^2}{b^2} = 1$ the condition is $c^2 = a^2m^2 + b^2$; here $a^2 = 8$ and $b^2 = 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The major axis of an ellipse is twice as long as its minor axis. Which one of these statements is true?",
+    "options": [
+      "Its eccentricity is $\\frac{1}{2}$",
+      "Its eccentricity is $\\frac{1}{\\sqrt{2}}$",
+      "Its eccentricity is $\\frac{\\sqrt{3}}{2}$",
+      "Its eccentricity is $\\frac{\\sqrt{5}}{2}$"
+    ],
+    "answer": 2,
+    "explanation": "$a = 2b$, so $e^2 = 1 - \\frac{b^2}{a^2} = 1 - \\frac{1}{4} = \\frac{3}{4}$ and $e = \\frac{\\sqrt{3}}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The latus rectum of an ellipse is half as long as its major axis. Which one of these statements is true?",
+    "options": [
+      "Its eccentricity is $\\frac{1}{2}$",
+      "Its eccentricity is $\\frac{1}{\\sqrt{2}}$",
+      "Its eccentricity is $\\frac{\\sqrt{3}}{2}$",
+      "Its eccentricity is $\\sqrt{2}$"
+    ],
+    "answer": 1,
+    "explanation": "$\\frac{2b^2}{a} = \\frac{1}{2}(2a)$ gives $b^2 = \\frac{a^2}{2}$, so $e^2 = 1 - \\frac{1}{2} = \\frac{1}{2}$ and $e = \\frac{1}{\\sqrt{2}}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For the hyperbola $\\frac{x^2}{16} - \\frac{y^2}{9} = 1$, which one of these statements is true?",
+    "options": [
+      "Its transverse axis has length $4$",
+      "Its foci are $(\\pm\\sqrt{7}, 0)$",
+      "Its asymptotes are $y = \\pm\\frac{4}{3}x$",
+      "Its eccentricity is $\\frac{5}{4}$"
+    ],
+    "answer": 3,
+    "explanation": "$a = 4$, $b = 3$, $c = \\sqrt{16 + 9} = 5$, so $e = \\frac{5}{4}$ and the foci are $(\\pm 5, 0)$. The asymptotes are $y = \\pm\\frac{3}{4}x$ and the transverse axis is $2a = 8$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For the hyperbola $\\frac{y^2}{9} - \\frac{x^2}{16} = 1$, which one of these statements is true?",
+    "options": [
+      "Its foci are $(\\pm 5, 0)$",
+      "Its foci are $(0, \\pm 5)$",
+      "Its eccentricity is $\\frac{5}{4}$",
+      "Its asymptotes are $y = \\pm\\frac{4}{3}x$"
+    ],
+    "answer": 1,
+    "explanation": "The transverse axis is vertical with $a = 3$, $b = 4$, $c = 5$: foci $(0, \\pm 5)$ and $e = \\frac{5}{3}$. Setting $\\frac{y^2}{9} = \\frac{x^2}{16}$ gives asymptotes $y = \\pm\\frac{3}{4}x$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For the hyperbola $x^2 - y^2 = 25$, which one of these statements is true?",
+    "options": [
+      "Its asymptotes are the coordinate axes",
+      "Its eccentricity is $2$",
+      "Its eccentricity is $\\sqrt{2}$",
+      "Its asymptotes meet at an angle of $60^\\circ$"
+    ],
+    "answer": 2,
+    "explanation": "Here $a = b = 5$, so $e^2 = 1 + \\frac{b^2}{a^2} = 2$. The asymptotes $y = \\pm x$ are perpendicular; the coordinate axes are asymptotes of $xy = c^2$ instead."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For the rectangular hyperbola $xy = 8$, which one of these statements is true?",
+    "options": [
+      "Its asymptotes are the $x$-axis and the $y$-axis",
+      "It meets the $x$-axis at $(8, 0)$",
+      "Its eccentricity is $1$",
+      "One of its vertices is $(4, 2)$"
+    ],
+    "answer": 0,
+    "explanation": "As $x \\to \\infty$, $y = \\frac{8}{x} \\to 0$ and vice versa, so the axes are the asymptotes; the curve never meets them. Its eccentricity is $\\sqrt{2}$, and its vertices lie on $y = x$ at $(\\pm 2\\sqrt{2}, \\pm 2\\sqrt{2})$; $(4, 2)$ is on the curve but is not a vertex."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Exactly one of these statements about the hyperbola $\\frac{x^2}{a^2} - \\frac{y^2}{b^2} = 1$ is false. Which one?",
+    "options": [
+      "The difference of the focal distances of any point on it is $2a$ in size",
+      "$b$ must be smaller than $a$",
+      "$b^2 = a^2(e^2 - 1)$",
+      "Its latus rectum has length $\\frac{2b^2}{a}$"
+    ],
+    "answer": 1,
+    "explanation": "For a hyperbola $b$ may be smaller than, equal to or larger than $a$ (for example $a = 1$, $b = 3$ is allowed); only an ellipse in this form needs $a > b$. The other statements are standard."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which one of these statements about tangents to the hyperbola $\\frac{x^2}{9} - \\frac{y^2}{4} = 1$ is true?",
+    "options": [
+      "$y = mx + c$ touches it exactly when $c^2 = 9m^2 - 4$",
+      "$y = mx + c$ touches it exactly when $c^2 = 4m^2 - 9$",
+      "$y = mx + c$ touches it exactly when $c^2 = 9m^2$",
+      "$y = mx + c$ touches it exactly when $c^2 = 9m^2 + 4$"
+    ],
+    "answer": 0,
+    "explanation": "For $\\frac{x^2}{a^2} - \\frac{y^2}{b^2} = 1$ the condition is $c^2 = a^2m^2 - b^2$; here $a^2 = 9$ and $b^2 = 4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A hyperbola has eccentricity $e_1$ and its conjugate hyperbola has eccentricity $e_2$. Which one of these statements is true?",
+    "options": [
+      "$e_1 = e_2$ always",
+      "$e_1 e_2 = 1$",
+      "$e_1^2 + e_2^2 = 1$",
+      "$\\frac{1}{e_1^2} + \\frac{1}{e_2^2} = 1$"
+    ],
+    "answer": 3,
+    "explanation": "$e_1^2 = \\frac{a^2 + b^2}{a^2}$ and $e_2^2 = \\frac{a^2 + b^2}{b^2}$, so $\\frac{1}{e_1^2} + \\frac{1}{e_2^2} = \\frac{a^2 + b^2}{a^2 + b^2} = 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A hyperbola $\\frac{x^2}{a^2} - \\frac{y^2}{b^2} = 1$ has eccentricity $2$. Which one of these statements is true?",
+    "options": [
+      "The acute angle between its asymptotes is $30^\\circ$",
+      "The acute angle between its asymptotes is $60^\\circ$",
+      "Its asymptotes are perpendicular",
+      "The acute angle between its asymptotes is $45^\\circ$"
+    ],
+    "answer": 1,
+    "explanation": "$\\frac{b^2}{a^2} = e^2 - 1 = 3$, so the asymptotes $y = \\pm\\sqrt{3}x$ make $60^\\circ$ and $120^\\circ$ with the $x$-axis; the acute angle between them is $60^\\circ$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Four standard-form conics are each paired with a claimed type and eccentricity. Which pairing is correct?",
+    "options": [
+      "$x^2 + 4y^2 = 4$ is an ellipse with eccentricity $\\frac{\\sqrt{3}}{2}$",
+      "$3x^2 + 3y^2 = 12$ is an ellipse with eccentricity $1$",
+      "$x^2 - 4y^2 = 4$ is a hyperbola with eccentricity $\\frac{\\sqrt{3}}{2}$",
+      "$y^2 = -4x$ is a parabola that opens to the right"
+    ],
+    "answer": 0,
+    "explanation": "$\\frac{x^2}{4} + y^2 = 1$ gives $e^2 = 1 - \\frac{1}{4} = \\frac{3}{4}$. The hyperbola has $e^2 = 1 + \\frac{1}{4}$, so $e = \\frac{\\sqrt{5}}{2}$; $y^2 = -4x$ opens left; and a circle has eccentricity $0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A parabola has focus $(2, 3)$ and directrix $x = -2$. Which one of these statements is true?",
+    "options": [
+      "Its axis is the line $x = 0$",
+      "Its latus rectum has length $4$",
+      "Its vertex is $(0, 3)$",
+      "Its equation is $(y - 3)^2 = 4x$"
+    ],
+    "answer": 2,
+    "explanation": "The vertex is midway between focus and directrix along $y = 3$, at $(0, 3)$, and $a = 2$. So the parabola is $(y - 3)^2 = 8x$, its latus rectum is $8$ and its axis is $y = 3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which one of these statements about parametric points is true?",
+    "options": [
+      "$(ct, ct)$ lies on $xy = c^2$ for every nonzero $t$",
+      "$(at, 2at^2)$ lies on $y^2 = 4ax$ for every $t$",
+      "$(a\\sec\\theta, b\\tan\\theta)$ lies on $\\frac{x^2}{a^2} - \\frac{y^2}{b^2} = 1$ for every allowed $\\theta$",
+      "$(a\\sin\\theta, b\\cos\\theta)$ lies on $\\frac{x^2}{a^2} - \\frac{y^2}{b^2} = 1$ for every $\\theta$"
+    ],
+    "answer": 2,
+    "explanation": "$\\sec^2\\theta - \\tan^2\\theta = 1$, so $(a\\sec\\theta, b\\tan\\theta)$ satisfies the hyperbola. The parabola's point is $(at^2, 2at)$, $(a\\sin\\theta, b\\cos\\theta)$ lies on an ellipse, and $xy = c^2$ uses $(ct, \\frac{c}{t})$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "3D Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A line makes angles $\\alpha$, $\\beta$, $\\gamma$ with the positive $x$-, $y$- and $z$-axes. Which one of these statements is true?",
+    "options": [
+      "$\\sin^2\\alpha + \\sin^2\\beta + \\sin^2\\gamma = 2$",
+      "$\\alpha + \\beta + \\gamma = 180^\\circ$",
+      "$\\cos^2\\alpha + \\cos^2\\beta + \\cos^2\\gamma = 3$",
+      "$\\sin^2\\alpha + \\sin^2\\beta + \\sin^2\\gamma = 1$"
+    ],
+    "answer": 0,
+    "explanation": "Since $\\cos^2\\alpha + \\cos^2\\beta + \\cos^2\\gamma = 1$, the sum of the sines squared is $3 - 1 = 2$. The angles themselves need not add to any fixed value."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "3D Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A line has direction ratios $2, -3, 6$. Which one of these statements is true?",
+    "options": [
+      "Its direction cosines are $\\frac{2}{11}, -\\frac{3}{11}, \\frac{6}{11}$",
+      "Its direction cosines are $\\frac{2}{5}, -\\frac{3}{5}, \\frac{6}{5}$",
+      "Its direction cosines are $\\frac{2}{49}, -\\frac{3}{49}, \\frac{6}{49}$",
+      "Its direction cosines are $\\frac{2}{7}, -\\frac{3}{7}, \\frac{6}{7}$"
+    ],
+    "answer": 3,
+    "explanation": "Divide by $\\sqrt{4 + 9 + 36} = 7$ to get $\\frac{2}{7}, -\\frac{3}{7}, \\frac{6}{7}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "3D Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A line makes $45^\\circ$ with the $x$-axis and $60^\\circ$ with the $y$-axis. Which one of these statements is true?",
+    "options": [
+      "It makes $45^\\circ$ with the $z$-axis",
+      "It makes $90^\\circ$ with the $z$-axis",
+      "It makes $75^\\circ$ with the $z$-axis",
+      "It makes $60^\\circ$ or $120^\\circ$ with the $z$-axis"
+    ],
+    "answer": 3,
+    "explanation": "$\\cos^2\\gamma = 1 - \\frac{1}{2} - \\frac{1}{4} = \\frac{1}{4}$, so $\\cos\\gamma = \\pm\\frac{1}{2}$ and $\\gamma = 60^\\circ$ or $120^\\circ$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "3D Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Direction cosines satisfy $l^2 + m^2 + n^2 = 1$. Using this, decide which claim about angles a line can make with the coordinate axes is correct.",
+    "options": [
+      "No line can make $30^\\circ$ with both the $x$-axis and the $y$-axis",
+      "A line can make $90^\\circ$ with each of the three axes",
+      "A line can make $60^\\circ$ with each of the three axes",
+      "A line making $45^\\circ$ with the $x$- and $y$-axes makes $45^\\circ$ with the $z$-axis"
+    ],
+    "answer": 0,
+    "explanation": "$\\cos^2 30^\\circ + \\cos^2 30^\\circ = \\frac{3}{2} > 1$, which is impossible. For $60^\\circ$ each the sum is $\\frac{3}{4}$, for $90^\\circ$ each it is $0$, and $45^\\circ, 45^\\circ$ forces the third angle to be $90^\\circ$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "3D Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For the points $(1, 2, 3)$ and $(4, -2, 3)$, which one of these statements is true?",
+    "options": [
+      "The distance between them is $7$",
+      "Their midpoint is $\\left(\\frac{5}{2}, 0, 6\\right)$",
+      "The distance between them is $5$",
+      "The segment joining them is parallel to the $z$-axis"
+    ],
+    "answer": 2,
+    "explanation": "Distance $= \\sqrt{3^2 + 4^2 + 0^2} = 5$. The midpoint is $\\left(\\frac{5}{2}, 0, 3\\right)$, and since $z$ stays $3$ the segment is parallel to the $xy$-plane, not the $z$-axis."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "3D Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Points $A(2, 1, -3)$ and $B(5, -8, 3)$ are given. Which proposed point really divides $AB$ internally in the ratio $1 : 2$?",
+    "options": [
+      "$(3, -2, -1)$ divides $AB$ internally in the ratio $1 : 2$",
+      "$(-1, 10, -9)$ divides $AB$ internally in the ratio $1 : 2$",
+      "$\\left(\\frac{7}{2}, -\\frac{7}{2}, 0\\right)$ divides $AB$ internally in the ratio $1 : 2$",
+      "$(4, -5, 1)$ divides $AB$ internally in the ratio $1 : 2$"
+    ],
+    "answer": 0,
+    "explanation": "The point is $\\frac{2A + 1B}{3} = \\left(\\frac{4 + 5}{3}, \\frac{2 - 8}{3}, \\frac{-6 + 3}{3}\\right) = (3, -2, -1)$. $(4, -5, 1)$ is the $2 : 1$ point and $(-1, 10, -9)$ is the external $1 : 2$ point."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "3D Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The segment joining $(1, 2, 3)$ and $(4, 5, -6)$ is cut by the $xy$-plane. Which one of these statements is true?",
+    "options": [
+      "The plane divides it externally in the ratio $1 : 2$",
+      "The plane divides it internally in the ratio $1 : 1$",
+      "The plane divides it internally in the ratio $1 : 2$",
+      "The plane divides it internally in the ratio $2 : 1$"
+    ],
+    "answer": 2,
+    "explanation": "On the $xy$-plane $z = 0$, and for the ratio $k : 1$ we need $\\frac{-6k + 3}{k + 1} = 0$, so $k = \\frac{1}{2}$: internally $1 : 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "3D Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Four claims are made about the axis intercepts of the plane $2x + 3y - 6z = 12$. Which claim is correct?",
+    "options": [
+      "Its intercept on the $z$-axis is $-2$",
+      "Its intercept on the $z$-axis is $2$",
+      "Its intercept on the $x$-axis is $2$",
+      "Its intercept on the $y$-axis is $3$"
+    ],
+    "answer": 0,
+    "explanation": "Dividing by $12$ gives $\\frac{x}{6} + \\frac{y}{4} + \\frac{z}{-2} = 1$, so the intercepts are $6$, $4$ and $-2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "3D Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The plane $3x - 4y + 12z = 26$ is to be put in normal form. Which claim about its normal and its distance from the origin is correct?",
+    "options": [
+      "Its distance from the origin is $\\frac{26}{11}$",
+      "Its normal has direction cosines $3, -4, 12$",
+      "Its distance from the origin is $2$",
+      "Its distance from the origin is $26$"
+    ],
+    "answer": 2,
+    "explanation": "$|\\vec n| = \\sqrt{9 + 16 + 144} = 13$, so the distance is $\\frac{26}{13} = 2$ and the direction cosines of the normal are $\\frac{3}{13}, -\\frac{4}{13}, \\frac{12}{13}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "3D Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For the point $(1, 1, 1)$ and the plane $2x - y + 2z = 6$, which one of these statements is true?",
+    "options": [
+      "The point is at distance $\\frac{1}{3}$ from the plane",
+      "The point lies on the plane",
+      "The point is at distance $1$ from the plane",
+      "The point is at distance $3$ from the plane"
+    ],
+    "answer": 2,
+    "explanation": "Distance $= \\frac{|2 - 1 + 2 - 6|}{\\sqrt{4 + 1 + 4}} = \\frac{3}{3} = 1$; the point does not satisfy the equation since $3 \\ne 6$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "3D Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For the planes $x + y = 3$ and $y + z = 5$, which one of these statements is true?",
+    "options": [
+      "The angle between them is $30^\\circ$",
+      "The angle between them is $45^\\circ$",
+      "They are perpendicular",
+      "The angle between them is $60^\\circ$"
+    ],
+    "answer": 3,
+    "explanation": "The normals are $(1, 1, 0)$ and $(0, 1, 1)$, so $\\cos\\theta = \\frac{1}{\\sqrt{2}\\sqrt{2}} = \\frac{1}{2}$ and $\\theta = 60^\\circ$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "3D Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For the parallel planes $2x - 2y + z = 3$ and $4x - 4y + 2z = -5$, which one of these statements is true?",
+    "options": [
+      "The distance between them is $\\frac{11}{6}$",
+      "The distance between them is $\\frac{1}{6}$",
+      "The distance between them is $\\frac{8}{3}$",
+      "The distance between them is $\\frac{11}{3}$"
+    ],
+    "answer": 0,
+    "explanation": "Halve the second equation: $2x - 2y + z = -\\frac{5}{2}$. The distance is $\\frac{|3 - (-\\frac{5}{2})|}{\\sqrt{4 + 4 + 1}} = \\frac{11/2}{3} = \\frac{11}{6}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "3D Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For the line $\\frac{x - 1}{2} = \\frac{y + 3}{-1} = \\frac{z}{4}$, which one of these statements is true?",
+    "options": [
+      "It passes through $(-1, 3, 0)$",
+      "It is parallel to the vector $2\\hat i + \\hat j + 4\\hat k$",
+      "Its direction ratios are $1, -3, 0$",
+      "It passes through $(1, -3, 0)$"
+    ],
+    "answer": 3,
+    "explanation": "Each fraction is zero at $(1, -3, 0)$, so the line passes through it; its direction ratios are the denominators $2, -1, 4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "3D Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For the line $\\frac{x}{1} = \\frac{y}{2} = \\frac{z}{-1}$ and the plane $3x - y + z = 7$, which one of these statements is true?",
+    "options": [
+      "The line is parallel to the plane and does not lie in it",
+      "The line lies in the plane",
+      "The line is perpendicular to the plane",
+      "The line meets the plane at the origin"
+    ],
+    "answer": 0,
+    "explanation": "$(1, 2, -1) \\cdot (3, -1, 1) = 3 - 2 - 1 = 0$, so the line is parallel to the plane. Its point $(0, 0, 0)$ gives $0 \\ne 7$, so it is not in the plane."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "3D Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which claim about the normal of the plane $4x - 2y + 6z = 1$, and the lines and planes related to it, is correct?",
+    "options": [
+      "It passes through the origin",
+      "A line with direction ratios $2, -1, 3$ is perpendicular to it",
+      "It is perpendicular to the plane $2x - y + 3z = 5$",
+      "Its normal has direction ratios $4, 2, 6$"
+    ],
+    "answer": 1,
+    "explanation": "The normal $(4, -2, 6) = 2(2, -1, 3)$, so a line along $(2, -1, 3)$ is perpendicular to the plane. The plane $2x - y + 3z = 5$ has a parallel normal, so the two planes are parallel."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "3D Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Four claims are made about the equations of coordinate planes and axes in space. Which claim is correct?",
+    "options": [
+      "The equation of the $z$-axis is $z = 0$",
+      "The equation of the $yz$-plane is $x = 0$",
+      "The equation of the $xy$-plane is $x + y = 0$",
+      "Every point on the $x$-axis has the form $(0, y, z)$"
+    ],
+    "answer": 1,
+    "explanation": "Points of the $yz$-plane have $x = 0$. The $xy$-plane is $z = 0$, the $z$-axis is $x = 0, y = 0$, and points on the $x$-axis look like $(x, 0, 0)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "3D Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "$A = (2, 3, 1)$ and $B = (5, 1, 4)$. Which one of these statements about the projection of $AB$ on a line with direction cosines $\\frac{2}{3}, -\\frac{1}{3}, \\frac{2}{3}$ is true?",
+    "options": [
+      "The projection has length $\\frac{14}{3}$",
+      "The projection has length $14$",
+      "The projection has length $\\sqrt{22}$",
+      "The projection has length $\\frac{10}{3}$"
+    ],
+    "answer": 0,
+    "explanation": "$\\vec{AB} = (3, -2, 3)$, so the projection is $3 \\cdot \\frac{2}{3} + (-2)(-\\frac{1}{3}) + 3 \\cdot \\frac{2}{3} = 2 + \\frac{2}{3} + 2 = \\frac{14}{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "3D Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two lines have direction ratios $1, 2, 2$ and $2, -2, 1$. Which one of these statements is true?",
+    "options": [
+      "The lines are perpendicular",
+      "The angle between them is $\\cos^{-1}\\frac{8}{9}$",
+      "The lines are parallel",
+      "The angle between them is $45^\\circ$"
+    ],
+    "answer": 0,
+    "explanation": "$1 \\cdot 2 + 2 \\cdot (-2) + 2 \\cdot 1 = 0$, so the lines are perpendicular."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "3D Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Two lines have direction ratios $2, -4, 6$ and $-1, 2, -3$. Which one of these statements is true?",
+    "options": [
+      "The lines are parallel",
+      "The lines cannot be parallel because the ratios have opposite signs",
+      "The lines are perpendicular",
+      "The angle between them is $60^\\circ$"
+    ],
+    "answer": 0,
+    "explanation": "$(2, -4, 6) = -2(-1, 2, -3)$, and proportional direction ratios (of either sign) mean parallel lines."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "3D Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A plane passes through $(1, 2, 3)$ and is parallel to $2x + y - z = 5$. Which one of these statements is true?",
+    "options": [
+      "Its equation is $2x + y - z = 5$",
+      "Its equation is $x + 2y + 3z = 14$",
+      "Its equation is $2x + y - z = -1$",
+      "Its equation is $2x + y - z = 1$"
+    ],
+    "answer": 3,
+    "explanation": "A parallel plane is $2x + y - z = k$; putting in $(1, 2, 3)$ gives $k = 2 + 2 - 3 = 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "3D Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Exactly one of these statements about the plane $ax + by + cz + d = 0$ is false. Which one?",
+    "options": [
+      "If $c = 0$, the plane is parallel to the $xy$-plane",
+      "The vector $a\\hat i + b\\hat j + c\\hat k$ is normal to it",
+      "If $c = 0$, it is parallel to the $z$-axis",
+      "If $d = 0$, it passes through the origin"
+    ],
+    "answer": 0,
+    "explanation": "With $c = 0$ the normal $(a, b, 0)$ is perpendicular to the $z$-axis, so the plane is parallel to the $z$-axis; a plane parallel to the $xy$-plane needs $a = b = 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "3D Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "$P_1 = 0$ and $P_2 = 0$ are two intersecting planes. Which one of these statements is true?",
+    "options": [
+      "$P_1 P_2 = 0$ is a single plane through their line of intersection",
+      "$P_1 + \\lambda P_2 = 0$ is always perpendicular to both planes",
+      "$P_1 + \\lambda P_2 = 0$ is a plane through their line of intersection for each real $\\lambda$",
+      "$P_1 + P_2 = \\lambda$ passes through their line of intersection for each real $\\lambda$"
+    ],
+    "answer": 2,
+    "explanation": "Any point on both planes makes $P_1 = P_2 = 0$, so it satisfies $P_1 + \\lambda P_2 = 0$, which is linear and hence a plane. $P_1P_2 = 0$ is the pair of planes, not one plane."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "3D Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which claim about skew lines, intersecting lines and perpendicular lines in three-dimensional space is correct?",
+    "options": [
+      "Two skew lines are neither parallel nor intersecting",
+      "Two skew lines always lie in one plane",
+      "The shortest distance between two intersecting lines is positive",
+      "In space, two lines perpendicular to the same line are always parallel"
+    ],
+    "answer": 0,
+    "explanation": "Skew lines do not lie in a common plane, so they neither meet nor run parallel. Intersecting lines have shortest distance $0$, and the $x$- and $y$-axes are both perpendicular to the $z$-axis without being parallel."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "3D Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A triangle has vertices $(1, 2, 3)$, $(4, -1, 0)$ and $(-2, 5, 9)$. Which one of these statements is true?",
+    "options": [
+      "The midpoint of the second and third vertices is $(1, 2, 4)$",
+      "Its centroid is $\\left(\\frac{3}{2}, 3, 6\\right)$",
+      "Its centroid is $(1, 2, 4)$",
+      "Its centroid is $(3, 6, 12)$"
+    ],
+    "answer": 2,
+    "explanation": "The centroid is $\\left(\\frac{1 + 4 - 2}{3}, \\frac{2 - 1 + 5}{3}, \\frac{3 + 0 + 9}{3}\\right) = (1, 2, 4)$; the midpoint of the other two vertices is $\\left(1, 2, \\frac{9}{2}\\right)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "3D Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For the point $P(3, 4, 5)$, which one of these statements is true?",
+    "options": [
+      "Its distance from the $x$-axis is $3$",
+      "Its distance from the origin is $12$",
+      "Its distance from the $x$-axis is $\\sqrt{41}$",
+      "The foot of the perpendicular from it to the $xy$-plane is $(0, 0, 5)$"
+    ],
+    "answer": 2,
+    "explanation": "The foot on the $x$-axis is $(3, 0, 0)$, so the distance is $\\sqrt{4^2 + 5^2} = \\sqrt{41}$. The foot on the $xy$-plane is $(3, 4, 0)$ and $OP = \\sqrt{50}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "3D Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A line is equally inclined to the three coordinate axes. Which one of these statements is true?",
+    "options": [
+      "Its direction cosines are $1, 1, 1$",
+      "Its direction cosines are $\\frac{1}{\\sqrt{2}}, \\frac{1}{\\sqrt{2}}, \\frac{1}{\\sqrt{2}}$",
+      "Its direction cosines are $\\pm\\left(\\frac{1}{\\sqrt{3}}, \\frac{1}{\\sqrt{3}}, \\frac{1}{\\sqrt{3}}\\right)$",
+      "Its direction cosines are $\\frac{1}{3}, \\frac{1}{3}, \\frac{1}{3}$"
+    ],
+    "answer": 2,
+    "explanation": "Equal direction cosines $l$ need $3l^2 = 1$, so $l = \\pm\\frac{1}{\\sqrt{3}}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "3D Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The plane $\\frac{x}{2} + \\frac{y}{3} + \\frac{z}{6} = 1$ is written in intercept form. Which claim about its distance from the origin or its intercepts is correct?",
+    "options": [
+      "Its intercept on the $z$-axis is $\\frac{1}{6}$",
+      "It passes through the origin",
+      "Its distance from the origin is $\\frac{6}{\\sqrt{14}}$",
+      "Its distance from the origin is $7$"
+    ],
+    "answer": 2,
+    "explanation": "Multiply by $6$: $3x + 2y + z = 6$, so the distance is $\\frac{6}{\\sqrt{9 + 4 + 1}} = \\frac{6}{\\sqrt{14}}$. The intercepts are $2, 3, 6$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "3D Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A line has direction ratios $0, 1, \\sqrt{3}$. Which one of these statements about it and the plane $y = 0$ is true?",
+    "options": [
+      "The angle between the line and the plane is $60^\\circ$",
+      "The line is perpendicular to the plane",
+      "The angle between the line and the plane is $30^\\circ$",
+      "The line is parallel to the plane"
+    ],
+    "answer": 2,
+    "explanation": "The plane's normal is $(0, 1, 0)$, so $\\sin\\theta = \\frac{|0 + 1 + 0|}{1 \\cdot 2} = \\frac{1}{2}$ and $\\theta = 30^\\circ$; $60^\\circ$ is the angle with the normal."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "3D Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For the point $(1, -2, 4)$, which one of these statements is true?",
+    "options": [
+      "Its mirror image in the $xz$-plane is $(1, 0, 4)$",
+      "Its mirror image in the $xz$-plane is $(-1, -2, 4)$",
+      "Its mirror image in the $xz$-plane is $(1, 2, 4)$",
+      "Its mirror image in the $xz$-plane is $(-1, 2, -4)$"
+    ],
+    "answer": 2,
+    "explanation": "Reflecting in the $xz$-plane ($y = 0$) changes only the sign of $y$, giving $(1, 2, 4)$; $(1, 0, 4)$ is the foot of the perpendicular."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "3D Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For the planes $x + y + z = 1$ and $x - y = 0$, which one of these statements is true?",
+    "options": [
+      "Their line of intersection has direction ratios $1, 1, -2$",
+      "Their line of intersection has direction ratios $2, 0, 1$",
+      "Their line of intersection has direction ratios $0, 2, 1$",
+      "Their line of intersection has direction ratios $1, -1, 0$"
+    ],
+    "answer": 0,
+    "explanation": "The line is perpendicular to both normals: $(1, 1, 1) \\times (1, -1, 0) = (0 + 1, 1 - 0, -1 - 1) = (1, 1, -2)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Exactly one of these statements about vectors $\\vec a$, $\\vec b$, $\\vec c$ is false. Which one?",
+    "options": [
+      "$\\vec a \\times (\\vec b \\times \\vec c) = (\\vec a \\times \\vec b) \\times \\vec c$ always",
+      "$\\vec a \\cdot \\vec b = \\vec b \\cdot \\vec a$",
+      "$\\vec a \\times \\vec a = \\vec 0$",
+      "$\\vec a \\times \\vec b = -\\vec b \\times \\vec a$"
+    ],
+    "answer": 0,
+    "explanation": "The cross product is not associative: for example $\\hat i \\times (\\hat i \\times \\hat j) = -\\hat j$ but $(\\hat i \\times \\hat i) \\times \\hat j = \\vec 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For $\\vec a = 2\\hat i - \\hat j + 2\\hat k$, which one of these statements is true?",
+    "options": [
+      "$\\vec a$ is perpendicular to $\\hat i + 2\\hat j + \\hat k$",
+      "The unit vector along $\\vec a$ is $\\frac{1}{9}(2\\hat i - \\hat j + 2\\hat k)$",
+      "The unit vector along $\\vec a$ is $\\frac{1}{3}(2\\hat i - \\hat j + 2\\hat k)$",
+      "$|\\vec a| = 9$"
+    ],
+    "answer": 2,
+    "explanation": "$|\\vec a| = \\sqrt{4 + 1 + 4} = 3$, so the unit vector is $\\frac{\\vec a}{3}$. Also $(2, -1, 2) \\cdot (1, 2, 1) = 2 \\ne 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For $\\vec a = \\hat i + 2\\hat j - \\hat k$ and $\\vec b = 3\\hat i - \\hat j + \\hat k$, which one of these statements is true?",
+    "options": [
+      "$\\vec a \\cdot \\vec b = 3\\hat i - 2\\hat j - \\hat k$",
+      "$\\vec a$ and $\\vec b$ are perpendicular",
+      "$|\\vec a \\times \\vec b| = 0$",
+      "$\\vec a$ and $\\vec b$ are parallel"
+    ],
+    "answer": 1,
+    "explanation": "$\\vec a \\cdot \\vec b = 3 - 2 - 1 = 0$, a scalar, so the vectors are perpendicular; then $|\\vec a \\times \\vec b| = |\\vec a||\\vec b| \\ne 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For $\\vec a = 2\\hat i + 3\\hat j + 6\\hat k$ and $\\vec b = \\hat i + 2\\hat j + 2\\hat k$, which one of these statements is true?",
+    "options": [
+      "The scalar projection of $\\vec a$ on $\\vec b$ is $20$",
+      "The scalar projection of $\\vec a$ on $\\vec b$ is $\\frac{20}{3}$",
+      "The scalar projection of $\\vec a$ on $\\vec b$ is $\\frac{20}{9}$",
+      "The scalar projection of $\\vec a$ on $\\vec b$ is $\\frac{20}{7}$"
+    ],
+    "answer": 1,
+    "explanation": "$\\vec a \\cdot \\vec b = 2 + 6 + 12 = 20$ and $|\\vec b| = 3$, so the projection on $\\vec b$ is $\\frac{20}{3}$; $\\frac{20}{7}$ would be the projection of $\\vec b$ on $\\vec a$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which claim about areas of triangles and parallelograms found with the cross product is correct?",
+    "options": [
+      "The area of a parallelogram with diagonals $\\vec d_1$ and $\\vec d_2$ is $|\\vec d_1 \\times \\vec d_2|$",
+      "The area of a parallelogram with adjacent sides $\\vec a$ and $\\vec b$ is $|\\vec a \\times \\vec b|$",
+      "$|\\vec a \\times \\vec b| = |\\vec a||\\vec b|\\cos\\theta$",
+      "The area of a triangle with two sides $\\vec a$ and $\\vec b$ is $|\\vec a \\times \\vec b|$"
+    ],
+    "answer": 1,
+    "explanation": "$|\\vec a \\times \\vec b| = |\\vec a||\\vec b|\\sin\\theta$ is base times height of the parallelogram. The triangle has half of it, and a parallelogram in terms of its diagonals has area $\\frac{1}{2}|\\vec d_1 \\times \\vec d_2|$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which one of these statements about the scalar triple product is true?",
+    "options": [
+      "$[\\vec a\\ \\vec a\\ \\vec b] = |\\vec a|^2 |\\vec b|$",
+      "The volume of a tetrahedron with edges $\\vec a$, $\\vec b$, $\\vec c$ from one vertex is $|[\\vec a\\ \\vec b\\ \\vec c]|$",
+      "$[\\vec a\\ \\vec b\\ \\vec c] = 0$ exactly when $\\vec a$, $\\vec b$, $\\vec c$ are coplanar",
+      "$[\\vec a\\ \\vec b\\ \\vec c] = -[\\vec b\\ \\vec c\\ \\vec a]$"
+    ],
+    "answer": 2,
+    "explanation": "The triple product is the signed volume of the parallelepiped on the three vectors, which is zero exactly when they lie in one plane. A cyclic shift keeps its value, a repeated vector gives $0$, and the tetrahedron has $\\frac{1}{6}$ of the volume."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which one of these statements about the vector triple product is true?",
+    "options": [
+      "$\\vec a \\times (\\vec b \\times \\vec c)$ is always parallel to $\\vec a$",
+      "$\\vec a \\times (\\vec b \\times \\vec c) = (\\vec a \\cdot \\vec c)\\vec b - (\\vec a \\cdot \\vec b)\\vec c$",
+      "$\\vec a \\times (\\vec b \\times \\vec c) = (\\vec a \\cdot \\vec b)\\vec c - (\\vec a \\cdot \\vec c)\\vec b$",
+      "$\\vec a \\times (\\vec b \\times \\vec c)$ always lies in the plane of $\\vec a$ and $\\vec b$"
+    ],
+    "answer": 1,
+    "explanation": "The expansion is $(\\vec a \\cdot \\vec c)\\vec b - (\\vec a \\cdot \\vec b)\\vec c$, a combination of $\\vec b$ and $\\vec c$, so it lies in their plane and is perpendicular to $\\vec a$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Unit vectors $\\hat a$ and $\\hat b$ satisfy $|\\hat a + \\hat b| = 1$. Which claim about them is correct?",
+    "options": [
+      "The angle between them is $120^\\circ$",
+      "The angle between them is $60^\\circ$",
+      "$\\hat a \\cdot \\hat b = \\frac{1}{2}$",
+      "$|\\hat a - \\hat b| = 1$"
+    ],
+    "answer": 0,
+    "explanation": "$1 = |\\hat a + \\hat b|^2 = 2 + 2\\hat a \\cdot \\hat b$ gives $\\hat a \\cdot \\hat b = -\\frac{1}{2}$, so the angle is $120^\\circ$ and $|\\hat a - \\hat b|^2 = 2 + 1 = 3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Nonzero vectors $\\vec a$ and $\\vec b$ satisfy $|\\vec a + \\vec b| = |\\vec a - \\vec b|$. Which one of these statements is true?",
+    "options": [
+      "$\\vec a = \\vec b$",
+      "$\\vec a$ and $\\vec b$ are perpendicular",
+      "$\\vec a$ and $\\vec b$ are parallel",
+      "$|\\vec a| = |\\vec b|$ must hold"
+    ],
+    "answer": 1,
+    "explanation": "Squaring gives $|\\vec a|^2 + 2\\vec a \\cdot \\vec b + |\\vec b|^2 = |\\vec a|^2 - 2\\vec a \\cdot \\vec b + |\\vec b|^2$, so $\\vec a \\cdot \\vec b = 0$; the lengths can be anything."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "$|\\vec a| = 3$, $|\\vec b| = 4$ and $\\vec a \\cdot \\vec b = 6$. Which one of these statements is true?",
+    "options": [
+      "$|\\vec a \\times \\vec b| = 6\\sqrt{3}$",
+      "$|\\vec a \\times \\vec b| = 6$",
+      "The angle between $\\vec a$ and $\\vec b$ is $30^\\circ$",
+      "$|\\vec a + \\vec b| = 7$"
+    ],
+    "answer": 0,
+    "explanation": "$|\\vec a \\times \\vec b|^2 = |\\vec a|^2|\\vec b|^2 - (\\vec a \\cdot \\vec b)^2 = 144 - 36 = 108$, so $|\\vec a \\times \\vec b| = 6\\sqrt{3}$. Here $\\cos\\theta = \\frac{1}{2}$ gives $60^\\circ$, and $|\\vec a + \\vec b| = \\sqrt{9 + 16 + 12} = \\sqrt{37}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "$A$, $B$, $C$ have position vectors $\\hat i + 2\\hat j + 3\\hat k$, $3\\hat i + 5\\hat j + 7\\hat k$ and $5\\hat i + 8\\hat j + 11\\hat k$. Which one of these statements is true?",
+    "options": [
+      "$\\vec{AB}$ is perpendicular to $\\vec{AC}$",
+      "$A$, $B$ and $C$ are collinear",
+      "$B$ divides $AC$ in the ratio $2 : 1$",
+      "$ABC$ is a right-angled triangle"
+    ],
+    "answer": 1,
+    "explanation": "$\\vec{AB} = (2, 3, 4)$ and $\\vec{AC} = (4, 6, 8) = 2\\vec{AB}$, so the points are collinear and $B$ is the midpoint of $AC$ (ratio $1 : 1$)."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Exactly one of these statements about the unit vectors $\\hat i$, $\\hat j$, $\\hat k$ is false. Which one?",
+    "options": [
+      "$\\hat k \\times \\hat i = \\hat j$",
+      "$\\hat j \\times \\hat k = \\hat i$",
+      "$\\hat j \\times \\hat i = \\hat k$",
+      "$\\hat i \\times \\hat j = \\hat k$"
+    ],
+    "answer": 2,
+    "explanation": "Reversing the order of a cross product changes its sign, so $\\hat j \\times \\hat i = -\\hat k$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For $\\vec a = \\hat i + \\hat j$ and $\\vec b = \\hat j + \\hat k$, which one of these statements is true?",
+    "options": [
+      "$\\vec a \\cdot \\vec b = 2$",
+      "$\\vec a \\times \\vec b = \\hat i + \\hat j + \\hat k$",
+      "$\\vec a$ and $\\vec b$ are perpendicular",
+      "The angle between $\\vec a$ and $\\vec b$ is $60^\\circ$"
+    ],
+    "answer": 3,
+    "explanation": "$\\vec a \\cdot \\vec b = 1$ and $|\\vec a||\\vec b| = 2$, so $\\cos\\theta = \\frac{1}{2}$ and $\\theta = 60^\\circ$. The cross product is $\\hat i - \\hat j + \\hat k$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A force $\\vec F = 2\\hat i + 3\\hat j + \\hat k$ moves a particle from the point $(1, 0, 1)$ to the point $(3, 2, 4)$. Which one of these statements is true?",
+    "options": [
+      "The work done is the vector $4\\hat i + 6\\hat j + 3\\hat k$",
+      "The work done is $16$ units",
+      "The work done is $13$ units",
+      "The work done is $3$ units"
+    ],
+    "answer": 2,
+    "explanation": "The displacement is $(2, 2, 3)$, so the work is $\\vec F \\cdot \\vec d = 4 + 6 + 3 = 13$, a scalar. Using the end point $(3, 2, 4)$ in place of the displacement wrongly gives $16$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A force $\\vec F$ acts at a point whose position vector from $O$ is $\\vec r$. Which one of these statements is true?",
+    "options": [
+      "The moment of $\\vec F$ about $O$ is $\\vec r \\cdot \\vec F$",
+      "The moment of $\\vec F$ about $O$ is $\\vec r \\times \\vec F$",
+      "The magnitude of the moment is always $|\\vec r||\\vec F|$",
+      "The moment of $\\vec F$ about $O$ is $\\vec F \\times \\vec r$"
+    ],
+    "answer": 1,
+    "explanation": "Moment (torque) is $\\vec r \\times \\vec F$, whose size is $|\\vec r||\\vec F|\\sin\\theta$; the order matters because $\\vec F \\times \\vec r = -\\vec r \\times \\vec F$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For the vectors $\\hat i + \\hat j$, $\\hat j + \\hat k$ and $\\hat k + \\hat i$, which one of these statements is true?",
+    "options": [
+      "They are coplanar",
+      "The parallelepiped on them has volume $2$",
+      "The parallelepiped on them has volume $\\frac{1}{3}$",
+      "The parallelepiped on them has volume $6$"
+    ],
+    "answer": 1,
+    "explanation": "The triple product is $\\begin{vmatrix} 1 & 1 & 0 \\\\ 0 & 1 & 1 \\\\ 1 & 0 & 1 \\end{vmatrix} = 1(1) - 1(0 - 1) + 0 = 2$, so the volume is $2$; the tetrahedron on them would have $\\frac{2}{6} = \\frac{1}{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Points $A$ and $B$ have position vectors $\\vec a$ and $\\vec b$. Which one of these statements is true?",
+    "options": [
+      "The point dividing $AB$ internally in the ratio $m : n$ is $\\frac{m\\vec a + n\\vec b}{m + n}$",
+      "The midpoint of $AB$ is $\\frac{\\vec a - \\vec b}{2}$",
+      "The point dividing $AB$ internally in the ratio $m : n$ is $\\frac{n\\vec a - m\\vec b}{n - m}$",
+      "The point dividing $AB$ internally in the ratio $m : n$ is $\\frac{n\\vec a + m\\vec b}{m + n}$"
+    ],
+    "answer": 3,
+    "explanation": "Internal division in the ratio $m : n$ gives $\\vec b$ the weight $m$ and $\\vec a$ the weight $n$: $\\frac{n\\vec a + m\\vec b}{m + n}$. The midpoint is $\\frac{\\vec a + \\vec b}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Vectors satisfy $\\vec a \\times \\vec b = \\vec a \\times \\vec c$ with $\\vec a \\ne \\vec 0$. Which conclusion is correct?",
+    "options": [
+      "$\\vec a \\cdot \\vec b = \\vec a \\cdot \\vec c$ necessarily",
+      "$\\vec b - \\vec c$ is parallel to $\\vec a$",
+      "$\\vec b = \\vec c$ necessarily",
+      "$\\vec b - \\vec c$ is perpendicular to $\\vec a$"
+    ],
+    "answer": 1,
+    "explanation": "$\\vec a \\times (\\vec b - \\vec c) = \\vec 0$, so $\\vec b - \\vec c = k\\vec a$ for some scalar $k$. With $k \\ne 0$ we get $\\vec b \\ne \\vec c$ and $\\vec a \\cdot \\vec b - \\vec a \\cdot \\vec c = k|\\vec a|^2 \\ne 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For $\\vec a = \\hat i + 2\\hat j$ and $\\vec b = \\hat j - \\hat k$, which one of these statements is true?",
+    "options": [
+      "$\\frac{1}{\\sqrt{6}}(-2\\hat i + \\hat j + \\hat k)$ is a unit vector perpendicular to both",
+      "$\\frac{1}{\\sqrt{6}}(2\\hat i + \\hat j + \\hat k)$ is a unit vector perpendicular to both",
+      "$\\frac{1}{6}(-2\\hat i + \\hat j + \\hat k)$ is a unit vector perpendicular to both",
+      "$\\frac{1}{\\sqrt{11}}(\\hat i + 3\\hat j - \\hat k)$ is a unit vector perpendicular to both"
+    ],
+    "answer": 0,
+    "explanation": "$\\vec a \\times \\vec b = (2 \\cdot (-1) - 0, 0 - 1 \\cdot (-1), 1 - 0) = (-2, 1, 1)$, of length $\\sqrt{6}$, so dividing by $\\sqrt{6}$ gives the unit normal."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A vector $\\vec a$ of length $2\\sqrt{3}$ makes equal acute angles with the three axes. Which one of these statements is true?",
+    "options": [
+      "$\\vec a = 2\\sqrt{3}(\\hat i + \\hat j + \\hat k)$",
+      "$\\vec a = \\frac{2}{\\sqrt{3}}(\\hat i + \\hat j + \\hat k)$",
+      "$\\vec a = 2(\\hat i + \\hat j + \\hat k)$",
+      "$\\vec a = 4(\\hat i + \\hat j + \\hat k)$"
+    ],
+    "answer": 2,
+    "explanation": "$\\vec a = k(\\hat i + \\hat j + \\hat k)$ with $k > 0$ has length $k\\sqrt{3}$, so $k\\sqrt{3} = 2\\sqrt{3}$ and $k = 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Exactly one of these statements about the dot product is false. Which one?",
+    "options": [
+      "$\\hat i \\cdot \\hat i = 1$",
+      "If $\\vec a \\cdot \\vec b = 0$, then $\\vec a = \\vec 0$ or $\\vec b = \\vec 0$",
+      "$\\hat i \\cdot \\hat j = 0$",
+      "$\\vec a \\cdot \\vec a = |\\vec a|^2$"
+    ],
+    "answer": 1,
+    "explanation": "A zero dot product also happens for perpendicular nonzero vectors, as $\\hat i \\cdot \\hat j = 0$ shows."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which one of these statements is true for vectors $\\vec a$ and $\\vec b$?",
+    "options": [
+      "$(\\vec a + \\vec b) \\cdot (\\vec a - \\vec b) = |\\vec a|^2 + |\\vec b|^2$",
+      "If $|\\vec a| = |\\vec b|$, then $\\vec a + \\vec b$ and $\\vec a - \\vec b$ are perpendicular",
+      "If $|\\vec a| = |\\vec b|$, then $\\vec a + \\vec b$ and $\\vec a - \\vec b$ are parallel",
+      "$(\\vec a + \\vec b) \\cdot (\\vec a - \\vec b) = |\\vec a - \\vec b|^2$"
+    ],
+    "answer": 1,
+    "explanation": "$(\\vec a + \\vec b) \\cdot (\\vec a - \\vec b) = |\\vec a|^2 - |\\vec b|^2$, which is $0$ when the lengths are equal: the diagonals of a rhombus are perpendicular."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For nonzero vectors $\\vec a$ and $\\vec b$, which one of these statements is true?",
+    "options": [
+      "If $\\vec a \\cdot \\vec b < 0$, the angle between them is acute",
+      "$\\vec a \\cdot \\vec b$ can be larger than $|\\vec a||\\vec b|$",
+      "If $\\vec a \\cdot \\vec b < 0$, the angle between them is obtuse",
+      "$|\\vec a \\times \\vec b|$ can be negative"
+    ],
+    "answer": 2,
+    "explanation": "$\\vec a \\cdot \\vec b = |\\vec a||\\vec b|\\cos\\theta$, so a negative value means $\\cos\\theta < 0$, an obtuse angle; also $|\\cos\\theta| \\le 1$ and a magnitude is never negative."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For $\\vec a = \\lambda\\hat i + \\hat j + 2\\hat k$ and $\\vec b = 2\\hat i - 3\\hat j + \\lambda\\hat k$, which one of these statements is true?",
+    "options": [
+      "They are perpendicular exactly when $\\lambda = -\\frac{3}{4}$",
+      "They are perpendicular exactly when $\\lambda = \\frac{3}{2}$",
+      "They are perpendicular exactly when $\\lambda = 3$",
+      "They are perpendicular exactly when $\\lambda = \\frac{3}{4}$"
+    ],
+    "answer": 3,
+    "explanation": "$\\vec a \\cdot \\vec b = 2\\lambda - 3 + 2\\lambda = 4\\lambda - 3$, which is zero when $\\lambda = \\frac{3}{4}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For $\\vec a = 2\\hat i - \\hat j + 3\\hat k$ and $\\vec b = -4\\hat i + \\mu\\hat j - 6\\hat k$, which one of these statements is true?",
+    "options": [
+      "They are parallel exactly when $\\mu = \\frac{1}{2}$",
+      "They are parallel exactly when $\\mu = -\\frac{1}{2}$",
+      "They are parallel exactly when $\\mu = 2$",
+      "They are parallel exactly when $\\mu = -2$"
+    ],
+    "answer": 2,
+    "explanation": "Parallel means $\\vec b = k\\vec a$; the $\\hat i$ and $\\hat k$ parts give $k = -2$, so $\\mu = -2 \\times (-1) = 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Unit vectors $\\hat a$, $\\hat b$, $\\hat c$ satisfy $\\hat a + \\hat b + \\hat c = \\vec 0$. Which one of these statements is true?",
+    "options": [
+      "$\\hat a \\cdot \\hat b + \\hat b \\cdot \\hat c + \\hat c \\cdot \\hat a = 0$",
+      "$\\hat a \\cdot \\hat b + \\hat b \\cdot \\hat c + \\hat c \\cdot \\hat a = -\\frac{3}{2}$",
+      "$\\hat a \\cdot \\hat b + \\hat b \\cdot \\hat c + \\hat c \\cdot \\hat a = \\frac{3}{2}$",
+      "$\\hat a \\cdot \\hat b + \\hat b \\cdot \\hat c + \\hat c \\cdot \\hat a = -3$"
+    ],
+    "answer": 1,
+    "explanation": "$0 = |\\hat a + \\hat b + \\hat c|^2 = 3 + 2(\\hat a \\cdot \\hat b + \\hat b \\cdot \\hat c + \\hat c \\cdot \\hat a)$, so the sum is $-\\frac{3}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "$\\vec a$, $\\vec b$, $\\vec c$ are mutually perpendicular unit vectors. Which one of these statements is true?",
+    "options": [
+      "$|\\vec a + \\vec b + \\vec c| = 1$",
+      "$|\\vec a + \\vec b + \\vec c| = 3$",
+      "$|\\vec a + \\vec b + \\vec c| = 0$",
+      "$|\\vec a + \\vec b + \\vec c| = \\sqrt{3}$"
+    ],
+    "answer": 3,
+    "explanation": "All dot products between different vectors vanish, so $|\\vec a + \\vec b + \\vec c|^2 = 1 + 1 + 1 = 3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Box products of the unit vectors $\\hat i$, $\\hat j$, $\\hat k$ are evaluated in four claims. Which claim is correct?",
+    "options": [
+      "$[\\hat i\\ \\hat j\\ \\hat k] = 0$",
+      "$[\\hat i\\ \\hat k\\ \\hat j] = -1$",
+      "$[\\hat i\\ \\hat i\\ \\hat j] = 1$",
+      "$\\hat i \\cdot (\\hat j \\times \\hat k) = \\hat k$"
+    ],
+    "answer": 1,
+    "explanation": "$\\hat k \\times \\hat j = -\\hat i$, so $\\hat i \\cdot (\\hat k \\times \\hat j) = -1$. By contrast $[\\hat i\\ \\hat j\\ \\hat k] = 1$ (a scalar) and a repeated vector gives $0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For the line $\\vec r = \\vec a + t\\vec b$ (with $t$ real and $\\vec b \\ne \\vec 0$), which one of these statements is true?",
+    "options": [
+      "It passes through the point with position vector $\\vec a$ and is parallel to $\\vec b$",
+      "It passes through the point with position vector $\\vec b$ and is parallel to $\\vec a$",
+      "It is perpendicular to $\\vec b$",
+      "It always passes through the origin"
+    ],
+    "answer": 0,
+    "explanation": "Putting $t = 0$ gives the point $\\vec a$, and changing $t$ moves along $\\vec b$. It passes through the origin only if $\\vec a$ is a multiple of $\\vec b$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For the plane $\\vec r \\cdot (2\\hat i - \\hat j + 2\\hat k) = 9$, which one of these statements is true?",
+    "options": [
+      "Its distance from the origin is $3$",
+      "The point $(1, 1, 1)$ lies on it",
+      "Its distance from the origin is $1$",
+      "Its distance from the origin is $9$"
+    ],
+    "answer": 0,
+    "explanation": "The normal has length $\\sqrt{4 + 1 + 4} = 3$, so the distance is $\\frac{9}{3} = 3$. For $(1, 1, 1)$, $2 - 1 + 2 = 3 \\ne 9$."
+  }
+]

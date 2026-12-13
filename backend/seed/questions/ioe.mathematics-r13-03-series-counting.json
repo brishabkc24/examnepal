@@ -1,0 +1,1442 @@
+[
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Without finding any common difference or ratio, decide which kind of progression the four numbers $\\frac{1}{2}, \\frac{1}{5}, \\frac{1}{8}, \\frac{1}{11}$ belong to.",
+    "options": [
+      "arithmetico-geometric progression",
+      "harmonic progression",
+      "geometric progression",
+      "arithmetic progression"
+    ],
+    "answer": 1,
+    "explanation": "Their reciprocals $2, 5, 8, 11$ rise by 3 each time, so they form an AP; numbers whose reciprocals are in AP are in harmonic progression."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "An arithmetic progression has 13 terms and its 7th term is 9. Without knowing the first term or the common difference, the total of all 13 terms is",
+    "options": [
+      "$108$",
+      "$126$",
+      "$63$",
+      "$117$"
+    ],
+    "answer": 3,
+    "explanation": "The 7th term is the middle one, so it is the average of all 13 terms. The total is $13 \\times 9 = 117$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For an arithmetic progression (with nonzero common difference) the sum of the first 7 terms equals the sum of the first 11 terms. The sum of the first 18 terms is",
+    "options": [
+      "$2S_7$",
+      "$0$",
+      "$S_7 + S_{11}$",
+      "not determined by the given data"
+    ],
+    "answer": 1,
+    "explanation": "$S_{11} - S_7 = a_8 + a_9 + a_{10} + a_{11} = 2(a_8 + a_{11}) = 0$, so $a_1 + a_{18} = a_8 + a_{11} = 0$ and $S_{18} = 9(a_1 + a_{18}) = 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The sum of the first $n$ terms of a sequence is $S_n = 4n^2 - 7n$. Its 10th term is",
+    "options": [
+      "$69$",
+      "$330$",
+      "$61$",
+      "$73$"
+    ],
+    "answer": 0,
+    "explanation": "$a_n = S_n - S_{n-1} = 4(2n - 1) - 7 = 8n - 11$, so $a_{10} = 69$. The value 330 is $S_{10}$, not the 10th term."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Every partial sum of a sequence is given by $S_n = 3^n + 1$. Looking at how the individual terms behave, the sequence",
+    "options": [
+      "is an AP with common difference 2",
+      "is a GP with ratio 3 from the very first term",
+      "is a GP with ratio 3 only from the second term onward",
+      "is a GP with ratio 3 whose first term is 2"
+    ],
+    "answer": 2,
+    "explanation": "$a_1 = S_1 = 4$, but for $n \\ge 2$, $a_n = S_n - S_{n-1} = 2\\cdot 3^{n-1}$, giving $6, 18, 54, \\ldots$. The ratio $\\frac{6}{4}$ is not 3, so the pattern starts only at the second term."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The infinite series $1 + (2x - 1) + (2x - 1)^2 + (2x - 1)^3 + \\cdots$ has a finite sum exactly when",
+    "options": [
+      "$0 < x < 1$",
+      "$-1 < x < 1$",
+      "$x < 1$",
+      "$0 \\le x \\le 1$"
+    ],
+    "answer": 0,
+    "explanation": "A geometric series converges only when its ratio satisfies $|r| < 1$. Here $|2x - 1| < 1$ gives $0 < 2x < 2$, that is $0 < x < 1$; the end points give ratio $\\pm 1$ and diverge."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "An infinite geometric series has first term 5 and a finite sum $S$. Which of the following can NOT be the value of $S$?",
+    "options": [
+      "$100$",
+      "$10$",
+      "$2$",
+      "$3$"
+    ],
+    "answer": 2,
+    "explanation": "$S = \\frac{5}{1 - r}$ with $-1 < r < 1$, so $1 - r$ lies in $(0, 2)$ and $S > \\frac{5}{2}$. Thus 2 is impossible, while 3, 10 and 100 come from $r = -\\frac{2}{3}, \\frac{1}{2}, \\frac{19}{20}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Positive real numbers $x$ and $y$ have product $xy = 16$. The smallest possible value of $x + 4y$ is",
+    "options": [
+      "$32$",
+      "$16$",
+      "$20$",
+      "$8$"
+    ],
+    "answer": 1,
+    "explanation": "By AM $\\ge$ GM, $x + 4y \\ge 2\\sqrt{4xy} = 2\\sqrt{64} = 16$, reached when $x = 4y$, i.e. $x = 8$, $y = 2$. Taking $x = y = 4$ gives only 20."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A geometric progression has 7 positive terms and its middle (4th) term is 3. The product of all seven terms is",
+    "options": [
+      "$21$",
+      "$3^6$",
+      "$7^3$",
+      "$3^7$"
+    ],
+    "answer": 3,
+    "explanation": "Terms equally placed about the middle pair off to products $a_4^2 = 9$. Three such pairs and the middle term give $9^3 \\times 3 = 3^7$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Using only the relation between the three means, two positive numbers with geometric mean 12 and harmonic mean 9.6 have arithmetic mean",
+    "options": [
+      "$15$",
+      "$115.2$",
+      "$10.8$",
+      "$13.2$"
+    ],
+    "answer": 0,
+    "explanation": "For two positive numbers $G^2 = AH$, so $A = \\frac{144}{9.6} = 15$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For every natural number $n$, the expression $(1^3 + 2^3 + \\cdots + n^3) - (1 + 2 + \\cdots + n)^2$ simplifies to",
+    "options": [
+      "$\\frac{n(n+1)}{2}$",
+      "$n$",
+      "$0$",
+      "$n^2$"
+    ],
+    "answer": 2,
+    "explanation": "The sum of the first $n$ cubes is $\\left(\\frac{n(n+1)}{2}\\right)^2$, exactly the square of the sum of the first $n$ numbers, so the difference is always 0."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The sum $1\\cdot 2 + 2\\cdot 3 + 3\\cdot 4 + \\cdots + 9\\cdot 10$ equals",
+    "options": [
+      "$375$",
+      "$285$",
+      "$330$",
+      "$990$"
+    ],
+    "answer": 2,
+    "explanation": "$\\sum_{k=1}^{n} k(k+1) = \\frac{n(n+1)(n+2)}{3}$, so for $n = 9$ it is $\\frac{9\\cdot 10\\cdot 11}{3} = 330$. (285 is only the sum of the squares.)"
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Rationalising each denominator, the sum $\\frac{1}{\\sqrt{1} + \\sqrt{2}} + \\frac{1}{\\sqrt{2} + \\sqrt{3}} + \\cdots + \\frac{1}{\\sqrt{99} + \\sqrt{100}}$ works out to",
+    "options": [
+      "$9$",
+      "$10$",
+      "$11$",
+      "$99$"
+    ],
+    "answer": 0,
+    "explanation": "Each term equals $\\sqrt{k+1} - \\sqrt{k}$, so the sum telescopes to $\\sqrt{100} - \\sqrt{1} = 10 - 1 = 9$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Using partial fractions to make the terms cancel, the sum to infinity of $\\sum_{k=1}^{\\infty} \\frac{1}{k(k+1)(k+2)}$ is",
+    "options": [
+      "$\\frac{1}{2}$",
+      "$\\frac{1}{3}$",
+      "$\\frac{1}{6}$",
+      "$\\frac{1}{4}$"
+    ],
+    "answer": 3,
+    "explanation": "$\\frac{1}{k(k+1)(k+2)} = \\frac{1}{2}\\left[\\frac{1}{k(k+1)} - \\frac{1}{(k+1)(k+2)}\\right]$, which telescopes to $\\frac{1}{2}\\cdot\\frac{1}{1\\cdot 2} = \\frac{1}{4}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The infinite series $1 + \\frac{3}{2} + \\frac{5}{4} + \\frac{7}{8} + \\cdots$, whose numerators form an AP and denominators a GP, has sum",
+    "options": [
+      "$5$",
+      "$6$",
+      "$8$",
+      "$4$"
+    ],
+    "answer": 1,
+    "explanation": "The sum is $\\sum_{m\\ge 0}\\frac{2m + 1}{2^m} = 2\\sum \\frac{m}{2^m} + \\sum \\frac{1}{2^m} = 2(2) + 2 = 6$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "If $a, b, c$ are in arithmetic progression, which of the following is always in arithmetic progression?",
+    "options": [
+      "$\\frac{1}{a},\\ \\frac{1}{b},\\ \\frac{1}{c}$",
+      "$\\sqrt{a},\\ \\sqrt{b},\\ \\sqrt{c}$",
+      "$a^2,\\ b^2,\\ c^2$",
+      "$b + c,\\ c + a,\\ a + b$"
+    ],
+    "answer": 3,
+    "explanation": "Each of $b + c, c + a, a + b$ is $(a + b + c)$ minus $a, b, c$ in turn; subtracting an AP from a constant gives an AP."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Every term of an arithmetic progression with common difference $d$ is multiplied by 5 and then increased by 3. The new sequence is",
+    "options": [
+      "an AP with common difference $d$",
+      "a GP with ratio 5",
+      "an AP with common difference $5d$",
+      "an AP with common difference $5d + 3$"
+    ],
+    "answer": 2,
+    "explanation": "Consecutive new terms differ by $(5a_{k+1} + 3) - (5a_k + 3) = 5d$; adding 3 to every term does not change the differences."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For the arithmetic progression $21, 18, 15, \\ldots$, the sum of the first $n$ terms is zero when $n$ equals",
+    "options": [
+      "$16$",
+      "$14$",
+      "$15$",
+      "$8$"
+    ],
+    "answer": 2,
+    "explanation": "$S_n = \\frac{n}{2}[42 - 3(n - 1)] = \\frac{n}{2}(45 - 3n)$, which is zero for $n = 15$. At $n = 8$ it is the term, not the sum, that is zero."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Twelve arithmetic means are inserted between 7 and 43. The sum of these twelve means is",
+    "options": [
+      "$600$",
+      "$325$",
+      "$350$",
+      "$300$"
+    ],
+    "answer": 3,
+    "explanation": "The means pair off from the two ends, each pair adding to $7 + 43 = 50$, so their sum is $12 \\times \\frac{50}{2} = 300$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Six geometric means are inserted between 2 and 32. The product of these six means is",
+    "options": [
+      "$2^{18}$",
+      "$2^{15}$",
+      "$2^{21}$",
+      "$2^{24}$"
+    ],
+    "answer": 0,
+    "explanation": "The means pair off from the ends, each pair multiplying to $2 \\times 32 = 64$, so the product is $64^3 = 2^{18}$. Including 2 and 32 would wrongly give $2^{24}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $a, b, c$ are nonzero numbers in arithmetic progression, then $\\frac{1}{bc}, \\frac{1}{ca}, \\frac{1}{ab}$ are in",
+    "options": [
+      "no fixed progression",
+      "harmonic progression",
+      "geometric progression",
+      "arithmetic progression"
+    ],
+    "answer": 3,
+    "explanation": "Multiplying each of $\\frac{1}{bc}, \\frac{1}{ca}, \\frac{1}{ab}$ by $abc$ gives $a, b, c$, which are in AP; multiplying an AP by a constant keeps it an AP."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Using $\\frac{a}{1 - r}$ for the series $1 + 2 + 4 + 8 + \\cdots$ gives $\\frac{1}{1 - 2} = -1$. The correct statement about this is",
+    "options": [
+      "the sum of the series is $-1$",
+      "the formula does not apply, because the series diverges when $|r| > 1$",
+      "the formula applies to every geometric series with $r \\ne 1$",
+      "the formula applies but the sum is $1$"
+    ],
+    "answer": 1,
+    "explanation": "$\\frac{a}{1 - r}$ is the limit of $\\frac{a(1 - r^n)}{1 - r}$, which exists only when $r^n \\to 0$, i.e. $|r| < 1$. Here the partial sums grow without bound."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Logarithm and Exponential Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Writing $n^3$ in terms of $n(n-1)(n-2)$, $n(n-1)$ and $n$, the sum $\\sum_{n=0}^{\\infty} \\frac{n^3}{n!}$ comes out as",
+    "options": [
+      "$6e$",
+      "$3e$",
+      "$5e$",
+      "$2e$"
+    ],
+    "answer": 2,
+    "explanation": "$n^3 = n(n-1)(n-2) + 3n(n-1) + n$, and each of $\\sum\\frac{n(n-1)(n-2)}{n!}$, $\\sum\\frac{n(n-1)}{n!}$, $\\sum\\frac{n}{n!}$ equals $e$. So the sum is $(1 + 3 + 1)e = 5e$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Logarithm and Exponential Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The terms of $\\sum_{n=1}^{\\infty} \\frac{n}{(n+1)!}$ can be written as differences of reciprocals of consecutive factorials. The sum is",
+    "options": [
+      "$\\frac{1}{2}$",
+      "$e - 2$",
+      "$1$",
+      "$e - 1$"
+    ],
+    "answer": 2,
+    "explanation": "$\\frac{n}{(n+1)!} = \\frac{(n+1) - 1}{(n+1)!} = \\frac{1}{n!} - \\frac{1}{(n+1)!}$, so the sum telescopes to $\\frac{1}{1!} = 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Logarithm and Exponential Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The sum $\\frac{1}{1!} + \\frac{1}{3!} + \\frac{1}{5!} + \\cdots$ of the reciprocals of the odd factorials equals",
+    "options": [
+      "$\\frac{e - 1}{2}$",
+      "$\\frac{e - e^{-1}}{2}$",
+      "$\\frac{e + e^{-1}}{2}$",
+      "$\\frac{e}{2}$"
+    ],
+    "answer": 1,
+    "explanation": "Subtracting $e^{-1} = \\sum\\frac{(-1)^n}{n!}$ from $e = \\sum\\frac{1}{n!}$ cancels the even terms and doubles the odd ones, so the sum is $\\frac{e - e^{-1}}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Logarithm and Exponential Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Recognising a standard expansion, $1 - 2 + \\frac{2^2}{2!} - \\frac{2^3}{3!} + \\frac{2^4}{4!} - \\cdots$ equals",
+    "options": [
+      "$e^{-2}$",
+      "$e^{2}$",
+      "$0$",
+      "$-1$"
+    ],
+    "answer": 0,
+    "explanation": "This is $e^x = 1 + x + \\frac{x^2}{2!} + \\cdots$ with $x = -2$, so it equals $e^{-2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Logarithm and Exponential Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Multiplying the two exponential series together, the number multiplying $x^4$ in $e^{x}\\cdot e^{x^2}$ is",
+    "options": [
+      "$\\frac{13}{12}$",
+      "$\\frac{1}{24}$",
+      "$\\frac{25}{24}$",
+      "$\\frac{1}{2}$"
+    ],
+    "answer": 2,
+    "explanation": "Multiply $1 + x + \\frac{x^2}{2} + \\frac{x^3}{6} + \\frac{x^4}{24}$ by $1 + x^2 + \\frac{x^4}{2}$: the $x^4$ terms are $\\frac{1}{24} + \\frac{1}{2} + \\frac{1}{2} = \\frac{25}{24}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Logarithm and Exponential Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The series $2\\left(x + \\frac{x^3}{3} + \\frac{x^5}{5} + \\cdots\\right)$ represents $\\ln\\frac{1 + x}{1 - x}$ for",
+    "options": [
+      "$-1 \\le x < 1$",
+      "$-1 < x \\le 1$",
+      "$-1 < x < 1$",
+      "all real $x \\ne 1$"
+    ],
+    "answer": 2,
+    "explanation": "It is $\\ln(1 + x) - \\ln(1 - x)$, and both series must converge. At $x = \\pm 1$ the series becomes $\\pm 2(1 + \\frac{1}{3} + \\frac{1}{5} + \\cdots)$, which diverges, so only $-1 < x < 1$ works."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Logarithm and Exponential Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Using the logarithmic series, $\\lim_{x \\to 0} \\frac{\\ln(1 + 3x)}{x}$ equals",
+    "options": [
+      "$1$",
+      "$0$",
+      "$\\frac{1}{3}$",
+      "$3$"
+    ],
+    "answer": 3,
+    "explanation": "$\\ln(1 + 3x) = 3x - \\frac{9x^2}{2} + \\cdots$; dividing by $x$ and letting $x \\to 0$ leaves 3."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Logarithm and Exponential Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The sum of the series $\\frac{1}{2} - \\frac{1}{8} + \\frac{1}{24} - \\frac{1}{64} + \\cdots$ is",
+    "options": [
+      "$\\frac{1}{2}\\ln 3$",
+      "$\\ln\\frac{4}{3}$",
+      "$\\ln\\frac{3}{2}$",
+      "$\\ln 2$"
+    ],
+    "answer": 2,
+    "explanation": "The terms are $\\frac{x^n}{n}$ with alternating signs at $x = \\frac{1}{2}$ ($\\frac{1}{8} = \\frac{(1/2)^2}{2}$, $\\frac{1}{24} = \\frac{(1/2)^3}{3}$), so the sum is $\\ln\\left(1 + \\frac{1}{2}\\right) = \\ln\\frac{3}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Logarithm and Exponential Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Each term of $\\sum_{n=1}^{\\infty} \\frac{1}{n\\,3^n}$ matches the expansion of $-\\ln(1 - x)$ at a suitable $x$. The sum is",
+    "options": [
+      "$\\ln\\frac{4}{3}$",
+      "$\\ln 3$",
+      "$\\ln\\frac{3}{2}$",
+      "$\\frac{1}{3}\\ln 3$"
+    ],
+    "answer": 2,
+    "explanation": "$-\\ln(1 - x) = \\sum \\frac{x^n}{n}$; at $x = \\frac{1}{3}$ the sum is $-\\ln\\frac{2}{3} = \\ln\\frac{3}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Logarithm and Exponential Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Splitting $\\frac{1}{n(n+1)}$ into partial fractions, the sum $\\sum_{n=1}^{\\infty} \\frac{1}{n(n+1)\\,2^n}$ equals",
+    "options": [
+      "$2\\ln 2 - 1$",
+      "$\\ln 2$",
+      "$1 + \\ln 2$",
+      "$1 - \\ln 2$"
+    ],
+    "answer": 3,
+    "explanation": "With $x = \\frac{1}{2}$: $\\sum\\frac{x^n}{n} = \\ln 2$ and $\\sum\\frac{x^n}{n+1} = \\frac{1}{x}\\left(\\ln 2 - x\\right) = 2\\ln 2 - 1$. The difference is $\\ln 2 - (2\\ln 2 - 1) = 1 - \\ln 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Logarithm and Exponential Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Splitting the logarithm first, the coefficient of $x^4$ in the expansion of $\\ln\\left[(1 + x)^2(1 - x)\\right]$ for small $|x|$ is",
+    "options": [
+      "$\\frac{1}{4}$",
+      "$-\\frac{3}{4}$",
+      "$-\\frac{1}{4}$",
+      "$\\frac{3}{4}$"
+    ],
+    "answer": 1,
+    "explanation": "The function is $2\\ln(1 + x) + \\ln(1 - x)$. Their $x^4$ coefficients are $2\\left(-\\frac{1}{4}\\right)$ and $-\\frac{1}{4}$, totalling $-\\frac{3}{4}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Logarithm and Exponential Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Without writing out any terms, the coefficient of $x^6$ in the expansion of $e^{x} - e^{-x}$ is",
+    "options": [
+      "$\\frac{1}{360}$",
+      "$0$",
+      "$\\frac{1}{720}$",
+      "$-\\frac{1}{360}$"
+    ],
+    "answer": 1,
+    "explanation": "$e^x - e^{-x}$ changes sign when $x$ is replaced by $-x$, so it is an odd function and contains only odd powers; the even terms of the two series cancel. The $x^6$ coefficient is 0."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Logarithm and Exponential Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Using the exponential series, $\\lim_{x \\to 0} \\frac{e^x - 1 - x}{x^2}$ equals",
+    "options": [
+      "$1$",
+      "$\\frac{1}{6}$",
+      "$0$",
+      "$\\frac{1}{2}$"
+    ],
+    "answer": 3,
+    "explanation": "$e^x - 1 - x = \\frac{x^2}{2!} + \\frac{x^3}{3!} + \\cdots$; dividing by $x^2$ and letting $x \\to 0$ leaves $\\frac{1}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Logarithm and Exponential Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The value of $\\log_2 3 \\cdot \\log_3 4 \\cdot \\log_4 5 \\cdots \\log_{63} 64$ is",
+    "options": [
+      "$62$",
+      "$32$",
+      "$63$",
+      "$6$"
+    ],
+    "answer": 3,
+    "explanation": "By change of base each factor is $\\frac{\\ln(k+1)}{\\ln k}$, and the product telescopes to $\\frac{\\ln 64}{\\ln 2} = \\log_2 64 = 6$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Logarithm and Exponential Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Using $\\log_{10} 2 = 0.3010$ and $\\log_{10} 3 = 0.4771$, how many digits does the integer $6^{20}$ have when written out in full?",
+    "options": [
+      "$20$",
+      "$15$",
+      "$16$",
+      "$17$"
+    ],
+    "answer": 2,
+    "explanation": "$\\log_{10} 6^{20} = 20(0.3010 + 0.4771) = 15.562$. The integer part is 15, so the number has $15 + 1 = 16$ digits."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Logarithm and Exponential Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The sum of all real solutions of $\\log_2(x - 1) + \\log_2(x - 3) = 3$ is",
+    "options": [
+      "$4$",
+      "$5$",
+      "$-1$",
+      "$6$"
+    ],
+    "answer": 1,
+    "explanation": "The logarithms need $x > 3$. Then $(x - 1)(x - 3) = 8$ gives $x^2 - 4x - 5 = 0$, so $x = 5$ or $x = -1$; only 5 is allowed, and the sum of solutions is 5, not the 4 that Vieta's rule would suggest."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Logarithm and Exponential Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The solution set of $2\\log_{10} x = \\log_{10}(x + 6)$ is",
+    "options": [
+      "$\\{-2\\}$",
+      "$\\{3, -2\\}$",
+      "$\\{3\\}$",
+      "$\\{2, 3\\}$"
+    ],
+    "answer": 2,
+    "explanation": "The equation needs $x > 0$; then it becomes $x^2 = x + 6$, so $x = 3$ or $x = -2$. Only $x = 3$ is allowed, since $\\log_{10}(-2)$ is undefined."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Logarithm and Exponential Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Without evaluating it term by term, the series $\\sum_{n=0}^{\\infty} \\frac{n - 1}{n!}$ adds up to",
+    "options": [
+      "$e$",
+      "$0$",
+      "$-1$",
+      "$e - 1$"
+    ],
+    "answer": 1,
+    "explanation": "$\\sum\\frac{n}{n!} = e$ and $\\sum\\frac{1}{n!} = e$, so the series is $e - e = 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Logarithm and Exponential Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The coefficient of $x^3$ in the expansion of $2^x$ in powers of $x$ is",
+    "options": [
+      "$\\frac{\\ln 8}{6}$",
+      "$\\frac{(\\ln 2)^3}{6}$",
+      "$\\frac{(\\ln 2)^3}{3}$",
+      "$\\frac{8}{6}$"
+    ],
+    "answer": 1,
+    "explanation": "$2^x = e^{x\\ln 2} = \\sum \\frac{(x\\ln 2)^n}{n!}$, so the $x^3$ coefficient is $\\frac{(\\ln 2)^3}{3!}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Logarithm and Exponential Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Pairing $e^{y}$ with $e^{-y}$ for a suitable $y$, the sum $\\sum_{n=0}^{\\infty} \\frac{(\\ln 2)^{2n}}{(2n)!}$ equals",
+    "options": [
+      "$\\frac{5}{2}$",
+      "$\\frac{5}{4}$",
+      "$\\frac{3}{4}$",
+      "$2$"
+    ],
+    "answer": 1,
+    "explanation": "$\\sum\\frac{y^{2n}}{(2n)!} = \\frac{e^y + e^{-y}}{2}$. With $y = \\ln 2$ this is $\\frac{2 + \\frac{1}{2}}{2} = \\frac{5}{4}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Logarithm and Exponential Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student substitutes $x = -1$ into $-\\ln(1 - x) = x + \\frac{x^2}{2} + \\frac{x^3}{3} + \\cdots$. The resulting series $-1 + \\frac{1}{2} - \\frac{1}{3} + \\frac{1}{4} - \\cdots$",
+    "options": [
+      "converges to $0$",
+      "converges to $-\\ln 2$",
+      "converges to $\\ln 2$",
+      "diverges, because $x = -1$ lies outside the interval of validity"
+    ],
+    "answer": 1,
+    "explanation": "The expansion of $-\\ln(1 - x)$ holds for $-1 \\le x < 1$, so $x = -1$ is allowed and the sum is $-\\ln 2$; only $x = 1$ (the harmonic series) diverges."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Logarithm and Exponential Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Converting both logarithms to base 2, the solution of $\\log_4 x + \\log_2 x = 6$ is",
+    "options": [
+      "$x = 16$",
+      "$x = 64$",
+      "$x = 8$",
+      "$x = 36$"
+    ],
+    "answer": 0,
+    "explanation": "$\\log_4 x = \\frac{1}{2}\\log_2 x$, so $\\frac{3}{2}\\log_2 x = 6$, $\\log_2 x = 4$ and $x = 16$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Binomial Theorem",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Putting a single convenient value of $x$, the sum of all the coefficients of $(1 + x - 3x^2)^7$ is",
+    "options": [
+      "$3^7$",
+      "$1$",
+      "$-128$",
+      "$-1$"
+    ],
+    "answer": 3,
+    "explanation": "The sum of the coefficients is the value at $x = 1$: $(1 + 1 - 3)^7 = (-1)^7 = -1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Binomial Theorem",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In $(1 + 2x)^8$, the coefficients of the odd powers of $x$ add up to",
+    "options": [
+      "$3281$",
+      "$128$",
+      "$3280$",
+      "$6560$"
+    ],
+    "answer": 2,
+    "explanation": "With $f(x) = (1 + 2x)^8$, the odd-power sum is $\\frac{f(1) - f(-1)}{2} = \\frac{3^8 - 1}{2} = \\frac{6560}{2} = 3280$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Binomial Theorem",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The term free of $x$ in the expansion of $\\left(\\sqrt{x} + \\frac{3}{x}\\right)^{12}$ is",
+    "options": [
+      "$495$",
+      "$5940$",
+      "$13365$",
+      "$40095$"
+    ],
+    "answer": 3,
+    "explanation": "$T_{r+1} = \\binom{12}{r}x^{\\frac{12 - r}{2}}3^r x^{-r}$; the power $\\frac{12 - 3r}{2}$ is zero at $r = 4$, giving $\\binom{12}{4}3^4 = 495 \\times 81 = 40095$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Binomial Theorem",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Checking only the powers of $x$, which of these expansions has NO term free of $x$?",
+    "options": [
+      "$\\left(x + \\frac{1}{x^2}\\right)^{10}$",
+      "$\\left(x + \\frac{1}{x^2}\\right)^{9}$",
+      "$\\left(x^3 + \\frac{1}{x}\\right)^{8}$",
+      "$\\left(x - \\frac{1}{x}\\right)^{8}$"
+    ],
+    "answer": 0,
+    "explanation": "In $\\left(x + \\frac{1}{x^2}\\right)^{10}$ the powers are $10 - 3r$, never 0 for whole $r$. The others give $9 - 3r = 0$ at $r = 3$, $24 - 4r = 0$ at $r = 6$, and $8 - 2r = 0$ at $r = 4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Binomial Theorem",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The number of distinct terms in the expansion of $(a + b + c)^8$ is",
+    "options": [
+      "$9$",
+      "$27$",
+      "$24$",
+      "$45$"
+    ],
+    "answer": 3,
+    "explanation": "Each term is $a^i b^j c^k$ with $i + j + k = 8$; the number of such non-negative triples is $\\binom{10}{2} = 45$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Binomial Theorem",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "After simplification, the number of terms in $(x + a)^{50} + (x - a)^{50}$ is",
+    "options": [
+      "$25$",
+      "$26$",
+      "$102$",
+      "$51$"
+    ],
+    "answer": 1,
+    "explanation": "Terms with odd powers of $a$ cancel and those with even powers double. The even powers $a^0, a^2, \\ldots, a^{50}$ give 26 terms."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Binomial Theorem",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Pairing it with $(\\sqrt{5} - 2)^3$, the greatest integer not exceeding $(\\sqrt{5} + 2)^3$ is",
+    "options": [
+      "$38$",
+      "$77$",
+      "$75$",
+      "$76$"
+    ],
+    "answer": 3,
+    "explanation": "$(\\sqrt{5} + 2)^3 - (\\sqrt{5} - 2)^3 = 2(3\\cdot 5\\cdot 2 + 2^3) = 76$, and $0 < (\\sqrt{5} - 2)^3 < 1$. So $(\\sqrt{5} + 2)^3 = 76.01\\ldots$ and its integer part is 76."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Binomial Theorem",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Today is a Monday. Counting forward $8^{20}$ days from today, the day of the week will be",
+    "options": [
+      "Monday",
+      "Wednesday",
+      "Tuesday",
+      "Sunday"
+    ],
+    "answer": 2,
+    "explanation": "$8^{20} = (7 + 1)^{20}$ leaves remainder 1 on division by 7, since every other term of the expansion has a factor 7. So the day moves one place forward, to Tuesday."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Binomial Theorem",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Expanding $(1 + 10)^{10}$, which of these numbers divides $11^{10} - 1$?",
+    "options": [
+      "$7$",
+      "$9$",
+      "$1000$",
+      "$100$"
+    ],
+    "answer": 3,
+    "explanation": "$11^{10} - 1 = 10\\cdot 10 + \\binom{10}{2}10^2 + \\cdots = 100 + 4500 + (\\text{multiples of } 1000) = 25937424600$. It is a multiple of 100 but leaves remainder 600 on division by 1000, 3 by 7 and 6 by 9."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Binomial Theorem",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The value of $\\binom{15}{0} - \\binom{15}{1} + \\binom{15}{2} - \\cdots - \\binom{15}{15}$ is",
+    "options": [
+      "$2^{15}$",
+      "$0$",
+      "$-1$",
+      "$1$"
+    ],
+    "answer": 1,
+    "explanation": "Putting $x = -1$ in $(1 + x)^{15} = \\sum \\binom{15}{k}x^k$ gives $0 = \\sum (-1)^k\\binom{15}{k}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Binomial Theorem",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "If $\\binom{n}{1} + 2\\binom{n}{2} + 3\\binom{n}{3} + \\cdots + n\\binom{n}{n} = 448$, then $n$ equals",
+    "options": [
+      "$8$",
+      "$9$",
+      "$6$",
+      "$7$"
+    ],
+    "answer": 3,
+    "explanation": "The left side is $n\\cdot 2^{n-1}$ (since $k\\binom{n}{k} = n\\binom{n-1}{k-1}$), and $7 \\times 2^6 = 448$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Binomial Theorem",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "If $\\binom{20}{r} = \\binom{20}{r + 4}$, then $r$ equals",
+    "options": [
+      "$8$",
+      "$16$",
+      "$4$",
+      "$12$"
+    ],
+    "answer": 0,
+    "explanation": "Since $r \\ne r + 4$, equality needs the two lower numbers to add to 20: $r + (r + 4) = 20$, so $r = 8$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Binomial Theorem",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The binomial series for $\\sqrt{1 - 4x}$ in ascending powers of $x$ converges to it when",
+    "options": [
+      "$|x| < \\frac{1}{4}$",
+      "$|x| < 4$",
+      "$|x| < 1$",
+      "$x \\le \\frac{1}{4}$"
+    ],
+    "answer": 0,
+    "explanation": "The series for $(1 + y)^{1/2}$ needs $|y| < 1$; here $y = -4x$, so $|4x| < 1$, i.e. $|x| < \\frac{1}{4}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Binomial Theorem",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Expanding $\\frac{1 + x}{1 - x}$ as a power series valid for $|x| < 1$, the number multiplying $x^4$ is",
+    "options": [
+      "$2$",
+      "$4$",
+      "$1$",
+      "$5$"
+    ],
+    "answer": 0,
+    "explanation": "$\\frac{1 + x}{1 - x} = (1 + x)(1 + x + x^2 + \\cdots)$, and each power $x^k$ ($k \\ge 1$) is formed twice, so its coefficient is 2."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Binomial Theorem",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Without multiplying out, decide the coefficient of $x^7$ in the product $(1 + x)^9(1 - x)^9$.",
+    "options": [
+      "$-36$",
+      "$36$",
+      "$0$",
+      "$1$"
+    ],
+    "answer": 2,
+    "explanation": "The product is $(1 - x^2)^9$, which contains only even powers of $x$, so the $x^7$ coefficient is 0."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Binomial Theorem",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Reading it as one coefficient of $(1 + x)^{16}$, the sum $\\binom{8}{0}\\binom{8}{1} + \\binom{8}{1}\\binom{8}{2} + \\binom{8}{2}\\binom{8}{3} + \\cdots + \\binom{8}{7}\\binom{8}{8}$ equals",
+    "options": [
+      "$\\binom{16}{8}$",
+      "$2^{15}$",
+      "$\\binom{15}{7}$",
+      "$\\binom{16}{7}$"
+    ],
+    "answer": 3,
+    "explanation": "Write $\\binom{8}{k+1} = \\binom{8}{7-k}$; then $\\sum\\binom{8}{k}\\binom{8}{7-k}$ is the $x^7$ coefficient of $(1 + x)^8(1 + x)^8 = (1 + x)^{16}$, i.e. $\\binom{16}{7}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Binomial Theorem",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In the expansion of $(1 + x)^{15}$, the middle term or terms are",
+    "options": [
+      "the 8th and 9th terms",
+      "only the 8th term",
+      "the 7th and 8th terms",
+      "only the 9th term"
+    ],
+    "answer": 0,
+    "explanation": "There are $15 + 1 = 16$ terms, an even number, so there are two middle terms: the 8th and the 9th."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Binomial Theorem",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In the expansion of $(3 + 2x)^9$ at $x = 1$, the greatest term is",
+    "options": [
+      "the 5th and 6th terms, which are equal",
+      "only the 4th term",
+      "only the 5th term",
+      "the 4th and 5th terms, which are equal"
+    ],
+    "answer": 3,
+    "explanation": "$\\frac{T_{r+1}}{T_r} = \\frac{10 - r}{r}\\cdot\\frac{2}{3}$, which equals 1 at $r = 4$. So $T_5 = T_4$ ($= 489888$) and both are greater than every other term."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Binomial Theorem",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Using the binomial theorem, $(1.01)^{10}$ correct to three decimal places is",
+    "options": [
+      "$1.105$",
+      "$1.010$",
+      "$1.100$",
+      "$1.110$"
+    ],
+    "answer": 0,
+    "explanation": "$(1 + 0.01)^{10} = 1 + 10(0.01) + 45(0.0001) + 120(0.000001) + \\cdots = 1.10462\\ldots \\approx 1.105$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Binomial Theorem",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The sum of all the binomial coefficients in the expansion of $(1 + x)^n$ is 256. The coefficient of the middle term is",
+    "options": [
+      "$128$",
+      "$70$",
+      "$252$",
+      "$56$"
+    ],
+    "answer": 1,
+    "explanation": "$2^n = 256$ gives $n = 8$, so there is one middle term, the 5th, with coefficient $\\binom{8}{4} = 70$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Binomial Theorem",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which of these powers of $x$ occurs in the expansion of $\\left(x^2 + \\frac{1}{x}\\right)^{12}$?",
+    "options": [
+      "$x^8$",
+      "$x^9$",
+      "$x^{-14}$",
+      "$x^{10}$"
+    ],
+    "answer": 1,
+    "explanation": "The general term has power $x^{24 - 3r}$ for $r = 0, 1, \\ldots, 12$, i.e. $24, 21, \\ldots, -12$. Only 9 is of this form ($r = 5$)."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Binomial Theorem",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In $(1 + x)^9$, the sum of the binomial coefficients with even lower index, $\\binom{9}{0} + \\binom{9}{2} + \\binom{9}{4} + \\binom{9}{6} + \\binom{9}{8}$, is",
+    "options": [
+      "$128$",
+      "$512$",
+      "$255$",
+      "$256$"
+    ],
+    "answer": 3,
+    "explanation": "Adding the expansions at $x = 1$ and $x = -1$ shows the even-index and odd-index coefficients have equal sums, so each is half of $2^9$, i.e. $256$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Binomial Theorem",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The value of $\\binom{10}{4} + \\binom{10}{5}$ is equal to",
+    "options": [
+      "$\\binom{20}{9}$",
+      "$\\binom{11}{5}$",
+      "$\\binom{10}{9}$",
+      "$\\binom{11}{9}$"
+    ],
+    "answer": 1,
+    "explanation": "Pascal's rule $\\binom{n}{r-1} + \\binom{n}{r} = \\binom{n+1}{r}$ with $n = 10$, $r = 5$ gives $\\binom{11}{5} = 462$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The number of different arrangements of the letters of the word LETTERS is",
+    "options": [
+      "$1260$",
+      "$2520$",
+      "$5040$",
+      "$630$"
+    ],
+    "answer": 0,
+    "explanation": "Seven letters with E twice and T twice: $\\frac{7!}{2!\\,2!} = \\frac{5040}{4} = 1260$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The number of different necklaces that can be made from 7 beads, all of different colours, is",
+    "options": [
+      "$2520$",
+      "$720$",
+      "$5040$",
+      "$360$"
+    ],
+    "answer": 3,
+    "explanation": "Circular arrangements number $(7 - 1)! = 720$, and a necklace can be turned over, so clockwise and anticlockwise orders are the same: $\\frac{720}{2} = 360$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "If $^{n}P_{r} = 720$ and $^{n}C_{r} = 120$, then $r$ equals",
+    "options": [
+      "$3$",
+      "$4$",
+      "$6$",
+      "$2$"
+    ],
+    "answer": 0,
+    "explanation": "$^{n}P_{r} = r!\\cdot {}^{n}C_{r}$, so $r! = \\frac{720}{120} = 6$ and $r = 3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $^{n}C_{7} = {}^{n}C_{11}$, then $^{n}C_{16}$ equals",
+    "options": [
+      "$136$",
+      "$816$",
+      "$153$",
+      "$306$"
+    ],
+    "answer": 2,
+    "explanation": "Since $7 \\ne 11$, the equality needs $n = 7 + 11 = 18$. Then $^{18}C_{16} = {}^{18}C_{2} = \\frac{18 \\times 17}{2} = 153$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Ten straight lines are drawn in a plane so that every two of them meet and no three pass through one point. The number of regions into which they divide the plane is",
+    "options": [
+      "$56$",
+      "$55$",
+      "$45$",
+      "$46$"
+    ],
+    "answer": 0,
+    "explanation": "Each new line, crossing the earlier ones at distinct points, adds one more region than its number of crossings. So the count is $1 + 10 + \\binom{10}{2} = 1 + 10 + 45 = 56$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Twelve points lie in a plane, of which exactly 5 are collinear and no other three are collinear. The number of triangles with vertices among these points is",
+    "options": [
+      "$211$",
+      "$210$",
+      "$200$",
+      "$220$"
+    ],
+    "answer": 1,
+    "explanation": "All selections of three: $\\binom{12}{3} = 220$. The $\\binom{5}{3} = 10$ selections from the collinear points give no triangle, leaving 210."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The number of solutions of $x + y + z = 10$ in positive integers is",
+    "options": [
+      "$45$",
+      "$66$",
+      "$36$",
+      "$120$"
+    ],
+    "answer": 2,
+    "explanation": "Put $x = x' + 1$ etc.; then $x' + y' + z' = 7$ in non-negative integers, which has $\\binom{9}{2} = 36$ solutions. (66 counts non-negative solutions of the original.)"
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In how many ways can 6 identical red balls and 3 identical blue balls be lined up so that no two blue balls touch?",
+    "options": [
+      "$84$",
+      "$35$",
+      "$120$",
+      "$20$"
+    ],
+    "answer": 1,
+    "explanation": "Lining up the red balls leaves 7 gaps (including the ends); choose 3 of them for the blue balls: $\\binom{7}{3} = 35$. ($\\binom{9}{3} = 84$ ignores the condition.)"
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In how many ways can 5 boys and 5 girls sit around a round table so that boys and girls alternate?",
+    "options": [
+      "$28800$",
+      "$5760$",
+      "$14400$",
+      "$2880$"
+    ],
+    "answer": 3,
+    "explanation": "Seat the boys in $(5 - 1)! = 24$ ways; the 5 gaps between them are then distinct places for the girls, filled in $5! = 120$ ways. Total $24 \\times 120 = 2880$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In how many ways can 720 be written as a product of two positive integers, if the order of the two factors does not matter?",
+    "options": [
+      "$14$",
+      "$16$",
+      "$15$",
+      "$30$"
+    ],
+    "answer": 2,
+    "explanation": "$720 = 2^4\\cdot 3^2\\cdot 5$ has $5 \\times 3 \\times 2 = 30$ divisors. 720 is not a perfect square, so the divisors pair off into $\\frac{30}{2} = 15$ products."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A basket has 3 identical apples, 4 identical oranges and 2 different mangoes. The number of ways to choose at least one fruit is",
+    "options": [
+      "$80$",
+      "$511$",
+      "$79$",
+      "$59$"
+    ],
+    "answer": 2,
+    "explanation": "Apples: 4 choices (0 to 3), oranges: 5 choices (0 to 4), mangoes: $2^2 = 4$ choices. $4 \\times 5 \\times 4 = 80$, minus the empty choice gives 79."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Fifteen points lie in a plane, of which exactly 6 are collinear and no other three are collinear. The number of distinct straight lines through pairs of these points is",
+    "options": [
+      "$91$",
+      "$106$",
+      "$105$",
+      "$90$"
+    ],
+    "answer": 0,
+    "explanation": "$\\binom{15}{2} = 105$ pairs, but the $\\binom{6}{2} = 15$ pairs among the collinear points all give the same single line: $105 - 15 + 1 = 91$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The number of arrangements of the letters of EQUATION in which all the vowels come together is",
+    "options": [
+      "$14400$",
+      "$720$",
+      "$40320$",
+      "$2880$"
+    ],
+    "answer": 3,
+    "explanation": "The vowels E, U, A, I, O form one block; with Q, T, N that is 4 units, arranged in $4!$ ways, and the block inside in $5!$ ways: $24 \\times 120 = 2880$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "How many arrangements of the letters of the word DELHI begin with a vowel and end with a consonant?",
+    "options": [
+      "$72$",
+      "$36$",
+      "$48$",
+      "$12$"
+    ],
+    "answer": 1,
+    "explanation": "First letter: E or I (2 ways); last letter: D, L or H (3 ways); the middle three letters in $3! = 6$ ways. Total $2 \\times 3 \\times 6 = 36$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Six people each drop a hat into a box, and each then takes one hat back at random. In how many outcomes do exactly five people get their own hats?",
+    "options": [
+      "$6$",
+      "$5$",
+      "$0$",
+      "$1$"
+    ],
+    "answer": 2,
+    "explanation": "If five people have their own hats, the one hat left is the sixth person's own, so all six match. Exactly five matches can never happen: 0 outcomes."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A rectangle is divided into a grid of 5 by 4 unit squares. The total number of rectangles (including squares) in the grid is",
+    "options": [
+      "$150$",
+      "$120$",
+      "$20$",
+      "$210$"
+    ],
+    "answer": 0,
+    "explanation": "A rectangle is fixed by choosing 2 of the 6 vertical lines and 2 of the 5 horizontal lines: $\\binom{6}{2}\\binom{5}{2} = 15 \\times 10 = 150$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The number of ways to put 4 different balls into 3 different boxes, with no limit on how many a box holds, is",
+    "options": [
+      "$64$",
+      "$24$",
+      "$12$",
+      "$81$"
+    ],
+    "answer": 3,
+    "explanation": "Each of the 4 balls has 3 box choices independently, so there are $3^4 = 81$ ways. ($4^3$ wrongly lets boxes choose balls.)"
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "How many four-digit numbers greater than 4000 can be formed from the digits 2, 3, 4, 5, 6 if no digit is used twice?",
+    "options": [
+      "$48$",
+      "$96$",
+      "$120$",
+      "$72$"
+    ],
+    "answer": 3,
+    "explanation": "The first digit must be 4, 5 or 6 (3 ways); the other three places take any 3 of the remaining 4 digits in order: $^{4}P_{3} = 24$. Total $3 \\times 24 = 72$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "How many three-digit numbers have their three digits all different and strictly decreasing from left to right (like 941)?",
+    "options": [
+      "$84$",
+      "$120$",
+      "$720$",
+      "$648$"
+    ],
+    "answer": 1,
+    "explanation": "Any 3 different digits from 0 to 9 can be put in decreasing order in exactly one way, and 0 can then only be last, so every choice is a valid number: $\\binom{10}{3} = 120$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The digits 1, 2, 3, 4, 5 are each used once to form all possible five-digit numbers. How many of these numbers are divisible by 4?",
+    "options": [
+      "$30$",
+      "$24$",
+      "$20$",
+      "$48$"
+    ],
+    "answer": 1,
+    "explanation": "Divisibility by 4 depends on the last two digits, which must be 12, 24, 32 or 52 (4 ways); the other three digits fill the front in $3! = 6$ ways. Total $4 \\times 6 = 24$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A committee of 5 is to be chosen from 6 men and 4 women with at least 3 women. The number of ways is",
+    "options": [
+      "$126$",
+      "$252$",
+      "$66$",
+      "$60$"
+    ],
+    "answer": 2,
+    "explanation": "3 women and 2 men: $\\binom{4}{3}\\binom{6}{2} = 60$; 4 women and 1 man: $\\binom{4}{4}\\binom{6}{1} = 6$. Total 66."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In how many ways can 4 people be chosen from 10 if two particular people must always be included?",
+    "options": [
+      "$70$",
+      "$56$",
+      "$45$",
+      "$28$"
+    ],
+    "answer": 3,
+    "explanation": "With the two fixed, choose the other 2 from the remaining 8: $\\binom{8}{2} = 28$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The number of 5-digit palindromes (numbers that read the same forwards and backwards) is",
+    "options": [
+      "$900$",
+      "$1000$",
+      "$810$",
+      "$90000$"
+    ],
+    "answer": 0,
+    "explanation": "The first three digits fix the number: first digit 1 to 9, the next two 0 to 9, giving $9 \\times 10 \\times 10 = 900$."
+  }
+]

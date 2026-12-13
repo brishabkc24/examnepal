@@ -1,0 +1,1442 @@
+[
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A student quotes the standard result and writes $\\lim_{x\\to\\infty}\\frac{\\sin 2x}{3x} = \\frac{2}{3}$. The correct value of this limit is",
+    "options": [
+      "It does not exist",
+      "$\\frac{2}{3}$",
+      "$0$",
+      "$\\infty$"
+    ],
+    "answer": 2,
+    "explanation": "The result $\\frac{\\sin u}{u}\\to 1$ holds only as $u\\to 0$. Here $|\\sin 2x|\\le 1$ while $3x\\to\\infty$, so the quotient is squeezed to $0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Substituting $t = \\pi-x$ turns it into a standard form: the value of $\\lim_{x\\to\\pi}\\frac{\\sin 3x}{\\pi-x}$ is",
+    "options": [
+      "$\\frac{1}{3}$",
+      "$0$",
+      "$-3$",
+      "$3$"
+    ],
+    "answer": 3,
+    "explanation": "With $x = \\pi-t$, $\\sin 3x = \\sin(3\\pi-3t) = \\sin 3t$, so the limit is $\\lim_{t\\to 0}\\frac{\\sin 3t}{t} = 3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Only values just left of zero matter here: the value of $\\lim_{x\\to 0^-}\\frac{x^2+3|x|}{x}$ is",
+    "options": [
+      "$-3$",
+      "It does not exist",
+      "$3$",
+      "$0$"
+    ],
+    "answer": 0,
+    "explanation": "For $x<0$, $|x| = -x$, so the expression is $\\frac{x^2-3x}{x} = x-3\\to -3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The value of $\\lim_{x\\to\\infty}\\frac{3x+\\cos x}{x}$ is",
+    "options": [
+      "$2$",
+      "$3$",
+      "It does not exist",
+      "$4$"
+    ],
+    "answer": 1,
+    "explanation": "The expression is $3 + \\frac{\\cos x}{x}$ and $\\frac{\\cos x}{x}\\to 0$ because $|\\cos x|\\le 1$, so the limit is $3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Using the series for $e^u$ instead of repeated L'Hospital steps, $\\lim_{x\\to 0}\\frac{e^{2x}-1-2x}{x^2}$ equals",
+    "options": [
+      "$\\frac{1}{2}$",
+      "$4$",
+      "$1$",
+      "$2$"
+    ],
+    "answer": 3,
+    "explanation": "$e^{2x} = 1+2x+\\frac{(2x)^2}{2}+\\cdots = 1+2x+2x^2+\\cdots$, so the numerator is $2x^2+\\cdots$ and the limit is $2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Using the triple-angle identity rather than expanding, $\\lim_{x\\to 0}\\frac{\\sin 3x-3\\sin x}{x^3}$ equals",
+    "options": [
+      "$-2$",
+      "$4$",
+      "$-4$",
+      "$0$"
+    ],
+    "answer": 2,
+    "explanation": "$\\sin 3x-3\\sin x = -4\\sin^3x$, so the quotient is $-4\\left(\\frac{\\sin x}{x}\\right)^3\\to -4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "L'Hospital's rule applied to $\\lim_{x\\to\\infty}\\frac{2x+\\cos x}{x+\\cos x}$ gives a quotient of derivatives that oscillates. The limit itself",
+    "options": [
+      "equals $2$",
+      "does not exist",
+      "equals $0$",
+      "equals $1$"
+    ],
+    "answer": 0,
+    "explanation": "Divide by $x$: $\\frac{2+\\frac{\\cos x}{x}}{1+\\frac{\\cos x}{x}}\\to 2$. When the quotient of derivatives has no limit, the rule simply gives no information."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Although L'Hospital's rule gives no answer here, $\\lim_{x\\to 0}\\frac{x^2\\cos(1/x)}{\\tan x}$ can still be found. It equals",
+    "options": [
+      "$0$",
+      "It does not exist",
+      "$1$",
+      "$\\infty$"
+    ],
+    "answer": 0,
+    "explanation": "Write it as $\\frac{x}{\\tan x}\\cdot x\\cos\\frac{1}{x}$. The first factor tends to $1$ and $|x\\cos\\frac{1}{x}|\\le|x|\\to 0$, so the limit is $0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Treating top and bottom as the standard form $\\frac{x^n-a^n}{x-a}$, the value of $\\lim_{x\\to 3}\\frac{x^4-81}{x^3-27}$ is",
+    "options": [
+      "$12$",
+      "$3$",
+      "$\\frac{4}{3}$",
+      "$4$"
+    ],
+    "answer": 3,
+    "explanation": "Divide top and bottom by $x-3$: the limit is $\\frac{4\\cdot 3^3}{3\\cdot 3^2} = \\frac{108}{27} = 4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The value of $\\lim_{x\\to 0}(1+3x)^{2/x}$ is",
+    "options": [
+      "$e^{2/3}$",
+      "$1$",
+      "$e^{6}$",
+      "$e^{5}$"
+    ],
+    "answer": 2,
+    "explanation": "For a $1^\\infty$ form the limit is $e^{\\lim (3x)(2/x)} = e^{6}$. Treating the base as exactly $1$ to give $1$ is the usual slip."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Rewriting the base as $1-\\frac{4}{x+1}$ shows the answer is not $1$: $\\lim_{x\\to\\infty}\\left(\\frac{x-3}{x+1}\\right)^{2x}$ equals",
+    "options": [
+      "$e^{-4}$",
+      "$1$",
+      "$e^{-8}$",
+      "$e^{8}$"
+    ],
+    "answer": 2,
+    "explanation": "$\\frac{x-3}{x+1} = 1-\\frac{4}{x+1}$, so the limit is $e^{\\lim(-\\frac{4}{x+1})(2x)} = e^{-8}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Remembering that $\\sqrt{x^2} = |x| = -x$ for negative $x$, the value of $\\lim_{x\\to -\\infty}\\left(\\sqrt{x^2-8x}+x\\right)$ is",
+    "options": [
+      "$-4$",
+      "$0$",
+      "$4$",
+      "$\\infty$"
+    ],
+    "answer": 2,
+    "explanation": "Rationalise: $\\frac{-8x}{\\sqrt{x^2-8x}-x} = \\frac{-8x}{-x\\sqrt{1-8/x}-x}\\to\\frac{-8x}{-2x} = 4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "As $x$ runs to $-\\infty$, the sign hidden in $\\sqrt{x^2}$ decides the answer: $\\lim_{x\\to -\\infty}\\frac{\\sqrt{9x^2-x}}{2x+5}$ equals",
+    "options": [
+      "$\\frac{9}{2}$",
+      "$0$",
+      "$-\\frac{3}{2}$",
+      "$\\frac{3}{2}$"
+    ],
+    "answer": 2,
+    "explanation": "For $x<0$, $\\sqrt{9x^2-x} = -x\\sqrt{9-1/x}$, so the quotient tends to $\\frac{-3}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $[\\,\\cdot\\,]$ denotes the greatest integer function, then $\\lim_{x\\to 3^-}\\left([x]+[-x]\\right)$ equals",
+    "options": [
+      "$-1$",
+      "$0$",
+      "$-2$",
+      "$1$"
+    ],
+    "answer": 0,
+    "explanation": "Just below $3$, $[x] = 2$ and $-x$ is just above $-3$, so $[-x] = -3$. The sum is $-1$, although its value at $x = 3$ itself is $0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "To make $f(x) = \\frac{\\sqrt{4+x}-\\sqrt{4-x}}{x}$ (given for $x\\ne 0$) continuous at the origin, the value assigned to $f(0)$ must be",
+    "options": [
+      "$\\frac{1}{2}$",
+      "$2$",
+      "$1$",
+      "$\\frac{1}{4}$"
+    ],
+    "answer": 0,
+    "explanation": "Rationalise: $f(x) = \\frac{2x}{x(\\sqrt{4+x}+\\sqrt{4-x})} = \\frac{2}{\\sqrt{4+x}+\\sqrt{4-x}}\\to\\frac{2}{4} = \\frac{1}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The function $f(x) = \\dfrac{1}{1-\\frac{1}{x}}$ is discontinuous at",
+    "options": [
+      "no real $x$",
+      "$x = 0$ only",
+      "$x = 1$ only",
+      "$x = 0$ and $x = 1$"
+    ],
+    "answer": 3,
+    "explanation": "$f$ is not defined at $x = 0$ (inner fraction) or at $x = 1$ (zero denominator). Simplifying to $\\frac{x}{x-1}$ hides the point $x = 0$, but $f$ is still undefined there."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Each function below is given the value $0$ at $x = 0$. Which one is continuous at $x = 0$?",
+    "options": [
+      "$\\cos\\frac{1}{x}$",
+      "$\\frac{1}{x}$",
+      "$\\sin\\frac{1}{x}$",
+      "$x\\sin\\frac{1}{x}$"
+    ],
+    "answer": 3,
+    "explanation": "$|x\\sin\\frac{1}{x}|\\le|x|\\to 0 = f(0)$. The other three have no limit at $0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "By the intermediate value theorem, the equation $x^3+x-1 = 0$ has a root in the interval",
+    "options": [
+      "$(2, 3)$",
+      "$(0, 1)$",
+      "$(1, 2)$",
+      "$(-1, 0)$"
+    ],
+    "answer": 1,
+    "explanation": "$f(0) = -1 < 0$ and $f(1) = 1 > 0$, so the continuous $f$ is zero somewhere in $(0, 1)$. It is increasing, so there is no root elsewhere."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Factorising the numerator first, $\\lim_{x\\to 0}\\frac{15^x-5^x-3^x+1}{x^2}$ equals",
+    "options": [
+      "$\\ln 3\\cdot\\ln 5$",
+      "$\\ln 8$",
+      "$(\\ln 15)^2$",
+      "$\\ln 15$"
+    ],
+    "answer": 0,
+    "explanation": "The numerator is $(5^x-1)(3^x-1)$, and $\\frac{5^x-1}{x}\\to\\ln 5$, $\\frac{3^x-1}{x}\\to\\ln 3$, so the limit is $\\ln 3\\cdot\\ln 5$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "When the angle $x$ is measured in degrees rather than radians, $\\lim_{x\\to 0}\\frac{\\tan 2x}{x}$ equals",
+    "options": [
+      "$\\frac{\\pi}{90}$",
+      "$\\frac{\\pi}{180}$",
+      "$\\frac{360}{\\pi}$",
+      "$2$"
+    ],
+    "answer": 0,
+    "explanation": "$2x^\\circ = \\frac{\\pi x}{90}$ radians, so $\\frac{\\tan(\\pi x/90)}{x}\\to\\frac{\\pi}{90}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "An odd numerator over an even denominator, each vanishing at zero: the value of $\\lim_{x\\to 0}\\frac{\\sin x-x\\cos x}{x^2}$ is",
+    "options": [
+      "$-\\frac{1}{3}$",
+      "It does not exist",
+      "$\\frac{1}{3}$",
+      "$0$"
+    ],
+    "answer": 3,
+    "explanation": "The numerator is $x-\\frac{x^3}{6}-x+\\frac{x^3}{2}+\\cdots = \\frac{x^3}{3}+\\cdots$, of order $x^3$ against $x^2$, so the limit is $0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Using $\\ln(1+u)\\approx u$ for small $u$, the value of $\\lim_{x\\to 0}\\frac{\\ln(\\cos 2x)}{x^2}$ is",
+    "options": [
+      "$-2$",
+      "$2$",
+      "$-4$",
+      "$-\\frac{1}{2}$"
+    ],
+    "answer": 0,
+    "explanation": "$\\ln\\cos 2x\\approx -(1-\\cos 2x)\\approx -\\frac{(2x)^2}{2} = -2x^2$, so the limit is $-2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Comparing the two one-sided limits at $0$, what can be said of $\\lim_{x\\to 0}\\frac{2^{1/x}}{1+2^{1/x}}$?",
+    "options": [
+      "It does not exist",
+      "It equals $1$",
+      "It equals $0$",
+      "It equals $\\frac{1}{2}$"
+    ],
+    "answer": 0,
+    "explanation": "As $x\\to 0^+$, $2^{1/x}\\to\\infty$ and the expression tends to $1$; as $x\\to 0^-$, $2^{1/x}\\to 0$ and it tends to $0$. The one-sided limits differ."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "At $x = 0$, the function $f(x) = \\frac{\\sin x}{|x|}$ ($x\\ne 0$) has",
+    "options": [
+      "a jump discontinuity",
+      "no discontinuity if $f(0) = 1$",
+      "a removable discontinuity",
+      "an infinite discontinuity"
+    ],
+    "answer": 0,
+    "explanation": "The right-hand limit is $\\lim\\frac{\\sin x}{x} = 1$ and the left-hand limit is $\\lim\\frac{\\sin x}{-x} = -1$. Both are finite but different, so the jump cannot be removed."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "By chaining two standard limits, $\\lim_{x\\to 0}\\frac{\\tan(\\sin 3x)}{2x}$ equals",
+    "options": [
+      "$3$",
+      "$0$",
+      "$\\frac{2}{3}$",
+      "$\\frac{3}{2}$"
+    ],
+    "answer": 3,
+    "explanation": "$\\frac{\\tan(\\sin 3x)}{\\sin 3x}\\cdot\\frac{\\sin 3x}{3x}\\cdot\\frac{3}{2}$; the first two factors tend to $1$, leaving $\\frac{3}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Exponential terms vanish rather than dominate as $x\\to -\\infty$, so $\\lim_{x\\to -\\infty}\\frac{4^x-7}{5^x+2}$ equals",
+    "options": [
+      "$\\frac{4}{5}$",
+      "$-\\frac{7}{2}$",
+      "$0$",
+      "$\\frac{7}{2}$"
+    ],
+    "answer": 1,
+    "explanation": "As $x\\to -\\infty$, $4^x\\to 0$ and $5^x\\to 0$, so the limit is $\\frac{0-7}{0+2} = -\\frac{7}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "By the binomial approximation $(1+u)^n\\approx 1+nu$, the value of $\\lim_{x\\to 0}\\frac{(1+x)^{1/4}-(1-x)^{1/4}}{x}$ is",
+    "options": [
+      "$\\frac{1}{4}$",
+      "$\\frac{1}{2}$",
+      "$1$",
+      "$0$"
+    ],
+    "answer": 1,
+    "explanation": "$(1\\pm x)^{1/4}\\approx 1\\pm\\frac{x}{4}$, so the numerator is about $\\frac{x}{2}$ and the limit is $\\frac{1}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Keeping only the $x^2$ terms of each cosine, $\\lim_{x\\to 0}\\frac{1-\\cos x\\cos 3x}{x^2}$ equals",
+    "options": [
+      "$5$",
+      "$3$",
+      "$\\frac{9}{2}$",
+      "$10$"
+    ],
+    "answer": 0,
+    "explanation": "$\\cos x\\cos 3x\\approx(1-\\frac{x^2}{2})(1-\\frac{9x^2}{2})\\approx 1-5x^2$, so the numerator is about $5x^2$ and the limit is $5$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Let $f(x) = \\lim_{n\\to\\infty}\\frac{x^{2n}-1}{x^{2n}+1}$. Then $f$ is discontinuous at",
+    "options": [
+      "no real $x$",
+      "$x = 1$ only",
+      "every integer",
+      "$x = 1$ and $x = -1$ only"
+    ],
+    "answer": 3,
+    "explanation": "$f(x) = -1$ for $|x|<1$, $f(x) = 1$ for $|x|>1$ and $f(\\pm 1) = 0$. It jumps at $x = \\pm 1$ and is constant elsewhere."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The function $f(x) = ax+3$ for $x\\le 1$ and $f(x) = x^3+2a$ for $x>1$ is continuous everywhere when $a$ equals",
+    "options": [
+      "$1$",
+      "$\\frac{4}{3}$",
+      "$-2$",
+      "$2$"
+    ],
+    "answer": 3,
+    "explanation": "Matching values at $x = 1$: $a + 3 = 1 + 2a$, so $a = 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Splitting into two difference quotients, if $f'(1) = 3$ then $\\lim_{h\\to 0}\\frac{f(1+4h)-f(1-2h)}{h}$ equals",
+    "options": [
+      "$3$",
+      "$18$",
+      "$6$",
+      "$12$"
+    ],
+    "answer": 1,
+    "explanation": "$4\\cdot\\frac{f(1+4h)-f(1)}{4h}+2\\cdot\\frac{f(1-2h)-f(1)}{-2h}\\to 4f'(1)+2f'(1) = 6\\times 3 = 18$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For $f(x) = |x|^3$, the value of $f'(-1)$ is",
+    "options": [
+      "$0$",
+      "It does not exist",
+      "$-3$",
+      "$3$"
+    ],
+    "answer": 2,
+    "explanation": "For $x<0$, $f(x) = (-x)^3 = -x^3$, so $f'(x) = -3x^2$ and $f'(-1) = -3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For $x>0$, the derivative of $\\tan^{-1}x+\\tan^{-1}\\frac{1}{x}$ is",
+    "options": [
+      "$\\frac{1}{1+x^2}$",
+      "$\\frac{2}{1+x^2}$",
+      "$\\frac{\\pi}{2}$",
+      "$0$"
+    ],
+    "answer": 3,
+    "explanation": "For $x>0$ the sum is the constant $\\frac{\\pi}{2}$, so its derivative is $0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Writing $x = \\sin\\theta$ shows that the branch matters. On $\\frac{1}{\\sqrt{2}}<x<1$, the derivative of $\\sin^{-1}\\left(2x\\sqrt{1-x^2}\\right)$ equals",
+    "options": [
+      "$-\\frac{2}{\\sqrt{1-x^2}}$",
+      "$\\frac{1}{\\sqrt{1-x^2}}$",
+      "$\\frac{2}{\\sqrt{1-x^2}}$",
+      "$-\\frac{1}{\\sqrt{1-x^2}}$"
+    ],
+    "answer": 0,
+    "explanation": "With $\\theta\\in(\\frac{\\pi}{4},\\frac{\\pi}{2})$, the function is $\\sin^{-1}(\\sin 2\\theta)$ with $2\\theta\\in(\\frac{\\pi}{2},\\pi)$, which equals $\\pi-2\\theta = \\pi-2\\sin^{-1}x$. Its derivative is $-\\frac{2}{\\sqrt{1-x^2}}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "On the branch $x>1$, where the usual substitution result changes sign, the derivative of $\\sin^{-1}\\left(\\frac{2x}{1+x^2}\\right)$ is",
+    "options": [
+      "$-\\frac{2}{1+x^2}$",
+      "$\\frac{2}{1+x^2}$",
+      "$-\\frac{1}{1+x^2}$",
+      "$\\frac{1}{1+x^2}$"
+    ],
+    "answer": 0,
+    "explanation": "With $x = \\tan\\theta$, $\\theta\\in(\\frac{\\pi}{4},\\frac{\\pi}{2})$, the function is $\\sin^{-1}(\\sin 2\\theta)$ with $2\\theta\\in(\\frac{\\pi}{2},\\pi)$, which equals $\\pi-2\\tan^{-1}x$. Its derivative is $-\\frac{2}{1+x^2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Writing it through natural logarithms, the derivative of $\\log_x 2$ (for $x>1$) is",
+    "options": [
+      "$\\frac{\\ln 2}{x(\\ln x)^2}$",
+      "$-\\frac{1}{x(\\ln x)^2}$",
+      "$-\\frac{\\ln 2}{x(\\ln x)^2}$",
+      "$\\frac{1}{x\\ln 2}$"
+    ],
+    "answer": 2,
+    "explanation": "$\\log_x 2 = \\frac{\\ln 2}{\\ln x}$, so its derivative is $-\\frac{\\ln 2}{(\\ln x)^2}\\cdot\\frac{1}{x}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Simplify before differentiating: for $0<x<\\pi$, the derivative of $e^{2\\ln(\\sin x)}$ is",
+    "options": [
+      "$\\cos^2x$",
+      "$\\sin 2x$",
+      "$2\\sin x$",
+      "$2\\cot x$"
+    ],
+    "answer": 1,
+    "explanation": "For $0<x<\\pi$, $e^{2\\ln\\sin x} = \\sin^2x$, whose derivative is $2\\sin x\\cos x = \\sin 2x$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Where it is defined, the derivative of $\\sec^2x-\\tan^2x$ is",
+    "options": [
+      "$2\\sec^2x\\tan x$",
+      "$4\\sec^2x\\tan x$",
+      "$0$",
+      "$2\\tan x$"
+    ],
+    "answer": 2,
+    "explanation": "$\\sec^2x - \\tan^2x = 1$ wherever both are defined, so the derivative is $0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Noticing that $x^2-y^2$ stays constant, if $x = e^t+e^{-t}$ and $y = e^t-e^{-t}$ then $\\frac{dy}{dx}$ equals",
+    "options": [
+      "$\\frac{y}{x}$",
+      "$\\frac{x}{y}$",
+      "$1$",
+      "$-\\frac{x}{y}$"
+    ],
+    "answer": 1,
+    "explanation": "$\\frac{dy}{dt} = e^t+e^{-t} = x$ and $\\frac{dx}{dt} = e^t-e^{-t} = y$, so $\\frac{dy}{dx} = \\frac{x}{y}$; equally, $x^2-y^2 = 4$ gives $2x-2yy' = 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The slope of the tangent to the curve $x^3+y^3 = 3xy$ at the point $\\left(\\frac{3}{2},\\frac{3}{2}\\right)$ is",
+    "options": [
+      "undefined",
+      "$0$",
+      "$-1$",
+      "$1$"
+    ],
+    "answer": 2,
+    "explanation": "Differentiating, $x^2+y^2y' = y+xy'$, so $y' = \\frac{y-x^2}{y^2-x}$. At $(\\frac{3}{2},\\frac{3}{2})$ this is $\\frac{-3/4}{3/4} = -1$, as the symmetry of the curve in $y = x$ suggests."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The 20th derivative of $x^{19}+5x^{20}$ is",
+    "options": [
+      "$0$",
+      "$5\\cdot 20!$",
+      "$19!+5\\cdot 20!$",
+      "$20!$"
+    ],
+    "answer": 1,
+    "explanation": "A polynomial of degree $19$ has zero 20th derivative, and the 20th derivative of $x^{20}$ is $20!$, giving $5\\cdot 20!$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The 102nd derivative of $\\cos 2x$ is",
+    "options": [
+      "$2^{102}\\cos 2x$",
+      "$2^{102}\\sin 2x$",
+      "$-2^{102}\\sin 2x$",
+      "$-2^{102}\\cos 2x$"
+    ],
+    "answer": 3,
+    "explanation": "Each derivative multiplies by $2$ and adds $\\frac{\\pi}{2}$ to the angle: $2^{102}\\cos(2x+51\\pi) = -2^{102}\\cos 2x$, since $102 = 4\\cdot 25 + 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Only one term of the product rule survives: if $f(x) = (x-2)(x-3)(x-4)\\cdots(x-8)$, then $f'(2)$ equals",
+    "options": [
+      "$-720$",
+      "$5040$",
+      "$720$",
+      "$0$"
+    ],
+    "answer": 2,
+    "explanation": "Every term except the one that drops $(x-2)$ vanishes at $x = 2$, so $f'(2) = (2-3)(2-4)\\cdots(2-8) = (-1)^6\\,6! = 720$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "By logarithmic differentiation, for $f(x) = (x+2)(x+3)(x+6)$ the ratio $\\frac{f'(0)}{f(0)}$ is",
+    "options": [
+      "$3$",
+      "$1$",
+      "$\\frac{1}{36}$",
+      "$11$"
+    ],
+    "answer": 1,
+    "explanation": "$\\frac{f'}{f} = \\frac{1}{x+2}+\\frac{1}{x+3}+\\frac{1}{x+6}$, which at $0$ is $\\frac{1}{2}+\\frac{1}{3}+\\frac{1}{6} = 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Consider $f(x) = x^2\\cos\\frac{1}{x}$ for $x\\ne 0$ with $f(0) = 0$. Testing the derivative from first principles at zero, and by the rules away from zero, shows that",
+    "options": [
+      "$f'(0)$ does not exist",
+      "$f'(0) = 0$, but $f'(x)$ has no limit as $x\\to 0$",
+      "$f$ is discontinuous at $0$",
+      "$f'(x)\\to 0$ as $x\\to 0$"
+    ],
+    "answer": 1,
+    "explanation": "$f'(0) = \\lim_{h\\to 0}h\\cos\\frac{1}{h} = 0$. For $x\\ne 0$, $f'(x) = 2x\\cos\\frac{1}{x}+\\sin\\frac{1}{x}$, which oscillates near $0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For $f(x) = |\\sin x|$, the right-hand derivative at $x = \\pi$ is",
+    "options": [
+      "It does not exist",
+      "$-1$",
+      "$1$",
+      "$0$"
+    ],
+    "answer": 2,
+    "explanation": "Just to the right of $\\pi$, $\\sin x<0$, so $f(x) = -\\sin x$ and $f'(x) = -\\cos x\\to -\\cos\\pi = 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Cubed absolute values have no corners. The number of points where $f(x) = |x-1|^3+|x-2|+|x-5|$ is not differentiable is",
+    "options": [
+      "$2$",
+      "$0$",
+      "$3$",
+      "$1$"
+    ],
+    "answer": 0,
+    "explanation": "$|x-1|^3$ has both one-sided derivatives $0$ at $x = 1$, so it is smooth; the corners are at $x = 2$ and $x = 5$ only."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The function $f(x) = \\max(x, x^2)$ fails to be differentiable at",
+    "options": [
+      "$x = 0$ only",
+      "$x = 0$ and $x = 1$",
+      "$x = 1$ only",
+      "no real $x$"
+    ],
+    "answer": 1,
+    "explanation": "The graphs of $x$ and $x^2$ cross at $x = 0$ and $x = 1$ with different slopes ($1$ vs $0$ and $1$ vs $2$), so the maximum has corners at both."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Only the value of $f'$ at $g(0)$ is needed: if $g(0) = -2$, $g'(0) = 3$ and $f'(-2) = 6$, then the derivative of $f(g(x))$ at $x = 0$ equals",
+    "options": [
+      "$9$",
+      "$-6$",
+      "$2$",
+      "$18$"
+    ],
+    "answer": 3,
+    "explanation": "By the chain rule, $(f\\circ g)'(0) = f'(g(0))\\,g'(0) = f'(-2)\\times 3 = 18$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Let $g$ be the inverse of $f(x) = x^3+2x+1$. Then $g'(4)$ equals",
+    "options": [
+      "$5$",
+      "$\\frac{1}{5}$",
+      "$\\frac{1}{50}$",
+      "$50$"
+    ],
+    "answer": 1,
+    "explanation": "$f(1) = 4$, so $g'(4) = \\frac{1}{f'(1)} = \\frac{1}{3+2} = \\frac{1}{5}$. Using $f'(4) = 50$ is the usual slip."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Since $\\cos 2x = 1-2\\sin^2x$, the derivative of $\\cos 2x$ with respect to $\\sin^2x$ is",
+    "options": [
+      "$-2\\cos 2x$",
+      "$-2$",
+      "$2$",
+      "$-1$"
+    ],
+    "answer": 1,
+    "explanation": "As a function of $u = \\sin^2x$, $\\cos 2x = 1-2u$, whose derivative is $-2$. (Check: $\\frac{-2\\sin 2x}{\\sin 2x} = -2$.)"
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Recognising a tangent of a sum, on $-\\frac{\\pi}{2}<x<\\frac{\\pi}{4}$ the derivative of $\\tan^{-1}\\left(\\frac{1+\\tan x}{1-\\tan x}\\right)$ is",
+    "options": [
+      "$0$",
+      "$2$",
+      "$-1$",
+      "$1$"
+    ],
+    "answer": 3,
+    "explanation": "$\\frac{1+\\tan x}{1-\\tan x} = \\tan(\\frac{\\pi}{4}+x)$ and $\\frac{\\pi}{4}+x\\in(-\\frac{\\pi}{4},\\frac{\\pi}{2})$, so the function is $\\frac{\\pi}{4}+x$ there."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "If $y = e^{x+e^{x+e^{x+\\cdots}}}$ (continued for ever), then $\\frac{dy}{dx}$ equals",
+    "options": [
+      "$\\frac{y^2}{1-y}$",
+      "$\\frac{1}{1-y}$",
+      "$\\frac{y}{1+y}$",
+      "$\\frac{y}{1-y}$"
+    ],
+    "answer": 3,
+    "explanation": "The pattern gives $y = e^{x+y}$, so $y' = e^{x+y}(1+y') = y(1+y')$, hence $y' = \\frac{y}{1-y}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Dividing $\\frac{d^2y}{dt^2}$ by $\\frac{d^2x}{dt^2}$ is a common error. For $x = t^3$ and $y = t^2$, the correct $\\frac{d^2y}{dx^2}$ is",
+    "options": [
+      "$\\frac{1}{3t}$",
+      "$-\\frac{2}{9t^4}$",
+      "$-\\frac{2}{3t^2}$",
+      "$\\frac{2}{9t^4}$"
+    ],
+    "answer": 1,
+    "explanation": "$\\frac{dy}{dx} = \\frac{2t}{3t^2} = \\frac{2}{3t}$. Then $\\frac{d^2y}{dx^2} = \\frac{d}{dt}(\\frac{2}{3t})\\div 3t^2 = -\\frac{2}{3t^2}\\cdot\\frac{1}{3t^2} = -\\frac{2}{9t^4}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The graph of a differentiable function is symmetric about the point $(0, 3)$, and its tangent at $x = 2$ has slope $-3$. The slope of its tangent at $x = -2$ is",
+    "options": [
+      "$-3$",
+      "$6$",
+      "$0$",
+      "$3$"
+    ],
+    "answer": 0,
+    "explanation": "Symmetry about $(0, 3)$ means $f(x)+f(-x) = 6$. Differentiating gives $f'(x)-f'(-x) = 0$, so the slope at $-2$ equals that at $2$: $-3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A differentiable function satisfies $f(x)-f(-x) = 4x$ for every real $x$, and $f'(1) = 5$. Then $f'(-1)$ equals",
+    "options": [
+      "$-1$",
+      "$-5$",
+      "$1$",
+      "$5$"
+    ],
+    "answer": 0,
+    "explanation": "Differentiating gives $f'(x)+f'(-x) = 4$, so $f'(-1) = 4-5 = -1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "If $f(2) = 3$ and $f'(2) = 1$, then $\\lim_{x\\to 2}\\frac{x f(2)-2f(x)}{x-2}$ equals",
+    "options": [
+      "$3$",
+      "$5$",
+      "$1$",
+      "$-1$"
+    ],
+    "answer": 2,
+    "explanation": "Write the numerator as $(x-2)f(2) - 2(f(x)-f(2))$; the limit is $f(2) - 2f'(2) = 3 - 2 = 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A differentiable $f$ is additive, $f(x+y) = f(x)+f(y)$ for all real $x, y$, and $f'(0) = 4$. Then $f'(7)$ equals",
+    "options": [
+      "$11$",
+      "$0$",
+      "$4$",
+      "$28$"
+    ],
+    "answer": 2,
+    "explanation": "$f'(x) = \\lim_{h\\to 0}\\frac{f(x+h)-f(x)}{h} = \\lim_{h\\to 0}\\frac{f(h)}{h} = f'(0)$ (since $f(0) = 0$), so $f'$ is the constant $4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For $x<0$, the derivative of $\\sqrt{x^2}$ is",
+    "options": [
+      "$-1$",
+      "$0$",
+      "$2x$",
+      "$1$"
+    ],
+    "answer": 0,
+    "explanation": "$\\sqrt{x^2} = |x| = -x$ for $x<0$, so the derivative is $-1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Let $g$ be continuous at $0$ with $g(0) = 5$, but not differentiable at $0$. For $f(x) = x\\,g(x)$, the value of $f'(0)$ is",
+    "options": [
+      "It does not exist",
+      "$10$",
+      "$5$",
+      "$0$"
+    ],
+    "answer": 2,
+    "explanation": "The product rule needs $g'(0)$, so use the definition: $f'(0) = \\lim_{h\\to 0}\\frac{h\\,g(h)-0}{h} = \\lim_{h\\to 0}g(h) = 5$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The hypothesis of Rolle's theorem that fails for $f(x) = 1-x^{2/3}$ on $[-1, 1]$ is",
+    "options": [
+      "none, since $c = 0$ works",
+      "equal values at the end points",
+      "continuity on $[-1, 1]$",
+      "differentiability at $x = 0$"
+    ],
+    "answer": 3,
+    "explanation": "$f(-1) = f(1) = 0$ and $f$ is continuous, but $f'(x) = -\\frac{2}{3}x^{-1/3}$ does not exist at $x = 0$ (a cusp)."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The point promised by Rolle's theorem for the even function $\\cos 2x$, taken between $x = -\\frac{\\pi}{4}$ and $x = \\frac{\\pi}{4}$, is",
+    "options": [
+      "$-\\frac{\\pi}{8}$",
+      "$0$",
+      "$\\frac{\\pi}{8}$",
+      "$\\frac{\\pi}{4}$"
+    ],
+    "answer": 1,
+    "explanation": "$f(\\pm\\frac{\\pi}{4}) = 0$, and $f'(c) = -2\\sin 2c = 0$ inside the interval only at $c = 0$, the midpoint of this even function."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For $f(x) = 3x^2-5x+1$ on $[1, 7]$, the value of $c$ in Lagrange's mean value theorem is",
+    "options": [
+      "$\\frac{7}{2}$",
+      "$5$",
+      "$3$",
+      "$4$"
+    ],
+    "answer": 3,
+    "explanation": "For any quadratic, $c$ is the midpoint: $f'(c) = 6c-5$ must equal $\\frac{f(7)-f(1)}{6} = \\frac{113-(-1)}{6} = 19$, so $c = 4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The midpoint guess fails for non-quadratic functions: Lagrange's $c$ for $f(x) = \\sqrt{x}$ on $[4, 16]$ is",
+    "options": [
+      "$3$",
+      "$10$",
+      "$12$",
+      "$9$"
+    ],
+    "answer": 3,
+    "explanation": "$\\frac{f(16)-f(4)}{12} = \\frac{1}{6} = \\frac{1}{2\\sqrt{c}}$, so $\\sqrt{c} = 3$ and $c = 9$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For $f(x) = e^x$ on $[0, 1]$, the value of $c$ in Lagrange's mean value theorem is",
+    "options": [
+      "$\\ln 2$",
+      "$\\ln(e-1)$",
+      "$\\frac{1}{2}$",
+      "$e-1$"
+    ],
+    "answer": 1,
+    "explanation": "$e^c = \\frac{e-1}{1-0}$, so $c = \\ln(e-1)\\approx 0.54$, which lies in $(0, 1)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which function satisfies the hypotheses of Lagrange's mean value theorem on $[-1, 1]$?",
+    "options": [
+      "$x|x|$",
+      "$x^{2/3}$",
+      "$|x|$",
+      "$x^{1/3}$"
+    ],
+    "answer": 0,
+    "explanation": "$x|x|$ is continuous and differentiable everywhere (its derivative is $2|x|$). The others are not differentiable at $x = 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Writing it as a single sine wave, the greatest value of $5\\sin x+12\\cos x-4$ is",
+    "options": [
+      "$9$",
+      "$1$",
+      "$13$",
+      "$17$"
+    ],
+    "answer": 0,
+    "explanation": "$5\\sin x+12\\cos x$ ranges over $[-13, 13]$ since $\\sqrt{25+144} = 13$, so the greatest value is $13-4 = 9$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The local maximum value of $f(x) = x+\\frac{1}{x}$ is",
+    "options": [
+      "$-2$",
+      "$2$",
+      "$0$",
+      "It has no local maximum"
+    ],
+    "answer": 0,
+    "explanation": "$f'(x) = 1-\\frac{1}{x^2} = 0$ at $x = \\pm 1$, and $f''(-1) = -2<0$, so $x = -1$ gives a local maximum $-2$, smaller than the local minimum $2$ at $x = 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "At $x = 2$, where its derivative vanishes, the function $f(x) = (x-2)^5+1$ has",
+    "options": [
+      "a stationary point that is neither a maximum nor a minimum",
+      "a local minimum",
+      "a local maximum",
+      "a point where it is not differentiable"
+    ],
+    "answer": 0,
+    "explanation": "$f'(x) = 5(x-2)^4\\ge 0$ does not change sign at $x = 2$, so $f$ keeps increasing: it is a stationary point of inflection."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The maximum value of $f(x) = xe^{-x}$ for $x\\ge 0$ is",
+    "options": [
+      "$0$",
+      "$e$",
+      "$1$",
+      "$\\frac{1}{e}$"
+    ],
+    "answer": 3,
+    "explanation": "$f'(x) = e^{-x}(1-x) = 0$ at $x = 1$, where $f$ changes from increasing to decreasing; $f(1) = \\frac{1}{e}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "On the positive reals, the least value of $x\\ln x$ is",
+    "options": [
+      "$\\frac{1}{e}$",
+      "$0$",
+      "$-e$",
+      "$-\\frac{1}{e}$"
+    ],
+    "answer": 3,
+    "explanation": "$\\frac{d}{dx}(x\\ln x) = \\ln x+1 = 0$ at $x = \\frac{1}{e}$, where the derivative changes from negative to positive; the value is $-\\frac{1}{e}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Although its derivative vanishes at some points, $f(x) = 2x+\\sin 2x$ is",
+    "options": [
+      "increasing on the whole real line",
+      "neither increasing nor decreasing",
+      "increasing only on $(0, \\frac{\\pi}{2})$",
+      "decreasing on the whole real line"
+    ],
+    "answer": 0,
+    "explanation": "$f'(x) = 2+2\\cos 2x\\ge 0$, zero only at the isolated points $x = \\frac{\\pi}{2}+k\\pi$, so $f$ is increasing everywhere."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Including the boundary case, $f(x) = x^3+3x^2+kx-1$ increases on all of $\\mathbb{R}$ exactly when",
+    "options": [
+      "$k\\ge 3$",
+      "$k>3$",
+      "$k\\ge 0$",
+      "$k\\le 3$"
+    ],
+    "answer": 0,
+    "explanation": "$f'(x) = 3x^2+6x+k\\ge 0$ for all $x$ needs discriminant $36-12k\\le 0$, so $k\\ge 3$. At $k = 3$, $f' = 3(x+1)^2$ vanishes at one point only, so $f$ still increases."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The angle at which the curves $y = x^2$ and $x = y^2$ cut each other at the origin is",
+    "options": [
+      "$\\frac{\\pi}{4}$",
+      "$\\frac{\\pi}{2}$",
+      "$0$",
+      "$\\tan^{-1}\\frac{3}{4}$"
+    ],
+    "answer": 1,
+    "explanation": "At the origin $y = x^2$ has tangent $y = 0$ and $x = y^2$ has tangent $x = 0$; the axes meet at right angles. ($\\tan^{-1}\\frac{3}{4}$ is the angle at $(1, 1)$.)"
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The radius of a sphere increases at a steady rate. At the instant the volume and the surface area increase at numerically equal rates, the radius is",
+    "options": [
+      "$\\frac{1}{2}$",
+      "$1$",
+      "$2$",
+      "$3$"
+    ],
+    "answer": 2,
+    "explanation": "$\\frac{dV}{dt} = 4\\pi r^2\\frac{dr}{dt}$ and $\\frac{dS}{dt} = 8\\pi r\\frac{dr}{dt}$. Equal rates give $4\\pi r^2 = 8\\pi r$, so $r = 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Sand falls onto a conical pile whose height always equals its base radius. When the height is 3 m the volume grows at $18\\pi$ cubic metres per minute. The height then rises at",
+    "options": [
+      "$\\frac{2}{3}$ m per minute",
+      "2 m per minute",
+      "$\\frac{1}{2}$ m per minute",
+      "6 m per minute"
+    ],
+    "answer": 1,
+    "explanation": "$V = \\frac{1}{3}\\pi h^3$, so $\\frac{dV}{dt} = \\pi h^2\\frac{dh}{dt}$: $18\\pi = 9\\pi\\frac{dh}{dt}$, giving $2$ m per minute."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Among all rectangles whose diagonal is 8 cm long, the greatest possible area is",
+    "options": [
+      "$32\\ \\mathrm{cm^2}$",
+      "$16\\ \\mathrm{cm^2}$",
+      "$64\\ \\mathrm{cm^2}$",
+      "$16\\sqrt{2}\\ \\mathrm{cm^2}$"
+    ],
+    "answer": 0,
+    "explanation": "With sides $8\\cos\\theta$ and $8\\sin\\theta$ the area is $32\\sin 2\\theta$, largest at $\\theta = \\frac{\\pi}{4}$ (a square of side $4\\sqrt{2}$): $32$ cm$^2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "If $x$ and $y$ are positive numbers with $x+y = 12$, the greatest value of $x^2y$ is",
+    "options": [
+      "$288$",
+      "$216$",
+      "$256$",
+      "$128$"
+    ],
+    "answer": 2,
+    "explanation": "$f(x) = x^2(12-x)$, $f'(x) = 24x-3x^2 = 0$ at $x = 8$, giving $64\\times 4 = 256$. The equal split $6, 6$ (giving $216$) is optimal only for $xy$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Estimated by differentials, the increase in the volume of a cube whose edge grows from 10 cm to 10.1 cm is about",
+    "options": [
+      "$300\\ \\mathrm{cm^3}$",
+      "$0.3\\ \\mathrm{cm^3}$",
+      "$3\\ \\mathrm{cm^3}$",
+      "$30\\ \\mathrm{cm^3}$"
+    ],
+    "answer": 3,
+    "explanation": "$dV = 3a^2\\,da = 3\\times 100\\times 0.1 = 30$ cm$^3$ (the exact increase is $30.301$ cm$^3$)."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For $f(x) = x^4$, which statement about $x = 0$ is correct?",
+    "options": [
+      "It is a local minimum, although $f''(0) = 0$",
+      "It is a local maximum",
+      "It is a point of inflection",
+      "It is not an extremum, because $f''(0) = 0$"
+    ],
+    "answer": 0,
+    "explanation": "The second derivative test is inconclusive when $f''(0) = 0$. Since $f'(x) = 4x^3$ changes from negative to positive at $0$ (and $x^4\\ge 0$), it is a local minimum."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Where the concavity of $y = x^3+3x^2-2$ changes, the curve passes through",
+    "options": [
+      "$(0, -2)$",
+      "$(1, 2)$",
+      "$(-2, 2)$",
+      "$(-1, 0)$"
+    ],
+    "answer": 3,
+    "explanation": "$y'' = 6x+6$ changes sign at $x = -1$, where $y = -1+3-2 = 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The sum of the local maximum value and the local minimum value of $f(x) = x^3-3x^2-9x+4$ is",
+    "options": [
+      "$14$",
+      "$-14$",
+      "$-7$",
+      "$32$"
+    ],
+    "answer": 1,
+    "explanation": "A cubic is symmetric about its inflection point, here $x = 1$ with $f(1) = -7$, so the two values add to $2(-7) = -14$. Check: $f(-1) = 9$, $f(3) = -23$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Since its left side is strictly increasing, the equation $x^7+2x^3+x-5 = 0$ has how many real roots?",
+    "options": [
+      "$3$",
+      "$1$",
+      "$7$",
+      "$0$"
+    ],
+    "answer": 1,
+    "explanation": "$f'(x) = 7x^6+6x^2+1>0$, so $f$ is strictly increasing; it goes from $-\\infty$ to $\\infty$ and so crosses zero exactly once."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The number of critical points of $f(x) = x^{2/3}(x-5)$ is",
+    "options": [
+      "$3$",
+      "$0$",
+      "$2$",
+      "$1$"
+    ],
+    "answer": 2,
+    "explanation": "$f'(x) = \\frac{5}{3}x^{2/3}-\\frac{10}{3}x^{-1/3} = \\frac{5(x-2)}{3x^{1/3}}$. It is zero at $x = 2$ and undefined at $x = 0$, where $f$ is defined, so both are critical points."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The absolute maximum of $f(x) = x^3-3x$ on $[0, 3]$ is",
+    "options": [
+      "$18$",
+      "$0$",
+      "$2$",
+      "$-2$"
+    ],
+    "answer": 0,
+    "explanation": "The only critical point inside is $x = 1$ ($f = -2$); $x = -1$ lies outside. At the ends $f(0) = 0$ and $f(3) = 18$, so the maximum is $18$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The line $y = 3x+k$ touches the curve $y = x^2+5x$ when $k$ equals",
+    "options": [
+      "$-1$",
+      "$1$",
+      "$0$",
+      "$-2$"
+    ],
+    "answer": 0,
+    "explanation": "Tangency needs slope $2x+5 = 3$, so $x = -1$ and $y = 1-5 = -4$; then $-4 = -3+k$ gives $k = -1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A particle moves so that $s = t^3-6t^2+9t$. Its least velocity is",
+    "options": [
+      "$-12$",
+      "$0$",
+      "$-3$",
+      "$3$"
+    ],
+    "answer": 2,
+    "explanation": "$v = 3t^2-12t+9$ has its minimum where $a = 6t-12 = 0$, at $t = 2$: $v = 12-24+9 = -3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The rate of change of the area of an equilateral triangle with respect to its side, when the side is $4$, is",
+    "options": [
+      "$8\\sqrt{3}$",
+      "$4\\sqrt{3}$",
+      "$\\sqrt{3}$",
+      "$2\\sqrt{3}$"
+    ],
+    "answer": 3,
+    "explanation": "$A = \\frac{\\sqrt{3}}{4}a^2$, so $\\frac{dA}{da} = \\frac{\\sqrt{3}}{2}a = 2\\sqrt{3}$ at $a = 4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The nearest point is not the vertex: the least distance between the point $(0, 5)$ and the curve $y = x^2$ is",
+    "options": [
+      "$\\frac{\\sqrt{19}}{2}$",
+      "$\\frac{3}{\\sqrt{2}}$",
+      "$\\sqrt{5}$",
+      "$5$"
+    ],
+    "answer": 0,
+    "explanation": "$d^2 = x^2+(x^2-5)^2 = u+(u-5)^2$ with $u = x^2$; its derivative $2u-9 = 0$ gives $u = \\frac{9}{2}$ and $d^2 = \\frac{9}{2}+\\frac{1}{4} = \\frac{19}{4}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The slope of the line through the origin that touches the curve $y = e^x$ is",
+    "options": [
+      "$\\frac{1}{e}$",
+      "$e$",
+      "$e^2$",
+      "$1$"
+    ],
+    "answer": 1,
+    "explanation": "The tangent at $(a, e^a)$ is $y-e^a = e^a(x-a)$; passing through the origin needs $a = 1$, so the slope is $e^1 = e$."
+  }
+]

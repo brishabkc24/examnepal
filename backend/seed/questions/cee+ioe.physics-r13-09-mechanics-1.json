@@ -1,0 +1,1442 @@
+[
+  {
+    "subject": "physics",
+    "topic": "Units and Measurement",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A wooden rod measures 30 in some unit of length. If a new unit of length, half as long as the old one, is used instead, the numerical measure of the same rod becomes",
+    "options": [
+      "120",
+      "15",
+      "60",
+      "30"
+    ],
+    "answer": 2,
+    "explanation": "The numerical value times the unit stays the same, $n_1u_1 = n_2u_2$, so halving the unit doubles the number: $30 \\times 2 = 60$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Units and Measurement",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The floor of a room has an area whose numerical value is 48 in a certain system. If the unit of length of that system is doubled, the numerical value of the same area becomes",
+    "options": [
+      "6",
+      "12",
+      "96",
+      "24"
+    ],
+    "answer": 1,
+    "explanation": "Area has dimensions $\\mathrm{L^2}$, so the unit of area becomes $2^2 = 4$ times larger and the number becomes $\\frac{48}{4} = 12$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Units and Measurement",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The density of a liquid has numerical value 8 in a certain system. If the unit of mass and the unit of length of the system are both doubled, the numerical value of the same density becomes",
+    "options": [
+      "32",
+      "16",
+      "8",
+      "2"
+    ],
+    "answer": 0,
+    "explanation": "$n_2 = n_1\\frac{M_1}{M_2}\\left(\\frac{L_2}{L_1}\\right)^3 = 8 \\times \\frac{1}{2} \\times 2^3 = 32$, because density is $\\mathrm{ML^{-3}}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Units and Measurement",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A force has numerical value 10 in SI units. In a new system the units of mass, length and time are each twice the SI units. The numerical value of the same force in the new system is",
+    "options": [
+      "5",
+      "40",
+      "10",
+      "2.5"
+    ],
+    "answer": 2,
+    "explanation": "Force is $\\mathrm{MLT^{-2}}$, so $n_2 = 10 \\times \\frac{1}{2} \\times \\frac{1}{2} \\times 2^2 = 10$: the changes cancel and the number stays the same."
+  },
+  {
+    "subject": "physics",
+    "topic": "Units and Measurement",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The radius of a ball bearing is measured with a 0.5% error, which gives a 1.5% error in its volume. If a better instrument halves the percentage error in the radius, the percentage error in the volume becomes",
+    "options": [
+      "1.5%",
+      "0.25%",
+      "0.1875%",
+      "0.75%"
+    ],
+    "answer": 3,
+    "explanation": "$V \\propto r^3$, so the percentage error in $V$ is three times that in $r$: $3 \\times 0.25\\% = 0.75\\%$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Units and Measurement",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A quantity is calculated as $Q = \\frac{a^3}{b^2}$. With 1% error in $a$ and 2% error in $b$, the maximum error in $Q$ is 7%. If the error in $b$ alone is halved, the maximum percentage error in $Q$ becomes",
+    "options": [
+      "5%",
+      "6%",
+      "3.5%",
+      "7%"
+    ],
+    "answer": 0,
+    "explanation": "Maximum error $= 3(1\\%) + 2(1\\%) = 5\\%$, since the error in $b$ counts twice and falls from 4% to 2%."
+  },
+  {
+    "subject": "physics",
+    "topic": "Units and Measurement",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A vernier caliper has main-scale divisions of 1 mm, and 10 vernier divisions match 9 main-scale divisions, giving a least count of 0.1 mm. If the vernier is replaced by one in which 20 divisions match 19 main-scale divisions, the least count becomes",
+    "options": [
+      "0.1 mm",
+      "0.05 mm",
+      "0.2 mm",
+      "0.025 mm"
+    ],
+    "answer": 1,
+    "explanation": "Least count $= \\frac{1\\ \\text{mm}}{20} = 0.05$ mm; doubling the number of vernier divisions halves the least count."
+  },
+  {
+    "subject": "physics",
+    "topic": "Units and Measurement",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A screw gauge has a pitch of 0.5 mm and 50 divisions on its circular scale. If the pitch is doubled to 1 mm and the circular scale is given 100 divisions, the least count",
+    "options": [
+      "becomes 0.02 mm",
+      "stays 0.01 mm",
+      "becomes 0.04 mm",
+      "becomes 0.005 mm"
+    ],
+    "answer": 1,
+    "explanation": "Least count $= \\frac{\\text{pitch}}{\\text{divisions}}$: $\\frac{0.5}{50} = 0.01$ mm and $\\frac{1}{100} = 0.01$ mm, so it is unchanged."
+  },
+  {
+    "subject": "physics",
+    "topic": "Units and Measurement",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The frequency of small oscillations of a liquid drop depends only on the surface tension $S$, the density $\\rho$ and the radius $r$ of the drop. If a drop of the same liquid has twice the radius, its frequency becomes",
+    "options": [
+      "$\\frac{1}{2}$ times",
+      "$\\frac{1}{2\\sqrt{2}}$ times",
+      "$\\frac{1}{\\sqrt{2}}$ times",
+      "$\\frac{1}{4}$ times"
+    ],
+    "answer": 1,
+    "explanation": "Dimensional analysis gives $f \\propto \\sqrt{\\frac{S}{\\rho r^3}}$, so $f \\propto r^{-3/2}$ and doubling $r$ multiplies $f$ by $2^{-3/2} = \\frac{1}{2\\sqrt{2}}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Units and Measurement",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The speed of waves on deep water depends only on the wavelength $\\lambda$ and the acceleration due to gravity $g$. If the wavelength is made four times as large, the wave speed becomes",
+    "options": [
+      "2 times",
+      "4 times",
+      "16 times",
+      "$\\sqrt{2}$ times"
+    ],
+    "answer": 0,
+    "explanation": "Matching dimensions gives $v \\propto \\sqrt{g\\lambda}$, so four times the wavelength gives $\\sqrt{4} = 2$ times the speed."
+  },
+  {
+    "subject": "physics",
+    "topic": "Units and Measurement",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A kinetic energy is 80 in SI units. A new system keeps the kilogram and the second but uses a unit of length twice the metre. The numerical value of the same energy in the new system is",
+    "options": [
+      "20",
+      "40",
+      "160",
+      "320"
+    ],
+    "answer": 0,
+    "explanation": "Energy is $\\mathrm{ML^2T^{-2}}$, so the new energy unit is $2^2 = 4$ times larger and the number is $\\frac{80}{4} = 20$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Units and Measurement",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A cyclist moves at 10 m/s. If the unit of time is changed from the second to a new unit equal to half a second, keeping the metre, the numerical value of her speed becomes",
+    "options": [
+      "2.5",
+      "5",
+      "20",
+      "10"
+    ],
+    "answer": 1,
+    "explanation": "In half a second she covers 5 m, so her speed is 5 metres per new time unit; a smaller time unit gives a smaller number for speed."
+  },
+  {
+    "subject": "physics",
+    "topic": "Units and Measurement",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "An acceleration has numerical value 12 in SI units. In a new system the unit of length is three times the metre and the unit of time is half a second. The numerical value of the same acceleration in the new system is",
+    "options": [
+      "16",
+      "1",
+      "144",
+      "2"
+    ],
+    "answer": 1,
+    "explanation": "Acceleration is $\\mathrm{LT^{-2}}$, so $n_2 = 12 \\times \\frac{1}{3} \\times \\left(\\frac{1}{2}\\right)^2 = 1$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Units and Measurement",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A metre rule with an absolute error of 0.01 m is used to measure a length of 2.00 m, giving a 0.5% error. If the same rule, with the same absolute error, is used to measure a length of 4.00 m, the percentage error becomes",
+    "options": [
+      "1%",
+      "0.25%",
+      "0.5%",
+      "0.125%"
+    ],
+    "answer": 1,
+    "explanation": "Percentage error $= \\frac{0.01}{4.00} \\times 100\\% = 0.25\\%$; doubling the length with the same absolute error halves the percentage error."
+  },
+  {
+    "subject": "physics",
+    "topic": "Units and Measurement",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Dimensional analysis shows that the time for a body dropped from rest to fall a height $h$ depends only on $h$ and $g$. If the same drop is made on a planet where $g$ is half its value on Earth, the time of fall becomes",
+    "options": [
+      "$\\frac{1}{2}$ times",
+      "2 times",
+      "$\\sqrt{2}$ times",
+      "$\\frac{1}{\\sqrt{2}}$ times"
+    ],
+    "answer": 2,
+    "explanation": "The only combination with dimension of time is $t \\propto \\sqrt{\\frac{h}{g}}$, so halving $g$ multiplies $t$ by $\\sqrt{2}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Forces of 6 N and 8 N act at right angles on a body, giving a resultant of 10 N. If the 8 N force is reversed in direction, the magnitude of the resultant becomes",
+    "options": [
+      "10 N",
+      "2 N",
+      "6 N",
+      "14 N"
+    ],
+    "answer": 0,
+    "explanation": "The forces are still at right angles, so the resultant is still $\\sqrt{6^2 + 8^2} = 10$ N; only its direction changes."
+  },
+  {
+    "subject": "physics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two forces, each of magnitude $P$, act at 120° to each other and their resultant is $P$. If the angle between them is halved, the magnitude of the resultant becomes",
+    "options": [
+      "$\\frac{P}{2}$",
+      "$\\sqrt{2}P$",
+      "$2P$",
+      "$\\sqrt{3}P$"
+    ],
+    "answer": 3,
+    "explanation": "$R = 2P\\cos\\frac{\\theta}{2}$; at 60° this is $2P\\cos 30^\\circ = \\sqrt{3}P$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A vector of fixed magnitude $A$ is turned through 60°, and the magnitude of the change in the vector is $A$. If it is turned through 120° instead, the magnitude of the change becomes",
+    "options": [
+      "$\\sqrt{3}A$",
+      "$4A$",
+      "$\\sqrt{2}A$",
+      "$2A$"
+    ],
+    "answer": 0,
+    "explanation": "$|\\Delta\\vec{A}| = 2A\\sin\\frac{\\theta}{2}$; for 120° this is $2A\\sin 60^\\circ = \\sqrt{3}A$, so doubling the angle does not double the change."
+  },
+  {
+    "subject": "physics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The component of a force along a straight track is 10 N when the force makes 60° with the track. If the same force is turned to act along the track, its component along the track becomes",
+    "options": [
+      "40 N",
+      "10 N",
+      "17.3 N",
+      "20 N"
+    ],
+    "answer": 3,
+    "explanation": "$F\\cos 60^\\circ = 10$ N gives $F = 20$ N, and along the track ($\\theta = 0$) the component is the whole force, 20 N."
+  },
+  {
+    "subject": "physics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For two vectors $\\vec{A}$ and $\\vec{B}$ at 60° to each other, $\\vec{A}\\cdot\\vec{B} = 12$. If $\\vec{B}$ is reversed, $\\vec{A}\\cdot\\vec{B}$ becomes",
+    "options": [
+      "12",
+      "24",
+      "0",
+      "$-12$"
+    ],
+    "answer": 3,
+    "explanation": "Reversing $\\vec{B}$ changes the angle to 120°, and $\\cos 120^\\circ = -\\cos 60^\\circ$, so the dot product becomes $-12$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For two vectors at 30° to each other, $|\\vec{A}\\times\\vec{B}| = 10$. If the angle between them is changed to 90° with their magnitudes unchanged, $|\\vec{A}\\times\\vec{B}|$ becomes",
+    "options": [
+      "30",
+      "$10\\sqrt{3}$",
+      "20",
+      "10"
+    ],
+    "answer": 2,
+    "explanation": "$|\\vec{A}\\times\\vec{B}| = AB\\sin\\theta$ and $\\frac{\\sin 90^\\circ}{\\sin 30^\\circ} = 2$, so it becomes 20."
+  },
+  {
+    "subject": "physics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "If the order of the two vectors in a cross product is reversed, so that $\\vec{B}\\times\\vec{A}$ is found instead of $\\vec{A}\\times\\vec{B}$, the result",
+    "options": [
+      "is unchanged",
+      "has the same magnitude but the opposite direction",
+      "doubles in magnitude",
+      "becomes zero"
+    ],
+    "answer": 1,
+    "explanation": "The cross product is anticommutative: $\\vec{B}\\times\\vec{A} = -\\vec{A}\\times\\vec{B}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two perpendicular displacements of 3 m and 4 m give a resultant of 5 m. If the 4 m displacement is doubled, keeping both directions, the resultant becomes about",
+    "options": [
+      "8.5 m",
+      "9 m",
+      "10 m",
+      "11 m"
+    ],
+    "answer": 0,
+    "explanation": "$\\sqrt{3^2 + 8^2} = \\sqrt{73} \\approx 8.5$ m; doubling one side does not double the resultant."
+  },
+  {
+    "subject": "physics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A force of 10 N acts due east and another of 10 N acts due north, so the resultant points 45° north of east. If the northward force is halved, the resultant points",
+    "options": [
+      "30° north of east",
+      "22.5° north of east",
+      "$\\tan^{-1}2$, about 63.4°, north of east",
+      "$\\tan^{-1}\\frac{1}{2}$, about 26.6°, north of east"
+    ],
+    "answer": 3,
+    "explanation": "$\\tan\\alpha = \\frac{5}{10} = \\frac{1}{2}$, so $\\alpha \\approx 26.6^\\circ$; the angle does not halve with the force."
+  },
+  {
+    "subject": "physics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Rain falls vertically at 6 m/s. A man walking at 8 m/s finds that the rain hits him at 10 m/s. If he slows to 4 m/s, the speed of the rain relative to him becomes about",
+    "options": [
+      "7.2 m/s",
+      "2 m/s",
+      "5 m/s",
+      "10 m/s"
+    ],
+    "answer": 0,
+    "explanation": "The relative velocity has perpendicular parts 6 m/s and 4 m/s, so its size is $\\sqrt{36 + 16} = \\sqrt{52} \\approx 7.2$ m/s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The vector $3\\hat{i} + 4\\hat{j}$ is doubled to $6\\hat{i} + 8\\hat{j}$. The unit vector in its direction",
+    "options": [
+      "doubles in magnitude",
+      "is unchanged",
+      "halves in magnitude",
+      "becomes four times as large"
+    ],
+    "answer": 1,
+    "explanation": "A unit vector is the vector divided by its own magnitude, $\\frac{3\\hat{i} + 4\\hat{j}}{5}$, and doubling both leaves it the same."
+  },
+  {
+    "subject": "physics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two forces of 8 N and 6 N can give a resultant of at most 14 N and at least 2 N. If the 6 N force is doubled, the largest and smallest possible resultants become",
+    "options": [
+      "20 N and 4 N",
+      "28 N and 4 N",
+      "26 N and 2 N",
+      "20 N and 2 N"
+    ],
+    "answer": 0,
+    "explanation": "Largest $= 8 + 12 = 20$ N and smallest $= 12 - 8 = 4$ N."
+  },
+  {
+    "subject": "physics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For two vectors at 45° to each other, $\\vec{A}\\cdot\\vec{B}$ equals $|\\vec{A}\\times\\vec{B}|$. If the angle is changed to 60°, the ratio $\\frac{\\vec{A}\\cdot\\vec{B}}{|\\vec{A}\\times\\vec{B}|}$ becomes",
+    "options": [
+      "$\\frac{1}{2}$",
+      "$\\frac{1}{\\sqrt{3}}$",
+      "$\\sqrt{3}$",
+      "1"
+    ],
+    "answer": 1,
+    "explanation": "The ratio is $\\cot\\theta$, and $\\cot 60^\\circ = \\frac{1}{\\sqrt{3}}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A lamp of weight $W$ hangs at rest from two equal strings, each making 60° with the vertical, so each tension is $W$. If the strings are shortened so that each makes 30° with the vertical, each tension becomes",
+    "options": [
+      "$\\sqrt{3}W$",
+      "$\\frac{W}{\\sqrt{3}}$",
+      "$2W$",
+      "$\\frac{W}{2}$"
+    ],
+    "answer": 1,
+    "explanation": "$2T\\cos\\theta = W$, so $T = \\frac{W}{2\\cos 30^\\circ} = \\frac{W}{\\sqrt{3}}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Two vectors of equal magnitude $a$ make 60° with each other, and $|\\vec{A} - \\vec{B}| = a$. If the angle between them is doubled, $|\\vec{A} - \\vec{B}|$ becomes",
+    "options": [
+      "$\\sqrt{2}a$",
+      "$a$",
+      "$\\sqrt{3}a$",
+      "$2a$"
+    ],
+    "answer": 2,
+    "explanation": "$|\\vec{A} - \\vec{B}| = 2a\\sin\\frac{\\theta}{2}$; at 120° this is $2a\\sin 60^\\circ = \\sqrt{3}a$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinematics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A cyclist braking with constant deceleration stops in 6 m from a speed of 4 m/s. Starting from 8 m/s with the same deceleration, she stops in",
+    "options": [
+      "48 m",
+      "24 m",
+      "8.5 m",
+      "12 m"
+    ],
+    "answer": 1,
+    "explanation": "$s = \\frac{u^2}{2a}$, so doubling $u$ multiplies the stopping distance by 4: $4 \\times 6 = 24$ m."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinematics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A truck stops in 40 m when its brakes are applied on a dry road. On a wet road its braking deceleration is halved. From the same speed it now stops in",
+    "options": [
+      "160 m",
+      "20 m",
+      "80 m",
+      "56.6 m"
+    ],
+    "answer": 2,
+    "explanation": "$s = \\frac{u^2}{2a}$, so halving $a$ doubles $s$: 80 m."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinematics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A stone dropped from rest takes 2 s to fall 20 m. Ignoring air resistance, a stone dropped from rest through 80 m takes",
+    "options": [
+      "5.7 s",
+      "8 s",
+      "16 s",
+      "4 s"
+    ],
+    "answer": 3,
+    "explanation": "$h = \\frac{1}{2}gt^2$, so $t \\propto \\sqrt{h}$; four times the height gives twice the time, 4 s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinematics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A ball dropped from a balcony hits the ground at 14 m/s. If it is dropped from half that height, it hits the ground at about",
+    "options": [
+      "3.5 m/s",
+      "14 m/s",
+      "7 m/s",
+      "9.9 m/s"
+    ],
+    "answer": 3,
+    "explanation": "$v = \\sqrt{2gh}$, so halving $h$ multiplies $v$ by $\\frac{1}{\\sqrt{2}}$: $\\frac{14}{\\sqrt{2}} \\approx 9.9$ m/s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinematics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A ball is thrown straight up. If it is thrown with three times the speed, its maximum height and its time in the air become",
+    "options": [
+      "3 times and 3 times",
+      "9 times and 3 times",
+      "3 times and $\\sqrt{3}$ times",
+      "9 times and 9 times"
+    ],
+    "answer": 1,
+    "explanation": "$H = \\frac{u^2}{2g}$ grows as $u^2$ and $T = \\frac{2u}{g}$ grows as $u$, giving 9 times and 3 times."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinematics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A body with initial velocity 2 m/s and uniform acceleration 2 m/s² covers 7 m in the 3rd second. If its initial velocity is doubled with the same acceleration, the distance it covers in the 3rd second is",
+    "options": [
+      "12 m",
+      "7 m",
+      "14 m",
+      "9 m"
+    ],
+    "answer": 3,
+    "explanation": "$s_n = u + \\frac{a}{2}(2n - 1) = 4 + \\frac{2}{2}(5) = 9$ m; only the $u$ term doubles."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinematics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A car starting from rest with uniform acceleration covers a certain distance in 10 s. In 5 s from rest, with the same acceleration, it covers",
+    "options": [
+      "one eighth of that distance",
+      "one quarter of that distance",
+      "half of that distance",
+      "$\\frac{1}{\\sqrt{2}}$ of that distance"
+    ],
+    "answer": 1,
+    "explanation": "From rest $s = \\frac{1}{2}at^2$, so halving $t$ gives $\\left(\\frac{1}{2}\\right)^2 = \\frac{1}{4}$ of the distance."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinematics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A bus goes from one town to another at 30 km/h and returns along the same road at 60 km/h, an average speed of 40 km/h for the round trip. If the return speed is doubled to 120 km/h, the average speed becomes",
+    "options": [
+      "60 km/h",
+      "75 km/h",
+      "80 km/h",
+      "48 km/h"
+    ],
+    "answer": 3,
+    "explanation": "For equal distances $v_{av} = \\frac{2v_1v_2}{v_1 + v_2} = \\frac{2 \\times 30 \\times 120}{150} = 48$ km/h."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinematics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two trains on parallel tracks run towards each other at 40 km/h and 60 km/h and take a certain time to pass each other completely. If the slower train is reversed so that both run the same way at the same speeds, the time to pass becomes",
+    "options": [
+      "the same",
+      "5 times as long",
+      "$\\frac{1}{5}$ as long",
+      "$\\frac{2}{3}$ as long"
+    ],
+    "answer": 1,
+    "explanation": "The time is the sum of the lengths divided by the relative speed, which falls from 100 km/h to 20 km/h, so the time becomes 5 times as long."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinematics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A stone thrown vertically downward at 10 m/s from the top of a cliff lands with speed $v$. If it is instead thrown vertically upward at 10 m/s from the same point, ignoring air resistance, its landing speed is",
+    "options": [
+      "larger than $v$ by 20 m/s",
+      "smaller than $v$ by 20 m/s",
+      "equal to $v$",
+      "smaller than $v$ by 10 m/s"
+    ],
+    "answer": 2,
+    "explanation": "Thrown up, it returns to the cliff top moving down at 10 m/s, after which the motion is the same as before, so it lands at $v$; equivalently $v^2 = u^2 + 2gh$ does not depend on the sign of $u$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinematics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A driver with a reaction time of 0.5 s travels at 10 m/s and brakes at 5 m/s², stopping in a total distance of 15 m from the moment he sees danger. At 20 m/s, with the same reaction time and braking, the total stopping distance is",
+    "options": [
+      "45 m",
+      "60 m",
+      "30 m",
+      "50 m"
+    ],
+    "answer": 3,
+    "explanation": "Total $= ut_r + \\frac{u^2}{2a} = 20(0.5) + \\frac{400}{10} = 10 + 40 = 50$ m; the reaction part doubles and the braking part becomes four times."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinematics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A particle moves in a circle with uniform speed. If the radius of the circle is doubled while the time for one revolution stays the same, its centripetal acceleration becomes",
+    "options": [
+      "the same",
+      "2 times",
+      "$\\frac{1}{2}$ times",
+      "4 times"
+    ],
+    "answer": 1,
+    "explanation": "$a = \\omega^2 r = \\frac{4\\pi^2 r}{T^2}$, so with $T$ fixed $a$ is proportional to $r$ and doubles."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinematics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A body starting from rest with uniform acceleration covers a fixed distance in time $t$. If the acceleration is halved, the time to cover the same distance from rest becomes",
+    "options": [
+      "$\\frac{t}{2}$",
+      "$2t$",
+      "$\\sqrt{2}\\,t$",
+      "$\\frac{t}{\\sqrt{2}}$"
+    ],
+    "answer": 2,
+    "explanation": "$s = \\frac{1}{2}at^2$ gives $t = \\sqrt{\\frac{2s}{a}}$, so halving $a$ multiplies $t$ by $\\sqrt{2}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinematics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A boat heads straight across a river, at right angles to the bank, with a fixed speed relative to the water. If the speed of the river current doubles, the time taken to reach the other bank",
+    "options": [
+      "halves",
+      "becomes $\\sqrt{2}$ times",
+      "stays the same",
+      "doubles"
+    ],
+    "answer": 2,
+    "explanation": "Only the velocity component across the river carries the boat to the other bank, and that is the boat's own speed, so the time is unchanged; only the drift downstream doubles."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinematics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A swimmer who can swim at 5 m/s in still water crosses a 200 m wide river flowing at 3 m/s by heading upstream so that she lands directly opposite, taking 50 s. If the current is absent, crossing the same river straight takes",
+    "options": [
+      "40 s",
+      "50 s",
+      "25 s",
+      "66.7 s"
+    ],
+    "answer": 0,
+    "explanation": "With the current her speed across is $\\sqrt{5^2 - 3^2} = 4$ m/s (200/4 = 50 s); in still water it is the full 5 m/s, so $\\frac{200}{5} = 40$ s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Projectile Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A marble rolls off a horizontal table top and lands on the floor. If it leaves the table with twice the speed, the time it takes to reach the floor",
+    "options": [
+      "doubles",
+      "halves",
+      "stays the same",
+      "becomes $\\sqrt{2}$ times"
+    ],
+    "answer": 2,
+    "explanation": "The fall time depends only on the height, $t = \\sqrt{\\frac{2h}{g}}$, since the horizontal speed has no effect on vertical motion."
+  },
+  {
+    "subject": "physics",
+    "topic": "Projectile Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A ball is thrown horizontally from a height and lands a certain horizontal distance away. If it is thrown with the same horizontal speed from four times the height, the horizontal distance becomes",
+    "options": [
+      "2 times",
+      "the same",
+      "4 times",
+      "16 times"
+    ],
+    "answer": 0,
+    "explanation": "$x = u\\sqrt{\\frac{2h}{g}}$, so four times the height gives $\\sqrt{4} = 2$ times the distance."
+  },
+  {
+    "subject": "physics",
+    "topic": "Projectile Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A football is kicked at 30° above the level ground. If it is kicked at the same angle with half the speed, its horizontal range becomes",
+    "options": [
+      "$\\frac{1}{4}$ of the earlier range",
+      "$\\frac{1}{2}$ of the earlier range",
+      "$\\frac{1}{8}$ of the earlier range",
+      "$\\frac{1}{\\sqrt{2}}$ of the earlier range"
+    ],
+    "answer": 0,
+    "explanation": "$R = \\frac{u^2\\sin 2\\theta}{g}$ is proportional to $u^2$, so halving $u$ gives $\\frac{1}{4}$ of the range."
+  },
+  {
+    "subject": "physics",
+    "topic": "Projectile Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A projectile is launched at 30° above the horizontal. If the launch angle is changed to 60° with the same speed, its maximum height becomes",
+    "options": [
+      "2 times",
+      "$\\sqrt{3}$ times",
+      "4 times",
+      "3 times"
+    ],
+    "answer": 3,
+    "explanation": "$H = \\frac{u^2\\sin^2\\theta}{2g}$, and $\\frac{\\sin^2 60^\\circ}{\\sin^2 30^\\circ} = \\frac{3/4}{1/4} = 3$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Projectile Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A stone is thrown at 30° above level ground. If it is thrown at 60° above the ground with the same speed, its horizontal range",
+    "options": [
+      "halves",
+      "doubles",
+      "becomes $\\sqrt{3}$ times",
+      "stays the same"
+    ],
+    "answer": 3,
+    "explanation": "$R \\propto \\sin 2\\theta$, and $\\sin 60^\\circ = \\sin 120^\\circ$, so complementary angles give equal ranges."
+  },
+  {
+    "subject": "physics",
+    "topic": "Projectile Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A projectile is launched at 30° above the horizontal. If the launch angle is changed to 60° with the same speed, its time of flight on level ground becomes",
+    "options": [
+      "2 times",
+      "3 times",
+      "$\\sqrt{3}$ times",
+      "the same"
+    ],
+    "answer": 2,
+    "explanation": "$T = \\frac{2u\\sin\\theta}{g}$, and $\\frac{\\sin 60^\\circ}{\\sin 30^\\circ} = \\sqrt{3}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Projectile Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A ball is launched with a given speed and angle on level ground on Earth. If the same launch is made on a planet where $g$ is half Earth's value, ignoring air,",
+    "options": [
+      "the range, maximum height and time of flight all double",
+      "the range doubles but the maximum height and time of flight are unchanged",
+      "the range and maximum height double, but the time of flight becomes $\\sqrt{2}$ times",
+      "the range, maximum height and time of flight all become $\\sqrt{2}$ times"
+    ],
+    "answer": 0,
+    "explanation": "$R = \\frac{u^2\\sin 2\\theta}{g}$, $H = \\frac{u^2\\sin^2\\theta}{2g}$ and $T = \\frac{2u\\sin\\theta}{g}$ are each proportional to $\\frac{1}{g}$, so all three double."
+  },
+  {
+    "subject": "physics",
+    "topic": "Projectile Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A projectile is launched at 30° above the horizontal. If it is launched at 60° with the same speed, its speed at the highest point becomes",
+    "options": [
+      "the same",
+      "$\\frac{1}{\\sqrt{3}}$ times",
+      "$\\sqrt{3}$ times",
+      "$\\frac{1}{2}$ times"
+    ],
+    "answer": 1,
+    "explanation": "At the top only the horizontal part $u\\cos\\theta$ remains, and $\\frac{\\cos 60^\\circ}{\\cos 30^\\circ} = \\frac{1}{\\sqrt{3}}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Projectile Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For a projectile on level ground, the ratio of its horizontal range to its maximum height is 4 when launched at 45°. If it is launched at 45° with twice the speed, this ratio becomes",
+    "options": [
+      "16",
+      "8",
+      "4",
+      "2"
+    ],
+    "answer": 2,
+    "explanation": "$\\frac{R}{H} = 4\\cot\\theta$ does not contain $u$, so at 45° it stays 4."
+  },
+  {
+    "subject": "physics",
+    "topic": "Projectile Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A ball is thrown horizontally at 15 m/s from a height of 20 m and lands at 25 m/s. Taking $g = 10\\ \\mathrm{m\\,s^{-2}}$, if it is thrown horizontally from the same height at 30 m/s, it lands at about",
+    "options": [
+      "35.4 m/s",
+      "50 m/s",
+      "36.1 m/s",
+      "30 m/s"
+    ],
+    "answer": 2,
+    "explanation": "The vertical part on landing is still $\\sqrt{2 \\times 10 \\times 20} = 20$ m/s, so the speed is $\\sqrt{30^2 + 20^2} = \\sqrt{1300} \\approx 36.1$ m/s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Projectile Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A ball thrown horizontally from a fixed height strikes the ground at an angle $\\alpha$ below the horizontal. If it is thrown from the same height with twice the horizontal speed,",
+    "options": [
+      "$\\tan\\alpha$ becomes one quarter",
+      "$\\alpha$ is unchanged",
+      "$\\tan\\alpha$ is halved",
+      "$\\alpha$ is halved"
+    ],
+    "answer": 2,
+    "explanation": "$\\tan\\alpha = \\frac{v_y}{u} = \\frac{\\sqrt{2gh}}{u}$; $v_y$ is unchanged, so doubling $u$ halves $\\tan\\alpha$, which is not the same as halving the angle."
+  },
+  {
+    "subject": "physics",
+    "topic": "Projectile Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A projectile launched at 15° above level ground has a range $R$. If it is launched at 45° with the same speed, its range becomes",
+    "options": [
+      "$\\sqrt{2}R$",
+      "$3R$",
+      "$2R$",
+      "$R$"
+    ],
+    "answer": 2,
+    "explanation": "$R \\propto \\sin 2\\theta$: $\\sin 30^\\circ = \\frac{1}{2}$ and $\\sin 90^\\circ = 1$, so the range doubles."
+  },
+  {
+    "subject": "physics",
+    "topic": "Projectile Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A boy on a cart moving at a steady speed on a straight level road throws a ball straight up relative to himself and catches it again. If the cart moves at twice the steady speed and he throws the ball in the same way, ignoring air, the ball",
+    "options": [
+      "lands ahead of him",
+      "lands behind him, at the same distance as before",
+      "lands back in his hand",
+      "lands behind him, twice as far back as before"
+    ],
+    "answer": 2,
+    "explanation": "The ball keeps the cart's horizontal velocity, whatever its size, so it stays above the boy and falls back into his hand."
+  },
+  {
+    "subject": "physics",
+    "topic": "Projectile Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Two projectiles are launched on level ground. The first stays in the air twice as long as the second. Ignoring air, the maximum height of the first is",
+    "options": [
+      "2 times that of the second",
+      "$\\sqrt{2}$ times that of the second",
+      "4 times that of the second",
+      "8 times that of the second"
+    ],
+    "answer": 2,
+    "explanation": "$T = \\frac{2u\\sin\\theta}{g}$ and $H = \\frac{u^2\\sin^2\\theta}{2g}$ give $H = \\frac{gT^2}{8}$, so twice the time means 4 times the height."
+  },
+  {
+    "subject": "physics",
+    "topic": "Projectile Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A stone thrown horizontally from the edge of a cliff lands a distance $D$ from its foot. If the same throw, with the same speed and from the same height, is made on a planet where $g$ is twice Earth's value, the stone lands at a distance",
+    "options": [
+      "$D$",
+      "$\\frac{D}{\\sqrt{2}}$",
+      "$2D$",
+      "$\\frac{D}{2}$"
+    ],
+    "answer": 1,
+    "explanation": "$D = u\\sqrt{\\frac{2h}{g}}$, so doubling $g$ divides the distance by $\\sqrt{2}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Laws of Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A trolley pushed with a steady net force accelerates at 3 m/s². An identical trolley is placed on top of it and the same net force is applied. The acceleration becomes",
+    "options": [
+      "0.75 m/s²",
+      "6 m/s²",
+      "1.5 m/s²",
+      "3 m/s²"
+    ],
+    "answer": 2,
+    "explanation": "$a = \\frac{F}{m}$, so doubling the mass with the same force halves the acceleration to 1.5 m/s²."
+  },
+  {
+    "subject": "physics",
+    "topic": "Laws of Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A 60 kg person stands on a weighing machine in a lift accelerating upward at 2 m/s², and the machine reads 720 N. Taking $g = 10\\ \\mathrm{m\\,s^{-2}}$, if the lift's acceleration is reversed to 2 m/s² downward, the reading becomes",
+    "options": [
+      "720 N",
+      "600 N",
+      "360 N",
+      "480 N"
+    ],
+    "answer": 3,
+    "explanation": "$N = m(g - a) = 60 \\times 8 = 480$ N, compared with $m(g + a) = 720$ N before."
+  },
+  {
+    "subject": "physics",
+    "topic": "Laws of Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A 60 kg person stands on a weighing machine in a lift at rest, and it reads 600 N. If the lift cable breaks and the lift falls freely, the reading becomes",
+    "options": [
+      "300 N",
+      "0",
+      "1200 N",
+      "600 N"
+    ],
+    "answer": 1,
+    "explanation": "In free fall $a = g$, so $N = m(g - g) = 0$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Laws of Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Masses of 3 kg and 2 kg hang from the ends of a light string over a smooth pulley, and they accelerate at 2 m/s². Taking $g = 10\\ \\mathrm{m\\,s^{-2}}$, if the 2 kg mass is replaced by a 1 kg mass, the acceleration becomes",
+    "options": [
+      "6.7 m/s²",
+      "4 m/s²",
+      "2.5 m/s²",
+      "5 m/s²"
+    ],
+    "answer": 3,
+    "explanation": "$a = \\frac{(m_1 - m_2)g}{m_1 + m_2} = \\frac{(3 - 1) \\times 10}{4} = 5\\ \\mathrm{m\\,s^{-2}}$; both the difference and the total change."
+  },
+  {
+    "subject": "physics",
+    "topic": "Laws of Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Two equal masses $m$ hang at rest from the ends of a light string over a smooth pulley, so the tension is $mg$. If one of the masses is doubled, the tension in the string becomes",
+    "options": [
+      "$\\frac{3}{2}mg$",
+      "$2mg$",
+      "$mg$",
+      "$\\frac{4}{3}mg$"
+    ],
+    "answer": 3,
+    "explanation": "$T = \\frac{2m_1m_2g}{m_1 + m_2} = \\frac{2(2m)(m)g}{3m} = \\frac{4}{3}mg$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Laws of Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A fielder stops a moving cricket ball in 0.1 s with an average force of 60 N. If he draws his hands back so that stopping the same ball takes 0.2 s, the average force becomes",
+    "options": [
+      "120 N",
+      "15 N",
+      "60 N",
+      "30 N"
+    ],
+    "answer": 3,
+    "explanation": "The change of momentum is fixed, so $F\\Delta t$ is constant and doubling $\\Delta t$ halves $F$ to 30 N."
+  },
+  {
+    "subject": "physics",
+    "topic": "Laws of Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A ball hits a wall at right angles and bounces straight back with the same speed. If instead it hits the wall at the same speed and sticks to it, the impulse given to the ball by the wall",
+    "options": [
+      "doubles",
+      "becomes zero",
+      "halves",
+      "stays the same"
+    ],
+    "answer": 2,
+    "explanation": "Bouncing back changes the momentum by $2mv$; sticking changes it only by $mv$, half as much."
+  },
+  {
+    "subject": "physics",
+    "topic": "Laws of Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A rifle fires a bullet with a certain speed. If the rifle is clamped to a heavy block so that the recoiling mass becomes four times as large, with the same bullet and bullet speed, the kinetic energy of recoil becomes",
+    "options": [
+      "the same",
+      "$\\frac{1}{2}$ of its earlier value",
+      "$\\frac{1}{16}$ of its earlier value",
+      "$\\frac{1}{4}$ of its earlier value"
+    ],
+    "answer": 3,
+    "explanation": "The recoil momentum $p$ equals the bullet's momentum and is fixed, so $K = \\frac{p^2}{2M}$ falls to $\\frac{1}{4}$ when $M$ is four times."
+  },
+  {
+    "subject": "physics",
+    "topic": "Laws of Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Blocks of mass $2m$ and $m$ touch each other on a smooth floor. A horizontal force $F$ pushes the $2m$ block, so the contact force between them is $\\frac{F}{3}$. If the same force is applied to the $m$ block from the other side, the contact force becomes",
+    "options": [
+      "$\\frac{F}{3}$",
+      "$\\frac{F}{6}$",
+      "$F$",
+      "$\\frac{2F}{3}$"
+    ],
+    "answer": 3,
+    "explanation": "The acceleration is still $\\frac{F}{3m}$, but now the contact force must accelerate the $2m$ block: $2m \\times \\frac{F}{3m} = \\frac{2F}{3}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Laws of Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A 3 kg block on a smooth table is joined by a string over a smooth pulley at the table's edge to a hanging 1 kg mass, and they accelerate at 2.5 m/s². Taking $g = 10\\ \\mathrm{m\\,s^{-2}}$, if the hanging mass is doubled, the acceleration becomes",
+    "options": [
+      "4 m/s²",
+      "6.7 m/s²",
+      "5 m/s²",
+      "2.5 m/s²"
+    ],
+    "answer": 0,
+    "explanation": "$a = \\frac{mg}{M + m} = \\frac{2 \\times 10}{3 + 2} = 4\\ \\mathrm{m\\,s^{-2}}$; the pulling weight doubles but so does part of the mass being moved."
+  },
+  {
+    "subject": "physics",
+    "topic": "Laws of Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A girl pushes horizontally on a wall. If she doubles the force with which she pushes, the force that the wall exerts on her",
+    "options": [
+      "stays the same",
+      "becomes zero",
+      "doubles",
+      "halves"
+    ],
+    "answer": 2,
+    "explanation": "By Newton's third law the wall's force on her is always equal and opposite to her force on the wall, so it doubles too."
+  },
+  {
+    "subject": "physics",
+    "topic": "Laws of Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A car brakes to rest with a constant braking force from a certain speed. If the car carries a load that doubles its mass and the braking force and initial speed are unchanged, its stopping distance becomes",
+    "options": [
+      "the same",
+      "$\\frac{1}{2}$ times",
+      "2 times",
+      "4 times"
+    ],
+    "answer": 2,
+    "explanation": "The deceleration $\\frac{F}{m}$ halves, and $s = \\frac{u^2}{2a}$ doubles."
+  },
+  {
+    "subject": "physics",
+    "topic": "Laws of Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A 2 kg block on a smooth 30° incline is joined by a string over a smooth pulley at the top to a hanging 2 kg mass, and they accelerate at 2.5 m/s². Taking $g = 10\\ \\mathrm{m\\,s^{-2}}$, if the incline is lowered until it is horizontal, the acceleration becomes",
+    "options": [
+      "4.3 m/s²",
+      "2.5 m/s²",
+      "5 m/s²",
+      "10 m/s²"
+    ],
+    "answer": 2,
+    "explanation": "$a = \\frac{(m_2 - m_1\\sin\\theta)g}{m_1 + m_2}$; with $\\theta = 0$ this is $\\frac{2 \\times 10}{4} = 5\\ \\mathrm{m\\,s^{-2}}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Laws of Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A block slides from rest down a smooth incline of fixed vertical height. If the incline is made steeper, from 30° to 60°, keeping the same height, the time taken to reach the bottom becomes",
+    "options": [
+      "$\\frac{1}{\\sqrt{2}}$ times",
+      "$\\frac{1}{2}$ times",
+      "the same",
+      "$\\frac{1}{\\sqrt{3}}$ times"
+    ],
+    "answer": 3,
+    "explanation": "Length $\\frac{h}{\\sin\\theta}$ and acceleration $g\\sin\\theta$ give $t = \\frac{1}{\\sin\\theta}\\sqrt{\\frac{2h}{g}}$, so $t$ changes by $\\frac{\\sin 30^\\circ}{\\sin 60^\\circ} = \\frac{1}{\\sqrt{3}}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Laws of Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A constant force acts for a fixed time on a body initially at rest. If the same force acts for the same time on a body of half the mass, the kinetic energy it gains becomes",
+    "options": [
+      "2 times",
+      "the same",
+      "$\\frac{1}{2}$ times",
+      "4 times"
+    ],
+    "answer": 0,
+    "explanation": "The momentum gained, $Ft$, is the same, and $K = \\frac{p^2}{2m}$ doubles when $m$ is halved."
+  },
+  {
+    "subject": "physics",
+    "topic": "Friction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A 10 kg box rests on a floor with coefficient of static friction 0.5. A horizontal push of 30 N does not move it. Taking $g = 10\\ \\mathrm{m\\,s^{-2}}$, if the push is reduced to 15 N, the friction force on the box becomes",
+    "options": [
+      "50 N",
+      "35 N",
+      "30 N",
+      "15 N"
+    ],
+    "answer": 3,
+    "explanation": "Static friction only balances the applied force up to its limit of $0.5 \\times 100 = 50$ N, so it falls to 15 N with the push."
+  },
+  {
+    "subject": "physics",
+    "topic": "Friction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A brick is dragged at steady speed along a floor on its largest face. If it is turned to rest on a face with half the area and dragged the same way, the kinetic friction force",
+    "options": [
+      "becomes four times",
+      "stays the same",
+      "halves",
+      "doubles"
+    ],
+    "answer": 1,
+    "explanation": "Kinetic friction is $\\mu N$, which does not depend on the area of contact, and $N$ is still the brick's weight."
+  },
+  {
+    "subject": "physics",
+    "topic": "Friction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A crate is dragged along a level floor at a steady 1 m/s. If it is dragged along the same floor at a steady 2 m/s, the kinetic friction force on it, in the usual simple model,",
+    "options": [
+      "becomes four times",
+      "halves",
+      "doubles",
+      "stays the same"
+    ],
+    "answer": 3,
+    "explanation": "In the usual model kinetic friction is $\\mu_k N$, independent of the sliding speed."
+  },
+  {
+    "subject": "physics",
+    "topic": "Friction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A box slides along a level floor against kinetic friction. If an identical box is stacked on top of it and they slide together, the friction force from the floor",
+    "options": [
+      "stays the same",
+      "halves",
+      "doubles",
+      "becomes four times"
+    ],
+    "answer": 2,
+    "explanation": "Friction $= \\mu N$ and the normal force from the floor doubles with the weight, so the friction doubles."
+  },
+  {
+    "subject": "physics",
+    "topic": "Friction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A block on a rough plank starts to slip when the plank is tilted to a certain angle. If the block is replaced by one of the same material with half the mass, it starts to slip at",
+    "options": [
+      "$\\sqrt{2}$ times the angle",
+      "the same angle",
+      "twice the angle",
+      "half the angle"
+    ],
+    "answer": 1,
+    "explanation": "Slipping begins when $\\tan\\theta = \\mu_s$, which contains no mass, so the angle of repose is unchanged."
+  },
+  {
+    "subject": "physics",
+    "topic": "Friction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A sledge sliding on level snow stops after a certain distance because of kinetic friction. If a sledge of twice the mass, with the same coefficient of friction, starts at the same speed, it stops after",
+    "options": [
+      "the same distance",
+      "half the distance",
+      "four times the distance",
+      "twice the distance"
+    ],
+    "answer": 0,
+    "explanation": "The deceleration is $\\frac{\\mu mg}{m} = \\mu g$, which does not depend on mass, so $s = \\frac{u^2}{2\\mu g}$ is the same."
+  },
+  {
+    "subject": "physics",
+    "topic": "Friction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A puck sliding on a level surface stops in a certain time because of kinetic friction. If the coefficient of kinetic friction is halved and the puck starts at the same speed, the time it takes to stop becomes",
+    "options": [
+      "$\\sqrt{2}$ times",
+      "2 times",
+      "the same",
+      "4 times"
+    ],
+    "answer": 1,
+    "explanation": "The deceleration is $\\mu g$, so $t = \\frac{u}{\\mu g}$ doubles when $\\mu$ is halved."
+  },
+  {
+    "subject": "physics",
+    "topic": "Friction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A 10 kg block slides on a floor with coefficient of kinetic friction 0.4 while being pulled by a force of 80 N at 30° above the horizontal; the friction on it is then 24 N. Taking $g = 10\\ \\mathrm{m\\,s^{-2}}$, if it is instead pushed by 80 N at 30° below the horizontal and keeps sliding, the friction becomes",
+    "options": [
+      "72 N",
+      "56 N",
+      "24 N",
+      "40 N"
+    ],
+    "answer": 1,
+    "explanation": "Pushing downward raises the normal force to $100 + 80\\sin 30^\\circ = 140$ N (it was $100 - 40 = 60$ N), so friction $= 0.4 \\times 140 = 56$ N."
+  },
+  {
+    "subject": "physics",
+    "topic": "Friction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A book is held at rest against a vertical wall by pressing it horizontally, and the least force that stops it slipping is 40 N. If a book of twice the mass, with the same surfaces, is held the same way, the least force needed is",
+    "options": [
+      "160 N",
+      "20 N",
+      "40 N",
+      "80 N"
+    ],
+    "answer": 3,
+    "explanation": "Friction $\\mu F$ must balance the weight, so $F = \\frac{mg}{\\mu}$ doubles with the mass."
+  },
+  {
+    "subject": "physics",
+    "topic": "Friction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A 2 kg block rests on a 4 kg slab lying on a smooth floor; the coefficient of static friction between block and slab is 0.3. Taking $g = 10\\ \\mathrm{m\\,s^{-2}}$, the largest horizontal force on the slab that moves both together is 18 N. If the block is replaced by a 4 kg block of the same material, this largest force becomes",
+    "options": [
+      "12 N",
+      "18 N",
+      "24 N",
+      "36 N"
+    ],
+    "answer": 2,
+    "explanation": "The block can accelerate at most at $\\mu g = 3\\ \\mathrm{m\\,s^{-2}}$, so $F_{max} = (M + m)\\mu g = 8 \\times 3 = 24$ N; only the total mass changed."
+  },
+  {
+    "subject": "physics",
+    "topic": "Friction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A car can take a flat circular curve at a certain greatest speed before its tyres slip. If the radius of the curve is doubled, with the same road and tyres, the greatest safe speed becomes",
+    "options": [
+      "$\\sqrt{2}$ times",
+      "4 times",
+      "2 times",
+      "$\\frac{1}{\\sqrt{2}}$ times"
+    ],
+    "answer": 0,
+    "explanation": "Friction supplies the centripetal force: $\\frac{mv^2}{r} = \\mu mg$, so $v = \\sqrt{\\mu rg}$ and doubling $r$ gives $\\sqrt{2}$ times."
+  },
+  {
+    "subject": "physics",
+    "topic": "Friction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A block slides down a rough incline with a certain acceleration. If a block of twice the mass, of the same material, slides down the same incline, its acceleration",
+    "options": [
+      "halves",
+      "doubles",
+      "becomes four times",
+      "stays the same"
+    ],
+    "answer": 3,
+    "explanation": "$a = g(\\sin\\theta - \\mu\\cos\\theta)$ contains no mass, so the acceleration is unchanged."
+  },
+  {
+    "subject": "physics",
+    "topic": "Friction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A block slides down an incline with $\\sin\\theta = 0.6$ and $\\cos\\theta = 0.8$; the coefficient of kinetic friction is 0.5 and its acceleration is 2 m/s². Taking $g = 10\\ \\mathrm{m\\,s^{-2}}$, if the coefficient of friction is halved, the acceleration becomes",
+    "options": [
+      "4 m/s²",
+      "1 m/s²",
+      "2 m/s²",
+      "6 m/s²"
+    ],
+    "answer": 0,
+    "explanation": "$a = g(\\sin\\theta - \\mu\\cos\\theta) = 10(0.6 - 0.25 \\times 0.8) = 4\\ \\mathrm{m\\,s^{-2}}$, so halving $\\mu$ here doubles $a$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Friction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A horizontal force of 50 N pulls a 5 kg block along a floor with coefficient of kinetic friction 0.4, giving an acceleration of 6 m/s². Taking $g = 10\\ \\mathrm{m\\,s^{-2}}$, if the pulling force is doubled, the acceleration becomes",
+    "options": [
+      "20 m/s²",
+      "6 m/s²",
+      "16 m/s²",
+      "12 m/s²"
+    ],
+    "answer": 2,
+    "explanation": "Friction stays $0.4 \\times 50 = 20$ N, so $a = \\frac{100 - 20}{5} = 16\\ \\mathrm{m\\,s^{-2}}$, more than double."
+  },
+  {
+    "subject": "physics",
+    "topic": "Friction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A crate rests on the floor of a lorry. The greatest forward acceleration the lorry can have without the crate sliding is set by static friction. If a crate of twice the mass, with the same surfaces, is carried instead, this greatest acceleration",
+    "options": [
+      "doubles",
+      "stays the same",
+      "halves",
+      "becomes four times"
+    ],
+    "answer": 1,
+    "explanation": "Friction must give the crate the lorry's acceleration: $\\mu_s mg = ma$, so $a_{max} = \\mu_s g$, which does not depend on mass."
+  }
+]

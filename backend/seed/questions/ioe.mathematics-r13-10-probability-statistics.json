@@ -1,0 +1,1442 @@
+[
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Three fair dice are rolled. The probability that the sum of the three numbers is greater than $10$ is",
+    "options": [
+      "$\\frac{1}{8}$",
+      "$\\frac{1}{2}$",
+      "$\\frac{7}{12}$",
+      "$\\frac{5}{12}$"
+    ],
+    "answer": 1,
+    "explanation": "Replacing each face $x$ by $7 - x$ turns a sum $s$ into $21 - s$, so sums $11$ to $18$ are exactly as likely as sums $3$ to $10$. The two halves share the whole probability equally, giving $\\frac{1}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two fair dice, one red and one blue, are rolled. The probability that the red die shows a larger number than the blue die is",
+    "options": [
+      "$\\frac{7}{12}$",
+      "$\\frac{5}{12}$",
+      "$\\frac{1}{3}$",
+      "$\\frac{1}{2}$"
+    ],
+    "answer": 1,
+    "explanation": "The two dice are equal with probability $\\frac{6}{36} = \\frac{1}{6}$. By symmetry the rest splits equally between red larger and blue larger, so the answer is $\\frac{1}{2}\\left(1 - \\frac{1}{6}\\right) = \\frac{5}{12}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Five people, including A, B and C, stand in a row in random order. The probability that A, B and C appear in that order from left to right (not necessarily next to each other) is",
+    "options": [
+      "$\\frac{1}{3}$",
+      "$\\frac{1}{10}$",
+      "$\\frac{1}{2}$",
+      "$\\frac{1}{6}$"
+    ],
+    "answer": 3,
+    "explanation": "Whatever places A, B and C take, all $3! = 6$ orders of the three among those places are equally likely, and only one is A, B, C. So the probability is $\\frac{1}{6}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A bag holds $7$ red and $5$ blue balls. The balls are drawn one by one at random without replacement. The probability that the ninth ball drawn is red is",
+    "options": [
+      "$\\frac{7}{9}$",
+      "$\\frac{5}{12}$",
+      "$\\frac{1}{2}$",
+      "$\\frac{7}{12}$"
+    ],
+    "answer": 3,
+    "explanation": "Before any ball is seen, every ball is equally likely to land in the ninth place, so the ninth ball is red with the same probability as the first: $\\frac{7}{12}$. Earlier draws, being unknown, do not change this."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A fair die is rolled $5$ times. The probability that the sum of the five numbers is even is",
+    "options": [
+      "$\\frac{3}{5}$",
+      "$\\frac{1}{2}$",
+      "$\\frac{15}{32}$",
+      "$\\frac{1}{32}$"
+    ],
+    "answer": 1,
+    "explanation": "Whatever the first four rolls give, the fifth roll is odd or even with probability $\\frac{1}{2}$ each, and exactly one of these makes the total even. So the probability is $\\frac{1}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A fair coin is tossed $11$ times. The probability that the number of heads exceeds the number of tails is",
+    "options": [
+      "$\\frac{1}{2} - \\frac{1}{2^{11}}$",
+      "$\\frac{6}{11}$",
+      "$\\frac{1}{2}$",
+      "$\\frac{5}{11}$"
+    ],
+    "answer": 2,
+    "explanation": "With an odd number of tosses a tie is impossible, and swapping heads with tails shows that more heads and more tails are equally likely. Hence each has probability $\\frac{1}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Events $A$ and $B$ are both mutually exclusive and independent, and $P(A) = 0.4$. Then $P(B)$ must be",
+    "options": [
+      "$0.4$",
+      "$0$",
+      "$0.24$",
+      "$0.6$"
+    ],
+    "answer": 1,
+    "explanation": "Mutually exclusive gives $P(A \\cap B) = 0$; independence gives $P(A \\cap B) = P(A)P(B) = 0.4\\,P(B)$. So $0.4\\,P(B) = 0$ and $P(B) = 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $P(A) = 0.6$ and $P(B) = 0.7$, the least possible value of $P(A \\cap B)$ is",
+    "options": [
+      "$0.42$",
+      "$0$",
+      "$0.3$",
+      "$0.1$"
+    ],
+    "answer": 2,
+    "explanation": "Since $P(A \\cup B) \\le 1$, $P(A \\cap B) = P(A) + P(B) - P(A \\cup B) \\ge 0.6 + 0.7 - 1 = 0.3$, and $0.3$ is reached when $A \\cup B$ is certain."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "If $A \\subset B$ with $P(A) = 0.2$ and $P(B) = 0.5$, then $P(B \\mid A)$ equals",
+    "options": [
+      "$1$",
+      "$0.4$",
+      "$0.5$",
+      "$0.1$"
+    ],
+    "answer": 0,
+    "explanation": "Whenever $A$ happens, $B$ happens too, because $A \\subset B$. So $P(B \\mid A) = \\frac{P(A)}{P(A)} = 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For events $A$ and $B$, $P(A) = 0.45$ and $P(B \\mid A) = P(B \\mid A') = 0.2$. Then $P(B)$ is",
+    "options": [
+      "$0.09$",
+      "$0.4$",
+      "$0.11$",
+      "$0.2$"
+    ],
+    "answer": 3,
+    "explanation": "By total probability, $P(B) = 0.45(0.2) + 0.55(0.2) = 0.2$. Equal conditional chances mean $A$ has no effect on $B$, so $P(B)$ is just that common value."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two fair dice are rolled. The probability that the product of the two numbers is a prime number greater than $6$ is",
+    "options": [
+      "$0$",
+      "$\\frac{1}{12}$",
+      "$\\frac{1}{36}$",
+      "$\\frac{1}{18}$"
+    ],
+    "answer": 0,
+    "explanation": "A product of two face values is prime only when one factor is $1$ and the other is prime, giving only $2$, $3$ or $5$. No prime above $6$ can occur, so the probability is $0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two different numbers are chosen at random from $1, 2, \\ldots, 9$. The probability that their product is even is",
+    "options": [
+      "$\\frac{4}{9}$",
+      "$\\frac{5}{18}$",
+      "$\\frac{13}{18}$",
+      "$\\frac{56}{81}$"
+    ],
+    "answer": 2,
+    "explanation": "The product is odd only when both numbers are odd: $\\binom{5}{2} = 10$ of the $\\binom{9}{2} = 36$ pairs. So the product is even with probability $1 - \\frac{10}{36} = \\frac{13}{18}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Four people are chosen at random. Taking all seven days of the week as equally likely for a birth, the probability that at least two of them were born on the same day of the week is",
+    "options": [
+      "$\\frac{127}{343}$",
+      "$\\frac{840}{2401}$",
+      "$\\frac{4}{7}$",
+      "$\\frac{1561}{2401}$"
+    ],
+    "answer": 3,
+    "explanation": "All four on different days has probability $\\frac{7 \\cdot 6 \\cdot 5 \\cdot 4}{7^4} = \\frac{840}{2401}$. The complement is $1 - \\frac{840}{2401} = \\frac{1561}{2401}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Eight people are chosen at random. The probability that at least two of them were born on the same day of the week is",
+    "options": [
+      "$\\frac{8}{49}$",
+      "$\\frac{7}{8}$",
+      "$1 - \\left(\\frac{6}{7}\\right)^7$",
+      "$1$"
+    ],
+    "answer": 3,
+    "explanation": "There are only seven days for eight people, so by the pigeonhole principle two must share a day. The event is certain and its probability is $1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Box I contains only white balls, and Box II contains $3$ white and $3$ black balls. A box is chosen at random and a ball drawn from it is white. The probability that it came from Box I is",
+    "options": [
+      "$\\frac{2}{3}$",
+      "$\\frac{3}{4}$",
+      "$\\frac{1}{2}$",
+      "$\\frac{1}{3}$"
+    ],
+    "answer": 0,
+    "explanation": "By Bayes' theorem, $P(\\text{I} \\mid W) = \\frac{\\frac{1}{2} \\cdot 1}{\\frac{1}{2} \\cdot 1 + \\frac{1}{2} \\cdot \\frac{1}{2}} = \\frac{1/2}{3/4} = \\frac{2}{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Urn A holds $4$ red and $2$ blue balls, and urn B holds $6$ red balls. An urn is chosen by tossing a coin and a ball drawn from it turns out to be blue. The probability that urn A was chosen is",
+    "options": [
+      "$\\frac{1}{6}$",
+      "$1$",
+      "$\\frac{1}{3}$",
+      "$\\frac{1}{2}$"
+    ],
+    "answer": 1,
+    "explanation": "Urn B has no blue balls, so a blue ball can only come from urn A. Bayes' theorem gives $\\frac{\\frac{1}{2} \\cdot \\frac{1}{3}}{\\frac{1}{2} \\cdot \\frac{1}{3} + 0} = 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which of the following pairs (mean, variance) cannot belong to a binomial distribution?",
+    "options": [
+      "$(4, 5)$",
+      "$(4, 3)$",
+      "$(10, 9.9)$",
+      "$(6, 2)$"
+    ],
+    "answer": 0,
+    "explanation": "For a binomial distribution the variance $npq$ equals the mean $np$ times $q < 1$, so the variance must be less than the mean. Only $(4, 5)$ breaks this; the others give $q = \\frac{3}{4}, \\frac{1}{3}, 0.99$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For a binomial variable $X$ with $n = 7$ and $p = \\frac{1}{2}$, the value of $P(X = 3) - P(X = 4)$ is",
+    "options": [
+      "$\\frac{1}{8}$",
+      "$0$",
+      "$\\frac{35}{128}$",
+      "$\\frac{1}{128}$"
+    ],
+    "answer": 1,
+    "explanation": "With $p = q = \\frac{1}{2}$, $P(X = 3) = \\frac{\\binom{7}{3}}{2^7}$ and $P(X = 4) = \\frac{\\binom{7}{4}}{2^7}$. Since $\\binom{7}{3} = \\binom{7}{4} = 35$, the difference is $0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For a binomial variable $X$ with $n = 9$ and $p = \\frac{1}{2}$, the value of $P(X \\le 4)$ is",
+    "options": [
+      "$\\frac{63}{256}$",
+      "$\\frac{1}{2}$",
+      "$\\frac{3}{8}$",
+      "$\\frac{65}{256}$"
+    ],
+    "answer": 1,
+    "explanation": "With $p = \\frac{1}{2}$ the distribution is symmetric: $P(X = k) = P(X = 9 - k)$. The values $0$ to $4$ mirror $5$ to $9$, so $P(X \\le 4) = \\frac{1}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For a binomial variable with $n = 11$ and $p = \\frac{1}{2}$, the most probable value or values of $X$ are",
+    "options": [
+      "$5$ only",
+      "$5.5$",
+      "$6$ only",
+      "$5$ and $6$"
+    ],
+    "answer": 3,
+    "explanation": "Here $(n + 1)p = 6$ is a whole number, so $X = 5$ and $X = 6$ are equally likely and both are modes; indeed $\\binom{11}{5} = \\binom{11}{6}$. The mean $5.5$ is not a possible value."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For a binomial variable with $n = 5$ and $p = 0.9$, the most probable value of $X$ is",
+    "options": [
+      "$4.5$",
+      "$4$",
+      "$5$",
+      "$5.4$"
+    ],
+    "answer": 2,
+    "explanation": "The mode is the integer part of $(n + 1)p = 5.4$, which is $5$. Check: $P(5) = 0.9^5 \\approx 0.59$ while $P(4) = 5(0.9)^4(0.1) \\approx 0.33$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The least number of throws of a fair die for which the probability of getting at least one six exceeds $\\frac{1}{2}$ is",
+    "options": [
+      "$3$",
+      "$6$",
+      "$2$",
+      "$4$"
+    ],
+    "answer": 3,
+    "explanation": "We need $1 - \\left(\\frac{5}{6}\\right)^n > \\frac{1}{2}$. For $n = 3$, $1 - \\frac{125}{216} = \\frac{91}{216} < \\frac{1}{2}$; for $n = 4$, $1 - \\frac{625}{1296} = \\frac{671}{1296} > \\frac{1}{2}$. So $n = 4$ (adding $\\frac{1}{6}$ three times to get $\\frac{1}{2}$ is the usual slip)."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A point is chosen at random inside a square of side $2$. The probability that it lies within a distance $1$ of the centre of the square is",
+    "options": [
+      "$\\frac{\\pi}{2}$",
+      "$\\frac{\\pi}{8}$",
+      "$\\frac{\\pi}{4}$",
+      "$\\frac{1}{4}$"
+    ],
+    "answer": 2,
+    "explanation": "The favourable region is the circle of radius $1$, which fits exactly inside the square. The probability is $\\frac{\\pi \\cdot 1^2}{2^2} = \\frac{\\pi}{4}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "If $P(A \\cap B) = P(A)$ for two events $A$ and $B$, then which of the following must be true?",
+    "options": [
+      "$P(A \\cup B) = P(A)$",
+      "$P(A) = P(B)$",
+      "$P(A \\cup B) = P(B)$",
+      "$P(B) = 0$"
+    ],
+    "answer": 2,
+    "explanation": "$P(A \\cup B) = P(A) + P(B) - P(A \\cap B) = P(A) + P(B) - P(A) = P(B)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Four letters are put at random into four envelopes addressed to their four receivers, one letter in each. The probability that exactly three letters go into their correct envelopes is",
+    "options": [
+      "$0$",
+      "$\\frac{1}{4}$",
+      "$\\frac{1}{24}$",
+      "$\\frac{1}{6}$"
+    ],
+    "answer": 0,
+    "explanation": "If three letters are correct, the only envelope left is the fourth letter's own, so it is correct too. Exactly three correct is impossible and the probability is $0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Five letters are put at random into five envelopes addressed to their five receivers, one letter in each. The probability that no letter goes into its correct envelope is",
+    "options": [
+      "$\\frac{119}{120}$",
+      "$\\frac{1}{5}$",
+      "$\\frac{1}{120}$",
+      "$\\frac{11}{30}$"
+    ],
+    "answer": 3,
+    "explanation": "The number of derangements of $5$ is $5!\\left(1 - 1 + \\frac{1}{2!} - \\frac{1}{3!} + \\frac{1}{4!} - \\frac{1}{5!}\\right) = 44$. So the probability is $\\frac{44}{120} = \\frac{11}{30}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two fair dice are rolled and the sum is known to be $7$. The probability that one of the dice shows $6$ is",
+    "options": [
+      "$\\frac{1}{3}$",
+      "$\\frac{1}{6}$",
+      "$\\frac{1}{18}$",
+      "$\\frac{11}{36}$"
+    ],
+    "answer": 0,
+    "explanation": "A sum of $7$ comes from the six equally likely pairs $(1,6), (2,5), (3,4), (4,3), (5,2), (6,1)$. Two of them contain a $6$, so the probability is $\\frac{2}{6} = \\frac{1}{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Two fair dice are rolled and they show different numbers. Given this, the probability that the sum is even is",
+    "options": [
+      "$\\frac{1}{2}$",
+      "$\\frac{2}{5}$",
+      "$\\frac{3}{5}$",
+      "$\\frac{1}{3}$"
+    ],
+    "answer": 1,
+    "explanation": "There are $30$ ordered pairs with different numbers. An even sum needs both odd ($3 \\times 2 = 6$ pairs) or both even ($6$ pairs), so the probability is $\\frac{12}{30} = \\frac{2}{5}$; removing the doubles removes only even sums."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The odds in favour of event $A$ are $2 : 3$ and the odds in favour of event $B$ are $1 : 4$. If $A$ and $B$ are mutually exclusive, $P(A \\cup B)$ is",
+    "options": [
+      "$\\frac{11}{12}$",
+      "$\\frac{3}{5}$",
+      "$\\frac{2}{25}$",
+      "$\\frac{13}{25}$"
+    ],
+    "answer": 1,
+    "explanation": "$P(A) = \\frac{2}{5}$ and $P(B) = \\frac{1}{5}$. Mutually exclusive events have $P(A \\cap B) = 0$, so $P(A \\cup B) = \\frac{3}{5}$; $\\frac{13}{25}$ wrongly treats them as independent."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "An event $A$ with $P(A) = 1$ is",
+    "options": [
+      "dependent on every event $B$ with $0 < P(B) < 1$",
+      "independent of every event $B$",
+      "independent only of events $B$ with $P(B) = 0$",
+      "mutually exclusive with every event $B$"
+    ],
+    "answer": 1,
+    "explanation": "If $P(A) = 1$ then $P(A' \\cap B) = 0$, so $P(A \\cap B) = P(B) = P(A)P(B)$ for every $B$. Hence $A$ is independent of every event."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A fair die is rolled three times. The probability that the largest of the three numbers is exactly $4$ is",
+    "options": [
+      "$\\frac{1}{6}$",
+      "$\\frac{8}{27}$",
+      "$\\frac{37}{216}$",
+      "$\\frac{1}{8}$"
+    ],
+    "answer": 2,
+    "explanation": "P(largest $\\le 4$) $= \\left(\\frac{4}{6}\\right)^3 = \\frac{64}{216}$ and P(largest $\\le 3$) $= \\frac{27}{216}$. The difference, $\\frac{37}{216}$, is the chance the largest is exactly $4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Three students, working independently, solve a problem with probabilities $\\frac{1}{3}$, $\\frac{1}{4}$ and $\\frac{1}{5}$. The probability that exactly one of them solves it is",
+    "options": [
+      "$\\frac{1}{60}$",
+      "$\\frac{47}{60}$",
+      "$\\frac{3}{5}$",
+      "$\\frac{13}{30}$"
+    ],
+    "answer": 3,
+    "explanation": "Exactly one: $\\frac{1}{3} \\cdot \\frac{3}{4} \\cdot \\frac{4}{5} + \\frac{2}{3} \\cdot \\frac{1}{4} \\cdot \\frac{4}{5} + \\frac{2}{3} \\cdot \\frac{3}{4} \\cdot \\frac{1}{5} = \\frac{12 + 8 + 6}{60} = \\frac{13}{30}$. The value $\\frac{3}{5}$ is the chance that at least one solves it."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Three coins are tossed and a die is rolled together. The number of outcomes in the sample space is",
+    "options": [
+      "$48$",
+      "$24$",
+      "$12$",
+      "$36$"
+    ],
+    "answer": 0,
+    "explanation": "Each coin has $2$ outcomes and the die has $6$, so there are $2^3 \\times 6 = 48$ outcomes."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A three-digit number is formed by choosing three different digits from $1, 2, 3, 4, 5$ and arranging them at random. The probability that the number is divisible by $5$ is",
+    "options": [
+      "$\\frac{1}{5}$",
+      "$\\frac{1}{10}$",
+      "$\\frac{2}{5}$",
+      "$\\frac{1}{4}$"
+    ],
+    "answer": 0,
+    "explanation": "The number is divisible by $5$ exactly when its last digit is $5$. By symmetry each of the five digits is equally likely to be last, so the probability is $\\frac{1}{5}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The letters of the word MONDAY are arranged at random. The probability that the arrangement begins with M and ends with Y is",
+    "options": [
+      "$\\frac{1}{36}$",
+      "$\\frac{1}{720}$",
+      "$\\frac{1}{30}$",
+      "$\\frac{1}{15}$"
+    ],
+    "answer": 2,
+    "explanation": "With M and Y fixed, the other four letters can be arranged in $4!$ ways out of $6!$. The probability is $\\frac{24}{720} = \\frac{1}{30}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The letters of the word PEPPER are arranged at random. The probability that the three P's come together is",
+    "options": [
+      "$\\frac{1}{10}$",
+      "$\\frac{1}{5}$",
+      "$\\frac{1}{20}$",
+      "$\\frac{3}{10}$"
+    ],
+    "answer": 1,
+    "explanation": "In all there are $\\frac{6!}{3!\\,2!} = 60$ arrangements. Treating PPP as one block with E, E, R gives $\\frac{4!}{2!} = 12$, so the probability is $\\frac{12}{60} = \\frac{1}{5}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A committee of $3$ is chosen at random from $5$ men and $4$ women. The probability that all three members are of the same sex is",
+    "options": [
+      "$\\frac{5}{42}$",
+      "$\\frac{5}{6}$",
+      "$\\frac{1}{6}$",
+      "$\\frac{1}{21}$"
+    ],
+    "answer": 2,
+    "explanation": "Favourable choices: $\\binom{5}{3} + \\binom{4}{3} = 10 + 4 = 14$ out of $\\binom{9}{3} = 84$. The probability is $\\frac{14}{84} = \\frac{1}{6}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Two cards are drawn one after the other without replacement from a well-shuffled pack of $52$. The probability that the second card is an ace is",
+    "options": [
+      "$\\frac{4}{51}$",
+      "$\\frac{3}{51}$",
+      "$\\frac{1}{13}$",
+      "$\\frac{1}{17}$"
+    ],
+    "answer": 2,
+    "explanation": "With the first card unseen, the second card is equally likely to be any of the $52$ cards, so it is an ace with probability $\\frac{4}{52} = \\frac{1}{13}$. Working it out: $\\frac{4}{52} \\cdot \\frac{3}{51} + \\frac{48}{52} \\cdot \\frac{4}{51} = \\frac{204}{2652} = \\frac{1}{13}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For events $A$ and $B$, $P(A \\mid B) = P(B \\mid A) = 0.25$ and $P(A \\cup B) = 0.7$. Then $P(A)$ is",
+    "options": [
+      "$0.4$",
+      "$0.35$",
+      "$0.5$",
+      "$0.28$"
+    ],
+    "answer": 0,
+    "explanation": "Equal conditional probabilities give $\\frac{P(A \\cap B)}{P(B)} = \\frac{P(A \\cap B)}{P(A)}$, so $P(A) = P(B) = x$ and $P(A \\cap B) = 0.25x$. Then $2x - 0.25x = 0.7$ gives $x = 0.4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Four fair dice are rolled. The expected value of the sum of the four numbers is",
+    "options": [
+      "$14$",
+      "$24$",
+      "$3.5$",
+      "$12$"
+    ],
+    "answer": 0,
+    "explanation": "Each die has expected value $\\frac{1 + 2 + \\cdots + 6}{6} = 3.5$. Expectation adds, so the sum has expected value $4 \\times 3.5 = 14$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "$X$ and $Y$ are independent random variables with $\\operatorname{Var}(X) = 1$ and $\\operatorname{Var}(Y) = 2$. Then $\\operatorname{Var}(2X - 3Y)$ is",
+    "options": [
+      "$-14$",
+      "$8$",
+      "$4$",
+      "$22$"
+    ],
+    "answer": 3,
+    "explanation": "For independent variables, $\\operatorname{Var}(aX + bY) = a^2\\operatorname{Var}(X) + b^2\\operatorname{Var}(Y)$. So $4(1) + 9(2) = 22$; the minus sign does not subtract, because $b^2 = 9$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A fair die is thrown $30$ times. The expected number of sixes is",
+    "options": [
+      "$6$",
+      "$\\frac{1}{6}$",
+      "$5$",
+      "$\\frac{25}{6}$"
+    ],
+    "answer": 2,
+    "explanation": "The number of sixes is binomial with $n = 30$ and $p = \\frac{1}{6}$, so its mean is $np = 5$. The value $\\frac{25}{6}$ is its variance $npq$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Eight letters are put at random into their eight addressed envelopes, one in each. The expected number of letters that reach the correct envelope is",
+    "options": [
+      "$1$",
+      "$0$",
+      "$4$",
+      "$\\frac{1}{8}$"
+    ],
+    "answer": 0,
+    "explanation": "Each letter is in its own envelope with probability $\\frac{1}{8}$. Expectation adds even for dependent events, so the expected number is $8 \\times \\frac{1}{8} = 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Events $A$ and $B$ have $P(A) = P(B) = 0.5$ and $P(A \\cup B) = 0.75$. Then $A$ and $B$ are",
+    "options": [
+      "independent but not mutually exclusive",
+      "neither independent nor mutually exclusive",
+      "mutually exclusive but not independent",
+      "both independent and mutually exclusive"
+    ],
+    "answer": 0,
+    "explanation": "$P(A \\cap B) = 0.5 + 0.5 - 0.75 = 0.25 = P(A)P(B)$, so they are independent. Since $P(A \\cap B) \\ne 0$, they are not mutually exclusive."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For two events with $P(A) = 0.3$ and $P(B) = 0.4$, which of these values is impossible for $P(A \\cup B)$?",
+    "options": [
+      "$0.4$",
+      "$0.7$",
+      "$0.58$",
+      "$0.8$"
+    ],
+    "answer": 3,
+    "explanation": "$P(A \\cup B)$ is at least the larger of the two, $0.4$ (when $A \\subset B$), and at most their sum, $0.7$ (when they are disjoint). The value $0.8$ lies outside this range."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A number is chosen at random from $1, 2, \\ldots, 1000$. The probability that it is a perfect cube is",
+    "options": [
+      "$\\frac{1}{1000}$",
+      "$\\frac{1}{100}$",
+      "$\\frac{3}{1000}$",
+      "$\\frac{1}{10}$"
+    ],
+    "answer": 1,
+    "explanation": "The perfect cubes up to $1000$ are $1^3, 2^3, \\ldots, 10^3$, ten in all. The probability is $\\frac{10}{1000} = \\frac{1}{100}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A fair die is rolled four times. The probability that the four numbers are all different and appear in strictly increasing order is",
+    "options": [
+      "$\\frac{5}{432}$",
+      "$\\frac{5}{144}$",
+      "$\\frac{1}{24}$",
+      "$\\frac{5}{18}$"
+    ],
+    "answer": 0,
+    "explanation": "Each choice of $4$ different numbers gives exactly one increasing order, so there are $\\binom{6}{4} = 15$ favourable outcomes out of $6^4 = 1296$. The probability is $\\frac{15}{1296} = \\frac{5}{432}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A and B throw a fair die in turn, A first, and the first to throw a six wins. The probability that A wins is",
+    "options": [
+      "$\\frac{5}{11}$",
+      "$\\frac{6}{11}$",
+      "$\\frac{1}{6}$",
+      "$\\frac{1}{2}$"
+    ],
+    "answer": 1,
+    "explanation": "A wins on throws $1, 3, 5, \\ldots$: $\\frac{1}{6}\\left(1 + \\frac{25}{36} + \\left(\\frac{25}{36}\\right)^2 + \\cdots\\right) = \\frac{1/6}{11/36} = \\frac{6}{11}$. Throwing first gives A slightly more than half."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which of the following can be the probabilities of three mutually exclusive events $A$, $B$, $C$?",
+    "options": [
+      "$0.3, 0.3, 0.3$",
+      "$0.5, 0.4, 0.3$",
+      "$0.7, 0.2, 0.2$",
+      "$0.6, 0.6, -0.2$"
+    ],
+    "answer": 0,
+    "explanation": "Probabilities of mutually exclusive events must each be non-negative and add up to at most $1$. Only $0.3 + 0.3 + 0.3 = 0.9$ passes; the others add to more than $1$ or contain a negative value."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A die is loaded so that a six turns up with probability $\\frac{1}{2}$ and the other five faces are equally likely. The probability of getting an even number is",
+    "options": [
+      "$\\frac{3}{5}$",
+      "$\\frac{7}{10}$",
+      "$\\frac{1}{2}$",
+      "$\\frac{2}{3}$"
+    ],
+    "answer": 1,
+    "explanation": "Each of the faces $1$ to $5$ has probability $\\frac{1}{10}$. So $P(\\text{even}) = \\frac{1}{10} + \\frac{1}{10} + \\frac{1}{2} = \\frac{7}{10}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A random variable takes the value $1$ with probability $p$ and $0$ with probability $1 - p$. The largest possible value of its variance is",
+    "options": [
+      "$1$",
+      "$\\frac{1}{4}$",
+      "$\\frac{1}{8}$",
+      "$\\frac{1}{2}$"
+    ],
+    "answer": 1,
+    "explanation": "The variance is $E(X^2) - (E X)^2 = p - p^2 = p(1 - p)$, which is largest at $p = \\frac{1}{2}$ with value $\\frac{1}{4}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The median of the first $40$ natural numbers is",
+    "options": [
+      "$20.5$",
+      "$21$",
+      "$20$",
+      "$20.25$"
+    ],
+    "answer": 0,
+    "explanation": "With $40$ values the median is the mean of the $20$th and $21$st values: $\\frac{20 + 21}{2} = 20.5$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The variance of $x_1, x_2, \\ldots, x_n$ is $9$. The variance of $5 - \\frac{x_1}{3}, 5 - \\frac{x_2}{3}, \\ldots, 5 - \\frac{x_n}{3}$ is",
+    "options": [
+      "$9$",
+      "$-1$",
+      "$1$",
+      "$3$"
+    ],
+    "answer": 2,
+    "explanation": "Adding $5$ changes nothing, and multiplying by $-\\frac{1}{3}$ multiplies the variance by $\\frac{1}{9}$. So the new variance is $\\frac{9}{9} = 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The mean of $10$ observations is $15$. If one observation, $24$, is replaced by $4$, the new mean is",
+    "options": [
+      "$15$",
+      "$13$",
+      "$14$",
+      "$17$"
+    ],
+    "answer": 1,
+    "explanation": "The total falls from $150$ by $24 - 4 = 20$ to $130$, so the mean is $\\frac{130}{10} = 13$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "All ten observations in a data set are equal to $7$. The variance of the data is",
+    "options": [
+      "$1$",
+      "$49$",
+      "$7$",
+      "$0$"
+    ],
+    "answer": 3,
+    "explanation": "Every observation equals the mean $7$, so every deviation is $0$ and the variance is $0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The variance of the numbers $1, 2, 3, \\ldots, 11$ is",
+    "options": [
+      "$\\sqrt{10}$",
+      "$11$",
+      "$\\frac{120}{11}$",
+      "$10$"
+    ],
+    "answer": 3,
+    "explanation": "The variance of the first $n$ natural numbers is $\\frac{n^2 - 1}{12}$. For $n = 11$ this is $\\frac{120}{12} = 10$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The variance of the nine numbers $5, 8, 11, \\ldots, 29$ is",
+    "options": [
+      "$20$",
+      "$180$",
+      "$60$",
+      "$\\frac{20}{3}$"
+    ],
+    "answer": 2,
+    "explanation": "These are $3k + 2$ for $k = 1, \\ldots, 9$. The variance of $1, \\ldots, 9$ is $\\frac{81 - 1}{12} = \\frac{20}{3}$; adding $2$ changes nothing and multiplying by $3$ multiplies the variance by $9$, giving $60$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The sum of absolute deviations $\\sum |x_i - a|$ of a set of observations is least when $a$ is the",
+    "options": [
+      "median",
+      "mean",
+      "mode",
+      "mid-range"
+    ],
+    "answer": 0,
+    "explanation": "The sum of absolute deviations is least about the median, which is why the mean deviation is smallest when taken about the median."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For the data $2, 5, 8, 11$, the value of $a$ that makes $\\sum (x_i - a)^2$ least is",
+    "options": [
+      "$5$",
+      "$6.5$",
+      "$8$",
+      "any value from $5$ to $8$"
+    ],
+    "answer": 1,
+    "explanation": "The sum of squared deviations is least about the mean, $\\frac{2 + 5 + 8 + 11}{4} = 6.5$. Any value from $5$ to $8$ would make the sum of absolute deviations least, not the squared one."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two groups of $10$ observations each have the same mean $20$; their variances are $4$ and $16$. The variance of the combined $20$ observations is",
+    "options": [
+      "$6$",
+      "$20$",
+      "$10$",
+      "$8$"
+    ],
+    "answer": 2,
+    "explanation": "Since the means are equal, no extra spread comes from the difference of means, and the combined variance is the weighted mean of the variances: $\\frac{10(4) + 10(16)}{20} = 10$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "One group has five observations all equal to $10$ and another has five all equal to $14$. The variance of the ten observations together is",
+    "options": [
+      "$0$",
+      "$16$",
+      "$2$",
+      "$4$"
+    ],
+    "answer": 3,
+    "explanation": "Each group alone has variance $0$, but together the mean is $12$ and every observation is $2$ away from it. So the variance is $2^2 = 4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In the data $3, 5, 7, 9, 11$ the largest observation is wrongly recorded as $110$. Which of these measures is still correct?",
+    "options": [
+      "range",
+      "mean",
+      "standard deviation",
+      "median"
+    ],
+    "answer": 3,
+    "explanation": "The middle value stays $7$ whatever the largest value is, so the median is unaffected. The mean, standard deviation and range all depend on the largest value."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In a moderately skewed distribution the mean is $32$ and the median is $35$. By the empirical relation, the mode is about",
+    "options": [
+      "$41$",
+      "$29$",
+      "$38$",
+      "$33$"
+    ],
+    "answer": 0,
+    "explanation": "Mode $\\approx 3\\,\\text{Median} - 2\\,\\text{Mean} = 105 - 64 = 41$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The correlation coefficient between the heights of a group of fathers and their sons, measured in centimetres, is $0.5$. If all the heights are changed to inches, the correlation coefficient becomes",
+    "options": [
+      "$0.5 \\times 2.54$",
+      "$0.25$",
+      "$0.5$",
+      "$\\frac{0.5}{2.54}$"
+    ],
+    "answer": 2,
+    "explanation": "Converting units multiplies every value of both variables by the same positive number. The correlation coefficient does not depend on scale, so it stays $0.5$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The median of a set of $15$ observations is $9$. Each observation $x$ is replaced by $20 - 2x$. The median of the new set is",
+    "options": [
+      "$2$",
+      "$-2$",
+      "$11$",
+      "$18$"
+    ],
+    "answer": 0,
+    "explanation": "The map $x \\mapsto 20 - 2x$ reverses the order but keeps the middle observation in the middle. So the new median is $20 - 2(9) = 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Which of the following pairs cannot be the two regression coefficients $b_{yx}$ and $b_{xy}$ of a data set?",
+    "options": [
+      "$0.9$ and $0.9$",
+      "$1.6$ and $0.8$",
+      "$2.5$ and $0.3$",
+      "$-0.5$ and $-1.2$"
+    ],
+    "answer": 1,
+    "explanation": "The product $b_{yx}b_{xy}$ equals $r^2$, which cannot exceed $1$. Here $1.6 \\times 0.8 = 1.28 > 1$, while the other products are $0.6$, $0.75$ and $0.81$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The two lines of regression of a data set are $2x + 3y = 13$ and $5x - y = 7$. The means $(\\bar{x}, \\bar{y})$ are",
+    "options": [
+      "$\\left(\\frac{7}{5}, -7\\right)$",
+      "$\\left(\\frac{13}{2}, \\frac{13}{3}\\right)$",
+      "$(3, 2)$",
+      "$(2, 3)$"
+    ],
+    "answer": 3,
+    "explanation": "Both regression lines pass through $(\\bar{x}, \\bar{y})$. From the second, $y = 5x - 7$; then $2x + 15x - 21 = 13$ gives $x = 2$ and $y = 3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "If the two lines of regression coincide, the correlation coefficient is",
+    "options": [
+      "$-\\frac{1}{2}$",
+      "$0$",
+      "$\\frac{1}{2}$",
+      "$\\pm 1$"
+    ],
+    "answer": 3,
+    "explanation": "The lines coincide only when the relation is exactly linear, that is, when $r^2 = b_{yx}b_{xy} = 1$, so $r = \\pm 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which of the following can never be negative?",
+    "options": [
+      "variance",
+      "regression coefficient",
+      "coefficient of skewness",
+      "correlation coefficient"
+    ],
+    "answer": 0,
+    "explanation": "Variance is the mean of squared deviations, so it is at least $0$. The other three can all take negative values."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Every pair of values satisfies $y = 7 - 3x$. The correlation coefficient between $x$ and $y$ is",
+    "options": [
+      "$-3$",
+      "$-1$",
+      "$-\\frac{1}{3}$",
+      "$1$"
+    ],
+    "answer": 1,
+    "explanation": "An exact linear relation gives $|r| = 1$, and the negative slope makes $r$ negative, so $r = -1$. The slope's size does not matter, and $r$ cannot be outside $[-1, 1]$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two judges rank five contestants in exactly opposite orders. The rank correlation coefficient between their rankings is",
+    "options": [
+      "$-\\frac{1}{2}$",
+      "$1$",
+      "$0$",
+      "$-1$"
+    ],
+    "answer": 3,
+    "explanation": "The rank differences are $4, 2, 0, -2, -4$, so $\\sum d^2 = 40$ and $\\rho = 1 - \\frac{6 \\times 40}{5 \\times 24} = 1 - 2 = -1$, as perfect disagreement should give."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The four observations $3, 7, 11, x$, where $x > 11$, have their mean equal to their median. The value of $x$ is",
+    "options": [
+      "$9$",
+      "$13$",
+      "$11$",
+      "$15$"
+    ],
+    "answer": 3,
+    "explanation": "With $x > 11$ the median is $\\frac{7 + 11}{2} = 9$. Setting the mean $\\frac{21 + x}{4} = 9$ gives $x = 15$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The arithmetic mean of $7, 11, 15, \\ldots, 87$ is",
+    "options": [
+      "$49$",
+      "$44$",
+      "$47$",
+      "$45$"
+    ],
+    "answer": 2,
+    "explanation": "For an arithmetic progression the mean is the average of the first and last terms: $\\frac{7 + 87}{2} = 47$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A data set has mean $25$ and standard deviation $4$. Its coefficient of variation is",
+    "options": [
+      "$4\\%$",
+      "$6.25\\%$",
+      "$16\\%$",
+      "$21\\%$"
+    ],
+    "answer": 2,
+    "explanation": "Coefficient of variation $= \\frac{\\sigma}{\\bar{x}} \\times 100\\% = \\frac{4}{25} \\times 100\\% = 16\\%$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A student reports for $10$ observations that $\\sum x = 60$ and $\\sum x^2 = 340$. What follows?",
+    "options": [
+      "The variance is $-2$",
+      "The figures cannot be correct, since they give a negative variance",
+      "The standard deviation is $\\sqrt{2}$",
+      "The variance is $2$"
+    ],
+    "answer": 1,
+    "explanation": "The variance would be $\\frac{340}{10} - 6^2 = 34 - 36 = -2$. A variance can never be negative, so the figures must contain a mistake."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For the observations $2, 8, 32, 128$, which form a geometric progression, the geometric mean equals",
+    "options": [
+      "$20$",
+      "$64$",
+      "$16$",
+      "$42.5$"
+    ],
+    "answer": 2,
+    "explanation": "$\\sqrt[4]{2 \\cdot 8 \\cdot 32 \\cdot 128} = \\sqrt[4]{2^{16}} = 2^4 = 16$. The arithmetic mean is $42.5$ and the median is $20$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Which of the following can be the arithmetic, geometric and harmonic means, in that order, of two unequal positive numbers?",
+    "options": [
+      "$5, 4, 3.2$",
+      "$4, 5, 3.2$",
+      "$5, 4, 3.5$",
+      "$5, 4, 4$"
+    ],
+    "answer": 0,
+    "explanation": "We need $A > G > H$ and $G^2 = AH$. Only $5, 4, 3.2$ works: $5 \\times 3.2 = 16 = 4^2$ (the numbers are $2$ and $8$)."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The six observations $3, 8, x, 12, 15, 20$ are in ascending order and their median is $10$. The value of $x$ is",
+    "options": [
+      "$10$",
+      "$9$",
+      "$8$",
+      "$12$"
+    ],
+    "answer": 2,
+    "explanation": "The median of six ordered values is the mean of the third and fourth: $\\frac{x + 12}{2} = 10$, so $x = 8$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A class of $30$ students has mean mark $60$ and another class of $20$ students has mean mark $70$. The mean mark of all $50$ students is",
+    "options": [
+      "$64$",
+      "$62$",
+      "$65$",
+      "$66$"
+    ],
+    "answer": 0,
+    "explanation": "Combined mean $= \\frac{30(60) + 20(70)}{50} = \\frac{3200}{50} = 64$, pulled towards the larger class rather than lying halfway."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The mean of $10$ observations is $20$. If $1$ is added to the first observation, $2$ to the second, and so on up to $10$ added to the tenth, the new mean is",
+    "options": [
+      "$75$",
+      "$25.5$",
+      "$30$",
+      "$21$"
+    ],
+    "answer": 1,
+    "explanation": "The total rises by $1 + 2 + \\cdots + 10 = 55$, so the mean rises by $\\frac{55}{10} = 5.5$ to $25.5$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The standard deviation of the eight observations $8, 8, 8, 8, 18, 18, 18, 18$ is",
+    "options": [
+      "$13$",
+      "$5$",
+      "$25$",
+      "$10$"
+    ],
+    "answer": 1,
+    "explanation": "The mean is $13$ and every observation is exactly $5$ away from it, so the variance is $25$ and the standard deviation is $5$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In a frequency distribution, the frequency of every class is doubled while the class values stay the same. Then",
+    "options": [
+      "the mean is doubled but the standard deviation is unchanged",
+      "the mean is unchanged but the standard deviation is doubled",
+      "the mean and the standard deviation are both doubled",
+      "the mean and the standard deviation are both unchanged"
+    ],
+    "answer": 3,
+    "explanation": "In $\\bar{x} = \\frac{\\sum f x}{\\sum f}$ and $\\sigma^2 = \\frac{\\sum f x^2}{\\sum f} - \\bar{x}^2$, doubling every $f$ doubles each numerator and denominator alike. So neither measure changes."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Ten observations had mean $20$ and standard deviation $4$, but one observation was read as $16$ instead of the correct $26$. The correct variance is",
+    "options": [
+      "$17$",
+      "$21$",
+      "$16$",
+      "$26$"
+    ],
+    "answer": 0,
+    "explanation": "Corrected $\\sum x = 200 + 10 = 210$, mean $21$. Corrected $\\sum x^2 = 10(16 + 400) - 256 + 676 = 4580$, so the variance is $458 - 441 = 17$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Which of the following sets of values for a bivariate data set is impossible?",
+    "options": [
+      "$\\operatorname{Cov}(x, y) = 12,\\ \\sigma_x = 2,\\ \\sigma_y = 5$",
+      "$\\operatorname{Cov}(x, y) = 10,\\ \\sigma_x = 2,\\ \\sigma_y = 5$",
+      "$\\operatorname{Cov}(x, y) = 0,\\ \\sigma_x = 3,\\ \\sigma_y = 7$",
+      "$\\operatorname{Cov}(x, y) = -12,\\ \\sigma_x = 4,\\ \\sigma_y = 5$"
+    ],
+    "answer": 0,
+    "explanation": "$r = \\frac{\\operatorname{Cov}(x, y)}{\\sigma_x\\sigma_y}$ must lie in $[-1, 1]$. The first set gives $r = \\frac{12}{10} = 1.2$, which is impossible; the others give $-0.6$, $1$ and $0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The median of the first ten prime numbers is",
+    "options": [
+      "$12.9$",
+      "$11$",
+      "$12$",
+      "$13$"
+    ],
+    "answer": 2,
+    "explanation": "The first ten primes are $2, 3, 5, 7, 11, 13, 17, 19, 23, 29$. The median is $\\frac{11 + 13}{2} = 12$; $12.9$ is their mean."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For a data set, $u = \\frac{x - 50}{10}$ and the mean of $u$ is $-1.2$. The mean of $x$ is",
+    "options": [
+      "$51.2$",
+      "$62$",
+      "$38$",
+      "$48.8$"
+    ],
+    "answer": 2,
+    "explanation": "$x = 50 + 10u$, so $\\bar{x} = 50 + 10(-1.2) = 38$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For the five values $x = -2, -1, 0, 1, 2$, let $y = x^2$. The correlation coefficient between $x$ and $y$ is",
+    "options": [
+      "$0.5$",
+      "$1$",
+      "$-1$",
+      "$0$"
+    ],
+    "answer": 3,
+    "explanation": "$\\bar{x} = 0$, so $\\operatorname{Cov}(x, y) = \\frac{1}{5}\\sum x^3 = 0$ by symmetry, and $r = 0$. Here $y$ depends on $x$ completely, but not linearly, which is all that $r$ measures."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The regression line of $y$ on $x$ is $y = 4 + 0.5x$ and $\\bar{x} = 10$. The value of $\\bar{y}$ is",
+    "options": [
+      "$14$",
+      "$4.5$",
+      "$5$",
+      "$9$"
+    ],
+    "answer": 3,
+    "explanation": "The regression line passes through $(\\bar{x}, \\bar{y})$, so $\\bar{y} = 4 + 0.5(10) = 9$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The two lines of regression are $3x + 2y = 26$ and $6x + y = 31$. The correlation coefficient is",
+    "options": [
+      "$0.5$",
+      "$-2$",
+      "$-0.5$",
+      "$0.25$"
+    ],
+    "answer": 2,
+    "explanation": "Taking the first as $y$ on $x$ gives $b_{yx} = -\\frac{3}{2}$ and the second as $x$ on $y$ gives $b_{xy} = -\\frac{1}{6}$, with product $\\frac{1}{4} \\le 1$ (the other choice gives product $4$, impossible). So $r = -\\sqrt{1/4} = -0.5$, negative like the coefficients."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which measure of central tendency can be read directly from the intersection of the less-than and more-than ogives?",
+    "options": [
+      "geometric mean",
+      "median",
+      "mean",
+      "harmonic mean"
+    ],
+    "answer": 1,
+    "explanation": "The two ogives cross at the value with half the frequency below it and half above, which is the median."
+  }
+]

@@ -1,0 +1,1442 @@
+[
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "About the limit of a function $f(x)$ as $x \\to a$, which of the following statements is true?",
+    "options": [
+      "The limit exists whenever the left-hand limit at $a$ exists.",
+      "If $f(a)$ is defined, the limit must equal $f(a)$.",
+      "If the limit exists, then $f$ must be continuous at $a$.",
+      "The limit can exist even when $f(a)$ is not defined."
+    ],
+    "answer": 3,
+    "explanation": "A limit depends only on values of $f$ near $a$, not at $a$; for example $\\frac{\\sin x}{x} \\to 1$ as $x \\to 0$ although it is undefined at $0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "About the standard result $\\lim_{x \\to 0}\\frac{\\sin x}{x} = 1$, which of the following statements is true?",
+    "options": [
+      "It gives $\\lim_{x \\to \\infty}\\frac{\\sin x}{x} = 1$.",
+      "It holds equally when $x$ is measured in degrees.",
+      "It gives $\\lim_{x \\to 0}\\frac{\\sin 2x}{x} = 1$.",
+      "It holds only when $x$ is measured in radians."
+    ],
+    "answer": 3,
+    "explanation": "In degrees the limit is $\\frac{\\pi}{180}$, so the value $1$ needs radians. Also $\\frac{\\sin 2x}{x} \\to 2$ and $\\frac{\\sin x}{x} \\to 0$ as $x \\to \\infty$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For $f(x) = \\frac{|x|}{x}$, which of the following statements about $\\lim_{x \\to 0} f(x)$ is true?",
+    "options": [
+      "The limit fails to exist only because $f$ is not defined at $x = 0$.",
+      "The limit is $0$, because $|x|$ and $x$ both tend to $0$.",
+      "The left-hand limit is $-1$ and the right-hand limit is $1$, so the limit does not exist.",
+      "The limit is $1$, because $|x|$ and $x$ have the same size."
+    ],
+    "answer": 2,
+    "explanation": "For $x > 0$, $f(x) = 1$; for $x < 0$, $f(x) = -1$. The one-sided limits differ, so the two-sided limit does not exist."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "About forms met while evaluating limits, which of the following statements is true?",
+    "options": [
+      "$\\frac{0}{\\infty}$ is an indeterminate form.",
+      "$\\infty + \\infty$ is an indeterminate form.",
+      "$0^\\infty$ is an indeterminate form.",
+      "$1^\\infty$ is an indeterminate form."
+    ],
+    "answer": 3,
+    "explanation": "A base tending to $1$ raised to a growing power can approach any positive value, so $1^\\infty$ is indeterminate. The forms $0^\\infty$ and $\\frac{0}{\\infty}$ always give $0$, and $\\infty + \\infty$ gives $\\infty$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "About limits of functions that involve $\\sin\\frac{1}{x}$, which of the following statements is true?",
+    "options": [
+      "$\\lim_{x \\to \\infty} x\\sin\\frac{1}{x} = 0$.",
+      "$\\lim_{x \\to 0} x\\sin\\frac{1}{x}$ does not exist, because $\\sin\\frac{1}{x}$ oscillates.",
+      "$\\lim_{x \\to 0}\\sin\\frac{1}{x} = 0$, because sine is bounded.",
+      "Since $-x^2 \\le x^2\\sin\\frac{1}{x} \\le x^2$, $\\lim_{x \\to 0} x^2\\sin\\frac{1}{x} = 0$."
+    ],
+    "answer": 3,
+    "explanation": "Both bounds tend to $0$, so the squeeze theorem gives $0$. $\\sin\\frac{1}{x}$ has no limit at $0$, $x\\sin\\frac{1}{x} \\to 0$ by squeezing, and $x\\sin\\frac{1}{x} = \\frac{\\sin(1/x)}{1/x} \\to 1$ as $x \\to \\infty$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "About limits of the type $(1 + \\text{small})^{\\text{large}}$, which of the following statements is true?",
+    "options": [
+      "$\\lim_{x \\to \\infty}\\left(1 + \\frac{1}{x}\\right)^x = 1$, because $1 + \\frac{1}{x} \\to 1$.",
+      "$\\lim_{x \\to \\infty}\\left(1 + \\frac{2}{x}\\right)^x = e^2$",
+      "$\\lim_{x \\to \\infty}\\left(1 - \\frac{1}{x}\\right)^x = -e$",
+      "$\\lim_{x \\to \\infty}\\left(1 + \\frac{1}{x}\\right)^{2x} = 2e$"
+    ],
+    "answer": 1,
+    "explanation": "$\\left(1 + \\frac{2}{x}\\right)^x = \\left[\\left(1 + \\frac{2}{x}\\right)^{x/2}\\right]^2 \\to e^2$. The others are $e$, $e^2$ and $e^{-1}$ respectively."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "About continuity of a function $f$ at $x = a$, which of the following statements is true?",
+    "options": [
+      "$f$ is continuous at $a$ as soon as both one-sided limits at $a$ exist.",
+      "$f$ is continuous at $a$ exactly when $\\lim_{x \\to a} f(x)$ exists and equals $f(a)$.",
+      "$f$ is continuous at $a$ as soon as $f(a)$ is defined.",
+      "$f$ is continuous at $a$ only if $f$ is differentiable at $a$."
+    ],
+    "answer": 1,
+    "explanation": "Continuity needs $f(a)$ defined, the limit existing, and the two being equal. Equal one-sided limits alone or a defined value alone are not enough, and $|x|$ is continuous at $0$ without being differentiable there."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "About removable discontinuities, which of the following statements is true?",
+    "options": [
+      "$\\frac{x^2 - 9}{x - 3}$ has a removable discontinuity at $x = 3$, removed by defining its value there as $0$.",
+      "A jump discontinuity can be removed by redefining the function at one point.",
+      "$\\frac{1}{x - 3}$ has a removable discontinuity at $x = 3$.",
+      "$\\frac{x^2 - 9}{x - 3}$ has a removable discontinuity at $x = 3$, removed by defining its value there as $6$."
+    ],
+    "answer": 3,
+    "explanation": "For $x \\ne 3$, $\\frac{x^2 - 9}{x - 3} = x + 3 \\to 6$, so setting the value $6$ makes it continuous. $\\frac{1}{x - 3}$ is unbounded near $3$, and a jump has unequal one-sided limits, which no single value can fix."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "About the continuity of some familiar functions, which of the following statements is true?",
+    "options": [
+      "$\\sqrt{x}$ is continuous at every real number.",
+      "$|x|$ is continuous at $x = 0$.",
+      "$\\frac{1}{x}$ is continuous at every real number.",
+      "$[x]$, the greatest integer function, is continuous at $x = 2$."
+    ],
+    "answer": 1,
+    "explanation": "$\\lim_{x \\to 0}|x| = 0 = |0|$. $[x]$ jumps at every integer, $\\frac{1}{x}$ is undefined at $0$, and $\\sqrt{x}$ is not defined for $x < 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Let $f$ and $g$ be real functions. Which of the following statements is true?",
+    "options": [
+      "If $fg$ is continuous at $a$, then $f$ is continuous at $a$.",
+      "If $f$ and $g$ are continuous at $a$, then $\\frac{f}{g}$ is continuous at $a$.",
+      "If $f$ and $g$ are continuous at $a$, then $fg$ is continuous at $a$.",
+      "If $f + g$ is continuous at $a$, then $f$ and $g$ are both continuous at $a$."
+    ],
+    "answer": 2,
+    "explanation": "The product of limits is the limit of the product, so $fg$ is continuous. $f = [x]$, $g = -[x]$ breaks the sum claim; $\\frac{f}{g}$ needs $g(a) \\ne 0$; and $f = [x]$, $g = 0$ breaks the product claim."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "About the intermediate value theorem for a function $f$ on $[1, 2]$, which of the following statements is true?",
+    "options": [
+      "If $f(1) < 0 < f(2)$, then $f$ has a zero in $(1, 2)$ even if $f$ is not continuous.",
+      "If $f$ is continuous on $[1, 2]$ and $f(1) < 0 < f(2)$, then $f$ has at least one zero in $(1, 2)$.",
+      "If $f$ is continuous on $[1, 2]$ and $f(1)$, $f(2)$ have the same sign, then $f$ has no zero in $(1, 2)$.",
+      "If $f$ is continuous on $[1, 2]$ and $f(1) < 0 < f(2)$, then $f$ has exactly one zero in $(1, 2)$."
+    ],
+    "answer": 1,
+    "explanation": "The theorem guarantees at least one zero, not exactly one. Without continuity the graph can jump over $0$, and with end values of the same sign a continuous $f$ can still dip across zero and back, as $(x - 1.5)^2 - 0.01$ does."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "About limits of rational functions as $x$ becomes large, which of the following statements is true?",
+    "options": [
+      "$\\lim_{x \\to -\\infty}\\frac{3x^2 + 1}{5x^2} = -\\frac{3}{5}$",
+      "$\\lim_{x \\to \\infty}\\frac{3x^3}{5x^2 + 1} = 0$",
+      "$\\lim_{x \\to \\infty}\\frac{3x^2 + 1}{5x^2 - x} = \\frac{3}{5}$",
+      "$\\lim_{x \\to \\infty}\\frac{3x^2 + 1}{5x^3} = \\frac{3}{5}$"
+    ],
+    "answer": 2,
+    "explanation": "With equal degrees the limit is the ratio of leading coefficients, $\\frac{3}{5}$, for $x \\to \\infty$ and $x \\to -\\infty$ alike. A higher denominator degree gives $0$; a higher numerator degree gives an infinite limit."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "About $\\lim_{x \\to \\infty}\\left(\\sqrt{x^2 + x} - x\\right)$, which of the following statements is true?",
+    "options": [
+      "It equals $0$, since both terms grow like $x$.",
+      "It equals $1$.",
+      "It does not exist, because it has the form $\\infty - \\infty$.",
+      "It equals $\\frac{1}{2}$."
+    ],
+    "answer": 3,
+    "explanation": "Multiplying by the conjugate: $\\frac{x}{\\sqrt{x^2 + x} + x} = \\frac{1}{\\sqrt{1 + 1/x} + 1} \\to \\frac{1}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "About some standard limits, which of the following statements is false?",
+    "options": [
+      "$\\lim_{x \\to 0}\\frac{\\ln(1 + x)}{x} = 1$",
+      "$\\lim_{x \\to 0}\\frac{a^x - 1}{x} = a$ for $a > 0$",
+      "$\\lim_{x \\to 0}\\frac{1 - \\cos x}{x} = 0$",
+      "$\\lim_{x \\to 0}\\frac{e^x - 1}{x} = 1$"
+    ],
+    "answer": 1,
+    "explanation": "The correct value is $\\lim_{x \\to 0}\\frac{a^x - 1}{x} = \\ln a$, not $a$. The other three are standard results."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "About $\\lim_{x \\to 2}\\frac{x^5 - 32}{x - 2}$, which of the following statements is true?",
+    "options": [
+      "It equals $0$, because the numerator tends to $0$.",
+      "It does not exist, because the denominator tends to $0$.",
+      "It equals $16$.",
+      "It equals $80$, the derivative of $x^5$ at $x = 2$."
+    ],
+    "answer": 3,
+    "explanation": "$\\lim_{x \\to a}\\frac{x^n - a^n}{x - a} = na^{n - 1}$, so the value is $5 \\cdot 2^4 = 80$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Let $f(x) = kx + 1$ for $x \\le 2$ and $f(x) = x^2$ for $x > 2$. Which of the following statements is true?",
+    "options": [
+      "$f$ is continuous at $x = 2$ when $k = \\frac{3}{2}$.",
+      "$f$ is continuous at $x = 2$ when $k = 2$.",
+      "$f$ is continuous at $x = 2$ when $k = \\frac{1}{2}$.",
+      "$f$ is continuous at $x = 2$ for every $k$, since both pieces are polynomials."
+    ],
+    "answer": 0,
+    "explanation": "Continuity needs $2k + 1 = 2^2 = 4$, so $k = \\frac{3}{2}$. The value $k = 2$ comes from dropping the $+1$, and $k = \\frac{1}{2}$ from using $x$ instead of $x^2$ on the right."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "About the continuity of a composite function $f \\circ g$, which of the following statements is true?",
+    "options": [
+      "If $g$ is continuous at $a$ and $f$ is continuous at $g(a)$, then $f \\circ g$ is continuous at $a$.",
+      "If $g$ is continuous at $a$ and $f$ is continuous at $a$, then $f \\circ g$ is continuous at $a$.",
+      "If $f \\circ g$ is continuous at $a$, then $g$ is continuous at $a$.",
+      "The composite of two discontinuous functions is always discontinuous."
+    ],
+    "answer": 0,
+    "explanation": "$f$ must be continuous at the point $g(a)$, where its input actually sits. A constant $f$ makes $f \\circ g$ continuous whatever $g$ is; and with $g(x) = x + \\frac{1}{2}$ and $f(x) = [x]$ at $a = \\frac{1}{2}$, both are continuous at $\\frac{1}{2}$ but $f \\circ g = \\left[x + \\frac{1}{2}\\right]$ is not."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "About the behaviour of $\\frac{1}{x}$, which of the following statements is true?",
+    "options": [
+      "$\\lim_{x \\to 0}\\frac{1}{x} = \\infty$.",
+      "$\\lim_{x \\to \\infty}\\frac{1}{x} = \\infty$.",
+      "$\\lim_{x \\to 0^+}\\frac{1}{x} = +\\infty$ and $\\lim_{x \\to 0^-}\\frac{1}{x} = -\\infty$.",
+      "$\\lim_{x \\to 0^+}\\frac{1}{x} = 0$."
+    ],
+    "answer": 2,
+    "explanation": "For small positive $x$, $\\frac{1}{x}$ is large positive; for small negative $x$ it is large negative. The one-sided behaviours differ, so there is no single two-sided limit, and $\\frac{1}{x} \\to 0$ as $x \\to \\infty$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "About the algebra of limits as $x \\to a$, which of the following statements is true?",
+    "options": [
+      "If $\\lim f(x) = 0$, then $\\lim f(x)g(x) = 0$ for every function $g$.",
+      "If $\\lim f(x) = 2$ and $\\lim g(x) = 3$, then $\\lim\\frac{f(x)}{g(x)} = \\frac{2}{3}$.",
+      "If $\\lim f(x)g(x)$ exists, then $\\lim f(x)$ exists.",
+      "If $\\lim\\,[f(x) + g(x)]$ exists, then $\\lim f(x)$ and $\\lim g(x)$ both exist."
+    ],
+    "answer": 1,
+    "explanation": "The quotient law applies because the denominator's limit $3$ is not zero. Counterexamples break the rest: $\\frac{1}{x}$ and $-\\frac{1}{x}$ at $0$ for the sum, $\\frac{1}{x}$ and $x$ for the product, and $f = x$, $g = \\frac{1}{x^2}$ for the last."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "About $\\lim_{x \\to 0}\\frac{\\sin 3x}{\\sin 5x}$, which of the following statements is true?",
+    "options": [
+      "It does not exist, because it has the form $\\frac{0}{0}$.",
+      "It equals $1$, because both sines tend to $0$.",
+      "It equals $\\frac{3}{5}$.",
+      "It equals $\\frac{5}{3}$."
+    ],
+    "answer": 2,
+    "explanation": "$\\frac{\\sin 3x}{\\sin 5x} = \\frac{\\sin 3x}{3x} \\cdot \\frac{5x}{\\sin 5x} \\cdot \\frac{3}{5} \\to 1 \\cdot 1 \\cdot \\frac{3}{5} = \\frac{3}{5}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "About the continuity of some functions on their domains, which of the following statements is false?",
+    "options": [
+      "$f(x) = \\frac{x^2}{x}$ is continuous on all of $\\mathbb{R}$.",
+      "$\\tan x$ is continuous at every point of its domain.",
+      "$|x|$ is continuous at every real $x$.",
+      "$\\ln x$ is continuous at every $x > 0$."
+    ],
+    "answer": 0,
+    "explanation": "$\\frac{x^2}{x}$ is not defined at $x = 0$, so it cannot be continuous there, although it equals $x$ elsewhere. The other three statements are true."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Let $[x]$ denote the greatest integer not exceeding $x$. Which of the following statements is true?",
+    "options": [
+      "$\\lim_{x \\to 2^-}[x] = 1$",
+      "$\\lim_{x \\to 2}[x] = 2$",
+      "$\\lim_{x \\to 2.5}[x]$ does not exist.",
+      "$\\lim_{x \\to 2^+}[x] = 1$"
+    ],
+    "answer": 0,
+    "explanation": "Just left of $2$, $[x] = 1$; just right of $2$, $[x] = 2$. So the left limit is $1$, the two-sided limit at $2$ does not exist, and near $2.5$ the function is constantly $2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "About the link between continuity and differentiability, which of the following statements is true?",
+    "options": [
+      "A function continuous at a point is differentiable at that point.",
+      "A function discontinuous at a point can still be differentiable there.",
+      "Every continuous function has a tangent line of finite slope at each point.",
+      "A function differentiable at a point is continuous at that point."
+    ],
+    "answer": 3,
+    "explanation": "Differentiability forces $f(a + h) - f(a) = h \\cdot \\frac{f(a + h) - f(a)}{h} \\to 0 \\cdot f'(a) = 0$, which is continuity. $|x|$ at $0$ is continuous but has no tangent slope."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A function is built as $f(x) = x\\sin\\frac{1}{x}$ away from the origin, with $f(0) = 0$ filled in. Judging its behaviour at the origin, which of the following statements is true?",
+    "options": [
+      "$f$ is discontinuous at $0$, because $\\sin\\frac{1}{x}$ oscillates.",
+      "$f$ is continuous at $0$ and $f'(0) = 1$.",
+      "$f$ is continuous at $0$ but not differentiable at $0$.",
+      "$f$ is differentiable at $0$ with $f'(0) = 0$."
+    ],
+    "answer": 2,
+    "explanation": "$|f(x)| \\le |x| \\to 0$ gives continuity. But $\\frac{f(h) - f(0)}{h} = \\sin\\frac{1}{h}$ has no limit as $h \\to 0$, so $f'(0)$ does not exist."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "About the limits of $e^{1/x}$, which of the following statements is true?",
+    "options": [
+      "$\\lim_{x \\to 0^+} e^{1/x} = 0$",
+      "$\\lim_{x \\to \\infty} e^{1/x} = \\infty$",
+      "$\\lim_{x \\to 0^-} e^{1/x} = 0$",
+      "$\\lim_{x \\to 0^-} e^{1/x} = -\\infty$"
+    ],
+    "answer": 2,
+    "explanation": "As $x \\to 0^-$, $\\frac{1}{x} \\to -\\infty$ and $e^{1/x} \\to 0$. As $x \\to 0^+$ it grows without bound, and as $x \\to \\infty$, $\\frac{1}{x} \\to 0$ so $e^{1/x} \\to 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "About the points where $f(x) = \\frac{x + 1}{x^2 - 4}$ is discontinuous, which of the following statements is true?",
+    "options": [
+      "$f$ is discontinuous only at $x = 2$ and $x = -2$.",
+      "$f$ is discontinuous at $x = -1$, where the numerator vanishes.",
+      "$f$ is discontinuous only at $x = 2$.",
+      "$f$ is continuous everywhere, since rational functions are continuous."
+    ],
+    "answer": 0,
+    "explanation": "A rational function is continuous wherever its denominator is non-zero. $x^2 - 4 = 0$ at $x = \\pm 2$, and a zero of the numerator causes no break."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Let $f(x) = \\frac{x^2 - 1}{|x - 1|}$ for $x \\ne 1$. Which of the following statements is true?",
+    "options": [
+      "$\\lim_{x \\to 1} f(x) = 0$",
+      "$\\lim_{x \\to 1} f(x) = 2$",
+      "The left-hand limit at $x = 1$ is $-2$ and the right-hand limit is $2$.",
+      "The left-hand limit at $x = 1$ is $2$ and the right-hand limit is $-2$."
+    ],
+    "answer": 2,
+    "explanation": "For $x > 1$, $f(x) = x + 1 \\to 2$. For $x < 1$, $|x - 1| = 1 - x$, so $f(x) = -(x + 1) \\to -2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "About how fast functions grow as $x \\to \\infty$, which of the following statements is true?",
+    "options": [
+      "$\\lim_{x \\to \\infty} x^{1/x} = 0$",
+      "$\\lim_{x \\to \\infty}\\frac{e^x}{x^{10}} = 0$",
+      "$\\lim_{x \\to \\infty}\\frac{x}{e^x} = 1$",
+      "$\\lim_{x \\to \\infty}\\frac{\\ln x}{x} = 0$"
+    ],
+    "answer": 3,
+    "explanation": "$\\ln x$ grows more slowly than $x$, so the ratio tends to $0$. Also $\\frac{x}{e^x} \\to 0$, $x^{1/x} = e^{(\\ln x)/x} \\to 1$, and $e^x$ beats any power so $\\frac{e^x}{x^{10}} \\to \\infty$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Let $f(x) = 3$ for $x \\ne 1$ and $f(1) = 5$. Which of the following statements is true?",
+    "options": [
+      "$\\lim_{x \\to 1} f(x) = 3$",
+      "$\\lim_{x \\to 1} f(x) = 5$",
+      "$\\lim_{x \\to 1} f(x)$ does not exist, because $f$ jumps at $x = 1$.",
+      "$\\lim_{x \\to 1} f(x) = 4$"
+    ],
+    "answer": 0,
+    "explanation": "Near $x = 1$ (but not at it) $f$ is always $3$, so the limit is $3$. The value $f(1) = 5$ does not affect the limit; it only makes $f$ discontinuous there."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Let $f$ be a real function. Which of the following statements is true?",
+    "options": [
+      "If $f$ is continuous on $(0, 1)$, then $f$ is bounded on $(0, 1)$.",
+      "If $f$ is continuous at $a$, then $|f|$ is continuous at $a$.",
+      "If $f$ is continuous at $a$, then $f$ is continuous on some interval around $a$.",
+      "If $|f|$ is continuous at $a$, then $f$ is continuous at $a$."
+    ],
+    "answer": 1,
+    "explanation": "$\\big||f(x)| - |f(a)|\\big| \\le |f(x) - f(a)|$, so $|f|$ inherits continuity. $f = 1$ on rationals, $-1$ on irrationals has $|f|$ constant; $\\frac{1}{x}$ is unbounded on $(0, 1)$; and $x$ on rationals, $0$ on irrationals is continuous only at $0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "About the definition of the derivative $f'(a)$, which of the following statements is true?",
+    "options": [
+      "$f'(a) = \\frac{f(a + h) - f(a)}{h}$ for any fixed small $h$.",
+      "$f'(a) = \\lim_{h \\to 0}\\frac{f(a + h) - f(a - h)}{h}$",
+      "$f'(a) = \\lim_{x \\to a}\\frac{f(x) - f(a)}{x + a}$",
+      "$f'(a) = \\lim_{h \\to 0}\\frac{f(a + h) - f(a)}{h}$"
+    ],
+    "answer": 3,
+    "explanation": "The derivative is the limit of the difference quotient as $h \\to 0$. A fixed $h$ gives only an average rate, the symmetric quotient over $h$ gives $2f'(a)$, and the denominator must be $x - a$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "About derivatives of powers, which of the following statements is true?",
+    "options": [
+      "$\\frac{d}{dx}\\sqrt{x} = \\frac{1}{2\\sqrt{x}}$",
+      "$\\frac{d}{dx}2^x = x \\cdot 2^{x - 1}$",
+      "$\\frac{d}{dx}x^{-1} = x^{-2}$",
+      "$\\frac{d}{dx}x^{3/2} = \\frac{3}{2}x^{3/2}$"
+    ],
+    "answer": 0,
+    "explanation": "$\\frac{d}{dx}x^{1/2} = \\frac{1}{2}x^{-1/2}$. The others should be $-x^{-2}$, $2^x\\ln 2$ (the power rule does not apply to a variable exponent) and $\\frac{3}{2}x^{1/2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For differentiable functions $u$ and $v$ of $x$ (with $v \\ne 0$ where needed), which of the following statements is false?",
+    "options": [
+      "$(ku)' = ku'$ for a constant $k$",
+      "$\\left(\\frac{u}{v}\\right)' = \\frac{u'v - uv'}{v^2}$",
+      "$(uv)' = u'v'$",
+      "$(uv)' = u'v + uv'$"
+    ],
+    "answer": 2,
+    "explanation": "The product rule is $(uv)' = u'v + uv'$, not $u'v'$; for example $(x \\cdot x)' = 2x$, while $1 \\cdot 1 = 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "About the chain rule, which of the following statements is true?",
+    "options": [
+      "$\\frac{d}{dx}e^{x^2} = e^{x^2}$",
+      "$\\frac{d}{dx}\\sin(x^2) = 2x\\cos(x^2)$",
+      "$\\frac{d}{dx}\\sin^2 x = 2\\sin x$",
+      "$\\frac{d}{dx}\\cos 3x = 3\\sin 3x$"
+    ],
+    "answer": 1,
+    "explanation": "Outer derivative $\\cos(x^2)$ times inner derivative $2x$. The others should be $2\\sin x\\cos x$, $-3\\sin 3x$ and $2xe^{x^2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "About derivatives of trigonometric functions, which of the following statements is true?",
+    "options": [
+      "$\\frac{d}{dx}\\cot x = \\csc^2 x$",
+      "$\\frac{d}{dx}\\sec x = \\sec x\\tan x$",
+      "$\\frac{d}{dx}\\csc x = \\csc x\\cot x$",
+      "$\\frac{d}{dx}\\tan x = \\sec x\\tan x$"
+    ],
+    "answer": 1,
+    "explanation": "$\\sec x = (\\cos x)^{-1}$ gives $\\frac{\\sin x}{\\cos^2 x} = \\sec x\\tan x$. The others should be $-\\csc^2 x$, $-\\csc x\\cot x$ and $\\sec^2 x$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "About derivatives of inverse trigonometric functions, which of the following statements is true?",
+    "options": [
+      "$\\frac{d}{dx}\\tan^{-1}x = \\frac{1}{1 + x^2}$",
+      "$\\frac{d}{dx}\\sec^{-1}x = \\frac{1}{x\\sqrt{1 + x^2}}$ for $x > 1$",
+      "$\\frac{d}{dx}\\cos^{-1}x = \\frac{1}{\\sqrt{1 - x^2}}$",
+      "$\\frac{d}{dx}\\sin^{-1}x = \\frac{1}{\\sqrt{1 + x^2}}$"
+    ],
+    "answer": 0,
+    "explanation": "From $y = \\tan^{-1}x$, $\\sec^2 y\\,y' = 1$, so $y' = \\frac{1}{1 + x^2}$. The others should be $\\frac{1}{\\sqrt{1 - x^2}}$, $-\\frac{1}{\\sqrt{1 - x^2}}$ and $\\frac{1}{x\\sqrt{x^2 - 1}}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "About derivatives of logarithms (for $x > 0$), which of the following statements is true?",
+    "options": [
+      "$\\frac{d}{dx}\\ln(\\ln x) = \\frac{1}{\\ln x}$ for $x > 1$",
+      "$\\frac{d}{dx}\\ln(2x) = \\frac{2}{x}$",
+      "$\\frac{d}{dx}\\log_{10}x = \\frac{1}{x\\ln 10}$",
+      "$\\frac{d}{dx}\\ln(x^2) = \\frac{1}{x^2}$"
+    ],
+    "answer": 2,
+    "explanation": "$\\log_{10}x = \\frac{\\ln x}{\\ln 10}$, so its derivative is $\\frac{1}{x\\ln 10}$. The others should be $\\frac{1}{x}$, $\\frac{2}{x}$ and $\\frac{1}{x\\ln x}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "About the differentiability of $f(x) = |x - 2|$ at its corner and elsewhere, which of the following statements is true?",
+    "options": [
+      "$f$ is not differentiable at $x = 2$, because its left derivative is $-1$ and its right derivative is $1$.",
+      "$f$ is not differentiable at $x = 2$, because it is not continuous there.",
+      "$f$ is differentiable at $x = 2$ with derivative $0$, because it has a minimum there.",
+      "$f$ is not differentiable at $x = 0$."
+    ],
+    "answer": 0,
+    "explanation": "$f$ is continuous at $2$, but its slope is $-1$ to the left and $1$ to the right, so no single derivative exists. At $x = 0$ it is simply $2 - x$, which is differentiable."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "About differentiability at $x = 0$ of powers of $x$, which of the following statements is true?",
+    "options": [
+      "$x^{1/3}$ is continuous at $0$ but not differentiable there, as its tangent is vertical.",
+      "$x^{1/3}$ is differentiable at $0$ with derivative $0$.",
+      "$x^{2/3}$ is differentiable at $0$.",
+      "$x^{4/3}$ is not differentiable at $0$."
+    ],
+    "answer": 0,
+    "explanation": "$\\frac{h^{1/3}}{h} = h^{-2/3} \\to \\infty$, so $x^{1/3}$ has a vertical tangent at $0$. $x^{2/3}$ has a cusp there, while $\\frac{h^{4/3}}{h} = h^{1/3} \\to 0$ makes $x^{4/3}$ differentiable."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For the circle $x^2 + y^2 = 25$ (with $y \\ne 0$), which of the following statements is true?",
+    "options": [
+      "$\\frac{dy}{dx} = -\\frac{y}{x}$",
+      "$\\frac{dy}{dx} = -\\frac{x}{y}$",
+      "$\\frac{dy}{dx} = 0$, because the right-hand side is a constant.",
+      "$\\frac{dy}{dx} = \\frac{x}{y}$"
+    ],
+    "answer": 1,
+    "explanation": "Differentiating gives $2x + 2y\\frac{dy}{dx} = 0$, so $\\frac{dy}{dx} = -\\frac{x}{y}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For the curve $x = t^2$, $y = t^3$ (with $t \\ne 0$), which of the following statements is true?",
+    "options": [
+      "$\\frac{dy}{dx} = 3t^2$",
+      "$\\frac{d^2y}{dx^2} = \\frac{3}{2}$",
+      "$\\frac{dy}{dx} = \\frac{2t}{3}$",
+      "$\\frac{dy}{dx} = \\frac{3t}{2}$"
+    ],
+    "answer": 3,
+    "explanation": "$\\frac{dy}{dx} = \\frac{3t^2}{2t} = \\frac{3t}{2}$. For the second derivative one must divide again by $\\frac{dx}{dt}$: $\\frac{3/2}{2t} = \\frac{3}{4t}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "About higher derivatives, which of the following statements is false?",
+    "options": [
+      "The fourth derivative of $\\sin x$ is $\\sin x$.",
+      "The third derivative of $x^2$ is $0$.",
+      "The second derivative of $e^{2x}$ is $4e^{2x}$.",
+      "The $n$th derivative of $x^n$ is $n$."
+    ],
+    "answer": 3,
+    "explanation": "Differentiating $x^n$ $n$ times gives $n(n - 1)\\cdots 1 = n!$, not $n$. The other three statements are true."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "About the derivative of $y = x^x$ for $x > 0$, which of the following statements is true?",
+    "options": [
+      "$\\frac{dy}{dx} = x \\cdot x^{x - 1}$",
+      "$\\frac{dy}{dx} = x^x\\ln x$",
+      "$\\frac{dy}{dx} = x^x(1 + \\ln x)$",
+      "$x^x$ cannot be differentiated, because both base and exponent vary."
+    ],
+    "answer": 2,
+    "explanation": "$\\ln y = x\\ln x$, so $\\frac{1}{y}\\frac{dy}{dx} = \\ln x + 1$ and $\\frac{dy}{dx} = x^x(1 + \\ln x)$. The power rule and the exponential rule each give only one of the two parts."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Let $g$ be the inverse of a differentiable one-one function $f$, and $f'(a) \\ne 0$. Which of the following statements is true?",
+    "options": [
+      "$g'(x) = \\frac{1}{f(x)}$",
+      "$g'(f(a)) = \\frac{1}{f'(a)}$",
+      "$g'(f(a)) = -\\frac{1}{f'(a)}$",
+      "$g'(a) = \\frac{1}{f'(a)}$"
+    ],
+    "answer": 1,
+    "explanation": "Differentiating $g(f(x)) = x$ gives $g'(f(x))f'(x) = 1$, so at $x = a$, $g'(f(a)) = \\frac{1}{f'(a)}$. The derivative of $g$ is taken at the image point $f(a)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "About the derivative of $x^2$ with respect to $x^3$ (for $x \\ne 0$), which of the following statements is true?",
+    "options": [
+      "It equals $6x^3$.",
+      "It equals $\\frac{2}{3x}$.",
+      "It equals $2x$.",
+      "It equals $\\frac{3x}{2}$."
+    ],
+    "answer": 1,
+    "explanation": "$\\frac{d(x^2)}{d(x^3)} = \\frac{2x}{3x^2} = \\frac{2}{3x}$; one divides the two derivatives with respect to $x$, not multiplies them."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "About derivatives of expressions with constants, which of the following statements is true?",
+    "options": [
+      "$\\frac{d}{dx}(\\ln 5) = \\frac{1}{5}$",
+      "$\\frac{d}{dx}(e^2) = 0$",
+      "$\\frac{d}{dx}\\left(x + \\sin\\frac{\\pi}{6}\\right) = 1 + \\cos\\frac{\\pi}{6}$",
+      "$\\frac{d}{dx}(e^2 \\cdot e^x) = e^x$"
+    ],
+    "answer": 1,
+    "explanation": "$e^2$ is a constant, so its derivative is $0$. Likewise $\\ln 5$ and $\\sin\\frac{\\pi}{6}$ are constants, and $e^2 e^x$ differentiates to $e^2 e^x$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Using the limit definition of the derivative of $f(x) = x^3$ at the point $x = 2$, which of the following statements is true?",
+    "options": [
+      "$\\lim_{h \\to 0}\\frac{(2 + 2h)^3 - 8}{h} = 12$",
+      "$\\lim_{h \\to 0}\\frac{(2 + h)^3 - 8}{h} = 8$",
+      "$\\lim_{h \\to 0}\\frac{(2 + h)^3 - 8}{h} = 12$",
+      "$\\lim_{h \\to 0}\\frac{(2 + h)^3 - (2 - h)^3}{h} = 12$"
+    ],
+    "answer": 2,
+    "explanation": "The first limit is $f'(2) = 3 \\cdot 2^2 = 12$. The symmetric quotient over $h$ gives $2f'(2) = 24$, and stepping by $2h$ also gives $2f'(2) = 24$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "About derivatives and symmetry, which of the following statements is true?",
+    "options": [
+      "The derivative of a differentiable even function is odd.",
+      "The derivative of a differentiable odd function is odd.",
+      "The derivative of a differentiable even function is even.",
+      "The derivative of a differentiable periodic function need not be periodic."
+    ],
+    "answer": 0,
+    "explanation": "Differentiating $f(-x) = f(x)$ gives $-f'(-x) = f'(x)$, so $f'$ is odd. Similarly the derivative of an odd function is even, and $f(x + p) = f(x)$ gives $f'(x + p) = f'(x)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For the curve $x = a\\cos t$, $y = a\\sin t$ with $a > 0$ and $\\sin t \\ne 0$, which of the following statements is true?",
+    "options": [
+      "$\\frac{dy}{dx} = a\\cos t$",
+      "$\\frac{dy}{dx} = -\\tan t$",
+      "$\\frac{dy}{dx} = -\\cot t$",
+      "$\\frac{dy}{dx} = \\cot t$"
+    ],
+    "answer": 2,
+    "explanation": "$\\frac{dy}{dt} = a\\cos t$ and $\\frac{dx}{dt} = -a\\sin t$, so $\\frac{dy}{dx} = \\frac{a\\cos t}{-a\\sin t} = -\\cot t$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For $|x| < 1$, about the derivative of $\\tan^{-1}\\frac{2x}{1 - x^2}$, which of the following statements is true?",
+    "options": [
+      "It equals $\\frac{1}{1 + x^2}$.",
+      "It equals $-\\frac{2}{1 + x^2}$.",
+      "It equals $\\frac{2}{1 + x^2}$.",
+      "It equals $\\frac{2x}{1 + x^2}$."
+    ],
+    "answer": 2,
+    "explanation": "With $x = \\tan\\theta$ and $|\\theta| < \\frac{\\pi}{4}$, the expression is $\\tan^{-1}(\\tan 2\\theta) = 2\\theta = 2\\tan^{-1}x$, whose derivative is $\\frac{2}{1 + x^2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "About derivatives of a function composed with its inverse, which of the following statements is true?",
+    "options": [
+      "$\\frac{d}{dx}\\ln(e^{x^2}) = x^2$",
+      "$\\frac{d}{dx}e^{\\ln x} = 1$ for $x > 0$",
+      "$\\frac{d}{dx}\\tan^{-1}(\\tan x) = \\sec^2 x$ for $|x| < \\frac{\\pi}{2}$",
+      "$\\frac{d}{dx}\\sin(\\sin^{-1}x) = \\cos(\\sin^{-1}x)$ for $|x| < 1$"
+    ],
+    "answer": 1,
+    "explanation": "$e^{\\ln x} = x$, whose derivative is $1$. Likewise $\\ln(e^{x^2}) = x^2$ has derivative $2x$, and $\\sin(\\sin^{-1}x) = x$ and $\\tan^{-1}(\\tan x) = x$ each have derivative $1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "About the Leibniz notation for $y = f(x)$, which of the following statements is true?",
+    "options": [
+      "$\\frac{dy}{dx}$ gives the rate of change of $y$ with respect to $x$.",
+      "$\\frac{d^2y}{dx^2} = \\left(\\frac{dy}{dx}\\right)^2$",
+      "$\\frac{dy}{dx}$ is the ratio $\\frac{y}{x}$.",
+      "$\\frac{dy}{dx} \\cdot \\frac{dx}{dy} = 0$"
+    ],
+    "answer": 0,
+    "explanation": "$\\frac{dy}{dx}$ is the instantaneous rate of change of $y$ with $x$. The second derivative is the derivative of $\\frac{dy}{dx}$, not its square, and $\\frac{dy}{dx} \\cdot \\frac{dx}{dy} = 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "About the $n$th derivative of $\\frac{1}{x}$ (for $x \\ne 0$), which of the following statements is true?",
+    "options": [
+      "It equals $\\frac{(-1)^n n!}{x^{n + 1}}$.",
+      "It equals $\\frac{(-1)^n n!}{x^n}$.",
+      "It equals $\\frac{(-1)^n}{x^{n + 1}}$.",
+      "It equals $\\frac{n!}{x^{n + 1}}$."
+    ],
+    "answer": 0,
+    "explanation": "$-x^{-2}$, $2x^{-3}$, $-6x^{-4}$, ...: each step brings a factor that alternates in sign and builds $n!$, and the power drops to $-(n + 1)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Let $f(x) = x^2$ for $x \\le 1$ and $f(x) = ax + b$ for $x > 1$. Which of the following statements is true?",
+    "options": [
+      "$f$ is differentiable at $x = 1$ exactly when $a = 2$ and $b = 0$.",
+      "$f$ is differentiable at $x = 1$ exactly when $a = 1$ and $b = 0$.",
+      "$f$ is differentiable at $x = 1$ exactly when $a = 2$ and $b = 1$.",
+      "$f$ is differentiable at $x = 1$ exactly when $a = 2$ and $b = -1$."
+    ],
+    "answer": 3,
+    "explanation": "Continuity needs $a + b = 1$ and equal slopes need $a = 2 \\cdot 1 = 2$, so $b = -1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "About the derivative of $\\sin x^\\circ$ ($x$ in degrees) with respect to $x$, which of the following statements is true?",
+    "options": [
+      "It equals $\\frac{\\pi}{180}\\cos x^\\circ$.",
+      "It equals $-\\frac{\\pi}{180}\\cos x^\\circ$.",
+      "It equals $\\frac{180}{\\pi}\\cos x^\\circ$.",
+      "It equals $\\cos x^\\circ$."
+    ],
+    "answer": 0,
+    "explanation": "$\\sin x^\\circ = \\sin\\frac{\\pi x}{180}$, so by the chain rule its derivative is $\\frac{\\pi}{180}\\cos\\frac{\\pi x}{180}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Let $g(1) = 3$, $g'(1) = 2$ and $f'(3) = 4$. Which of the following statements is true?",
+    "options": [
+      "$(f \\circ g)'(1) = 8$",
+      "$(f \\circ g)'(1) = 6$",
+      "$(f \\circ g)'(1) = f'(1)g'(1)$",
+      "$(f \\circ g)'(1) = 4$"
+    ],
+    "answer": 0,
+    "explanation": "By the chain rule $(f \\circ g)'(1) = f'(g(1))\\,g'(1) = f'(3) \\cdot 2 = 8$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For a differentiable function $f$, which of the following statements is true?",
+    "options": [
+      "$\\frac{d}{dx}[f(5x)] = f'(5x)$",
+      "$\\frac{d}{dx}[f(x)]^5 = 5[f(x)]^4$",
+      "$\\frac{d}{dx}[5f(x)] = 5f'(x)$",
+      "$\\frac{d}{dx}[f(x) + 5] = f'(x) + 5$"
+    ],
+    "answer": 2,
+    "explanation": "A constant factor passes through the derivative. The others should be $f'(x)$, $5f'(5x)$ and $5[f(x)]^4 f'(x)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For twice-differentiable functions $u$ and $v$ of $x$, which of the following statements is true?",
+    "options": [
+      "$(uv)'' = u''v + u'v' + uv''$",
+      "$(uv)'' = u''v + 2u'v' + uv''$",
+      "$(uv)'' = u''v''$",
+      "$(uv)'' = u''v + uv''$"
+    ],
+    "answer": 1,
+    "explanation": "Differentiating $(uv)' = u'v + uv'$ again gives $u''v + u'v' + u'v' + uv'' = u''v + 2u'v' + uv''$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "About the derivative of $\\sin^{-1}x + \\cos^{-1}x$ for $|x| < 1$, which of the following statements is true?",
+    "options": [
+      "It equals $\\frac{2}{\\sqrt{1 - x^2}}$.",
+      "It equals $0$.",
+      "It equals $\\frac{\\pi}{2}$.",
+      "It equals $1$."
+    ],
+    "answer": 1,
+    "explanation": "$\\sin^{-1}x + \\cos^{-1}x = \\frac{\\pi}{2}$ is constant, so its derivative is $0$; equally $\\frac{1}{\\sqrt{1 - x^2}} - \\frac{1}{\\sqrt{1 - x^2}} = 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "About tangents to curves, which of the following statements is true?",
+    "options": [
+      "The tangent to $y = \\sqrt{x}$ at the origin is the $x$-axis.",
+      "The tangent to $y = x^3$ at the origin is the $x$-axis.",
+      "$y = x^3$ has no tangent at the origin, because the curve crosses it there.",
+      "The tangent to $y = x^2$ at $(1, 1)$ has slope $1$."
+    ],
+    "answer": 1,
+    "explanation": "$y' = 3x^2 = 0$ at $x = 0$, so the tangent is $y = 0$ even though the curve crosses it. The slope of $x^2$ at $1$ is $2$, and $\\sqrt{x}$ has a vertical tangent (the $y$-axis) at the origin."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "About the sign of $f'$ on an interval, which of the following statements is true?",
+    "options": [
+      "If $f'(x) > 0$ throughout an interval, then $f$ is increasing on it.",
+      "If $f'(x) < 0$ throughout an interval, then $f$ is concave down on it.",
+      "If $f'(c) = 0$, then $f$ has a maximum or a minimum at $c$.",
+      "If $f$ is increasing on an interval, then $f'(x) > 0$ at every point of it."
+    ],
+    "answer": 0,
+    "explanation": "A positive derivative means increasing, by the mean value theorem. But $x^3$ is increasing with $f'(0) = 0$ and no extremum there, and the sign of $f'$ says nothing about concavity."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "About the second derivative test at a point $c$, which of the following statements is true?",
+    "options": [
+      "If $f''(c) > 0$, then $f$ has a local minimum at $c$.",
+      "If $f'(c) = 0$ and $f''(c) < 0$, then $f$ has a local minimum at $c$.",
+      "If $f'(c) = 0$ and $f''(c) = 0$, then $f$ has neither a maximum nor a minimum at $c$.",
+      "If $f'(c) = 0$ and $f''(c) < 0$, then $f$ has a local maximum at $c$."
+    ],
+    "answer": 3,
+    "explanation": "A stationary point where the graph is concave down is a local maximum. When $f''(c) = 0$ the test fails ($x^4$ has a minimum at $0$), and $f''(c) > 0$ gives a minimum only if also $f'(c) = 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "About points of inflection, which of the following statements is true?",
+    "options": [
+      "A point of inflection is a point where $f'(x) = 0$.",
+      "$y = x^2$ has a point of inflection at the origin.",
+      "$y = x^3$ has a point of inflection at the origin.",
+      "$y = x^4$ has a point of inflection at the origin."
+    ],
+    "answer": 2,
+    "explanation": "$y'' = 6x$ changes sign at $0$, so the concavity of $x^3$ changes there. For $x^4$, $y'' = 12x^2$ does not change sign, and $x^2$ is concave up everywhere; inflection is about $f''$ changing sign, not $f' = 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "About Rolle's theorem, which of the following statements is true?",
+    "options": [
+      "Rolle's theorem needs $f(a) = f(b) = 0$.",
+      "Under its conditions, there is exactly one $c$ in $(a, b)$ with $f'(c) = 0$.",
+      "Rolle's theorem applies to $|x|$ on $[-1, 1]$.",
+      "If $f$ is continuous on $[a, b]$, differentiable on $(a, b)$ and $f(a) = f(b)$, then $f'(c) = 0$ for some $c$ in $(a, b)$."
+    ],
+    "answer": 3,
+    "explanation": "That is the statement of the theorem. $|x|$ is not differentiable at $0$, the theorem promises at least one such $c$ (not exactly one), and only $f(a) = f(b)$ is needed."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "About the mean value theorem for $f(x) = x^2$ on $[1, 3]$, which of the following statements is true?",
+    "options": [
+      "The point it guarantees is $c = 2$.",
+      "The point it guarantees is $c = 4$.",
+      "The point it guarantees is $c = 1$.",
+      "It does not apply, because $f(1) \\ne f(3)$."
+    ],
+    "answer": 0,
+    "explanation": "The chord slope is $\\frac{9 - 1}{3 - 1} = 4$, and $f'(c) = 2c = 4$ gives $c = 2$. The theorem does not need equal end values."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "About absolute extreme values of functions, which of the following statements is false?",
+    "options": [
+      "A continuous function on an open interval always attains an absolute maximum.",
+      "On $[a, b]$, absolute extreme values occur at critical points or at the end points.",
+      "A function can have a local maximum that is not its absolute maximum.",
+      "A continuous function on a closed bounded interval attains an absolute maximum and minimum."
+    ],
+    "answer": 0,
+    "explanation": "$f(x) = x$ on $(0, 1)$ is continuous but never reaches a largest value, so the claim about open intervals is false. The other three statements are true."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For $f(x) = x^3 - 3x$ on the interval $[0, 2]$, which of the following statements is true?",
+    "options": [
+      "The absolute minimum of $f$ is $0$.",
+      "The absolute maximum of $f$ occurs at $x = -1$.",
+      "The absolute maximum of $f$ is $2$.",
+      "The absolute minimum of $f$ is $-2$, at $x = 2$."
+    ],
+    "answer": 2,
+    "explanation": "$f'(x) = 3x^2 - 3 = 0$ at $x = 1$ in the interval. $f(0) = 0$, $f(1) = -2$, $f(2) = 2$, so the maximum is $2$ at $x = 2$ and the minimum is $-2$ at $x = 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A circle's radius increases at $2$ cm/s. At the instant the radius is $5$ cm, which of the following statements is true?",
+    "options": [
+      "The area is increasing at $20\\pi$ cm$^2$/s.",
+      "The area is increasing at $4\\pi$ cm$^2$/s.",
+      "The area is increasing at $50\\pi$ cm$^2$/s.",
+      "The area is increasing at $10\\pi$ cm$^2$/s."
+    ],
+    "answer": 0,
+    "explanation": "$\\frac{dA}{dt} = 2\\pi r\\frac{dr}{dt} = 2\\pi \\cdot 5 \\cdot 2 = 20\\pi$ cm$^2$/s."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "About the normal to a curve at a point where the tangent has slope $m$, which of the following statements is true?",
+    "options": [
+      "The normal has slope $-m$.",
+      "If the tangent is horizontal, the normal is horizontal too.",
+      "If $m \\ne 0$, the normal has slope $-\\frac{1}{m}$.",
+      "The normal has slope $\\frac{1}{m}$."
+    ],
+    "answer": 2,
+    "explanation": "The normal is perpendicular to the tangent, so the product of their slopes is $-1$. A horizontal tangent has a vertical normal."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "About the curve $y = x^2 - 4x + 1$, which of the following statements is true?",
+    "options": [
+      "It has a horizontal tangent where $x = -2$.",
+      "It has a horizontal tangent at $(4, 1)$.",
+      "It has a horizontal tangent at $(2, -3)$.",
+      "It has a horizontal tangent at $(0, 1)$."
+    ],
+    "answer": 2,
+    "explanation": "$y' = 2x - 4 = 0$ at $x = 2$, where $y = 4 - 8 + 1 = -3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "About concavity of graphs, which of the following statements is true?",
+    "options": [
+      "The graph of $\\ln x$ is concave up.",
+      "If $f''(x) > 0$ on an interval, then $f$ is increasing there.",
+      "If $f''(x) > 0$ on an interval, the graph of $f$ is concave up there and lies above its tangents.",
+      "The graph of $e^{-x}$ is concave down."
+    ],
+    "answer": 2,
+    "explanation": "A positive second derivative means the slope is increasing, so the curve bends upward above its tangent lines. $x^2$ on $(-\\infty, 0)$ has $f'' > 0$ but decreases; $(e^{-x})'' = e^{-x} > 0$ and $(\\ln x)'' = -\\frac{1}{x^2} < 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Let $x$ and $y$ be positive numbers with $x + y = 20$. Which of the following statements is true?",
+    "options": [
+      "The largest value of $xy$ is $99$, at $x = 9$ and $y = 11$.",
+      "$xy$ has its minimum at $x = y = 10$.",
+      "The smallest value of $x^2 + y^2$ is $400$.",
+      "The largest value of $xy$ is $100$."
+    ],
+    "answer": 3,
+    "explanation": "$xy = x(20 - x)$ has derivative $20 - 2x = 0$ at $x = 10$, a maximum with value $100$. At the same point $x^2 + y^2$ takes its least value $200$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For $f(x) = xe^{-x}$, which of the following statements is true?",
+    "options": [
+      "$f$ has its maximum at $x = 0$.",
+      "$f$ is increasing for all real $x$.",
+      "$f$ has its maximum at $x = 1$, with value $e$.",
+      "$f$ has its maximum at $x = 1$, with value $\\frac{1}{e}$."
+    ],
+    "answer": 3,
+    "explanation": "$f'(x) = e^{-x}(1 - x)$ is positive for $x < 1$ and negative for $x > 1$, so $f$ peaks at $x = 1$ with $f(1) = e^{-1}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For $f(x) = x + \\frac{1}{x}$, $x \\ne 0$, which of the following statements is true?",
+    "options": [
+      "$f$ has a local maximum value $2$ at $x = 1$.",
+      "$f$ has no local extreme values, because it is undefined at $x = 0$.",
+      "The local minimum value $2$ is the least value of $f$ over all $x \\ne 0$.",
+      "$f$ has a local minimum value $2$ at $x = 1$ and a local maximum value $-2$ at $x = -1$."
+    ],
+    "answer": 3,
+    "explanation": "$f'(x) = 1 - \\frac{1}{x^2} = 0$ at $x = \\pm 1$, and $f''(x) = \\frac{2}{x^3}$ is positive at $1$ and negative at $-1$. Since $f$ is negative for $x < 0$, the value $2$ is not its least value."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "About Lagrange's mean value theorem, which of the following statements is true?",
+    "options": [
+      "The point it gives is always the midpoint of the interval.",
+      "It gives a point where the tangent is parallel to the chord joining the end points.",
+      "It gives a point where the tangent is perpendicular to the chord joining the end points.",
+      "It applies to $\\frac{1}{x}$ on $[-1, 1]$."
+    ],
+    "answer": 1,
+    "explanation": "It states $f'(c) = \\frac{f(b) - f(a)}{b - a}$, the slope of the chord. $\\frac{1}{x}$ is not continuous at $0$, and $c$ is the midpoint only in special cases such as quadratics."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A particle moves along a line with position $s = t^3 - 6t^2$ (in metres, $t$ in seconds, $t \\ge 0$). Which of the following statements is true?",
+    "options": [
+      "Its acceleration is zero at $t = 0$.",
+      "Its acceleration is zero at $t = 2$.",
+      "It is at rest at $t = 2$.",
+      "Its velocity is zero at $t = 6$."
+    ],
+    "answer": 1,
+    "explanation": "$v = 3t^2 - 12t$ and $a = 6t - 12$, so $a = 0$ at $t = 2$, where $v = -12 \\ne 0$. The velocity is zero at $t = 0$ and $t = 4$; $t = 6$ is where $s = 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "About estimating $\\sqrt{4.1}$ with differentials, using $y = \\sqrt{x}$ at $x = 4$, which of the following statements is true?",
+    "options": [
+      "The estimate is $2.1$.",
+      "The estimate is $2.025$.",
+      "The estimate is $2.0025$.",
+      "The estimate is $2.05$."
+    ],
+    "answer": 1,
+    "explanation": "$dy = \\frac{1}{2\\sqrt{x}}dx = \\frac{0.1}{4} = 0.025$, so $\\sqrt{4.1} \\approx 2 + 0.025 = 2.025$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "About $f(x) = x^2 - 2x$, which of the following statements is true?",
+    "options": [
+      "$f$ is decreasing on $(0, 2)$.",
+      "$f$ is decreasing on $(1, \\infty)$.",
+      "$f$ is decreasing for $x < 0$ only.",
+      "$f$ is decreasing on $(-\\infty, 1)$."
+    ],
+    "answer": 3,
+    "explanation": "$f'(x) = 2x - 2 < 0$ exactly when $x < 1$. The interval $(0, 2)$ is where $f$ itself is negative, which is a different question."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "About applying Rolle's theorem, which of the following statements is true?",
+    "options": [
+      "It applies to $x^{2/3}$ on $[-1, 1]$.",
+      "It applies to $\\tan x$ on $[0, \\pi]$.",
+      "For $\\cos x$ on $[0, \\pi]$, it gives $c = \\frac{\\pi}{2}$.",
+      "For $\\sin x$ on $[0, \\pi]$, it gives $c = \\frac{\\pi}{2}$."
+    ],
+    "answer": 3,
+    "explanation": "$\\sin 0 = \\sin\\pi = 0$ and $\\cos c = 0$ gives $c = \\frac{\\pi}{2}$. $\\tan x$ is discontinuous at $\\frac{\\pi}{2}$, $x^{2/3}$ is not differentiable at $0$, and $\\cos 0 \\ne \\cos\\pi$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "About the tangent to $y = e^x$ at $x = 0$, which of the following statements is true?",
+    "options": [
+      "Its equation is $y = 1$.",
+      "Its equation is $y = x - 1$.",
+      "Its equation is $y = x + 1$.",
+      "Its equation is $y = x$."
+    ],
+    "answer": 2,
+    "explanation": "The point is $(0, 1)$ and the slope is $e^0 = 1$, so $y - 1 = x$, that is $y = x + 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The side of a cube grows at $1$ cm/s. At the instant the side is $4$ cm, which of the following statements is true?",
+    "options": [
+      "The volume is growing at $12$ cm$^3$/s.",
+      "The volume is growing at $48$ cm$^3$/s.",
+      "The volume is growing at $64$ cm$^3$/s.",
+      "The volume is growing at $16$ cm$^3$/s."
+    ],
+    "answer": 1,
+    "explanation": "$\\frac{dV}{dt} = 3s^2\\frac{ds}{dt} = 3 \\cdot 16 \\cdot 1 = 48$ cm$^3$/s."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "About the real roots of $x^3 + x + 1 = 0$, which of the following statements is true?",
+    "options": [
+      "There are exactly two real roots.",
+      "There is exactly one real root, since $x^3 + x + 1$ is strictly increasing.",
+      "There are three real roots, since the equation is a cubic.",
+      "There is no real root, since $x^3 + x + 1 > 0$ for $x > 0$."
+    ],
+    "answer": 1,
+    "explanation": "The derivative $3x^2 + 1 > 0$, so the function is strictly increasing and crosses zero once; it changes sign between $x = -1$ and $x = 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "About $f(x) = \\sin x + \\cos x$, which of the following statements is true?",
+    "options": [
+      "$f$ has its greatest value at $x = \\frac{\\pi}{2}$.",
+      "The greatest value of $f$ is $1$.",
+      "The greatest value of $f$ is $\\sqrt{2}$.",
+      "The greatest value of $f$ is $2$."
+    ],
+    "answer": 2,
+    "explanation": "$f'(x) = \\cos x - \\sin x = 0$ at $x = \\frac{\\pi}{4}$, where $f = \\frac{1}{\\sqrt{2}} + \\frac{1}{\\sqrt{2}} = \\sqrt{2}$; the two terms cannot both reach $1$ together."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "About the curve $y = x^3 - 3x^2$, which of the following statements is true?",
+    "options": [
+      "It has a point of inflection at $(1, -2)$.",
+      "Its point $(1, -2)$ is a local minimum.",
+      "It has a point of inflection at $(2, -4)$.",
+      "It has a point of inflection at $(0, 0)$."
+    ],
+    "answer": 0,
+    "explanation": "$y'' = 6x - 6$ changes sign at $x = 1$, where $y = 1 - 3 = -2$. The points $(0, 0)$ and $(2, -4)$ are the local maximum and minimum, where $y' = 3x^2 - 6x = 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "About monotonic behaviour, which of the following statements is true?",
+    "options": [
+      "$x - \\sin x$ is increasing on all of $\\mathbb{R}$.",
+      "$x + \\cos x$ is decreasing on all of $\\mathbb{R}$.",
+      "$x - \\sin x$ has a local minimum at $x = 0$, because its derivative is $0$ there.",
+      "$\\sin x$ is increasing on $[0, \\pi]$."
+    ],
+    "answer": 0,
+    "explanation": "$(x - \\sin x)' = 1 - \\cos x \\ge 0$, zero only at isolated points, so it is increasing and $x = 0$ is no extremum. $(x + \\cos x)' = 1 - \\sin x \\ge 0$, and $\\sin x$ decreases on $[\\frac{\\pi}{2}, \\pi]$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "About L'Hôpital's rule, which of the following statements is true?",
+    "options": [
+      "It applies directly to limits of the form $\\frac{0}{0}$ or $\\frac{\\infty}{\\infty}$.",
+      "It replaces $\\frac{f}{g}$ by the derivative of the quotient $\\left(\\frac{f}{g}\\right)'$.",
+      "It applies directly to a limit of the form $1^\\infty$ without any rewriting.",
+      "It shows $\\lim_{x \\to 0^+}\\frac{\\cos x}{x} = 0$."
+    ],
+    "answer": 0,
+    "explanation": "The rule uses $\\frac{f'}{g'}$, not $\\left(\\frac{f}{g}\\right)'$, and only for $\\frac{0}{0}$ or $\\frac{\\infty}{\\infty}$. $\\frac{\\cos x}{x}$ is of the form $\\frac{1}{0^+}$ and tends to $+\\infty$; a $1^\\infty$ form must first be turned into a quotient using logarithms."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "About rectangles that are largest or smallest in some way, which of the following statements is true?",
+    "options": [
+      "Of all rectangles with a fixed area, the square has the largest perimeter.",
+      "Of all rectangles with a fixed perimeter, the area can be made as large as we like.",
+      "Of all rectangles with a fixed perimeter, the square has the largest area.",
+      "Of all rectangles inscribed in a fixed circle, the largest one has sides in the ratio $2:1$."
+    ],
+    "answer": 2,
+    "explanation": "With perimeter $2p$, area $x(p - x)$ peaks at $x = \\frac{p}{2}$, a square. With fixed area the square has the least perimeter, and the largest rectangle in a circle is also a square."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "About motion along a line with position $s(t)$, which of the following statements is true?",
+    "options": [
+      "The speed equals $\\frac{ds}{dt}$ even when $\\frac{ds}{dt}$ is negative.",
+      "$\\frac{ds}{dt}$ is the velocity and $\\frac{d^2s}{dt^2}$ is the acceleration.",
+      "A body with zero velocity at an instant has zero acceleration at that instant.",
+      "Negative acceleration always means the body is slowing down."
+    ],
+    "answer": 1,
+    "explanation": "Velocity is the rate of change of position and acceleration the rate of change of velocity. A ball at the top of its flight has zero velocity but acceleration $g$, negative acceleration speeds up a body already moving the negative way, and speed is $\\left|\\frac{ds}{dt}\\right|$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "About the angle $\\theta$ at which $y = x^2$ and $y = x^3$ cross at $(1, 1)$, which of the following statements is true?",
+    "options": [
+      "The curves cross at right angles.",
+      "$\\tan\\theta = \\frac{5}{7}$",
+      "$\\tan\\theta = 1$",
+      "$\\tan\\theta = \\frac{1}{7}$"
+    ],
+    "answer": 3,
+    "explanation": "The tangent slopes are $2$ and $3$, so $\\tan\\theta = \\left|\\frac{3 - 2}{1 + 3 \\cdot 2}\\right| = \\frac{1}{7}$. Right angles would need the product of the slopes to be $-1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "About the tangent to the circle $x^2 + y^2 = 25$ at $(3, 4)$, which of the following statements is true?",
+    "options": [
+      "Its equation is $y - 4 = \\frac{3}{4}(x - 3)$.",
+      "Its equation is $3x + 4y = 5$.",
+      "Its equation is $4x + 3y = 25$.",
+      "Its equation is $3x + 4y = 25$."
+    ],
+    "answer": 3,
+    "explanation": "The slope is $-\\frac{x}{y} = -\\frac{3}{4}$, so $y - 4 = -\\frac{3}{4}(x - 3)$, that is $3x + 4y = 25$."
+  }
+]

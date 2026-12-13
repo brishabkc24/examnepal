@@ -1,0 +1,1442 @@
+[
+  {
+    "subject": "aptitude",
+    "topic": "Data Sufficiency",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The mean of nine numbers is 20. One number is removed. What is the mean of the remaining eight numbers? Statement I: The number removed is 20. Statement II: The remaining eight numbers add up to 160. Which of the following is true?",
+    "options": [
+      "Each statement alone is sufficient",
+      "Statement II alone is sufficient, but statement I alone is not",
+      "Both statements together are needed; neither alone is sufficient",
+      "Statement I alone is sufficient, but statement II alone is not"
+    ],
+    "answer": 0,
+    "explanation": "Removing a value equal to the mean leaves the mean unchanged, so I gives 20. II gives $\\frac{160}{8} = 20$ directly; each alone answers."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Sufficiency",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "What is the average of the first n odd natural numbers? Statement I: Their sum is 400. Statement II: n = 20. Which of the following is true?",
+    "options": [
+      "Both statements together are needed; neither alone is sufficient",
+      "Each statement alone is sufficient",
+      "Statement I alone is sufficient, but statement II alone is not",
+      "Statement II alone is sufficient, but statement I alone is not"
+    ],
+    "answer": 1,
+    "explanation": "The first n odd numbers add up to $n^2$, so their average is n. I gives $n^2 = 400$, so n = 20 and the average is 20; II gives n = 20 directly."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Sufficiency",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "S is a set of whole numbers. Is the range of S greater than 10? Statement I: S contains 4 and 16. Statement II: S contains 7. Which of the following is true?",
+    "options": [
+      "Statement II alone is sufficient, but statement I alone is not",
+      "Statement I alone is sufficient, but statement II alone is not",
+      "Both statements together are needed; neither alone is sufficient",
+      "The two statements together are not sufficient"
+    ],
+    "answer": 1,
+    "explanation": "From I the largest minus the smallest is at least 16 - 4 = 12, so the range is surely above 10. One value, as in II, tells nothing about the spread."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Sufficiency",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Is the mean of the three numbers x, y and z equal to their median? Statement I: x, y and z are consecutive even numbers. Statement II: x + y + z = 36. Which of the following is true?",
+    "options": [
+      "Statement I alone is sufficient, but statement II alone is not",
+      "Statement II alone is sufficient, but statement I alone is not",
+      "Both statements together are needed; neither alone is sufficient",
+      "Each statement alone is sufficient"
+    ],
+    "answer": 0,
+    "explanation": "Equally spaced numbers always have mean equal to median, so I answers yes. II fits 10, 12, 14 (yes) and 1, 5, 30 (no)."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Sufficiency",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "An article is sold at a 20% discount on its marked price. What is the profit percent? Statement I: The marked price is Rs. 1,500. Statement II: The marked price is 50% above the cost price. Which of the following is true?",
+    "options": [
+      "Statement I alone is sufficient, but statement II alone is not",
+      "Statement II alone is sufficient, but statement I alone is not",
+      "Each statement alone is sufficient",
+      "Both statements together are needed; neither alone is sufficient"
+    ],
+    "answer": 1,
+    "explanation": "From II, selling price $= 1.5C \\times 0.8 = 1.2C$, a 20% profit, with no money figure needed. I gives the price but not the cost."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Sufficiency",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "What is the present average age of a family of five? Statement I: Three years ago the average age of the same five members was 27. Statement II: Five years from now the total of their ages will be 175. Which of the following is true?",
+    "options": [
+      "Both statements together are needed; neither alone is sufficient",
+      "Each statement alone is sufficient",
+      "Statement II alone is sufficient, but statement I alone is not",
+      "Statement I alone is sufficient, but statement II alone is not"
+    ],
+    "answer": 1,
+    "explanation": "I: every member is 3 years older now, so the average is 27 + 3 = 30. II: the present total is $175 - 5 \\times 5 = 150$, average 30. Each alone answers."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Sufficiency",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A list of seven numbers is 2, 4, 6, 8, 10, 12 and k. Is the mean of the list greater than its median? Statement I: k > 12. Statement II: k > 16. Which of the following is true?",
+    "options": [
+      "Statement I alone is sufficient, but statement II alone is not",
+      "Statement II alone is sufficient, but statement I alone is not",
+      "Each statement alone is sufficient",
+      "Both statements together are needed; neither alone is sufficient"
+    ],
+    "answer": 1,
+    "explanation": "When k > 12 the median is 8 and the mean is $\\frac{42 + k}{7}$, which exceeds 8 only if k > 14. So I is not enough (k = 13 gives no), while II makes the mean more than $\\frac{58}{7} \\approx 8.3$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Sufficiency",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A sum of money grows at compound interest, compounded yearly. In how many years will it become eight times itself? Statement I: It doubles itself in 6 years. Statement II: The interest for the first year was Rs. 1,200. Which of the following is true?",
+    "options": [
+      "Statement II alone is sufficient, but statement I alone is not",
+      "Both statements together are needed; neither alone is sufficient",
+      "The two statements together are not sufficient",
+      "Statement I alone is sufficient, but statement II alone is not"
+    ],
+    "answer": 3,
+    "explanation": "Eight times is doubling three times, so I gives $3 \\times 6 = 18$ years. II gives no principal or rate."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Sufficiency",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "What is the price of one pen? Statement I: 3 pens and 2 notebooks cost Rs. 130. Statement II: 6 pens and 4 notebooks cost Rs. 260. Which of the following is true?",
+    "options": [
+      "Both statements together are needed; neither alone is sufficient",
+      "Statement I alone is sufficient, but statement II alone is not",
+      "Each statement alone is sufficient",
+      "The two statements together are not sufficient"
+    ],
+    "answer": 3,
+    "explanation": "Statement II is just statement I doubled, so together they still give only one equation in two unknowns."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Sufficiency",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "n is a whole number. Is n even? Statement I: $n^2 + n$ is even. Statement II: 3n is even. Which of the following is true?",
+    "options": [
+      "Both statements together are needed; neither alone is sufficient",
+      "Each statement alone is sufficient",
+      "Statement I alone is sufficient, but statement II alone is not",
+      "Statement II alone is sufficient, but statement I alone is not"
+    ],
+    "answer": 3,
+    "explanation": "$n^2 + n = n(n + 1)$ is even for every whole number, so I says nothing. If 3n is even then n must be even, so II answers."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Sufficiency",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The mean weight of 10 boys is 50 kg. Is the standard deviation of their weights zero? Statement I: The heaviest boy weighs 50 kg. Statement II: The lightest boy weighs 48 kg. Which of the following is true?",
+    "options": [
+      "Each statement alone is sufficient",
+      "The two statements together are not sufficient",
+      "Statement I alone is sufficient, but statement II alone is not",
+      "Statement II alone is sufficient, but statement I alone is not"
+    ],
+    "answer": 0,
+    "explanation": "If the heaviest equals the mean, no one can be above it to balance anyone below, so all weigh 50 kg and the SD is 0 (yes). II shows the weights differ, so the SD is not 0 (no)."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Sufficiency",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "What is the profit percent on an article? Statement I: The cost price of 12 articles equals the selling price of 10. Statement II: The selling price of one article is Rs. 60. Which of the following is true?",
+    "options": [
+      "Each statement alone is sufficient",
+      "Statement I alone is sufficient, but statement II alone is not",
+      "Statement II alone is sufficient, but statement I alone is not",
+      "Both statements together are needed; neither alone is sufficient"
+    ],
+    "answer": 1,
+    "explanation": "From I the profit on 10 articles is the cost of 2, so profit $= \\frac{2}{10} = 20\\%$. II gives no cost price."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Sufficiency",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In how many days can A and B together finish a piece of work? Statement I: A alone can finish it in 12 days. Statement II: B alone takes 50% longer than A. Which of the following is true?",
+    "options": [
+      "Both statements together are needed; neither alone is sufficient",
+      "Statement I alone is sufficient, but statement II alone is not",
+      "Statement II alone is sufficient, but statement I alone is not",
+      "The two statements together are not sufficient"
+    ],
+    "answer": 0,
+    "explanation": "Together: A takes 12 days and B takes 18, so they finish in $\\frac{12 \\times 18}{30} = 7.2$ days. II alone gives only the ratio of their times."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Sufficiency",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "What is the median of five different positive whole numbers? Statement I: Their mean is 3. Statement II: The largest of them is 5. Which of the following is true?",
+    "options": [
+      "Both statements together are needed; neither alone is sufficient",
+      "Each statement alone is sufficient",
+      "Statement II alone is sufficient, but statement I alone is not",
+      "Statement I alone is sufficient, but statement II alone is not"
+    ],
+    "answer": 1,
+    "explanation": "I: five different positive whole numbers adding to 15 must be 1, 2, 3, 4, 5. II: five different ones up to 5 must also be 1 to 5. Either way the median is 3."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Sufficiency",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "What is the mean of the four numbers p, q, r and s? Statement I: The mean of p and q is 9 and the mean of r and s is 15. Statement II: p + s = 24. Which of the following is true?",
+    "options": [
+      "Statement I alone is sufficient, but statement II alone is not",
+      "Statement II alone is sufficient, but statement I alone is not",
+      "Each statement alone is sufficient",
+      "Both statements together are needed; neither alone is sufficient"
+    ],
+    "answer": 0,
+    "explanation": "From I the four numbers add up to $2 \\times 9 + 2 \\times 15 = 48$, so their mean is 12. II gives only two of the four numbers' total."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Sufficiency",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "By what percent does the area of a rectangle change? Statement I: Its length is increased by 20%. Statement II: Its breadth is decreased by 20%. Which of the following is true?",
+    "options": [
+      "The two statements together are not sufficient",
+      "Each statement alone is sufficient",
+      "Statement I alone is sufficient, but statement II alone is not",
+      "Both statements together are needed; neither alone is sufficient"
+    ],
+    "answer": 3,
+    "explanation": "Together the area becomes $1.2 \\times 0.8 = 0.96$ times, a 4% fall. Either change alone leaves the other side unknown."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Sufficiency",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "a, b, c and d are whole numbers. Is their average an integer? Statement I: a + b + c + d is divisible by 8. Statement II: a, b, c and d are consecutive integers. Which of the following is true?",
+    "options": [
+      "Both statements together are needed; neither alone is sufficient",
+      "Each statement alone is sufficient",
+      "Statement I alone is sufficient, but statement II alone is not",
+      "Statement II alone is sufficient, but statement I alone is not"
+    ],
+    "answer": 1,
+    "explanation": "I: a sum divisible by 8 is divisible by 4, so yes. II: four consecutive integers add to 4a + 6, never divisible by 4, so the answer is a definite no."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Sufficiency",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A and B start a business. What share of a profit of Rs. 36,000 does A get? Statement I: A invested Rs. 40,000 for 12 months. Statement II: B invested Rs. 60,000 for 8 months. Which of the following is true?",
+    "options": [
+      "Both statements together are needed; neither alone is sufficient",
+      "Statement II alone is sufficient, but statement I alone is not",
+      "Statement I alone is sufficient, but statement II alone is not",
+      "The two statements together are not sufficient"
+    ],
+    "answer": 0,
+    "explanation": "Together the shares are $40000 \\times 12 : 60000 \\times 8 = 1 : 1$, so A gets Rs. 18,000. Each statement alone gives only one partner's investment."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Sufficiency",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "x is a positive number. What is the mean of x, 2x, 3x, 4x and 5x? Statement I: The median of the five numbers is 18. Statement II: Their range is 24. Which of the following is true?",
+    "options": [
+      "Statement I alone is sufficient, but statement II alone is not",
+      "Both statements together are needed; neither alone is sufficient",
+      "Statement II alone is sufficient, but statement I alone is not",
+      "Each statement alone is sufficient"
+    ],
+    "answer": 3,
+    "explanation": "Equally spaced numbers have mean = median, so I gives 18. II: 5x - x = 4x = 24, so x = 6 and the mean is 3x = 18."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Sufficiency",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The price of a shirt was changed twice. Is the final price lower than the original price? Statement I: The first change was a 25% rise. Statement II: The second change was a 20% fall. Which of the following is true?",
+    "options": [
+      "Statement I alone is sufficient, but statement II alone is not",
+      "Both statements together are needed; neither alone is sufficient",
+      "Statement II alone is sufficient, but statement I alone is not",
+      "The two statements together are not sufficient"
+    ],
+    "answer": 1,
+    "explanation": "Together the price becomes $1.25 \\times 0.8 = 1$ times the original, so it is not lower: a definite no. Neither change alone settles it."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Sufficiency",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In a class the boys average 62 marks and the girls average 72 marks. What is the average mark of the whole class? Statement I: There are 30 boys. Statement II: The class has as many girls as boys. Which of the following is true?",
+    "options": [
+      "Each statement alone is sufficient",
+      "Both statements together are needed; neither alone is sufficient",
+      "Statement I alone is sufficient, but statement II alone is not",
+      "Statement II alone is sufficient, but statement I alone is not"
+    ],
+    "answer": 3,
+    "explanation": "With equal numbers the class average is the plain average $\\frac{62 + 72}{2} = 67$. The number of boys alone does not fix the mix."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Sufficiency",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "What is the value of x? Statement I: $x^2 = 49$. Statement II: $x^3 = -343$. Which of the following is true?",
+    "options": [
+      "Statement I alone is sufficient, but statement II alone is not",
+      "Statement II alone is sufficient, but statement I alone is not",
+      "Both statements together are needed; neither alone is sufficient",
+      "Each statement alone is sufficient"
+    ],
+    "answer": 1,
+    "explanation": "I allows x = 7 or x = -7. A cube keeps the sign, so II gives only x = -7."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Sufficiency",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Is the median of the five numbers 3, 8, 11, p and q equal to 8? Statement I: p < 8. Statement II: q < 3. Which of the following is true?",
+    "options": [
+      "Statement I alone is sufficient, but statement II alone is not",
+      "The two statements together are not sufficient",
+      "Statement II alone is sufficient, but statement I alone is not",
+      "Both statements together are needed; neither alone is sufficient"
+    ],
+    "answer": 3,
+    "explanation": "Together the two values below 8 plus 3 fill the three lowest places, so the median is the larger of p and 3, which is below 8: a definite no. Alone, I allows p = 1, q = 20 (median 8), and II allows p = 10 (median 8)."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Sufficiency",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "What is the sum lent at simple interest? Statement I: The interest for 4 years at 5% per year is Rs. 1,000. Statement II: The amount after 4 years is Rs. 6,000. Which of the following is true?",
+    "options": [
+      "Each statement alone is sufficient",
+      "Both statements together are needed; neither alone is sufficient",
+      "Statement II alone is sufficient, but statement I alone is not",
+      "Statement I alone is sufficient, but statement II alone is not"
+    ],
+    "answer": 3,
+    "explanation": "From I, $P \\times \\frac{5 \\times 4}{100} = 1000$, so P = Rs. 5,000. II has no rate, so the split between sum and interest is unknown."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Sufficiency",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The data are 4, 6, 6, 9, 9 and x. What is the mode? Statement I: x is even. Statement II: x < 9. Which of the following is true?",
+    "options": [
+      "The two statements together are not sufficient",
+      "Statement I alone is sufficient, but statement II alone is not",
+      "Both statements together are needed; neither alone is sufficient",
+      "Statement II alone is sufficient, but statement I alone is not"
+    ],
+    "answer": 0,
+    "explanation": "Even values below 9 include x = 6 (mode 6) and x = 4 (three values tie as modes), so even together the mode is not fixed."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Sufficiency",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Two positive numbers have a mean of 25. What is the larger number? Statement I: Their difference is 10. Statement II: Their product is 600. Which of the following is true?",
+    "options": [
+      "Statement II alone is sufficient, but statement I alone is not",
+      "Statement I alone is sufficient, but statement II alone is not",
+      "Both statements together are needed; neither alone is sufficient",
+      "Each statement alone is sufficient"
+    ],
+    "answer": 3,
+    "explanation": "The sum is 50. I: the numbers are 30 and 20. II: numbers with sum 50 and product 600 are again 30 and 20. Either way the larger is 30."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Sufficiency",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "What is the cost price of an article? Statement I: The profit is 25% of the selling price. Statement II: The profit is Rs. 150. Which of the following is true?",
+    "options": [
+      "Both statements together are needed; neither alone is sufficient",
+      "The two statements together are not sufficient",
+      "Statement II alone is sufficient, but statement I alone is not",
+      "Statement I alone is sufficient, but statement II alone is not"
+    ],
+    "answer": 0,
+    "explanation": "Together, 0.25 of the selling price is Rs. 150, so the selling price is Rs. 600 and the cost price Rs. 450. Each alone lacks either the scale or the rate."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Sufficiency",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A machine loses value at the same percentage every year. What will its value be after two years? Statement I: Its value after one year will be Rs. 72,000. Statement II: Its value now is Rs. 80,000. Which of the following is true?",
+    "options": [
+      "Statement I alone is sufficient, but statement II alone is not",
+      "Both statements together are needed; neither alone is sufficient",
+      "The two statements together are not sufficient",
+      "Statement II alone is sufficient, but statement I alone is not"
+    ],
+    "answer": 1,
+    "explanation": "Together the yearly fall is 10%, so after two years the value is $72000 \\times 0.9 = $ Rs. 64,800. Neither value alone gives the rate."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Sufficiency",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "What is the total of eight observations? Statement I: Their mean is 12.5. Statement II: When every observation is doubled, the new total is 200. Which of the following is true?",
+    "options": [
+      "Statement I alone is sufficient, but statement II alone is not",
+      "Both statements together are needed; neither alone is sufficient",
+      "Statement II alone is sufficient, but statement I alone is not",
+      "Each statement alone is sufficient"
+    ],
+    "answer": 3,
+    "explanation": "I: total $= 8 \\times 12.5 = 100$. II: doubling every value doubles the total, so the original total is $\\frac{200}{2} = 100$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Sufficiency",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In an election between two candidates, what percent of the votes did the winner get? Statement I: The winner won by 2,400 votes. Statement II: The loser got 44% of the votes. Which of the following is true?",
+    "options": [
+      "Both statements together are needed; neither alone is sufficient",
+      "Statement II alone is sufficient, but statement I alone is not",
+      "Each statement alone is sufficient",
+      "Statement I alone is sufficient, but statement II alone is not"
+    ],
+    "answer": 1,
+    "explanation": "With only two candidates the winner got 100 - 44 = 56%. The margin in I gives no total."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Sufficiency",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Two trains of equal length pass each other going in opposite directions. What is the length of each train? Statement I: Their speeds are 54 km/h and 36 km/h. Statement II: They take 12 seconds to pass each other. Which of the following is true?",
+    "options": [
+      "The two statements together are not sufficient",
+      "Statement I alone is sufficient, but statement II alone is not",
+      "Statement II alone is sufficient, but statement I alone is not",
+      "Both statements together are needed; neither alone is sufficient"
+    ],
+    "answer": 3,
+    "explanation": "Together the relative speed is 90 km/h = 25 m/s, so the two lengths add to $25 \\times 12 = 300$ m and each train is 150 m."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Sufficiency",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Is the variance of the four numbers k, k, k and k + 4 greater than 2? Statement I: k = 5. Statement II: k is negative. Which of the following is true?",
+    "options": [
+      "Statement I alone is sufficient, but statement II alone is not",
+      "Each statement alone is sufficient",
+      "Statement II alone is sufficient, but statement I alone is not",
+      "The two statements together are not sufficient"
+    ],
+    "answer": 1,
+    "explanation": "Shifting all numbers does not change variance: the deviations from the mean k + 1 are -1, -1, -1, 3, so the variance is $\\frac{12}{4} = 3$ for every k. Each statement alone (indeed neither) is enough."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Sufficiency",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A shopkeeper marks his goods 40% above cost. What discount percent does he give? Statement I: After the discount he still gains 12%. Statement II: The marked price of one item is Rs. 700. Which of the following is true?",
+    "options": [
+      "Statement I alone is sufficient, but statement II alone is not",
+      "Both statements together are needed; neither alone is sufficient",
+      "Statement II alone is sufficient, but statement I alone is not",
+      "Each statement alone is sufficient"
+    ],
+    "answer": 0,
+    "explanation": "From I, $1.4C(1 - d) = 1.12C$, so $1 - d = 0.8$ and the discount is 20%. II gives only a price."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Sufficiency",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "What is the compound interest on a sum for 2 years, compounded yearly? Statement I: The simple interest on it for 2 years at the same rate is Rs. 1,600. Statement II: The rate is 10% per year. Which of the following is true?",
+    "options": [
+      "Statement I alone is sufficient, but statement II alone is not",
+      "Both statements together are needed; neither alone is sufficient",
+      "Statement II alone is sufficient, but statement I alone is not",
+      "The two statements together are not sufficient"
+    ],
+    "answer": 1,
+    "explanation": "Together the yearly simple interest is Rs. 800, so the sum is Rs. 8,000; compound interest adds interest on Rs. 800 for one year: 1600 + 80 = Rs. 1,680."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Sufficiency",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Is the median of ten numbers greater than 50? Statement I: Six of the numbers are greater than 50. Statement II: Four of the numbers are less than 50. Which of the following is true?",
+    "options": [
+      "Statement II alone is sufficient, but statement I alone is not",
+      "Each statement alone is sufficient",
+      "Statement I alone is sufficient, but statement II alone is not",
+      "Both statements together are needed; neither alone is sufficient"
+    ],
+    "answer": 2,
+    "explanation": "If six exceed 50, the 5th and 6th values in order are both above 50, so their average is too: yes. Under II the other six could all equal 50, or exceed it."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Sufficiency",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "How many students are there in a class? Statement I: Ravi is 14th from the top and 23rd from the bottom. Statement II: Sita is 31st from the bottom and exactly five students rank above her. Which of the following is true?",
+    "options": [
+      "Statement II alone is sufficient, but statement I alone is not",
+      "Each statement alone is sufficient",
+      "Both statements together are needed; neither alone is sufficient",
+      "Statement I alone is sufficient, but statement II alone is not"
+    ],
+    "answer": 1,
+    "explanation": "I: 14 + 23 - 1 = 36. II: Sita is 6th from the top, so 6 + 31 - 1 = 36. Each alone gives the count."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The mean of 15 numbers is 40. If 6 is added to each number, what is the new mean?",
+    "options": [
+      "52",
+      "40",
+      "46",
+      "34"
+    ],
+    "answer": 2,
+    "explanation": "Adding the same amount to every number shifts the mean by that amount: 40 + 6 = 46."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The standard deviation of a data set is 4. Each value is multiplied by 3 and then 5 is added. What is the new standard deviation?",
+    "options": [
+      "36",
+      "17",
+      "4",
+      "12"
+    ],
+    "answer": 3,
+    "explanation": "Multiplying by 3 triples the SD and adding 5 leaves it unchanged, so the new SD is $3 \\times 4 = 12$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "What is the median of the whole numbers 1, 2, 3, ..., 99?",
+    "options": [
+      "50",
+      "49.5",
+      "49",
+      "50.5"
+    ],
+    "answer": 0,
+    "explanation": "There are 99 values, an odd count, so the median is the 50th value, which is 50."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The mean of 11 consecutive integers is 37. What is the largest of them?",
+    "options": [
+      "42",
+      "47",
+      "48",
+      "41"
+    ],
+    "answer": 0,
+    "explanation": "For consecutive integers the mean is the middle (6th) value, 37; the largest is 5 places higher: 42."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The mean of six numbers is 18. One of the numbers, 33, is replaced by 3. What is the new mean?",
+    "options": [
+      "16",
+      "15",
+      "13",
+      "12"
+    ],
+    "answer": 2,
+    "explanation": "The total falls by 30, so the mean falls by $\\frac{30}{6} = 5$: 18 - 5 = 13."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The mean of 20 observations was found to be 45, but one value 64 had been copied as 46. What is the correct mean?",
+    "options": [
+      "44.1",
+      "45.9",
+      "45.18",
+      "46.8"
+    ],
+    "answer": 1,
+    "explanation": "The total was short by 64 - 46 = 18, so the mean rises by $\\frac{18}{20} = 0.9$, giving 45.9."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "What is the (population) variance of the first 10 natural numbers?",
+    "options": [
+      "8.25",
+      "2.87",
+      "9.17",
+      "5.5"
+    ],
+    "answer": 0,
+    "explanation": "For 1 to n the variance is $\\frac{n^2 - 1}{12} = \\frac{99}{12} = 8.25$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "What is the (population) standard deviation of 5, 9, 13, 17 and 21?",
+    "options": [
+      "32",
+      "$2\\sqrt{10}$",
+      "$4\\sqrt{2}$",
+      "8"
+    ],
+    "answer": 2,
+    "explanation": "These are 1, 2, 3, 4, 5 scaled by 4 and shifted, and 1 to 5 has SD $\\sqrt{2}$, so the SD is $4\\sqrt{2}$ (variance $\\frac{160}{5} = 32$)."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The mean of 25 numbers is 16. Two of the numbers, 12 and 20, are removed. What is the mean of the remaining 23 numbers?",
+    "options": [
+      "15",
+      "14.72",
+      "17.39",
+      "16"
+    ],
+    "answer": 3,
+    "explanation": "The two removed numbers average $\\frac{12 + 20}{2} = 16$, the same as the mean, so the mean stays 16 (check: $\\frac{400 - 32}{23} = 16$)."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "What is the range of 12, 7, 19, 3 and 15?",
+    "options": [
+      "9",
+      "19",
+      "12",
+      "16"
+    ],
+    "answer": 3,
+    "explanation": "Range = largest - smallest = 19 - 3 = 16."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The mean of a and b is 30 and the mean of b and c is 40. What is c - a?",
+    "options": [
+      "20",
+      "70",
+      "35",
+      "10"
+    ],
+    "answer": 0,
+    "explanation": "a + b = 60 and b + c = 80; subtracting cancels b and gives c - a = 20."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The mean of four numbers is 25 and the mean of the first three is 22. What is the fourth number?",
+    "options": [
+      "34",
+      "3",
+      "28",
+      "31"
+    ],
+    "answer": 0,
+    "explanation": "The fourth is the total of four minus the total of three: 100 - 66 = 34."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A section of 40 students has a mean mark of 60 and another section of 60 students has a mean mark of 70. What is the combined mean?",
+    "options": [
+      "66",
+      "68",
+      "64",
+      "65"
+    ],
+    "answer": 0,
+    "explanation": "Combined mean $= \\frac{40 \\times 60 + 60 \\times 70}{100} = \\frac{6600}{100} = 66$, nearer the larger section."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "What is the median of 8, 3, 15, 6, 11 and 4?",
+    "options": [
+      "6",
+      "10.5",
+      "8",
+      "7"
+    ],
+    "answer": 3,
+    "explanation": "In order: 3, 4, 6, 8, 11, 15; the median is $\\frac{6 + 8}{2} = 7$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The average of five consecutive odd numbers is 61. What is the product of the smallest and the largest?",
+    "options": [
+      "3721",
+      "3717",
+      "3705",
+      "3685"
+    ],
+    "answer": 2,
+    "explanation": "The middle number is 61, so the extremes are 57 and 65, and $57 \\times 65 = 61^2 - 4^2 = 3705$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Ten numbers have a mean of 0 and the sum of their squares is 160. What is their standard deviation?",
+    "options": [
+      "$4\\sqrt{10}$",
+      "8",
+      "4",
+      "16"
+    ],
+    "answer": 2,
+    "explanation": "With mean 0 the variance is $\\frac{160}{10} = 16$, so the SD is 4."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A data set has mean 50 and standard deviation 6. What is its coefficient of variation?",
+    "options": [
+      "8.33%",
+      "12%",
+      "72%",
+      "6%"
+    ],
+    "answer": 1,
+    "explanation": "CV $= \\frac{\\text{SD}}{\\text{mean}} \\times 100 = \\frac{6}{50} \\times 100 = 12\\%$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The mean of x, x + 3, x + 6, x + 9 and x + 12 is 20. What is x?",
+    "options": [
+      "4",
+      "17",
+      "8",
+      "14"
+    ],
+    "answer": 3,
+    "explanation": "The values are equally spaced, so the mean is the middle value x + 6 = 20, giving x = 14."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "What is the mean of the first 50 natural numbers?",
+    "options": [
+      "25.5",
+      "51",
+      "26",
+      "25"
+    ],
+    "answer": 0,
+    "explanation": "The mean of 1 to n is $\\frac{n + 1}{2} = \\frac{51}{2} = 25.5$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The average weight of 8 people rises by 1.5 kg when a person weighing 62 kg is replaced by a new person. What is the weight of the new person?",
+    "options": [
+      "75.5 kg",
+      "63.5 kg",
+      "74 kg",
+      "50 kg"
+    ],
+    "answer": 2,
+    "explanation": "The total rises by $8 \\times 1.5 = 12$ kg, so the newcomer weighs 62 + 12 = 74 kg."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In the data 4, 9, 11, 15, 20, the largest value 20 is changed to 200. Which measure stays the same?",
+    "options": [
+      "Standard deviation",
+      "Median",
+      "Mean",
+      "Range"
+    ],
+    "answer": 1,
+    "explanation": "The middle value 11 is unaffected by how large the top value is, while mean, range and SD all change."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A batsman's average after 20 innings is 42. He scores 84 in the 21st innings. What is his new average?",
+    "options": [
+      "43",
+      "46",
+      "44",
+      "63"
+    ],
+    "answer": 2,
+    "explanation": "The 42 runs above his average spread over 21 innings: $42 + \\frac{42}{21} = 44$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Using the $\\frac{n + 1}{4}$ th value rule, what is the first quartile of 2, 4, 6, 8, 10, 12, 14?",
+    "options": [
+      "3.5",
+      "5",
+      "4",
+      "6"
+    ],
+    "answer": 2,
+    "explanation": "Here n = 7, so $Q_1$ is the $\\frac{8}{4} = 2$nd value, which is 4."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The mean of five numbers is 18. When one number is left out, the mean of the rest is 16. Which number was left out?",
+    "options": [
+      "20",
+      "34",
+      "2",
+      "26"
+    ],
+    "answer": 3,
+    "explanation": "The left-out number is $5 \\times 18 - 4 \\times 16 = 90 - 64 = 26$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student scores 70 in theory (weight 3) and 85 in practical (weight 2). What is the weighted average?",
+    "options": [
+      "77.5",
+      "79",
+      "75",
+      "76"
+    ],
+    "answer": 3,
+    "explanation": "Weighted average $= \\frac{70 \\times 3 + 85 \\times 2}{5} = \\frac{380}{5} = 76$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The median of a data set is 40. Each value is increased by 10% and then 4 is subtracted from it. What is the new median?",
+    "options": [
+      "36",
+      "39.6",
+      "40",
+      "44"
+    ],
+    "answer": 2,
+    "explanation": "The median follows the same change as every value: $40 \\times 1.1 - 4 = 40$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The mean of seven numbers is 30. The mean of the first four is 28 and the mean of the last four is 33. What is the fourth number?",
+    "options": [
+      "32",
+      "30.5",
+      "34",
+      "31"
+    ],
+    "answer": 2,
+    "explanation": "The fourth number is counted in both groups: $4 \\times 28 + 4 \\times 33 - 7 \\times 30 = 112 + 132 - 210 = 34$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A set of numbers has a standard deviation of 5. Each number is subtracted from 100. What is the standard deviation of the new numbers?",
+    "options": [
+      "5",
+      "-5",
+      "95",
+      "25"
+    ],
+    "answer": 0,
+    "explanation": "Changing x to 100 - x flips the sign and shifts the values, which leaves the spread, and so the SD, unchanged at 5."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Business Arithmetic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A shop offers 'buy 3, get 1 free'. What is the effective discount on the items taken?",
+    "options": [
+      "25%",
+      "75%",
+      "20%",
+      "$33\\frac{1}{3}\\%$"
+    ],
+    "answer": 0,
+    "explanation": "The customer pays for 3 of the 4 items taken, so the discount is $\\frac{1}{4} = 25\\%$ (one-third wrongly divides by the 3 paid for)."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Business Arithmetic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The selling price of 20 articles equals the cost price of 16 articles. What is the result?",
+    "options": [
+      "Loss of 25%",
+      "Gain of 25%",
+      "Loss of 20%",
+      "Gain of 20%"
+    ],
+    "answer": 2,
+    "explanation": "Selling 20 brings in the cost of 16, so the loss is the cost of 4 on a cost of 20: $\\frac{4}{20} = 20\\%$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Business Arithmetic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The price of rice rises by 25%. By what percent must a family cut its consumption to keep its spending the same?",
+    "options": [
+      "20%",
+      "25%",
+      "30%",
+      "15%"
+    ],
+    "answer": 0,
+    "explanation": "The cut is $\\frac{25}{125} = 20\\%$, since quantity must fall to $\\frac{1}{1.25} = 0.8$ times."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Business Arithmetic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Two phones are each sold for Rs. 1,200, one at a 20% gain and the other at a 20% loss. What is the overall result?",
+    "options": [
+      "Gain of 4%",
+      "Loss of 2%",
+      "No gain, no loss",
+      "Loss of 4%"
+    ],
+    "answer": 3,
+    "explanation": "Equal selling prices with equal gain and loss percent always give a loss of $\\frac{20^2}{100} = 4\\%$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Business Arithmetic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A dishonest shopkeeper sells at cost price but uses a 900 g weight in place of 1 kg. What is his gain percent?",
+    "options": [
+      "1%",
+      "$9\\frac{1}{11}\\%$",
+      "10%",
+      "$11\\frac{1}{9}\\%$"
+    ],
+    "answer": 3,
+    "explanation": "He gives 900 g for the price of 1000 g, so gain $= \\frac{100}{900} \\times 100 = 11\\frac{1}{9}\\%$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Business Arithmetic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A sum becomes three times itself in 20 years at simple interest. What is the rate per year?",
+    "options": [
+      "15%",
+      "10%",
+      "$6\\frac{2}{3}\\%$",
+      "5%"
+    ],
+    "answer": 1,
+    "explanation": "The interest is twice the sum in 20 years, so the rate is $\\frac{200}{20} = 10\\%$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Business Arithmetic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The difference between compound interest and simple interest on a sum for 2 years at 10% per year is Rs. 50. What is the sum?",
+    "options": [
+      "Rs. 50,000",
+      "Rs. 500",
+      "Rs. 5,000",
+      "Rs. 2,500"
+    ],
+    "answer": 2,
+    "explanation": "For 2 years the difference is $P \\times (\\frac{r}{100})^2 = 0.01P = 50$, so P = Rs. 5,000."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Business Arithmetic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A town's population of 20,000 grows by 10% every year. What will it be after 3 years?",
+    "options": [
+      "26,000",
+      "26,620",
+      "24,200",
+      "29,282"
+    ],
+    "answer": 1,
+    "explanation": "$20000 \\times 1.1^3 = 20000 \\times 1.331 = 26,620$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Business Arithmetic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A starts a business with Rs. 30,000. Four months later B joins with Rs. 45,000. Out of a year-end profit of Rs. 18,000, how much does A get?",
+    "options": [
+      "Rs. 9,000",
+      "Rs. 7,200",
+      "Rs. 10,800",
+      "Rs. 6,000"
+    ],
+    "answer": 0,
+    "explanation": "Shares are $30000 \\times 12 : 45000 \\times 8 = 360000 : 360000 = 1 : 1$, so A gets half: Rs. 9,000."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Business Arithmetic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "An article is marked 25% above cost and sold at a 12% discount. What is the profit percent?",
+    "options": [
+      "12.5%",
+      "13%",
+      "10%",
+      "8%"
+    ],
+    "answer": 2,
+    "explanation": "Selling price $= 1.25 \\times 0.88 = 1.10$ times the cost, a 10% profit."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Business Arithmetic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "By selling 20 items, a trader gains the selling price of 4 items. What is his gain percent?",
+    "options": [
+      "25%",
+      "20%",
+      "24%",
+      "$16\\frac{2}{3}\\%$"
+    ],
+    "answer": 0,
+    "explanation": "The cost of 20 items equals the selling price of 20 - 4 = 16, so gain $= \\frac{4}{16} = 25\\%$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Business Arithmetic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The profit made by selling an article for Rs. 1,440 equals the loss made by selling it for Rs. 1,040. At what price should it be sold to gain 25%?",
+    "options": [
+      "Rs. 1,300",
+      "Rs. 1,500",
+      "Rs. 1,550",
+      "Rs. 1,800"
+    ],
+    "answer": 2,
+    "explanation": "Equal profit and loss put the cost midway: $\\frac{1440 + 1040}{2} = 1240$; then $1240 \\times 1.25 = $ Rs. 1,550."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Business Arithmetic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In how many years will a sum double at 8% simple interest per year?",
+    "options": [
+      "12 years",
+      "9 years",
+      "8 years",
+      "12.5 years"
+    ],
+    "answer": 3,
+    "explanation": "Doubling needs interest equal to 100% of the sum: $\\frac{100}{8} = 12.5$ years."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Business Arithmetic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "After a 25% rise in the price of cooking oil, a family gets 3 litres less for Rs. 1,800. What is the new price per litre?",
+    "options": [
+      "Rs. 150",
+      "Rs. 450",
+      "Rs. 120",
+      "Rs. 160"
+    ],
+    "answer": 0,
+    "explanation": "A 25% rise cuts the quantity to $\\frac{1}{1.25} = 0.8$ of the old, so 3 litres is 20% of the old 15 litres; old price Rs. 120, new price $120 \\times 1.25 = $ Rs. 150."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Business Arithmetic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "An article bought for Rs. 640 is sold for Rs. 800. What is the profit percent?",
+    "options": [
+      "25%",
+      "16%",
+      "15%",
+      "20%"
+    ],
+    "answer": 0,
+    "explanation": "Profit is Rs. 160 on a cost of Rs. 640: $\\frac{160}{640} = 25\\%$ (20% would wrongly use the selling price)."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Business Arithmetic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A price is raised by 10%, then by 20%, and then cut by 25%. What is the net change?",
+    "options": [
+      "A rise of 1%",
+      "A rise of 5%",
+      "A fall of 1%",
+      "No change"
+    ],
+    "answer": 2,
+    "explanation": "Multiply the factors: $1.1 \\times 1.2 \\times 0.75 = 0.99$, a 1% fall; simply adding 10 + 20 - 25 is the slip."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Business Arithmetic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The cost price of an article is 75% of its selling price. What is the profit percent?",
+    "options": [
+      "$133\\frac{1}{3}\\%$",
+      "75%",
+      "$33\\frac{1}{3}\\%$",
+      "25%"
+    ],
+    "answer": 2,
+    "explanation": "If the selling price is 100, the cost is 75 and profit 25, so profit $= \\frac{25}{75} = 33\\frac{1}{3}\\%$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Business Arithmetic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A dealer gives a 10% discount and still gains 17%. How far above cost is his marked price?",
+    "options": [
+      "25%",
+      "7%",
+      "30%",
+      "27%"
+    ],
+    "answer": 2,
+    "explanation": "Marked price $= \\frac{1.17}{0.9}C = 1.3C$, so it is 30% above cost."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Business Arithmetic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A sum at simple interest amounts to Rs. 7,200 in 2 years and Rs. 8,400 in 4 years. What is the sum?",
+    "options": [
+      "Rs. 4,800",
+      "Rs. 7,000",
+      "Rs. 6,000",
+      "Rs. 6,600"
+    ],
+    "answer": 2,
+    "explanation": "The extra 2 years add Rs. 1,200 of interest, so the first 2 years also earned Rs. 1,200 and the sum is 7200 - 1200 = Rs. 6,000."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Business Arithmetic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A sum at compound interest amounts to Rs. 9,680 in 2 years and Rs. 10,648 in 3 years. What is the sum?",
+    "options": [
+      "Rs. 7,744",
+      "Rs. 8,000",
+      "Rs. 8,800",
+      "Rs. 8,600"
+    ],
+    "answer": 1,
+    "explanation": "One year turns 9,680 into 10,648, a factor of 1.1 (10%), so the sum is $\\frac{9680}{1.21} = $ Rs. 8,000."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Business Arithmetic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A and B invest capitals in the ratio 3 : 5 for periods in the ratio 4 : 3. In what ratio do they share the profit?",
+    "options": [
+      "3 : 5",
+      "9 : 20",
+      "4 : 5",
+      "5 : 4"
+    ],
+    "answer": 2,
+    "explanation": "Profit shares follow capital times time: $3 \\times 4 : 5 \\times 3 = 12 : 15 = 4 : 5$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Business Arithmetic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "An article is sold at a 10% loss for Rs. 450. What was its cost price?",
+    "options": [
+      "Rs. 405",
+      "Rs. 495",
+      "Rs. 500",
+      "Rs. 460"
+    ],
+    "answer": 2,
+    "explanation": "Rs. 450 is 90% of the cost, so the cost is $\\frac{450}{0.9} = $ Rs. 500."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Business Arithmetic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Two articles cost the same. One is sold at a 15% gain and the other at a 5% loss. What is the overall result?",
+    "options": [
+      "Gain of 10%",
+      "Gain of 5%",
+      "Gain of 2.5%",
+      "Gain of 20%"
+    ],
+    "answer": 1,
+    "explanation": "With equal costs the overall result is the plain average: $\\frac{15 - 5}{2} = 5\\%$ gain."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Business Arithmetic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "What is the simple interest on Rs. 2,500 for 146 days at 12% per year (a year of 365 days)?",
+    "options": [
+      "Rs. 300",
+      "Rs. 1,200",
+      "Rs. 120",
+      "Rs. 121.67"
+    ],
+    "answer": 2,
+    "explanation": "146 days is $\\frac{146}{365} = 0.4$ year, so interest $= 2500 \\times 0.12 \\times 0.4 = $ Rs. 120."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Business Arithmetic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A machine loses 20% of its value each year. After 2 years it is worth Rs. 32,000. What was its original value?",
+    "options": [
+      "Rs. 46,080",
+      "Rs. 53,333",
+      "Rs. 48,000",
+      "Rs. 50,000"
+    ],
+    "answer": 3,
+    "explanation": "Value after 2 years is $0.8^2 = 0.64$ of the original, so the original is $\\frac{32000}{0.64} = $ Rs. 50,000."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Business Arithmetic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A man spends 75% of his income. His income rises by 20% and his spending by 10%. By what percent do his savings rise?",
+    "options": [
+      "45%",
+      "10%",
+      "50%",
+      "30%"
+    ],
+    "answer": 2,
+    "explanation": "Take income 100: spending 75, saving 25. Then income 120, spending 82.5, saving 37.5, a rise of $\\frac{12.5}{25} = 50\\%$."
+  }
+]

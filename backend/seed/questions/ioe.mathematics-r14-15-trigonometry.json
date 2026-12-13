@@ -1,0 +1,1442 @@
+[
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Ratios and Identities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which one of the following statements about compound angles is true for all real $A$ and $B$?",
+    "options": [
+      "$\\sin(A+B)\\sin(A-B) = \\sin^2 A + \\sin^2 B$",
+      "$\\cos(A-B) = \\cos A\\cos B - \\sin A\\sin B$",
+      "$\\sin(A+B) = \\sin A + \\sin B$",
+      "$\\cos(A+B)\\cos(A-B) = \\cos^2 A - \\sin^2 B$"
+    ],
+    "answer": 3,
+    "explanation": "$\\cos(A+B)\\cos(A-B) = \\cos^2 A\\cos^2 B - \\sin^2 A\\sin^2 B = \\cos^2 A(1-\\sin^2 B) - (1-\\cos^2 A)\\sin^2 B = \\cos^2 A - \\sin^2 B$. The matching sine product is $\\sin^2 A - \\sin^2 B$, and $\\cos(A-B)$ has a plus sign."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Ratios and Identities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which one of these statements about double-angle formulas written in terms of $\\tan\\theta$ is true (wherever defined)?",
+    "options": [
+      "$\\cos 2\\theta = \\frac{1-\\tan^2\\theta}{1+\\tan^2\\theta}$",
+      "$\\tan 2\\theta = \\frac{2\\tan\\theta}{1+\\tan^2\\theta}$",
+      "$\\cos 2\\theta = 1 + 2\\sin^2\\theta$",
+      "$\\sin 2\\theta = \\frac{2\\tan\\theta}{1-\\tan^2\\theta}$"
+    ],
+    "answer": 0,
+    "explanation": "Dividing $\\cos^2\\theta - \\sin^2\\theta$ by $\\cos^2\\theta + \\sin^2\\theta = 1$ and then by $\\cos^2\\theta$ gives $\\frac{1-\\tan^2\\theta}{1+\\tan^2\\theta}$. The sine version has $1+\\tan^2\\theta$ below and the tangent version has $1-\\tan^2\\theta$ below."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Ratios and Identities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For an angle $\\theta$ lying in the third quadrant, which statement is true?",
+    "options": [
+      "$\\sin\\theta > 0$ and $\\cos\\theta < 0$",
+      "$\\cot\\theta < 0$",
+      "$\\csc\\theta > 0$",
+      "$\\tan\\theta > 0$ and $\\sec\\theta < 0$"
+    ],
+    "answer": 3,
+    "explanation": "In the third quadrant sine and cosine are both negative, so their ratio $\\tan\\theta$ is positive while $\\sec\\theta = \\frac{1}{\\cos\\theta}$ is negative."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Ratios and Identities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which statement about allied angles holds for every angle $\\theta$?",
+    "options": [
+      "$\\tan(180^\\circ - \\theta) = \\tan\\theta$",
+      "$\\sec(360^\\circ - \\theta) = -\\sec\\theta$",
+      "$\\sin(270^\\circ - \\theta) = -\\cos\\theta$",
+      "$\\cos(90^\\circ + \\theta) = \\sin\\theta$"
+    ],
+    "answer": 2,
+    "explanation": "$270^\\circ - \\theta$ lies in the third quadrant where sine is negative, and $270^\\circ$ swaps sine with cosine, so $\\sin(270^\\circ - \\theta) = -\\cos\\theta$ (check $\\theta = 0$: both sides are $-1$)."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Ratios and Identities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which statement about the values that trigonometric functions of a real angle can take is true?",
+    "options": [
+      "$-1 \\le \\tan\\theta \\le 1$ for every $\\theta$",
+      "$\\csc\\theta = \\frac{1}{2}$ for some real $\\theta$",
+      "$\\sec\\theta$ never lies strictly between $-1$ and $1$",
+      "$\\sin\\theta = \\frac{\\pi}{3}$ for some real $\\theta$"
+    ],
+    "answer": 2,
+    "explanation": "Since $|\\cos\\theta| \\le 1$, $|\\sec\\theta| = \\frac{1}{|\\cos\\theta|} \\ge 1$. Note $\\frac{\\pi}{3} \\approx 1.047 > 1$, $\\tan\\theta$ is unbounded, and $|\\csc\\theta| \\ge 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Ratios and Identities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "As $\\theta$ varies over all real numbers, which statement about the expression $3\\sin\\theta + 4\\cos\\theta$ holds?",
+    "options": [
+      "Its greatest value is $7$",
+      "Its greatest value is $5$",
+      "Its least value is $0$",
+      "Its least value is $-1$"
+    ],
+    "answer": 1,
+    "explanation": "$a\\sin\\theta + b\\cos\\theta$ ranges over $[-\\sqrt{a^2+b^2}, \\sqrt{a^2+b^2}]$, here $[-5, 5]$. Adding $3 + 4$ ignores that both terms cannot peak at the same $\\theta$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Ratios and Identities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which one of these sum-to-product statements is true for all real $C$ and $D$?",
+    "options": [
+      "$\\cos C + \\cos D = 2\\sin\\frac{C+D}{2}\\sin\\frac{C-D}{2}$",
+      "$\\sin C - \\sin D = 2\\sin\\frac{C+D}{2}\\cos\\frac{C-D}{2}$",
+      "$\\sin C + \\sin D = 2\\cos\\frac{C+D}{2}\\sin\\frac{C-D}{2}$",
+      "$\\cos C - \\cos D = -2\\sin\\frac{C+D}{2}\\sin\\frac{C-D}{2}$"
+    ],
+    "answer": 3,
+    "explanation": "The standard results are $\\cos C - \\cos D = -2\\sin\\frac{C+D}{2}\\sin\\frac{C-D}{2}$, $\\sin C - \\sin D = 2\\cos\\frac{C+D}{2}\\sin\\frac{C-D}{2}$, $\\cos C + \\cos D = 2\\cos\\frac{C+D}{2}\\cos\\frac{C-D}{2}$ and $\\sin C + \\sin D = 2\\sin\\frac{C+D}{2}\\cos\\frac{C-D}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Ratios and Identities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about half-angle formulas is true wherever both sides are defined?",
+    "options": [
+      "$\\tan\\frac{\\theta}{2} = \\frac{1+\\cos\\theta}{\\sin\\theta}$",
+      "$\\sin\\frac{\\theta}{2} = \\frac{1}{2}\\sin\\theta$",
+      "$1 + \\cos\\theta = 2\\sin^2\\frac{\\theta}{2}$",
+      "$\\tan\\frac{\\theta}{2} = \\frac{1-\\cos\\theta}{\\sin\\theta}$"
+    ],
+    "answer": 3,
+    "explanation": "$\\frac{1-\\cos\\theta}{\\sin\\theta} = \\frac{2\\sin^2(\\theta/2)}{2\\sin(\\theta/2)\\cos(\\theta/2)} = \\tan\\frac{\\theta}{2}$. The ratio $\\frac{1+\\cos\\theta}{\\sin\\theta}$ is $\\cot\\frac{\\theta}{2}$, and $1+\\cos\\theta = 2\\cos^2\\frac{\\theta}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Ratios and Identities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about triple-angle formulas is true?",
+    "options": [
+      "$\\cos 3\\theta = 3\\cos\\theta - 4\\cos^3\\theta$",
+      "$\\sin 3\\theta = 3\\sin\\theta$",
+      "$\\sin 3\\theta = 3\\sin\\theta - 4\\sin^3\\theta$",
+      "$\\tan 3\\theta = \\frac{3\\tan\\theta - \\tan^3\\theta}{1 + 3\\tan^2\\theta}$"
+    ],
+    "answer": 2,
+    "explanation": "Expanding $\\sin(2\\theta + \\theta)$ gives $3\\sin\\theta - 4\\sin^3\\theta$. The cosine formula is $4\\cos^3\\theta - 3\\cos\\theta$, and the tangent formula has $1 - 3\\tan^2\\theta$ in the denominator."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Ratios and Identities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which one of the following statements about exact values is FALSE?",
+    "options": [
+      "$\\tan 15^\\circ = 2 - \\sqrt3$",
+      "$\\sin 18^\\circ = \\frac{\\sqrt5 - 1}{4}$",
+      "$\\sin 15^\\circ = \\frac{\\sqrt3 + 1}{2\\sqrt2}$",
+      "$\\cos 36^\\circ = \\frac{\\sqrt5 + 1}{4}$"
+    ],
+    "answer": 2,
+    "explanation": "$\\sin 15^\\circ = \\sin(45^\\circ - 30^\\circ) = \\frac{\\sqrt3 - 1}{2\\sqrt2}$; the value $\\frac{\\sqrt3 + 1}{2\\sqrt2}$ is $\\cos 15^\\circ$. The other three values are correct."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Ratios and Identities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about the periods of trigonometric functions is true?",
+    "options": [
+      "The period of $\\sin 3x$ is $6\\pi$",
+      "The period of $|\\sin x|$ is $\\pi$",
+      "The period of $\\sin^2 x$ is $2\\pi$",
+      "The period of $\\tan x$ is $2\\pi$"
+    ],
+    "answer": 1,
+    "explanation": "$|\\sin(x + \\pi)| = |-\\sin x| = |\\sin x|$, and no smaller shift works, so the period is $\\pi$. Also $\\tan x$ has period $\\pi$, $\\sin 3x$ has $\\frac{2\\pi}{3}$ and $\\sin^2 x$ has $\\pi$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Ratios and Identities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement is an identity, true for every $\\theta$ at which both sides are defined?",
+    "options": [
+      "$\\sec^2\\theta + \\tan^2\\theta = 1$",
+      "$\\sec^2\\theta + \\csc^2\\theta = \\sec^2\\theta\\,\\csc^2\\theta$",
+      "$\\sec\\theta - \\tan\\theta = \\frac{1}{\\sec\\theta - \\tan\\theta}$",
+      "$\\csc^2\\theta - \\cot^2\\theta = -1$"
+    ],
+    "answer": 1,
+    "explanation": "$\\frac{1}{\\cos^2\\theta} + \\frac{1}{\\sin^2\\theta} = \\frac{\\sin^2\\theta + \\cos^2\\theta}{\\sin^2\\theta\\cos^2\\theta} = \\sec^2\\theta\\csc^2\\theta$. The others should read $\\sec^2\\theta - \\tan^2\\theta = 1$, $\\csc^2\\theta - \\cot^2\\theta = 1$ and $\\sec\\theta - \\tan\\theta = \\frac{1}{\\sec\\theta + \\tan\\theta}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Ratios and Identities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Given $\\sec\\theta + \\tan\\theta = 3$, which statement is true?",
+    "options": [
+      "$\\sec\\theta - \\tan\\theta = -3$",
+      "$\\sec\\theta = \\frac{10}{3}$",
+      "$\\tan\\theta = \\frac{3}{4}$",
+      "$\\sec\\theta - \\tan\\theta = \\frac{1}{3}$"
+    ],
+    "answer": 3,
+    "explanation": "$(\\sec\\theta + \\tan\\theta)(\\sec\\theta - \\tan\\theta) = \\sec^2\\theta - \\tan^2\\theta = 1$, so $\\sec\\theta - \\tan\\theta = \\frac{1}{3}$. Then $\\sec\\theta = \\frac{5}{3}$ and $\\tan\\theta = \\frac{4}{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Ratios and Identities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "If $A + B = 45^\\circ$, which statement is true?",
+    "options": [
+      "$\\tan A + \\tan B = 1$",
+      "$(1 - \\tan A)(1 - \\tan B) = 2$",
+      "$\\tan A\\tan B = 1$",
+      "$(1 + \\tan A)(1 + \\tan B) = 2$"
+    ],
+    "answer": 3,
+    "explanation": "$\\tan(A+B) = 1$ gives $\\tan A + \\tan B = 1 - \\tan A\\tan B$. Then $(1 + \\tan A)(1 + \\tan B) = 1 + (\\tan A + \\tan B) + \\tan A\\tan B = 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Ratios and Identities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "If $A + B + C = \\pi$ (and no angle is a right angle), which statement is true?",
+    "options": [
+      "$\\tan A\\tan B + \\tan B\\tan C + \\tan C\\tan A = 1$",
+      "$\\cot A + \\cot B + \\cot C = \\cot A\\cot B\\cot C$",
+      "$\\sin 2A + \\sin 2B + \\sin 2C = 4\\cos A\\cos B\\cos C$",
+      "$\\tan A + \\tan B + \\tan C = \\tan A\\tan B\\tan C$"
+    ],
+    "answer": 3,
+    "explanation": "$\\tan(A+B) = -\\tan C$ gives $\\tan A + \\tan B = -\\tan C(1 - \\tan A\\tan B)$, which rearranges to the stated result. The double-angle sum equals $4\\sin A\\sin B\\sin C$, and the product-sum $=1$ holds for the half angles."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Ratios and Identities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which statement about the measurement of angles is true?",
+    "options": [
+      "$1^\\circ$ is larger than $1$ radian",
+      "$\\pi$ radians equal $360^\\circ$",
+      "An arc of length $3$ cm on a circle of radius $6$ cm subtends $2$ radians at the centre",
+      "One radian is a little more than $57^\\circ$"
+    ],
+    "answer": 3,
+    "explanation": "$1$ radian $= \\frac{180^\\circ}{\\pi} \\approx 57.3^\\circ$. Also $\\pi$ radians is $180^\\circ$, and $\\theta = \\frac{l}{r} = \\frac{3}{6} = 0.5$ radian."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Ratios and Identities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which product-to-sum statement is true for all real $A$ and $B$?",
+    "options": [
+      "$2\\cos A\\sin B = \\sin(A+B) + \\sin(A-B)$",
+      "$2\\sin A\\sin B = \\cos(A+B) - \\cos(A-B)$",
+      "$2\\cos A\\cos B = \\cos(A+B) - \\cos(A-B)$",
+      "$2\\sin A\\cos B = \\sin(A+B) + \\sin(A-B)$"
+    ],
+    "answer": 3,
+    "explanation": "Adding $\\sin(A+B) = \\sin A\\cos B + \\cos A\\sin B$ and $\\sin(A-B) = \\sin A\\cos B - \\cos A\\sin B$ gives $2\\sin A\\cos B$. Correctly, $2\\cos A\\cos B$ is a sum of cosines and $2\\sin A\\sin B = \\cos(A-B) - \\cos(A+B)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Ratios and Identities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "With all angles measured in radians, which statement is true?",
+    "options": [
+      "$\\tan 1 < 1$",
+      "$\\cos 1 < 0$",
+      "$\\sin 1 = \\sin 1^\\circ$",
+      "$\\sin 1 > \\cos 1$"
+    ],
+    "answer": 3,
+    "explanation": "$1$ radian is about $57.3^\\circ$, which lies between $45^\\circ$ and $90^\\circ$, so $\\sin 1 > \\cos 1 > 0$ and $\\tan 1 > 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Here $n$ is any integer. Which statement about general solutions is true?",
+    "options": [
+      "$\\tan\\theta = 0$ exactly when $\\theta = \\frac{n\\pi}{2}$",
+      "$\\sin\\theta = 0$ exactly when $\\theta = n\\pi$",
+      "$\\cos\\theta = 0$ exactly when $\\theta = n\\pi$",
+      "$\\sin\\theta = 1$ exactly when $\\theta = n\\pi + \\frac{\\pi}{2}$"
+    ],
+    "answer": 1,
+    "explanation": "Sine vanishes at every integer multiple of $\\pi$ and nowhere else. Cosine vanishes at odd multiples of $\\frac{\\pi}{2}$, $\\tan\\theta = 0$ at $n\\pi$, and $\\sin\\theta = 1$ only at $2n\\pi + \\frac{\\pi}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "With $n$ any integer, which statement about the general solution of trigonometric equations is true?",
+    "options": [
+      "$\\sin\\theta = \\sin\\alpha$ gives $\\theta = n\\pi + (-1)^n\\alpha$",
+      "$\\cos\\theta = \\cos\\alpha$ gives $\\theta = n\\pi \\pm \\alpha$",
+      "$\\tan\\theta = \\tan\\alpha$ gives $\\theta = 2n\\pi + \\alpha$ only",
+      "$\\sin\\theta = \\sin\\alpha$ gives $\\theta = 2n\\pi \\pm \\alpha$"
+    ],
+    "answer": 0,
+    "explanation": "The solutions of $\\sin\\theta = \\sin\\alpha$ are $2k\\pi + \\alpha$ and $(2k+1)\\pi - \\alpha$, which combine to $n\\pi + (-1)^n\\alpha$. For cosine it is $2n\\pi \\pm \\alpha$ and for tangent $n\\pi + \\alpha$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "With $n$ any integer, which statement about equations in squared ratios is true?",
+    "options": [
+      "$\\sin^2\\theta = \\sin^2\\alpha$ gives $\\theta = n\\pi \\pm \\alpha$",
+      "$\\cos^2\\theta = \\cos^2\\alpha$ gives $\\theta = 2n\\pi \\pm \\alpha$ only",
+      "$\\tan^2\\theta = \\tan^2\\alpha$ gives $\\theta = 2n\\pi \\pm \\alpha$ only",
+      "$\\sin^2\\theta = \\sin^2\\alpha$ gives $\\theta = n\\pi + (-1)^n\\alpha$ only"
+    ],
+    "answer": 0,
+    "explanation": "$\\sin^2\\theta = \\sin^2\\alpha$ means $\\sin\\theta = \\pm\\sin\\alpha$, whose solutions together are $n\\pi \\pm \\alpha$. The same form $n\\pi \\pm \\alpha$ holds for the squared cosine and tangent equations, so the other forms miss solutions."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which statement about the equation $\\sin x = \\frac{1}{2}$ is true?",
+    "options": [
+      "$x = \\frac{7\\pi}{6}$ is one of its solutions",
+      "It has four solutions in $[0, 2\\pi)$",
+      "Its only solution in $[0, 2\\pi)$ is $\\frac{\\pi}{6}$",
+      "It has exactly two solutions in $[0, 2\\pi)$"
+    ],
+    "answer": 3,
+    "explanation": "Sine is positive in the first and second quadrants, giving $x = \\frac{\\pi}{6}$ and $x = \\frac{5\\pi}{6}$ in $[0, 2\\pi)$. At $\\frac{7\\pi}{6}$ the sine is $-\\frac{1}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about the existence of real solutions is true?",
+    "options": [
+      "$3\\sin x + 4\\cos x = 6$ has a real solution",
+      "$\\sin x + \\cos x = \\frac{4}{3}$ has a real solution",
+      "$\\sin x + \\cos x = \\frac{3}{2}$ has a real solution",
+      "$\\sec x = \\frac{1}{2}$ has a real solution"
+    ],
+    "answer": 1,
+    "explanation": "$\\sin x + \\cos x$ takes every value in $[-\\sqrt2, \\sqrt2]$ and $\\frac{4}{3} < \\sqrt2 \\approx 1.414 < \\frac{3}{2}$. Also $3\\sin x + 4\\cos x \\le 5$ and $|\\sec x| \\ge 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For real constants $a$, $b$, $c$ with $a$ and $b$ not both zero, which statement about $a\\cos\\theta + b\\sin\\theta = c$ is true?",
+    "options": [
+      "It has a real solution exactly when $|c| \\le |a| + |b|$",
+      "It has a real solution exactly when $c^2 \\le a^2 + b^2$",
+      "It has a real solution exactly when $c^2 \\ge a^2 + b^2$",
+      "It has a real solution exactly when $c \\le a + b$"
+    ],
+    "answer": 1,
+    "explanation": "The left side equals $\\sqrt{a^2+b^2}\\cos(\\theta - \\phi)$ for a suitable $\\phi$, so it takes exactly the values from $-\\sqrt{a^2+b^2}$ to $\\sqrt{a^2+b^2}$. Hence a solution exists if and only if $c^2 \\le a^2 + b^2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "With $n$ any integer, which statement about the equation $\\cos 2x = 0$ is true?",
+    "options": [
+      "Its general solution is $x = \\frac{n\\pi}{2} + \\frac{\\pi}{4}$",
+      "Its general solution is $x = n\\pi + \\frac{\\pi}{4}$",
+      "Its general solution is $x = \\frac{n\\pi}{2}$",
+      "Its general solution is $x = n\\pi + \\frac{\\pi}{2}$"
+    ],
+    "answer": 0,
+    "explanation": "$\\cos 2x = 0$ gives $2x = n\\pi + \\frac{\\pi}{2}$, so $x = \\frac{n\\pi}{2} + \\frac{\\pi}{4}$. The form $n\\pi + \\frac{\\pi}{4}$ loses the solutions such as $\\frac{3\\pi}{4}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A student solves $\\sin x + \\cos x = 1$ by squaring both sides. Which statement is true?",
+    "options": [
+      "Every root of $\\sin 2x = 0$ satisfies the original equation",
+      "The original equation has no solution in $[0, 2\\pi)$",
+      "$x = \\frac{3\\pi}{2}$ satisfies the original equation",
+      "Squaring gives $\\sin 2x = 0$, but $x = \\pi$ does not satisfy the original equation"
+    ],
+    "answer": 3,
+    "explanation": "Squaring gives $1 + \\sin 2x = 1$, so $\\sin 2x = 0$ and $x = \\frac{n\\pi}{2}$. But at $x = \\pi$ and $x = \\frac{3\\pi}{2}$ the left side is $-1$; only $x = 0$ and $\\frac{\\pi}{2}$ survive in $[0, 2\\pi)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about the equation $\\sin x\\cos x = \\frac{1}{2}\\cos x$ on $[0, 2\\pi)$ is true?",
+    "options": [
+      "It has four solutions in $[0, 2\\pi)$",
+      "$x = 0$ is one of its solutions",
+      "$x = \\frac{7\\pi}{6}$ is one of its solutions",
+      "Dividing both sides by $\\cos x$ gives all of its solutions"
+    ],
+    "answer": 0,
+    "explanation": "Factorising, $\\cos x\\left(\\sin x - \\frac{1}{2}\\right) = 0$, so $\\cos x = 0$ ($\\frac{\\pi}{2}, \\frac{3\\pi}{2}$) or $\\sin x = \\frac{1}{2}$ ($\\frac{\\pi}{6}, \\frac{5\\pi}{6}$): four solutions. Dividing by $\\cos x$ would lose two of them."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "With $n$ any integer, which statement about the equation $\\tan x = -1$ is true?",
+    "options": [
+      "Its general solution is $x = n\\pi + \\frac{\\pi}{4}$",
+      "Its general solution is $x = 2n\\pi - \\frac{\\pi}{4}$",
+      "It has no solution in $(0, \\pi)$",
+      "Its general solution is $x = n\\pi - \\frac{\\pi}{4}$"
+    ],
+    "answer": 3,
+    "explanation": "$\\tan\\left(-\\frac{\\pi}{4}\\right) = -1$ and tangent has period $\\pi$, so $x = n\\pi - \\frac{\\pi}{4}$. For example $x = \\frac{3\\pi}{4}$ lies in $(0, \\pi)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about two real numbers $x$ and $y$ having an equal trigonometric ratio is true?",
+    "options": [
+      "If $\\cos x = \\cos y$, then $x = y$",
+      "If $\\cos x = \\cos y$, then $x + y$ or $x - y$ is a multiple of $2\\pi$",
+      "If $\\sin x = \\sin y$, then $x - y$ must be a multiple of $2\\pi$",
+      "If $\\tan x = \\tan y$, then $x - y$ must be a multiple of $2\\pi$"
+    ],
+    "answer": 1,
+    "explanation": "$\\cos x = \\cos y$ gives $x = 2n\\pi \\pm y$, that is $x - y = 2n\\pi$ or $x + y = 2n\\pi$. For sine, $x + y$ can instead be an odd multiple of $\\pi$, and tangent repeats every $\\pi$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about the equation $2\\sin^2 x - 3\\sin x + 1 = 0$ is true?",
+    "options": [
+      "It has exactly three solutions in $[0, 2\\pi)$",
+      "It has exactly four solutions in $[0, 2\\pi)$",
+      "It reduces to $\\sin x = 1$ or $\\sin x = -\\frac{1}{2}$",
+      "$x = 0$ is one of its solutions"
+    ],
+    "answer": 0,
+    "explanation": "$(2\\sin x - 1)(\\sin x - 1) = 0$ gives $\\sin x = \\frac{1}{2}$ ($\\frac{\\pi}{6}, \\frac{5\\pi}{6}$) or $\\sin x = 1$ (only $\\frac{\\pi}{2}$), so there are three solutions in $[0, 2\\pi)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "With $n$ any integer, which statement about the equation $\\cos^2 x + \\cos x - 2 = 0$ is true?",
+    "options": [
+      "Its general solution is $x = n\\pi$",
+      "Its general solution is $x = 2n\\pi$",
+      "It has no real solution, because one root of the quadratic is impossible",
+      "It reduces to $\\cos x = -1$ or $\\cos x = 2$"
+    ],
+    "answer": 1,
+    "explanation": "$(\\cos x - 1)(\\cos x + 2) = 0$; $\\cos x = -2$ is impossible but $\\cos x = 1$ is not, so $x = 2n\\pi$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "With $n$ any integer, which statement about the equation $\\sin x = \\cos x$ is true?",
+    "options": [
+      "Dividing both sides by $\\cos x$ loses some of its solutions",
+      "Its solutions are $x = 2n\\pi + \\frac{\\pi}{4}$ only",
+      "Its solutions are $x = n\\pi \\pm \\frac{\\pi}{4}$",
+      "Its solutions are $x = n\\pi + \\frac{\\pi}{4}$"
+    ],
+    "answer": 3,
+    "explanation": "Where $\\cos x = 0$ we have $\\sin x = \\pm 1 \\ne 0$, so no root is lost by dividing; $\\tan x = 1$ gives $x = n\\pi + \\frac{\\pi}{4}$, which includes $\\frac{5\\pi}{4}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Taking principal solutions to mean the solutions in $[0, 2\\pi)$, which statement is true?",
+    "options": [
+      "The principal solutions of $\\cos x = \\frac{1}{2}$ are $\\frac{\\pi}{3}$ and $\\frac{2\\pi}{3}$",
+      "The principal solutions of $\\sin x = -\\frac{\\sqrt3}{2}$ are $-\\frac{\\pi}{3}$ and $\\frac{4\\pi}{3}$",
+      "The principal solutions of $\\tan x = \\sqrt3$ are $\\frac{\\pi}{3}$ and $\\frac{2\\pi}{3}$",
+      "The principal solutions of $\\cos x = -\\frac{1}{2}$ are $\\frac{2\\pi}{3}$ and $\\frac{4\\pi}{3}$"
+    ],
+    "answer": 3,
+    "explanation": "Cosine is negative in the second and third quadrants, giving $\\pi - \\frac{\\pi}{3} = \\frac{2\\pi}{3}$ and $\\pi + \\frac{\\pi}{3} = \\frac{4\\pi}{3}$. For the others the correct pairs are $\\frac{\\pi}{3}, \\frac{4\\pi}{3}$; $\\frac{4\\pi}{3}, \\frac{5\\pi}{3}$; and $\\frac{\\pi}{3}, \\frac{5\\pi}{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Which statement about the equation $\\sin x + \\sin 3x = 0$ is true?",
+    "options": [
+      "It is equivalent to $\\sin 4x = 0$",
+      "It is equivalent to $\\sin 2x\\sin x = 0$",
+      "Its only solutions are $x = n\\pi$, $n$ an integer",
+      "It is equivalent to $\\sin 2x\\cos x = 0$"
+    ],
+    "answer": 3,
+    "explanation": "$\\sin 3x + \\sin x = 2\\sin 2x\\cos x$, so the equation is $\\sin 2x\\cos x = 0$. Its solutions are $x = \\frac{n\\pi}{2}$, which include $\\frac{\\pi}{2}$ as well as multiples of $\\pi$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about the solvability of these trigonometric equations is true?",
+    "options": [
+      "$\\sin x\\cos x = \\frac{1}{2}$ has no real solution",
+      "$\\tan x = 1000$ has no real solution",
+      "$\\sin x + \\cos x = \\sqrt2$ has no real solution",
+      "$\\sin x\\cos x = 1$ has no real solution"
+    ],
+    "answer": 3,
+    "explanation": "$\\sin x\\cos x = \\frac{1}{2}\\sin 2x$ is never more than $\\frac{1}{2}$, so it cannot equal $1$. The value $\\frac{1}{2}$ and the value $\\sqrt2$ of $\\sin x + \\cos x$ are reached at $x = \\frac{\\pi}{4}$, and $\\tan x$ takes every real value."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Which statement about the equation $\\sin 2x = \\frac{1}{2}$ on $[0, 2\\pi)$ is true?",
+    "options": [
+      "$x = \\frac{\\pi}{6}$ is one of its solutions",
+      "It has four solutions in $[0, 2\\pi)$",
+      "It has exactly two solutions in $[0, 2\\pi)$",
+      "$x = \\frac{5\\pi}{12}$ is not one of its solutions"
+    ],
+    "answer": 1,
+    "explanation": "As $x$ runs over $[0, 2\\pi)$, $2x$ runs over $[0, 4\\pi)$, where $\\sin 2x = \\frac{1}{2}$ at $2x = \\frac{\\pi}{6}, \\frac{5\\pi}{6}, \\frac{13\\pi}{6}, \\frac{17\\pi}{6}$. So $x = \\frac{\\pi}{12}, \\frac{5\\pi}{12}, \\frac{13\\pi}{12}, \\frac{17\\pi}{12}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Inverse Trigonometric Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which statement about principal value branches is true?",
+    "options": [
+      "The principal values of $\\sin^{-1}x$ lie in $[0, \\pi]$",
+      "The principal values of $\\tan^{-1}x$ fill the closed interval $\\left[-\\frac{\\pi}{2}, \\frac{\\pi}{2}\\right]$",
+      "The principal values of $\\cos^{-1}x$ lie in $[0, \\pi]$",
+      "The principal values of $\\cot^{-1}x$ lie in $\\left(-\\frac{\\pi}{2}, \\frac{\\pi}{2}\\right)$"
+    ],
+    "answer": 2,
+    "explanation": "Cosine is one-to-one on $[0, \\pi]$, so that is the range of $\\cos^{-1}x$. The range of $\\sin^{-1}x$ is $\\left[-\\frac{\\pi}{2}, \\frac{\\pi}{2}\\right]$, $\\tan^{-1}x$ never reaches $\\pm\\frac{\\pi}{2}$, and $\\cot^{-1}x$ lies in $(0, \\pi)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Inverse Trigonometric Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which statement about the domains of inverse trigonometric functions is true?",
+    "options": [
+      "$\\sec^{-1}x$ is defined for $-1 \\le x \\le 1$",
+      "$\\sin^{-1}x$ is defined only for $-1 \\le x \\le 1$",
+      "$\\cos^{-1}x$ is defined for every real $x$",
+      "$\\tan^{-1}x$ is defined only for $-1 \\le x \\le 1$"
+    ],
+    "answer": 1,
+    "explanation": "$\\sin^{-1}x$ asks for an angle whose sine is $x$, and sine only takes values in $[-1, 1]$. $\\sec^{-1}x$ needs $|x| \\ge 1$, $\\tan^{-1}x$ is defined for all real $x$, and $\\cos^{-1}x$ needs $|x| \\le 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Inverse Trigonometric Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Using principal values, which statement is true?",
+    "options": [
+      "$\\cos^{-1}\\left(\\cos\\frac{4\\pi}{3}\\right) = -\\frac{2\\pi}{3}$",
+      "$\\tan^{-1}\\left(\\tan\\frac{3\\pi}{4}\\right) = \\frac{\\pi}{4}$",
+      "$\\sin^{-1}\\left(\\sin\\frac{2\\pi}{3}\\right) = \\frac{2\\pi}{3}$",
+      "$\\sin^{-1}\\left(\\sin\\frac{2\\pi}{3}\\right) = \\frac{\\pi}{3}$"
+    ],
+    "answer": 3,
+    "explanation": "$\\sin\\frac{2\\pi}{3} = \\sin\\frac{\\pi}{3}$ and $\\frac{\\pi}{3}$ lies in $\\left[-\\frac{\\pi}{2}, \\frac{\\pi}{2}\\right]$, so the answer is $\\frac{\\pi}{3}$. The other two values are $\\frac{2\\pi}{3}$ and $-\\frac{\\pi}{4}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Inverse Trigonometric Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For $x$ in the domain of each function, which statement about inverse functions of $-x$ is true?",
+    "options": [
+      "$\\sin^{-1}(-x) = \\pi - \\sin^{-1}x$",
+      "$\\tan^{-1}(-x) = \\tan^{-1}x$",
+      "$\\cos^{-1}(-x) = \\pi - \\cos^{-1}x$",
+      "$\\cos^{-1}(-x) = -\\cos^{-1}x$"
+    ],
+    "answer": 2,
+    "explanation": "If $\\cos^{-1}x = \\theta$ in $[0, \\pi]$, then $\\pi - \\theta$ is also in $[0, \\pi]$ and $\\cos(\\pi - \\theta) = -x$. By contrast $\\sin^{-1}$ and $\\tan^{-1}$ are odd: $\\sin^{-1}(-x) = -\\sin^{-1}x$, $\\tan^{-1}(-x) = -\\tan^{-1}x$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Inverse Trigonometric Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which statement about sums of inverse trigonometric functions is true?",
+    "options": [
+      "$\\sin^{-1}x + \\cos^{-1}x = \\frac{\\pi}{2}$ for $-1 \\le x \\le 1$",
+      "$\\sin^{-1}x + \\cos^{-1}x = \\pi$ for $-1 \\le x \\le 1$",
+      "$\\tan^{-1}x + \\tan^{-1}\\frac{1}{x} = \\frac{\\pi}{2}$ for every nonzero $x$",
+      "$\\tan^{-1}x + \\cot^{-1}x = \\pi$ for every real $x$"
+    ],
+    "answer": 0,
+    "explanation": "If $\\sin^{-1}x = \\theta$, then $\\cos\\left(\\frac{\\pi}{2} - \\theta\\right) = x$ with $\\frac{\\pi}{2} - \\theta$ in $[0, \\pi]$, so $\\cos^{-1}x = \\frac{\\pi}{2} - \\theta$. Note $\\tan^{-1}x + \\cot^{-1}x = \\frac{\\pi}{2}$, and for $x < 0$ the last sum is $-\\frac{\\pi}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Inverse Trigonometric Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement relating reciprocal inverse functions is true?",
+    "options": [
+      "$\\cot^{-1}x = \\tan^{-1}\\frac{1}{x}$ for every nonzero $x$",
+      "$\\sec^{-1}x = \\sin^{-1}\\frac{1}{x}$ for $|x| \\ge 1$",
+      "$\\csc^{-1}x = \\sin^{-1}\\frac{1}{x}$ for $|x| \\ge 1$",
+      "$\\csc^{-1}x = \\frac{1}{\\sin^{-1}x}$"
+    ],
+    "answer": 2,
+    "explanation": "If $\\csc\\theta = x$ then $\\sin\\theta = \\frac{1}{x}$, and the principal ranges agree, so $\\csc^{-1}x = \\sin^{-1}\\frac{1}{x}$. The inverse is not a reciprocal, $\\cot^{-1}x = \\pi + \\tan^{-1}\\frac{1}{x}$ for $x < 0$, and $\\sec^{-1}x = \\cos^{-1}\\frac{1}{x}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Inverse Trigonometric Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Which statement about values of inverse tangents is true?",
+    "options": [
+      "$\\tan^{-1}2 + \\tan^{-1}3 = \\frac{\\pi}{4}$",
+      "$\\tan^{-1}1 + \\tan^{-1}2 + \\tan^{-1}3 = \\frac{\\pi}{2}$",
+      "$\\tan^{-1}\\frac{1}{2} + \\tan^{-1}\\frac{1}{3} = \\frac{\\pi}{4}$",
+      "$\\tan^{-1}\\frac{1}{2} + \\tan^{-1}\\frac{1}{3} = \\tan^{-1}\\frac{5}{6}$"
+    ],
+    "answer": 2,
+    "explanation": "Since $\\frac{1}{2}\\cdot\\frac{1}{3} < 1$, the sum is $\\tan^{-1}\\frac{1/2 + 1/3}{1 - 1/6} = \\tan^{-1}1 = \\frac{\\pi}{4}$. Because $2 \\cdot 3 > 1$, $\\tan^{-1}2 + \\tan^{-1}3 = \\frac{3\\pi}{4}$, so the three-term sum is $\\pi$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Inverse Trigonometric Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Which statement about expressions for $2\\tan^{-1}x$ is true?",
+    "options": [
+      "$2\\tan^{-1}x = \\sin^{-1}\\frac{2x}{1+x^2}$ for $|x| \\le 1$",
+      "$2\\tan^{-1}x = \\tan^{-1}\\frac{2x}{1-x^2}$ for every real $x$ with $x^2 \\ne 1$",
+      "$2\\tan^{-1}x = \\tan^{-1}\\frac{2x}{1+x^2}$ for every real $x$",
+      "$2\\tan^{-1}x = \\cos^{-1}\\frac{2x}{1+x^2}$ for $x \\ge 0$"
+    ],
+    "answer": 0,
+    "explanation": "With $x = \\tan\\theta$, $\\frac{2x}{1+x^2} = \\sin 2\\theta$, and $2\\theta$ stays in $\\left[-\\frac{\\pi}{2}, \\frac{\\pi}{2}\\right]$ when $|x| \\le 1$. The cosine form uses $\\frac{1-x^2}{1+x^2}$, and the tangent form needs $|x| < 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Inverse Trigonometric Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which statement about principal values at negative arguments is true?",
+    "options": [
+      "$\\sin^{-1}\\left(-\\frac{1}{2}\\right) = -\\frac{\\pi}{6}$",
+      "$\\cos^{-1}\\left(-\\frac{1}{2}\\right) = -\\frac{\\pi}{3}$",
+      "$\\tan^{-1}\\left(-\\sqrt3\\right) = -\\frac{\\pi}{6}$",
+      "$\\sin^{-1}\\left(-\\frac{1}{2}\\right) = \\frac{7\\pi}{6}$"
+    ],
+    "answer": 0,
+    "explanation": "$\\sin\\left(-\\frac{\\pi}{6}\\right) = -\\frac{1}{2}$ and $-\\frac{\\pi}{6}$ lies in $\\left[-\\frac{\\pi}{2}, \\frac{\\pi}{2}\\right]$. Also $\\cos^{-1}\\left(-\\frac{1}{2}\\right) = \\frac{2\\pi}{3}$ and $\\tan^{-1}(-\\sqrt3) = -\\frac{\\pi}{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Inverse Trigonometric Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For $-1 < x < 1$, which statement about compositions such as $\\sin(\\cos^{-1}x)$ is true?",
+    "options": [
+      "$\\sin(\\cos^{-1}x) = \\sqrt{1 - x^2}$",
+      "$\\cos(\\sin^{-1}x) = x$",
+      "$\\sin(\\cos^{-1}x) = -\\sqrt{1 - x^2}$ when $x < 0$",
+      "$\\tan(\\sin^{-1}x) = \\frac{\\sqrt{1 - x^2}}{x}$ for $x \\ne 0$"
+    ],
+    "answer": 0,
+    "explanation": "$\\theta = \\cos^{-1}x$ lies in $[0, \\pi]$, where $\\sin\\theta \\ge 0$, so $\\sin\\theta = \\sqrt{1 - \\cos^2\\theta} = \\sqrt{1 - x^2}$ whatever the sign of $x$. Also $\\cos(\\sin^{-1}x) = \\sqrt{1-x^2}$ and $\\tan(\\sin^{-1}x) = \\frac{x}{\\sqrt{1-x^2}}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Inverse Trigonometric Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about trigonometric ratios of inverse values is true?",
+    "options": [
+      "$\\cos\\left(\\tan^{-1}\\frac{3}{4}\\right) = \\frac{4}{5}$",
+      "$\\sin\\left(\\tan^{-1}\\frac{3}{4}\\right) = \\frac{4}{5}$",
+      "$\\sec\\left(\\cot^{-1}\\frac{3}{4}\\right) = \\frac{5}{4}$",
+      "$\\cos\\left(\\tan^{-1}\\left(-\\frac{3}{4}\\right)\\right) = -\\frac{4}{5}$"
+    ],
+    "answer": 0,
+    "explanation": "For $\\theta = \\tan^{-1}\\frac{3}{4}$ take a right triangle with opposite $3$, adjacent $4$, hypotenuse $5$: $\\cos\\theta = \\frac{4}{5}$. Since $\\tan^{-1}$ of a negative number lies in $\\left(-\\frac{\\pi}{2}, 0\\right)$, its cosine is still $+\\frac{4}{5}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Inverse Trigonometric Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Which statement about inverse values linked by a $3$-$4$-$5$ triangle is true?",
+    "options": [
+      "$\\sin^{-1}\\frac{3}{5} + \\sin^{-1}\\frac{4}{5} = \\frac{\\pi}{2}$",
+      "$\\tan^{-1}\\frac{3}{4} + \\tan^{-1}\\frac{4}{3} = \\pi$",
+      "$\\cos^{-1}\\frac{3}{5} + \\cos^{-1}\\frac{4}{5} = \\pi$",
+      "$\\sin^{-1}\\frac{3}{5} + \\sin^{-1}\\frac{4}{5} = \\sin^{-1}\\frac{7}{5}$"
+    ],
+    "answer": 0,
+    "explanation": "In a $3$-$4$-$5$ right triangle the two acute angles have sines $\\frac{3}{5}$ and $\\frac{4}{5}$ and add to $\\frac{\\pi}{2}$. The same is true of the cosine pair and the tangent pair, and $\\sin^{-1}\\frac{7}{5}$ does not even exist."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Inverse Trigonometric Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about the addition and subtraction formulas for $\\tan^{-1}$ is true?",
+    "options": [
+      "$\\tan^{-1}x - \\tan^{-1}y = \\tan^{-1}(x - y)$",
+      "$\\tan^{-1}x + \\tan^{-1}y = \\tan^{-1}\\frac{x + y}{1 - xy}$ for all real $x$, $y$ with $xy \\ne 1$",
+      "$\\tan^{-1}x + \\tan^{-1}y = \\tan^{-1}\\frac{x + y}{1 + xy}$",
+      "$\\tan^{-1}x - \\tan^{-1}y = \\tan^{-1}\\frac{x - y}{1 + xy}$ when $xy > -1$"
+    ],
+    "answer": 3,
+    "explanation": "From $\\tan(\\alpha - \\beta) = \\frac{\\tan\\alpha - \\tan\\beta}{1 + \\tan\\alpha\\tan\\beta}$, and when $xy > -1$ the difference stays in $\\left(-\\frac{\\pi}{2}, \\frac{\\pi}{2}\\right)$. The sum formula has $1 - xy$ below and needs $xy < 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Inverse Trigonometric Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about the graphs of inverse trigonometric functions is true?",
+    "options": [
+      "$\\tan^{-1}x$ approaches $\\pi$ as $x$ grows without bound",
+      "$\\sin^{-1}x$ decreases as $x$ increases from $-1$ to $1$",
+      "$\\cos^{-1}x$ is an odd function",
+      "$\\cos^{-1}x$ decreases as $x$ increases from $-1$ to $1$"
+    ],
+    "answer": 3,
+    "explanation": "$\\cos^{-1}(-1) = \\pi$ and $\\cos^{-1}1 = 0$, and the function falls steadily between them. $\\sin^{-1}x$ increases, $\\tan^{-1}x \\to \\frac{\\pi}{2}$, and $\\cos^{-1}(-x) = \\pi - \\cos^{-1}x$, so it is not odd."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Inverse Trigonometric Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about solving equations with principal values is true?",
+    "options": [
+      "$\\cos^{-1}x = \\frac{\\pi}{3}$ has the solution $x = \\frac{\\sqrt3}{2}$",
+      "$\\sin^{-1}x = \\frac{2\\pi}{3}$ has the solution $x = \\frac{\\sqrt3}{2}$",
+      "$\\cos^{-1}x = \\frac{2\\pi}{3}$ has the solution $x = -\\frac{1}{2}$",
+      "$\\tan^{-1}x = \\frac{\\pi}{2}$ has a real solution"
+    ],
+    "answer": 2,
+    "explanation": "$\\frac{2\\pi}{3}$ lies in $[0, \\pi]$ and $\\cos\\frac{2\\pi}{3} = -\\frac{1}{2}$. The value $\\frac{2\\pi}{3}$ is outside the range of $\\sin^{-1}$, $\\tan^{-1}$ never equals $\\frac{\\pi}{2}$, and $\\cos\\frac{\\pi}{3} = \\frac{1}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Inverse Trigonometric Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Which statement about triple-angle forms of inverse functions is true?",
+    "options": [
+      "$2\\sin^{-1}x = \\sin^{-1}(2x)$ for $|x| \\le \\frac{1}{2}$",
+      "$3\\cos^{-1}x = \\cos^{-1}(3x - 4x^3)$ for $\\frac{1}{2} \\le x \\le 1$",
+      "$3\\sin^{-1}x = \\sin^{-1}(3x - 4x^3)$ for every $x$ in $[-1, 1]$",
+      "$3\\sin^{-1}x = \\sin^{-1}(3x - 4x^3)$ for $|x| \\le \\frac{1}{2}$"
+    ],
+    "answer": 3,
+    "explanation": "With $x = \\sin\\theta$, $3x - 4x^3 = \\sin 3\\theta$, and $3\\theta$ stays in $\\left[-\\frac{\\pi}{2}, \\frac{\\pi}{2}\\right]$ only when $|\\theta| \\le \\frac{\\pi}{6}$, that is $|x| \\le \\frac{1}{2}$. The cosine form uses $4x^3 - 3x$, and $2\\sin^{-1}x = \\sin^{-1}\\left(2x\\sqrt{1-x^2}\\right)$ there."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Inverse Trigonometric Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Using the usual principal value branches, which statement is true?",
+    "options": [
+      "$\\sec^{-1}(-2) = -\\frac{\\pi}{3}$",
+      "$\\csc^{-1}(-2) = \\frac{7\\pi}{6}$",
+      "$\\cot^{-1}(-1) = -\\frac{\\pi}{4}$",
+      "$\\cot^{-1}(-1) = \\frac{3\\pi}{4}$"
+    ],
+    "answer": 3,
+    "explanation": "$\\cot^{-1}$ takes values in $(0, \\pi)$, and $\\cot\\frac{3\\pi}{4} = -1$. Also $\\sec^{-1}(-2) = \\pi - \\frac{\\pi}{3} = \\frac{2\\pi}{3}$ and $\\csc^{-1}(-2) = -\\frac{\\pi}{6}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Inverse Trigonometric Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Which statement about composing inverse and direct functions is true?",
+    "options": [
+      "$\\sin^{-1}(\\cos x) = \\frac{\\pi}{2} - x$ for every real $x$",
+      "$\\sin^{-1}(\\cos x) = \\frac{\\pi}{2} - x$ for $0 \\le x \\le \\pi$",
+      "$\\sin^{-1}(\\cos x) = x$ for $0 \\le x \\le \\pi$",
+      "$\\cos^{-1}(\\sin x) = \\frac{\\pi}{2} + x$ for $-\\frac{\\pi}{2} \\le x \\le \\frac{\\pi}{2}$"
+    ],
+    "answer": 1,
+    "explanation": "$\\cos x = \\sin\\left(\\frac{\\pi}{2} - x\\right)$, and for $0 \\le x \\le \\pi$ the angle $\\frac{\\pi}{2} - x$ lies in $\\left[-\\frac{\\pi}{2}, \\frac{\\pi}{2}\\right]$, so it is the principal value. Outside that interval the formula fails, e.g. $x = 2\\pi$ gives $\\frac{\\pi}{2}$, not $-\\frac{3\\pi}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Properties of Triangles",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In triangle $ABC$ with sides $a, b, c$ opposite $A, B, C$ and circumradius $R$, which statement about the sine rule is true?",
+    "options": [
+      "$\\frac{a}{\\sin A} = R$",
+      "$\\frac{a}{\\sin A} = 2R$",
+      "$\\frac{\\sin A}{a} = 2R$",
+      "$a\\sin A = b\\sin B$"
+    ],
+    "answer": 1,
+    "explanation": "The sine rule states $\\frac{a}{\\sin A} = \\frac{b}{\\sin B} = \\frac{c}{\\sin C} = 2R$, the diameter of the circumcircle."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Properties of Triangles",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In triangle $ABC$ with sides $a, b, c$ opposite $A, B, C$, which statement about the cosine rule is true?",
+    "options": [
+      "$\\cos C = \\frac{a^2 + b^2 - c^2}{ab}$",
+      "$\\cos C = \\frac{a^2 + b^2 - c^2}{2ab}$",
+      "$\\cos B = \\frac{b^2 + c^2 - a^2}{2ca}$",
+      "$c^2 = a^2 + b^2 + 2ab\\cos C$"
+    ],
+    "answer": 1,
+    "explanation": "The cosine rule $c^2 = a^2 + b^2 - 2ab\\cos C$ rearranges to $\\cos C = \\frac{a^2 + b^2 - c^2}{2ab}$. For angle $B$ the side subtracted must be $b$: $\\cos B = \\frac{c^2 + a^2 - b^2}{2ca}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Properties of Triangles",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In triangle $ABC$ with sides $a, b, c$ opposite $A, B, C$, which statement about the projection formulas is true?",
+    "options": [
+      "$a = b\\cos B + c\\cos C$",
+      "$a = b\\sin C + c\\sin B$",
+      "$a = b\\cos C + c\\cos B$",
+      "$a = b\\cos C - c\\cos B$"
+    ],
+    "answer": 2,
+    "explanation": "Dropping the altitude from $A$ splits side $a$ into the projections of $b$ and $c$ on it, which are $b\\cos C$ and $c\\cos B$; they add (an obtuse angle makes its cosine negative automatically)."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Properties of Triangles",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In triangle $ABC$ with sides $a, b, c$ opposite $A, B, C$, circumradius $R$ and area $\\Delta$, which statement is true?",
+    "options": [
+      "$\\Delta = \\frac{1}{2}bc\\cos A$",
+      "$\\Delta = \\frac{1}{2}bc\\sin A$",
+      "$\\Delta = \\sqrt{s(s-a)(s-b)(s-c)}$ where $s = a + b + c$",
+      "$\\Delta = \\frac{abc}{2R}$"
+    ],
+    "answer": 1,
+    "explanation": "The height from $C$ to side $AB$ is $b\\sin A$, so the area is $\\frac{1}{2}\\cdot c\\cdot b\\sin A$. Also $\\Delta = \\frac{abc}{4R}$, and in Heron's formula $s$ is half the perimeter."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Properties of Triangles",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In triangle $ABC$ with sides $a, b, c$, semi-perimeter $s$, area $\\Delta$ and inradius $r$, which statement about the inradius is true?",
+    "options": [
+      "$r = \\frac{s}{\\Delta}$",
+      "$r = \\frac{\\Delta}{s}$",
+      "$r = \\frac{\\Delta}{a + b + c}$",
+      "$r = \\frac{abc}{4\\Delta}$"
+    ],
+    "answer": 1,
+    "explanation": "Joining the incentre to the vertices splits the triangle into three triangles of height $r$, so $\\Delta = \\frac{1}{2}r(a + b + c) = rs$. The expression $\\frac{abc}{4\\Delta}$ is $R$, not $r$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Properties of Triangles",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In triangle $ABC$ with sides $a, b, c$ opposite $A, B, C$ and semi-perimeter $s$, which half-angle statement is true?",
+    "options": [
+      "$\\sin\\frac{A}{2} = \\sqrt{\\frac{s(s-a)}{bc}}$",
+      "$\\cos\\frac{A}{2} = \\sqrt{\\frac{s(s-a)}{ab}}$",
+      "$\\tan\\frac{A}{2} = \\sqrt{\\frac{s(s-a)}{(s-b)(s-c)}}$",
+      "$\\tan\\frac{A}{2} = \\sqrt{\\frac{(s-b)(s-c)}{s(s-a)}}$"
+    ],
+    "answer": 3,
+    "explanation": "$\\sin\\frac{A}{2} = \\sqrt{\\frac{(s-b)(s-c)}{bc}}$ and $\\cos\\frac{A}{2} = \\sqrt{\\frac{s(s-a)}{bc}}$; dividing gives $\\tan\\frac{A}{2} = \\sqrt{\\frac{(s-b)(s-c)}{s(s-a)}}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Properties of Triangles",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For the triangle with sides $3$, $4$ and $5$, which statement is true?",
+    "options": [
+      "Its circumradius is $5$",
+      "Its inradius is $2$",
+      "Its circumradius is $\\frac{5}{2}$",
+      "Its area is $12$"
+    ],
+    "answer": 2,
+    "explanation": "It is right-angled, so the hypotenuse $5$ is a diameter of the circumcircle and $R = \\frac{5}{2}$. Its area is $6$, so $r = \\frac{\\Delta}{s} = \\frac{6}{6} = 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Properties of Triangles",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In triangle $ABC$ with sides $a, b, c$ opposite $A, B, C$, which statement of the law of tangents (Napier's analogy) is true?",
+    "options": [
+      "$\\tan\\frac{B + C}{2} = \\frac{b - c}{b + c}\\cot\\frac{A}{2}$",
+      "$\\tan\\frac{B - C}{2} = \\frac{b - c}{b + c}\\tan\\frac{A}{2}$",
+      "$\\tan\\frac{B - C}{2} = \\frac{b + c}{b - c}\\cot\\frac{A}{2}$",
+      "$\\tan\\frac{B - C}{2} = \\frac{b - c}{b + c}\\cot\\frac{A}{2}$"
+    ],
+    "answer": 3,
+    "explanation": "By the sine rule $\\frac{b - c}{b + c} = \\frac{\\tan\\frac{B - C}{2}}{\\tan\\frac{B + C}{2}}$, and $\\tan\\frac{B + C}{2} = \\cot\\frac{A}{2}$, which gives the result."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Properties of Triangles",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In triangle $ABC$ it is given that $A = 30^\\circ$, $a = 5$ and $b = 8$. Which statement is true?",
+    "options": [
+      "No triangle fits, because $a < b$",
+      "Exactly one triangle fits these data",
+      "Exactly two different triangles fit these data",
+      "Angle $B$ must be obtuse"
+    ],
+    "answer": 2,
+    "explanation": "$\\sin B = \\frac{b\\sin A}{a} = \\frac{8 \\times 0.5}{5} = 0.8 < 1$, so $B \\approx 53.1^\\circ$ or $126.9^\\circ$, and both leave room for $C$ since $30^\\circ + 126.9^\\circ < 180^\\circ$. Hence there are two triangles."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Properties of Triangles",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For a triangle with sides $4$, $5$ and $7$, which statement is true?",
+    "options": [
+      "Its largest angle is opposite the side $4$",
+      "The angle opposite the side $7$ is obtuse",
+      "The triangle is right-angled",
+      "The angle opposite the side $7$ is acute because $7 < 4 + 5$"
+    ],
+    "answer": 1,
+    "explanation": "$7^2 = 49 > 4^2 + 5^2 = 41$, so the cosine of that angle, $\\frac{41 - 49}{40}$, is negative. The condition $7 < 4 + 5$ only says the triangle exists."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Properties of Triangles",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In triangle $ABC$ the sides satisfy $a : b : c = 1 : \\sqrt3 : 2$. Which statement is true?",
+    "options": [
+      "$\\sin A : \\sin B : \\sin C = 1 : 3 : 4$",
+      "$C = 60^\\circ$",
+      "$A : B : C = 1 : 2 : 3$",
+      "$A : B : C = 1 : \\sqrt3 : 2$"
+    ],
+    "answer": 2,
+    "explanation": "By the sine rule $\\sin A : \\sin B : \\sin C = 1 : \\sqrt3 : 2$, which matches $A = 30^\\circ$, $B = 60^\\circ$, $C = 90^\\circ$ (angles adding to $180^\\circ$), i.e. $1 : 2 : 3$. The sides are proportional to the sines, not to the angles."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Properties of Triangles",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In triangle $ABC$ with sides $a, b$ opposite $A, B$, it is known that $a\\cos A = b\\cos B$. Which statement is true?",
+    "options": [
+      "The triangle must be isosceles",
+      "The triangle is either isosceles or right-angled",
+      "The triangle must be right-angled",
+      "The triangle must be equilateral"
+    ],
+    "answer": 1,
+    "explanation": "Using $a = 2R\\sin A$, $b = 2R\\sin B$: $\\sin 2A = \\sin 2B$, so $2A = 2B$ or $2A = 180^\\circ - 2B$. That is $A = B$ or $A + B = 90^\\circ$; both cases are possible."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Properties of Triangles",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For an equilateral triangle of side $a$, with circumradius $R$ and inradius $r$, which statement is true?",
+    "options": [
+      "Its area is $\\frac{\\sqrt3}{2}a^2$",
+      "$r = \\frac{a}{\\sqrt3}$",
+      "$R = 2r$",
+      "$R = r$"
+    ],
+    "answer": 2,
+    "explanation": "The centres coincide at the centroid, which divides each median of length $\\frac{\\sqrt3}{2}a$ in the ratio $2 : 1$, so $R = \\frac{a}{\\sqrt3}$ and $r = \\frac{a}{2\\sqrt3}$. The area is $\\frac{\\sqrt3}{4}a^2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Properties of Triangles",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement holds in every triangle $ABC$ with sides $a, b, c$ opposite $A, B, C$?",
+    "options": [
+      "If $a > b$, then $\\cos A > \\cos B$",
+      "If $a > b$, then $\\sin A > \\sin B$",
+      "The equality $a + b = c$ is possible",
+      "If $A = 2B$, then $a = 2b$"
+    ],
+    "answer": 1,
+    "explanation": "The sine rule gives $\\frac{\\sin A}{\\sin B} = \\frac{a}{b} > 1$. A larger side faces a larger angle, whose cosine is smaller; sides are proportional to sines, not angles; and the triangle inequality requires $a + b > c$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Properties of Triangles",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Which statement about the scalene triangle whose sides measure $13$, $14$ and $15$ units is true?",
+    "options": [
+      "Its circumradius is $\\frac{65}{4}$",
+      "Its area is $168$",
+      "Its inradius is $4$",
+      "Its inradius is $2$"
+    ],
+    "answer": 2,
+    "explanation": "$s = 21$, so $\\Delta = \\sqrt{21 \\cdot 8 \\cdot 7 \\cdot 6} = 84$ and $r = \\frac{84}{21} = 4$. Also $R = \\frac{abc}{4\\Delta} = \\frac{2730}{336} = \\frac{65}{8}$; dividing by the full perimeter would wrongly give $r = 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Properties of Triangles",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In triangle $ABC$ with $C = 90^\\circ$ and sides $a, b, c$ opposite $A, B, C$, which statement is true?",
+    "options": [
+      "$\\sin^2 A + \\sin^2 B = 1$",
+      "$c^2 = a^2 + b^2 - 2ab$",
+      "$\\sin A + \\sin B = 1$",
+      "$\\cos^2 A + \\cos^2 B = 0$"
+    ],
+    "answer": 0,
+    "explanation": "Here $B = 90^\\circ - A$, so $\\sin B = \\cos A$ and $\\sin^2 A + \\sin^2 B = \\sin^2 A + \\cos^2 A = 1$. In the cosine rule $\\cos 90^\\circ = 0$, which leaves $c^2 = a^2 + b^2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Properties of Triangles",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In any triangle with sides $a, b, c$ and semi-perimeter $s$, which statement is true?",
+    "options": [
+      "$(s - a) + (s - b) + (s - c) = s$",
+      "$(s - a) + (s - b) + (s - c) = 0$",
+      "$(s - a)(s - b)(s - c)$ equals the square of the area",
+      "$s - a$ can be negative"
+    ],
+    "answer": 0,
+    "explanation": "$(s - a) + (s - b) + (s - c) = 3s - 2s = s$. Each $s - a$ is positive by the triangle inequality, and Heron's formula needs the extra factor $s$: $\\Delta^2 = s(s - a)(s - b)(s - c)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Properties of Triangles",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In triangle $ABC$ with inradius $r$, circumradius $R$ and semi-perimeter $s$, which statement about sums of cosines or sines of the angles is true?",
+    "options": [
+      "$\\cos A + \\cos B + \\cos C = 1 - \\frac{r}{R}$",
+      "$\\cos A + \\cos B + \\cos C = 1 + \\frac{r}{R}$",
+      "$\\sin A + \\sin B + \\sin C = \\frac{s}{2R}$",
+      "$\\cos A + \\cos B + \\cos C = \\frac{3}{2}$ in every triangle"
+    ],
+    "answer": 1,
+    "explanation": "$\\cos A + \\cos B + \\cos C = 1 + 4\\sin\\frac{A}{2}\\sin\\frac{B}{2}\\sin\\frac{C}{2}$ and $r = 4R\\sin\\frac{A}{2}\\sin\\frac{B}{2}\\sin\\frac{C}{2}$, giving $1 + \\frac{r}{R}$; it equals $\\frac{3}{2}$ only for an equilateral triangle. Also $\\sum\\sin A = \\frac{a + b + c}{2R} = \\frac{s}{R}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Heights and Distances",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which statement about angles of elevation is true?",
+    "options": [
+      "The angle of elevation of an object above the observer is measured upward from the horizontal",
+      "The angle of elevation is measured from the vertical line through the observer",
+      "An angle of elevation can be greater than $90^\\circ$",
+      "The angle of elevation of a tower's top grows as the observer walks away from it"
+    ],
+    "answer": 0,
+    "explanation": "By definition the angle of elevation lies between the horizontal line of the eye and the upward line of sight, so it is between $0^\\circ$ and $90^\\circ$; it shrinks as the observer moves away."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Heights and Distances",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A vertical tower of height $h$ stands on level ground. Which statement is true?",
+    "options": [
+      "If the top is seen at an elevation of $45^\\circ$, the observer is at a distance $h$ from the foot",
+      "If the top is seen at an elevation of $60^\\circ$, the observer is at a distance $\\sqrt3\\,h$ from the foot",
+      "If the top is seen at an elevation of $30^\\circ$ from a distance $d$, then $h = \\sqrt3\\,d$",
+      "Doubling the observer's distance from the foot halves the angle of elevation"
+    ],
+    "answer": 0,
+    "explanation": "$\\tan 45^\\circ = \\frac{h}{d} = 1$ gives $d = h$. At $60^\\circ$, $d = \\frac{h}{\\sqrt3}$; at $30^\\circ$, $h = \\frac{d}{\\sqrt3}$; and the angle depends on $\\tan^{-1}\\frac{h}{d}$, not on $d$ in proportion."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Heights and Distances",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which statement about a vertical pole and its shadow on level ground is true?",
+    "options": [
+      "When the sun's elevation is $60^\\circ$, the shadow is $\\frac{1}{\\sqrt3}$ times the pole's height",
+      "When the sun's elevation is $30^\\circ$, the shadow is shorter than the pole",
+      "As the sun's elevation rises, the shadow gets longer",
+      "When the sun's elevation is $45^\\circ$, the shadow is twice the pole's height"
+    ],
+    "answer": 0,
+    "explanation": "Shadow $=$ height $\\times \\cot(\\text{elevation})$, and $\\cot 60^\\circ = \\frac{1}{\\sqrt3}$. At $30^\\circ$ the shadow is $\\sqrt3$ times the height, at $45^\\circ$ it equals the height, and a higher sun gives a shorter shadow."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Heights and Distances",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A tower $20$ m tall stands on level ground, and from a point $P$ on the ground its top is seen at an elevation of $30^\\circ$. Which statement is true?",
+    "options": [
+      "$P$ is $\\frac{20}{\\sqrt3}$ m from the foot of the tower",
+      "$P$ is $20\\sqrt3$ m from the foot of the tower",
+      "$P$ is $40$ m from the foot of the tower",
+      "$P$ is $10$ m from the foot of the tower"
+    ],
+    "answer": 1,
+    "explanation": "Distance $= 20\\cot 30^\\circ = 20\\sqrt3 \\approx 34.6$ m. The $40$ m figure is the slant distance from $P$ to the top, $\\frac{20}{\\sin 30^\\circ}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Heights and Distances",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "From two points $20$ m apart on the same side of a tower and in line with its foot, the top is seen at elevations of $30^\\circ$ and $60^\\circ$. Which statement is true?",
+    "options": [
+      "The nearer point is $20$ m from the foot",
+      "The tower is $20$ m high",
+      "The tower is $20\\sqrt3$ m high",
+      "The tower is $10\\sqrt3$ m high"
+    ],
+    "answer": 3,
+    "explanation": "With nearer distance $x$: $h = \\sqrt3\\,x = \\frac{x + 20}{\\sqrt3}$, so $3x = x + 20$, $x = 10$ and $h = 10\\sqrt3$ m. The $20$ m length is the slant line from the nearer point to the top, not the height."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Heights and Distances",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "From the top of a cliff $50$ m high, a boat on the sea is seen at an angle of depression of $45^\\circ$. Which statement is true?",
+    "options": [
+      "The boat is $25$ m from the foot of the cliff",
+      "The boat is $50$ m from the foot of the cliff",
+      "The boat is $50\\sqrt2$ m from the foot of the cliff",
+      "The angle of depression is measured from the vertical face of the cliff"
+    ],
+    "answer": 1,
+    "explanation": "The angle of depression equals the boat's angle of elevation of the top, so $\\tan 45^\\circ = \\frac{50}{d}$ gives $d = 50$ m. $50\\sqrt2$ m is the slant distance, and depression is measured below the horizontal."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Heights and Distances",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two vertical poles of heights $10$ m and $30$ m stand $20$ m apart on level ground. Which statement is true?",
+    "options": [
+      "The distance between the tops of the poles is $20$ m",
+      "From the top of the taller pole, the top of the shorter one is seen at an elevation of $45^\\circ$",
+      "From the foot of the shorter pole, the top of the taller one is seen at an elevation of $45^\\circ$",
+      "From the top of the shorter pole, the top of the taller one is seen at an elevation of $45^\\circ$"
+    ],
+    "answer": 3,
+    "explanation": "From the shorter top, the rise is $30 - 10 = 20$ m over a run of $20$ m, so the elevation is $45^\\circ$. The tops are $20\\sqrt2$ m apart, from the foot the tangent is $\\frac{30}{20}$, and looking down is a depression."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Heights and Distances",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A flagstaff stands on top of a building. From a point on level ground $30$ m from the building, the bottom and top of the flagstaff are seen at elevations of $45^\\circ$ and $60^\\circ$. Which statement is true?",
+    "options": [
+      "The flagstaff is $30\\tan 15^\\circ$ m long",
+      "The building is $30\\sqrt3$ m tall",
+      "The flagstaff is $30(\\sqrt3 - 1)$ m long",
+      "The flagstaff is $30\\sqrt3$ m long"
+    ],
+    "answer": 2,
+    "explanation": "Building $= 30\\tan 45^\\circ = 30$ m and building plus flagstaff $= 30\\tan 60^\\circ = 30\\sqrt3$ m, so the flagstaff is $30\\sqrt3 - 30 = 30(\\sqrt3 - 1)$ m. One cannot simply use the $15^\\circ$ difference of the angles."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Heights and Distances",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A $10$ m ladder leans against a vertical wall and makes an angle of $60^\\circ$ with the level ground. Which statement is true?",
+    "options": [
+      "Its top is $5$ m above the ground",
+      "Its top is $10\\sqrt3$ m above the ground",
+      "Its foot is $5$ m from the wall",
+      "It makes an angle of $60^\\circ$ with the wall"
+    ],
+    "answer": 2,
+    "explanation": "Foot distance $= 10\\cos 60^\\circ = 5$ m and height $= 10\\sin 60^\\circ = 5\\sqrt3$ m. The angle with the wall is $90^\\circ - 60^\\circ = 30^\\circ$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Heights and Distances",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A man whose eyes are $1.5$ m above level ground sees the top of a $21.5$ m tree at an elevation of $45^\\circ$. Which statement is true?",
+    "options": [
+      "He stands $20$ m from the tree",
+      "He stands $21.5$ m from the tree",
+      "He stands $23$ m from the tree",
+      "He stands $20\\sqrt2$ m from the tree"
+    ],
+    "answer": 0,
+    "explanation": "The angle is measured from eye level, so the rise is $21.5 - 1.5 = 20$ m and $\\tan 45^\\circ = 1$ makes the distance $20$ m. $20\\sqrt2$ m is the line of sight."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Heights and Distances",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "An observer walks in a straight line on level ground toward the foot of a vertical tower. Which statement is true?",
+    "options": [
+      "The tangent of the angle of elevation is proportional to his distance from the foot",
+      "The angle of elevation of the top keeps increasing",
+      "The angle of elevation reaches $90^\\circ$ before he reaches the foot",
+      "The angle of elevation of the top stays the same"
+    ],
+    "answer": 1,
+    "explanation": "$\\tan\\theta = \\frac{h}{d}$, and as $d$ decreases $\\tan\\theta$, and so $\\theta$, increases. The tangent varies inversely with $d$, and $\\theta$ stays below $90^\\circ$ while $d > 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Heights and Distances",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Two points lie on opposite sides of a tower of height $h$, in line with its foot, and the top is seen from them at elevations of $30^\\circ$ and $60^\\circ$. Which statement is true?",
+    "options": [
+      "The points are $\\frac{4h}{\\sqrt3}$ apart",
+      "The points are $h(\\sqrt3 + 1)$ apart",
+      "The point with elevation $30^\\circ$ is the nearer one",
+      "The points are $\\frac{2h}{\\sqrt3}$ apart"
+    ],
+    "answer": 0,
+    "explanation": "The distances are $h\\cot 30^\\circ = \\sqrt3\\,h$ and $h\\cot 60^\\circ = \\frac{h}{\\sqrt3}$; on opposite sides they add to $\\frac{3h + h}{\\sqrt3} = \\frac{4h}{\\sqrt3}$. The difference $\\frac{2h}{\\sqrt3}$ would apply on the same side."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Heights and Distances",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "From the top of a lighthouse $60$ m high, two boats directly in line with its foot on the same side are seen at depressions of $45^\\circ$ and $30^\\circ$. Which statement is true?",
+    "options": [
+      "The boat seen at $30^\\circ$ is nearer to the lighthouse",
+      "The boats are $60(\\sqrt3 + 1)$ m apart",
+      "The boat seen at $45^\\circ$ is $60\\sqrt2$ m from the foot",
+      "The boats are $60(\\sqrt3 - 1)$ m apart"
+    ],
+    "answer": 3,
+    "explanation": "The distances are $60\\cot 45^\\circ = 60$ m and $60\\cot 30^\\circ = 60\\sqrt3$ m, so the gap is $60(\\sqrt3 - 1)$ m. A smaller depression means a farther boat."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Heights and Distances",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "From a point $P$ on level ground, the top of a vertical pole of height $h$ is seen at an elevation $\\alpha$. Which statement is true?",
+    "options": [
+      "The line-of-sight distance from $P$ to the top is $h\\cos\\alpha$",
+      "$P$ is at a distance $h\\tan\\alpha$ from the foot of the pole",
+      "A pole of height $2h$ at the same spot would be seen at an elevation $2\\alpha$",
+      "A pole of height $2h$ at the same spot would be seen at an elevation $\\beta$ with $\\tan\\beta = 2\\tan\\alpha$"
+    ],
+    "answer": 3,
+    "explanation": "With $d$ fixed, $\\tan\\beta = \\frac{2h}{d} = 2\\tan\\alpha$; the angle itself does not double. Also $d = h\\cot\\alpha$ and the line of sight is $\\frac{h}{\\sin\\alpha}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Heights and Distances",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A building $20$ m high and a taller tower stand on level ground. From the foot of the building the top of the tower is seen at $60^\\circ$, and from the top of the building at $30^\\circ$. Which statement is true?",
+    "options": [
+      "The building and the tower are $10$ m apart",
+      "The tower is $30$ m high",
+      "From the foot of the tower, the top of the building is seen at an elevation of $60^\\circ$",
+      "The tower is $40$ m high"
+    ],
+    "answer": 1,
+    "explanation": "With gap $d$: $H = \\sqrt3\\,d$ and $H - 20 = \\frac{d}{\\sqrt3}$, so $\\frac{2d}{\\sqrt3} = 20$, $d = 10\\sqrt3$ and $H = 30$ m. The building top is then seen at $\\tan^{-1}\\frac{20}{10\\sqrt3} \\approx 49^\\circ$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Heights and Distances",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Walking $20$ m straight toward a tower on level ground, a man finds the elevation of its top change from $30^\\circ$ to $45^\\circ$. Which statement is true?",
+    "options": [
+      "The tower is $10(\\sqrt3 - 1)$ m high",
+      "The tower is $10(\\sqrt3 + 1)$ m high",
+      "The tower is $20\\sqrt3$ m high",
+      "The tower is $20$ m high"
+    ],
+    "answer": 1,
+    "explanation": "From the nearer point the distance equals $h$; from the farther it is $\\sqrt3\\,h$. So $\\sqrt3\\,h - h = 20$ and $h = \\frac{20}{\\sqrt3 - 1} = 10(\\sqrt3 + 1) \\approx 27.3$ m."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Heights and Distances",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which statement relating angles of elevation and depression is true?",
+    "options": [
+      "The depression of a ground point seen from a tower's top equals the elevation of that top seen from the point",
+      "The depression of a boat seen from a cliff top grows as the boat moves away",
+      "The depression of a ground point seen from a tower's top and the elevation of the top seen from that point add to $90^\\circ$",
+      "An angle of depression is measured below the vertical line through the observer"
+    ],
+    "answer": 0,
+    "explanation": "Both angles are formed by the same line of sight with two parallel horizontal lines, so they are alternate angles and equal. Depression is measured below the horizontal, and it shrinks as the object moves away."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Heights and Distances",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A kite flies on a straight string of length $100$ m that makes an angle of $30^\\circ$ with the level ground. Which statement is true?",
+    "options": [
+      "The kite is $50\\sqrt3$ m above the ground",
+      "The kite is $200$ m above the ground",
+      "The kite is $50$ m above the ground",
+      "The kite is $\\frac{100}{\\sqrt3}$ m above the ground"
+    ],
+    "answer": 2,
+    "explanation": "The string is the hypotenuse, so the height is $100\\sin 30^\\circ = 50$ m. $50\\sqrt3$ m is the horizontal distance."
+  }
+]

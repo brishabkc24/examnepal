@@ -309,7 +309,7 @@
     {
       "slug": "loksewa",
       "name": "Loksewa",
-      "tagline": "Public Service Commission first paper: Kharidar, Nayab Subba, Officer",
+      "tagline": "Kharidar, Nayab Subba, Section Officer, Sansthan and Teacher Service: five first papers, one question bank",
       "subjects": [
         {
           "slug": "gk-nepal",
@@ -324,15 +324,247 @@
           "name": "World GK and General Science"
         },
         {
+          "slug": "economy",
+          "name": "Economy and Development of Nepal"
+        },
+        {
           "slug": "iq",
           "name": "IQ and Aptitude"
+        },
+        {
+          "slug": "office-skills",
+          "name": "Basic Office Skills"
+        },
+        {
+          "slug": "management",
+          "name": "Office and Public Management"
+        },
+        {
+          "slug": "english",
+          "name": "English Language"
+        },
+        {
+          "slug": "nepali",
+          "name": "Nepali Language"
+        },
+        {
+          "slug": "ict",
+          "name": "Computer and ICT"
+        },
+        {
+          "slug": "education",
+          "name": "Education and Teaching"
+        },
+        {
+          "slug": "education-law",
+          "name": "Education Acts and Rules"
+        }
+      ],
+      "posts": [
+        {
+          "slug": "kharidar",
+          "name": "Kharidar",
+          "tagline": "Non-gazetted second class. First paper: general knowledge and basic office skills.",
+          "subjects": [
+            "gk-nepal",
+            "constitution",
+            "world-gk",
+            "economy",
+            "office-skills",
+            "iq"
+          ],
+          "tests": [
+            "kharidar-mini",
+            "kharidar-full"
+          ]
+        },
+        {
+          "slug": "nasu",
+          "name": "Nayab Subba",
+          "tagline": "Non-gazetted first class. First paper: general knowledge and mental ability.",
+          "subjects": [
+            "gk-nepal",
+            "constitution",
+            "world-gk",
+            "economy",
+            "iq"
+          ],
+          "tests": [
+            "loksewa-mini",
+            "loksewa-nasu-full"
+          ]
+        },
+        {
+          "slug": "officer",
+          "name": "Section Officer",
+          "tagline": "Gazetted third class. First paper: general awareness, aptitude and English.",
+          "subjects": [
+            "gk-nepal",
+            "constitution",
+            "world-gk",
+            "economy",
+            "iq",
+            "english"
+          ],
+          "tests": [
+            "officer-mini",
+            "officer-full"
+          ]
+        },
+        {
+          "slug": "sansthan",
+          "name": "Sansthan",
+          "tagline": "Public corporations, assistant level. The pre-qualifying paper of ten sections.",
+          "subjects": [
+            "gk-nepal",
+            "constitution",
+            "world-gk",
+            "economy",
+            "management",
+            "ict",
+            "iq",
+            "english",
+            "nepali"
+          ],
+          "tests": [
+            "sansthan-mini",
+            "sansthan-full"
+          ]
+        },
+        {
+          "slug": "teacher",
+          "name": "Teacher Service",
+          "tagline": "Teacher Service Commission, primary level. The general paper.",
+          "subjects": [
+            "gk-nepal",
+            "world-gk",
+            "education",
+            "education-law",
+            "constitution",
+            "ict",
+            "iq"
+          ],
+          "tests": [
+            "teacher-mini",
+            "teacher-full"
+          ]
         }
       ],
       "tests": [
         {
+          "slug": "kharidar-mini",
+          "name": "Kharidar Mini Mock",
+          "description": "The first paper in small: general knowledge and basic office skills, two marks each, 20% off for a wrong answer.",
+          "minutes": 18,
+          "negative": 0.2,
+          "sections": [
+            {
+              "subject": "gk-nepal",
+              "label": "General Knowledge",
+              "count": 4,
+              "marks": 2
+            },
+            {
+              "subject": "world-gk",
+              "label": "General Knowledge",
+              "count": 3,
+              "marks": 2
+            },
+            {
+              "subject": "constitution",
+              "label": "General Knowledge",
+              "count": 2,
+              "marks": 2
+            },
+            {
+              "subject": "economy",
+              "label": "General Knowledge",
+              "count": 1,
+              "marks": 2
+            },
+            {
+              "subject": "office-skills",
+              "label": "Basic Office Skills",
+              "count": 6,
+              "marks": 2
+            },
+            {
+              "subject": "iq",
+              "label": "Basic Office Skills",
+              "count": 4,
+              "marks": 2,
+              "topics": [
+                "Classification",
+                "Analogy",
+                "Coding-Decoding",
+                "Direction and Distance",
+                "Arithmetic Reasoning",
+                "Number Series",
+                "Logical Reasoning",
+                "Ranking and Order"
+              ]
+            }
+          ]
+        },
+        {
+          "slug": "kharidar-full",
+          "name": "Kharidar First Paper",
+          "description": "The first paper in full: 50 questions in 45 minutes, half general knowledge and half basic office skills, 20% off for a wrong answer.",
+          "minutes": 45,
+          "negative": 0.2,
+          "sections": [
+            {
+              "subject": "gk-nepal",
+              "label": "General Knowledge",
+              "count": 10,
+              "marks": 2
+            },
+            {
+              "subject": "world-gk",
+              "label": "General Knowledge",
+              "count": 9,
+              "marks": 2
+            },
+            {
+              "subject": "constitution",
+              "label": "General Knowledge",
+              "count": 4,
+              "marks": 2
+            },
+            {
+              "subject": "economy",
+              "label": "General Knowledge",
+              "count": 2,
+              "marks": 2
+            },
+            {
+              "subject": "office-skills",
+              "label": "Basic Office Skills",
+              "count": 15,
+              "marks": 2
+            },
+            {
+              "subject": "iq",
+              "label": "Basic Office Skills",
+              "count": 10,
+              "marks": 2,
+              "topics": [
+                "Classification",
+                "Analogy",
+                "Coding-Decoding",
+                "Direction and Distance",
+                "Arithmetic Reasoning",
+                "Number Series",
+                "Logical Reasoning",
+                "Ranking and Order"
+              ]
+            }
+          ]
+        },
+        {
           "slug": "loksewa-mini",
-          "name": "Loksewa Mini Mock",
-          "description": "The first paper in small: general knowledge and IQ, two marks each, 20% off for a wrong answer.",
+          "name": "Nayab Subba Mini Mock",
+          "description": "The first paper in small: general knowledge and mental ability, two marks each, 20% off for a wrong answer.",
           "minutes": 18,
           "negative": 0.2,
           "sections": [
@@ -365,7 +597,7 @@
         {
           "slug": "loksewa-nasu-full",
           "name": "Nayab Subba First Paper",
-          "description": "The first paper in full: 50 questions in 45 minutes, two marks each, 20% off for a wrong answer.",
+          "description": "The first paper in full: 50 questions in 45 minutes, 60 marks of general knowledge and 40 of mental ability, 20% off for a wrong answer.",
           "minutes": 45,
           "negative": 0.2,
           "sections": [
@@ -391,6 +623,600 @@
               "subject": "iq",
               "label": "IQ and Aptitude",
               "count": 20,
+              "marks": 2
+            }
+          ]
+        },
+        {
+          "slug": "officer-mini",
+          "name": "Section Officer Mini Mock",
+          "description": "The Administrative Aptitude Test in small: general awareness, aptitude and English, one mark each, 20% off for a wrong answer.",
+          "minutes": 36,
+          "negative": 0.2,
+          "sections": [
+            {
+              "subject": "gk-nepal",
+              "label": "General Awareness",
+              "count": 6,
+              "marks": 1
+            },
+            {
+              "subject": "constitution",
+              "label": "General Awareness",
+              "count": 4,
+              "marks": 1
+            },
+            {
+              "subject": "economy",
+              "label": "General Awareness",
+              "count": 2,
+              "marks": 1
+            },
+            {
+              "subject": "world-gk",
+              "label": "General Awareness",
+              "count": 8,
+              "marks": 1
+            },
+            {
+              "subject": "iq",
+              "label": "Aptitude Test",
+              "count": 12,
+              "marks": 1
+            },
+            {
+              "subject": "english",
+              "label": "English Language",
+              "count": 2,
+              "marks": 1,
+              "topics": [
+                "Reading Comprehension"
+              ]
+            },
+            {
+              "subject": "english",
+              "label": "English Language",
+              "count": 3,
+              "marks": 1,
+              "topics": [
+                "Synonyms",
+                "Antonyms",
+                "One-Word Substitution",
+                "Idioms and Phrases",
+                "Words in Context"
+              ]
+            },
+            {
+              "subject": "english",
+              "label": "English Language",
+              "count": 3,
+              "marks": 1,
+              "topics": [
+                "Subject-Verb Agreement",
+                "Tense",
+                "Conditionals",
+                "Clauses and Connectives",
+                "Parallel Structure and Modifiers",
+                "Prepositions and Articles",
+                "Voice and Reported Speech",
+                "Sentence Correction"
+              ]
+            }
+          ]
+        },
+        {
+          "slug": "officer-full",
+          "name": "Section Officer First Paper",
+          "description": "The Administrative Aptitude Test in full: 100 questions in 90 minutes, 50 general awareness, 30 aptitude and 20 English, 20% off for a wrong answer.",
+          "minutes": 90,
+          "negative": 0.2,
+          "sections": [
+            {
+              "subject": "gk-nepal",
+              "label": "General Awareness",
+              "count": 6,
+              "marks": 1,
+              "topics": [
+                "Geography"
+              ]
+            },
+            {
+              "subject": "gk-nepal",
+              "label": "General Awareness",
+              "count": 8,
+              "marks": 1,
+              "topics": [
+                "History",
+                "Culture",
+                "Society and Economy",
+                "Tourism and Heritage",
+                "Literature",
+                "National Symbols"
+              ]
+            },
+            {
+              "subject": "constitution",
+              "label": "General Awareness",
+              "count": 10,
+              "marks": 1
+            },
+            {
+              "subject": "economy",
+              "label": "General Awareness",
+              "count": 6,
+              "marks": 1
+            },
+            {
+              "subject": "world-gk",
+              "label": "General Awareness",
+              "count": 6,
+              "marks": 1,
+              "topics": [
+                "World Geography",
+                "World History"
+              ]
+            },
+            {
+              "subject": "world-gk",
+              "label": "General Awareness",
+              "count": 8,
+              "marks": 1,
+              "topics": [
+                "Science and Technology",
+                "Health and Environment",
+                "Inventions",
+                "Solar System"
+              ]
+            },
+            {
+              "subject": "world-gk",
+              "label": "General Awareness",
+              "count": 6,
+              "marks": 1,
+              "topics": [
+                "International Organizations"
+              ]
+            },
+            {
+              "subject": "iq",
+              "label": "Aptitude Test",
+              "count": 30,
+              "marks": 1
+            },
+            {
+              "subject": "english",
+              "label": "English Language",
+              "count": 5,
+              "marks": 1,
+              "topics": [
+                "Reading Comprehension"
+              ]
+            },
+            {
+              "subject": "english",
+              "label": "English Language",
+              "count": 7,
+              "marks": 1,
+              "topics": [
+                "Synonyms",
+                "Antonyms",
+                "One-Word Substitution",
+                "Idioms and Phrases",
+                "Words in Context"
+              ]
+            },
+            {
+              "subject": "english",
+              "label": "English Language",
+              "count": 8,
+              "marks": 1,
+              "topics": [
+                "Subject-Verb Agreement",
+                "Tense",
+                "Conditionals",
+                "Clauses and Connectives",
+                "Parallel Structure and Modifiers",
+                "Prepositions and Articles",
+                "Voice and Reported Speech",
+                "Sentence Correction"
+              ]
+            }
+          ]
+        },
+        {
+          "slug": "sansthan-mini",
+          "name": "Sansthan Mini Mock",
+          "description": "The pre-qualifying paper in small: two questions from each of its ten sections, two marks each, 20% off for a wrong answer.",
+          "minutes": 18,
+          "negative": 0.2,
+          "sections": [
+            {
+              "subject": "gk-nepal",
+              "label": "Geography, Population and Environment",
+              "count": 1,
+              "marks": 2,
+              "topics": [
+                "Geography"
+              ]
+            },
+            {
+              "subject": "world-gk",
+              "label": "Geography, Population and Environment",
+              "count": 1,
+              "marks": 2,
+              "topics": [
+                "World Geography",
+                "Health and Environment"
+              ]
+            },
+            {
+              "subject": "gk-nepal",
+              "label": "History, Culture and Society",
+              "count": 1,
+              "marks": 2,
+              "topics": [
+                "History",
+                "Culture"
+              ]
+            },
+            {
+              "subject": "world-gk",
+              "label": "History, Culture and Society",
+              "count": 1,
+              "marks": 2,
+              "topics": [
+                "World History"
+              ]
+            },
+            {
+              "subject": "economy",
+              "label": "Economic Development of Nepal",
+              "count": 2,
+              "marks": 2
+            },
+            {
+              "subject": "constitution",
+              "label": "Constitution and Governance",
+              "count": 2,
+              "marks": 2
+            },
+            {
+              "subject": "world-gk",
+              "label": "International Affairs",
+              "count": 2,
+              "marks": 2,
+              "topics": [
+                "International Organizations"
+              ]
+            },
+            {
+              "subject": "world-gk",
+              "label": "Science, Technology and Health",
+              "count": 1,
+              "marks": 2,
+              "topics": [
+                "Science and Technology",
+                "Inventions",
+                "Health and Environment"
+              ]
+            },
+            {
+              "subject": "ict",
+              "label": "Science, Technology and Health",
+              "count": 1,
+              "marks": 2
+            },
+            {
+              "subject": "management",
+              "label": "Office and Public Management",
+              "count": 2,
+              "marks": 2,
+              "topics": [
+                "Office Management",
+                "Office Procedure and Records",
+                "Management Principles",
+                "Leadership and Decision-Making",
+                "Communication and Coordination",
+                "Service Delivery and Citizen Charter",
+                "Good Governance and Ethics",
+                "E-Governance"
+              ]
+            },
+            {
+              "subject": "management",
+              "label": "Public Institutions",
+              "count": 2,
+              "marks": 2,
+              "topics": [
+                "Public Enterprises",
+                "Corporate Governance",
+                "Privatisation and PPP",
+                "Human Resource Management",
+                "Financial Management",
+                "Public Procurement"
+              ]
+            },
+            {
+              "subject": "iq",
+              "label": "Applied Mathematics",
+              "count": 2,
+              "marks": 2,
+              "topics": [
+                "Percentage",
+                "Profit and Loss",
+                "Simple Interest",
+                "Compound Interest",
+                "Ratio and Proportion",
+                "Average",
+                "Time and Work",
+                "Arithmetic Reasoning"
+              ]
+            },
+            {
+              "subject": "english",
+              "label": "Language",
+              "count": 1,
+              "marks": 2
+            },
+            {
+              "subject": "nepali",
+              "label": "Language",
+              "count": 1,
+              "marks": 2
+            }
+          ]
+        },
+        {
+          "slug": "sansthan-full",
+          "name": "Sansthan Pre-Qualifying Paper",
+          "description": "The pre-qualifying paper in full: 50 questions in 45 minutes, ten sections of ten marks each, 20% off for a wrong answer.",
+          "minutes": 45,
+          "negative": 0.2,
+          "sections": [
+            {
+              "subject": "gk-nepal",
+              "label": "Geography, Population and Environment",
+              "count": 3,
+              "marks": 2,
+              "topics": [
+                "Geography"
+              ]
+            },
+            {
+              "subject": "world-gk",
+              "label": "Geography, Population and Environment",
+              "count": 2,
+              "marks": 2,
+              "topics": [
+                "World Geography",
+                "Health and Environment"
+              ]
+            },
+            {
+              "subject": "gk-nepal",
+              "label": "History, Culture and Society",
+              "count": 3,
+              "marks": 2,
+              "topics": [
+                "History",
+                "Culture"
+              ]
+            },
+            {
+              "subject": "world-gk",
+              "label": "History, Culture and Society",
+              "count": 2,
+              "marks": 2,
+              "topics": [
+                "World History"
+              ]
+            },
+            {
+              "subject": "economy",
+              "label": "Economic Development of Nepal",
+              "count": 5,
+              "marks": 2
+            },
+            {
+              "subject": "constitution",
+              "label": "Constitution and Governance",
+              "count": 5,
+              "marks": 2
+            },
+            {
+              "subject": "world-gk",
+              "label": "International Affairs",
+              "count": 5,
+              "marks": 2,
+              "topics": [
+                "International Organizations"
+              ]
+            },
+            {
+              "subject": "world-gk",
+              "label": "Science, Technology and Health",
+              "count": 3,
+              "marks": 2,
+              "topics": [
+                "Science and Technology",
+                "Inventions",
+                "Health and Environment"
+              ]
+            },
+            {
+              "subject": "ict",
+              "label": "Science, Technology and Health",
+              "count": 2,
+              "marks": 2
+            },
+            {
+              "subject": "management",
+              "label": "Office and Public Management",
+              "count": 5,
+              "marks": 2,
+              "topics": [
+                "Office Management",
+                "Office Procedure and Records",
+                "Management Principles",
+                "Leadership and Decision-Making",
+                "Communication and Coordination",
+                "Service Delivery and Citizen Charter",
+                "Good Governance and Ethics",
+                "E-Governance"
+              ]
+            },
+            {
+              "subject": "management",
+              "label": "Public Institutions",
+              "count": 5,
+              "marks": 2,
+              "topics": [
+                "Public Enterprises",
+                "Corporate Governance",
+                "Privatisation and PPP",
+                "Human Resource Management",
+                "Financial Management",
+                "Public Procurement"
+              ]
+            },
+            {
+              "subject": "iq",
+              "label": "Applied Mathematics",
+              "count": 5,
+              "marks": 2,
+              "topics": [
+                "Percentage",
+                "Profit and Loss",
+                "Simple Interest",
+                "Compound Interest",
+                "Ratio and Proportion",
+                "Average",
+                "Time and Work",
+                "Arithmetic Reasoning"
+              ]
+            },
+            {
+              "subject": "english",
+              "label": "Language",
+              "count": 3,
+              "marks": 2
+            },
+            {
+              "subject": "nepali",
+              "label": "Language",
+              "count": 2,
+              "marks": 2
+            }
+          ]
+        },
+        {
+          "slug": "teacher-mini",
+          "name": "Teacher Service Mini Mock",
+          "description": "The general paper in small: general knowledge, education, ICT, the education laws and mental ability, two marks each, 20% off for a wrong answer.",
+          "minutes": 24,
+          "negative": 0.2,
+          "sections": [
+            {
+              "subject": "gk-nepal",
+              "label": "General Knowledge",
+              "count": 3,
+              "marks": 2
+            },
+            {
+              "subject": "world-gk",
+              "label": "General Knowledge",
+              "count": 3,
+              "marks": 2
+            },
+            {
+              "subject": "education",
+              "label": "Education",
+              "count": 8,
+              "marks": 2
+            },
+            {
+              "subject": "ict",
+              "label": "ICT",
+              "count": 2,
+              "marks": 2
+            },
+            {
+              "subject": "constitution",
+              "label": "Constitution, Education Acts and Rules",
+              "count": 1,
+              "marks": 2,
+              "topics": [
+                "Fundamental Rights",
+                "Directive Principles",
+                "Fundamental Duties"
+              ]
+            },
+            {
+              "subject": "education-law",
+              "label": "Constitution, Education Acts and Rules",
+              "count": 1,
+              "marks": 2
+            },
+            {
+              "subject": "iq",
+              "label": "Mental Ability",
+              "count": 2,
+              "marks": 2
+            }
+          ]
+        },
+        {
+          "slug": "teacher-full",
+          "name": "Teacher Service General Paper",
+          "description": "The primary level general paper in full: 50 questions in one hour, 20 of them on education, 20% off for a wrong answer.",
+          "minutes": 60,
+          "negative": 0.2,
+          "sections": [
+            {
+              "subject": "gk-nepal",
+              "label": "General Knowledge",
+              "count": 8,
+              "marks": 2
+            },
+            {
+              "subject": "world-gk",
+              "label": "General Knowledge",
+              "count": 7,
+              "marks": 2
+            },
+            {
+              "subject": "education",
+              "label": "Education",
+              "count": 20,
+              "marks": 2
+            },
+            {
+              "subject": "ict",
+              "label": "ICT",
+              "count": 5,
+              "marks": 2
+            },
+            {
+              "subject": "constitution",
+              "label": "Constitution, Education Acts and Rules",
+              "count": 2,
+              "marks": 2,
+              "topics": [
+                "Fundamental Rights",
+                "Directive Principles",
+                "Fundamental Duties"
+              ]
+            },
+            {
+              "subject": "education-law",
+              "label": "Constitution, Education Acts and Rules",
+              "count": 3,
+              "marks": 2
+            },
+            {
+              "subject": "iq",
+              "label": "Mental Ability",
+              "count": 5,
               "marks": 2
             }
           ]

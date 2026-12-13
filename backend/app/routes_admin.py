@@ -23,7 +23,7 @@ from .board import winners_json
 from .catalog import QuestionError, add_questions, clean_question, question_uid, subjects_of
 from .deps import client_ip, get_db, require_admin
 from .models import AccountRequest, Attempt, Payment, Question, Response, Subject, Test, Track, User, Wallet, WalletEntry
-from .routes_study import pool_sizes
+from .routes_study import pool_sizes, test_ready, topic_sizes
 
 router = APIRouter(prefix="/api/admin")
 guarded = APIRouter(prefix="/api/admin", dependencies=[Depends(require_admin)])
@@ -115,6 +115,7 @@ def overview(request: Request, db: Session = Depends(get_db)) -> dict:
     ):
         counts[(subject_id, kind, active)] = total
     pools = pool_sizes(db)
+    by_topic = topic_sizes(db)
     all_subjects = db.scalars(select(Subject).order_by(Subject.position)).all()
     all_tests = db.scalars(select(Test).where(Test.active).order_by(Test.position)).all()
 
@@ -134,7 +135,8 @@ def overview(request: Request, db: Session = Depends(get_db)) -> dict:
                 for slug, need in needed.items()
                 if pools.get(by_slug[slug].id, 0) < need
             ]
-            tests.append({"slug": test.slug, "name": test.name, "ready": not short, "short": short})
+            ready = not short and test_ready(test, by_slug, pools, by_topic)  # also enough in the topics a section keeps to
+            tests.append({"slug": test.slug, "name": test.name, "ready": ready, "short": short})
         tracks.append(
             {
                 "slug": track.slug,

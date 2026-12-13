@@ -37,7 +37,7 @@ from sqlalchemy import func, select
 from . import routes_admin, routes_auth, routes_billing, routes_study, routes_tests
 from .accounts import MIN_ADMIN_PASSWORD, Busy, LoginBrake, Throttle, admin_token_valid
 from .billing import Pricing, providers_from_settings
-from .catalog import SEED_DIR, load_questions, sync_catalog
+from .catalog import SEED_DIR, load_questions, posts_of, sync_catalog
 from .db import open_database
 from .deps import client_ip
 from .models import Question
@@ -137,6 +137,7 @@ def create_app(
 
     app = FastAPI(title="Exam app", lifespan=lifespan, docs_url=None, redoc_url=None, openapi_url=None)
     app.state.sessions = sessions
+    app.state.posts = posts_of(seed_dir) if seed_dir is not None else {}
     app.state.admin_password = admin_password
     app.state.admin_user = admin_user.strip().lower()
     app.state.approval = approve_accounts  # where it starts; approval.is_on() gives what holds now

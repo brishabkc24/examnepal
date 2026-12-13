@@ -37,7 +37,7 @@ def draw_paper(db: Session, test: Test, rng: random.Random | None = None) -> lis
     subjects = {
         subject.slug: subject for subject in db.scalars(select(Subject).where(Subject.track_id == test.track_id))
     }
-    pools: dict[str, list[tuple[int, int]]] = {}
+    pools: dict[str, list[tuple[int, int, str]]] = {}
     used: set[int] = set()
     items: list[dict] = []
     for section in test.sections:
@@ -46,12 +46,17 @@ def draw_paper(db: Session, test: Test, rng: random.Random | None = None) -> lis
             raise Shortfall(slug)
         if slug not in pools:
             rows = db.execute(
-                select(Question.id, Question.difficulty).where(
+                select(Question.id, Question.difficulty, Question.topic).where(
                     Question.subject_id == subjects[slug].id, Question.active, Question.kind == "mcq"
                 )
             )
-            pools[slug] = [(qid, difficulty) for qid, difficulty in rows]
-        free = [(qid, difficulty) for qid, difficulty in pools[slug] if qid not in used]
+            pools[slug] = [(qid, difficulty, topic) for qid, difficulty, topic in rows]
+        wanted = set(section.get("topics") or ())  # a section may keep to some topics of its subject
+        free = [
+            (qid, difficulty)
+            for qid, difficulty, topic in pools[slug]
+            if qid not in used and (not wanted or topic in wanted)
+        ]
         if len(free) < section["count"]:
             raise Shortfall(slug)
         rng.shuffle(free)
@@ -366,9 +371,18 @@ def leaderboard(slug: str, user: User = Depends(current_user), db: Session = Dep
 
 
 @router.get("/tracks/{slug}/board")
-def track_board(slug: str, user: User = Depends(current_user), db: Session = Depends(get_db)) -> dict:
-    """The exam's top scorers: of all time, of this week, and last week's winner (see board.py)."""
+def track_board(
+    slug: str, request: Request, post: str | None = None, user: User = Depends(current_user), db: Session = Depends(get_db)
+) -> dict:
+    """The exam's top scorers: of all time, of this week, and last week's winner (see board.py).
+    `post` keeps the lists to the papers of one of the exams inside it."""
     track = db.scalar(select(Track).where(Track.slug == slug))
     if track is None:
         raise HTTPException(status_code=404, detail="There is no such exam.")
-    return board_json(db, track.id, time.time(), user.id)
+    only = None
+    if post:
+        inside = next((item for item in request.app.state.posts.get(slug, []) if item["slug"] == post), None)
+        if inside is None:
+            raise HTTPException(status_code=404, detail="There is no such exam.")
+        only = inside["tests"]
+    return board_json(db, track.id, time.time(), user.id, only)

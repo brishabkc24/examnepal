@@ -4,6 +4,8 @@ import json
 
 from pathlib import Path
 
+import pytest
+
 from fastapi.testclient import TestClient
 
 from app.routes_tests import mark
@@ -478,3 +480,48 @@ def test_questions_can_load_after_the_server_has_started(tmp_path, seed_dir):
         assert client.get("/api/health").json()["questions"] == 19
         tracks = client.get("/api/tracks", headers=as_guest(client)).json()["tracks"]
         assert [track["slug"] for track in tracks] == ["demo"]
+
+
+def test_a_section_can_keep_to_some_topics(tmp_path, seed_dir):
+    """`topics` on a section: its questions come only from those topics of the subject, and a
+    paper that asks for more than the topics hold is not offered."""
+    catalog = json.loads((seed_dir / "catalog.json").read_text(encoding="utf-8"))
+    even = {"subject": "alpha", "label": "Even", "count": 4, "marks": 1, "topics": ["Even"]}
+    catalog["tracks"][0]["tests"] += [
+        {"slug": "narrow", "name": "Narrow", "minutes": 5, "sections": [even, {"subject": "alpha", "label": "Any", "count": 3, "marks": 1}]},
+        {"slug": "too-narrow", "name": "Too Narrow", "minutes": 5, "sections": [{**even, "count": 6}]},  # alpha has five Even
+    ]
+    (seed_dir / "catalog.json").write_text(json.dumps(catalog), encoding="utf-8")
+    app = create_app(database=f"sqlite:///{(tmp_path / 'narrow.db').as_posix()}", seed_dir=seed_dir, pricing=Pricing(price=0))
+    with TestClient(app) as client:
+        guest = as_guest(client)
+        offered = [test["slug"] for test in client.get("/api/tracks", headers=guest).json()["tracks"][0]["tests"]]
+        assert "narrow" in offered and "too-narrow" not in offered
+        for _ in range(5):
+            paper = client.post("/api/tests/narrow/start", headers=guest).json()
+            by_section = {section: [q["topic"] for q in paper["questions"] if q["section"] == section] for section in ("Even", "Any")}
+            assert by_section["Even"] == ["Even"] * 4 and len(by_section["Any"]) == 3
+            assert len({q["id"] for q in paper["questions"]}) == 7
+            client.post(f"/api/attempts/{paper['id']}/submit", json={"answers": {}, "marked": []}, headers=guest)
+        assert client.post("/api/tests/too-narrow/start", headers=guest).status_code == 409
+
+
+def test_an_exam_can_hold_several_exams_on_one_bank(tmp_path, seed_dir):
+    """`posts` in the catalog: the exams inside an exam, each with its subjects and its papers."""
+    catalog = json.loads((seed_dir / "catalog.json").read_text(encoding="utf-8"))
+    catalog["tracks"][0]["posts"] = [
+        {"slug": "first", "name": "First Post", "tagline": "Alpha only", "subjects": ["alpha"], "tests": []},
+        {"slug": "second", "name": "Second Post", "subjects": ["alpha", "beta"], "tests": ["demo-test"]},
+    ]
+    (seed_dir / "catalog.json").write_text(json.dumps(catalog), encoding="utf-8")
+    app = create_app(database=f"sqlite:///{(tmp_path / 'posts.db').as_posix()}", seed_dir=seed_dir)
+    with TestClient(app) as client:
+        track = client.get("/api/tracks", headers=as_guest(client)).json()["tracks"][0]
+        assert [post["slug"] for post in track["posts"]] == ["first", "second"]
+        assert track["posts"][1] == {"slug": "second", "name": "Second Post", "tagline": "", "subjects": ["alpha", "beta"], "tests": ["demo-test"]}
+        assert client.get("/api/health").json()["questions"] == 19  # one bank: nothing is loaded twice
+
+    catalog["tracks"][0]["posts"][0]["tests"] = ["no-such-test"]
+    (seed_dir / "catalog.json").write_text(json.dumps(catalog), encoding="utf-8")
+    with pytest.raises(ValueError, match="no-such-test"):
+        create_app(database=f"sqlite:///{(tmp_path / 'bad.db').as_posix()}", seed_dir=seed_dir)

@@ -6,7 +6,7 @@ import random
 import time
 from typing import Literal
 
-from fastapi import APIRouter, Depends, HTTPException, Query
+from fastapi import APIRouter, Depends, HTTPException, Query, Request
 from pydantic import BaseModel, Field
 from sqlalchemy import delete, func, select
 from sqlalchemy.orm import Session
@@ -63,12 +63,38 @@ def pool_sizes(db: Session) -> dict[int, int]:
     return dict(rows.all())
 
 
-def test_ready(test: Test, subjects: dict[str, Subject], pools: dict[int, int]) -> bool:
-    """Whether every subject has enough questions to draw this test's paper."""
+def topic_sizes(db: Session) -> dict[int, dict[str, int]]:
+    """How many live multiple-choice questions each topic of each subject has."""
+    sizes: dict[int, dict[str, int]] = {}
+    for subject_id, topic, count in db.execute(
+        select(Question.subject_id, Question.topic, func.count())
+        .where(Question.active, Question.kind == "mcq", Question.topic != "")
+        .group_by(Question.subject_id, Question.topic)
+    ):
+        sizes.setdefault(subject_id, {})[topic] = count
+    return sizes
+
+
+def test_ready(
+    test: Test, subjects: dict[str, Subject], pools: dict[int, int], topics: dict[int, dict[str, int]] | None = None
+) -> bool:
+    """Whether every subject has enough questions to draw this test's paper. A section that keeps
+    to some topics needs them in those topics (`topics`: questions by topic for each subject)."""
     needed: dict[str, int] = {}
+    narrow: dict[tuple[str, tuple[str, ...]], int] = {}
     for section in test.sections:
-        needed[section["subject"]] = needed.get(section["subject"], 0) + section["count"]
-    return all(slug in subjects and pools.get(subjects[slug].id, 0) >= count for slug, count in needed.items())
+        slug = section["subject"]
+        needed[slug] = needed.get(slug, 0) + section["count"]
+        if section.get("topics"):
+            key = (slug, tuple(sorted(section["topics"])))
+            narrow[key] = narrow.get(key, 0) + section["count"]
+    if not all(slug in subjects and pools.get(subjects[slug].id, 0) >= count for slug, count in needed.items()):
+        return False
+    by_topic = topics or {}
+    return all(
+        sum(by_topic.get(subjects[slug].id, {}).get(topic, 0) for topic in names) >= count
+        for (slug, names), count in narrow.items()
+    )
 
 
 def test_json(test: Test) -> dict:
@@ -101,7 +127,7 @@ def day_label(day: int) -> str:
 
 
 @router.get("/tracks")
-def tracks(db: Session = Depends(get_db)) -> dict:
+def tracks(request: Request, db: Session = Depends(get_db)) -> dict:
     all_subjects = db.scalars(select(Subject).order_by(Subject.position)).all()
     counts: dict[tuple[int, str], int] = {}
     for subject_id, kind, count in db.execute(
@@ -119,6 +145,8 @@ def tracks(db: Session = Depends(get_db)) -> dict:
     ):
         topics.setdefault(subject_id, []).append({"name": topic, "count": count})
     pools = {subject_id: count for (subject_id, kind), count in counts.items() if kind == "mcq"}
+    topic_sizes = {subject_id: {topic["name"]: topic["count"] for topic in rows} for subject_id, rows in topics.items()}
+    posts = request.app.state.posts
     all_tests = db.scalars(select(Test).where(Test.active).order_by(Test.position)).all()
 
     result = []
@@ -143,8 +171,9 @@ def tracks(db: Session = Depends(get_db)) -> dict:
                 "tests": [
                     test_json(test)
                     for test in all_tests
-                    if test.track_id == track.id and test_ready(test, by_slug, pools)
+                    if test.track_id == track.id and test_ready(test, by_slug, pools, topic_sizes)
                 ],
+                "posts": posts.get(track.slug, []),
             }
         )
     return {"tracks": result}
@@ -168,9 +197,11 @@ def _subjects_for(db: Session, track_slug: str, subject_slug: str | None) -> lis
 
 @router.get("/practice")
 def practice(
+    request: Request,
     track: str,
     subject: str | None = None,
     topic: str | None = None,
+    post: str | None = None,
     count: int = Query(10, ge=1, le=50),
     mode: Literal["mix", "new", "mistakes", "saved"] = "mix",
     user: User = Depends(current_user),
@@ -179,8 +210,14 @@ def practice(
     """A practice set, answers included: practice shows the answer as soon as you choose.
 
     "mix" gives questions you have not seen first, then ones you got wrong, then the rest.
+    `post` keeps a set from all subjects to the subjects of one of the exams inside the exam.
     """
     subjects = _subjects_for(db, track, subject)
+    if post and not subject:
+        inside = next((item for item in request.app.state.posts.get(track, []) if item["slug"] == post), None)
+        if inside is None:
+            raise HTTPException(status_code=404, detail="There is no such exam.")
+        subjects = [item for item in subjects if item.slug in inside["subjects"]]
     query = select(Question.id).where(
         Question.subject_id.in_([s.id for s in subjects]), Question.active, Question.kind == "mcq"
     )

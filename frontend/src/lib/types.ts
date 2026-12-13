@@ -14,7 +14,9 @@ export type TestInfo = {
   marks: number;
   sections: { label: string; questions: number; marks: number }[];
 };
-export type Track = { slug: string; name: string; tagline: string; subjects: Subject[]; tests: TestInfo[] };
+/** One of the exams inside an exam that share its question bank (Loksewa: Kharidar, Nayab Subba, ...). */
+export type Post = { slug: string; name: string; tagline: string; subjects: string[]; tests: string[] };
+export type Track = { slug: string; name: string; tagline: string; subjects: Subject[]; tests: TestInfo[]; posts: Post[] };
 
 export type Question = {
   id: number;
@@ -113,6 +115,7 @@ export type Board = {
   prize_days: number;
   prize_min_percent: number; // the week's best paper must reach this share of the marks to win
   tests: string[]; // the full mock tests that count; an exam with none has no board
+  prize_tests: number; // how many full mocks the weekly prize is played over (all of the exam's)
   all_time: BoardRow[];
   this_week: BoardRow[];
   last_week: (BoardRow & { prize: boolean }) | null; // prize: their paper was good enough to win

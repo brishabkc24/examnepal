@@ -48,13 +48,16 @@ function Rows({ rows, label }: { rows: BoardRow[]; label: string }) {
   );
 }
 
-export function TopScorers({ track, exam }: { track: string; exam: string }) {
-  const board = useLoad(() => get<Board>(`/api/tracks/${track}/board`), [track]);
+/** `post`: one of the exams inside the exam; the lists then keep to its papers. */
+export function TopScorers({ track, exam, post }: { track: string; exam: string; post?: { slug: string; name: string } }) {
+  const board = useLoad(() => get<Board>(`/api/tracks/${track}/board${post ? `?post=${post.slug}` : ""}`), [track, post?.slug]);
   const [view, setView] = useState<"week" | "all">("week");
   // The page is about studying: a board that will not load, or an exam with no full mock, is left out.
   if (board.error || board.data?.tests.length === 0) return null;
   const data = board.data;
-  const papers = data ? data.tests.join(" or ") : "";
+  const papers = data ? (data.tests.length > 2 ? `full mock tests of ${post?.name ?? exam}` : data.tests.join(" or ")) : "";
+  // The prize is one for the whole exam: with several exams inside it, any of their full mocks can win.
+  const prizePapers = data && data.prize_tests > data.tests.length ? `any full mock test of ${exam}` : `the ${papers}`;
   const rows = data ? (view === "week" ? data.this_week : data.all_time) : [];
   const won = data?.last_week;
 
@@ -63,7 +66,7 @@ export function TopScorers({ track, exam }: { track: string; exam: string }) {
       <h2 className="exam-h2">
         <span>Top scorers</span>
       </h2>
-      <p>The best full mock test scores in {exam}. Each person counts once, by their best paper. Mini mocks do not count.</p>
+      <p>The best full mock test scores in {post?.name ?? exam}. Each person counts once, by their best paper. Mini mocks do not count.</p>
       {data ? (
         <>
           <p className="pass scorers__prize" role="note">
@@ -72,7 +75,7 @@ export function TopScorers({ track, exam }: { track: string; exam: string }) {
             </span>
             <span className="pass__title">The week’s best scorer wins {span(data.prize_days)} of free mock tests</span>
             <span className="pass__text">
-              Score the highest in the {papers} from Sunday to Saturday, with at least {data.prize_min_percent}% of the marks, and every mock test is free for you for the next {span(data.prize_days)}. {left(data.week_ends_at)}
+              Score the highest in {prizePapers} from Sunday to Saturday, with at least {data.prize_min_percent}% of the marks, and every mock test is free for you for the next {span(data.prize_days)}. {left(data.week_ends_at)}
             </span>
           </p>
           <div className="seg" role="group" aria-label="Which scores to show">

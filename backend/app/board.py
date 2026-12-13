@@ -18,6 +18,7 @@ The admin page shows who is leading and who won, with their email.
 
 from __future__ import annotations
 
+from collections.abc import Collection
 from datetime import datetime, timedelta, timezone
 
 from sqlalchemy import func, select
@@ -43,18 +44,28 @@ def week_start(now: float) -> float:
     return (midnight - timedelta(days=since_sunday)).timestamp()
 
 
-def full_mocks(db: Session, track_id: int) -> list[Test]:
-    """The exam's papers that count for the board, in the order the exam lists them."""
+def full_mocks(db: Session, track_id: int, only: Collection[str] | None = None) -> list[Test]:
+    """The exam's papers that count for the board, in the order the exam lists them. `only`
+    keeps it to the papers of one of the exams inside it (test slugs: see catalog.posts_of)."""
     tests = db.scalars(select(Test).where(Test.track_id == track_id, Test.active).order_by(Test.position, Test.id))
-    return [test for test in tests if sum(section["count"] for section in test.sections) >= FULL_MOCK_QUESTIONS]
+    return [
+        test
+        for test in tests
+        if sum(section["count"] for section in test.sections) >= FULL_MOCK_QUESTIONS and (only is None or test.slug in only)
+    ]
 
 
 def top_scorers(
-    db: Session, track_id: int, since: float | None = None, until: float | None = None, size: int = BOARD_SIZE
+    db: Session,
+    track_id: int,
+    since: float | None = None,
+    until: float | None = None,
+    size: int = BOARD_SIZE,
+    only: Collection[str] | None = None,
 ) -> list[dict]:
     """Each person's best sitting in the exam's full mock tests, best first. `since` and
     `until` keep it to the sittings handed in within that time."""
-    counted = [test.id for test in full_mocks(db, track_id)]
+    counted = [test.id for test in full_mocks(db, track_id, only)]
     if not counted:
         return []
     share = Attempt.score / Attempt.max_score
@@ -138,8 +149,11 @@ def give_prize(db: Session, track_id: int, now: float) -> dict | None:
     return won[0]
 
 
-def board_json(db: Session, track_id: int, now: float, viewer_id: int | None = None) -> dict:
-    """What the exam's page shows: the best of all time, of this week, and last week's winner."""
+def board_json(
+    db: Session, track_id: int, now: float, viewer_id: int | None = None, only: Collection[str] | None = None
+) -> dict:
+    """What the exam's page shows: the best of all time, of this week, and last week's winner.
+    `only` keeps the two lists to some of the exam's papers; the prize stays the whole exam's."""
     start = week_start(now)
     won = give_prize(db, track_id, now)
     last = [won] if won else []
@@ -148,9 +162,10 @@ def board_json(db: Session, track_id: int, now: float, viewer_id: int | None = N
         "week_ends_at": start + WEEK,
         "prize_days": PRIZE_DAYS,
         "prize_min_percent": round(PRIZE_MIN_SHARE * 100),
-        "tests": [test.name for test in full_mocks(db, track_id)],  # the papers that count; none, no board
-        "all_time": [public_row(row, viewer_id) for row in top_scorers(db, track_id)],
-        "this_week": [public_row(row, viewer_id) for row in top_scorers(db, track_id, since=start)],
+        "tests": [test.name for test in full_mocks(db, track_id, only)],  # the papers that count; none, no board
+        "prize_tests": len(full_mocks(db, track_id)),  # the prize is for the best of all the exam's full mocks
+        "all_time": [public_row(row, viewer_id) for row in top_scorers(db, track_id, only=only)],
+        "this_week": [public_row(row, viewer_id) for row in top_scorers(db, track_id, since=start, only=only)],
         "last_week": {**public_row(last[0], viewer_id), "prize": last[0]["prize"]} if last else None,
     }
 

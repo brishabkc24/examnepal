@@ -47,14 +47,14 @@ Android project's `strings.xml`. The Android app id is `app.exam.prep`.
 
 ## The question bank
 
-73,103 questions ship in `backend/seed/questions/`, and the app counts 99,673 because BSc Nursing sits the same paper as CEE and shares its questions:
+80,303 questions ship in `backend/seed/questions/`, and the app counts 106,873 because BSc Nursing sits the same paper as CEE and shares its questions:
 
 | Exam | Questions |
 | --- | --- |
 | CEE Medical | 26,570 (zoology 4,808, botany 4,810, chemistry 6,801, physics 6,802, mental agility 3,349) |
 | BSc Nursing | 26,570, the same questions as CEE (see below) |
 | IOE Entrance | 26,440 (mathematics 8,590, physics 6,807, chemistry 6,803, English 4,240) |
-| Loksewa | 9,469, all in Nepali (Nepal GK 3,154, constitution 1,885, world GK 2,438, IQ 1,992) |
+| Loksewa | 16,669 for five exams on one bank (see below): Nepal GK 3,154, constitution 1,885, world GK 2,438, IQ 1,992, English 1,260, education 1,260, management 1,260, economy 900, office skills 900, ICT 630, Nepali language 630, education laws 360; 13,519 in Nepali, 3,150 in English |
 | Job Interviews | 10,624 (605 HR cards, 1,670 CS cards, 8,349 aptitude questions) |
 
 The mental agility questions include 359 "count the shapes" problems with line
@@ -87,6 +87,35 @@ A further 26,367 (also December 2026) were written and checked the same way,
 with the options of each question shuffled before the blind answer so the
 position of the right option gives nothing away: of 181 questions flagged, 5
 answers were corrected, 64 questions reworded and 3 deleted.
+
+### Five exams inside Loksewa
+
+Loksewa is five exams that share one question bank, so no question is loaded or
+counted twice. Its entry in `catalog.json` lists them under `posts`, each with the
+subjects it asks and the mock tests that are its papers, and the Loksewa page
+asks which one you are sitting and then keeps the subjects, the papers and the
+top-scorers lists to it:
+
+| Exam | Full paper |
+| --- | --- |
+| Kharidar | 50 questions, 45 minutes: general knowledge and basic office skills |
+| Nayab Subba | 50 questions, 45 minutes: general knowledge 60 marks, mental ability 40 |
+| Section Officer | 100 questions, 90 minutes: general awareness 50, aptitude 30, English 20 |
+| Sansthan (public corporations, pre-qualifying) | 50 questions, 45 minutes: ten sections of ten marks |
+| Teacher Service (primary level, general paper) | 50 questions, 60 minutes: general knowledge 30 marks, education 40, ICT 10, education laws 10, mental ability 10 |
+
+A section of a mock test may name `topics` in `catalog.json`; it is then drawn
+only from those topics of its subject, which is how one subject serves several
+sections of a paper. The patterns follow the published syllabuses as the
+preparation sites give them; the split of the Kharidar paper between its two
+halves is not given there and is taken as even. The weekly prize is one for
+all of Loksewa: the best score in any of the five full papers.
+
+The 7,200 questions written for these papers in two runs (English, Nepali
+language, office skills, economy, management, ICT, education and the education
+laws) were checked the same way: of 52 flagged, 32 stood as written, 20 were
+reworded and no answer needed correcting. Those on the education laws and the economy are
+the likeliest to hold a mistake.
 
 Exams, subjects and mock tests are listed in `backend/seed/catalog.json`, which
 the server reads at every start. A mock test is hidden from students until each

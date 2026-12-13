@@ -1,7 +1,9 @@
 """The catalog (exams, subjects, mock tests) and the question files that ship with the app.
 
 `seed/catalog.json` is the source of truth for exams, subjects and mock tests:
-it is read at every start and the tables are brought in line with it.
+it is read at every start and the tables are brought in line with it. A section of a mock
+test may name `topics`: it is then drawn only from those topics of its subject. An exam may
+list `posts`: the exams inside it that share its question bank (see `posts_of`).
 `seed/questions/<exam>.json` holds starter questions, and later batches sit beside
 it as `<exam>.<anything>.json`. A file named for two exams, `cee+ioe.physics-1.json`,
 is loaded into both. An exam whose catalog entry says `"questions_from": "cee"` sits the
@@ -178,6 +180,9 @@ def sync_catalog(db: Session, seed_dir: Path = SEED_DIR) -> None:
                     raise ValueError(f'{test_entry["slug"]}: unknown subject "{section["subject"]}"')
                 if section["count"] < 1 or section["marks"] <= 0:
                     raise ValueError(f'{test_entry["slug"]}: a section needs a count and marks above zero')
+                topics = section.get("topics", [])
+                if not isinstance(topics, list) or not all(isinstance(topic, str) and topic for topic in topics):
+                    raise ValueError(f'{test_entry["slug"]}: "topics" must be a list of topic names')
             test = tests.get(test_entry["slug"])
             if test is None:
                 test = Test(slug=test_entry["slug"], track_id=track.id)
@@ -192,10 +197,39 @@ def sync_catalog(db: Session, seed_dir: Path = SEED_DIR) -> None:
             test.active = True
             listed_tests.add(test.slug)
 
+        for post in entry.get("posts", []):
+            unknown = [slug for slug in post["subjects"] if slug not in subjects]
+            unknown += [slug for slug in post["tests"] if slug not in {test["slug"] for test in entry.get("tests", [])}]
+            if unknown:
+                raise ValueError(f'{entry["slug"]}, {post["slug"]}: not in this exam: {", ".join(unknown)}')
+
     for slug, test in tests.items():
         if slug not in listed_tests:
             test.active = False  # taken out of the catalog: hidden, but old results still open
     db.flush()
+
+
+def posts_of(seed_dir: Path = SEED_DIR) -> dict[str, list[dict]]:
+    """For an exam that is really several exams on one question bank (Loksewa: Kharidar, Nayab
+    Subba, ...), the exams inside it: each names the subjects it asks and the mock tests that
+    are its papers (`posts` in catalog.json). The subjects, tests and questions stay the exam's own."""
+    file = seed_dir / "catalog.json"
+    if not file.is_file():
+        return {}
+    return {
+        entry["slug"]: [
+            {
+                "slug": post["slug"],
+                "name": post["name"],
+                "tagline": post.get("tagline", ""),
+                "subjects": list(post["subjects"]),
+                "tests": list(post["tests"]),
+            }
+            for post in entry["posts"]
+        ]
+        for entry in json.loads(file.read_text(encoding="utf-8"))["tracks"]
+        if entry.get("posts")
+    }
 
 
 def exams_sharing(seed_dir: Path = SEED_DIR) -> dict[str, list[str]]:

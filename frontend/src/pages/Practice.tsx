@@ -36,6 +36,7 @@ export function Practice() {
   const [search] = useSearchParams();
   const subject = search.get("subject") ?? "";
   const topic = search.get("topic") ?? "";
+  const post = search.get("post") ?? ""; // one of the exams inside the exam: a mixed set keeps to its subjects
   const mode = search.get("mode") ?? "mix";
   const [round, setRound] = useState(0);
 
@@ -43,14 +44,15 @@ export function Practice() {
     const query = new URLSearchParams({ track, mode, count: String(SET_SIZE) });
     if (subject) query.set("subject", subject);
     if (topic) query.set("topic", topic);
+    if (post && !subject) query.set("post", post);
     return get<{ questions: OpenQuestion[]; available: number }>(`/api/practice?${query}`);
-  }, [track, subject, topic, mode, round]);
+  }, [track, subject, topic, post, mode, round]);
 
   const catalog = useCatalog();
   const exam = catalog.data?.tracks.find((item) => item.slug === track);
   const subjectName = exam?.subjects.find((item) => item.slug === subject)?.name;
   const title =
-    mode === "mistakes" ? "My mistakes" : mode === "saved" ? "Saved questions" : topic || subjectName || exam?.name || "Practice";
+    mode === "mistakes" ? "My mistakes" : mode === "saved" ? "Saved questions" : topic || subjectName || exam?.posts.find((item) => item.slug === post)?.name || exam?.name || "Practice";
   const back = `/exam/${track}`;
   useTitle(title);
 

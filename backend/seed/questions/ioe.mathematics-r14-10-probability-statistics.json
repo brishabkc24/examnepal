@@ -1,0 +1,1442 @@
+[
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Two fair dice are thrown and a student finds the probability that the sum is not 8. Step 1: There are $36$ equally likely outcomes. Step 2: The outcomes with sum 8 are $(2,6), (3,5), (4,4), (5,3), (6,2)$, five in all. Step 3: So $P(\\text{sum } 8) = \\frac{5}{36}$. Step 4: Hence $P(\\text{sum not } 8) = 1 - \\frac{5}{36} = \\frac{5}{6}$. Which step is wrong?",
+    "options": [
+      "Step 3",
+      "Step 2",
+      "Step 4",
+      "Step 1"
+    ],
+    "answer": 2,
+    "explanation": "Step 4 slips in the subtraction: $1 - \\frac{5}{36} = \\frac{31}{36}$, not $\\frac{30}{36}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A card is drawn from a well-shuffled pack of 52. A student finds $P(\\text{king or heart})$. Step 1: $P(\\text{king}) = \\frac{4}{52}$. Step 2: $P(\\text{heart}) = \\frac{13}{52}$. Step 3: $P(\\text{king of hearts}) = \\frac{1}{52}$. Step 4: $P(\\text{king or heart}) = \\frac{4}{52} + \\frac{13}{52} = \\frac{17}{52}$. Exactly one step is wrong. What is the correct probability?",
+    "options": [
+      "$\\frac{1}{4}$",
+      "$\\frac{4}{13}$",
+      "$\\frac{17}{52}$",
+      "$\\frac{9}{26}$"
+    ],
+    "answer": 1,
+    "explanation": "Step 4 forgets to subtract the king of hearts, counted twice: $\\frac{4 + 13 - 1}{52} = \\frac{16}{52} = \\frac{4}{13}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "$A$ and $B$ are independent with $P(A) = 0.4$ and $P(B) = 0.5$. A student finds the probability that exactly one of them occurs. Step 1: $P(A') = 0.6$ and $P(B') = 0.5$. Step 2: $P(\\text{neither}) = 0.6 \\times 0.5 = 0.3$. Step 3: $P(\\text{at least one}) = 1 - 0.3 = 0.7$. Step 4: $P(\\text{exactly one}) = P(A) + P(B) - P(A \\cap B) = 0.7$. Exactly one step is wrong. What is the correct probability that exactly one occurs?",
+    "options": [
+      "$0.2$",
+      "$0.3$",
+      "$0.5$",
+      "$0.7$"
+    ],
+    "answer": 2,
+    "explanation": "Step 4 gives $P(A \\cup B)$, which still contains $A \\cap B$. Exactly one is $0.7 - P(A)P(B) = 0.7 - 0.2 = 0.5$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A bag has 5 red and 3 blue balls. Two are drawn one after another without replacement, and a student finds the probability that not both are red. Step 1: $P(\\text{first red}) = \\frac{5}{8}$. Step 2: $P(\\text{second red} \\mid \\text{first red}) = \\frac{5}{8}$. Step 3: $P(\\text{both red}) = \\frac{5}{8} \\times \\frac{5}{8} = \\frac{25}{64}$. Step 4: $P(\\text{not both red}) = 1 - \\frac{25}{64} = \\frac{39}{64}$. Which step is wrong?",
+    "options": [
+      "Step 2",
+      "Step 4",
+      "Step 1",
+      "Step 3"
+    ],
+    "answer": 0,
+    "explanation": "After one red ball is taken, 4 red remain among 7, so Step 2 should be $\\frac{4}{7}$; then $P(\\text{both red}) = \\frac{5}{14}$ and the answer is $\\frac{9}{14}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For events with $P(A) = 0.5$, $P(B) = 0.4$ and $P(A \\cap B) = 0.2$, a student works out $P(A \\mid B)$. Step 1: $P(A \\mid B) = \\frac{P(A \\cap B)}{P(A)}$. Step 2: Substituting, $P(A \\mid B) = \\frac{0.2}{0.5}$. Step 3: So $P(A \\mid B) = 0.4$. Exactly one step is wrong. What is the correct value of $P(A \\mid B)$?",
+    "options": [
+      "$0.5$",
+      "$0.8$",
+      "$0.2$",
+      "$0.4$"
+    ],
+    "answer": 0,
+    "explanation": "Step 1 divides by the wrong probability: $P(A \\mid B) = \\frac{P(A \\cap B)}{P(B)} = \\frac{0.2}{0.4} = 0.5$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Box I has 3 white and 2 black balls; Box II has 1 white and 4 black. A box is picked at random and a ball drawn from it is white. A student finds the probability that it came from Box II. Step 1: $P(W \\mid \\text{I}) = \\frac{3}{5}$ and $P(W \\mid \\text{II}) = \\frac{1}{5}$. Step 2: $P(W) = \\frac{3}{5} + \\frac{1}{5} = \\frac{4}{5}$. Step 3: $P(\\text{I} \\mid W) = \\frac{\\frac{1}{2} \\cdot \\frac{3}{5}}{\\frac{4}{5}} = \\frac{3}{8}$. Step 4: $P(\\text{II} \\mid W) = 1 - \\frac{3}{8} = \\frac{5}{8}$. Which step is wrong?",
+    "options": [
+      "Step 3",
+      "Step 4",
+      "Step 2",
+      "Step 1"
+    ],
+    "answer": 2,
+    "explanation": "Step 2 leaves out the factor $\\frac{1}{2}$ for choosing each box: $P(W) = \\frac{1}{2}\\cdot\\frac{3}{5} + \\frac{1}{2}\\cdot\\frac{1}{5} = \\frac{2}{5}$, giving $P(\\text{II} \\mid W) = \\frac{1}{4}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A fair coin is tossed 4 times. A student finds the probability of getting at least 2 heads. Step 1: There are $16$ equally likely outcomes. Step 2: Exactly 2 heads: $6$ outcomes; exactly 3 heads: $3$ outcomes; exactly 4 heads: $1$ outcome. Step 3: Favourable outcomes $= 6 + 3 + 1 = 10$. Step 4: $P = \\frac{10}{16} = \\frac{5}{8}$. Exactly one step is wrong. What is the correct probability?",
+    "options": [
+      "$\\frac{11}{16}$",
+      "$\\frac{5}{8}$",
+      "$\\frac{15}{16}$",
+      "$\\frac{3}{8}$"
+    ],
+    "answer": 0,
+    "explanation": "In Step 2, exactly 3 heads occurs in $^4C_3 = 4$ ways, so there are $6 + 4 + 1 = 11$ favourable outcomes and $P = \\frac{11}{16}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The odds in favour of an event $E$ are $3 : 5$. A student finds $P(E')$. Step 1: Odds $3 : 5$ means favourable to unfavourable cases are in the ratio $3 : 5$. Step 2: The total number of parts is $3 + 5 = 8$. Step 3: So $P(E) = \\frac{3}{5}$. Step 4: Hence $P(E') = 1 - \\frac{3}{5} = \\frac{2}{5}$. Which step is wrong?",
+    "options": [
+      "Step 2",
+      "Step 3",
+      "Step 1",
+      "Step 4"
+    ],
+    "answer": 1,
+    "explanation": "$P(E)$ is favourable parts over total parts, $\\frac{3}{8}$, so Step 3 is wrong and $P(E') = \\frac{5}{8}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "$A$ and $B$ are mutually exclusive with $P(A) = 0.3$ and $P(B) = 0.5$. A student writes: Step 1: Because they are mutually exclusive, $P(A \\cap B) = 0$. Step 2: $P(A \\cup B) = 0.3 + 0.5 = 0.8$. Step 3: $P(A' \\cap B') = 1 - 0.8 = 0.2$. Step 4: Since $P(A \\cap B) = P(A)P(B)$, $A$ and $B$ are independent. Which step is wrong?",
+    "options": [
+      "Step 1",
+      "Step 3",
+      "Step 4",
+      "Step 2"
+    ],
+    "answer": 2,
+    "explanation": "$P(A)P(B) = 0.15$ while $P(A \\cap B) = 0$, so the events are not independent; Step 4 is false."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A committee of 3 is chosen at random from 4 men and 3 women. A student finds the probability that it has exactly 2 women. Step 1: Total ways $= {}^7C_3 = 35$. Step 2: Ways to choose 2 women $= {}^3C_2 = 3$. Step 3: Ways to choose 1 man $= {}^4C_1 = 4$. Step 4: $P = \\frac{3 + 4}{35} = \\frac{1}{5}$. Exactly one step is wrong. What is the correct probability?",
+    "options": [
+      "$\\frac{12}{35}$",
+      "$\\frac{1}{5}$",
+      "$\\frac{4}{35}$",
+      "$\\frac{18}{35}$"
+    ],
+    "answer": 0,
+    "explanation": "Step 4 adds where it should multiply: favourable ways $= 3 \\times 4 = 12$, so $P = \\frac{12}{35}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For $X \\sim B(5,\\ 0.2)$ a student finds $P(X = 2)$. Step 1: $P(X = 2) = {}^5C_2\\, p^2 q^3$. Step 2: ${}^5C_2 = 20$. Step 3: $q = 0.8$, so $q^3 = 0.512$. Step 4: $P(X = 2) = 20 \\times 0.04 \\times 0.512 = 0.4096$. Which step is wrong?",
+    "options": [
+      "Step 4",
+      "Step 2",
+      "Step 1",
+      "Step 3"
+    ],
+    "answer": 1,
+    "explanation": "${}^5C_2 = \\frac{5 \\times 4}{2} = 10$, not 20, so Step 2 is wrong and $P(X = 2) = 0.2048$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For a binomial variable with $n = 12$ and $p = \\frac{1}{3}$, a student finds the standard deviation. Step 1: Mean $= np = 4$. Step 2: Variance $= npq = 12 \\cdot \\frac{1}{3} \\cdot \\frac{2}{3} = \\frac{8}{3}$. Step 3: Standard deviation $= \\frac{8}{3}$. Exactly one step is wrong. What is the correct standard deviation?",
+    "options": [
+      "$2$",
+      "$\\frac{4}{3}$",
+      "$\\frac{2\\sqrt{6}}{3}$",
+      "$\\frac{8}{3}$"
+    ],
+    "answer": 2,
+    "explanation": "Step 3 forgets the square root: $\\sigma = \\sqrt{\\frac{8}{3}} = \\frac{2\\sqrt{6}}{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Each item from a machine is defective with probability $0.1$, independently. A student finds the probability that a sample of 4 has at least one defective item. Step 1: Let $X$ be the number of defectives, so $X \\sim B(4,\\ 0.1)$. Step 2: $P(X \\ge 1) = 1 - P(X = 1)$. Step 3: $P(X = 1) = 4(0.1)(0.9)^3 = 0.2916$. Step 4: $P(X \\ge 1) = 1 - 0.2916 = 0.7084$. Which step is wrong?",
+    "options": [
+      "Step 1",
+      "Step 2",
+      "Step 3",
+      "Step 4"
+    ],
+    "answer": 1,
+    "explanation": "The complement of at least one is none: $P(X \\ge 1) = 1 - P(X = 0) = 1 - 0.9^4 = 0.3439$. Step 2 is wrong."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Given $P(A) = \\frac{1}{3}$, $P(B \\mid A) = \\frac{1}{2}$ and $P(B \\mid A') = \\frac{1}{4}$, a student finds $P(A \\mid B)$. Step 1: $P(A \\cap B) = \\frac{1}{3} \\cdot \\frac{1}{2} = \\frac{1}{6}$. Step 2: $P(A' \\cap B) = \\frac{1}{4}$. Step 3: $P(B) = \\frac{1}{6} + \\frac{1}{4} = \\frac{5}{12}$. Step 4: $P(A \\mid B) = \\frac{1/6}{5/12} = \\frac{2}{5}$. Exactly one step is wrong. What is the correct value of $P(A \\mid B)$?",
+    "options": [
+      "$\\frac{1}{2}$",
+      "$\\frac{2}{5}$",
+      "$\\frac{2}{3}$",
+      "$\\frac{1}{3}$"
+    ],
+    "answer": 0,
+    "explanation": "Step 2 must multiply by $P(A') = \\frac{2}{3}$: $P(A' \\cap B) = \\frac{1}{6}$, so $P(B) = \\frac{1}{3}$ and $P(A \\mid B) = \\frac{1/6}{1/3} = \\frac{1}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A student finds the probability that a leap year chosen at random has 53 Sundays. Step 1: A leap year has $366 = 52 \\times 7 + 1$ days. Step 2: So there is one extra day after 52 full weeks, any of the 7 weekdays. Step 3: Only one of these 7 cases is a Sunday. Step 4: $P = \\frac{1}{7}$. Which step is wrong?",
+    "options": [
+      "Step 1",
+      "Step 3",
+      "Step 2",
+      "Step 4"
+    ],
+    "answer": 0,
+    "explanation": "$52 \\times 7 = 364$, so $366 = 52 \\times 7 + 2$: there are two extra consecutive days, Sunday appears in 2 of the 7 pairs and $P = \\frac{2}{7}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two cards are drawn one after the other without replacement from a pack of 52. A student finds the probability that both are aces. Step 1: $P(\\text{first ace}) = \\frac{4}{52}$. Step 2: $P(\\text{second ace} \\mid \\text{first ace}) = \\frac{3}{52}$. Step 3: $P(\\text{both aces}) = \\frac{4}{52} \\times \\frac{3}{52} = \\frac{3}{676}$. Exactly one step is wrong. What is the correct probability?",
+    "options": [
+      "$\\frac{1}{221}$",
+      "$\\frac{1}{663}$",
+      "$\\frac{3}{676}$",
+      "$\\frac{1}{169}$"
+    ],
+    "answer": 0,
+    "explanation": "Only 51 cards remain for the second draw, so Step 2 should be $\\frac{3}{51}$ and $P = \\frac{4}{52} \\cdot \\frac{3}{51} = \\frac{1}{221}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Three fair coins are tossed. A student finds the probability of exactly two heads given that at least one head appears. Step 1: $P(\\text{at least one head}) = \\frac{7}{8}$. Step 2: $P(\\text{exactly two heads}) = \\frac{3}{8}$. Step 3: Exactly two heads is contained in at least one head, so the intersection has probability $\\frac{3}{8}$. Step 4: Required probability $= \\frac{3}{8} \\times \\frac{7}{8} = \\frac{21}{64}$. Which step is wrong?",
+    "options": [
+      "Step 1",
+      "Step 3",
+      "Step 4",
+      "Step 2"
+    ],
+    "answer": 2,
+    "explanation": "A conditional probability divides by the condition: $\\frac{3/8}{7/8} = \\frac{3}{7}$. Step 4 multiplies instead."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A fair die is rolled. A student finds the probability that the number shown is prime or even. Step 1: Primes on a die are $2, 3, 5$, so $P(\\text{prime}) = \\frac{1}{2}$. Step 2: Even numbers are $2, 4, 6$, so $P(\\text{even}) = \\frac{1}{2}$. Step 3: $P(\\text{prime or even}) = \\frac{1}{2} + \\frac{1}{2} = 1$. Exactly one step is wrong. What is the correct probability?",
+    "options": [
+      "$1$",
+      "$\\frac{2}{3}$",
+      "$\\frac{5}{6}$",
+      "$\\frac{1}{2}$"
+    ],
+    "answer": 2,
+    "explanation": "The number 2 is both prime and even, so Step 3 must subtract $\\frac{1}{6}$: $\\frac{1}{2} + \\frac{1}{2} - \\frac{1}{6} = \\frac{5}{6}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "$X$ is the score on one roll of a fair die. A student finds the standard deviation of $X$. Step 1: $E(X) = \\frac{21}{6} = \\frac{7}{2}$. Step 2: $E(X^2) = \\frac{1 + 4 + 9 + 16 + 25 + 36}{6} = \\frac{91}{6}$. Step 3: $\\operatorname{Var}(X) = E(X^2) - E(X) = \\frac{91}{6} - \\frac{7}{2} = \\frac{35}{3}$. Step 4: $\\sigma = \\sqrt{\\frac{35}{3}}$. Which step is wrong?",
+    "options": [
+      "Step 1",
+      "Step 4",
+      "Step 3",
+      "Step 2"
+    ],
+    "answer": 2,
+    "explanation": "Variance is $E(X^2) - [E(X)]^2 = \\frac{91}{6} - \\frac{49}{4} = \\frac{35}{12}$, so Step 3 is wrong."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A random variable $X$ takes values $0, 1, 2, 3$ with probabilities $0.2,\\ k,\\ 2k,\\ 0.2$. A student finds $E(X)$. Step 1: $0.2 + k + 2k + 0.2 = 1$. Step 2: $3k = 0.6$, so $k = 0.2$. Step 3: $E(X) = \\frac{0 + 1 + 2 + 3}{4} = 1.5$. Exactly one step is wrong. What is the correct value of $E(X)$?",
+    "options": [
+      "$1.4$",
+      "$1.8$",
+      "$1.6$",
+      "$1.5$"
+    ],
+    "answer": 2,
+    "explanation": "Step 3 treats the values as equally likely. $E(X) = 0(0.2) + 1(0.2) + 2(0.4) + 3(0.2) = 1.6$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "$A$ and $B$ throw a fair die in turn, $A$ first; whoever throws a six first wins. A student finds the chance that $A$ wins. Step 1: On each throw $P(\\text{six}) = \\frac{1}{6}$ and $P(\\text{no six}) = \\frac{5}{6}$. Step 2: $A$ wins on throw 1, 3, 5, ...: $P = \\frac{1}{6} + \\left(\\frac{5}{6}\\right)^2\\frac{1}{6} + \\left(\\frac{5}{6}\\right)^4\\frac{1}{6} + \\cdots$ Step 3: Summing the geometric series, $P = \\frac{1/6}{1 - 5/6} = 1$. Step 4: So $P(B \\text{ wins}) = 1 - 1 = 0$. Which step is wrong?",
+    "options": [
+      "Step 4",
+      "Step 1",
+      "Step 3",
+      "Step 2"
+    ],
+    "answer": 2,
+    "explanation": "The common ratio is $\\left(\\frac{5}{6}\\right)^2 = \\frac{25}{36}$, so the sum is $\\frac{1/6}{11/36} = \\frac{6}{11}$. Step 3 is wrong."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A two-digit number is chosen at random. A student finds the probability that it is divisible by 3 or by 5. Step 1: There are $90$ two-digit numbers. Step 2: Divisible by 3: $30$; divisible by 5: $18$. Step 3: Divisible by both, that is by 15: $6$. Step 4: $P = \\frac{30 + 18 + 6}{90} = \\frac{3}{5}$. Exactly one step is wrong. What is the correct probability?",
+    "options": [
+      "$\\frac{7}{15}$",
+      "$\\frac{3}{5}$",
+      "$\\frac{8}{15}$",
+      "$\\frac{2}{5}$"
+    ],
+    "answer": 0,
+    "explanation": "Step 4 should subtract the overlap: $\\frac{30 + 18 - 6}{90} = \\frac{42}{90} = \\frac{7}{15}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Three people are chosen at random. A student finds the probability that at least two of them were born on the same day of the week. Step 1: Total ways $= 7^3 = 343$. Step 2: Ways in which all three days differ $= {}^7C_3 = 35$. Step 3: $P(\\text{all different}) = \\frac{35}{343} = \\frac{5}{49}$. Step 4: $P(\\text{at least two share}) = 1 - \\frac{5}{49} = \\frac{44}{49}$. Which step is wrong?",
+    "options": [
+      "Step 1",
+      "Step 3",
+      "Step 4",
+      "Step 2"
+    ],
+    "answer": 3,
+    "explanation": "The people are distinct, so order matters: $7 \\times 6 \\times 5 = 210$. Then $P(\\text{all different}) = \\frac{30}{49}$ and the answer is $\\frac{19}{49}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The letters of the word BOOK are arranged at random. A student finds the probability that the two O's are together. Step 1: Total arrangements $= 4! = 24$. Step 2: Treating OO as one block, the blocks OO, B, K can be arranged in $3! = 6$ ways. Step 3: $P = \\frac{6}{24} = \\frac{1}{4}$. Exactly one step is wrong. What is the correct probability?",
+    "options": [
+      "$\\frac{1}{2}$",
+      "$\\frac{1}{4}$",
+      "$\\frac{1}{3}$",
+      "$\\frac{2}{3}$"
+    ],
+    "answer": 0,
+    "explanation": "The two O's are alike, so Step 1 should be $\\frac{4!}{2!} = 12$ and $P = \\frac{6}{12} = \\frac{1}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Given $P(A) = 0.6$, $P(B) = 0.3$ and $P(A \\cap B) = 0.2$, a student finds $P(A \\cup B)$. Step 1: $P(A \\cap B') = P(A) - P(A \\cap B)$. Step 2: So $P(A \\cap B') = 0.6 - 0.2 = 0.4$. Step 3: Likewise $P(A' \\cap B) = 0.3 - 0.2 = 0.1$. Step 4: $P(A \\cup B) = P(A \\cap B') + P(A' \\cap B) = 0.5$. Which step is wrong?",
+    "options": [
+      "Step 3",
+      "Step 2",
+      "Step 1",
+      "Step 4"
+    ],
+    "answer": 3,
+    "explanation": "$A \\cup B$ also contains $A \\cap B$: $P(A \\cup B) = 0.4 + 0.1 + 0.2 = 0.7$. Step 4 leaves it out."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A number is picked at random from $1, 2, \\ldots, 100$. A student finds the probability that it is a perfect square. Step 1: The perfect squares are $1^2, 2^2, \\ldots, 10^2$. Step 2: Their count is $10 - 1 = 9$. Step 3: $P = \\frac{9}{100}$. Exactly one step is wrong. What is the correct probability?",
+    "options": [
+      "$\\frac{1}{5}$",
+      "$\\frac{11}{100}$",
+      "$\\frac{9}{100}$",
+      "$\\frac{1}{10}$"
+    ],
+    "answer": 3,
+    "explanation": "From $1^2$ to $10^2$ there are 10 squares, so Step 2 is wrong and $P = \\frac{10}{100} = \\frac{1}{10}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A disease affects 1% of a population. A test is positive for 90% of those who have it and for 5% of those who do not. A student finds the probability that a person who tests positive has the disease. Step 1: $P(+ \\mid D)P(D) = 0.9 \\times 0.01 = 0.009$. Step 2: $P(+ \\mid D')P(D') = 0.05 \\times 0.01 = 0.0005$. Step 3: $P(+) = 0.009 + 0.0005 = 0.0095$. Step 4: $P(D \\mid +) = \\frac{0.009}{0.0095} = \\frac{18}{19}$. Which step is wrong?",
+    "options": [
+      "Step 2",
+      "Step 3",
+      "Step 4",
+      "Step 1"
+    ],
+    "answer": 0,
+    "explanation": "Step 2 should use $P(D') = 0.99$: $0.05 \\times 0.99 = 0.0495$. Then $P(+) = 0.0585$ and $P(D \\mid +) = \\frac{2}{13}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A fair die is rolled 4 times. A student finds the probability of at least one six. Step 1: On one roll, $P(\\text{six}) = \\frac{1}{6}$. Step 2: The rolls are independent. Step 3: $P(\\text{at least one six}) = 4 \\times \\frac{1}{6} = \\frac{2}{3}$. Exactly one step is wrong. What is the correct probability?",
+    "options": [
+      "$\\frac{2}{3}$",
+      "$\\frac{1}{1296}$",
+      "$\\frac{671}{1296}$",
+      "$\\frac{625}{1296}$"
+    ],
+    "answer": 2,
+    "explanation": "Sixes on different rolls are not exclusive, so Step 3 is wrong. $P = 1 - \\left(\\frac{5}{6}\\right)^4 = 1 - \\frac{625}{1296} = \\frac{671}{1296}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Events $A$ and $B$ have $P(A) = 0.5$, $P(B) = 0.6$ and $P(A \\cup B) = 0.8$. A student writes: Step 1: $P(A \\cap B) = 0.5 + 0.6 - 0.8 = 0.3$. Step 2: $P(A)P(B) = 0.5 \\times 0.6 = 0.3$. Step 3: As these are equal, $A$ and $B$ are independent. Step 4: Hence $P(A \\mid B) = P(B) = 0.6$. Which step is wrong?",
+    "options": [
+      "Step 2",
+      "Step 4",
+      "Step 1",
+      "Step 3"
+    ],
+    "answer": 1,
+    "explanation": "For independent events $P(A \\mid B) = P(A) = 0.5$, which also equals $\\frac{0.3}{0.6}$. Step 4 is wrong."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A fair die is rolled 30 times and $X$ is the number of sixes. A student finds $\\operatorname{Var}(X)$. Step 1: $X \\sim B\\left(30, \\frac{1}{6}\\right)$. Step 2: $E(X) = np = 5$. Step 3: $\\operatorname{Var}(X) = np^2 = 30 \\times \\frac{1}{36} = \\frac{5}{6}$. Exactly one step is wrong. What is the correct variance?",
+    "options": [
+      "$\\frac{5}{6}$",
+      "$5$",
+      "$\\frac{25}{36}$",
+      "$\\frac{25}{6}$"
+    ],
+    "answer": 3,
+    "explanation": "The binomial variance is $npq = 30 \\cdot \\frac{1}{6} \\cdot \\frac{5}{6} = \\frac{25}{6}$; Step 3 uses the wrong formula."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Independent events have $P(A) = \\frac{1}{2}$, $P(B) = \\frac{1}{3}$, $P(C) = \\frac{1}{4}$. A student finds the probability that exactly one of them occurs. Step 1: $P(\\text{only } A) = \\frac{1}{2} \\cdot \\frac{2}{3} \\cdot \\frac{3}{4} = \\frac{1}{4}$. Step 2: $P(\\text{only } B) = \\frac{1}{3} \\cdot \\frac{3}{4} = \\frac{1}{4}$. Step 3: $P(\\text{only } C) = \\frac{1}{2} \\cdot \\frac{2}{3} \\cdot \\frac{1}{4} = \\frac{1}{12}$. Step 4: Total $= \\frac{1}{4} + \\frac{1}{4} + \\frac{1}{12} = \\frac{7}{12}$. Exactly one step is wrong. What is the correct probability?",
+    "options": [
+      "$\\frac{7}{12}$",
+      "$\\frac{11}{24}$",
+      "$\\frac{1}{4}$",
+      "$\\frac{13}{24}$"
+    ],
+    "answer": 1,
+    "explanation": "Step 2 leaves out $P(A') = \\frac{1}{2}$: $P(\\text{only } B) = \\frac{1}{2}\\cdot\\frac{1}{3}\\cdot\\frac{3}{4} = \\frac{1}{8}$. Total $= \\frac{6 + 3 + 2}{24} = \\frac{11}{24}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "An urn has 4 red and 6 green balls. Three balls are drawn with replacement. A student writes: Step 1: $p = P(\\text{red}) = 0.4$ and $q = 0.6$. Step 2: $P(\\text{exactly one red}) = (0.4)(0.6)^2$. Step 3: So $P(\\text{exactly one red}) = 0.4 \\times 0.36 = 0.144$. Step 4: $P(\\text{at least one red}) = 1 - 0.6^3 = 0.784$. Which step is wrong?",
+    "options": [
+      "Step 2",
+      "Step 1",
+      "Step 3",
+      "Step 4"
+    ],
+    "answer": 0,
+    "explanation": "The red ball can come on any of the 3 draws, so Step 2 needs the factor ${}^3C_1$: $3(0.4)(0.6)^2 = 0.432$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A coin is tossed and a die is rolled. A student finds the probability of a head together with an even number. Step 1: $P(\\text{head}) = \\frac{1}{2}$. Step 2: $P(\\text{even}) = \\frac{1}{2}$. Step 3: $P(\\text{head and even}) = \\frac{1}{2} + \\frac{1}{2} = 1$. Exactly one step is wrong. What is the correct probability?",
+    "options": [
+      "$\\frac{1}{4}$",
+      "$1$",
+      "$\\frac{1}{2}$",
+      "$\\frac{3}{4}$"
+    ],
+    "answer": 0,
+    "explanation": "The two results are independent, so their joint probability is a product: $\\frac{1}{2} \\times \\frac{1}{2} = \\frac{1}{4}$. Step 3 adds instead."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A point is chosen at random inside a square of side 2. A student finds the probability that it lies more than 1 unit from the centre. Step 1: The area of the square is $4$. Step 2: The points within 1 unit of the centre form a circle of area $2\\pi$. Step 3: $P(\\text{within 1 unit}) = \\frac{2\\pi}{4} = \\frac{\\pi}{2}$. Step 4: $P(\\text{more than 1 unit}) = 1 - \\frac{\\pi}{2}$. Which step is wrong?",
+    "options": [
+      "Step 1",
+      "Step 2",
+      "Step 3",
+      "Step 4"
+    ],
+    "answer": 1,
+    "explanation": "A circle of radius 1 has area $\\pi r^2 = \\pi$, not $2\\pi$. The answer is $1 - \\frac{\\pi}{4}$, so Step 2 is wrong."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two fair dice are thrown. A student finds the probability of a doublet given that the sum is even. Step 1: Of the 36 outcomes, 18 have an even sum. Step 2: There are 6 doublets. Step 3: Every doublet has an even sum. Step 4: Required probability $= \\frac{6}{36} = \\frac{1}{6}$. Exactly one step is wrong. What is the correct probability?",
+    "options": [
+      "$\\frac{1}{2}$",
+      "$\\frac{1}{18}$",
+      "$\\frac{1}{3}$",
+      "$\\frac{1}{6}$"
+    ],
+    "answer": 2,
+    "explanation": "Given an even sum, the sample space shrinks to 18 outcomes, so Step 4 should be $\\frac{6}{18} = \\frac{1}{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A family has three children, each equally likely to be a boy or a girl. A student finds the probability of at least one girl. Step 1: The sample space is 0, 1, 2 or 3 girls, four equally likely cases. Step 2: No girl happens in just one of these cases. Step 3: So $P(\\text{no girl}) = \\frac{1}{4}$. Step 4: $P(\\text{at least one girl}) = \\frac{3}{4}$. Which step is wrong?",
+    "options": [
+      "Step 4",
+      "Step 1",
+      "Step 3",
+      "Step 2"
+    ],
+    "answer": 1,
+    "explanation": "The numbers of girls are not equally likely; the 8 sequences BBB, BBG, ... are. $P(\\text{no girl}) = \\frac{1}{8}$, so the answer is $\\frac{7}{8}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A lot of 10 items has 3 defective. Two items are picked at random. A student finds the probability that at least one is defective. Step 1: Total ways $= {}^{10}C_2 = 45$. Step 2: Ways with no defective $= {}^7C_2 = 42$. Step 3: $P(\\text{none defective}) = \\frac{42}{45} = \\frac{14}{15}$. Step 4: $P(\\text{at least one}) = 1 - \\frac{14}{15} = \\frac{1}{15}$. Exactly one step is wrong. What is the correct probability?",
+    "options": [
+      "$\\frac{1}{15}$",
+      "$\\frac{2}{3}$",
+      "$\\frac{7}{15}$",
+      "$\\frac{8}{15}$"
+    ],
+    "answer": 3,
+    "explanation": "${}^7C_2 = 21$, not 42, so Step 2 is wrong. $P(\\text{none}) = \\frac{21}{45} = \\frac{7}{15}$ and the answer is $\\frac{8}{15}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Machine A makes 60% of a factory's output with 2% defective; machine B makes 40% with 3% defective. A defective item is found. A student finds the probability that A made it. Step 1: $P(A)P(D \\mid A) = 0.6 \\times 0.02 = 0.012$. Step 2: $P(B)P(D \\mid B) = 0.4 \\times 0.03 = 0.012$. Step 3: $P(D) = \\frac{0.02 + 0.03}{2} = 0.025$. Step 4: $P(A \\mid D) = \\frac{0.012}{0.025} = 0.48$. Which step is wrong?",
+    "options": [
+      "Step 4",
+      "Step 1",
+      "Step 2",
+      "Step 3"
+    ],
+    "answer": 3,
+    "explanation": "By total probability $P(D) = 0.012 + 0.012 = 0.024$, not a plain average, so $P(A \\mid D) = \\frac{0.012}{0.024} = 0.5$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Given $P(A) = 0.7$, $P(B) = 0.4$ and $P(A \\cup B) = 0.82$, a student finds $P(B \\mid A')$. Step 1: $P(A \\cap B) = 0.7 + 0.4 - 0.82 = 0.28$. Step 2: $P(A' \\cap B) = 0.4 - 0.28 = 0.12$. Step 3: $P(A') = 0.3$. Step 4: $P(B \\mid A') = \\frac{0.12}{0.4} = 0.3$. Exactly one step is wrong. What is the correct value of $P(B \\mid A')$?",
+    "options": [
+      "$0.12$",
+      "$0.4$",
+      "$0.3$",
+      "$0.28$"
+    ],
+    "answer": 1,
+    "explanation": "Step 4 divides by $P(B)$; the condition is $A'$, so $P(B \\mid A') = \\frac{0.12}{0.3} = 0.4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Six people sit in a row at random. A student finds the probability that two particular people sit together. Step 1: Total arrangements $= 6! = 720$. Step 2: Treating the pair as one unit gives 5 units, arranged in $4! = 24$ ways. Step 3: The pair can swap places, giving $2 \\times 24 = 48$ ways. Step 4: $P = \\frac{48}{720} = \\frac{1}{15}$. Which step is wrong?",
+    "options": [
+      "Step 2",
+      "Step 1",
+      "Step 3",
+      "Step 4"
+    ],
+    "answer": 0,
+    "explanation": "Five units can be arranged in $5! = 120$ ways, so there are 240 favourable ways and $P = \\frac{240}{720} = \\frac{1}{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Six people sit at random around a round table. A student finds the probability that two particular people sit next to each other. Step 1: Total arrangements $= 6! = 720$. Step 2: With the pair as one unit there are 5 units around the table: $4! = 24$ ways. Step 3: The pair can swap, giving $48$ ways. Step 4: $P = \\frac{48}{720} = \\frac{1}{15}$. Exactly one step is wrong. What is the correct probability?",
+    "options": [
+      "$\\frac{1}{5}$",
+      "$\\frac{1}{3}$",
+      "$\\frac{1}{15}$",
+      "$\\frac{2}{5}$"
+    ],
+    "answer": 3,
+    "explanation": "Around a round table 6 people can sit in $(6 - 1)! = 120$ ways, so Step 1 is wrong and $P = \\frac{48}{120} = \\frac{2}{5}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A player pays Rs. 10 to roll a fair die once and gets Rs. 30 back if it shows a six, nothing otherwise. A student finds the expected net gain. Step 1: $P(\\text{six}) = \\frac{1}{6}$. Step 2: Expected amount received $= 30 \\times \\frac{5}{6} = 25$. Step 3: Expected net gain $= 25 - 10 = 15$. Step 4: So on average the player gains Rs. 15 a game. Which step is wrong?",
+    "options": [
+      "Step 4",
+      "Step 2",
+      "Step 3",
+      "Step 1"
+    ],
+    "answer": 1,
+    "explanation": "The Rs. 30 is paid only on a six: expected receipt $= 30 \\times \\frac{1}{6} = 5$, so the net gain is $5 - 10 = -5$, a loss of Rs. 5."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "$X$ takes the values $1, 2, 3$ with probabilities $0.2, 0.5, 0.3$. A student finds $\\operatorname{Var}(X)$. Step 1: $E(X) = 0.2 + 1.0 + 0.9 = 2.1$. Step 2: $E(X^2) = 0.2 + 2.0 + 2.7 = 4.9$. Step 3: $\\operatorname{Var}(X) = 4.9 - 2.1 = 2.8$. Exactly one step is wrong. What is the correct variance?",
+    "options": [
+      "$4.41$",
+      "$2.8$",
+      "$0.7$",
+      "$0.49$"
+    ],
+    "answer": 3,
+    "explanation": "Step 3 must subtract the square of the mean: $4.9 - 2.1^2 = 4.9 - 4.41 = 0.49$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A card is drawn from a pack of 52. A student finds the probability that it is a face card. Step 1: The face cards are the ace, jack, queen and king. Step 2: So each suit has 4 face cards. Step 3: The pack has $4 \\times 4 = 16$ face cards. Step 4: $P = \\frac{16}{52} = \\frac{4}{13}$. Which step is wrong?",
+    "options": [
+      "Step 3",
+      "Step 2",
+      "Step 1",
+      "Step 4"
+    ],
+    "answer": 2,
+    "explanation": "The face cards are only the jack, queen and king, 12 in all, so Step 1 is wrong and $P = \\frac{12}{52} = \\frac{3}{13}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Four students are chosen at random from 6 boys and 4 girls. A student finds the probability that at least 2 girls are chosen. Step 1: Total ways $= {}^{10}C_4 = 210$. Step 2: Exactly 2 girls: ${}^4C_2 \\cdot {}^6C_2 = 6 + 15 = 21$. Step 3: Exactly 3 girls: ${}^4C_3 \\cdot {}^6C_1 = 24$; exactly 4 girls: $1$. Step 4: $P = \\frac{21 + 24 + 1}{210} = \\frac{23}{105}$. Exactly one step is wrong. What is the correct probability?",
+    "options": [
+      "$\\frac{9}{14}$",
+      "$\\frac{23}{105}$",
+      "$\\frac{19}{42}$",
+      "$\\frac{23}{42}$"
+    ],
+    "answer": 3,
+    "explanation": "Step 2 must multiply: $6 \\times 15 = 90$. Then $P = \\frac{90 + 24 + 1}{210} = \\frac{115}{210} = \\frac{23}{42}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A fair die is rolled. A student finds the probability that the number is greater than 3, given that it is odd. Step 1: $P(\\text{odd}) = \\frac{1}{2}$. Step 2: The odd numbers greater than 3 are 3 and 5. Step 3: So $P(\\text{odd and greater than } 3) = \\frac{2}{6}$. Step 4: Required probability $= \\frac{1/3}{1/2} = \\frac{2}{3}$. Which step is wrong?",
+    "options": [
+      "Step 3",
+      "Step 1",
+      "Step 4",
+      "Step 2"
+    ],
+    "answer": 3,
+    "explanation": "3 is not greater than 3; only 5 qualifies. Then the probability is $\\frac{1/6}{1/2} = \\frac{1}{3}$, so Step 2 is wrong."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "$A$ and $B$ are independent with $P(A) = 0.3$ and $P(B) = 0.6$. A student finds $P(A' \\cup B')$. Step 1: $P(A \\cap B) = 0.3 \\times 0.6 = 0.18$. Step 2: By De Morgan's law, $A' \\cup B' = (A \\cup B)'$. Step 3: $P(A \\cup B) = 0.3 + 0.6 - 0.18 = 0.72$, so $P(A' \\cup B') = 0.28$. Exactly one step is wrong. What is the correct value of $P(A' \\cup B')$?",
+    "options": [
+      "$0.18$",
+      "$0.72$",
+      "$0.82$",
+      "$0.28$"
+    ],
+    "answer": 2,
+    "explanation": "De Morgan's law gives $A' \\cup B' = (A \\cap B)'$, so Step 2 is wrong and $P = 1 - 0.18 = 0.82$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A fair coin is tossed $n$ times. A student finds the least $n$ for which the probability of at least one head is at least $0.9$. Step 1: $P(\\text{at least one head}) = 1 - \\left(\\frac{1}{2}\\right)^n$. Step 2: We need $1 - \\left(\\frac{1}{2}\\right)^n \\ge 0.9$. Step 3: So $\\left(\\frac{1}{2}\\right)^n \\le 0.1$, that is $2^n \\ge 10$. Step 4: The least such $n$ is $3$. Which step is wrong?",
+    "options": [
+      "Step 2",
+      "Step 3",
+      "Step 1",
+      "Step 4"
+    ],
+    "answer": 3,
+    "explanation": "$2^3 = 8 < 10$ while $2^4 = 16 \\ge 10$, so the least $n$ is 4; Step 4 is wrong."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Two fair dice are thrown. A student finds the probability that the product of the numbers is even. Step 1: The product is even only when both numbers are even. Step 2: $P(\\text{both even}) = \\frac{1}{2} \\times \\frac{1}{2}$. Step 3: So $P(\\text{product even}) = \\frac{1}{4}$. Exactly one step is wrong. What is the correct probability?",
+    "options": [
+      "$\\frac{1}{4}$",
+      "$\\frac{3}{4}$",
+      "$\\frac{2}{3}$",
+      "$\\frac{1}{2}$"
+    ],
+    "answer": 1,
+    "explanation": "The product is odd only when both numbers are odd, so Step 1 is wrong. $P(\\text{even}) = 1 - \\frac{1}{4} = \\frac{3}{4}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "$X$ is the number of heads when three fair coins are tossed. A student finds $\\operatorname{Var}(X)$. Step 1: $P(X = 0), P(X = 1), P(X = 2), P(X = 3)$ are $\\frac{1}{8}, \\frac{3}{8}, \\frac{3}{8}, \\frac{1}{8}$. Step 2: $E(X) = \\frac{0 + 3 + 6 + 3}{8} = \\frac{3}{2}$. Step 3: $E(X^2) = [E(X)]^2 = \\frac{9}{4}$. Step 4: $\\operatorname{Var}(X) = E(X^2) - [E(X)]^2 = 0$. Which step is wrong?",
+    "options": [
+      "Step 4",
+      "Step 3",
+      "Step 2",
+      "Step 1"
+    ],
+    "answer": 1,
+    "explanation": "$E(X^2)$ must be found from the table: $\\frac{0 + 3 + 12 + 9}{8} = 3$. Then $\\operatorname{Var}(X) = 3 - \\frac{9}{4} = \\frac{3}{4}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A student finds the median of $6, 2, 9, 4, 11, 7$. Step 1: In ascending order: $2, 4, 6, 7, 9, 11$. Step 2: There are $n = 6$ values, an even number. Step 3: The median is the mean of the 3rd and 4th values. Step 4: Median $= \\frac{6 + 9}{2} = 7.5$. Which step is wrong?",
+    "options": [
+      "Step 1",
+      "Step 2",
+      "Step 3",
+      "Step 4"
+    ],
+    "answer": 3,
+    "explanation": "The 4th value is 7, not 9, so the median is $\\frac{6 + 7}{2} = 6.5$ and Step 4 is wrong."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Class A has 20 students with mean mark 50 and class B has 30 students with mean mark 60. A student finds the combined mean. Step 1: Total of class A $= 20 \\times 50 = 1000$. Step 2: Total of class B $= 30 \\times 60 = 1800$. Step 3: Combined mean $= \\frac{50 + 60}{2} = 55$. Exactly one step is wrong. What is the correct combined mean?",
+    "options": [
+      "$54$",
+      "$56$",
+      "$55$",
+      "$57$"
+    ],
+    "answer": 1,
+    "explanation": "Step 3 ignores the class sizes. Combined mean $= \\frac{1000 + 1800}{50} = 56$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student finds the standard deviation of $2, 4, 6, 8, 10$. Step 1: The mean is $6$. Step 2: The squared deviations are $16, 4, 0, 4, 16$. Step 3: Variance $= \\frac{40}{5} = 8$. Step 4: Standard deviation $= \\frac{8}{2} = 4$. Which step is wrong?",
+    "options": [
+      "Step 4",
+      "Step 2",
+      "Step 3",
+      "Step 1"
+    ],
+    "answer": 0,
+    "explanation": "The standard deviation is the square root of the variance, $\\sqrt{8} = 2\\sqrt{2}$, not half of it."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A data set has mean 40 and standard deviation 6. A student finds the coefficient of variation. Step 1: $\\text{CV} = \\frac{\\sigma}{\\bar{x}} \\times 100\\%$. Step 2: Here $\\sigma = 6$ and $\\bar{x} = 40$. Step 3: $\\text{CV} = \\frac{40}{6} \\times 100\\% \\approx 666.7\\%$. Exactly one step is wrong. What is the correct coefficient of variation?",
+    "options": [
+      "$24\\%$",
+      "$666.7\\%$",
+      "$6.67\\%$",
+      "$15\\%$"
+    ],
+    "answer": 3,
+    "explanation": "Step 3 inverts the ratio: $\\text{CV} = \\frac{6}{40} \\times 100\\% = 15\\%$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For 5 values, $\\sum x = 30$ and $\\sum x^2 = 200$. A student finds the coefficient of variation. Step 1: Mean $= \\frac{30}{5} = 6$. Step 2: $\\frac{\\sum x^2}{n} = 40$. Step 3: Variance $= 40 - 6^2 = 4$. Step 4: $\\text{CV} = \\frac{4}{6} \\times 100\\% \\approx 66.7\\%$. Which step is wrong?",
+    "options": [
+      "Step 4",
+      "Step 1",
+      "Step 2",
+      "Step 3"
+    ],
+    "answer": 0,
+    "explanation": "CV uses the standard deviation, $\\sqrt{4} = 2$: $\\text{CV} = \\frac{2}{6} \\times 100\\% \\approx 33.3\\%$. Step 4 uses the variance."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Values $10, 20, 30, 40$ have frequencies $3, 5, 8, 4$. A student finds the mean. Step 1: $\\sum f = 20$. Step 2: $\\sum fx = 30 + 100 + 240 + 160 = 530$. Step 3: Mean $= \\frac{530}{4} = 132.5$. Exactly one step is wrong. What is the correct mean?",
+    "options": [
+      "$27.5$",
+      "$26.5$",
+      "$25$",
+      "$132.5$"
+    ],
+    "answer": 1,
+    "explanation": "Step 3 divides by the number of values listed instead of the total frequency: $\\frac{530}{20} = 26.5$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Values $1, 2, 3, 4, 5$ have frequencies $4, 6, 9, 5, 2$. A student finds the median. Step 1: $N = 26$. Step 2: Cumulative frequencies: $4, 10, 19, 24, 26$. Step 3: The median is the mean of the 13th and 14th values. Step 4: Both the 13th and 14th values are 2, so the median is 2. Which step is wrong?",
+    "options": [
+      "Step 4",
+      "Step 2",
+      "Step 3",
+      "Step 1"
+    ],
+    "answer": 0,
+    "explanation": "The cumulative frequency passes 10 at the value 3 (items 11 to 19), so the 13th and 14th values are 3 and the median is 3."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In a grouped table the modal class is 20-30, with frequency 14; the class before has 8 and the class after has 10. A student finds the mode. Step 1: $\\Delta_1 = 14 - 8 = 6$. Step 2: $\\Delta_2 = 14 - 10 = 4$. Step 3: Mode $= 20 + \\frac{\\Delta_2}{\\Delta_1 + \\Delta_2} \\times 10 = 20 + \\frac{4}{10} \\times 10 = 24$. Exactly one step is wrong. What is the correct mode?",
+    "options": [
+      "$26$",
+      "$28$",
+      "$25$",
+      "$24$"
+    ],
+    "answer": 0,
+    "explanation": "The formula has $\\Delta_1$ on top: mode $= 20 + \\frac{6}{6 + 4} \\times 10 = 26$. Step 3 swaps them."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Classes $0$-$10$, $10$-$20$, $20$-$30$, $30$-$40$, $40$-$50$ have frequencies $5, 8, 12, 10, 5$. A student finds the median. Step 1: $N = 40$, so $\\frac{N}{2} = 20$. Step 2: Cumulative frequencies are $5, 13, 25, 35, 40$, so the median class is $20$-$30$. Step 3: For that class $L = 20$, $cf = 13$, $f = 12$, $h = 10$. Step 4: Median $= L + \\frac{N/2 - cf}{h} \\times f = 20 + \\frac{7}{10} \\times 12 = 28.4$. Which step is wrong?",
+    "options": [
+      "Step 3",
+      "Step 2",
+      "Step 4",
+      "Step 1"
+    ],
+    "answer": 2,
+    "explanation": "The formula is $L + \\frac{N/2 - cf}{f} \\times h = 20 + \\frac{7}{12} \\times 10 \\approx 25.83$; Step 4 swaps $f$ and $h$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A variable $x$ has mean 15 and standard deviation 4, and $y = 3x - 5$. A student finds the standard deviation of $y$. Step 1: Mean of $y = 3(15) - 5 = 40$. Step 2: SD of $y = 3(4) - 5 = 7$. Exactly one step is wrong. What is the correct standard deviation of $y$?",
+    "options": [
+      "$36$",
+      "$7$",
+      "$4$",
+      "$12$"
+    ],
+    "answer": 3,
+    "explanation": "Shifting by a constant does not change spread, so Step 2 is wrong: SD of $y = |3| \\times 4 = 12$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Ten numbers have mean 20 and variance 9. Each number is increased by 5. A student writes: Step 1: The new mean is $25$. Step 2: Each deviation from the mean is unchanged. Step 3: The new variance is $9 + 5 = 14$. Step 4: The new standard deviation is $\\sqrt{14}$. Which step is wrong?",
+    "options": [
+      "Step 1",
+      "Step 3",
+      "Step 4",
+      "Step 2"
+    ],
+    "answer": 1,
+    "explanation": "Since the deviations are unchanged, the variance stays 9 and the standard deviation 3; Step 3 is wrong."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The mean of 25 observations is 40. Later it is found that 52 was wrongly copied as 27. A student corrects the mean. Step 1: Total as recorded $= 25 \\times 40 = 1000$. Step 2: Correct total $= 1000 + 27 - 52 = 975$. Step 3: Correct mean $= \\frac{975}{25} = 39$. Exactly one step is wrong. What is the correct mean?",
+    "options": [
+      "$41$",
+      "$41.5$",
+      "$40.5$",
+      "$39$"
+    ],
+    "answer": 0,
+    "explanation": "The wrong value must be removed and the right one added: $1000 - 27 + 52 = 1025$, so the mean is $\\frac{1025}{25} = 41$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Ten observations have mean 12 and variance 4. One value, 18, was misread as 8. A student finds the corrected variance. Step 1: $\\sum x = 120$ and $\\sum x^2 = 10(4 + 144) = 1480$. Step 2: Corrected $\\sum x = 120 - 8 + 18 = 130$. Step 3: Corrected $\\sum x^2 = 1480 - 64 + 324 = 1740$. Step 4: Corrected variance $= \\frac{1740}{10} - 12^2 = 30$. Exactly one step is wrong. What is the correct corrected variance?",
+    "options": [
+      "$6$",
+      "$5$",
+      "$30$",
+      "$4$"
+    ],
+    "answer": 1,
+    "explanation": "Step 4 uses the old mean. The new mean is 13, so the variance is $174 - 169 = 5$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A student finds the mean deviation about the mean of $3, 5, 7, 9, 11$. Step 1: The mean is $7$. Step 2: The deviations from the mean are $-4, -2, 0, 2, 4$. Step 3: Mean deviation $= \\frac{-4 - 2 + 0 + 2 + 4}{5} = 0$. Exactly one step is wrong. What is the correct mean deviation?",
+    "options": [
+      "$0$",
+      "$2.4$",
+      "$2.8$",
+      "$4$"
+    ],
+    "answer": 1,
+    "explanation": "Mean deviation uses absolute deviations: $\\frac{4 + 2 + 0 + 2 + 4}{5} = 2.4$. Step 3 drops the absolute values."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For a distribution $Q_1 = 18$ and $Q_3 = 34$. A student writes: Step 1: Interquartile range $= 34 - 18 = 16$. Step 2: Quartile deviation $= \\frac{16}{2} = 8$. Step 3: Coefficient of QD $= \\frac{Q_3 - Q_1}{Q_3 + Q_1}$. Step 4: Coefficient of QD $= \\frac{16}{34} = \\frac{8}{17}$. Which step is wrong?",
+    "options": [
+      "Step 3",
+      "Step 1",
+      "Step 4",
+      "Step 2"
+    ],
+    "answer": 2,
+    "explanation": "The denominator is $Q_3 + Q_1 = 52$, so the coefficient is $\\frac{16}{52} = \\frac{4}{13}$; Step 4 is wrong."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student finds the quartile deviation of $4, 7, 9, 12, 15, 18, 21$. Step 1: The data are in order and $n = 7$. Step 2: $Q_1$ is the $\\frac{n+1}{4} = 2$nd value, $7$. Step 3: $Q_3$ is the $\\frac{3(n+1)}{4} = 6$th value, $15$. Step 4: QD $= \\frac{15 - 7}{2} = 4$. Exactly one step is wrong. What is the correct quartile deviation?",
+    "options": [
+      "$5.5$",
+      "$4$",
+      "$7$",
+      "$11$"
+    ],
+    "answer": 0,
+    "explanation": "The 6th value is 18, not 15, so Step 3 is wrong and QD $= \\frac{18 - 7}{2} = 5.5$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For 5 pairs, $\\sum x = 15$, $\\sum y = 25$, $\\sum xy = 84$, $\\sum x^2 = 55$, $\\sum y^2 = 135$. A student finds Karl Pearson's $r$. Step 1: $S_{xy} = 84 - \\frac{15 \\times 25}{5} = 9$. Step 2: $S_{xx} = 55 - \\frac{15^2}{5} = 10$. Step 3: $S_{yy} = 135 - \\frac{25^2}{5} = 10$. Step 4: $r = \\frac{S_{xy}}{S_{xx} S_{yy}} = \\frac{9}{100} = 0.09$. Which step is wrong?",
+    "options": [
+      "Step 1",
+      "Step 4",
+      "Step 2",
+      "Step 3"
+    ],
+    "answer": 1,
+    "explanation": "$r = \\frac{S_{xy}}{\\sqrt{S_{xx} S_{yy}}} = \\frac{9}{\\sqrt{100}} = 0.9$; Step 4 leaves out the square root."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For 6 pairs, $\\sum x = 18$, $\\sum y = 24$, $\\sum xy = 86$, $\\sum x^2 = 64$. A student finds the regression coefficient $b_{yx}$. Step 1: $S_{xy} = 86 - \\frac{18 \\times 24}{6} = 14$. Step 2: $S_{xx} = 64 - \\frac{18^2}{6} = 10$. Step 3: $b_{yx} = \\frac{S_{xx}}{S_{xy}} = \\frac{10}{14} = \\frac{5}{7}$. Exactly one step is wrong. What is the correct value of $b_{yx}$?",
+    "options": [
+      "$\\frac{5}{7}$",
+      "$0.14$",
+      "$2.4$",
+      "$1.4$"
+    ],
+    "answer": 3,
+    "explanation": "Step 3 inverts the ratio: $b_{yx} = \\frac{S_{xy}}{S_{xx}} = \\frac{14}{10} = 1.4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For a set of data $\\bar{x} = 4$, $\\bar{y} = 10$ and $b_{yx} = 1.5$. A student estimates $y$ when $x = 6$. Step 1: The regression line of $y$ on $x$ passes through $(4, 10)$. Step 2: Its equation is $y - 10 = 1.5(x - 4)$. Step 3: So $y = 1.5x + 16$. Step 4: At $x = 6$, $y = 9 + 16 = 25$. Which step is wrong?",
+    "options": [
+      "Step 4",
+      "Step 1",
+      "Step 2",
+      "Step 3"
+    ],
+    "answer": 3,
+    "explanation": "Expanding, $y = 1.5x - 6 + 10 = 1.5x + 4$, so at $x = 6$, $y = 13$. Step 3 is wrong."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The regression coefficients are $b_{yx} = 0.8$ and $b_{xy} = 0.45$. A student finds the correlation coefficient. Step 1: $r = b_{yx} \\times b_{xy} = 0.36$. Step 2: Both coefficients are positive, so $r$ is positive. Exactly one step is wrong. What is the correct value of $r$?",
+    "options": [
+      "$0.625$",
+      "$-0.6$",
+      "$0.36$",
+      "$0.6$"
+    ],
+    "answer": 3,
+    "explanation": "The product of the regression coefficients is $r^2$, so $r^2 = 0.36$ and, taking the positive sign, $r = 0.6$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The two regression lines of a data set are $2x + 3y = 26$ and $3x + 2y = 24$. A student finds the means. Step 1: Both lines pass through $(\\bar{x}, \\bar{y})$. Step 2: Multiplying the first by 2 and the second by 3: $4x + 6y = 52$ and $9x + 6y = 48$. Step 3: Subtracting, $5x = -4$, so $\\bar{x} = -0.8$. Step 4: Then $\\bar{y} = \\frac{26 + 1.6}{3} = 9.2$. Which step is wrong?",
+    "options": [
+      "Step 4",
+      "Step 1",
+      "Step 3",
+      "Step 2"
+    ],
+    "answer": 3,
+    "explanation": "$3 \\times 24 = 72$, so the second equation is $9x + 6y = 72$. This gives $\\bar{x} = 4$ and $\\bar{y} = 6$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The largest value in a data set is 48 and the smallest is 12. A student finds the coefficient of range. Step 1: Range $= 48 - 12 = 36$. Step 2: Coefficient of range $= \\frac{36}{48} = 0.75$. Exactly one step is wrong. What is the correct coefficient of range?",
+    "options": [
+      "$3$",
+      "$0.6$",
+      "$0.75$",
+      "$1.5$"
+    ],
+    "answer": 1,
+    "explanation": "Coefficient of range $= \\frac{L - S}{L + S} = \\frac{36}{60} = 0.6$; Step 2 uses the wrong denominator."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A student finds the mean of the natural numbers $1$ to $20$. Step 1: Their sum is $\\frac{n(n+1)}{2}$. Step 2: Sum $= 20 \\times 21 = 420$. Step 3: Mean $= \\frac{420}{20} = 21$. Step 4: Median $= \\frac{10 + 11}{2} = 10.5$. Which step is wrong?",
+    "options": [
+      "Step 4",
+      "Step 2",
+      "Step 1",
+      "Step 3"
+    ],
+    "answer": 1,
+    "explanation": "Step 2 forgets to halve: the sum is $\\frac{20 \\times 21}{2} = 210$ and the mean is 10.5, equal to the median."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student finds the variance of the natural numbers $1$ to $10$. Step 1: Mean $= 5.5$. Step 2: $\\sum x^2 = (\\sum x)^2 = 55^2 = 3025$. Step 3: Variance $= \\frac{3025}{10} - 5.5^2 = 302.5 - 30.25 = 272.25$. Exactly one step is wrong. What is the correct variance?",
+    "options": [
+      "$2.87$",
+      "$272.25$",
+      "$9.17$",
+      "$8.25$"
+    ],
+    "answer": 3,
+    "explanation": "$\\sum x^2 = \\frac{10 \\cdot 11 \\cdot 21}{6} = 385$, not $(\\sum x)^2$. Variance $= 38.5 - 30.25 = 8.25$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A student finds the geometric mean of $2, 8, 32$. Step 1: GM $= (\\text{product of the values})^{1/n}$. Step 2: Product $= 2 + 8 + 32 = 42$. Step 3: GM $= \\sqrt[3]{42} \\approx 3.48$. Step 4: AM $= 14$, which is larger than the GM. Which step is wrong?",
+    "options": [
+      "Step 3",
+      "Step 2",
+      "Step 1",
+      "Step 4"
+    ],
+    "answer": 1,
+    "explanation": "Step 2 adds the values instead of multiplying: $2 \\times 8 \\times 32 = 512$ and $\\sqrt[3]{512} = 8$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A car goes from P to Q at 60 km/h and returns along the same road at 40 km/h. A student finds the average speed for the round trip. Step 1: Let each way be $d$ km. Step 2: Total time $= \\frac{d}{60} + \\frac{d}{40} = \\frac{d}{24}$ hours. Step 3: Average speed $= \\frac{60 + 40}{2} = 50$ km/h. Exactly one step is wrong. What is the correct average speed?",
+    "options": [
+      "$50$ km/h",
+      "$24$ km/h",
+      "$49$ km/h",
+      "$48$ km/h"
+    ],
+    "answer": 3,
+    "explanation": "Average speed is total distance over total time: $\\frac{2d}{d/24} = 48$ km/h, the harmonic mean of 60 and 40."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Group 1 has 10 values with mean 20 and variance 4; group 2 has 10 values with mean 30 and variance 4. A student finds the combined variance. Step 1: Combined mean $= 25$. Step 2: $d_1 = 20 - 25 = -5$ and $d_2 = 30 - 25 = 5$. Step 3: Combined variance $= \\frac{n_1\\sigma_1^2 + n_2\\sigma_2^2}{n_1 + n_2}$. Step 4: Combined variance $= \\frac{40 + 40}{20} = 4$. Which step is wrong?",
+    "options": [
+      "Step 1",
+      "Step 2",
+      "Step 3",
+      "Step 4"
+    ],
+    "answer": 2,
+    "explanation": "The formula must include the shift of each mean: $\\frac{n_1(\\sigma_1^2 + d_1^2) + n_2(\\sigma_2^2 + d_2^2)}{n_1 + n_2} = \\frac{290 + 290}{20} = 29$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Batsman A scores with mean 50 and SD 10; batsman B with mean 40 and SD 6. A student decides who is more consistent. Step 1: $\\text{CV}_A = \\frac{10}{50} \\times 100\\% = 20\\%$. Step 2: $\\text{CV}_B = \\frac{6}{40} \\times 100\\% = 15\\%$. Step 3: A smaller CV means more consistent scoring. Step 4: So A is more consistent. Which step is wrong?",
+    "options": [
+      "Step 2",
+      "Step 3",
+      "Step 4",
+      "Step 1"
+    ],
+    "answer": 2,
+    "explanation": "B has the smaller CV, 15% against 20%, so B is more consistent; Step 4 contradicts Step 3."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A student scores 80 in Mathematics (weight 3), 70 in Physics (weight 2) and 60 in English (weight 1) and finds the weighted mean. Step 1: $\\sum wx = 240 + 140 + 60 = 440$. Step 2: $\\sum w = 6$. Step 3: Weighted mean $= \\frac{440}{3} \\approx 146.7$. Exactly one step is wrong. What is the correct weighted mean?",
+    "options": [
+      "$75$",
+      "$\\frac{440}{3}$",
+      "$\\frac{220}{3}$",
+      "$70$"
+    ],
+    "answer": 2,
+    "explanation": "Step 3 divides by the number of subjects; it should divide by $\\sum w = 6$: $\\frac{440}{6} = \\frac{220}{3} \\approx 73.3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Classes $0$-$10$, $10$-$20$, $20$-$30$, $30$-$40$ have frequencies $2, 3, 4, 1$. A student finds the mean by step deviation with $A = 25$, $h = 10$. Step 1: Mid-values are $5, 15, 25, 35$. Step 2: $u = \\frac{m - 25}{10}$ gives $-2, -1, 0, 1$. Step 3: $\\sum fu = -4 - 3 + 0 + 1 = -6$. Step 4: Mean $= 25 + \\frac{-6}{10} = 24.4$. Which step is wrong?",
+    "options": [
+      "Step 3",
+      "Step 4",
+      "Step 2",
+      "Step 1"
+    ],
+    "answer": 1,
+    "explanation": "Step 4 leaves out the factor $h$: mean $= 25 + \\frac{-6}{10} \\times 10 = 19$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Classes $0$-$10$, $10$-$20$, $20$-$30$, $30$-$40$ have frequencies $2, 3, 4, 1$. Using $u = \\frac{m - 25}{10}$, a student finds the variance. Step 1: $u = -2, -1, 0, 1$, so $\\sum fu = -6$ and $\\sum fu^2 = 12$. Step 2: Variance of $u = \\frac{12}{10} - (-0.6)^2 = 0.84$. Step 3: Variance of $x = 0.84 \\times 10 = 8.4$. Exactly one step is wrong. What is the correct variance of $x$?",
+    "options": [
+      "$120$",
+      "$0.84$",
+      "$8.4$",
+      "$84$"
+    ],
+    "answer": 3,
+    "explanation": "Scaling by $h$ multiplies the variance by $h^2$: $0.84 \\times 100 = 84$. Step 3 multiplies by $h$ only."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Classes $0$-$10$, $10$-$20$, $20$-$30$, $30$-$40$ have frequencies $4, 6, 10, 5$. A student writes: Step 1: The cumulative frequencies are $4, 10, 20, 25$. Step 2: $\\frac{N}{2} = 12.5$. Step 3: The first cumulative frequency reaching 12.5 is 20, so the median class is $20$-$30$. Step 4: The modal class is $30$-$40$, the last class. Which step is wrong?",
+    "options": [
+      "Step 2",
+      "Step 1",
+      "Step 3",
+      "Step 4"
+    ],
+    "answer": 3,
+    "explanation": "The modal class has the highest frequency, which is 10 for $20$-$30$; Step 4 is wrong."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A moderately skewed distribution has mean 45 and median 42. A student uses the empirical relation to find the mode. Step 1: Mean $-$ Mode $= 3(\\text{Mean} - \\text{Median})$. Step 2: So Mode $= 3\\,\\text{Mean} - 2\\,\\text{Median}$. Step 3: Mode $= 135 - 84 = 51$. Exactly one step is wrong. What is the correct mode?",
+    "options": [
+      "$39$",
+      "$51$",
+      "$36$",
+      "$33$"
+    ],
+    "answer": 2,
+    "explanation": "Rearranging gives Mode $= 3\\,\\text{Median} - 2\\,\\text{Mean} = 126 - 90 = 36$, so Step 2 is wrong."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A distribution has mean 30, mode 27 and standard deviation 6. A student writes: Step 1: Karl Pearson's coefficient is $\\frac{\\text{Mean} - \\text{Mode}}{\\sigma}$. Step 2: It equals $\\frac{30 - 27}{6}$. Step 3: So the coefficient is $0.5$. Step 4: As it is positive, the distribution is negatively skewed. Which step is wrong?",
+    "options": [
+      "Step 3",
+      "Step 1",
+      "Step 4",
+      "Step 2"
+    ],
+    "answer": 2,
+    "explanation": "A positive coefficient (mean above mode) means positive skew, so Step 4 is wrong."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A variable $x$ has mean 12 and variance 9. A student finds the variance of $z = \\frac{x - 12}{3}$. Step 1: Mean of $z = \\frac{12 - 12}{3} = 0$. Step 2: Variance of $z = \\frac{9}{3} = 3$. Exactly one step is wrong. What is the correct variance of $z$?",
+    "options": [
+      "$9$",
+      "$0$",
+      "$1$",
+      "$3$"
+    ],
+    "answer": 2,
+    "explanation": "Dividing by 3 divides the variance by $3^2 = 9$, so the variance of $z$ is $\\frac{9}{9} = 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For values $1, 2, 3, 4$ with frequencies $3, k, 4, 2$ the mean is $2.5$. A student finds $k$. Step 1: $\\sum f = 9 + k$. Step 2: $\\sum fx = 3 + 2k + 12 + 8 = 23 + k$. Step 3: $23 + k = 2.5(9 + k) = 22.5 + 2.5k$. Step 4: $1.5k = 0.5$, so $k = \\frac{1}{3}$. Which step is wrong?",
+    "options": [
+      "Step 2",
+      "Step 4",
+      "Step 3",
+      "Step 1"
+    ],
+    "answer": 0,
+    "explanation": "$\\sum fx = 23 + 2k$, not $23 + k$. Then $23 + 2k = 22.5 + 2.5k$ gives $k = 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The value 30 is added to the data $5, 8, 12, 15, 20$. A student finds the new median. Step 1: The new data have 6 values. Step 2: The median is the $\\frac{6}{2} = 3$rd value. Step 3: So the median is $12$. Exactly one step is wrong. What is the correct new median?",
+    "options": [
+      "$13.5$",
+      "$12$",
+      "$14$",
+      "$15$"
+    ],
+    "answer": 0,
+    "explanation": "With an even count the median is the mean of the 3rd and 4th values: $\\frac{12 + 15}{2} = 13.5$. Step 2 is wrong."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The correlation coefficient between $x$ and $y$ is $0.6$. With $u = 2x + 3$ and $v = -3y + 1$, a student finds $r_{uv}$. Step 1: $r$ is not changed by a change of origin. Step 2: Its size is not changed by a change of scale. Step 3: Its sign flips when the two scale factors have opposite signs. Step 4: So $r_{uv} = 0.6$. Which step is wrong?",
+    "options": [
+      "Step 3",
+      "Step 4",
+      "Step 1",
+      "Step 2"
+    ],
+    "answer": 1,
+    "explanation": "The factors 2 and $-3$ have opposite signs, so by Step 3 $r_{uv} = -0.6$; Step 4 is wrong."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For 5 pairs of ranks the sum of squared rank differences is $\\sum d^2 = 8$. A student finds Spearman's rank correlation. Step 1: $\\rho = 1 - \\frac{6\\sum d^2}{n(n^2 - 1)}$. Step 2: $6\\sum d^2 = 48$. Step 3: $n(n^2 - 1) = 5^2 - 1 = 24$. Step 4: $\\rho = 1 - \\frac{48}{24} = -1$. Exactly one step is wrong. What is the correct value of $\\rho$?",
+    "options": [
+      "$0.6$",
+      "$0.8$",
+      "$-1$",
+      "$0.4$"
+    ],
+    "answer": 0,
+    "explanation": "Step 3 drops the factor $n$: $n(n^2 - 1) = 5 \\times 24 = 120$, so $\\rho = 1 - \\frac{48}{120} = 0.6$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A student finds the mode of $4, 6, 6, 7, 9, 9, 9, 10$. Step 1: Frequencies: 4 once, 6 twice, 7 once, 9 three times, 10 once. Step 2: The mode is the highest frequency, which is $3$. Step 3: The median is $\\frac{7 + 9}{2} = 8$. Step 4: The mean is $\\frac{60}{8} = 7.5$. Which step is wrong?",
+    "options": [
+      "Step 4",
+      "Step 1",
+      "Step 3",
+      "Step 2"
+    ],
+    "answer": 3,
+    "explanation": "The mode is the value that occurs most often, 9, not its frequency 3; Step 2 is wrong."
+  }
+]

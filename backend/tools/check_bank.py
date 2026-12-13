@@ -122,7 +122,8 @@ def main(arguments: list[str]) -> int:
         except (ValueError, UnicodeDecodeError) as error:
             problems.append(f"{file.name}: {error}")
             continue
-        allowed = set.intersection(*(subjects[exam] for exam in exams))
+        named = [exam for exam in file.name.split(".", 1)[0].split("+") if exam in subjects]
+        allowed = set.intersection(*(subjects[exam] for exam in named))
         in_detail = file.resolve() in detailed
         answers: Counter = Counter()
         detail: Counter = Counter()
@@ -147,6 +148,8 @@ def main(arguments: list[str]) -> int:
             if not item["topic"]:
                 problems.append(f"{where}: the topic is missing")
             for exam in exams:
+                if item["subject"] not in subjects[exam]:
+                    continue  # an exam that draws on these files takes only the subjects it lists
                 counts[(exam, item["subject"], item["kind"])] += 1
                 key = (exam, item["subject"], plain(item["text"]))
                 if key in seen:

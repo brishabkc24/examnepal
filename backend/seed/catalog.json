@@ -94,7 +94,7 @@
     {
       "slug": "cee",
       "name": "CEE Medical",
-      "tagline": "Common Entrance Examination for MBBS, BDS, nursing and allied programs",
+      "tagline": "Medical entrance of the Medical Education Commission: MBBS, BDS, B Pharmacy, BSc MLT, BPH, BAMS, BSc MIT, BPT and B Optometry on one question bank",
       "subjects": [
         {
           "slug": "zoology",
@@ -115,12 +115,193 @@
         {
           "slug": "mat",
           "name": "Mental Agility Test"
+        },
+        {
+          "slug": "pharmacy",
+          "name": "Pharmacy"
+        },
+        {
+          "slug": "lab-technology",
+          "name": "Laboratory Technology"
+        },
+        {
+          "slug": "public-health",
+          "name": "Basic Health Knowledge"
+        },
+        {
+          "slug": "ayurveda",
+          "name": "Ayurveda"
+        },
+        {
+          "slug": "radiography",
+          "name": "Radiography and Imaging"
+        },
+        {
+          "slug": "physiotherapy",
+          "name": "Physiotherapy"
+        },
+        {
+          "slug": "ophthalmic-science",
+          "name": "Ophthalmic Science"
+        }
+      ],
+      "posts": [
+        {
+          "slug": "mbbs",
+          "name": "MBBS",
+          "tagline": "Bachelor of Medicine and Surgery. The group one paper.",
+          "subjects": [
+            "zoology",
+            "botany",
+            "chemistry",
+            "physics",
+            "mat"
+          ],
+          "tests": [
+            "cee-mini",
+            "cee-full"
+          ]
+        },
+        {
+          "slug": "bds",
+          "name": "BDS",
+          "tagline": "Bachelor of Dental Surgery. The same group one paper as MBBS.",
+          "subjects": [
+            "zoology",
+            "botany",
+            "chemistry",
+            "physics",
+            "mat"
+          ],
+          "tests": [
+            "bds-mini",
+            "bds-full"
+          ]
+        },
+        {
+          "slug": "bpharm",
+          "name": "B Pharmacy",
+          "tagline": "Bachelor of Pharmacy. The group two paper, with 20 questions on pharmacy.",
+          "subjects": [
+            "zoology",
+            "botany",
+            "chemistry",
+            "physics",
+            "mat",
+            "pharmacy"
+          ],
+          "tests": [
+            "bpharm-mini",
+            "bpharm-full"
+          ]
+        },
+        {
+          "slug": "mlt",
+          "name": "BSc MLT",
+          "tagline": "Medical laboratory technology. The group two paper, with 20 questions on laboratory work.",
+          "subjects": [
+            "zoology",
+            "botany",
+            "chemistry",
+            "physics",
+            "mat",
+            "lab-technology"
+          ],
+          "tests": [
+            "mlt-mini",
+            "mlt-full"
+          ]
+        },
+        {
+          "slug": "bph",
+          "name": "BPH",
+          "tagline": "Bachelor of Public Health. The group three paper, with 20 questions on basic health knowledge.",
+          "subjects": [
+            "zoology",
+            "botany",
+            "chemistry",
+            "physics",
+            "mat",
+            "public-health"
+          ],
+          "tests": [
+            "bph-mini",
+            "bph-full"
+          ]
+        },
+        {
+          "slug": "bams",
+          "name": "BAMS",
+          "tagline": "Ayurvedic medicine and surgery. The group two paper, with 20 questions on Ayurveda.",
+          "subjects": [
+            "zoology",
+            "botany",
+            "chemistry",
+            "physics",
+            "mat",
+            "ayurveda"
+          ],
+          "tests": [
+            "bams-mini",
+            "bams-full"
+          ]
+        },
+        {
+          "slug": "mit",
+          "name": "BSc MIT",
+          "tagline": "Medical imaging technology. The group two paper, with 20 questions on radiography and imaging.",
+          "subjects": [
+            "zoology",
+            "botany",
+            "chemistry",
+            "physics",
+            "mat",
+            "radiography"
+          ],
+          "tests": [
+            "mit-mini",
+            "mit-full"
+          ]
+        },
+        {
+          "slug": "bpt",
+          "name": "BPT",
+          "tagline": "Bachelor of Physiotherapy. The group two paper, with 20 questions on physiotherapy.",
+          "subjects": [
+            "zoology",
+            "botany",
+            "chemistry",
+            "physics",
+            "mat",
+            "physiotherapy"
+          ],
+          "tests": [
+            "bpt-mini",
+            "bpt-full"
+          ]
+        },
+        {
+          "slug": "optom",
+          "name": "B Optometry",
+          "tagline": "Bachelor of Optometry. The group two paper, with 20 questions on ophthalmic science.",
+          "subjects": [
+            "zoology",
+            "botany",
+            "chemistry",
+            "physics",
+            "mat",
+            "ophthalmic-science"
+          ],
+          "tests": [
+            "optom-mini",
+            "optom-full"
+          ]
         }
       ],
       "tests": [
         {
           "slug": "cee-mini",
-          "name": "CEE Mini Mock",
+          "name": "MBBS Mini Mock",
           "description": "A tenth of the real paper: one mark a question, a quarter mark off for a wrong answer.",
           "minutes": 18,
           "negative": 0.25,
@@ -159,8 +340,8 @@
         },
         {
           "slug": "cee-full",
-          "name": "CEE Full Mock",
-          "description": "The real paper in full: 200 questions in three hours, a quarter mark off for a wrong answer.",
+          "name": "MBBS Full Mock",
+          "description": "The group one paper in full: 200 questions in three hours, a quarter mark off for a wrong answer.",
           "minutes": 180,
           "negative": 0.25,
           "sections": [
@@ -186,6 +367,753 @@
               "subject": "physics",
               "label": "Physics",
               "count": 50,
+              "marks": 1
+            },
+            {
+              "subject": "mat",
+              "label": "Mental Agility Test",
+              "count": 20,
+              "marks": 1
+            }
+          ]
+        },
+        {
+          "slug": "bds-mini",
+          "name": "BDS Mini Mock",
+          "description": "A tenth of the real paper: one mark a question, a quarter mark off for a wrong answer.",
+          "minutes": 18,
+          "negative": 0.25,
+          "sections": [
+            {
+              "subject": "zoology",
+              "label": "Zoology",
+              "count": 4,
+              "marks": 1
+            },
+            {
+              "subject": "botany",
+              "label": "Botany",
+              "count": 4,
+              "marks": 1
+            },
+            {
+              "subject": "chemistry",
+              "label": "Chemistry",
+              "count": 5,
+              "marks": 1
+            },
+            {
+              "subject": "physics",
+              "label": "Physics",
+              "count": 5,
+              "marks": 1
+            },
+            {
+              "subject": "mat",
+              "label": "Mental Agility Test",
+              "count": 2,
+              "marks": 1
+            }
+          ]
+        },
+        {
+          "slug": "bds-full",
+          "name": "BDS Full Mock",
+          "description": "The group one paper in full: 200 questions in three hours, a quarter mark off for a wrong answer.",
+          "minutes": 180,
+          "negative": 0.25,
+          "sections": [
+            {
+              "subject": "zoology",
+              "label": "Zoology",
+              "count": 40,
+              "marks": 1
+            },
+            {
+              "subject": "botany",
+              "label": "Botany",
+              "count": 40,
+              "marks": 1
+            },
+            {
+              "subject": "chemistry",
+              "label": "Chemistry",
+              "count": 50,
+              "marks": 1
+            },
+            {
+              "subject": "physics",
+              "label": "Physics",
+              "count": 50,
+              "marks": 1
+            },
+            {
+              "subject": "mat",
+              "label": "Mental Agility Test",
+              "count": 20,
+              "marks": 1
+            }
+          ]
+        },
+        {
+          "slug": "bpharm-mini",
+          "name": "B Pharmacy Mini Mock",
+          "description": "A tenth of the real paper: one mark a question, a quarter mark off for a wrong answer.",
+          "minutes": 18,
+          "negative": 0.25,
+          "sections": [
+            {
+              "subject": "zoology",
+              "label": "Zoology",
+              "count": 4,
+              "marks": 1
+            },
+            {
+              "subject": "botany",
+              "label": "Botany",
+              "count": 4,
+              "marks": 1
+            },
+            {
+              "subject": "chemistry",
+              "label": "Chemistry",
+              "count": 4,
+              "marks": 1
+            },
+            {
+              "subject": "physics",
+              "label": "Physics",
+              "count": 4,
+              "marks": 1
+            },
+            {
+              "subject": "pharmacy",
+              "label": "Pharmacy",
+              "count": 2,
+              "marks": 1
+            },
+            {
+              "subject": "mat",
+              "label": "Mental Agility Test",
+              "count": 2,
+              "marks": 1
+            }
+          ]
+        },
+        {
+          "slug": "bpharm-full",
+          "name": "B Pharmacy Full Mock",
+          "description": "The group two paper in full: 200 questions in three hours, 20 of them on pharmacy, a quarter mark off for a wrong answer.",
+          "minutes": 180,
+          "negative": 0.25,
+          "sections": [
+            {
+              "subject": "zoology",
+              "label": "Zoology",
+              "count": 40,
+              "marks": 1
+            },
+            {
+              "subject": "botany",
+              "label": "Botany",
+              "count": 40,
+              "marks": 1
+            },
+            {
+              "subject": "chemistry",
+              "label": "Chemistry",
+              "count": 40,
+              "marks": 1
+            },
+            {
+              "subject": "physics",
+              "label": "Physics",
+              "count": 40,
+              "marks": 1
+            },
+            {
+              "subject": "pharmacy",
+              "label": "Pharmacy",
+              "count": 20,
+              "marks": 1
+            },
+            {
+              "subject": "mat",
+              "label": "Mental Agility Test",
+              "count": 20,
+              "marks": 1
+            }
+          ]
+        },
+        {
+          "slug": "mlt-mini",
+          "name": "BSc MLT Mini Mock",
+          "description": "A tenth of the real paper: one mark a question, a quarter mark off for a wrong answer.",
+          "minutes": 18,
+          "negative": 0.25,
+          "sections": [
+            {
+              "subject": "zoology",
+              "label": "Zoology",
+              "count": 4,
+              "marks": 1
+            },
+            {
+              "subject": "botany",
+              "label": "Botany",
+              "count": 4,
+              "marks": 1
+            },
+            {
+              "subject": "chemistry",
+              "label": "Chemistry",
+              "count": 4,
+              "marks": 1
+            },
+            {
+              "subject": "physics",
+              "label": "Physics",
+              "count": 4,
+              "marks": 1
+            },
+            {
+              "subject": "lab-technology",
+              "label": "Laboratory Technology",
+              "count": 2,
+              "marks": 1
+            },
+            {
+              "subject": "mat",
+              "label": "Mental Agility Test",
+              "count": 2,
+              "marks": 1
+            }
+          ]
+        },
+        {
+          "slug": "mlt-full",
+          "name": "BSc MLT Full Mock",
+          "description": "The group two paper in full: 200 questions in three hours, 20 of them on laboratory technology, a quarter mark off for a wrong answer.",
+          "minutes": 180,
+          "negative": 0.25,
+          "sections": [
+            {
+              "subject": "zoology",
+              "label": "Zoology",
+              "count": 40,
+              "marks": 1
+            },
+            {
+              "subject": "botany",
+              "label": "Botany",
+              "count": 40,
+              "marks": 1
+            },
+            {
+              "subject": "chemistry",
+              "label": "Chemistry",
+              "count": 40,
+              "marks": 1
+            },
+            {
+              "subject": "physics",
+              "label": "Physics",
+              "count": 40,
+              "marks": 1
+            },
+            {
+              "subject": "lab-technology",
+              "label": "Laboratory Technology",
+              "count": 20,
+              "marks": 1
+            },
+            {
+              "subject": "mat",
+              "label": "Mental Agility Test",
+              "count": 20,
+              "marks": 1
+            }
+          ]
+        },
+        {
+          "slug": "bph-mini",
+          "name": "BPH Mini Mock",
+          "description": "A tenth of the real paper: one mark a question, a quarter mark off for a wrong answer.",
+          "minutes": 18,
+          "negative": 0.25,
+          "sections": [
+            {
+              "subject": "zoology",
+              "label": "Zoology",
+              "count": 4,
+              "marks": 1
+            },
+            {
+              "subject": "botany",
+              "label": "Botany",
+              "count": 4,
+              "marks": 1
+            },
+            {
+              "subject": "chemistry",
+              "label": "Chemistry",
+              "count": 4,
+              "marks": 1
+            },
+            {
+              "subject": "physics",
+              "label": "Physics",
+              "count": 4,
+              "marks": 1
+            },
+            {
+              "subject": "public-health",
+              "label": "Health Knowledge",
+              "count": 2,
+              "marks": 1
+            },
+            {
+              "subject": "mat",
+              "label": "Mental Agility Test",
+              "count": 2,
+              "marks": 1
+            }
+          ]
+        },
+        {
+          "slug": "bph-full",
+          "name": "BPH Full Mock",
+          "description": "The group three paper in full: 200 questions in three hours, 20 of them on basic health knowledge, a quarter mark off for a wrong answer.",
+          "minutes": 180,
+          "negative": 0.25,
+          "sections": [
+            {
+              "subject": "zoology",
+              "label": "Zoology",
+              "count": 40,
+              "marks": 1
+            },
+            {
+              "subject": "botany",
+              "label": "Botany",
+              "count": 40,
+              "marks": 1
+            },
+            {
+              "subject": "chemistry",
+              "label": "Chemistry",
+              "count": 40,
+              "marks": 1
+            },
+            {
+              "subject": "physics",
+              "label": "Physics",
+              "count": 40,
+              "marks": 1
+            },
+            {
+              "subject": "public-health",
+              "label": "Health Knowledge",
+              "count": 5,
+              "marks": 1,
+              "topics": [
+                "Determinants of Health"
+              ]
+            },
+            {
+              "subject": "public-health",
+              "label": "Health Knowledge",
+              "count": 5,
+              "marks": 1,
+              "topics": [
+                "Communicable Diseases"
+              ]
+            },
+            {
+              "subject": "public-health",
+              "label": "Health Knowledge",
+              "count": 3,
+              "marks": 1,
+              "topics": [
+                "Non-Communicable Diseases"
+              ]
+            },
+            {
+              "subject": "public-health",
+              "label": "Health Knowledge",
+              "count": 2,
+              "marks": 1,
+              "topics": [
+                "Water Sanitation and Hygiene"
+              ]
+            },
+            {
+              "subject": "public-health",
+              "label": "Health Knowledge",
+              "count": 5,
+              "marks": 1,
+              "topics": [
+                "Biostatistics and Epidemiology"
+              ]
+            },
+            {
+              "subject": "mat",
+              "label": "Mental Agility Test",
+              "count": 20,
+              "marks": 1
+            }
+          ]
+        },
+        {
+          "slug": "bams-mini",
+          "name": "BAMS Mini Mock",
+          "description": "A tenth of the real paper: one mark a question, a quarter mark off for a wrong answer.",
+          "minutes": 18,
+          "negative": 0.25,
+          "sections": [
+            {
+              "subject": "zoology",
+              "label": "Zoology",
+              "count": 4,
+              "marks": 1
+            },
+            {
+              "subject": "botany",
+              "label": "Botany",
+              "count": 4,
+              "marks": 1
+            },
+            {
+              "subject": "chemistry",
+              "label": "Chemistry",
+              "count": 4,
+              "marks": 1
+            },
+            {
+              "subject": "physics",
+              "label": "Physics",
+              "count": 4,
+              "marks": 1
+            },
+            {
+              "subject": "ayurveda",
+              "label": "Ayurveda",
+              "count": 2,
+              "marks": 1
+            },
+            {
+              "subject": "mat",
+              "label": "Mental Agility Test",
+              "count": 2,
+              "marks": 1
+            }
+          ]
+        },
+        {
+          "slug": "bams-full",
+          "name": "BAMS Full Mock",
+          "description": "The group two paper in full: 200 questions in three hours, 20 of them on Ayurveda, a quarter mark off for a wrong answer.",
+          "minutes": 180,
+          "negative": 0.25,
+          "sections": [
+            {
+              "subject": "zoology",
+              "label": "Zoology",
+              "count": 40,
+              "marks": 1
+            },
+            {
+              "subject": "botany",
+              "label": "Botany",
+              "count": 40,
+              "marks": 1
+            },
+            {
+              "subject": "chemistry",
+              "label": "Chemistry",
+              "count": 40,
+              "marks": 1
+            },
+            {
+              "subject": "physics",
+              "label": "Physics",
+              "count": 40,
+              "marks": 1
+            },
+            {
+              "subject": "ayurveda",
+              "label": "Ayurveda",
+              "count": 20,
+              "marks": 1
+            },
+            {
+              "subject": "mat",
+              "label": "Mental Agility Test",
+              "count": 20,
+              "marks": 1
+            }
+          ]
+        },
+        {
+          "slug": "mit-mini",
+          "name": "BSc MIT Mini Mock",
+          "description": "A tenth of the real paper: one mark a question, a quarter mark off for a wrong answer.",
+          "minutes": 18,
+          "negative": 0.25,
+          "sections": [
+            {
+              "subject": "zoology",
+              "label": "Zoology",
+              "count": 4,
+              "marks": 1
+            },
+            {
+              "subject": "botany",
+              "label": "Botany",
+              "count": 4,
+              "marks": 1
+            },
+            {
+              "subject": "chemistry",
+              "label": "Chemistry",
+              "count": 4,
+              "marks": 1
+            },
+            {
+              "subject": "physics",
+              "label": "Physics",
+              "count": 4,
+              "marks": 1
+            },
+            {
+              "subject": "radiography",
+              "label": "Radiography and Imaging",
+              "count": 2,
+              "marks": 1
+            },
+            {
+              "subject": "mat",
+              "label": "Mental Agility Test",
+              "count": 2,
+              "marks": 1
+            }
+          ]
+        },
+        {
+          "slug": "mit-full",
+          "name": "BSc MIT Full Mock",
+          "description": "The group two paper in full: 200 questions in three hours, 20 of them on radiography and imaging, a quarter mark off for a wrong answer.",
+          "minutes": 180,
+          "negative": 0.25,
+          "sections": [
+            {
+              "subject": "zoology",
+              "label": "Zoology",
+              "count": 40,
+              "marks": 1
+            },
+            {
+              "subject": "botany",
+              "label": "Botany",
+              "count": 40,
+              "marks": 1
+            },
+            {
+              "subject": "chemistry",
+              "label": "Chemistry",
+              "count": 40,
+              "marks": 1
+            },
+            {
+              "subject": "physics",
+              "label": "Physics",
+              "count": 40,
+              "marks": 1
+            },
+            {
+              "subject": "radiography",
+              "label": "Radiography and Imaging",
+              "count": 20,
+              "marks": 1
+            },
+            {
+              "subject": "mat",
+              "label": "Mental Agility Test",
+              "count": 20,
+              "marks": 1
+            }
+          ]
+        },
+        {
+          "slug": "bpt-mini",
+          "name": "BPT Mini Mock",
+          "description": "A tenth of the real paper: one mark a question, a quarter mark off for a wrong answer.",
+          "minutes": 18,
+          "negative": 0.25,
+          "sections": [
+            {
+              "subject": "zoology",
+              "label": "Zoology",
+              "count": 4,
+              "marks": 1
+            },
+            {
+              "subject": "botany",
+              "label": "Botany",
+              "count": 4,
+              "marks": 1
+            },
+            {
+              "subject": "chemistry",
+              "label": "Chemistry",
+              "count": 4,
+              "marks": 1
+            },
+            {
+              "subject": "physics",
+              "label": "Physics",
+              "count": 4,
+              "marks": 1
+            },
+            {
+              "subject": "physiotherapy",
+              "label": "Physiotherapy",
+              "count": 2,
+              "marks": 1
+            },
+            {
+              "subject": "mat",
+              "label": "Mental Agility Test",
+              "count": 2,
+              "marks": 1
+            }
+          ]
+        },
+        {
+          "slug": "bpt-full",
+          "name": "BPT Full Mock",
+          "description": "The group two paper in full: 200 questions in three hours, 20 of them on physiotherapy, a quarter mark off for a wrong answer.",
+          "minutes": 180,
+          "negative": 0.25,
+          "sections": [
+            {
+              "subject": "zoology",
+              "label": "Zoology",
+              "count": 40,
+              "marks": 1
+            },
+            {
+              "subject": "botany",
+              "label": "Botany",
+              "count": 40,
+              "marks": 1
+            },
+            {
+              "subject": "chemistry",
+              "label": "Chemistry",
+              "count": 40,
+              "marks": 1
+            },
+            {
+              "subject": "physics",
+              "label": "Physics",
+              "count": 40,
+              "marks": 1
+            },
+            {
+              "subject": "physiotherapy",
+              "label": "Physiotherapy",
+              "count": 20,
+              "marks": 1
+            },
+            {
+              "subject": "mat",
+              "label": "Mental Agility Test",
+              "count": 20,
+              "marks": 1
+            }
+          ]
+        },
+        {
+          "slug": "optom-mini",
+          "name": "B Optometry Mini Mock",
+          "description": "A tenth of the real paper: one mark a question, a quarter mark off for a wrong answer.",
+          "minutes": 18,
+          "negative": 0.25,
+          "sections": [
+            {
+              "subject": "zoology",
+              "label": "Zoology",
+              "count": 4,
+              "marks": 1
+            },
+            {
+              "subject": "botany",
+              "label": "Botany",
+              "count": 4,
+              "marks": 1
+            },
+            {
+              "subject": "chemistry",
+              "label": "Chemistry",
+              "count": 4,
+              "marks": 1
+            },
+            {
+              "subject": "physics",
+              "label": "Physics",
+              "count": 4,
+              "marks": 1
+            },
+            {
+              "subject": "ophthalmic-science",
+              "label": "Ophthalmic Science",
+              "count": 2,
+              "marks": 1
+            },
+            {
+              "subject": "mat",
+              "label": "Mental Agility Test",
+              "count": 2,
+              "marks": 1
+            }
+          ]
+        },
+        {
+          "slug": "optom-full",
+          "name": "B Optometry Full Mock",
+          "description": "The group two paper in full: 200 questions in three hours, 20 of them on ophthalmic science, a quarter mark off for a wrong answer.",
+          "minutes": 180,
+          "negative": 0.25,
+          "sections": [
+            {
+              "subject": "zoology",
+              "label": "Zoology",
+              "count": 40,
+              "marks": 1
+            },
+            {
+              "subject": "botany",
+              "label": "Botany",
+              "count": 40,
+              "marks": 1
+            },
+            {
+              "subject": "chemistry",
+              "label": "Chemistry",
+              "count": 40,
+              "marks": 1
+            },
+            {
+              "subject": "physics",
+              "label": "Physics",
+              "count": 40,
+              "marks": 1
+            },
+            {
+              "subject": "ophthalmic-science",
+              "label": "Ophthalmic Science",
+              "count": 20,
               "marks": 1
             },
             {

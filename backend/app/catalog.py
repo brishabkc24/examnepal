@@ -8,8 +8,9 @@ list `posts`: the exams inside it that share its question bank (see `posts_of`).
 it as `<exam>.<anything>.json`. A file named for two exams, `cee+ioe.physics-1.json`,
 is loaded into both. An exam whose catalog entry says `"questions_from": "cee"` sits the
 same paper as that exam: it has no files of its own and every file of the other exam is
-loaded into it too. A question already in the database is left alone, so the files can
-be loaded any number of times.
+loaded into it too, apart from questions on a subject that exam does not list (CEE's pharmacy
+questions are not BSc Nursing's). A question already in the database is left alone, so the
+files can be loaded any number of times.
 
 The same checks guard questions typed or pasted into the admin page.
 """
@@ -261,13 +262,16 @@ def load_questions(db: Session, seed_dir: Path = SEED_DIR, *, save_each_file: bo
     sharing = exams_sharing(seed_dir)
     for file in sorted(folder.glob("*.json")):
         raws = json.loads(file.read_text(encoding="utf-8"))
+        named = file.name.split(".", 1)[0].split("+")
         for slug in exams_of_file(file.name, sharing):
             track = db.scalar(select(Track).where(Track.slug == slug))
             if track is None:
                 raise ValueError(f"{file.name}: there is no exam with the slug {slug!r} in catalog.json")
             subjects = subjects_of(db, track)
+            # An exam that draws on these files takes only the subjects it lists itself.
+            wanted = raws if slug in named else [raw for raw in raws if isinstance(raw, dict) and raw.get("subject") in subjects]
             items = []
-            for index, raw in enumerate(raws):
+            for index, raw in enumerate(wanted):
                 try:
                     items.append(clean_question(raw, subjects.keys()))
                 except QuestionError as error:

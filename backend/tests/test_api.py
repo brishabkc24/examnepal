@@ -466,6 +466,20 @@ def test_an_exam_can_draw_on_another_exams_questions(tmp_path, seed_dir):
         assert client.get("/api/health").json()["questions"] == 38
 
 
+def test_an_exam_that_shares_takes_only_the_subjects_it_lists(tmp_path, seed_dir):
+    """`questions_from`: a subject the sharing exam does not list is left out of it, not an error."""
+    catalog = json.loads((seed_dir / "catalog.json").read_text(encoding="utf-8"))
+    twin = {**catalog["tracks"][0], "slug": "twin", "name": "Twin Exam", "questions_from": "demo", "tests": []}
+    twin["subjects"] = [subject for subject in twin["subjects"] if subject["slug"] != "beta"]
+    catalog["tracks"].append(twin)
+    (seed_dir / "catalog.json").write_text(json.dumps(catalog), encoding="utf-8")
+    app = create_app(database=f"sqlite:///{(tmp_path / 'part.db').as_posix()}", seed_dir=seed_dir)
+    with TestClient(app) as client:
+        tracks = {track["slug"]: track for track in client.get("/api/tracks", headers=as_guest(client)).json()["tracks"]}
+        count = lambda track: sum(subject["mcq"] + subject["qa"] for subject in track["subjects"])  # noqa: E731
+        assert (count(tracks["demo"]), count(tracks["twin"])) == (19, 13)  # the six beta questions stay behind
+
+
 def test_questions_can_load_after_the_server_has_started(tmp_path, seed_dir):
     """seed_in_background: the server answers at once and the question files arrive behind it."""
     import time

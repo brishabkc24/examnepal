@@ -1,0 +1,1442 @@
+[
+  {
+    "subject": "ict",
+    "topic": "Computer Basics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about a network switch is correct?",
+    "options": [
+      "A switch turns a computer's digital signal into tones that can travel over a telephone line.",
+      "A switch joins a LAN to the internet and gives every computer a public IP address.",
+      "A switch learns the MAC addresses of attached devices and forwards each frame only to the port of its destination.",
+      "A switch repeats every incoming signal out of all its ports without reading any address."
+    ],
+    "answer": 2,
+    "explanation": "A switch reads the destination MAC address of each frame and sends it only to the matching port, unlike a hub, which floods every port."
+  },
+  {
+    "subject": "ict",
+    "topic": "Computer Basics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about a router is WRONG?",
+    "options": [
+      "A router forwards packets between different networks using IP addresses.",
+      "A router keeps a routing table to decide where each packet should go next.",
+      "A home Wi-Fi router often also hands out IP addresses to devices automatically.",
+      "A router works only inside one LAN and cannot connect a LAN to the internet."
+    ],
+    "answer": 3,
+    "explanation": "Connecting different networks, such as a home LAN and the internet, is exactly the job of a router, so saying it works only inside one LAN is wrong."
+  },
+  {
+    "subject": "ict",
+    "topic": "Computer Basics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A very long cable run in a factory weakens the signal before it reaches the far computer. Which device regenerates the signal so it can travel further?",
+    "options": [
+      "Repeater",
+      "Web server",
+      "Firewall",
+      "Modem"
+    ],
+    "answer": 0,
+    "explanation": "A repeater receives a weakened signal and sends it on at full strength, extending the distance a cable can cover."
+  },
+  {
+    "subject": "ict",
+    "topic": "Computer Basics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "An office already has a wired LAN and wants laptops and phones to join it without cables. Which device should be added to the wired network?",
+    "options": [
+      "Repeater for copper cable",
+      "Wireless access point",
+      "Optical fibre splitter",
+      "Telephone modem"
+    ],
+    "answer": 1,
+    "explanation": "A wireless access point plugs into the wired LAN and lets Wi-Fi devices connect to it over radio."
+  },
+  {
+    "subject": "ict",
+    "topic": "Computer Basics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which hardware part of a computer carries a MAC address and lets the computer connect to a network?",
+    "options": [
+      "Sound card",
+      "Network interface card (NIC)",
+      "Power supply unit",
+      "Graphics card"
+    ],
+    "answer": 1,
+    "explanation": "The network interface card is the computer's connection to the network, and each one has its own MAC address."
+  },
+  {
+    "subject": "ict",
+    "topic": "Computer Basics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Which device joins two segments of the same LAN and passes traffic between them only when needed, using MAC addresses?",
+    "options": [
+      "Bridge",
+      "Modem",
+      "Web browser",
+      "Repeater"
+    ],
+    "answer": 0,
+    "explanation": "A bridge links two LAN segments and filters frames by MAC address, forwarding only those meant for the other side."
+  },
+  {
+    "subject": "ict",
+    "topic": "Computer Basics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A device that connects two networks using completely different protocols and translates between them is called a",
+    "options": [
+      "network cable",
+      "hub",
+      "gateway",
+      "repeater"
+    ],
+    "answer": 2,
+    "explanation": "A gateway converts data from one protocol to another so that dissimilar networks can communicate."
+  },
+  {
+    "subject": "ict",
+    "topic": "Computer Basics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which list arranges these networks from the smallest area covered to the largest?",
+    "options": [
+      "PAN, MAN, LAN, WAN",
+      "LAN, MAN, PAN, WAN",
+      "PAN, LAN, MAN, WAN",
+      "LAN, PAN, MAN, WAN"
+    ],
+    "answer": 2,
+    "explanation": "A PAN covers a few metres around one person, a LAN a building, a MAN a city and a WAN a country or more."
+  },
+  {
+    "subject": "ict",
+    "topic": "Computer Basics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about a client-server network is correct?",
+    "options": [
+      "Every computer has equal rights and no computer serves the others.",
+      "A central server provides files or services that the client computers request.",
+      "The clients store all the shared data and the server only displays it.",
+      "Client-server networks can exist only on the internet, never inside a LAN."
+    ],
+    "answer": 1,
+    "explanation": "In the client-server model a dedicated server holds shared resources and clients ask it for them; equal rights for all describes peer-to-peer."
+  },
+  {
+    "subject": "ict",
+    "topic": "Computer Basics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The plug usually seen at the end of an Ethernet cable that connects a computer to a switch is",
+    "options": [
+      "RJ-45",
+      "HDMI",
+      "VGA",
+      "RJ-11"
+    ],
+    "answer": 0,
+    "explanation": "Ethernet twisted pair cables end in the eight-pin RJ-45 plug; RJ-11 is the smaller telephone plug."
+  },
+  {
+    "subject": "ict",
+    "topic": "Internet and Email",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A video call runs on a fast connection, yet every reply from the other person arrives after a noticeable delay. Which term names this delay?",
+    "options": [
+      "Storage capacity",
+      "Bandwidth",
+      "Resolution",
+      "Latency"
+    ],
+    "answer": 3,
+    "explanation": "Latency is the time data takes to travel from sender to receiver; bandwidth is how much data can be carried per second."
+  },
+  {
+    "subject": "ict",
+    "topic": "Computer Basics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "One office computer cannot open any website, while the others on the same network can. What should be checked first?",
+    "options": [
+      "Whether the office router should be replaced",
+      "Whether the operating system needs to be reinstalled",
+      "Whether its network cable is plugged in or its Wi-Fi is connected",
+      "Whether the office needs a faster internet plan"
+    ],
+    "answer": 2,
+    "explanation": "Since the other computers work, the fault is with this computer, and the simplest likely cause, its own connection, is checked before anything drastic."
+  },
+  {
+    "subject": "ict",
+    "topic": "Operating System",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which command-line tool sends small test packets to another computer to check whether it can be reached?",
+    "options": [
+      "chkdsk",
+      "ipconfig",
+      "ping",
+      "tree"
+    ],
+    "answer": 2,
+    "explanation": "ping sends echo requests to a host and reports whether replies come back and how long they take."
+  },
+  {
+    "subject": "ict",
+    "topic": "Operating System",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "On a Windows computer, which command shows the computer's own IP address, subnet mask and default gateway?",
+    "options": [
+      "ping",
+      "dir",
+      "cls",
+      "ipconfig"
+    ],
+    "answer": 3,
+    "explanation": "ipconfig lists the network settings of each adapter, including the IP address, subnet mask and default gateway."
+  },
+  {
+    "subject": "ict",
+    "topic": "Computer Basics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In a computer's network settings, the 'default gateway' is the address of",
+    "options": [
+      "the router that sends traffic out of the local network",
+      "the computer's own network card",
+      "the DNS server that stores domain names",
+      "the mail server that receives email"
+    ],
+    "answer": 0,
+    "explanation": "Traffic for any address outside the local network is sent to the default gateway, which is normally the router."
+  },
+  {
+    "subject": "ict",
+    "topic": "Internet and Email",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Which of these is a private IPv4 address meant for use inside home and office networks rather than on the public internet?",
+    "options": [
+      "11.0.0.1",
+      "200.10.5.4",
+      "192.168.1.10",
+      "172.32.0.1"
+    ],
+    "answer": 2,
+    "explanation": "Private ranges are 10.x.x.x, 172.16 to 172.31.x.x and 192.168.x.x, so only 192.168.1.10 falls in one; 172.32 is just outside the 172 range."
+  },
+  {
+    "subject": "ict",
+    "topic": "Internet and Email",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Each of the four numbers in an IPv4 address can take values in which range?",
+    "options": [
+      "1 to 256",
+      "0 to 999",
+      "0 to 128",
+      "0 to 255"
+    ],
+    "answer": 3,
+    "explanation": "Each part is 8 bits, and 8 bits can hold the values 0 to 255."
+  },
+  {
+    "subject": "ict",
+    "topic": "Internet and Email",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "You type a website name into a browser. Which step must happen first, before the browser can ask the web server for the page?",
+    "options": [
+      "The ISP gives the website a new IP address",
+      "The web server sends the page's HTML to the browser",
+      "The browser stores a cookie sent by the site",
+      "The name is looked up through DNS to find the server's IP address"
+    ],
+    "answer": 3,
+    "explanation": "Computers reach servers by IP address, so the name must first be resolved by DNS; only then can the request be sent and the page returned."
+  },
+  {
+    "subject": "ict",
+    "topic": "Internet and Email",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which protocol is used to log in securely to a remote server's command line over a network?",
+    "options": [
+      "FTP",
+      "SMTP",
+      "SSH",
+      "HTTP"
+    ],
+    "answer": 2,
+    "explanation": "SSH (Secure Shell) gives an encrypted command-line session on a remote computer."
+  },
+  {
+    "subject": "ict",
+    "topic": "Internet and Email",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about internet protocols is WRONG?",
+    "options": [
+      "FTP is used to transfer files between computers.",
+      "POP3 normally downloads mail from the server to one device.",
+      "HTTP is the protocol that translates domain names into IP addresses.",
+      "SMTP is used to send email to a mail server."
+    ],
+    "answer": 2,
+    "explanation": "Translating names into IP addresses is the job of DNS; HTTP carries web pages."
+  },
+  {
+    "subject": "ict",
+    "topic": "Internet and Email",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In the address https://exam.edu.np/results/list.pdf, which part is the path to the file on the server?",
+    "options": [
+      "exam.edu.np",
+      "/results/list.pdf",
+      ".np",
+      "https"
+    ],
+    "answer": 1,
+    "explanation": "After the protocol and the domain name comes the path, which names the folder and file on the server."
+  },
+  {
+    "subject": "ict",
+    "topic": "Internet and Email",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In the domain name mail.college.edu.np, which part is the top-level domain?",
+    "options": [
+      "college",
+      "edu",
+      "mail",
+      "np"
+    ],
+    "answer": 3,
+    "explanation": "The top-level domain is the last label on the right; here it is the country code np."
+  },
+  {
+    "subject": "ict",
+    "topic": "Internet and Email",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which ending of a domain name is traditionally linked with non-profit organisations?",
+    "options": [
+      ".net",
+      ".com",
+      ".org",
+      ".mil"
+    ],
+    "answer": 2,
+    "explanation": ".org was set up for organisations, typically non-profit ones; .com is for commercial bodies."
+  },
+  {
+    "subject": "ict",
+    "topic": "Internet and Email",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about the internet and the World Wide Web is correct?",
+    "options": [
+      "Email can work only through web pages of the World Wide Web.",
+      "The World Wide Web was built long before the internet existed.",
+      "The internet and the World Wide Web are exactly the same thing.",
+      "The World Wide Web is one service that runs on the internet; email is another."
+    ],
+    "answer": 3,
+    "explanation": "The internet is the worldwide network itself; the Web of linked pages is one service carried on it, alongside email and file transfer."
+  },
+  {
+    "subject": "ict",
+    "topic": "Internet and Email",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Sending a photo from your phone to your cloud storage account is called",
+    "options": [
+      "uploading",
+      "browsing",
+      "downloading",
+      "streaming"
+    ],
+    "answer": 0,
+    "explanation": "Uploading means sending data from your device to a remote computer; downloading is the reverse."
+  },
+  {
+    "subject": "ict",
+    "topic": "Internet and Email",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A browser keeps copies of the images and files of recently visited pages on the computer so they load faster next time. This store is called the",
+    "options": [
+      "Recycle Bin",
+      "address bar",
+      "bookmark list",
+      "cache"
+    ],
+    "answer": 3,
+    "explanation": "The browser cache holds local copies of page files so they need not be downloaded again."
+  },
+  {
+    "subject": "ict",
+    "topic": "Internet and Email",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about email is correct?",
+    "options": [
+      "An email address may contain spaces between words.",
+      "An email can be sent while the receiver's computer is off; it waits in the receiver's mailbox on the mail server.",
+      "The receiver's address is typed in the subject line.",
+      "An email is delivered only if the receiver is online at the moment it is sent."
+    ],
+    "answer": 1,
+    "explanation": "Mail is stored on the receiver's mail server until it is collected, so the receiver need not be online when it is sent."
+  },
+  {
+    "subject": "ict",
+    "topic": "Internet and Email",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "You are emailing a job application with your CV attached. What should be done just before clicking Send?",
+    "options": [
+      "Check that the CV is really attached and the address is correct",
+      "Mark the message as spam",
+      "Log out of the email account",
+      "Empty the Sent folder"
+    ],
+    "answer": 0,
+    "explanation": "A last check of the attachment and address avoids sending an incomplete application or sending it to the wrong person."
+  },
+  {
+    "subject": "ict",
+    "topic": "Internet and Email",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A teacher receives an email that was sent to all 40 staff members. She wants only the sender to see her answer. Which option should she use?",
+    "options": [
+      "Add all staff in BCC",
+      "Reply All",
+      "Reply",
+      "Forward"
+    ],
+    "answer": 2,
+    "explanation": "Reply sends the answer only to the sender; Reply All would send it to all 40 recipients."
+  },
+  {
+    "subject": "ict",
+    "topic": "Internet and Email",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Email messages that have been written but not yet sent are kept in which folder?",
+    "options": [
+      "Drafts",
+      "Spam",
+      "Sent",
+      "Inbox"
+    ],
+    "answer": 0,
+    "explanation": "Unfinished or unsent messages are saved in the Drafts folder."
+  },
+  {
+    "subject": "ict",
+    "topic": "Internet and Email",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Which statement about cloud storage is WRONG?",
+    "options": [
+      "Many cloud services keep earlier versions of a file.",
+      "A cloud file can be shared by sending a link instead of an attachment.",
+      "Cloud storage lets files be opened from any device with internet and the right login.",
+      "A cloud file that was never synced to the device can still be opened at any time without an internet connection."
+    ],
+    "answer": 3,
+    "explanation": "A file held only on the provider's servers needs an internet connection to be reached, unless it has been synced or saved for offline use."
+  },
+  {
+    "subject": "ict",
+    "topic": "Internet and Email",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A company rents virtual servers and storage from a cloud provider and installs its own operating system and software on them. Which cloud service model is this?",
+    "options": [
+      "Infrastructure as a Service (IaaS)",
+      "Platform as a Service (PaaS)",
+      "Software as a Service (SaaS)",
+      "Peer-to-peer networking"
+    ],
+    "answer": 0,
+    "explanation": "IaaS supplies raw computing resources such as servers and storage, and the customer manages the operating system and software."
+  },
+  {
+    "subject": "ict",
+    "topic": "Internet and Email",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A developer uses a cloud service that already provides the operating system, database and tools, so she only writes and uploads her application code. Which model is this?",
+    "options": [
+      "Local area network",
+      "Infrastructure as a Service (IaaS)",
+      "Platform as a Service (PaaS)",
+      "Software as a Service (SaaS)"
+    ],
+    "answer": 2,
+    "explanation": "PaaS gives a ready platform for building and running applications, so the developer manages only her own code."
+  },
+  {
+    "subject": "ict",
+    "topic": "Internet and Email",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A cloud set up for the use of one organisation only, whether in its own building or hosted by a provider, is called a",
+    "options": [
+      "hybrid cloud",
+      "peer cloud",
+      "private cloud",
+      "public cloud"
+    ],
+    "answer": 2,
+    "explanation": "A private cloud serves a single organisation; a public cloud is shared by many customers."
+  },
+  {
+    "subject": "ict",
+    "topic": "Internet and Email",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A teacher wants students to open a worksheet in her cloud drive but not change it. Which sharing setting should she choose?",
+    "options": [
+      "View-only access",
+      "Public editing link",
+      "Editor access",
+      "Transfer of ownership"
+    ],
+    "answer": 0,
+    "explanation": "View-only (viewer) access lets people open and read the file without being able to edit it."
+  },
+  {
+    "subject": "ict",
+    "topic": "Internet and Email",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A file edited on an office computer shows the same changes on the user's phone a few moments later. Which cloud storage feature does this?",
+    "options": [
+      "Synchronisation",
+      "Formatting",
+      "Defragmentation",
+      "Compression"
+    ],
+    "answer": 0,
+    "explanation": "Synchronisation keeps the copies of a file on all linked devices the same as the copy in the cloud."
+  },
+  {
+    "subject": "ict",
+    "topic": "Computer Basics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about a primary key in a database table is correct?",
+    "options": [
+      "It must always be the first-name field of the table.",
+      "It is used only to sort the records alphabetically.",
+      "Its value must be unique for each record and cannot be left empty.",
+      "Two records may share the same primary key value if their names differ."
+    ],
+    "answer": 2,
+    "explanation": "A primary key identifies each record uniquely, so it can never repeat or be blank."
+  },
+  {
+    "subject": "ict",
+    "topic": "Computer Basics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In a database table, a column such as 'Date of Birth' that holds one kind of information for every record is called a",
+    "options": [
+      "field",
+      "query",
+      "record",
+      "report"
+    ],
+    "answer": 0,
+    "explanation": "A field is one column of a table holding one item of information; a record is one full row."
+  },
+  {
+    "subject": "ict",
+    "topic": "Computer Basics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In a database program, which object gives an on-screen layout for typing in or editing one record at a time?",
+    "options": [
+      "Index",
+      "Query",
+      "Form",
+      "Report"
+    ],
+    "answer": 2,
+    "explanation": "A form is a data-entry screen; a report is a printed summary and a query asks for data."
+  },
+  {
+    "subject": "ict",
+    "topic": "Computer Basics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A principal wants a neat printable list of students grouped by class, with a total at the end of each group. Which database object should be made?",
+    "options": [
+      "Primary key",
+      "Report",
+      "Form",
+      "Field"
+    ],
+    "answer": 1,
+    "explanation": "Reports arrange data for printing, with grouping and totals."
+  },
+  {
+    "subject": "ict",
+    "topic": "Computer Basics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "When designing a new database for a library's books, which step should come first?",
+    "options": [
+      "Type in all the borrowers' records",
+      "Decide what data must be stored and plan the tables and fields",
+      "Run queries to find borrowed books",
+      "Print reports of overdue books"
+    ],
+    "answer": 1,
+    "explanation": "Tables and fields must be planned before any data can be entered, queried or reported."
+  },
+  {
+    "subject": "ict",
+    "topic": "Computer Basics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In an employee database, which data type best suits a field that stores each person's joining date?",
+    "options": [
+      "Yes/No",
+      "Hyperlink",
+      "Currency",
+      "Date/Time"
+    ],
+    "answer": 3,
+    "explanation": "A Date/Time field stores dates properly, so they can be sorted and compared correctly."
+  },
+  {
+    "subject": "ict",
+    "topic": "Computer Basics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Storing a customer's full address again in every order record, so the same address is repeated many times, is called",
+    "options": [
+      "encryption",
+      "data redundancy",
+      "indexing",
+      "data integrity"
+    ],
+    "answer": 1,
+    "explanation": "Needless repetition of the same data is redundancy; it wastes space and can lead to mismatched copies."
+  },
+  {
+    "subject": "ict",
+    "topic": "Computer Basics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The process of organising database tables to reduce repeated data, by splitting them into smaller related tables, is called",
+    "options": [
+      "compression",
+      "normalisation",
+      "formatting",
+      "backup"
+    ],
+    "answer": 1,
+    "explanation": "Normalisation divides data into related tables so each fact is stored once."
+  },
+  {
+    "subject": "ict",
+    "topic": "Computer Basics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In a school database, one class has many students but each student belongs to only one class. What relationship exists between Classes and Students?",
+    "options": [
+      "No relationship",
+      "One-to-one",
+      "Many-to-many",
+      "One-to-many"
+    ],
+    "answer": 3,
+    "explanation": "One class row links to many student rows, while each student links back to one class: a one-to-many relationship."
+  },
+  {
+    "subject": "ict",
+    "topic": "Computer Basics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about sorting and filtering a list of data is correct?",
+    "options": [
+      "Filtering permanently removes the hidden rows from the file.",
+      "Sorting deletes the rows that do not match a condition.",
+      "Sorting and filtering both change the values stored in the cells.",
+      "Sorting changes the order of rows; filtering hides the rows that do not meet a condition."
+    ],
+    "answer": 3,
+    "explanation": "Sorting only rearranges rows, and filtering only hides rows temporarily; neither changes or deletes the data."
+  },
+  {
+    "subject": "ict",
+    "topic": "Computer Basics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which SQL command is used to read data from a table?",
+    "options": [
+      "UPDATE",
+      "SELECT",
+      "INSERT",
+      "DELETE"
+    ],
+    "answer": 1,
+    "explanation": "SELECT retrieves rows; UPDATE changes them, DELETE removes them and INSERT adds them."
+  },
+  {
+    "subject": "ict",
+    "topic": "Computer Basics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "What does the query SELECT name FROM students WHERE class = 10; return?",
+    "options": [
+      "Nothing; it deletes the students of class 10",
+      "The names of the students whose class is 10",
+      "Every column of every student",
+      "Only the number of students in class 10"
+    ],
+    "answer": 1,
+    "explanation": "SELECT name picks the name column, FROM students names the table and WHERE class = 10 keeps only the matching rows."
+  },
+  {
+    "subject": "ict",
+    "topic": "Computer Basics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A spreadsheet formula in C2 refers to the tax rate in E1, written with a dollar sign before both the column letter E and the row number 1. The formula is copied down to C3 through C20. What happens to that reference?",
+    "options": [
+      "It turns into an error because absolute references cannot be copied",
+      "It moves across to column F and then G",
+      "It moves down one row each time, to E2, E3 and so on",
+      "It keeps pointing at E1 in every copied formula"
+    ],
+    "answer": 3,
+    "explanation": "A dollar sign before both the column and the row makes an absolute reference, so it stays fixed on E1 wherever the formula is copied."
+  },
+  {
+    "subject": "ict",
+    "topic": "Computer Basics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A spreadsheet cell shows #DIV/0!. What is the most likely cause?",
+    "options": [
+      "The worksheet has been protected",
+      "The column is too narrow to show the number",
+      "The formula divides by a cell that is empty or holds zero",
+      "A function name in the formula is misspelt"
+    ],
+    "answer": 2,
+    "explanation": "#DIV/0! appears when a divisor is zero or blank; a narrow column shows #### and a misspelt function shows #NAME?."
+  },
+  {
+    "subject": "ict",
+    "topic": "Computer Basics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A cell shows ##### instead of the number it should display. What should be tried first?",
+    "options": [
+      "Delete the formula",
+      "Rename the worksheet",
+      "Restart the computer",
+      "Widen the column"
+    ],
+    "answer": 3,
+    "explanation": "A row of hash signs usually means the value is too wide for the column, so widening it shows the number."
+  },
+  {
+    "subject": "ict",
+    "topic": "Computer Basics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In a spreadsheet, cells A1 to A5 hold 7, 19, 3, 12 and 19. What does =MAX(A1:A5)-MIN(A1:A5) return?",
+    "options": [
+      "16",
+      "19",
+      "22",
+      "3"
+    ],
+    "answer": 0,
+    "explanation": "The largest value is 19 and the smallest is 3, so 19 - 3 = 16."
+  },
+  {
+    "subject": "ict",
+    "topic": "Computer Basics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "How many cells are in the spreadsheet range B2:D5?",
+    "options": [
+      "9",
+      "15",
+      "12",
+      "8"
+    ],
+    "answer": 2,
+    "explanation": "Columns B, C and D make 3 columns and rows 2 to 5 make 4 rows, so 3 x 4 = 12 cells."
+  },
+  {
+    "subject": "ict",
+    "topic": "Computer Basics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In a spreadsheet, B2 holds 38. What does =IF(B2>=40,\"Pass\",\"Fail\") show?",
+    "options": [
+      "38",
+      "Fail",
+      "Pass",
+      "40"
+    ],
+    "answer": 1,
+    "explanation": "38 is not greater than or equal to 40, so the condition is false and IF returns the second text, Fail."
+  },
+  {
+    "subject": "ict",
+    "topic": "Computer Basics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A shop wants one chart showing how its total sales at one time are divided among five product types. Which chart suits this best?",
+    "options": [
+      "Pie chart",
+      "Scatter chart",
+      "Area chart over twelve months",
+      "Line chart"
+    ],
+    "answer": 0,
+    "explanation": "A pie chart shows the parts of a single whole as slices."
+  },
+  {
+    "subject": "ict",
+    "topic": "Computer Basics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about spreadsheet workbooks and worksheets is correct?",
+    "options": [
+      "A worksheet can contain several workbooks.",
+      "One cell can hold a whole worksheet.",
+      "A workbook is a spreadsheet file that can hold several worksheets.",
+      "A workbook can never have more than one worksheet."
+    ],
+    "answer": 2,
+    "explanation": "The file is the workbook, and it contains one or more worksheets as tabs."
+  },
+  {
+    "subject": "ict",
+    "topic": "Computer Basics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In a long spreadsheet, the heading row scrolls out of sight when moving down the list. Which feature keeps it visible?",
+    "options": [
+      "Freeze panes",
+      "Merge cells",
+      "Wrap text",
+      "Filter"
+    ],
+    "answer": 0,
+    "explanation": "Freeze panes locks chosen rows or columns in place while the rest of the sheet scrolls."
+  },
+  {
+    "subject": "ict",
+    "topic": "Computer Basics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Which statement about spreadsheets and databases is correct?",
+    "options": [
+      "Data in a spreadsheet can never be sorted or filtered.",
+      "A database suits large amounts of data in many related tables used by many people better than a spreadsheet does.",
+      "A spreadsheet cannot do any calculation; only a database can.",
+      "A database can store only text, never numbers or dates."
+    ],
+    "answer": 1,
+    "explanation": "Spreadsheets handle calculation on modest lists well, while a DBMS is built for large, related data shared by many users."
+  },
+  {
+    "subject": "ict",
+    "topic": "Computer Basics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A list exported from a database as plain text, with the values on each line separated by commas, usually has which file extension?",
+    "options": [
+      ".pptx",
+      ".mp3",
+      ".exe",
+      ".csv"
+    ],
+    "answer": 3,
+    "explanation": "CSV stands for comma-separated values, a plain text format that spreadsheets and databases can both open."
+  },
+  {
+    "subject": "ict",
+    "topic": "Operating System",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "To select several files that are not next to each other in File Explorer, which key is held down while clicking each file?",
+    "options": [
+      "Alt",
+      "Tab",
+      "Shift",
+      "Ctrl"
+    ],
+    "answer": 3,
+    "explanation": "Ctrl+click adds or removes single files from the selection; Shift+click selects a whole continuous range."
+  },
+  {
+    "subject": "ict",
+    "topic": "Operating System",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which order of steps copies a file from Documents to a pen drive using the keyboard?",
+    "options": [
+      "Select the file, press Ctrl+X, open the pen drive, press Ctrl+Z",
+      "Select the file, press Ctrl+C, open the pen drive, press Ctrl+V",
+      "Open the pen drive, press Ctrl+V, select the file, press Ctrl+C",
+      "Select the file, press Ctrl+V, open the pen drive, press Ctrl+C"
+    ],
+    "answer": 1,
+    "explanation": "The file must be selected and copied with Ctrl+C before it can be pasted with Ctrl+V in the destination."
+  },
+  {
+    "subject": "ict",
+    "topic": "Operating System",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "After copying files to a pen drive, what should be done before pulling it out of the computer?",
+    "options": [
+      "Restart the computer",
+      "Format the pen drive",
+      "Use the Eject or 'Safely Remove Hardware' option",
+      "Empty the Recycle Bin"
+    ],
+    "answer": 2,
+    "explanation": "Ejecting first makes sure all data has finished writing, so files on the drive are not damaged."
+  },
+  {
+    "subject": "ict",
+    "topic": "Operating System",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A file was deleted by mistake with the Delete key a moment ago. What should be done first to get it back?",
+    "options": [
+      "Run the disk defragmenter",
+      "Empty the Recycle Bin",
+      "Format the drive",
+      "Open the Recycle Bin and restore it"
+    ],
+    "answer": 3,
+    "explanation": "An ordinary delete sends the file to the Recycle Bin, from where it can be restored to its old location."
+  },
+  {
+    "subject": "ict",
+    "topic": "Operating System",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about file names in Windows is correct?",
+    "options": [
+      "Two files in the same folder cannot have exactly the same name and extension.",
+      "Two files in one folder may have the same name and extension if their sizes differ.",
+      "A file's extension tells which folder the file is stored in.",
+      "Renaming a file always changes the data inside it."
+    ],
+    "answer": 0,
+    "explanation": "Within one folder each full file name must be unique; the extension shows the file type, and renaming leaves the contents unchanged."
+  },
+  {
+    "subject": "ict",
+    "topic": "Operating System",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A file named budget.xlsx is most likely",
+    "options": [
+      "a program",
+      "a spreadsheet",
+      "a presentation",
+      "an audio recording"
+    ],
+    "answer": 1,
+    "explanation": "The .xlsx extension belongs to spreadsheet workbooks."
+  },
+  {
+    "subject": "ict",
+    "topic": "Operating System",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which set matches every file extension with its type correctly?",
+    "options": [
+      ".jpg presentation, .mp3 audio, .pptx picture",
+      ".jpg audio, .mp3 picture, .pptx presentation",
+      ".jpg picture, .mp3 presentation, .pptx audio",
+      ".jpg picture, .mp3 audio, .pptx presentation"
+    ],
+    "answer": 3,
+    "explanation": ".jpg is an image format, .mp3 an audio format and .pptx a slide presentation."
+  },
+  {
+    "subject": "ict",
+    "topic": "Operating System",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A folder of 300 files is packed into one .zip file. Which statement is correct?",
+    "options": [
+      "The zip file can be opened only on the computer that made it.",
+      "The original files are erased permanently and cannot be recovered.",
+      "Every file inside is converted into a picture.",
+      "The files are held in one archive that usually takes less space than the originals."
+    ],
+    "answer": 3,
+    "explanation": "Zipping bundles files into one compressed archive, which can be extracted on any computer with an unzip tool."
+  },
+  {
+    "subject": "ict",
+    "topic": "Operating System",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Which of these is a full (absolute) path to a file in Windows?",
+    "options": [
+      "Documents\\notes.txt",
+      "C:\\Users\\Sita\\Documents\\notes.txt",
+      "notes.txt",
+      "..\\notes.txt"
+    ],
+    "answer": 1,
+    "explanation": "An absolute path starts from the drive's root, here C:\\, and lists every folder down to the file."
+  },
+  {
+    "subject": "ict",
+    "topic": "Operating System",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "On a Windows drive, the top-level folder that contains all other folders, written as C:\\, is called the",
+    "options": [
+      "root directory",
+      "Recycle Bin",
+      "subfolder",
+      "desktop"
+    ],
+    "answer": 0,
+    "explanation": "The root directory is the starting point of a drive's folder tree."
+  },
+  {
+    "subject": "ict",
+    "topic": "Operating System",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A folder holds hundreds of files. How can you quickly find the one you saved most recently?",
+    "options": [
+      "Change the view to large icons",
+      "Sort the files by date modified",
+      "Rename all the files",
+      "Sort the files by name from A to Z"
+    ],
+    "answer": 1,
+    "explanation": "Sorting by date modified puts the newest file at the top or bottom of the list."
+  },
+  {
+    "subject": "ict",
+    "topic": "Operating System",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which option shows a file's size, type, location and the date it was created?",
+    "options": [
+      "Properties",
+      "Open with",
+      "Rename",
+      "Send to"
+    ],
+    "answer": 0,
+    "explanation": "The Properties window lists a file's details such as size, type, location and dates."
+  },
+  {
+    "subject": "ict",
+    "topic": "Operating System",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A teacher has 600 mixed files on her desktop. What is the best first step to organise them?",
+    "options": [
+      "Rename every file to a number",
+      "Plan a few folders by subject or year, then move the files into them",
+      "Delete every file older than a week",
+      "Compress the whole desktop into one zip file"
+    ],
+    "answer": 1,
+    "explanation": "A planned folder structure groups related files so they are easy to find, without losing any."
+  },
+  {
+    "subject": "ict",
+    "topic": "Operating System",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A file was dragged into the wrong folder by mistake a moment ago. Which shortcut usually undoes the move in File Explorer?",
+    "options": [
+      "Ctrl+P",
+      "Ctrl+Y",
+      "Ctrl+Z",
+      "Ctrl+A"
+    ],
+    "answer": 2,
+    "explanation": "Ctrl+Z undoes the last action, including a move; Ctrl+Y redoes, Ctrl+A selects all and Ctrl+P prints."
+  },
+  {
+    "subject": "ict",
+    "topic": "Computer Basics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A group of four bits is called a",
+    "options": [
+      "byte",
+      "word",
+      "kilobyte",
+      "nibble"
+    ],
+    "answer": 3,
+    "explanation": "Four bits make a nibble, which is half of an 8-bit byte."
+  },
+  {
+    "subject": "ict",
+    "topic": "Computer Basics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A phone has 1.5 GB of free space and each song is 4 MB. Taking 1 GB = 1024 MB, how many songs can be stored?",
+    "options": [
+      "384",
+      "400",
+      "375",
+      "3840"
+    ],
+    "answer": 0,
+    "explanation": "1.5 GB = 1.5 x 1024 = 1536 MB, and 1536 / 4 = 384 songs."
+  },
+  {
+    "subject": "ict",
+    "topic": "Computer Basics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "How many bits are there in 2 KB, taking 1 KB = 1024 bytes?",
+    "options": [
+      "16000",
+      "2048",
+      "16384",
+      "8192"
+    ],
+    "answer": 2,
+    "explanation": "2 KB = 2 x 1024 = 2048 bytes, and 2048 x 8 = 16384 bits."
+  },
+  {
+    "subject": "ict",
+    "topic": "Computer Basics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In the usual order of storage units, which unit comes immediately after the terabyte?",
+    "options": [
+      "Zettabyte",
+      "Gigabyte",
+      "Exabyte",
+      "Petabyte"
+    ],
+    "answer": 3,
+    "explanation": "The order is kilobyte, megabyte, gigabyte, terabyte, petabyte, exabyte, zettabyte."
+  },
+  {
+    "subject": "ict",
+    "topic": "Computer Basics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The speed of a network connection is usually measured in",
+    "options": [
+      "revolutions per minute",
+      "dots per inch",
+      "bits per second",
+      "pixels per inch"
+    ],
+    "answer": 2,
+    "explanation": "Data rates are given in bits per second, such as kbps or Mbps."
+  },
+  {
+    "subject": "ict",
+    "topic": "Computer Basics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "An internet line is rated at 80 Mbps. Ignoring overheads, what is that speed in megabytes per second?",
+    "options": [
+      "640 MB/s",
+      "80 MB/s",
+      "10 MB/s",
+      "8 MB/s"
+    ],
+    "answer": 2,
+    "explanation": "One byte is 8 bits, so 80 megabits per second / 8 = 10 megabytes per second."
+  },
+  {
+    "subject": "ict",
+    "topic": "Operating System",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "What does the widely used 3-2-1 backup rule advise?",
+    "options": [
+      "Take a full backup every three days, two incrementals and one restore test a year",
+      "Keep three folders on two drives and delete one old copy",
+      "Keep three copies of the data, on two different kinds of storage, with one copy off-site",
+      "Back up three times a day, on two computers, for one week"
+    ],
+    "answer": 2,
+    "explanation": "The 3-2-1 rule means three copies in total, on two types of media, with one stored in another place."
+  },
+  {
+    "subject": "ict",
+    "topic": "Operating System",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A backup that copies every file changed since the last full backup, so it grows larger each day until the next full backup, is called a",
+    "options": [
+      "system restore point",
+      "incremental backup",
+      "full backup",
+      "differential backup"
+    ],
+    "answer": 3,
+    "explanation": "A differential backup always compares with the last full backup, while an incremental one copies only changes since the previous backup of any kind."
+  },
+  {
+    "subject": "ict",
+    "topic": "Operating System",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Before reinstalling Windows on an office computer, what should be done first?",
+    "options": [
+      "Install new application programs",
+      "Format the hard disk",
+      "Delete the user accounts",
+      "Back up the important files to another drive or to the cloud"
+    ],
+    "answer": 3,
+    "explanation": "Reinstalling can erase the disk, so personal files must be copied elsewhere before anything else."
+  },
+  {
+    "subject": "ict",
+    "topic": "Operating System",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about backups is WRONG?",
+    "options": [
+      "An automatic backup schedule reduces the chance of forgetting.",
+      "Keeping the only backup on the same hard disk as the originals fully protects against disk failure.",
+      "A backup should be tested now and then by restoring a sample file.",
+      "Backups should be made regularly, not just once."
+    ],
+    "answer": 1,
+    "explanation": "If that one disk fails, both the originals and the backup on it are lost, so a backup must be on a separate device."
+  },
+  {
+    "subject": "ict",
+    "topic": "Computer Basics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which statement about Bluetooth is correct?",
+    "options": [
+      "It links devices over short distances, typically a few metres, without cables.",
+      "It needs a telephone line to work.",
+      "It works only through optical fibre cables.",
+      "It covers a whole city like a metropolitan network."
+    ],
+    "answer": 0,
+    "explanation": "Bluetooth is a short-range radio technology used for personal area networks."
+  },
+  {
+    "subject": "ict",
+    "topic": "Internet and Email",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Sharing a phone's mobile data with a nearby laptop over Wi-Fi is called",
+    "options": [
+      "using a mobile hotspot",
+      "port forwarding",
+      "defragmenting",
+      "formatting"
+    ],
+    "answer": 0,
+    "explanation": "A mobile hotspot turns the phone into a small Wi-Fi access point that shares its data connection."
+  },
+  {
+    "subject": "ict",
+    "topic": "Computer Basics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about optical fibre cable is WRONG?",
+    "options": [
+      "It is not affected by electrical interference.",
+      "It carries data as electric current through a copper core.",
+      "It carries data as pulses of light.",
+      "It suits long-distance, high-speed links."
+    ],
+    "answer": 1,
+    "explanation": "Optical fibre carries light through glass or plastic, not electric current through copper."
+  },
+  {
+    "subject": "ict",
+    "topic": "Internet and Email",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A family wants an internet connection at home for the first time. What is needed first?",
+    "options": [
+      "A website of their own",
+      "A registered domain name",
+      "A cloud storage plan",
+      "A subscription with an Internet Service Provider"
+    ],
+    "answer": 3,
+    "explanation": "An ISP supplies the actual connection; domains, websites and cloud plans are used only after the connection exists."
+  },
+  {
+    "subject": "ict",
+    "topic": "Internet and Email",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which of these is a correctly formed email address?",
+    "options": [
+      "sita.k@@example.com",
+      "sita k@example.com",
+      "sita.k@example.com",
+      "sita.k.example.com"
+    ],
+    "answer": 2,
+    "explanation": "An email address has a user name with no spaces, a single @ sign and a domain name."
+  },
+  {
+    "subject": "ict",
+    "topic": "Internet and Email",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In most search engines, what does putting a phrase inside double quotes, such as \"solar water heater\", do?",
+    "options": [
+      "Searches only for images",
+      "Leaves those words out of the results",
+      "Finds pages that contain exactly that phrase with the words in that order",
+      "Translates the phrase into another language"
+    ],
+    "answer": 2,
+    "explanation": "Quotation marks ask for an exact-phrase match instead of the separate words in any order."
+  },
+  {
+    "subject": "ict",
+    "topic": "Internet and Email",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Making voice calls over the internet instead of an ordinary telephone line uses a technology called",
+    "options": [
+      "SMTP",
+      "FTP",
+      "DHCP",
+      "VoIP"
+    ],
+    "answer": 3,
+    "explanation": "VoIP (Voice over Internet Protocol) carries speech as data packets over IP networks."
+  }
+]

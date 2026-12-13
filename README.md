@@ -47,15 +47,15 @@ Android project's `strings.xml`. The Android app id is `app.exam.prep`.
 
 ## The question bank
 
-89,990 different questions ship in `backend/seed/questions/`. The app counts 147,963, because each exam counts its own and some are shared: physics and chemistry belong to both CEE and IOE, and BSc Nursing sits the same paper as CEE and shares all of its questions:
+94,308 different questions ship in `backend/seed/questions/`. The app counts 152,461, because each exam counts its own and some are shared: physics and chemistry belong to both CEE and IOE, and BSc Nursing sits the same paper as CEE and shares all of its questions:
 
 | Exam | Questions |
 | --- | --- |
-| CEE Medical | 38,630 (zoology 7,418, botany 7,420, chemistry 9,681, physics 9,682, mental agility 4,429) |
-| BSc Nursing | 38,630, the same questions as CEE (see below) |
-| IOE Entrance | 36,250 (mathematics 11,200, physics 9,687, chemistry 9,683, English 5,680) |
-| Loksewa | 21,349 for five exams on one bank (see below): Nepal GK 4,054, constitution 2,335, world GK 3,248, IQ 2,532, English 1,890, management 1,710, education 1,440, office skills 1,170, economy 990, ICT 810, Nepali language 810, education laws 360; 16,849 in Nepali, 4,500 in English |
-| Job Interviews | 13,104 (785 HR cards, 2,170 CS cards, 10,149 aptitude questions) |
+| CEE Medical | 41,240 (zoology 7,508, botany 7,510, chemistry 9,681, physics 9,682, mental agility 4,429, pharmacy 540, laboratory technology 360, basic health knowledge 450, Ayurveda 270, radiography 270, physiotherapy 270, ophthalmic science 270) |
+| BSc Nursing | 38,810, CEE's questions in the five subjects of its paper (see below) |
+| IOE Entrance | 36,340 (mathematics 11,290, physics 9,687, chemistry 9,683, English 5,680) |
+| Loksewa | 22,787 for five exams on one bank (see below): Nepal GK 4,054, constitution 2,425, world GK 3,248, IQ 2,532, English 1,890, management 1,890, education 1,798, office skills 1,350, economy 1,260, ICT 990, Nepali language 990, education laws 360; 18,017 in Nepali, 4,770 in English |
+| Job Interviews | 13,284 (785 HR cards, 2,170 CS cards, 10,329 aptitude questions) |
 
 The mental agility questions include 359 "count the shapes" problems with line
 drawings (see Drawings in `backend/seed/FORMAT.md`).
@@ -128,6 +128,33 @@ were finished and checked are in: 13,550 entries, 680 of them interview cards
 read by a second reviewer. Of 65 questions flagged by the blind second answer,
 32 stood as written and 33 were reworded. The 25 batches that were unfinished
 or had no second answer yet were left out of the bank.
+
+The 21 batches left unfinished by that run were finished later the same day:
+each got its blind second answer, five questions were reworded, and three whose
+right answers ran in a fixed order were shuffled and answered again.
+
+### Nine exams inside CEE
+
+CEE, like Loksewa, lists the exams inside it under `posts` in `catalog.json`,
+after the Medical Education Commission's syllabus for the bachelor level
+entrance (2020, revised 2026). Every paper is 200 questions in three hours with
+a quarter mark off for a wrong answer:
+
+| Exam | Paper |
+| --- | --- |
+| MBBS and BDS (group one) | zoology 40, botany 40, chemistry 50, physics 50, mental agility 20 |
+| B Pharmacy (group two) | zoology 40, botany 40, chemistry 40, physics 40, pharmacy 20, mental agility 20 |
+| BSc MLT, BAMS, BSc MIT, BPT, B Optometry (group two) | the same, with the 20 on laboratory technology, Ayurveda, radiography and imaging, physiotherapy or ophthalmic science |
+| BPH (group three) | the same, with 20 on basic health knowledge: determinants of health 5, communicable diseases 5, non-communicable diseases 3, water, sanitation and hygiene 2, biostatistics and epidemiology 5 |
+
+BSc Nursing sits the group one paper and keeps its own page; it takes CEE's
+questions only in the subjects it lists, so the pharmacy, laboratory and health
+questions are not loaded into it.
+
+The 2,430 questions on these seven subjects were written and answered a second time blind by the same model, so
+that second answer is a weaker check than on the earlier runs: it found nothing
+to change. One planned batch, microbiology for laboratory technology, was not
+written.
 
 Exams, subjects and mock tests are listed in `backend/seed/catalog.json`, which
 the server reads at every start. A mock test is hidden from students until each
@@ -257,7 +284,11 @@ table (`wallet_entries`), and every purchase to `payments`.
 
 **No gateway is connected yet.** Until one is, a student who has used the free
 tests sees the price and "online payment opens soon", and the admin can add
-tests to an account from the admin page (for someone who paid by hand).
+tests to an account from the admin page (for someone who paid by hand). The admin can also
+give an account **free access**: it then sits every mock test of every exam for
+nothing, as many as it likes, until the admin takes the permission away again
+(the "Free access to every test" card on the admin page; nothing leaves the
+person's wallet while they hold it).
 
 **Adding a gateway** (eSewa, Khalti, ...) is one class in `billing.py` with two
 methods, `start` (where to send the person to pay) and `verify` (ask the

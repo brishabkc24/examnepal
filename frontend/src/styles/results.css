@@ -204,6 +204,18 @@ button.sheet__cell:active { transform: scale(0.88); transition-duration: 80ms; }
 .split__counts .is-wrong::before { background: var(--color-error); }
 @media (max-width: 40rem) { .split { padding-inline: var(--space-md); } }
 
+/* The topics to work on next: a ring for how much of each was right, and the button that opens practice on it. */
+.weak__meta { font-variant-numeric: lining-nums tabular-nums; }
+.weak__meta strong { color: var(--color-ink-2); font-weight: 700; }
+.weak__go svg { transition: transform var(--dur-short) var(--ease-spring); }
+@media (hover: hover) { .weak__go:hover svg { transform: translateX(3px); } }
+/* On a phone the button takes a line of its own under the topic, as wide as the card. */
+@media (max-width: 40rem) {
+  .weak .row { grid-template-columns: auto minmax(0, 1fr); }
+  .weak .row__side { grid-column: 1 / -1; grid-row: 3; margin-top: var(--space-xs); }
+  .weak__go { flex: 1; }
+}
+
 /* ------------------------------------------------------------ tables (also the admin's) */
 
 .table-wrap { margin-top: var(--space-md); padding: var(--space-2xs) var(--space-md); overflow-x: auto; }
@@ -284,3 +296,15 @@ button.sheet__cell:active { transform: scale(0.88); transition-duration: 80ms; }
   .account { padding: var(--space-md); }
   .account__avatar { width: 52px; height: 52px; font-size: var(--text-xl); }
 }
+
+/* An institute's class: the box on the account page, the join code, and the teacher's page. */
+.account__class { max-width: 28rem; }
+.account__class > .pass { margin-top: var(--space-md); color: var(--color-ink-2); }
+.account__class > .ui, .account__class > .help:not(:empty) { margin-top: var(--space-sm); }
+.classcode { color: var(--color-ink); font-family: var(--font-body); font-weight: 800; letter-spacing: 0.08em; font-variant-numeric: lining-nums tabular-nums; white-space: nowrap; }
+input.classcode { text-transform: uppercase; }
+.classcode--big { font-size: var(--text-2xl); }
+.table .inline > .classcode { align-self: center; }
+.classcard { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--space-sm) var(--space-lg); max-width: 40rem; margin-top: var(--space-md); }
+.classcard .head__actions { margin-top: 0; }
+.classcard__when { white-space: nowrap; }

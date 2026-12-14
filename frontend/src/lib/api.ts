@@ -9,12 +9,13 @@
  * the pages live inside the app, so VITE_API_URL names the server.
  */
 
-import type { AccountRequest, Order, User } from "./types";
+import type { AccountRequest, Me, Order } from "./types";
 
 const BASE = (import.meta.env.VITE_API_URL ?? "").replace(/\/$/, "");
 const TOKEN_KEY = "exam.token";
 const ADMIN_KEY = "exam.admin";
 const AFTER_PAYING_KEY = "exam.afterPaying";
+const INVITE_KEY = "exam.invite";
 const OFFLINE = "No connection. Check your internet and try again.";
 
 export class ApiError extends Error {
@@ -102,22 +103,25 @@ export async function api<T>(method: string, path: string, body?: unknown): Prom
 
 export const get = <T,>(path: string) => api<T>("GET", path);
 
-type Signed = { token: string; user: User };
+type Signed = Me & { token: string; sent?: boolean };
 type Asked = { pending: true; request: AccountRequest };
 
 /** Signs up. Where the admin approves new accounts there is no account yet, and the
- * request that was filed comes back instead: the person stays a guest until it is approved. */
-export async function signUp(name: string, email: string, password: string): Promise<{ user: User } | { asked: AccountRequest }> {
-  const answer = await api<Signed | Asked>("POST", "/api/auth/signup", { name, email, password });
+ * request that was filed comes back instead: the person stays a guest until it is approved.
+ * Where email is set up the new account has its email to confirm; `sent` is false if the
+ * code could not be emailed just now. */
+export async function signUp(name: string, email: string, password: string, invite = ""): Promise<(Me & { sent?: boolean }) | { asked: AccountRequest }> {
+  const body = invite.trim() ? { name, email, password, invite: invite.trim() } : { name, email, password };
+  const answer = await api<Signed | Asked>("POST", "/api/auth/signup", body);
   if ("pending" in answer) return { asked: answer.request };
   setToken(answer.token);
-  return { user: answer.user };
+  return { user: answer.user, confirmed: answer.confirmed, sent: answer.sent };
 }
 
-export async function logIn(email: string, password: string): Promise<User> {
+export async function logIn(email: string, password: string): Promise<Me> {
   const signed = await api<Signed>("POST", "/api/auth/login", { email, password });
   setToken(signed.token);
-  return signed.user;
+  return { user: signed.user, confirmed: signed.confirmed };
 }
 
 export async function logOut(): Promise<void> {
@@ -126,6 +130,17 @@ export async function logOut(): Promise<void> {
   } finally {
     setToken(null); // the next call starts a new guest
   }
+}
+
+/** Signs the account out on every device, this one included. */
+export async function logOutEverywhere(): Promise<void> {
+  try {
+    await api("POST", "/api/auth/logout-all");
+  } catch (error) {
+    // Already signed out here is as good as done. Anything else (no connection, say) has signed nobody out.
+    if (!(error instanceof ApiError) || error.status !== 401) throw error;
+  }
+  setToken(null); // the next call starts a new guest
 }
 
 /** Saves a running test's answer sheet as the page is being closed, when an ordinary call would be cut off. */
@@ -137,6 +152,36 @@ export function saveSheetOnLeave(attemptId: number, sheet: { answers: Record<str
     headers: { Authorization: `Bearer ${token}`, "Content-Type": "application/json" },
     body: JSON.stringify(sheet),
   }).catch(() => undefined);
+}
+
+// ---------------------------------------------------------------- invites
+
+/** The link a person gives to a friend. The phone app's own pages have no address a
+ * friend could open, so there the link is to the website, which is where the server is. */
+export function inviteLink(code: string): string {
+  return `${BASE || window.location.origin}/?invite=${encodeURIComponent(code)}`;
+}
+
+/** Called once as the app opens. Someone who came through a friend's link (/?invite=CODE)
+ * has the code kept on the device, to go in with their sign-up whenever that is, and the
+ * address is tidied so the code is not passed on by accident. */
+export function rememberInvite(): void {
+  const address = new URL(window.location.href);
+  const code = address.searchParams.get("invite");
+  if (code === null) return;
+  if (code.trim()) keep(INVITE_KEY, code.trim().slice(0, 40), globalThis.localStorage);
+  address.searchParams.delete("invite");
+  window.history.replaceState(window.history.state, "", `${address.pathname}${address.search}${address.hash}`);
+}
+
+/** The invite code this device came in with, if it has not been used yet. */
+export function rememberedInvite(): string {
+  return stored(INVITE_KEY, globalThis.localStorage) ?? "";
+}
+
+/** The device is signed in to an account, so the code has done its work. */
+export function forgetInvite(): void {
+  keep(INVITE_KEY, null, globalThis.localStorage);
 }
 
 // ---------------------------------------------------------------- paying for tests

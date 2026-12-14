@@ -16,6 +16,7 @@ import { CountText, CountUp, ExamGlyph, GoIcon, confetti, examOfTest } from "../
 import { Explanation, QuestionBlock, SaveButton } from "../components/QuestionBlock";
 import { ResultHero } from "../components/ResultHero";
 import { Bar, Empty, ErrorNote, Load, Skeleton } from "../components/States";
+import { WeakTopics } from "../components/WeakTopics";
 import { ApiError, api, buyTests, get, messageOf, saveSheetOnLeave } from "../lib/api";
 import { clock, dayMonth, marks, negativeRule, plural } from "../lib/format";
 import { useCatalog, useLoad, useTitle } from "../lib/hooks";
@@ -54,8 +55,10 @@ function Intro({ test, trackSlug, trackName }: { test: TestInfo; trackSlug: stri
   const billing = useLoad(() => get<Billing>("/api/billing"), []);
   const terms = billing.data;
   // A test already under way is carried on with whatever the wallet holds. Otherwise a guest
-  // is asked to sign up, and someone with no tests left is shown the price.
-  const gate = running || !terms || terms.open ? null : !terms.account ? "account" : !terms.can_start ? "pay" : null;
+  // is asked to sign up, an account whose email is not confirmed yet is asked to confirm it,
+  // and someone with no tests left is shown the price.
+  const gate =
+    running || !terms || terms.open ? null : !terms.account ? "account" : terms.confirmed === false ? "confirm" : !terms.can_start ? "pay" : null;
   const here = `/test/${test.slug}`;
   useTitle(test.name);
 
@@ -66,7 +69,7 @@ function Intro({ test, trackSlug, trackName }: { test: TestInfo; trackSlug: stri
       const attempt = await api<RunningAttempt>("POST", `/api/tests/${test.slug}/start`);
       navigate(`/attempt/${attempt.id}`);
     } catch (problem) {
-      // 403: an account is needed. 402: the wallet is empty. The panel below says so, once reloaded.
+      // 403: an account is needed, or its email confirmed. 402: the wallet is empty. The panel below says so, once reloaded.
       if (problem instanceof ApiError && (problem.status === 402 || problem.status === 403)) billing.reload();
       else setError(messageOf(problem));
       setStarting(false);
@@ -151,6 +154,15 @@ function Intro({ test, trackSlug, trackName }: { test: TestInfo; trackSlug: stri
             </p>
           </div>
         )}
+        {gate === "confirm" && (
+          <div className="pass" role="note">
+            <p className="pass__title">Confirm your email to sit this test</p>
+            <p className="pass__text">
+              We sent a six-digit code to your email. Type it on the Account page, or ask for a new one there. Practice is
+              open meanwhile.
+            </p>
+          </div>
+        )}
         {gate === "pay" && terms && (
           <div className="pass" role="note">
             <p className="pass__title">
@@ -164,7 +176,11 @@ function Intro({ test, trackSlug, trackName }: { test: TestInfo; trackSlug: stri
         )}
         {!gate && terms && !terms.open && !running && (
           <p className="pass pass--quiet" role="note">
-            {terms.unlimited
+            {terms.free_for_all
+              ? "Mock tests are free for everyone for now: this test costs you nothing."
+              : terms.institute
+              ? `Your class, ${terms.institute}, gives you every mock test free: this test costs you nothing.`
+              : terms.unlimited
               ? "You have free access to every mock test: this test costs you nothing."
               : terms.pass_until
               ? `You hold a free pass until ${dayMonth(terms.pass_until - 1)}: this test costs you nothing.`
@@ -184,6 +200,11 @@ function Intro({ test, trackSlug, trackName }: { test: TestInfo; trackSlug: stri
                 I have an account
               </Link>
             </>
+          ) : gate === "confirm" ? (
+            <Link className="btn paper__start" to={`/account?next=${encodeURIComponent(here)}`}>
+              Confirm my email
+              <GoIcon />
+            </Link>
           ) : gate === "pay" && terms ? (
             terms.providers.length ? (
               terms.providers.map((provider) => (
@@ -630,6 +651,9 @@ function Result({ result }: { result: FinishedAttempt }) {
         </div>
       </div>
 
+      {/* An app newer than its server gets no list: then the section is left out. */}
+      <WeakTopics topics={result.weak_topics ?? []} />
+
       <section className="opens">
         <h2>By section</h2>
         <ul className="split">
@@ -659,6 +683,12 @@ function Result({ result }: { result: FinishedAttempt }) {
 
       <section className="opens">
         <h2>Every question</h2>
+        {(result.held_back ?? 0) > 0 && (
+          <p className="pass pass--quiet" role="note">
+            {plural(result.held_back ?? 0, "question")} of this paper {result.held_back === 1 ? "is" : "are"} also on a test you
+            are sitting now, and {result.held_back === 1 ? "is" : "are"} shown here once that test is handed in.
+          </p>
+        )}
         <nav className="tabs" aria-label="Which questions to show">
           {SHOWS.map((item) => (
             <Link key={item.key} to={item.key === "all" ? "?" : `?show=${item.key}`} replace aria-current={show === item.key ? "page" : undefined}>

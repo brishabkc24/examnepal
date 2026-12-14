@@ -1,4 +1,5 @@
-"""The admin page's API: a look at the numbers, and adding, fixing and hiding questions.
+"""The admin page's API: a look at the numbers, adding, fixing and hiding questions, and
+the questions people have reported.
 
 The page is on only when EXAMAPP_ADMIN_PASSWORD is set to twelve characters or
 more. Signing in returns a pass that the page sends back in X-Admin-Token.
@@ -16,9 +17,10 @@ from sqlalchemy import func, select
 from sqlalchemy.exc import IntegrityError
 from sqlalchemy.orm import Session
 
+from . import codes, referral
 from .accounts import AccountError, admin_token, clean_email
 from .approval import RequestError, approve, is_on, reject, request_json, switch, waiting_count
-from .billing import add_tests, allowance, set_free_access
+from .billing import add_tests, allowance, free_for_all, set_free_access, set_free_for_all
 from .board import winners_json
 from .catalog import QuestionError, add_questions, clean_question, question_uid, subjects_of
 from .deps import client_ip, get_db, require_admin
@@ -28,6 +30,7 @@ from .models import (
     FreeAccess,
     Payment,
     Question,
+    QuestionReport,
     Response,
     Subject,
     Test,
@@ -36,6 +39,7 @@ from .models import (
     Wallet,
     WalletEntry,
 )
+from .reports import close_reports, reported_count
 from .routes_study import pool_sizes, test_ready, topic_sizes
 
 router = APIRouter(prefix="/api/admin")
@@ -45,7 +49,9 @@ DAY = 86400
 PAGE_SIZE = 25
 MAX_IMPORT = 2000
 MAX_LISTED = 200  # requests shown at once; the rest appear as these are decided
+MAX_SAID = 20  # reports shown under one question, the newest; the count beside them is of all
 MAX_ID = 2**31 - 1
+MAX_PAGE = 1_000_000  # far past the last page of the largest list, and small enough for the database to count to
 
 
 class LoginBody(BaseModel):
@@ -184,7 +190,11 @@ def overview(request: Request, db: Session = Depends(get_db)) -> dict:
             "rupees": count(select(func.coalesce(func.sum(Payment.amount), 0)).where(Payment.status == "paid")),
             "free_access": count(select(func.count()).select_from(FreeAccess)),
         },
+        # Tests given as rewards for invites (see referral.py); "on" is false while invites are switched off.
+        "referral": {"on": request.app.state.referral_tests > 0, **referral.figures(db)},
         "approval": {"on": is_on(request.app, db), "waiting": waiting_count(db)},
+        "free_for_all": free_for_all(db),
+        "reports": {"waiting": reported_count(db)},
         "answers": count(select(func.count()).select_from(Response)),
         "tests_taken": count(select(func.count()).select_from(Attempt).where(Attempt.submitted_at.is_not(None))),
         "tracks": tracks,
@@ -198,7 +208,7 @@ def questions(
     kind: Literal["mcq", "qa"] | None = None,
     show: Literal["live", "hidden", "all"] = "live",
     q: str | None = None,
-    page: int = Query(1, ge=1),
+    page: int = Query(1, ge=1, le=MAX_PAGE),
     db: Session = Depends(get_db),
 ) -> dict:
     subjects = subjects_of(db, _track(db, track))
@@ -239,7 +249,9 @@ def create_question(body: QuestionBody, db: Session = Depends(get_db)) -> dict:
 
 
 @guarded.put("/questions/{question_id}")
-def update_question(question_id: int, body: QuestionBody, db: Session = Depends(get_db)) -> dict:
+def update_question(
+    body: QuestionBody, question_id: int = Path(ge=1, le=MAX_ID), db: Session = Depends(get_db)
+) -> dict:
     question = db.get(Question, question_id)
     if question is None:
         raise HTTPException(status_code=404, detail="There is no such question.")
@@ -261,24 +273,79 @@ def update_question(question_id: int, body: QuestionBody, db: Session = Depends(
 
 
 @guarded.delete("/questions/{question_id}")
-def hide_question(question_id: int, db: Session = Depends(get_db)) -> dict:
-    """Takes a question out of practice and new tests. It stays in old results."""
+def hide_question(question_id: int = Path(ge=1, le=MAX_ID), db: Session = Depends(get_db)) -> dict:
+    """Takes a question out of practice and new tests. It stays in old results.
+    Reports on it are closed: hiding it is the admin's answer to them."""
     question = db.get(Question, question_id)
     if question is None:
         raise HTTPException(status_code=404, detail="There is no such question.")
     question.active = False
+    close_reports(db, question.id)
     db.commit()
     return {"active": False}
 
 
 @guarded.post("/questions/{question_id}/restore")
-def restore_question(question_id: int, db: Session = Depends(get_db)) -> dict:
+def restore_question(question_id: int = Path(ge=1, le=MAX_ID), db: Session = Depends(get_db)) -> dict:
     question = db.get(Question, question_id)
     if question is None:
         raise HTTPException(status_code=404, detail="There is no such question.")
     question.active = True
     db.commit()
     return {"active": True}
+
+
+@guarded.get("/reports")
+def reports(db: Session = Depends(get_db)) -> dict:
+    """The questions people have reported, most-reported first, each with what was said about it."""
+    reporters = func.count()
+    latest = func.max(QuestionReport.id)
+    counts = dict(
+        db.execute(
+            select(QuestionReport.question_id, reporters)
+            .where(QuestionReport.status == "open")
+            .group_by(QuestionReport.question_id)
+            .order_by(reporters.desc(), latest.desc())
+            .limit(MAX_LISTED)
+        ).all()
+    )
+    said: dict[int, list[dict]] = {}
+    found: dict[int, dict] = {}
+    if counts:
+        for report in db.scalars(
+            select(QuestionReport)
+            .where(QuestionReport.status == "open", QuestionReport.question_id.in_(list(counts)))
+            .order_by(QuestionReport.id.desc())
+        ):
+            notes = said.setdefault(report.question_id, [])
+            if len(notes) < MAX_SAID:
+                notes.append({"reason": report.reason, "note": report.note, "at": report.created_at})
+        for question, subject, track in db.execute(
+            select(Question, Subject, Track)
+            .join(Subject, Subject.id == Question.subject_id)
+            .join(Track, Track.id == Subject.track_id)
+            .where(Question.id.in_(list(counts)))
+        ):
+            found[question.id] = {
+                **admin_question_json(question, subject.slug),
+                "track": track.slug,
+                "exam": track.name,
+                "subject_name": subject.name,
+                "count": counts[question.id],
+                "reports": said.get(question.id, []),
+            }
+    return {"questions": [found[question_id] for question_id in counts if question_id in found], "total": reported_count(db)}
+
+
+@guarded.post("/reports/{question_id}/close")
+def close_question_reports(question_id: int = Path(ge=1, le=MAX_ID), db: Session = Depends(get_db)) -> dict:
+    """The admin has dealt with this question (fixed it, or found nothing wrong): its
+    reports leave the list. A report made after this opens it again."""
+    if db.get(Question, question_id) is None:
+        raise HTTPException(status_code=404, detail="There is no such question.")
+    closed = close_reports(db, question_id)
+    db.commit()
+    return {"closed": closed, "waiting": reported_count(db)}
 
 
 def _request(db: Session, request_id: int) -> AccountRequest:
@@ -304,11 +371,15 @@ def account_requests(db: Session = Depends(get_db)) -> dict:
 
 
 @guarded.post("/requests/{request_id}/approve")
-def approve_request(request_id: int = Path(ge=1, le=MAX_ID), db: Session = Depends(get_db)) -> dict:
-    """Makes the account the person asked for. From now on they can log in."""
+def approve_request(request: Request, request_id: int = Path(ge=1, le=MAX_ID), db: Session = Depends(get_db)) -> dict:
+    """Makes the account the person asked for. From now on they can log in. Where email is
+    set up the account still has its email to confirm, which the app asks for when the
+    person next opens it (see codes.py)."""
     asked = _request(db, request_id)
     try:
         user = approve(db, asked)
+        if codes.is_on(request.app):
+            codes.ask_to_confirm(db, user)
         db.commit()
     except RequestError as error:
         db.rollback()
@@ -341,6 +412,15 @@ def set_approval(body: ApprovalBody, db: Session = Depends(get_db)) -> dict:
     switch(db, body.on)
     db.commit()
     return {"on": body.on, "waiting": waiting_count(db)}
+
+
+@guarded.post("/free-for-all")
+def set_free_tests(body: ApprovalBody, db: Session = Depends(get_db)) -> dict:
+    """The admin's switch: on, every account sits every mock test for nothing and no wallet is
+    touched; off, the free tests and the price apply again. Nothing anyone holds is lost."""
+    set_free_for_all(db, body.on)
+    db.commit()
+    return {"on": body.on}
 
 
 @guarded.post("/grant")

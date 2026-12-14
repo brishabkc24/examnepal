@@ -7,6 +7,7 @@ from fastapi import APIRouter, Depends, HTTPException, Request
 from pydantic import BaseModel, Field
 from sqlalchemy.orm import Session
 
+from . import codes
 from .approval import request_of_guest
 from .billing import (
     MAX_TESTS_PER_PURCHASE,
@@ -49,6 +50,9 @@ def my_allowance(request: Request, user: User = Depends(current_user), db: Sessi
     terms = allowance(db, user, request.app.state.pricing)
     asked = request_of_guest(db, user) if user.email is None else None
     terms["waiting"] = asked is not None and asked.status == "pending"
+    # Where email is set up, an account confirms its email before its first mock test (see codes.py).
+    terms["mail"] = codes.is_on(request.app)
+    terms["confirmed"] = not codes.unconfirmed(request.app, db, user)
     return terms
 
 

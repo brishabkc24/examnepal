@@ -53,6 +53,22 @@ class AccountRequest(Base):
     decided_at: Mapped[float | None] = mapped_column(Float)
 
 
+class EmailCode(Base):
+    """A six-digit code sent to an account's email (see codes.py). purpose: "confirm" proves
+    a new account's email, "reset" lets a forgotten password be set again. Only the code's
+    hash is kept. An account with a "confirm" row has not confirmed its email yet: the row
+    stays, even after its code has run out, until the email is confirmed."""
+
+    __tablename__ = "email_codes"
+
+    user_id: Mapped[int] = mapped_column(ForeignKey("users.id", ondelete="CASCADE"), primary_key=True)
+    purpose: Mapped[str] = mapped_column(String(8), primary_key=True)
+    code_hash: Mapped[str] = mapped_column(String(300), default="")  # empty: no code has been sent yet
+    expires_at: Mapped[float] = mapped_column(Float, default=0.0)
+    tries: Mapped[int] = mapped_column(Integer, default=0)  # wrong codes typed against this one
+    sent_at: Mapped[float] = mapped_column(Float, default=0.0)
+
+
 class Track(Base):
     """An exam people prepare for: IOE, CEE, Loksewa, interviews."""
 
@@ -193,7 +209,7 @@ class Payment(Base):
 class WalletEntry(Base):
     """The wallet's history, one row per change, so every test and every rupee can be traced.
     kind: "free" and "paid" are a test started (tests = -1); "pass" is one started on a free
-    pass (tests = 0); "bought" and "grant" add tests."""
+    pass (tests = 0); "bought", "grant" and "referral" (the reward for an invite) add tests."""
 
     __tablename__ = "wallet_entries"
 
@@ -244,3 +260,100 @@ class FreePass(Base):
     until: Mapped[float] = mapped_column(Float)
     note: Mapped[str] = mapped_column(String(200), default="")
     created_at: Mapped[float] = mapped_column(Float, default=time.time)
+
+
+class Institute(Base):
+    """A coaching centre that has paid the site owner for its class (see institutes.py).
+    `seats` is how many students it bought room for, and `ends_at` the moment its access
+    ends: until then every mock test is free for its members. Students join with `code`,
+    which the admin and the teacher can replace. Closing an institute sets `ends_at` to now."""
+
+    __tablename__ = "institutes"
+
+    id: Mapped[int] = mapped_column(primary_key=True)
+    name: Mapped[str] = mapped_column(String(80))
+    teacher_id: Mapped[int] = mapped_column(ForeignKey("users.id", ondelete="CASCADE"), index=True)
+    seats: Mapped[int] = mapped_column(Integer)
+    ends_at: Mapped[float] = mapped_column(Float)
+    code: Mapped[str] = mapped_column(String(16), unique=True)
+    created_at: Mapped[float] = mapped_column(Float, default=time.time)
+
+
+class InstituteMember(Base):
+    """A student's seat in an institute's class. The account is the key, so a student is in
+    at most one class at a time."""
+
+    __tablename__ = "institute_members"
+
+    user_id: Mapped[int] = mapped_column(ForeignKey("users.id", ondelete="CASCADE"), primary_key=True)
+    institute_id: Mapped[int] = mapped_column(ForeignKey("institutes.id", ondelete="CASCADE"), index=True)
+    joined_at: Mapped[float] = mapped_column(Float, default=time.time)
+
+
+class InviteCode(Base):
+    """An account's own invite code, which it gives to friends (see referral.py). It is made
+    the first time the account asks for it and never changes."""
+
+    __tablename__ = "invite_codes"
+
+    user_id: Mapped[int] = mapped_column(ForeignKey("users.id", ondelete="CASCADE"), primary_key=True)
+    code: Mapped[str] = mapped_column(String(16), unique=True)
+    created_at: Mapped[float] = mapped_column(Float, default=time.time)
+
+
+class Referral(Base):
+    """One account that was made with another account's invite. The invited account is the
+    key, so an account is invited by one person at most. `rewarded_at` is empty until the
+    invited person hands in their first mock test; the tests each of the two was then given
+    are written beside it (`inviter_tests` stays 0 when the inviter had already earned every
+    reward an account may)."""
+
+    __tablename__ = "referrals"
+
+    invited_id: Mapped[int] = mapped_column(ForeignKey("users.id", ondelete="CASCADE"), primary_key=True)
+    inviter_id: Mapped[int] = mapped_column(ForeignKey("users.id", ondelete="CASCADE"), index=True)
+    created_at: Mapped[float] = mapped_column(Float, default=time.time)
+    rewarded_at: Mapped[float | None] = mapped_column(Float)
+    invited_tests: Mapped[int] = mapped_column(Integer, default=0)
+    inviter_tests: Mapped[int] = mapped_column(Integer, default=0)
+
+
+class RequestInvite(Base):
+    """The invite that came with a request for an account, while new accounts wait for the
+    admin (see approval.py). It is kept with the request and becomes a `Referral` when the
+    admin approves and the account is made."""
+
+    __tablename__ = "request_invites"
+
+    request_id: Mapped[int] = mapped_column(ForeignKey("account_requests.id", ondelete="CASCADE"), primary_key=True)
+    inviter_id: Mapped[int] = mapped_column(ForeignKey("users.id", ondelete="CASCADE"), index=True)
+    created_at: Mapped[float] = mapped_column(Float, default=time.time)
+
+
+class QuestionReport(Base):
+    """Someone saying a question has a mistake in it, for the admin to look at (see reports.py).
+    reason: "wrong_answer", "unclear", "typo" or "other". status: "open" until the admin has
+    dealt with the question, then "closed". A guest's report outlives the guest: when they
+    log in to their account the guest goes, and the report stays with nobody's name on it."""
+
+    __tablename__ = "question_reports"
+
+    id: Mapped[int] = mapped_column(primary_key=True)
+    question_id: Mapped[int] = mapped_column(ForeignKey("questions.id", ondelete="CASCADE"), index=True)
+    user_id: Mapped[int | None] = mapped_column(ForeignKey("users.id", ondelete="SET NULL"), index=True)
+    reason: Mapped[str] = mapped_column(String(16))
+    note: Mapped[str] = mapped_column(String(300), default="")
+    status: Mapped[str] = mapped_column(String(8), default="open", index=True)
+    created_at: Mapped[float] = mapped_column(Float, default=time.time)
+    closed_at: Mapped[float | None] = mapped_column(Float)
+
+
+# One person has at most one open report on a question: reporting again changes it.
+Index(
+    "ux_question_reports_open",
+    QuestionReport.question_id,
+    QuestionReport.user_id,
+    unique=True,
+    sqlite_where=QuestionReport.status == "open",
+    postgresql_where=QuestionReport.status == "open",
+)

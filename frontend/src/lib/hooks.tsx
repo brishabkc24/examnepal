@@ -1,8 +1,8 @@
 import { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState } from "react";
 import type { DependencyList, ReactNode } from "react";
 
-import { api, get, messageOf } from "./api";
-import type { Track, User } from "./types";
+import { api, forgetInvite, get, messageOf } from "./api";
+import type { Me, Track, User } from "./types";
 
 // ---------------------------------------------------------------- loading something
 
@@ -36,26 +36,43 @@ export function useLoad<T>(load: () => Promise<T>, deps: DependencyList): Loaded
 
 type SessionValue = {
   user: User | null;
+  /** Email is set up on the server: accounts confirm their email, and a forgotten password can be reset. */
+  mail: boolean;
+  /** False while this account still has its email to confirm. */
+  confirmed: boolean;
   error: string | undefined;
-  setUser: (user: User) => void;
+  /** The person has changed. `confirmed` is given where the server said it; left out, what was known stands. */
+  setUser: (user: User, confirmed?: boolean) => void;
   refresh: () => void;
 };
 
 const SessionContext = createContext<SessionValue | null>(null);
 
 export function SessionProvider({ children }: { children: ReactNode }) {
-  const loaded = useLoad(() => get<{ user: User }>("/api/me"), []);
-  const [changed, setChanged] = useState<User | null>(null);
+  const loaded = useLoad(() => get<Me>("/api/me"), []);
+  const [changed, setChanged] = useState<{ user: User; confirmed?: boolean } | null>(null);
   useEffect(() => setChanged(null), [loaded.data]);
+  const setUser = useCallback(
+    (user: User, confirmed?: boolean) => setChanged((before) => ({ user, confirmed: confirmed ?? before?.confirmed })),
+    [],
+  );
   const value = useMemo<SessionValue>(
     () => ({
-      user: changed ?? loaded.data?.user ?? null,
+      user: changed?.user ?? loaded.data?.user ?? null,
+      mail: loaded.data?.mail ?? false,
+      confirmed: changed?.confirmed ?? loaded.data?.confirmed ?? true,
       error: loaded.error,
-      setUser: setChanged,
+      setUser,
       refresh: loaded.reload,
     }),
-    [changed, loaded.data, loaded.error, loaded.reload],
+    [changed, loaded.data, loaded.error, loaded.reload, setUser],
   );
+  // An invite is for making an account. Once this device is signed in to one (made here,
+  // approved by the admin, or logged in to) the code it came in with has done its work.
+  const account = value.user !== null && !value.user.guest;
+  useEffect(() => {
+    if (account) forgetInvite();
+  }, [account]);
   return <SessionContext.Provider value={value}>{children}</SessionContext.Provider>;
 }
 

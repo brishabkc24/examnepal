@@ -7,13 +7,16 @@ import { useEffect, useRef, useState } from "react";
 import type { FormEvent } from "react";
 import { Link, useNavigate, useSearchParams } from "react-router-dom";
 
+import { ChangePassword, ConfirmEmail, ForgotPassword } from "../components/AccountSafety";
+import { ClassBox } from "../components/ClassBox";
+import { InviteBox } from "../components/InviteBox";
 import { PasswordInput } from "../components/PasswordInput";
 import { Skeleton } from "../components/States";
-import { api, get, logIn, logOut, messageOf, signUp } from "../lib/api";
+import { api, get, logIn, logOut, logOutEverywhere, messageOf, rememberedInvite, signUp } from "../lib/api";
 import { APP_NAME } from "../lib/brand";
 import { dayMonth, plural } from "../lib/format";
 import { useCatalog, useInstallPrompt, useLoad, useSession, useTitle } from "../lib/hooks";
-import type { AccountRequest, Billing, RequestState, User } from "../lib/types";
+import type { AccountRequest, Billing, Invites, RequestState, User } from "../lib/types";
 
 const CHECK_EVERY_MS = 20_000; // how often a waiting request is looked at again
 
@@ -25,20 +28,21 @@ function useNext(): string {
 }
 
 export function Account() {
-  const { user } = useSession();
+  const { user, confirmed } = useSession();
   const next = useNext();
   const navigate = useNavigate();
   const cameAsGuest = useRef(false);
+  const [unsent, setUnsent] = useState(false); // the code for a new account's email could not be sent
   useTitle("Account");
 
   useEffect(() => {
     if (!user) return;
-    if (user.guest) cameAsGuest.current = true;
-    else if (cameAsGuest.current && next) navigate(next, { replace: true }); // signed in, or approved while waiting here
-  }, [user, next, navigate]);
+    if (user.guest || !confirmed) cameAsGuest.current = true; // or with an email still to confirm: that too is finished here
+    else if (cameAsGuest.current && next) navigate(next, { replace: true }); // signed in, approved while waiting here, or confirmed
+  }, [user, confirmed, next, navigate]);
 
   if (!user) return <Skeleton rows={4} />;
-  return user.guest ? <GuestAccount /> : <MemberAccount user={user} />;
+  return user.guest ? <GuestAccount onUnsent={() => setUnsent(true)} /> : <MemberAccount user={user} unsent={unsent} />;
 }
 
 function InstallRow() {
@@ -57,8 +61,10 @@ function InstallRow() {
   );
 }
 
-function GuestAccount() {
+function GuestAccount({ onUnsent }: { onUnsent: () => void }) {
   const { setUser, refresh } = useSession();
+  const [forgot, setForgot] = useState(false); // "Forgot password?" was tapped on the log-in form
+  const [reset, setReset] = useState(false); // a new password has just been set: say so above the form
   const [search] = useSearchParams();
   const mode = search.get("have") === "account" ? "login" : "signup";
   const next = useNext();
@@ -73,6 +79,9 @@ function GuestAccount() {
   const [name, setName] = useState("");
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
+  // A friend's invite code: the one this device came in with through their link, or typed here.
+  const invites = useLoad(() => get<Invites>("/api/referral"), []).data;
+  const [invite, setInvite] = useState(rememberedInvite);
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string>();
 
@@ -82,12 +91,14 @@ function GuestAccount() {
     setError(undefined);
     try {
       if (mode === "login") {
-        setUser(await logIn(email, password));
+        const signed = await logIn(email, password);
+        setUser(signed.user, signed.confirmed ?? true);
         return;
       }
-      const made = await signUp(name, email, password);
+      const made = await signUp(name, email, password, invites?.on ? invite : "");
       if ("user" in made) {
-        setUser(made.user);
+        if (made.sent === false) onUnsent();
+        setUser(made.user, made.confirmed ?? true);
         return;
       }
       setPassword("");
@@ -148,6 +159,24 @@ function GuestAccount() {
           <span className="pass__text">The request for {asked.email} was turned down. You can ask again below.</span>
         </p>
       )}
+      {mode === "login" && reset && !forgot && (
+        <p className="pass request__note" role="status">
+          <span className="pass__title">Your password is changed</span>
+          <span className="pass__text">Log in with your new password.</span>
+        </p>
+      )}
+      {mode === "login" && forgot ? (
+        <ForgotPassword
+          startEmail={email}
+          onBack={() => setForgot(false)}
+          onDone={() => {
+            setPassword("");
+            setError(undefined);
+            setReset(true);
+            setForgot(false);
+          }}
+        />
+      ) : (
       <section className="account" aria-label={mode === "signup" ? "Sign up" : "Log in"}>
         <form key={mode} className="form account__form" onSubmit={(event) => void submit(event)} noValidate>
           {mode === "signup" && (
@@ -177,13 +206,42 @@ function GuestAccount() {
               {error ?? (mode === "signup" ? "Eight characters or more." : "")}
             </p>
           </div>
+          {mode === "signup" && invites?.on && (
+            <div className="field">
+              <label htmlFor="invite">Invite code (optional)</label>
+              <input
+                className="input classcode"
+                id="invite"
+                name="invite"
+                type="text"
+                autoComplete="off"
+                autoCapitalize="characters"
+                spellCheck={false}
+                maxLength={200}
+                aria-describedby="invite-help"
+                value={invite}
+                onChange={(event) => setInvite(event.target.value)}
+              />
+              <p className="help" id="invite-help">
+                If a friend invited you, you both get {plural(invites.tests, "free mock test")} when you hand in your first mock test.
+              </p>
+            </div>
+          )}
           <div>
             <button type="submit" className="btn btn--block" disabled={busy} aria-busy={busy}>
               {mode === "login" ? "Log in" : approval ? "Ask for my account" : "Create my account"}
             </button>
           </div>
+          {mode === "login" && (
+            <div>
+              <button type="button" className="linkbtn" onClick={() => setForgot(true)}>
+                Forgot password?
+              </button>
+            </div>
+          )}
         </form>
       </section>
+      )}
         </>
       )}
       <InstallRow />
@@ -222,14 +280,16 @@ function Waiting({ asked, onCheck, onChange, loginLink }: WaitingProps) {
   );
 }
 
-function MemberAccount({ user }: { user: User }) {
-  const { setUser, refresh } = useSession();
+function MemberAccount({ user, unsent }: { user: User; unsent: boolean }) {
+  const { setUser, refresh, confirmed } = useSession();
+  const [leaveNote, setLeaveNote] = useState<string>();
   const catalog = useCatalog();
   const [name, setName] = useState(user.name);
   const [track, setTrack] = useState(user.track ?? "");
   const [busy, setBusy] = useState(false);
   const [note, setNote] = useState<{ text: string; error: boolean }>();
-  const terms = useLoad(() => get<Billing>("/api/billing"), []).data;
+  const billing = useLoad(() => get<Billing>("/api/billing"), []);
+  const terms = billing.data;
 
   const save = async (event: FormEvent) => {
     event.preventDefault();
@@ -253,6 +313,19 @@ function MemberAccount({ user }: { user: User }) {
     setBusy(false);
   };
 
+  const leaveEverywhere = async () => {
+    setBusy(true);
+    setLeaveNote(undefined);
+    try {
+      await logOutEverywhere();
+      refresh(); // this device too: the app carries on as a new guest
+    } catch (problem) {
+      setLeaveNote(messageOf(problem));
+    } finally {
+      setBusy(false);
+    }
+  };
+
   return (
     <>
       <header className="head account__who">
@@ -264,6 +337,7 @@ function MemberAccount({ user }: { user: User }) {
           <p className="lead">{user.email}</p>
         </div>
       </header>
+      {!confirmed && user.email && <ConfirmEmail email={user.email} unsent={unsent} />}
       <section className="account" aria-label="Your details">
         <form className="form account__form" onSubmit={(event) => void save(event)} noValidate>
           <div className="field">
@@ -302,13 +376,17 @@ function MemberAccount({ user }: { user: User }) {
               </dd>
             </div>
             <div>
-              <dt>Paid tests to use</dt>
+              <dt>Paid and reward tests to use</dt>
               <dd>{terms.credits}</dd>
             </div>
           </dl>
           {terms.unlimited && (
             <p className="pass pass--quiet" role="note">
-              You have free access to every mock test of every exam. Sit as many as you like: nothing is taken from your tests.
+              {terms.free_for_all
+                ? "Mock tests are free for everyone for now. Sit as many as you like: nothing is taken from your tests."
+                : terms.institute
+                ? `Your class, ${terms.institute}, gives you every mock test of every exam free. Sit as many as you like: nothing is taken from your tests.`
+                : "You have free access to every mock test of every exam. Sit as many as you like: nothing is taken from your tests."}
             </p>
           )}
           {terms.pass_until && !terms.unlimited && (
@@ -316,21 +394,37 @@ function MemberAccount({ user }: { user: User }) {
               You hold a free pass until {dayMonth(terms.pass_until - 1)}: every mock test is free for you till then.
             </p>
           )}
-          <p className="ui muted">
-            After the free tests, each mock test costs Rs {terms.price}. Practice is always free.
-            {terms.providers.length === 0 && " Online payment opens soon."}
-          </p>
+          {!terms.free_for_all && (
+            <p className="ui muted">
+              After the free tests, each mock test costs Rs {terms.price}. Practice is always free.
+              {terms.providers.length === 0 && " Online payment opens soon."}
+            </p>
+          )}
         </section>
       )}
+      <InviteBox />
+      <ClassBox onChanged={billing.reload} />
       <InstallRow />
+      <ChangePassword />
       <section className="opens account__leave">
         <h2>Log out</h2>
-        <p>Your progress stays with your account. This device goes back to being a guest.</p>
+        <p>
+          Your progress stays with your account. This device goes back to being a guest. Logging out of all devices
+          also signs out every other phone and computer you have used.
+        </p>
         <div className="head__actions">
           <button type="button" className="btn btn--quiet" onClick={() => void leave()} disabled={busy}>
             Log out
           </button>
+          <button type="button" className="btn btn--quiet" onClick={() => void leaveEverywhere()} disabled={busy}>
+            Log out of all devices
+          </button>
         </div>
+        {leaveNote && (
+          <p className="help help--error" role="alert">
+            {leaveNote}
+          </p>
+        )}
       </section>
     </>
   );

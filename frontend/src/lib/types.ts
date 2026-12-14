@@ -1,6 +1,10 @@
 /** The shapes the server sends. Kept in step with backend/app/routes_*.py. */
 
 export type User = { id: number; name: string; email: string | null; guest: boolean; track: string | null };
+/** The person, and what the server says about email: see backend/app/codes.py. `mail`: email is set up,
+ * so accounts confirm their email and a forgotten password can be reset. `confirmed`: false while
+ * this account still has its email to confirm. A server from before email leaves both out. */
+export type Me = { user: User; mail?: boolean; confirmed?: boolean };
 
 export type Topic = { name: string; count: number };
 export type Subject = { slug: string; name: string; mcq: number; qa: number; topics: Topic[] };
@@ -38,6 +42,8 @@ export type SavedQuestion = OpenQuestion & { subject: string; track: string };
 export type PaperQuestion = Question & { marks: number; section: string };
 export type ReviewQuestion = PaperQuestion & { answer: number; explanation: string; chosen: number | null };
 export type SectionResult = { label: string; score: number; max: number; correct: number; wrong: number; skipped: number };
+/** A topic of the paper that went badly: `right` of its `total` questions. `exam` and `subject` are slugs, for the practice link. */
+export type WeakTopic = { exam: string; subject: string; subject_name: string; topic: string; right: number; total: number };
 
 export type RunningAttempt = {
   id: number;
@@ -64,6 +70,8 @@ export type FinishedAttempt = {
   sections: SectionResult[];
   rank: number;
   sittings: number;
+  weak_topics: WeakTopic[]; // the three weakest of this paper, weakest first; none after a perfect one
+  held_back?: number; // questions left out of `review` because they are on a test the person is sitting now
   review: ReviewQuestion[];
 };
 export type Attempt = RunningAttempt | FinishedAttempt;
@@ -146,13 +154,61 @@ export type Billing = {
   free_left: number;
   credits: number; // paid tests not used yet
   pass_until: number | null; // a free pass (the week's best scorer wins one): tests cost nothing until then
-  unlimited: boolean; // the admin has given this account every mock test for nothing
+  unlimited: boolean; // every mock test is free for this account: the admin's free access, or their class
+  institute: string | null; // the class that makes them free, when it is a class
+  free_for_all: boolean; // the admin has made mock tests free for every account for now
   price: number;
   currency: string;
   can_start: boolean;
   providers: { name: string; label: string }[];
+  mail?: boolean; // email is set up on the server
+  confirmed?: boolean; // false: this account must confirm its email before it can start a mock test
 };
 export type Order = { reference: string; provider: string; amount: number; tests: number; pay: { url: string; fields?: Record<string, string> } };
+
+/** Invites: see backend/app/referral.py. `on` is false while invites are switched off, and
+ *  `tests` is what each of two friends gets when the invited one hands in a first mock test.
+ *  A guest is told those two and has no `code`. `joined`: accounts made with this person's
+ *  code. `rewards`: how many of them have paid (at most `max_rewards`), `earned` tests in all.
+ *  `invited_by`: the friend who invited this account, by first name. */
+export type Invites = {
+  on: boolean;
+  tests: number;
+  max_rewards: number;
+  code: string | null;
+  joined: number;
+  rewards: number;
+  earned: number;
+  invited_by: { name: string; rewarded: boolean; tests: number } | null;
+};
+
+/** An institute's class: see backend/app/institutes.py. `last_day` is a date, "2027-03-31". */
+export type ClassInfo = { id: number; name: string; seats: number; used: number; ends_at: number; last_day: string; ended: boolean; code: string };
+/** An institute as the admin sees it, with the teacher's account. */
+export type AdminInstitute = ClassInfo & { teacher: { name: string; email: string }; created_at: number };
+/** The class this person holds a seat in, and the classes they teach. */
+export type MyClasses = {
+  member: { name: string; teacher: string; ends_at: number; ended: boolean; joined_at: number } | null;
+  teaching: { id: number; name: string; seats: number; used: number; ends_at: number; ended: boolean }[];
+};
+/** A student as the teacher sees them: `best` and `average` are percentages of the marks, over
+ *  finished tests. `hint` is the start of their email, there only when another student has the same name. */
+export type ClassStudent = {
+  id: number;
+  name: string;
+  hint: string | null;
+  tests: number;
+  best: number | null;
+  average: number | null;
+  last_active: number;
+  joined_at: number;
+};
+export type ClassView = { institute: ClassInfo; students: ClassStudent[] };
+export type StudentTests = {
+  institute: { id: number; name: string };
+  student: { id: number; name: string };
+  tests: { test: string; exam: string; score: number; max: number; percent: number; at: number }[];
+};
 
 export type AdminQuestion = {
   id: number;
@@ -167,11 +223,26 @@ export type AdminQuestion = {
   explanation: string;
   active: boolean;
 };
+
+/** What a person may say is wrong with a question: see backend/app/reports.py. */
+export type ReportReason = "wrong_answer" | "unclear" | "typo" | "other";
+/** A question people have reported, as the admin sees it: `count` people, and what the latest of them said. */
+export type ReportedQuestion = AdminQuestion & {
+  track: string;
+  exam: string;
+  subject_name: string;
+  count: number;
+  reports: { reason: ReportReason; note: string; at: number }[];
+};
+
 export type AdminOverview = {
   people: { total: number; accounts: number; active_today: number; new_this_week: number };
   answers: number;
   tests_taken: number;
   approval: { on: boolean; waiting: number };
+  free_for_all: boolean; // mock tests are free for every account just now
+  reports: { waiting: number }; // questions with a report the admin has not dealt with
+  referral: { on: boolean; tests: number; joined: number; rewarded: number }; // tests given as rewards for invites
   billing: { free_used: number; paid_used: number; unused: number; granted: number; payments: number; rupees: number; free_access: number };
   tracks: {
     slug: string;

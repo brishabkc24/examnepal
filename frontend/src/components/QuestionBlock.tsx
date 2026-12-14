@@ -4,16 +4,18 @@
  * answer sheet. Once the right answer may be shown, its box turns green and a
  * wrong choice turns red, each with a word beside it so colour is never the
  * only sign. The right box then shows a tick and a wrong one a cross; the
- * letter stays in the box, hidden, so it is still read out.
+ * letter stays in the box, hidden, so it is still read out. With the answer
+ * showing, a small "Report" sits under the question for anyone who finds a
+ * mistake in it; a running test shows no answer, so it has none.
  */
 
-import { useState } from "react";
-import type { ReactNode } from "react";
+import { useEffect, useId, useRef, useState } from "react";
+import type { FormEvent, ReactNode } from "react";
 
-import { api } from "../lib/api";
-import { LETTERS } from "../lib/format";
-import type { Question } from "../lib/types";
-import { CheckIcon, CrossIcon, SaveIcon } from "./Icons";
+import { api, messageOf } from "../lib/api";
+import { LETTERS, REPORT_REASONS } from "../lib/format";
+import type { Question, ReportReason } from "../lib/types";
+import { CheckIcon, CrossIcon, FlagIcon, SaveIcon } from "./Icons";
 import { Rich } from "./Rich";
 
 type Props = {
@@ -105,6 +107,7 @@ export function QuestionBlock({ question, order, chosen, answer, onChoose, numbe
         })}
       </ol>
       {children}
+      {shown && <ReportButton questionId={question.id} />}
     </article>
   );
 }
@@ -138,5 +141,127 @@ export function SaveButton({ questionId, saved, onChange }: { questionId: number
     <button type="button" className="iconbtn" aria-pressed={on} aria-label={on ? "Remove from saved" : "Save this question"} onClick={toggle}>
       <SaveIcon filled={on} />
     </button>
+  );
+}
+
+/**
+ * Tells the admin a question has a mistake in it: a reason, a short note if
+ * wanted, and Send. Once sent it only says thanks, so the same report cannot
+ * go twice in a row. Shown only where the answer is showing.
+ */
+export function ReportButton({ questionId }: { questionId: number }) {
+  const id = useId();
+  const [stage, setStage] = useState<"closed" | "open" | "sent">("closed");
+  const [reason, setReason] = useState<ReportReason>();
+  const [note, setNote] = useState("");
+  const [busy, setBusy] = useState(false);
+  const [error, setError] = useState<string>();
+  const opener = useRef<HTMLButtonElement>(null);
+  const form = useRef<HTMLFormElement>(null);
+  const thanks = useRef<HTMLParagraphElement>(null);
+
+  // The keyboard goes where the eye goes: into the choices when they open, to the thanks once sent.
+  useEffect(() => {
+    if (stage === "open") form.current?.querySelector("input")?.focus();
+    else if (stage === "sent") thanks.current?.focus();
+  }, [stage]);
+
+  const close = () => {
+    setStage("closed");
+    setError(undefined);
+    opener.current?.focus();
+  };
+
+  const send = async (event: FormEvent) => {
+    event.preventDefault();
+    if (!reason || busy) return;
+    setBusy(true);
+    setError(undefined);
+    try {
+      await api("POST", `/api/questions/${questionId}/report`, { reason, note });
+      setStage("sent");
+    } catch (problem) {
+      setError(messageOf(problem));
+    } finally {
+      setBusy(false);
+    }
+  };
+
+  if (stage === "sent") {
+    return (
+      <div className="report" lang="en">
+        <p className="report__thanks" role="status" tabIndex={-1} ref={thanks}>
+          Thanks. We will check this question.
+        </p>
+      </div>
+    );
+  }
+  return (
+    <div className="report" lang="en">
+      <button
+        type="button"
+        className="report__open"
+        ref={opener}
+        aria-expanded={stage === "open"}
+        aria-controls={stage === "open" ? `${id}-form` : undefined}
+        aria-label="Report this question"
+        onClick={() => (stage === "open" ? close() : setStage("open"))}
+      >
+        <FlagIcon />
+        Report
+      </button>
+      {stage === "open" && (
+        <form
+          className="report__form"
+          id={`${id}-form`}
+          ref={form}
+          onSubmit={(event) => void send(event)}
+          onKeyDown={(event) => event.key === "Escape" && !busy && close()}
+          noValidate
+        >
+          <fieldset className="field">
+            <legend>What is wrong with this question?</legend>
+            <div className="report__reasons">
+              {REPORT_REASONS.map((item) => (
+                <label key={item.key} htmlFor={`${id}-${item.key}`}>
+                  <input
+                    id={`${id}-${item.key}`}
+                    type="radio"
+                    name={`${id}-reason`}
+                    checked={reason === item.key}
+                    onChange={() => setReason(item.key)}
+                  />
+                  {item.label}
+                </label>
+              ))}
+            </div>
+          </fieldset>
+          <div className="field">
+            <label htmlFor={`${id}-note`}>A short note, if you like</label>
+            <input
+              className="input"
+              id={`${id}-note`}
+              type="text"
+              autoComplete="off"
+              maxLength={300}
+              aria-describedby={`${id}-help`}
+              value={note}
+              onChange={(event) => setNote(event.target.value)}
+            />
+            <p className={error ? "help help--error" : "help"} id={`${id}-help`} role={error ? "alert" : undefined}>
+              {error ?? ""}
+            </p>
+          </div>
+          <div className="report__actions">
+            <button type="submit" className="btn btn--small" disabled={!reason || busy} aria-busy={busy}>
+              Send
+            </button>
+            <button type="button" className="btn btn--quiet btn--small" disabled={busy} onClick={close}>
+              Cancel
+            </button>
+          </div>
+        </form>
+      )}
+    </div>
   );
 }

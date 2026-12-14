@@ -92,6 +92,8 @@ def open_sign_up(monkeypatch):
     approval (test_approval.py) switch it on for themselves."""
     monkeypatch.setenv("EXAMAPP_APPROVE_ACCOUNTS", "off")
     monkeypatch.delenv("EXAMAPP_ADMIN_USER", raising=False)
+    monkeypatch.delenv("EXAMAPP_FREE_FOR_ALL", raising=False)
+    monkeypatch.delenv("EXAMAPP_MAIL", raising=False)  # email is off unless a test passes a mailer (test_mail.py)
 
 
 @pytest.fixture

@@ -372,6 +372,7 @@ a.row:focus-visible { outline: 3px solid var(--color-focus); outline-offset: 2px
 .freeaccess__email { overflow-wrap: anywhere; }
 .freeaccess__list caption { padding-bottom: var(--space-xs); color: var(--color-muted); font-size: var(--text-sm); text-align: left; }
 /* a setting with a switch: the words on the left, the switch on the right */
+.freeforall { margin-top: var(--space-md); }
 .switchrow { display: flex; align-items: center; justify-content: space-between; gap: var(--space-lg); max-width: 44rem; }
 .switchrow h2 { font-size: var(--text-lg); }
 .switchrow p { margin-top: var(--space-2xs); color: var(--color-muted); font-size: var(--text-sm); line-height: 1.5; }
@@ -408,6 +409,51 @@ a.row:focus-visible { outline: 3px solid var(--color-focus); outline-offset: 2px
 @media (max-width: 30rem) { .pager small { order: -1; flex-basis: 100%; } }
 .tabs + .rows, .tabs + .review { margin-top: var(--space-md); }
 .table .inline { flex-wrap: nowrap; gap: var(--space-md); }
+
+/* ------------------------------------------------------------ reporting a question */
+
+/* Under a question whose answer is showing: a small grey "Report" at the right, out of the way. */
+.report { display: grid; justify-items: end; margin-top: var(--space-sm); }
+.report__open {
+  display: inline-flex; align-items: center; gap: var(--space-2xs); min-height: 36px; padding: 0 var(--space-sm);
+  border: 0; border-radius: var(--radius-pill); background: none; color: var(--color-muted); cursor: pointer;
+  font-size: var(--text-sm); font-weight: 600;
+  -webkit-tap-highlight-color: transparent;
+  transition: color var(--dur-short) var(--ease-out), background-color var(--dur-short) var(--ease-out);
+}
+.report__open .icon { width: 16px; height: 16px; }
+.report__open[aria-expanded="true"] { background: var(--color-paper-2); color: var(--color-ink); }
+.report__open:focus-visible { outline: 3px solid var(--color-focus); outline-offset: 2px; }
+@media (hover: hover) { .report__open:hover { background: var(--color-paper-2); color: var(--color-ink); } }
+@media (pointer: coarse) { .report__open { min-height: 44px; } }
+.report__form {
+  justify-self: stretch; display: grid; gap: var(--space-md); margin-top: var(--space-xs); padding: var(--space-md);
+  border: var(--rule-hair) solid var(--color-rule); border-radius: 18px; background: var(--color-paper);
+  animation: drop-in var(--dur-short) var(--ease-out) both;
+}
+.report__reasons { display: flex; flex-wrap: wrap; gap: 0 var(--space-lg); }
+.report__reasons label { display: inline-flex; align-items: center; gap: var(--space-xs); min-height: var(--control); cursor: pointer; }
+.report__actions { display: flex; flex-wrap: wrap; gap: var(--space-sm); }
+.report__thanks { padding: var(--space-xs) var(--space-sm); color: var(--color-muted); font: 600 var(--text-sm)/1.4 var(--font-body); }
+.report__thanks:focus-visible { outline: 3px solid var(--color-focus); outline-offset: 2px; border-radius: var(--radius-pill); }
+
+/* The admin's list of reported questions: a card a question, the marked answer in green. */
+.reported { display: grid; gap: var(--space-md); margin: var(--space-md) 0 0; padding: 0; list-style: none; }
+.reported > li { display: grid; gap: var(--space-md); min-width: 0; max-width: 52rem; }
+.reported__head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--space-xs) var(--space-md); }
+.reported .reported__text { color: var(--color-ink); font-size: var(--text-lg); font-weight: 650; line-height: 1.45; overflow-wrap: break-word; }
+.reported__options { display: grid; gap: var(--space-2xs); margin: 0; padding: 0; list-style: none; }
+.reported__options > li {
+  display: flex; flex-wrap: wrap; align-items: baseline; gap: var(--space-2xs) var(--space-sm); min-width: 0;
+  padding: var(--space-xs) var(--space-sm); border: var(--rule-hair) solid var(--color-rule); border-radius: 12px;
+}
+.reported__options > li > span { flex: 1 1 12rem; min-width: 0; overflow-wrap: break-word; }
+.reported__options > li.is-right { border-color: var(--color-success); background: var(--color-success-soft); color: var(--color-ink); }
+.reported__options > li.is-right small { color: oklch(42% 0.14 152); font-weight: 700; white-space: nowrap; }
+.reported .table-wrap { margin-top: 0; padding-inline: 0; }
+.reported .table td:first-child, .reported .table td:last-child { white-space: nowrap; }
+.reported__note { min-width: 10rem; overflow-wrap: anywhere; }
+.reported .head__actions { margin-top: 0; gap: var(--space-sm); }
 
 /* ------------------------------------------------------------ less motion */
 

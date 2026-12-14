@@ -14,6 +14,9 @@ import "./styles/sitting.css";
 import "./styles/results.css";
 
 import { App } from "./App";
+import { rememberInvite } from "./lib/api";
+
+rememberInvite(); // before the first screen, so a friend's link is kept wherever the person goes next
 
 createRoot(document.getElementById("root")!).render(
   <StrictMode>

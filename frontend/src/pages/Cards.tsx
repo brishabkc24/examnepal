@@ -9,7 +9,7 @@ import { useState } from "react";
 import { Link, useParams } from "react-router-dom";
 
 import { CountUp } from "../components/Motion";
-import { SaveButton } from "../components/QuestionBlock";
+import { ReportButton, SaveButton } from "../components/QuestionBlock";
 import { ResultHero } from "../components/ResultHero";
 import { Rich } from "../components/Rich";
 import { FocusBar } from "../components/Shell";
@@ -117,12 +117,15 @@ function Deck({ cards, title, back, onAgain }: { cards: Card[]; title: string; b
             <Rich text={card.text} />
           </h2>
           {open ? (
-            <div className="well card__answer">
-              <h3>A model answer</h3>
-              <p>
-                <Rich text={card.explanation} />
-              </p>
-            </div>
+            <>
+              <div className="well card__answer">
+                <h3>A model answer</h3>
+                <p>
+                  <Rich text={card.explanation} />
+                </p>
+              </div>
+              <ReportButton questionId={card.id} />
+            </>
           ) : (
             <p className="card__hint">Answer it in your own words first, then show the model answer.</p>
           )}

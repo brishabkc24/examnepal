@@ -1,7 +1,8 @@
 /**
- * The admin page: the numbers, the people asking for an account, the question bank, and
- * two ways to add to it (one question in a form, or many pasted in the format of the
- * seed files). It exists only when the server has an admin password set.
+ * The admin page: the numbers, the people asking for an account, the question bank, the
+ * questions people have reported, and two ways to add to the bank (one question in a form,
+ * or many pasted in the format of the seed files). It exists only when the server has an
+ * admin password set.
  */
 
 import { useEffect, useState } from "react";
@@ -9,18 +10,21 @@ import type { FormEvent } from "react";
 import { Link, useSearchParams } from "react-router-dom";
 
 import { PasswordInput } from "../components/PasswordInput";
-import { withoutFigures } from "../components/Rich";
+import { Rich, withoutFigures } from "../components/Rich";
 import { Empty, ErrorNote, Load } from "../components/States";
 import { admin, adminLogIn, adminLogOut, adminSignedIn, adminStatus, messageOf } from "../lib/api";
-import { LETTERS, dayMonth, percent, plural } from "../lib/format";
+import { LETTERS, REPORT_REASONS, dayMonth, percent, plural } from "../lib/format";
 import { useLoad, useTitle } from "../lib/hooks";
-import type { AccountRequest, AdminOverview, AdminQuestion, FreeAccessHolder, Winner } from "../lib/types";
+import type { AccountRequest, AdminOverview, AdminQuestion, FreeAccessHolder, ReportedQuestion, Winner } from "../lib/types";
+import { Institutes } from "./AdminInstitutes";
 
 type TrackInfo = AdminOverview["tracks"][number];
 const VIEWS = [
   { key: "overview", label: "Overview" },
   { key: "accounts", label: "Accounts" },
+  { key: "institutes", label: "Institutes" },
   { key: "questions", label: "Questions" },
+  { key: "reports", label: "Reports" },
   { key: "add", label: "Add one" },
   { key: "import", label: "Add many" },
 ];
@@ -121,13 +125,19 @@ function Desk({ onSignedOut }: { onSignedOut: () => void }) {
     if (overview.error && !adminSignedIn()) onSignedOut(); // the pass ran out
   }, [overview.error, onSignedOut]);
 
+  // What is waiting for the admin, shown as a count on its tab.
+  const waiting: Record<string, number | undefined> = {
+    accounts: overview.data?.approval.waiting,
+    reports: overview.data?.reports.waiting,
+  };
+
   return (
     <>
       <nav className="tabs" aria-label="Admin sections">
         {VIEWS.map((item) => (
           <Link key={item.key} to={item.key === "overview" ? "?" : `?view=${item.key}`} aria-current={view === item.key ? "page" : undefined}>
             {item.label}
-            {item.key === "accounts" && overview.data && overview.data.approval.waiting > 0 && ` (${overview.data.approval.waiting})`}
+            {(waiting[item.key] ?? 0) > 0 && ` (${waiting[item.key]})`}
           </Link>
         ))}
       </nav>
@@ -135,8 +145,12 @@ function Desk({ onSignedOut }: { onSignedOut: () => void }) {
         {(data) =>
           view === "accounts" ? (
             <Accounts on={data.approval.on} onDecided={overview.reload} />
+          ) : view === "institutes" ? (
+            <Institutes />
           ) : view === "questions" ? (
             <Questions tracks={data.tracks} />
+          ) : view === "reports" ? (
+            <Reports tracks={data.tracks} onDealt={overview.reload} />
           ) : view === "add" ? (
             <QuestionForm tracks={data.tracks} />
           ) : view === "import" ? (
@@ -327,6 +341,14 @@ function Overview({ data }: { data: AdminOverview }) {
           </span>
         </p>
       )}
+      {data.reports.waiting > 0 && (
+        <p className="pass request__note" role="status">
+          <span className="pass__title">{plural(data.reports.waiting, "reported question")} waiting for you</span>
+          <span className="pass__text">
+            <Link to="?view=reports">Open Reports</Link> to fix, hide or pass each one.
+          </span>
+        </p>
+      )}
       <dl className="stats stats--four">
         <div>
           <dt>People</dt>
@@ -364,7 +386,12 @@ function Overview({ data }: { data: AdminOverview }) {
             <dt>Rupees taken online</dt>
             <dd>{data.billing.rupees}</dd>
           </div>
+          <div>
+            <dt>Tests given for invites</dt>
+            <dd>{data.referral.tests}</dd>
+          </div>
         </dl>
+        <FreeForAll start={data.free_for_all} />
         <GiveTests />
         <FreeAccess />
       </section>
@@ -447,6 +474,51 @@ function Overview({ data }: { data: AdminOverview }) {
           </ul>
         </section>
       ))}
+    </>
+  );
+}
+
+/** The admin's switch that makes every mock test free for every account, until it is turned off again. */
+function FreeForAll({ start }: { start: boolean }) {
+  const [on, setOn] = useState(start);
+  const [busy, setBusy] = useState(false);
+  const [note, setNote] = useState<{ text: string; error: boolean }>();
+
+  const flip = async () => {
+    setBusy(true);
+    setNote(undefined);
+    try {
+      const done = await admin<{ on: boolean }>("POST", "/free-for-all", { on: !on });
+      setOn(done.on);
+      setNote({
+        text: done.on ? "Mock tests are now free for every account." : "Mock tests cost the usual price again. Nobody lost a test they held.",
+        error: false,
+      });
+    } catch (problem) {
+      setNote({ text: messageOf(problem), error: true });
+    } finally {
+      setBusy(false);
+    }
+  };
+
+  return (
+    <>
+      <div className="admin-card switchrow freeforall">
+        <div>
+          <h2 id="free-for-all">Mock tests free for everyone</h2>
+          <p>
+            {on
+              ? "On: every account sits every mock test for nothing. Wallets are not touched. A guest still has to create an account."
+              : "Off: each account gets its free tests, then pays the price for each test."}
+          </p>
+        </div>
+        <button type="button" className="switch" role="switch" aria-checked={on} aria-labelledby="free-for-all" disabled={busy} onClick={() => void flip()}>
+          <span className="switch__knob" />
+        </button>
+      </div>
+      <p className={note?.error ? "help help--error request__said" : "help request__said"} role="status">
+        {note?.text ?? ""}
+      </p>
     </>
   );
 }
@@ -586,6 +658,170 @@ function FreeAccess() {
         </div>
       )}
     </div>
+  );
+}
+
+type Reported = { questions: ReportedQuestion[]; total: number };
+const REASON_LABELS: Record<string, string> = Object.fromEntries(REPORT_REASONS.map((item) => [item.key, item.label]));
+
+/** The questions people have reported, the most reported first. Each one is dealt with in
+ *  one of three ways: fix it, hide it, or say nothing is wrong. Any of them takes it off the list. */
+function Reports({ tracks, onDealt }: { tracks: TrackInfo[]; onDealt: () => void }) {
+  const [round, setRound] = useState(0);
+  const list = useLoad(() => admin<Reported>("GET", "/reports"), [round]);
+  const [editing, setEditing] = useState<ReportedQuestion>();
+  const [busy, setBusy] = useState<string>();
+  const [note, setNote] = useState<{ text: string; error: boolean }>();
+
+  const deal = async (question: ReportedQuestion, how: "fixed" | "hide" | "pass") => {
+    setBusy(`${question.id} ${how}`);
+    setNote(undefined);
+    try {
+      if (how === "hide") await admin("DELETE", `/questions/${question.id}`);
+      else await admin("POST", `/reports/${question.id}/close`);
+      setNote({
+        text:
+          how === "fixed"
+            ? "Saved the question and closed the reports on it."
+            : how === "hide"
+              ? "Hidden. Students no longer get this question, and the reports on it are closed."
+              : "Closed the reports. The question stays as it is.",
+        error: false,
+      });
+    } catch (problem) {
+      setNote({ text: messageOf(problem), error: true });
+    } finally {
+      setBusy(undefined);
+      setRound((n) => n + 1);
+      onDealt(); // the count on the tab
+    }
+  };
+
+  if (editing) {
+    return (
+      <QuestionForm
+        tracks={tracks}
+        fixedTrack={editing.track}
+        question={editing}
+        onDone={() => {
+          setEditing(undefined);
+          void deal(editing, "fixed"); // a saved fix is the answer to the reports
+        }}
+        onCancel={() => setEditing(undefined)}
+      />
+    );
+  }
+
+  return (
+    <>
+      <p className={note?.error ? "help help--error request__said" : "help request__said"} role="status">
+        {note?.text ?? ""}
+      </p>
+      <Load from={list} rows={4}>
+        {(data) =>
+          data.questions.length ? (
+            <>
+              {data.total > data.questions.length && (
+                <p className="ui muted">
+                  Showing the {data.questions.length} most reported, of {data.total}.
+                </p>
+              )}
+              <ol className="reported">
+                {data.questions.map((question) => {
+                  const lang = question.lang === "ne" ? "ne" : undefined;
+                  return (
+                    <li key={question.id} className="admin-card">
+                      <div className="reported__head">
+                        <small className="muted">
+                          {[question.exam, question.subject_name, question.topic].filter(Boolean).join(", ")}
+                          {!question.active && ", hidden"}
+                        </small>
+                        <span className="tag">{plural(question.count, "report")}</span>
+                      </div>
+                      <p className="reported__text" lang={lang}>
+                        <Rich text={question.text} />
+                      </p>
+                      {question.kind === "mcq" && (
+                        <ol className="reported__options" lang={lang}>
+                          {question.options.map((option, place) => (
+                            <li key={place} className={place === question.answer ? "is-right" : undefined}>
+                              <b lang="en">{LETTERS[place]}</b>
+                              <span>
+                                <Rich text={option} />
+                              </span>
+                              {place === question.answer && <small lang="en">Marked right</small>}
+                            </li>
+                          ))}
+                        </ol>
+                      )}
+                      {question.explanation && (
+                        <div className="well">
+                          <h3>{question.kind === "mcq" ? "Explanation" : "Model answer"}</h3>
+                          <p lang={lang}>
+                            <Rich text={question.explanation} />
+                          </p>
+                        </div>
+                      )}
+                      <div className="table-wrap">
+                        <table className="table">
+                          <caption className="visually-hidden">What people said about this question</caption>
+                          <thead>
+                            <tr>
+                              <th scope="col">Reason</th>
+                              <th scope="col">Note</th>
+                              <th scope="col">When</th>
+                            </tr>
+                          </thead>
+                          <tbody>
+                            {question.reports.map((said, place) => (
+                              <tr key={place}>
+                                <td>{REASON_LABELS[said.reason] ?? said.reason}</td>
+                                <td className="reported__note">{said.note || <span className="muted">No note</span>}</td>
+                                <td>{dayMonth(said.at)}</td>
+                              </tr>
+                            ))}
+                          </tbody>
+                        </table>
+                      </div>
+                      {question.count > question.reports.length && (
+                        <p className="ui muted">
+                          Showing the latest {question.reports.length} of {question.count} reports.
+                        </p>
+                      )}
+                      <div className="head__actions">
+                        <button type="button" className="btn btn--small" disabled={busy !== undefined} onClick={() => setEditing(question)}>
+                          Edit question
+                        </button>
+                        <button
+                          type="button"
+                          className="btn btn--quiet btn--small"
+                          disabled={busy !== undefined}
+                          aria-busy={busy === `${question.id} hide`}
+                          onClick={() => void deal(question, "hide")}
+                        >
+                          Hide question
+                        </button>
+                        <button
+                          type="button"
+                          className="btn btn--quiet btn--small"
+                          disabled={busy !== undefined}
+                          aria-busy={busy === `${question.id} pass`}
+                          onClick={() => void deal(question, "pass")}
+                        >
+                          Nothing wrong
+                        </button>
+                      </div>
+                    </li>
+                  );
+                })}
+              </ol>
+            </>
+          ) : (
+            <Empty title="No reports waiting.">A question a student reports appears here for you to fix, hide or pass.</Empty>
+          )
+        }
+      </Load>
+    </>
   );
 }
 
@@ -761,9 +997,10 @@ function Questions({ tracks }: { tracks: TrackInfo[] }) {
   );
 }
 
-type FormProps = { tracks: TrackInfo[]; fixedTrack?: string; question?: AdminQuestion; onDone?: () => void };
+/** `onDone` is told when an edit is saved, and when it is given up unless `onCancel` is there to hear that. */
+type FormProps = { tracks: TrackInfo[]; fixedTrack?: string; question?: AdminQuestion; onDone?: () => void; onCancel?: () => void };
 
-function QuestionForm({ tracks, fixedTrack, question, onDone }: FormProps) {
+function QuestionForm({ tracks, fixedTrack, question, onDone, onCancel }: FormProps) {
   const [trackSlug, setTrackSlug] = useState(fixedTrack ?? tracks[0]?.slug ?? "");
   const track = tracks.find((item) => item.slug === trackSlug) ?? tracks[0];
   const [subject, setSubject] = useState(question?.subject ?? track?.subjects[0]?.slug ?? "");
@@ -908,7 +1145,7 @@ function QuestionForm({ tracks, fixedTrack, question, onDone }: FormProps) {
           {question ? "Save the changes" : "Add the question"}
         </button>
         {question && (
-          <button type="button" className="btn btn--quiet" onClick={onDone}>
+          <button type="button" className="btn btn--quiet" onClick={onCancel ?? onDone}>
             Cancel
           </button>
         )}

@@ -6,13 +6,15 @@ import random
 import time
 from typing import Literal
 
-from fastapi import APIRouter, Depends, HTTPException, Query, Request
+from fastapi import APIRouter, Depends, HTTPException, Path, Query, Request
 from pydantic import BaseModel, Field
 from sqlalchemy import delete, func, select
+from sqlalchemy.exc import IntegrityError
 from sqlalchemy.orm import Session
 
 from .deps import current_user, get_db
 from .models import Attempt, Bookmark, Question, Response, Subject, Test, Track, User
+from .reports import ReportError, clean_note, clean_reason, file_report
 
 router = APIRouter(prefix="/api")
 
@@ -20,6 +22,10 @@ NEPAL_OFFSET_SECONDS = 5 * 3600 + 45 * 60  # a "day" of study is a day in Nepal
 DAY = 86400
 STREAK_LOOKBACK_DAYS = 400
 CHART_DAYS = 14
+MAX_ID = 2**31 - 1  # the largest number a question can have
+GRACE_SECONDS = 20  # a mock test's answers handed in on time may land a little late
+
+ON_THE_PAPER = "This question is on the test you are sitting. You can save it once the test is handed in."
 
 
 # ---------------------------------------------------------------- helpers
@@ -51,6 +57,22 @@ def latest_results(db: Session, user_id: int) -> dict[int, bool]:
 
 def saved_ids(db: Session, user_id: int) -> set[int]:
     return set(db.scalars(select(Bookmark.question_id).where(Bookmark.user_id == user_id)))
+
+
+def running_paper(db: Session, user_id: int, now: float | None = None) -> set[int]:
+    """The questions on the mock tests this person is sitting just now.
+
+    Practice, cards, saved questions and old results all show answers, so each of them
+    leaves these questions out until the paper is handed in or its time is up. Otherwise
+    the answers to a running test could be read off another screen.
+    """
+    now = time.time() if now is None else now
+    papers = db.scalars(
+        select(Attempt.items).where(
+            Attempt.user_id == user_id, Attempt.submitted_at.is_(None), Attempt.deadline_at >= now - GRACE_SECONDS
+        )
+    )
+    return {item["q"] for items in papers for item in items}
 
 
 def pool_sizes(db: Session) -> dict[int, int]:
@@ -211,6 +233,7 @@ def practice(
 
     "mix" gives questions you have not seen first, then ones you got wrong, then the rest.
     `post` keeps a set from all subjects to the subjects of one of the exams inside the exam.
+    Questions on a mock test the person is sitting are left out (see running_paper).
     """
     subjects = _subjects_for(db, track, subject)
     if post and not subject:
@@ -223,7 +246,8 @@ def practice(
     )
     if topic:
         query = query.where(Question.topic == topic)
-    pool = list(db.scalars(query))
+    sitting = running_paper(db, user.id)
+    pool = [qid for qid in db.scalars(query) if qid not in sitting]
     saved = saved_ids(db, user.id)
     latest = latest_results(db, user.id)
 
@@ -250,7 +274,7 @@ def practice(
 
 
 class AnswerItem(BaseModel):
-    question_id: int
+    question_id: int = Field(ge=1, le=MAX_ID)
     chosen: int | None = Field(default=None, ge=0, le=3)
     knew: bool | None = None  # for an interview card: did you know the answer?
 
@@ -261,13 +285,18 @@ class AnswersBody(BaseModel):
 
 @router.post("/practice/answers")
 def record_answers(body: AnswersBody, user: User = Depends(current_user), db: Session = Depends(get_db)) -> dict:
-    """Keeps what was answered in practice. The server marks it; the app's own verdict is not trusted."""
+    """Keeps what was answered in practice. The server marks it; the app's own verdict is not trusted.
+
+    An answer to a question on a mock test the person is sitting is not kept: marking it
+    here would show in their progress whether it was right, before the paper is handed in.
+    """
     ids = {item.question_id for item in body.answers}
     questions = {q.id: q for q in db.scalars(select(Question).where(Question.id.in_(ids)))} if ids else {}
+    sitting = running_paper(db, user.id) if questions else set()
     recorded = 0
     for item in body.answers:
         question = questions.get(item.question_id)
-        if question is None:
+        if question is None or question.id in sitting:
             continue
         if question.kind == "mcq":
             if item.chosen is None:
@@ -304,6 +333,8 @@ def cards(
     )
     latest = latest_results(db, user.id)
     saved = saved_ids(db, user.id)
+    sitting = running_paper(db, user.id)
+    rows = [q for q in rows if q.id not in sitting]
     rows.sort(key=lambda q: latest.get(q.id) is True)  # stable: unknown and "need work" first, known last
     return {
         "cards": [
@@ -317,6 +348,9 @@ def cards(
 
 @router.get("/bookmarks")
 def bookmarks(user: User = Depends(current_user), db: Session = Depends(get_db)) -> dict:
+    """The saved questions, newest first, answers included. One that is on a mock test the
+    person is sitting is left out until the paper is handed in (see running_paper)."""
+    sitting = running_paper(db, user.id)
     rows = db.execute(
         select(Question, Subject.name, Track.name)
         .join(Bookmark, Bookmark.question_id == Question.id)
@@ -329,14 +363,19 @@ def bookmarks(user: User = Depends(current_user), db: Session = Depends(get_db))
         "questions": [
             {**question_json(question, with_answer=True, saved=True), "subject": subject, "track": track}
             for question, subject, track in rows
+            if question.id not in sitting
         ]
     }
 
 
 @router.put("/bookmarks/{question_id}")
-def save_question(question_id: int, user: User = Depends(current_user), db: Session = Depends(get_db)) -> dict:
+def save_question(
+    question_id: int = Path(ge=1, le=MAX_ID), user: User = Depends(current_user), db: Session = Depends(get_db)
+) -> dict:
     if db.get(Question, question_id) is None:
         raise HTTPException(status_code=404, detail="There is no such question.")
+    if question_id in running_paper(db, user.id):
+        raise HTTPException(status_code=409, detail=ON_THE_PAPER)
     if db.get(Bookmark, (user.id, question_id)) is None:
         db.add(Bookmark(user_id=user.id, question_id=question_id))
         db.commit()
@@ -344,10 +383,50 @@ def save_question(question_id: int, user: User = Depends(current_user), db: Sess
 
 
 @router.delete("/bookmarks/{question_id}")
-def unsave_question(question_id: int, user: User = Depends(current_user), db: Session = Depends(get_db)) -> dict:
+def unsave_question(
+    question_id: int = Path(ge=1, le=MAX_ID), user: User = Depends(current_user), db: Session = Depends(get_db)
+) -> dict:
     db.execute(delete(Bookmark).where(Bookmark.user_id == user.id, Bookmark.question_id == question_id))
     db.commit()
     return {"saved": False}
+
+
+# ---------------------------------------------------------------- reporting a question
+
+
+class ReportBody(BaseModel):
+    reason: str = ""
+    note: str = ""
+
+
+@router.post("/questions/{question_id}/report")
+def report_question(
+    question_id: int,
+    body: ReportBody,
+    request: Request,
+    user: User = Depends(current_user),
+    db: Session = Depends(get_db),
+) -> dict:
+    """Tells the admin that a question has a mistake in it. Reporting the same question
+    again changes what this person said about it."""
+    try:
+        reason = clean_reason(body.reason)
+        note = clean_note(body.note)
+    except ReportError as error:
+        raise HTTPException(status_code=400, detail=str(error)) from error
+    question = db.get(Question, question_id) if 0 < question_id <= MAX_ID else None
+    if question is None:
+        raise HTTPException(status_code=404, detail="There is no such question.")
+    if not question.active:
+        raise HTTPException(status_code=404, detail="This question has already been taken out.")
+    if not request.app.state.report_throttle.allow(str(user.id)):
+        raise HTTPException(status_code=429, detail="You have sent a lot of reports. Try again in an hour.")
+    try:
+        file_report(db, question.id, user.id, reason, note)
+        db.commit()
+    except IntegrityError:  # the same report sent twice at the same moment: the first one stands
+        db.rollback()
+    return {"reported": True}
 
 
 # ---------------------------------------------------------------- progress

@@ -6,6 +6,10 @@ person stays a guest and can practise, but cannot log in or sit a mock test.
 
 Accounts that existed before approval was switched on are not touched.
 
+Where the host has set up email, an approved account still has its email to confirm
+before its first mock test: the admin decides who gets an account, the code sent to the
+email shows it is really theirs (see codes.py).
+
 Approval is on to begin with (EXAMAPP_APPROVE_ACCOUNTS=off starts it off). The admin can
 switch it from the admin page at any time: "accept new accounts automatically" is
 approval off. What the admin chose is kept in the database and wins over the setting
@@ -20,6 +24,7 @@ import time
 from sqlalchemy import delete, func, select
 from sqlalchemy.orm import Session
 
+from . import referral
 from .models import AccountRequest, Setting, User
 
 MAX_WAITING = 2000  # requests that may wait at once, so the admin's list cannot be flooded
@@ -140,6 +145,7 @@ def approve(db: Session, request: AccountRequest) -> User:
     request.password_hash = ""
     db.flush()
     request.guest_id = user.id
+    referral.carry(db, request, user)  # an invite that came with the request is the account's from now
     return user
 
 

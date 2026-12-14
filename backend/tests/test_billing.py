@@ -263,3 +263,34 @@ def test_the_admin_gives_an_account_every_test_for_nothing_and_takes_it_back(tmp
         assert shop.get("/api/billing", headers=asha).json()["unlimited"] is False
         assert shop.post("/api/tests/demo-test/start", headers=asha).status_code == 402
 
+
+def test_the_admin_makes_mock_tests_free_for_everyone_and_paid_again(tmp_path, seed_dir, monkeypatch):
+    """Free for all: every account sits free, a guest still needs an account, wallets are left alone."""
+    with TestClient(shop_app(tmp_path, seed_dir)) as shop:
+        asha, guest = member(shop), as_guest(shop)
+        sit(shop, asha), sit(shop, asha)  # the two free tests
+        assert shop.post("/api/tests/demo-test/start", headers=asha).status_code == 402
+        admin = {"X-Admin-Token": shop.post("/api/admin/login", json={"password": ADMIN_PASSWORD}).json()["token"]}
+        assert shop.post("/api/admin/free-for-all", json={"on": True}).status_code == 401
+        assert shop.post("/api/admin/free-for-all", json={"on": True}, headers=admin).json() == {"on": True}
+        assert shop.get("/api/admin/overview", headers=admin).json()["free_for_all"] is True
+
+        terms = shop.get("/api/billing", headers=asha).json()
+        assert terms["free_for_all"] is True and terms["unlimited"] is True and terms["can_start"] is True
+        for _ in range(4):
+            assert sit(shop, asha) == 200
+        assert shop.get("/api/billing", headers=asha).json()["credits"] == 0
+        assert shop.get("/api/billing", headers=guest).json()["can_start"] is False  # an account is still needed
+        assert shop.post("/api/tests/demo-test/start", headers=guest).status_code == 403
+
+        shop.post("/api/admin/free-for-all", json={"on": False}, headers=admin)
+        assert shop.get("/api/billing", headers=asha).json()["free_for_all"] is False
+        assert shop.post("/api/tests/demo-test/start", headers=asha).status_code == 402
+
+    # Where the admin has never touched the switch, the host's setting decides.
+    monkeypatch.setenv("EXAMAPP_FREE_FOR_ALL", "on")
+    (tmp_path / "second").mkdir()
+    with TestClient(shop_app(tmp_path / "second", seed_dir)) as shop:
+        asha = member(shop)
+        assert [sit(shop, asha) for _ in range(3)] == [200, 200, 200]
+

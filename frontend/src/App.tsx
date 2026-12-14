@@ -8,6 +8,7 @@ import { CatalogProvider, SessionProvider } from "./lib/hooks";
 import { Account } from "./pages/Account";
 import { Admin } from "./pages/Admin";
 import { Cards } from "./pages/Cards";
+import { ClassPage } from "./pages/Class";
 import { ExamPage, Exams, Home } from "./pages/Exam";
 import { Paid } from "./pages/Paid";
 import { Practice } from "./pages/Practice";
@@ -49,6 +50,7 @@ export function App() {
               <Route path="progress" element={<Progress />} />
               <Route path="saved" element={<Saved />} />
               <Route path="account" element={<Account />} />
+              <Route path="account/class/:id" element={<ClassPage />} />
               <Route path="paid" element={<Paid />} />
               <Route path="admin" element={<Admin />} />
               <Route path="*" element={<NotFound />} />

@@ -31,7 +31,8 @@ from typing import Protocol
 from sqlalchemy import func, select, update
 from sqlalchemy.orm import Session
 
-from .models import FreeAccess, FreePass, Payment, User, Wallet, WalletEntry
+from .institutes import active_class
+from .models import FreeAccess, FreePass, Payment, Setting, User, Wallet, WalletEntry
 
 log = logging.getLogger("examapp")
 
@@ -137,9 +138,36 @@ def pass_until(db: Session, user: User, now: float | None = None) -> float | Non
     return db.scalar(select(func.max(FreePass.until)).where(FreePass.user_id == user.id, FreePass.until > now))
 
 
+FREE_SWITCH = "free_for_all"  # the key of the admin's choice in the settings table
+
+
+def free_for_all(db: Session) -> bool:
+    """Are mock tests free for every account just now? The admin's switch on the admin page
+    decides; where it has never been touched, the host's EXAMAPP_FREE_FOR_ALL does (off if unset).
+    A guest still needs an account: the price is lifted, not the sign-up."""
+    chosen = db.get(Setting, FREE_SWITCH)
+    if chosen is None:
+        return os.environ.get("EXAMAPP_FREE_FOR_ALL", "").strip().lower() in ("on", "yes", "true", "1")
+    return chosen.value == "on"
+
+
+def set_free_for_all(db: Session, on: bool) -> None:
+    chosen = db.get(Setting, FREE_SWITCH)
+    if chosen is None:
+        chosen = Setting(key=FREE_SWITCH)
+        db.add(chosen)
+    chosen.value = "on" if on else "off"
+    db.flush()
+
+
 def has_free_access(db: Session, user: User) -> bool:
-    """Has the admin given this account every mock test for nothing? (see FreeAccess)"""
-    return user.email is not None and db.get(FreeAccess, user.id) is not None
+    """Is every mock test free for this account? It is while the admin has made the tests
+    free for everyone (see free_for_all), when the admin has given this account free access
+    (see FreeAccess), and while it holds a seat in the class of an institute that has not
+    ended (see institutes.py)."""
+    if user.email is None:
+        return False
+    return free_for_all(db) or db.get(FreeAccess, user.id) is not None or active_class(db, user) is not None
 
 
 def set_free_access(db: Session, user: User, on: bool, note: str = "") -> None:
@@ -158,6 +186,7 @@ def allowance(db: Session, user: User, pricing: Pricing) -> dict:
     """What the app shows before a test: may this person start one, and on what terms."""
     account = user.email is not None
     unlimited = has_free_access(db, user)
+    institute = active_class(db, user) if account else None
     free_until = pass_until(db, user) if account else None
     wallet = db.get(Wallet, user.id) if account else None
     free_left = max(0, pricing.free_tests - (wallet.free_used if wallet else 0)) if account else 0
@@ -171,7 +200,9 @@ def allowance(db: Session, user: User, pricing: Pricing) -> dict:
         "price": pricing.price,
         "currency": CURRENCY,
         "pass_until": free_until,
-        "unlimited": unlimited,  # the admin has given this account every test for nothing
+        "unlimited": unlimited,  # every test is free for this account: the admin's free access, or their class
+        "institute": institute.name if institute else None,  # the class that makes them free, when it is a class
+        "free_for_all": free_for_all(db),  # the admin has made mock tests free for every account for now
         "can_start": pricing.open or (account and (unlimited or free_until is not None or free_left > 0 or credits > 0)),
         "providers": [{"name": provider.name, "label": provider.label} for provider in pricing.providers.values()],
     }

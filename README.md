@@ -236,12 +236,56 @@ made as a guest; on any other device the person logs in with the email and
 password they chose. Someone turned down is told so when they try to log in and
 may ask again; the admin can also approve a turned-down request after all.
 
-Accounts that existed before approval was switched on are not touched. There is
-no email, so nobody is told when they are approved: they find out by opening
-the app. Approval needs an admin page, so without `EXAMAPP_ADMIN_PASSWORD`
+Accounts that existed before approval was switched on are not touched. Nobody is
+emailed when they are approved: they find out by opening the app. Approval needs an admin page, so without `EXAMAPP_ADMIN_PASSWORD`
 accounts open at once.
 
 The rules are in `backend/app/approval.py`.
+
+## Email: confirming an address, resetting a password
+
+Email is off until the host sets it up, as payments are off until a gateway is set.
+While it is off no account is asked to confirm anything, and "Forgot password?" says
+that reset is not available yet and to contact the admin.
+
+| Setting | Default | Meaning |
+| --- | --- | --- |
+| `EXAMAPP_MAIL` | empty | `smtp` switches email on; empty keeps it off |
+| `EXAMAPP_SMTP_HOST` | empty | the mail server's name |
+| `EXAMAPP_SMTP_PORT` | 587 | its port; the connection is switched to TLS (STARTTLS) before anything is sent |
+| `EXAMAPP_SMTP_USER` | empty | the username to sign in to it with, if it asks for one |
+| `EXAMAPP_SMTP_PASSWORD` | empty | its password |
+| `EXAMAPP_MAIL_FROM` | empty | the address the messages come from, for example `Exam <codes@example.com>` |
+
+With email on:
+
+- **A new account confirms its email.** Signing up sends a six-digit code. Until it is
+  typed in on the Account page the person can practise, but cannot start a mock test.
+  Accounts made before email was set up, or while it was off, are never asked.
+- **With approval on** there is no account at sign-up to send a code to, so an approved
+  account starts unconfirmed and the app asks for the code when the person next opens
+  it ("Send again" sends the first one). The admin decides who gets an account; the
+  code shows the email is really theirs.
+- **Forgot password?** on the log-in form sends a code to the account's email; the code
+  and a new password set the password and sign the account out on every device. Asking
+  gets the same answer whether or not there is such an account.
+
+A code works for 30 minutes and five wrong tries; a new one can be asked for a minute
+after the last, five times an hour. Only a code's hash is kept (table `email_codes`).
+An email that cannot be sent never breaks a request: it is logged, and the person is
+told to try again.
+
+`EXAMAPP_MAIL=log` on a laptop writes each email to the server's log instead of
+sending it, to try the pages without a mail server. Never set it on a real server:
+anyone who can read the log can read the codes. The server warns loudly when it is on.
+
+Another way of sending (a mail service's own API) is a class with the one `send`
+method of `Mailer`, switched on in `mailer_from_settings`: see `backend/app/mailer.py`.
+The rules for the codes are in `backend/app/codes.py`.
+
+A signed-in account can also change its password on the Account page (it asks for the
+current one and signs out every other device) and log out of all devices at once.
+Both work with email on or off.
 
 ## Top scorers
 
@@ -290,6 +334,38 @@ nothing, as many as it likes, until the admin takes the permission away again
 (the "Free access to every test" card on the admin page; nothing leaves the
 person's wallet while they hold it).
 
+**Inviting a friend.** Every account has an invite link of its own
+(`https://<site>/?invite=CODE`) in the "Invite a friend" box on its Account page.
+A friend who opens the link, or types the code when signing up, is noted as
+invited by that account; where the admin approves new accounts the invite waits
+with the request until the approval. When the invited person hands in their
+first mock test, both wallets get `EXAMAPP_REFERRAL_TESTS` tests (2 unless set;
+`0` switches invites off and hides the box). Paying at the first finished test
+and not at sign-up is the guard against accounts made only for the reward.
+Nobody invites themselves, an account is invited once and only when it is made,
+a pair is paid once, and one inviter earns at most 20 rewards (friends invited
+after that still get theirs). A wrong code never stops a sign-up. The rules are
+in `backend/app/referral.py` (tables `invite_codes`, `referrals` and
+`request_invites`); the admin's overview counts the tests given this way.
+
+**Free for everyone.** A switch on the admin page ("Mock tests free for everyone")
+lifts the price for every account until it is turned off again; no wallet is
+touched, and a guest still creates an account first. Where the admin has never
+touched the switch, `EXAMAPP_FREE_FOR_ALL` decides; the Dockerfile sets it on.
+
+**Institutes.** The admin adds a coaching centre on the admin page (its name, the
+teacher's account, how many seats it bought and the last day of access). Its
+students join with a code on their Account page and sit every mock test free
+until that day; the teacher has a class page with each student's tests
+finished, best and average score, and can remove a student or replace the code.
+
+**Reports and weak topics.** Under any question whose answer is showing, a
+student can report it (wrong answer, unclear, typo, other) with a short note;
+the reports arrive on the admin page's Reports tab, where the question can be
+edited, hidden or the report dismissed. After a mock test the result lists up
+to three topics the student did worst on, each with a button that starts
+practice on that topic.
+
 **Adding a gateway** (eSewa, Khalti, ...) is one class in `billing.py` with two
 methods, `start` (where to send the person to pay) and `verify` (ask the
 gateway's own server whether the money arrived), registered in
@@ -325,7 +401,10 @@ backend/app
   models.py        the tables (SQLite on a laptop, Postgres on a host)
   accounts.py      password hashing, session tokens, limits on guessing
   approval.py      requests for an account, and the admin approving them
+  mailer.py        how email is sent: SMTP, or the log on a laptop
+  codes.py         the emailed codes that confirm an email and reset a password
   billing.py       who may start a mock test and what it costs
+  referral.py      invites: a friend joins with a code, and both get free tests
   board.py         each exam's top scorers, and the free pass the week's best wins
   catalog.py       exams, subjects, tests and the checks every question must pass
   routes_auth.py   guests, sign-up, login
@@ -344,7 +423,7 @@ shown in a shuffled order that stays the same when a test is reopened.
 
 ## Not built yet
 
-- Password reset by email, and email verification.
+- Changing the email of an account (someone who mistyped it signs up again with the right one).
 - Offline practice (the installed app opens offline, but questions need a connection).
 - Pictures in questions.
 - A dark theme.

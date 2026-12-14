@@ -4,7 +4,7 @@ import { useState } from "react";
 import { Link, useSearchParams } from "react-router-dom";
 
 import { ExamGlyph, GoIcon } from "../components/Motion";
-import { Explanation, QuestionBlock, SaveButton } from "../components/QuestionBlock";
+import { Explanation, QuestionBlock, ReportButton, SaveButton } from "../components/QuestionBlock";
 import { Rich } from "../components/Rich";
 import { Empty, Load } from "../components/States";
 import { get } from "../lib/api";
@@ -83,12 +83,15 @@ function SavedItem({ question, onRemove }: { question: SavedQuestion; onRemove: 
           <Rich text={question.text} />
         </p>
         {open ? (
-          <div className="well">
-            <h3>A model answer</h3>
-            <p>
-              <Rich text={question.explanation} />
-            </p>
-          </div>
+          <>
+            <div className="well">
+              <h3>A model answer</h3>
+              <p>
+                <Rich text={question.explanation} />
+              </p>
+            </div>
+            <ReportButton questionId={question.id} />
+          </>
         ) : (
           <div className="question__tools">
             <button type="button" className="linkbtn" onClick={() => setOpen(true)}>

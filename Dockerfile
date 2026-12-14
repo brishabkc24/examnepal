@@ -15,7 +15,8 @@ ENV PYTHONUNBUFFERED=1 \
     PYTHONDONTWRITEBYTECODE=1 \
     EXAMAPP_STATIC=/srv/static \
     EXAMAPP_CLIENT_IP_HEADER=CF-Connecting-IP \
-    EXAMAPP_SEED_IN_BACKGROUND=on
+    EXAMAPP_SEED_IN_BACKGROUND=on \
+    EXAMAPP_FREE_FOR_ALL=on
 WORKDIR /srv
 COPY backend/requirements.txt ./
 RUN pip install --no-cache-dir -r requirements.txt

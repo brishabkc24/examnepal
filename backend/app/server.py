@@ -16,8 +16,13 @@ Settings come from the environment:
   EXAMAPP_FREE_TESTS      how many mock tests an account gets free (2)
   EXAMAPP_TEST_PRICE      rupees for each test after that (10); 0 opens mock tests to everyone, free
   EXAMAPP_PAYMENTS        payment gateways switched on, comma separated (see billing.py); empty = none yet
+  EXAMAPP_REFERRAL_TESTS  free mock tests for each of two friends when one invites the other and the
+                          invited one hands in a first mock test (2; see referral.py); 0 switches invites off
   EXAMAPP_CLIENT_IP_HEADER  the header in which the host's own proxy writes the visitor's address
                           (CF-Connecting-IP on Render); empty when the server is reached directly
+  EXAMAPP_MAIL            how email is sent: "smtp", with the EXAMAPP_SMTP_* settings and EXAMAPP_MAIL_FROM
+                          (see mailer.py; "log" is for a laptop only). Empty = email is off: no account is
+                          asked to confirm its email, and a forgotten password is a matter for the admin
 """
 
 from __future__ import annotations
@@ -34,12 +39,14 @@ from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import JSONResponse
 from sqlalchemy import func, select
 
-from . import routes_admin, routes_auth, routes_billing, routes_study, routes_tests
+from . import routes_admin, routes_auth, routes_billing, routes_institute, routes_referral, routes_study, routes_tests
 from .accounts import MIN_ADMIN_PASSWORD, Busy, LoginBrake, Throttle, admin_token_valid
 from .billing import Pricing, providers_from_settings
 from .catalog import SEED_DIR, load_questions, posts_of, sync_catalog
+from .codes import CODES_PER_HOUR
 from .db import open_database
 from .deps import client_ip
+from .mailer import Mailer, mailer_from_settings
 from .models import Question
 from .shield import BodyLimit, SecurityHeaders
 from .site import serve_site
@@ -78,6 +85,8 @@ def create_app(
     admin_user: str | None = None,
     approve_accounts: bool | None = None,
     seed_in_background: bool | None = None,
+    mailer: Mailer | None = None,
+    referral_tests: int | None = None,
 ) -> FastAPI:
     database = database if database is not None else os.environ.get("DATABASE_URL")
     if admin_password is None:
@@ -102,6 +111,10 @@ def create_app(
             price=_whole(os.environ.get("EXAMAPP_TEST_PRICE"), 10),
             providers=providers_from_settings(),
         )
+    if mailer is None:
+        mailer = mailer_from_settings()
+    if referral_tests is None:
+        referral_tests = _whole(os.environ.get("EXAMAPP_REFERRAL_TESTS"), 2)
 
     if seed_in_background is None:
         seed_in_background = os.environ.get("EXAMAPP_SEED_IN_BACKGROUND", "").strip().lower() in ("on", "yes", "true", "1")
@@ -144,6 +157,8 @@ def create_app(
     app.state.can_approve = bool(admin_password)
     app.state.client_ip_header = client_ip_header.strip().lower()
     app.state.pricing = pricing
+    app.state.referral_tests = max(0, referral_tests)  # the reward for an invite; 0 = invites are off (see referral.py)
+    app.state.mailer = mailer  # None while email is off (see codes.py)
     app.state.login_brake = LoginBrake()
     # Phone networks in Nepal put thousands of people behind one address, so these are loose:
     # they stop a script, not a classroom.
@@ -151,6 +166,11 @@ def create_app(
     app.state.signup_throttle = Throttle(limit=40, window=3600)
     app.state.login_throttle = Throttle(limit=120, window=15 * 60)  # every try from one address, right or wrong
     app.state.admin_throttle = Throttle(limit=5, window=15 * 60)
+    app.state.report_throttle = Throttle(limit=30, window=3600)  # reports on questions, counted for each person
+    app.state.mail_throttle = Throttle(limit=20, window=3600)  # password resets asked for from one address
+    app.state.reset_throttle = Throttle(limit=30, window=15 * 60)  # reset codes tried from one address
+    app.state.code_throttle = Throttle(limit=CODES_PER_HOUR, window=3600)  # codes emailed to one account
+    app.state.join_throttle = Throttle(limit=20, window=3600)  # class codes typed, counted for each person
 
     extra = [origin.strip() for origin in os.environ.get("EXAMAPP_CORS_ORIGINS", "").split(",") if origin.strip()]
     app.state.origins = set(APP_ORIGINS + DEV_ORIGINS + extra)
@@ -209,5 +229,8 @@ def create_app(
     app.include_router(routes_billing.router)
     app.include_router(routes_admin.router)
     app.include_router(routes_admin.guarded)
+    app.include_router(routes_institute.router)
+    app.include_router(routes_institute.guarded)
+    app.include_router(routes_referral.router)
     serve_site(app, static)  # last: it answers every address the API has not claimed
     return app
